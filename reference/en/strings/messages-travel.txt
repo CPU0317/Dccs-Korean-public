@@ -1,0 +1,1273 @@
+# 자동 생성: tools/extract_messages.py (DCSS 0.35.0 C++ 소스)
+# 값(value)은 영문 원문. 번역은 translations/ko/strings/ 의 같은 파일에 작성.
+%%%%
+# src: abyss.cc:285
+Your memory of the abyssal rune fades away.
+
+Your memory of the abyssal rune fades away.
+%%%%
+# src: abyss.cc:339
+The abyss shimmers again as the detected abyssal rune vanishes from your memory{0}.
+
+The abyss shimmers again as the detected abyssal rune vanishes from your memory{0}.
+%%%%
+# src: abyss.cc:345
+The abyssal matter surrounding you shimmers strangely.
+
+The abyssal matter surrounding you shimmers strangely.
+%%%%
+# src: abyss.cc:346
+You detect the abyssal rune!
+
+You detect the abyssal rune!
+%%%%
+# src: abyss.cc:420
+You are banished to a different region of the Abyss.
+
+You are banished to a different region of the Abyss.
+%%%%
+# src: abyss.cc:456
+You are cast into the Abyss!
+
+You are cast into the Abyss!
+%%%%
+# src: abyss.cc:458
+You are cast deeper into the Abyss!
+
+You are cast deeper into the Abyss!
+%%%%
+# src: abyss.cc:460
+The Abyss bends around you!
+
+The Abyss bends around you!
+%%%%
+# src: abyss.cc:626, abyss.cc:669
+{0} is pulled into the Abyss.
+
+{0} is pulled into the Abyss.
+%%%%
+# src: abyss.cc:1773
+You are suddenly pulled into a different region of the Abyss!
+
+You are suddenly pulled into a different region of the Abyss!
+%%%%
+# src: abyss.cc:2275
+This place is already infused with evil and corruption.
+
+This place is already infused with evil and corruption.
+%%%%
+# src: abyss.cc:2314
+{0} Hand of Corruption reaches out!
+
+{0} Hand of Corruption reaches out!
+%%%%
+# src: abyss.cc:2386
+The substance of the Abyss twists violently, and a gateway leading {0} appears!
+
+The substance of the Abyss twists violently, and a gateway leading {0} appears!
+%%%%
+# src: dungeon.cc:312
+Builder paused after veto; use &ctrl-r to resume.
+
+Builder paused after veto; use &ctrl-r to resume.
+%%%%
+# src: dungeon.cc:361
+Failed to load map, reloading all maps ({0}).
+
+Failed to load map, reloading all maps ({0}).
+%%%%
+# src: dungeon.cc:377
+Aborting &P builder on fatal lua error
+
+Aborting &P builder on fatal lua error
+%%%%
+# src: dungeon.cc:382
+Builder <white>VETO</white> on fatal lua error: {0}
+
+Builder <white>VETO</white> on fatal lua error: {0}
+%%%%
+# src: dungeon.cc:404
+Unable to generate level for '{0}'!
+
+Unable to generate level for '{0}'!
+%%%%
+# src: dungeon.cc:521
+branch epilogue for {0} failed: {1}
+
+branch epilogue for {0} failed: {1}
+%%%%
+# src: dungeon.cc:591
+Multiple locations with transporter destination name {0}.
+
+Multiple locations with transporter destination name {0}.
+%%%%
+# src: dungeon.cc:608
+Transporter with name {0} has no corresponding destination marker.
+
+Transporter with name {0} has no corresponding destination marker.
+%%%%
+# src: dungeon.cc:626
+Unused transporter destination with name {0}.
+
+Unused transporter destination with name {0}.
+%%%%
+# src: dungeon.cc:1850
+Item {0} buggily placed in feature {1} at ({2}, {3}).
+
+Item {0} buggily placed in feature {1} at ({2}, {3}).
+%%%%
+# src: dungeon.cc:1857
+Item buggily placed out of bounds at ({0}, {1}).
+
+Item buggily placed out of bounds at ({0}, {1}).
+%%%%
+# src: dungeon.cc:1924
+Multiple branch exits on {0}
+
+Multiple branch exits on {0}
+%%%%
+# src: dungeon.cc:2562
+Couldn't find overflow temple map '{0}'!
+
+Couldn't find overflow temple map '{0}'!
+%%%%
+# src: dungeon.cc:2595
+Already placed specialized single-altar temple for {0}
+
+Already placed specialized single-altar temple for {0}
+%%%%
+# src: dungeon.cc:2605
+Couldn't find overflow temple for combination of tags {0}
+
+Couldn't find overflow temple for combination of tags {0}
+%%%%
+# src: dungeon.cc:2619
+Couldn't find overflow temple tag '{0}'!
+
+Couldn't find overflow temple tag '{0}'!
+%%%%
+# src: dungeon.cc:2638
+Couldn't place overflow temple '{0}', vetoing level.
+
+Couldn't place overflow temple '{0}', vetoing level.
+%%%%
+# src: dungeon.cc:2645
+Placed overflow temple {0}
+
+Placed overflow temple {0}
+%%%%
+# src: dungeon.cc:3201
+Overriding seed-determined temple map.
+
+Overriding seed-determined temple map.
+%%%%
+# src: dungeon.cc:3211
+Unable to find Temple vault '{0}'
+
+Unable to find Temple vault '{0}'
+%%%%
+# src: dungeon.cc:3588
+Whoops, nicked a vault in slime connectivity fixup
+
+Whoops, nicked a vault in slime connectivity fixup
+%%%%
+# src: dungeon.cc:4565
+Unable to find exit from {0}
+
+Unable to find exit from {0}
+%%%%
+# src: dungeon.cc:4714
+Failed to load map {0} in dgn_safe_place_map, reloading all maps
+
+Failed to load map {0} in dgn_safe_place_map, reloading all maps
+%%%%
+# src: dungeon.cc:5798
+{0}{1} tried to place a shaft at a branch end.
+
+{0}{1} tried to place a shaft at a branch end.
+%%%%
+# src: dungeon.cc:5934
+ERROR: {0} already generated somewhere else; please file a bug report.
+
+ERROR: {0} already generated somewhere else; please file a bug report.
+%%%%
+# src: dungeon.cc:6222
+Ran out of altars for temple!
+
+Ran out of altars for temple!
+%%%%
+# src: exclude.cc:117
+Marking area around {0} as unsafe for travelling.
+
+Marking area around {0} as unsafe for travelling.
+%%%%
+# src: exclude.cc:167
+exclusion not up-to-date: e ({0},{1}) p ({2},{3})
+
+exclusion not up-to-date: e ({0},{1}) p ({2},{3})
+%%%%
+# src: map-knowledge.cc:123
+Clearing travel trail.
+
+Clearing travel trail.
+%%%%
+# src: map-knowledge.cc:128
+Clearing monster memory.
+
+Clearing monster memory.
+%%%%
+# src: map-knowledge.cc:611
+You feel aware of your surroundings.
+
+You feel aware of your surroundings.
+%%%%
+# src: map-knowledge.cc:809
+Marking recently encountered invisible creatures as non-dangerous.
+
+Marking recently encountered invisible creatures as non-dangerous.
+%%%%
+# src: movement.cc:82
+You push {0} out of the way.
+
+You push {0} out of the way.
+%%%%
+# src: movement.cc:86
+{0} dissipates!
+
+{0} dissipates!
+%%%%
+# src: movement.cc:92
+You swap places with {0}.
+
+You swap places with {0}.
+%%%%
+# src: movement.cc:153
+The barbed spikes dig painfully into your body as you move.
+
+The barbed spikes dig painfully into your body as you move.
+%%%%
+# src: movement.cc:213
+Your icy armour cracks and falls away as you move.
+
+Your icy armour cracks and falls away as you move.
+%%%%
+# src: movement.cc:223
+The frozen ramparts melt away as you move.
+
+The frozen ramparts melt away as you move.
+%%%%
+# src: movement.cc:379
+There's nothing to open nearby.
+
+There's nothing to open nearby.
+%%%%
+# src: movement.cc:406
+The door is shut tight!
+
+The door is shut tight!
+%%%%
+# src: movement.cc:438
+It's already open!
+
+It's already open!
+%%%%
+# src: movement.cc:443
+That door is sealed shut!
+
+That door is sealed shut!
+%%%%
+# src: movement.cc:446
+There isn't anything that you can open there!
+
+There isn't anything that you can open there!
+%%%%
+# src: movement.cc:455
+You can't close doors while {0}.
+
+You can't close doors while {0}.
+%%%%
+# src: movement.cc:477
+It's broken and can't be closed.
+
+It's broken and can't be closed.
+%%%%
+# src: movement.cc:480
+There's nothing to close nearby.
+
+There's nothing to close nearby.
+%%%%
+# src: movement.cc:512
+It's already closed!
+
+It's already closed!
+%%%%
+# src: movement.cc:516
+It's broken and can't be closed!
+
+It's broken and can't be closed!
+%%%%
+# src: movement.cc:519
+There isn't anything that you can close there!
+
+There isn't anything that you can close there!
+%%%%
+# src: movement.cc:629
+The ferocious winds and tides of the open sea thwart your progress.
+
+The ferocious winds and tides of the open sea thwart your progress.
+%%%%
+# src: movement.cc:631
+The endless sea of lava is not a nice place.
+
+The endless sea of lava is not a nice place.
+%%%%
+# src: movement.cc:635
+You cannot dig through the dense trees.
+
+You cannot dig through the dense trees.
+%%%%
+# src: movement.cc:637
+You cannot walk through the dense trees.
+
+You cannot walk through the dense trees.
+%%%%
+# src: movement.cc:640
+The malign portal rejects you as you step towards it.
+
+The malign portal rejects you as you step towards it.
+%%%%
+# src: movement.cc:643
+This wall is too hard to dig through.
+
+This wall is too hard to dig through.
+%%%%
+# src: movement.cc:645
+Trying to dig through that would dissolve your mandibles.
+
+Trying to dig through that would dissolve your mandibles.
+%%%%
+# src: movement.cc:647
+You can't dig through that.
+
+You can't dig through that.
+%%%%
+# src: movement.cc:649
+You feel something solid in that direction.
+
+You feel something solid in that direction.
+%%%%
+# src: movement.cc:675
+You cannot move. (Use ctrl+direction or * direction to attack while stationary and confused.)
+
+You cannot move. (Use ctrl+direction or * direction to attack while stationary and confused.)
+%%%%
+# src: movement.cc:695
+You're too confused to move!
+
+You're too confused to move!
+%%%%
+# src: movement.cc:707
+You bump into {0}.
+
+You bump into {0}.
+%%%%
+# src: movement.cc:716
+You nearly stumble into {0}!
+
+You nearly stumble into {0}!
+%%%%
+# src: movement.cc:751
+A bitter wind exposes {0}.
+
+A bitter wind exposes {0}.
+%%%%
+# src: movement.cc:814
+You trail magic in your wake.
+
+You trail magic in your wake.
+%%%%
+# src: movement.cc:959
+{0} refuses to make way for you. (Use ctrl+direction or * direction to attack.)
+
+{0} refuses to make way for you. (Use ctrl+direction or * direction to attack.)
+%%%%
+# src: movement.cc:1058
+You're too terrified to move while being watched!
+
+You're too terrified to move while being watched!
+%%%%
+# src: movement.cc:1076
+You dig through {0}.
+
+You dig through {0}.
+%%%%
+# src: movement.cc:1096
+You {0} slowly and carefully through the {1}.
+
+You {0} slowly and carefully through the {1}.
+%%%%
+# src: movement.cc:1130
+You weave more energy into your solar ember.
+
+You weave more energy into your solar ember.
+%%%%
+# src: movement.cc:1245
+You {0} towards {1}{2}!
+
+You {0} towards {1}{2}!
+%%%%
+# src: stairs.cc:197
+{0} moves away as you attempt to {1} it!
+
+{0} moves away as you attempt to {1} it!
+%%%%
+# src: stairs.cc:217
+The world spins around you as you enter the gateway.
+
+The world spins around you as you enter the gateway.
+%%%%
+# src: stairs.cc:223
+A mysterious force pulls you upwards.
+
+A mysterious force pulls you upwards.
+%%%%
+# src: stairs.cc:226
+You {0} downwards.
+
+You {0} downwards.
+%%%%
+# src: stairs.cc:229
+The hatch slams shut behind you.
+
+The hatch slams shut behind you.
+%%%%
+# src: stairs.cc:233
+You {0} {1} through the gate.
+
+You {0} {1} through the gate.
+%%%%
+# src: stairs.cc:240
+You ooze up the stairs.
+
+You ooze up the stairs.
+%%%%
+# src: stairs.cc:242
+You slide down the stairs, becoming coated in regenerative ooze.
+
+You slide down the stairs, becoming coated in regenerative ooze.
+%%%%
+# src: stairs.cc:246
+You {0} {1}wards.
+
+You {0} {1}wards.
+%%%%
+# src: stairs.cc:284
+You have passed through the Ziggurat. Zot will hunt you nevermore.
+
+You have passed through the Ziggurat. Zot will hunt you nevermore.
+%%%%
+# src: stairs.cc:402
+There is nothing on the other side of the stone arch.
+
+There is nothing on the other side of the stone arch.
+%%%%
+# src: stairs.cc:404
+This shop has been abandoned, nothing of value remains.
+
+This shop has been abandoned, nothing of value remains.
+%%%%
+# src: stairs.cc:406
+You can't go up here!
+
+You can't go up here!
+%%%%
+# src: stairs.cc:408
+You can't go down here!
+
+You can't go down here!
+%%%%
+# src: stairs.cc:428
+In your confused state, you trip and fall {0}{1}.
+
+In your confused state, you trip and fall {0}{1}.
+%%%%
+# src: stairs.cc:465, stairs.cc:477, stairs.cc:485
+You insert the {0} rune into the lock.
+
+You insert the {0} rune into the lock.
+%%%%
+# src: stairs.cc:474
+The lock glows eerily!
+
+The lock glows eerily!
+%%%%
+# src: stairs.cc:481
+Heavy smoke blows from the lock!
+
+Heavy smoke blows from the lock!
+%%%%
+# src: stairs.cc:488
+The gate opens wide!
+
+The gate opens wide!
+%%%%
+# src: stairs.cc:490
+With a soft hiss the gate opens wide!
+
+With a soft hiss the gate opens wide!
+%%%%
+# src: stairs.cc:520
+The nature of this place prevents you from teleporting.
+
+The nature of this place prevents you from teleporting.
+%%%%
+# src: stairs.cc:523
+You feel stable on this floor.
+
+You feel stable on this floor.
+%%%%
+# src: stairs.cc:533
+{0} power protects you from the chaos of Hell!
+
+{0} power protects you from the chaos of Hell!
+%%%%
+# src: stairs.cc:571
+You announce your regal presence to all who would look upon you.
+
+You announce your regal presence to all who would look upon you.
+%%%%
+# src: stairs.cc:641
+The shaft disappears in a puff of logic!
+
+The shaft disappears in a puff of logic!
+%%%%
+# src: stairs.cc:689
+Strange, the shaft seems to lead back to this level.
+
+Strange, the shaft seems to lead back to this level.
+%%%%
+# src: stairs.cc:690
+The strain on the space-time continuum destroys the shaft!
+
+The strain on the space-time continuum destroys the shaft!
+%%%%
+# src: stairs.cc:703
+You {0} into a shaft and drop {1} floor{2}!
+
+You {0} into a shaft and drop {1} floor{2}!
+%%%%
+# src: stairs.cc:770, stairs.cc:781
+With a burst of heat and light, you rocket upward!
+
+With a burst of heat and light, you rocket upward!
+%%%%
+# src: stairs.cc:776
+In a burst of heat and light, you rocket briefly upward... but you can't rise from here.
+
+In a burst of heat and light, you rocket briefly upward... but you can't rise from here.
+%%%%
+# src: stairs.cc:856
+Your cacophony subsides as you depart the area.
+
+Your cacophony subsides as you depart the area.
+%%%%
+# src: stairs.cc:903
+You have escaped!
+
+You have escaped!
+%%%%
+# src: stairs.cc:926
+Thank you for visiting Hell. Please come again soon.
+
+Thank you for visiting Hell. Please come again soon.
+%%%%
+# src: stairs.cc:929
+You exit {0}.
+
+You exit {0}.
+%%%%
+# src: stairs.cc:935
+You pass through the gate.
+
+You pass through the gate.
+%%%%
+# src: stairs.cc:984
+You plunge deeper into the Abyss.
+
+You plunge deeper into the Abyss.
+%%%%
+# src: stairs.cc:986
+The abyssal rune of Zot can be found at this depth.
+
+The abyssal rune of Zot can be found at this depth.
+%%%%
+# src: stairs.cc:990
+You enter the Abyss!
+
+You enter the Abyss!
+%%%%
+# src: stairs.cc:992
+To return, you must find a gate leading back.
+
+To return, you must find a gate leading back.
+%%%%
+# src: stairs.cc:993
+Killing monsters will force the Abyss to allow you passage.
+
+Killing monsters will force the Abyss to allow you passage.
+%%%%
+# src: stairs.cc:996
+You feel {0} slowing down the madness of this place.
+
+You feel {0} slowing down the madness of this place.
+%%%%
+# src: stairs.cc:1010
+You pass into a different region of Pandemonium.
+
+You pass into a different region of Pandemonium.
+%%%%
+# src: stairs.cc:1025
+Welcome back to {0}!
+
+Welcome back to {0}!
+%%%%
+# src: stairs.cc:1031
+Welcome to {0}!
+
+Welcome to {0}!
+%%%%
+# src: stairs.cc:1037
+Zot already knows this place too well. Descend or flee this branch!
+
+Zot already knows this place too well. Descend or flee this branch!
+%%%%
+# src: stairs.cc:1039
+Zot's attention fixes on you again. Descend or flee this branch!
+
+Zot's attention fixes on you again. Descend or flee this branch!
+%%%%
+# src: stairs.cc:1048
+Zot has no power in the Abyss.
+
+Zot has no power in the Abyss.
+%%%%
+# src: stairs.cc:1050
+You feel Zot lose track of you.
+
+You feel Zot lose track of you.
+%%%%
+# src: stairs.cc:1061
+The door slams shut behind you.
+
+The door slams shut behind you.
+%%%%
+# src: stairs.cc:1072
+Mutagenic energy floods into you!
+
+Mutagenic energy floods into you!
+%%%%
+# src: stairs.cc:1123
+Beware, you cannot shaft yourself on this level.
+
+Beware, you cannot shaft yourself on this level.
+%%%%
+# src: stairs.cc:1305
+Error: no Hell exit level, how in the Vestibule did you get here? Let's go to D:1.
+
+Error: no Hell exit level, how in the Vestibule did you get here? Let's go to D:1.
+%%%%
+# src: stairs.cc:1381
+Error: no return path. You did create the exit manually, didn't you? Let's go to D:1.
+
+Error: no return path. You did create the exit manually, didn't you? Let's go to D:1.
+%%%%
+# src: teleport.cc:220
+{0} seems more stable.
+
+{0} seems more stable.
+%%%%
+# src: teleport.cc:225
+{0} looks slightly unstable.
+
+{0} looks slightly unstable.
+%%%%
+# src: teleport.cc:242
+{0} flickers for a moment.
+
+{0} flickers for a moment.
+%%%%
+# src: teleport.cc:248
+{0} disappears!
+
+{0} disappears!
+%%%%
+# src: teleport.cc:258
+{0} reappears nearby!
+
+{0} reappears nearby!
+%%%%
+# src: terrain.cc:1022
+You hear a sizzling splash.
+
+You hear a sizzling splash.
+%%%%
+# src: terrain.cc:1583
+swap_features(): No boring squares on level?
+
+swap_features(): No boring squares on level?
+%%%%
+# src: terrain.cc:1783
+You fall into the {0}!
+
+You fall into the {0}!
+%%%%
+# src: terrain.cc:2270
+Your passage of Golubria closes with a snap!
+
+Your passage of Golubria closes with a snap!
+%%%%
+# src: terrain.cc:2272
+You hear a snapping sound.
+
+You hear a snapping sound.
+%%%%
+# src: terrain.cc:2597
+The wall freezes {0}{1}{2}
+
+The wall freezes {0}{1}{2}
+%%%%
+# src: terrain.cc:2644
+The frigid air chills {0}{1}{2}
+
+The frigid air chills {0}{1}{2}
+%%%%
+# src: terrain.cc:2680
+{0} icy thorns crumble before {1}.
+
+{0} icy thorns crumble before {1}.
+%%%%
+# src: terrain.cc:2724
+The exit collapses.
+
+The exit collapses.
+%%%%
+# src: traps.cc:249
+You sense a hostile presence.
+
+You sense a hostile presence.
+%%%%
+# src: traps.cc:263
+A huge vortex of air appears!
+
+A huge vortex of air appears!
+%%%%
+# src: traps.cc:270
+The power of Zot is invoked against you!
+
+The power of Zot is invoked against you!
+%%%%
+# src: traps.cc:310
+You enter the passage of Golubria.
+
+You enter the passage of Golubria.
+%%%%
+# src: traps.cc:312
+{0} enters the passage of Golubria.
+
+{0} enters the passage of Golubria.
+%%%%
+# src: traps.cc:323
+This passage {0}!
+
+This passage {0}!
+%%%%
+# src: traps.cc:332
+You enter a dispersal trap!
+
+You enter a dispersal trap!
+%%%%
+# src: traps.cc:334
+{0} enters a dispersal trap!
+
+{0} enters a dispersal trap!
+%%%%
+# src: traps.cc:350
+You enter a teleport trap!
+
+You enter a teleport trap!
+%%%%
+# src: traps.cc:354
+The teleport trap disappears.
+
+The teleport trap disappears.
+%%%%
+# src: traps.cc:363
+You enter a tyrant's trap.
+
+You enter a tyrant's trap.
+%%%%
+# src: traps.cc:384
+Your strength is siphoned away, and you feel your attacks grow feeble!
+
+Your strength is siphoned away, and you feel your attacks grow feeble!
+%%%%
+# src: traps.cc:387
+Your strength is siphoned away as {0} grow{1} stronger!
+
+Your strength is siphoned away as {0} grow{1} stronger!
+%%%%
+# src: traps.cc:398
+You enter an archmage's trap.
+
+You enter an archmage's trap.
+%%%%
+# src: traps.cc:415
+Your power is siphoned away!
+
+Your power is siphoned away!
+%%%%
+# src: traps.cc:421
+The spells of {0} are empowered!
+
+The spells of {0} are empowered!
+%%%%
+# src: traps.cc:424
+Your power is siphoned away as the spells of {0} are empowered!
+
+Your power is siphoned away as the spells of {0} are empowered!
+%%%%
+# src: traps.cc:434
+You enter a harlequin's trap.
+
+You enter a harlequin's trap.
+%%%%
+# src: traps.cc:453
+{0} the attacks of {1} are laced with chaos!
+
+{0} the attacks of {1} are laced with chaos!
+%%%%
+# src: traps.cc:459
+You feel a twinge of divine disapproval.
+
+You feel a twinge of divine disapproval.
+%%%%
+# src: traps.cc:462
+{0} enters a harlequin's trap.
+
+{0} enters a harlequin's trap.
+%%%%
+# src: traps.cc:470
+You enter a devourer's trap.
+
+You enter a devourer's trap.
+%%%%
+# src: traps.cc:484
+{0} enters a devourer's trap.
+
+{0} enters a devourer's trap.
+%%%%
+# src: traps.cc:496
+You set off the alarm!
+
+You set off the alarm!
+%%%%
+# src: traps.cc:498
+{0} {1} the alarm!
+
+{0} {1} the alarm!
+%%%%
+# src: traps.cc:502
+The alarm trap vibrates slightly, failing to make a sound.
+
+The alarm trap vibrates slightly, failing to make a sound.
+%%%%
+# src: traps.cc:525
+{0} fails to trigger a net trap.
+
+{0} fails to trigger a net trap.
+%%%%
+# src: traps.cc:532
+{0} drops a net on you.
+
+{0} drops a net on you.
+%%%%
+# src: traps.cc:533
+Something launches a net on you.
+
+Something launches a net on you.
+%%%%
+# src: traps.cc:541
+You trigger a net trap.
+
+You trigger a net trap.
+%%%%
+# src: traps.cc:545
+You avoid being caught in a net.
+
+You avoid being caught in a net.
+%%%%
+# src: traps.cc:568
+{0} passes through a web.
+
+{0} passes through a web.
+%%%%
+# src: traps.cc:570
+{0} oozes through a web.
+
+{0} oozes through a web.
+%%%%
+# src: traps.cc:579
+You pick your way through the web.
+
+You pick your way through the web.
+%%%%
+# src: traps.cc:591
+{0} evades a web.
+
+{0} evades a web.
+%%%%
+# src: traps.cc:597
+A web moves frantically as something is caught in it!
+
+A web moves frantically as something is caught in it!
+%%%%
+# src: traps.cc:610
+You enter the Zot trap.
+
+You enter the Zot trap.
+%%%%
+# src: traps.cc:621
+You hear a loud "Zot"!
+
+You hear a loud "Zot"!
+%%%%
+# src: traps.cc:648
+{0} shaft crumbles and collapses.
+
+{0} shaft crumbles and collapses.
+%%%%
+# src: traps.cc:796
+{0} reveals a hidden shaft just before you would have fallen in.
+
+{0} reveals a hidden shaft just before you would have fallen in.
+%%%%
+# src: traps.cc:811
+{0} reveals an alarm trap just before you would have tripped it.
+
+{0} reveals an alarm trap just before you would have tripped it.
+%%%%
+# src: traps.cc:814
+With a horrendous wail, an alarm goes off!
+
+With a horrendous wail, an alarm goes off!
+%%%%
+# src: traps.cc:832
+{0} warns you in time for you to avoid it.
+
+{0} warns you in time for you to avoid it.
+%%%%
+# src: traps.cc:1022
+You are caught in a web!
+
+You are caught in a web!
+%%%%
+# src: traps.cc:1032
+{0} is caught in a web!
+
+{0} is caught in a web!
+%%%%
+# src: traps.cc:1050
+You become entangled in the net!
+
+You become entangled in the net!
+%%%%
+# src: traps.cc:1075
+The net passes right through {0}!
+
+The net passes right through {0}!
+%%%%
+# src: traps.cc:1077
+{0} effortlessly oozes through the net!
+
+{0} effortlessly oozes through the net!
+%%%%
+# src: traps.cc:1092
+Something gets caught in the net!
+
+Something gets caught in the net!
+%%%%
+# src: traps.cc:1094
+{0} is caught in the net!
+
+{0} is caught in the net!
+%%%%
+# src: traps.cc:1108
+You struggle to detach yourself from the web.
+
+You struggle to detach yourself from the web.
+%%%%
+# src: traps.cc:1113
+You disentangle yourself.
+
+You disentangle yourself.
+%%%%
+# src: traps.cc:1123
+You {0} the net and break free!
+
+You {0} the net and break free!
+%%%%
+# src: traps.cc:1129
+You tear a large gash into the net.
+
+You tear a large gash into the net.
+%%%%
+# src: traps.cc:1131
+You struggle against the net.
+
+You struggle against the net.
+%%%%
+# src: travel.cc:771
+Done exploring.
+
+Done exploring.
+%%%%
+# src: travel.cc:805
+Partly explored, {0}.
+
+Partly explored, {0}.
+%%%%
+# src: travel.cc:1007
+youpos: ({0}, {1}), dest: ({2}, {3}), unseen: ({4}, {5}), new_dest: ({6}, {7})
+
+youpos: ({0}, {1}), dest: ({2}, {3}), unseen: ({4}, {5}), new_dest: ({6}, {7})
+%%%%
+# src: travel.cc:1099
+Key pressed, stopping {0}.
+
+Key pressed, stopping {0}.
+%%%%
+# src: travel.cc:1107
+You're in a travel-excluded area, stopping {0}.
+
+You're in a travel-excluded area, stopping {0}.
+%%%%
+# src: travel.cc:1123
+You appear to be waiting for the end of something which may never occur. Examine your explore_auto_rest_status option.
+
+You appear to be waiting for the end of something which may never occur. Examine your explore_auto_rest_status option.
+%%%%
+# src: travel.cc:1191
+Stopping explore at target {0},{1}
+
+Stopping explore at target {0},{1}
+%%%%
+# src: travel.cc:1197
+Stopping explore; everything in los of {0},{1} is mapped
+
+Stopping explore; everything in los of {0},{1} is mapped
+%%%%
+# src: travel.cc:2860
+What level of {0}? (default {1}, ? - help)
+
+What level of {0}? (default {1}, ? - help)
+%%%%
+# src: travel.cc:2961
+You're already at the bottom of this branch!
+
+You're already at the bottom of this branch!
+%%%%
+# src: travel.cc:2999, travel.cc:5286
+Sorry, you can't auto-travel out of here.
+
+Sorry, you can't auto-travel out of here.
+%%%%
+# src: travel.cc:3001, travel.cc:3007, travel.cc:3439
+Sorry, I don't know how to get there.
+
+Sorry, I don't know how to get there.
+%%%%
+# src: travel.cc:3036
+Level memory is imperfect, aborting.
+
+Level memory is imperfect, aborting.
+%%%%
+# src: travel.cc:3447
+Sorry, I don't know how to traverse that place.
+
+Sorry, I don't know how to traverse that place.
+%%%%
+# src: travel.cc:3526
+Calm down first, please.
+
+Calm down first, please.
+%%%%
+# src: travel.cc:4387, travel.cc:4425
+Existing waypoints:
+
+Existing waypoints:
+%%%%
+# src: travel.cc:4389
+Delete which waypoint? (* - delete all, Esc - exit)
+
+Delete which waypoint? (* - delete all, Esc - exit)
+%%%%
+# src: travel.cc:4415
+All waypoints deleted. Have a nice day!
+
+All waypoints deleted. Have a nice day!
+%%%%
+# src: travel.cc:4430
+Waypoints on this level may disappear at any time.
+
+Waypoints on this level may disappear at any time.
+%%%%
+# src: travel.cc:4432
+Waypoints will disappear once you leave this level.
+
+Waypoints will disappear once you leave this level.
+%%%%
+# src: travel.cc:4433
+Assign waypoint to what number? (0-9{0})
+
+Assign waypoint to what number? (0-9{0})
+%%%%
+# src: travel.cc:4477
+Waypoint {0} re-assigned to {1}.
+
+Waypoint {0} re-assigned to {1}.
+%%%%
+# src: travel.cc:4480
+Waypoint {0} re-assigned from {1} to {2}.
+
+Waypoint {0} re-assigned from {1} to {2}.
+%%%%
+# src: travel.cc:4485
+Waypoint {0} assigned to {1}.
+
+Waypoint {0} assigned to {1}.
+%%%%
+# src: travel.cc:4795
+Stopped running for exclusion.
+
+Stopped running for exclusion.
+%%%%
+# src: travel.cc:5208, travel.cc:5216
+Found {0} {1}.
+
+Found {0} {1}.
+%%%%
+# src: travel.cc:5253
+Found {0}
+
+Found {0}
+%%%%
+# src: view.cc:1094
+Press 'a' to toggle all layers. Press any other key to exit.
+
+Press 'a' to toggle all layers. Press any other key to exit.
+%%%%
+# src: view.cc:1155
+Restoring view layers.
+
+Restoring view layers.
+%%%%
+# src: viewmap.cc:446
+Press: ? - help, v - describe, . - travel
+
+Press: ? - help, v - describe, . - travel
+%%%%
+# src: viewmap.cc:452
+Location ({0}, {1})
+
+Location ({0}, {1})
+%%%%
+# src: viewmap.cc:457
+<cyan>Here:</cyan> {0}
+
+<cyan>Here:</cyan> {0}
+%%%%
+# src: viewmap.cc:470
+There is a cloud of {0} here.
+
+There is a cloud of {0} here.
+%%%%
+# src: viewmap.cc:1196
+Level map wiped.
+
+Level map wiped.
+%%%%
+# src: viewmap.cc:1209
+Level map cleared.
+
+Level map cleared.
+%%%%
+# src: viewmap.cc:1218
+Remembered map restored.
+
+Remembered map restored.
+%%%%
+# src: viewmap.cc:1221
+No remembered map.
+
+No remembered map.
+%%%%
+# src: viewmap.cc:1479
+You can't annotate this level.
+
+You can't annotate this level.
+%%%%
+# src: zot.cc:162
+As you die, Zot loses track of you.
+
+As you die, Zot loses track of you.
+%%%%
+# src: zot.cc:164
+As you enter the new level, Zot loses track of you.
+
+As you enter the new level, Zot loses track of you.
+%%%%
+# src: zot.cc:193
+Zot's power touches on you...
+
+Zot's power touches on you...
+%%%%
+# src: zot.cc:218
+You have lingered too long. Zot senses you. Dive deeper or flee this branch before you suffer!
+
+You have lingered too long. Zot senses you. Dive deeper or flee this branch before you suffer!
+%%%%
+# src: zot.cc:222
+Zot draws nearer. Dive deeper or flee this branch before you suffer!
+
+Zot draws nearer. Dive deeper or flee this branch before you suffer!
+%%%%
+# src: zot.cc:226
+Zot has nearly found you. Suffering is imminent. Descend or flee this branch!
+
+Zot has nearly found you. Suffering is imminent. Descend or flee this branch!
+%%%%
+# src: zot.cc:283
+The power of Zot manifests... and reveals the {0} gem was a mimic! It cackles and vanishes.
+
+The power of Zot manifests... and reveals the {0} gem was a mimic! It cackles and vanishes.
+%%%%
+# src: zot.cc:288
+With a frightful flash, the power of Zot shatters the {0} gem into ten thousand fragments!
+
+With a frightful flash, the power of Zot shatters the {0} gem into ten thousand fragments!
+%%%%
+# src: zot.cc:322
+If you linger in this branch much longer, the power of Zot will shatter your {0} gem.
+
+If you linger in this branch much longer, the power of Zot will shatter your {0} gem.
+%%%%
+# src: zot.cc:328
+Zot senses the otherworldly energies of your {0} gem, and will surely shatter it if you linger in this branch any longer!
+
+Zot senses the otherworldly energies of your {0} gem, and will surely shatter it if you linger in this branch any longer!
+%%%%
+# src: zot.cc:367
+With a frightful flash, the power of Zot shatters your {0} gem into ten thousand fragments!
+
+With a frightful flash, the power of Zot shatters your {0} gem into ten thousand fragments!
+%%%%

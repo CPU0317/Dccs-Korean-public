@@ -1,0 +1,1098 @@
+# 자동 생성: tools/extract_messages.py (DCSS 0.35.0 C++ 소스)
+# 값(value)은 영문 원문. 번역은 translations/ko/strings/ 의 같은 파일에 작성.
+%%%%
+# src: chardump.cc:2008
+Char dumped successfully.
+
+Char dumped successfully.
+%%%%
+# src: chardump.cc:2010
+Char dumped to '{0}'.
+
+Char dumped to '{0}'.
+%%%%
+# src: chardump.cc:2014
+Error opening file '{0}'
+
+Error opening file '{0}'
+%%%%
+# src: command.cc:462
+No questions found in FAQ! Please submit a bug report!
+
+No questions found in FAQ! Please submit a bug report!
+%%%%
+# src: describe-god.cc:1180
+You are not religious.
+
+You are not religious.
+%%%%
+# src: directn.cc:875
+No monsters, items or features are visible.
+
+No monsters, items or features are visible.
+%%%%
+# src: directn.cc:964, message.cc:2086
+There's something in the way.
+
+There's something in the way.
+%%%%
+# src: directn.cc:974, directn.cc:2900, message.cc:2089
+You can't see that place.
+
+You can't see that place.
+%%%%
+# src: directn.cc:990
+That would be overly suicidal.
+
+That would be overly suicidal.
+%%%%
+# src: directn.cc:992
+That would be pointless.
+
+That would be pointless.
+%%%%
+# src: directn.cc:1014
+Sorry, you can't target yourself.
+
+Sorry, you can't target yourself.
+%%%%
+# src: directn.cc:1669
+You can't see any item there.
+
+You can't see any item there.
+%%%%
+# src: directn.cc:1698
+Marked for pickup.
+
+Marked for pickup.
+%%%%
+# src: directn.cc:1718
+Targeting interrupted by HUP signal.
+
+Targeting interrupted by HUP signal.
+%%%%
+# src: directn.cc:2029
+This spell doesn't need a beam path.
+
+This spell doesn't need a beam path.
+%%%%
+# src: directn.cc:2099
+Trying to run portal debug at {0}/{1}...
+
+Trying to run portal debug at {0}/{1}...
+%%%%
+# src: directn.cc:2105
+Got result: {0}!
+
+Got result: {0}!
+%%%%
+# src: directn.cc:2164
+Brought monster down to 1 HP.
+
+Brought monster down to 1 HP.
+%%%%
+# src: directn.cc:2300
+There are no valid targets to list.
+
+There are no valid targets to list.
+%%%%
+# src: directn.cc:2351
+You cannot set exclusions on this level.
+
+You cannot set exclusions on this level.
+%%%%
+# src: directn.cc:2359
+Placed new exclusion.
+
+Placed new exclusion.
+%%%%
+# src: directn.cc:2361
+Removed exclusion.
+
+Removed exclusion.
+%%%%
+# src: directn.cc:2363
+Reduced exclusion size to a single square.
+
+Reduced exclusion size to a single square.
+%%%%
+# src: directn.cc:2675
+No reachable target in view!
+
+No reachable target in view!
+%%%%
+# src: directn.cc:3012
+{0}{1} here.
+
+{0}{1} here.
+%%%%
+# src: directn.cc:3014
+Beware, the minotaur awaits!
+
+Beware, the minotaur awaits!
+%%%%
+# src: files.cc:533
+Incomplete or corrupted data directory '{0}'
+
+Incomplete or corrupted data directory '{0}'
+%%%%
+# src: files.cc:541
+Data directory '{0}' found.
+
+Data directory '{0}' found.
+%%%%
+# src: files.cc:1298
+Your summoned {0} left behind.
+
+Your summoned {0} left behind.
+%%%%
+# src: files.cc:1305
+Your mindless puppet{0} behind{1}.
+
+Your mindless puppet{0} behind{1}.
+%%%%
+# src: files.cc:1663
+Second portal entrance for {0}!
+
+Second portal entrance for {0}!
+%%%%
+# src: files.cc:1708
+Portal {0} already exists!
+
+Portal {0} already exists!
+%%%%
+# src: files.cc:2016
+Emergency fixup: removing player from wall at {0},{1}. Please report this as a bug!
+
+Emergency fixup: removing player from wall at {0},{1}. Please report this as a bug!
+%%%%
+# src: files.cc:2138
+Loading... branch: {0}, level: {1}
+
+Loading... branch: {0}, level: {1}
+%%%%
+# src: files.cc:2217
+&P with '{0}' failed; clearing force props and trying with random generation next.
+
+&P with '{0}' failed; clearing force props and trying with random generation next.
+%%%%
+# src: files.cc:2371
+Level annotation: {0}
+
+Level annotation: {0}
+%%%%
+# src: files.cc:2397
+global_info:: num_visits: {0}, levels_seen: {1}
+
+global_info:: num_visits: {0}, levels_seen: {1}
+%%%%
+# src: files.cc:2405
+curr_PlaceInfo:: num_visits: {0}, levels_seen: {1}
+
+curr_PlaceInfo:: num_visits: {0}, levels_seen: {1}
+%%%%
+# src: files.cc:2430
+Fixing up corrupted PlaceInfo for {0} (levels_seen is {1})
+
+Fixing up corrupted PlaceInfo for {0} (levels_seen is {1})
+%%%%
+# src: files.cc:2492
+{0} slides away from you right after you {1} it!
+
+{0} slides away from you right after you {1} it!
+%%%%
+# src: files.cc:2499
+{0} settles down.
+
+{0} settles down.
+%%%%
+# src: files.cc:2664, main.cc:2377
+Char dump unsuccessful! Sorry about that.
+
+Char dump unsuccessful! Sorry about that.
+%%%%
+# src: files.cc:2760
+Bones file exists but can't be opened: {0}
+
+Bones file exists but can't be opened: {0}
+%%%%
+# src: files.cc:2767
+Unable to open bones file {0} for writing
+
+Unable to open bones file {0} for writing
+%%%%
+# src: files.cc:2785
+Error installing bones file to {0}
+
+Error installing bones file to {0}
+%%%%
+# src: files.cc:2789, files.cc:2912
+Failed to unlink probably corrupt bones file: {0}
+
+Failed to unlink probably corrupt bones file: {0}
+%%%%
+# src: files.cc:2885
+Bones file to back up doesn't exist: {0}
+
+Bones file to back up doesn't exist: {0}
+%%%%
+# src: files.cc:2892
+Unable to open bones backup file {0} for writing
+
+Unable to open bones backup file {0} for writing
+%%%%
+# src: files.cc:2908
+Error backing up bones file to {0}
+
+Error backing up bones file to {0}
+%%%%
+# src: files.cc:2952
+Ghost file "{0}" seems to be invalid (short read); deleting it.
+
+Ghost file "{0}" seems to be invalid (short read); deleting it.
+%%%%
+# src: files.cc:3033
+Mismatch between bones backup filename '{0}' and version {1}.{2}!
+
+Mismatch between bones backup filename '{0}' and version {1}.{2}!
+%%%%
+# src: files.cc:3068
+Failed to unlink bones file: {0}
+
+Failed to unlink bones file: {0}
+%%%%
+# src: files.cc:3110
+Placed ghost is not alive.
+
+Placed ghost is not alive.
+%%%%
+# src: files.cc:3113
+Placed ghost is not MONS_PLAYER_GHOST, but {0}
+
+Placed ghost is not MONS_PLAYER_GHOST, but {0}
+%%%%
+# src: files.cc:4010, files.cc:4034
+ERROR: Could not lock file {0}
+
+ERROR: Could not lock file {0}
+%%%%
+# src: hints.cc:484
+Error, no hint for '{0}'.
+
+Error, no hint for '{0}'.
+%%%%
+# src: hints.cc:575
+See you next game!
+
+See you next game!
+%%%%
+# src: hints.cc:2385
+Error, no message for '{0}'.
+
+Error, no message for '{0}'.
+%%%%
+# src: initfile.cc:171
+Options error: Bad monster_list_colour: '{0}'
+
+Options error: Bad monster_list_colour: '{0}'
+%%%%
+# src: initfile.cc:179
+Bad monster_list_colour key: {0}
+
+Bad monster_list_colour key: {0}
+%%%%
+# src: initfile.cc:193
+Options error: Bad custom_text_colours key: '{0}'
+
+Options error: Bad custom_text_colours key: '{0}'
+%%%%
+# src: initfile.cc:202
+Bad custom_text_colours: {0}
+
+Bad custom_text_colours: {0}
+%%%%
+# src: initfile.cc:1315
+Unknown species choice: {0}
+
+Unknown species choice: {0}
+%%%%
+# src: initfile.cc:1350
+Unknown background choice: {0}
+
+Unknown background choice: {0}
+%%%%
+# src: initfile.cc:1748
+Invalid glyph override: {0}
+
+Invalid glyph override: {0}
+%%%%
+# src: initfile.cc:2831, initfile.cc:2854
+User lua is disabled in this build! `{0}`
+
+User lua is disabled in this build! `{0}`
+%%%%
+# src: initfile.cc:2892
+User lua is disabled in this build! (file: {0})
+
+User lua is disabled in this build! (file: {0})
+%%%%
+# src: initfile.cc:3430
+Options error: Missing colour in message_colour setting: '{0}'
+
+Options error: Missing colour in message_colour setting: '{0}'
+%%%%
+# src: initfile.cc:3439
+Options error: Bad colour '{0}' in message_colour setting: '{1}'
+
+Options error: Bad colour '{0}' in message_colour setting: '{1}'
+%%%%
+# src: initfile.cc:3456
+Options error: Missing tag/color in colour mapping: '{0}'
+
+Options error: Missing tag/color in colour mapping: '{0}'
+%%%%
+# src: initfile.cc:3475
+Options error: Unknown color in colour mapping: '{0}'
+
+Options error: Unknown color in colour mapping: '{0}'
+%%%%
+# src: initfile.cc:3497
+Options error: invalid sound mapping '{0}'
+
+Options error: invalid sound mapping '{0}'
+%%%%
+# src: initfile.cc:3508
+Options warning: `sound` will have no effect on this build.
+
+Options warning: `sound` will have no effect on this build.
+%%%%
+# src: initfile.cc:3522
+Error parsing slot mapping: '{0}'
+
+Error parsing slot mapping: '{0}'
+%%%%
+# src: initfile.cc:3534
+Error parsing consumable mapping: '{0}'
+
+Error parsing consumable mapping: '{0}'
+%%%%
+# src: initfile.cc:3629
+Setting crawl_dir to `{0}`.
+
+Setting crawl_dir to `{0}`.
+%%%%
+# src: initfile.cc:3650
+Bad bindkey bracketing in '{0}'
+
+Bad bindkey bracketing in '{0}'
+%%%%
+# src: initfile.cc:3672
+No key in bindkey directive '{0}'
+
+No key in bindkey directive '{0}'
+%%%%
+# src: initfile.cc:3684
+Invalid keyseq '{0}' in bindkey directive '{1}'
+
+Invalid keyseq '{0}' in bindkey directive '{1}'
+%%%%
+# src: initfile.cc:3697
+Invalid key '{0}' in bindkey directive '{1}'
+
+Invalid key '{0}' in bindkey directive '{1}'
+%%%%
+# src: initfile.cc:3706
+No command name for bindkey directive '{0}'
+
+No command name for bindkey directive '{0}'
+%%%%
+# src: initfile.cc:3715
+No command named '{0}'
+
+No command named '{0}'
+%%%%
+# src: initfile.cc:3932
+lua_file failed: clua not enabled on this build!
+
+lua_file failed: clua not enabled on this build!
+%%%%
+# src: initfile.cc:4731
+Options error: {0} ({1}:{2})
+
+Options error: {0} ({1}:{2})
+%%%%
+# src: macro.cc:791
+Couldn't open {0} for writing!
+
+Couldn't open {0} for writing!
+%%%%
+# src: macro.cc:829
+(Key replay ran out of keys)
+
+(Key replay ran out of keys)
+%%%%
+# src: macro.cc:963
+Flushing non-empty key buffer (Buffer is '{0}')
+
+Flushing non-empty key buffer (Buffer is '{0}')
+%%%%
+# src: macro.cc:969
+Flushing non-empty key buffer
+
+Flushing non-empty key buffer
+%%%%
+# src: macro.cc:2182
+key_to_command(): command '{0}' ({1}:{2}) wrong for desired context {3}
+
+key_to_command(): command '{0}' ({1}:{2}) wrong for desired context {3}
+%%%%
+# src: macro.cc:2291
+Cannot bind command #{0} to a key.
+
+Cannot bind command #{0} to a key.
+%%%%
+# src: macro.cc:2296
+Cannot bind command '{0}' to a key.
+
+Cannot bind command '{0}' to a key.
+%%%%
+# src: macro.cc:2306
+Ignoring menu bindkey of {0} for webtiles client
+
+Ignoring menu bindkey of {0} for webtiles client
+%%%%
+# src: macro.cc:2314
+Cannot bind user function keys to a command.
+
+Cannot bind user function keys to a command.
+%%%%
+# src: macro.cc:2320
+Cannot bind synthetic keys to a command.
+
+Cannot bind synthetic keys to a command.
+%%%%
+# src: macro.cc:2326
+Key {0} in context {1} cannot be rebound.
+
+Key {0} in context {1} cannot be rebound.
+%%%%
+# src: main.cc:468
+Press <w>?</w> for a list of commands and other information.
+
+Press <w>?</w> for a list of commands and other information.
+%%%%
+# src: main.cc:659, main.cc:693
+You begin with {0}{1}{2}.
+
+You begin with {0}{1}{2}.
+%%%%
+# src: main.cc:846
+You can't repeat informational commands.
+
+You can't repeat informational commands.
+%%%%
+# src: main.cc:867
+You can't repeat multi-turn commands.
+
+You can't repeat multi-turn commands.
+%%%%
+# src: main.cc:892
+You can't repeat that command.
+
+You can't repeat that command.
+%%%%
+# src: main.cc:896
+You can't repeat map commands.
+
+You can't repeat map commands.
+%%%%
+# src: main.cc:901
+You can't repeat mouse clicks or movements.
+
+You can't repeat mouse clicks or movements.
+%%%%
+# src: main.cc:905
+You can't repeat the repeat command!
+
+You can't repeat the repeat command!
+%%%%
+# src: main.cc:916
+Why would you want to repeat a run command?
+
+Why would you want to repeat a run command?
+%%%%
+# src: main.cc:923
+No previous command to repeat.
+
+No previous command to repeat.
+%%%%
+# src: main.cc:959
+Unknown command, not repeating.
+
+Unknown command, not repeating.
+%%%%
+# src: main.cc:1242
+Infinite lua loop detected, aborting.
+
+Infinite lua loop detected, aborting.
+%%%%
+# src: main.cc:1257
+Banning ready() after {0} throttles
+
+Banning ready() after {0} throttles
+%%%%
+# src: main.cc:1375
+You can't repeat {0} actions.
+
+You can't repeat {0} actions.
+%%%%
+# src: main.cc:1407
+It simply wouldn't do to leave so soon after announcing yourself.
+
+It simply wouldn't do to leave so soon after announcing yourself.
+%%%%
+# src: main.cc:1433
+This shop appears to be closed.
+
+This shop appears to be closed.
+%%%%
+# src: main.cc:1437
+A magical barricade bars your way!
+
+A magical barricade bars your way!
+%%%%
+# src: main.cc:1453
+You need a rune to leave the Vaults.
+
+You need a rune to leave the Vaults.
+%%%%
+# src: main.cc:1460
+You need at least {0} runes to enter the Realm of Zot.
+
+You need at least {0} runes to enter the Realm of Zot.
+%%%%
+# src: main.cc:1472
+The stairs are too slimy for you to climb back up!
+
+The stairs are too slimy for you to climb back up!
+%%%%
+# src: main.cc:1527
+This transporter is marked as excluded!
+
+This transporter is marked as excluded!
+%%%%
+# src: main.cc:1602
+Alright, then stay!
+
+Alright, then stay!
+%%%%
+# src: main.cc:1670
+The transporter is blocked on the other side!
+
+The transporter is blocked on the other side!
+%%%%
+# src: main.cc:1683
+The transporter is blocked by a creature on the other side!
+
+The transporter is blocked by a creature on the other side!
+%%%%
+# src: main.cc:1703
+You enter the transporter and appear at another place.
+
+You enter the transporter and appear at another place.
+%%%%
+# src: main.cc:1762
+You are a level {0} {1} {2}.
+
+You are a level {0} {1} {2}.
+%%%%
+# src: main.cc:1770
+You are {0}% of the way to level {1}.
+
+You are {0}% of the way to level {1}.
+%%%%
+# src: main.cc:1775
+I'm sorry, level {0} is as high as you can go.
+
+I'm sorry, level {0} is as high as you can go.
+%%%%
+# src: main.cc:1776
+With the way you've been playing, I'm surprised you got this far.
+
+With the way you've been playing, I'm surprised you got this far.
+%%%%
+# src: main.cc:1794
+You'll get an extra life in {0}.{1} levels' worth of XP.
+
+You'll get an extra life in {0}.{1} levels' worth of XP.
+%%%%
+# src: main.cc:1795
+If you died right now, you'd get an extra life in {0}.{1} levels' worth of XP.
+
+If you died right now, you'd get an extra life in {0}.{1} levels' worth of XP.
+%%%%
+# src: main.cc:1820
+Turns spent on this level: {0}
+
+Turns spent on this level: {0}
+%%%%
+# src: main.cc:1831
+Cannot rest while time is frozen.
+
+Cannot rest while time is frozen.
+%%%%
+# src: main.cc:1846
+You start waiting.
+
+You start waiting.
+%%%%
+# src: main.cc:1851
+You start resting.
+
+You start resting.
+%%%%
+# src: main.cc:1868
+Move the cursor to view the level map, or type <w>?</w> for a list of commands.
+
+Move the cursor to view the level map, or type <w>?</w> for a list of commands.
+%%%%
+# src: main.cc:1877
+Returning to the game...
+
+Returning to the game...
+%%%%
+# src: main.cc:1898
+No {0}quiver actions available for cycling.{1}
+
+No {0}quiver actions available for cycling.{1}
+%%%%
+# src: main.cc:1909
+You have {0} gold piece{1}.
+
+You have {0} gold piece{1}.
+%%%%
+# src: main.cc:1912
+You also have {0} voucher{1}.
+
+You also have {0} voucher{1}.
+%%%%
+# src: main.cc:1928
+You should not fight recklessly!
+
+You should not fight recklessly!
+%%%%
+# src: main.cc:1960, quiver.cc:2877
+Nothing quivered!
+
+Nothing quivered!
+%%%%
+# src: main.cc:2209
+Autopickup is now {0}.
+
+Autopickup is now {0}.
+%%%%
+# src: main.cc:2215
+Sound effects are now {0}.
+
+Sound effects are now {0}.
+%%%%
+# src: main.cc:2474
+Saving game... please wait.
+
+Saving game... please wait.
+%%%%
+# src: main.cc:2513
+Unknown command. (For a list of commands type <w>?\?</w>.)
+
+Unknown command. (For a list of commands type <w>?\?</w>.)
+%%%%
+# src: main.cc:2515
+Unknown command.
+
+Unknown command.
+%%%%
+# src: main.cc:2559
+You have a vision of a gate.
+
+You have a vision of a gate.
+%%%%
+# src: main.cc:2561
+You have a vision of multiple gates.
+
+You have a vision of multiple gates.
+%%%%
+# src: main.cc:2659
+Outside, the world ends.
+
+Outside, the world ends.
+%%%%
+# src: main.cc:2660
+Sorry, but your quest for the Orb is now rather pointless. You quit...
+
+Sorry, but your quest for the Orb is now rather pointless. You quit...
+%%%%
+# src: main.cc:2709
+TENSION = {0}
+
+TENSION = {0}
+%%%%
+# src: main.cc:2862
+You feel a strong urge to attack something.
+
+You feel a strong urge to attack something.
+%%%%
+# src: main.cc:2865
+You feel your anger nearly subside.
+
+You feel your anger nearly subside.
+%%%%
+# src: main.cc:2868
+Your blood rage is quickly leaving you.
+
+Your blood rage is quickly leaving you.
+%%%%
+# src: main.cc:2968
+(Key replay stole keys)
+
+(Key replay stole keys)
+%%%%
+# src: main.cc:2993
+You must enter the number of times for the command to repeat.
+
+You must enter the number of times for the command to repeat.
+%%%%
+# src: main.cc:3011
+Enter command to be repeated:
+
+Enter command to be repeated:
+%%%%
+# src: main.cc:3087
+Can't re-do previous command from within a macro.
+
+Can't re-do previous command from within a macro.
+%%%%
+# src: main.cc:3104
+Trying to re-do re-do command, aborting.
+
+Trying to re-do re-do command, aborting.
+%%%%
+# src: message-stream.cc:99
+oops, hit overflow
+
+oops, hit overflow
+%%%%
+# src: message.cc:1962
+Something appears {0}!
+
+Something appears {0}!
+%%%%
+# src: message.cc:1966
+Nothing appears to happen.
+
+Nothing appears to happen.
+%%%%
+# src: message.cc:1969
+You are unaffected.
+
+You are unaffected.
+%%%%
+# src: message.cc:1972
+You resist.
+
+You resist.
+%%%%
+# src: message.cc:1976
+You partially resist.
+
+You partially resist.
+%%%%
+# src: message.cc:1979
+You are too berserk!
+
+You are too berserk!
+%%%%
+# src: message.cc:1983
+You are too confused!
+
+You are too confused!
+%%%%
+# src: message.cc:1986
+You can't do that in your present form.
+
+You can't do that in your present form.
+%%%%
+# src: message.cc:1990
+You aren't carrying anything.
+
+You aren't carrying anything.
+%%%%
+# src: message.cc:1994
+You can't do that yet.
+
+You can't do that yet.
+%%%%
+# src: message.cc:1998
+Okay, then.
+
+Okay, then.
+%%%%
+# src: message.cc:2002
+Why would you want to do that?
+
+Why would you want to do that?
+%%%%
+# src: message.cc:2006
+There's nothing there!
+
+There's nothing there!
+%%%%
+# src: message.cc:2010
+There's nothing close enough!
+
+There's nothing close enough!
+%%%%
+# src: message.cc:2014
+The spell fizzles.
+
+The spell fizzles.
+%%%%
+# src: message.cc:2017
+Huh?
+
+Huh?
+%%%%
+# src: message.cc:2026
+Your mouth is {0} empty.
+
+Your mouth is {0} empty.
+%%%%
+# src: message.cc:2028
+You are {0} empty-clawed.
+
+You are {0} empty-clawed.
+%%%%
+# src: message.cc:2030
+You are {0} empty-tentacled.
+
+You are {0} empty-tentacled.
+%%%%
+# src: message.cc:2032
+You are {0} empty-handed.
+
+You are {0} empty-handed.
+%%%%
+# src: message.cc:2036
+You blink.
+
+You blink.
+%%%%
+# src: message.cc:2039
+You feel a strange sense of stasis.
+
+You feel a strange sense of stasis.
+%%%%
+# src: message.cc:2042
+You don't know any spells.
+
+You don't know any spells.
+%%%%
+# src: message.cc:2045
+You feel your magic capacity increase.
+
+You feel your magic capacity increase.
+%%%%
+# src: message.cc:2048
+You feel your magic capacity decrease.
+
+You feel your magic capacity decrease.
+%%%%
+# src: message.cc:2051
+You feel momentarily disoriented.
+
+You feel momentarily disoriented.
+%%%%
+# src: message.cc:2054
+You detect nothing.
+
+You detect nothing.
+%%%%
+# src: message.cc:2057
+You cannot move.
+
+You cannot move.
+%%%%
+# src: message.cc:2060
+You die...
+
+You die...
+%%%%
+# src: message.cc:2063
+You see a ghostly outline there, and the spell fizzles.
+
+You see a ghostly outline there, and the spell fizzles.
+%%%%
+# src: message.cc:2066
+Your health is already full.
+
+Your health is already full.
+%%%%
+# src: message.cc:2069
+Your reserves of magic are already full.
+
+Your reserves of magic are already full.
+%%%%
+# src: message.cc:2072
+You feel better.
+
+You feel better.
+%%%%
+# src: message.cc:2075
+You feel your power returning.
+
+You feel your power returning.
+%%%%
+# src: message.cc:2080
+You feel momentarily drained.
+
+You feel momentarily drained.
+%%%%
+# src: message.cc:2082
+You suddenly feel drained of magical energy!
+
+You suddenly feel drained of magical energy!
+%%%%
+# src: message.cc:2092
+Your god isn't willing to do this for you now.
+
+Your god isn't willing to do this for you now.
+%%%%
+# src: message.cc:2095
+There is no available space!
+
+There is no available space!
+%%%%
+# src: notes.cc:189
+Buggy note passed: unknown note type
+
+Buggy note passed: unknown note type
+%%%%
+# src: prompt.cc:118
+{0} (Confirm with "{1}".)
+
+{0} (Confirm with "{1}".)
+%%%%
+# src: quiver.cc:135
+You are too injured to fight recklessly!
+
+You are too injured to fight recklessly!
+%%%%
+# src: quiver.cc:139
+You are out of magic!
+
+You are out of magic!
+%%%%
+# src: quiver.cc:143
+You are too depleted to draw on your {0} recklessly!
+
+You are too depleted to draw on your {0} recklessly!
+%%%%
+# src: quiver.cc:371, quiver.cc:755
+You deconstruct {0}.
+
+You deconstruct {0}.
+%%%%
+# src: quiver.cc:559
+You nearly hit yourself!
+
+You nearly hit yourself!
+%%%%
+# src: quiver.cc:571
+You're too confused to aim your attacks!
+
+You're too confused to aim your attacks!
+%%%%
+# src: quiver.cc:573
+You're too confused to attack without stumbling around!
+
+You're too confused to attack without stumbling around!
+%%%%
+# src: quiver.cc:581
+You cannot attack while {0}.
+
+You cannot attack while {0}.
+%%%%
+# src: quiver.cc:643
+Your weapon can't reach that far!
+
+Your weapon can't reach that far!
+%%%%
+# src: quiver.cc:654
+You attack {0}.
+
+You attack {0}.
+%%%%
+# src: quiver.cc:709
+You fail to reach past {0}.
+
+You fail to reach past {0}.
+%%%%
+# src: quiver.cc:727
+You reach to attack!
+
+You reach to attack!
+%%%%
+# src: quiver.cc:730
+{0} is in the way.
+
+{0} is in the way.
+%%%%
+# src: quiver.cc:744
+You swing at nothing.
+
+You swing at nothing.
+%%%%
+# src: quiver.cc:746
+You attack empty space.
+
+You attack empty space.
+%%%%
+# src: quiver.cc:926
+{0} forbids the use of this item.
+
+{0} forbids the use of this item.
+%%%%
+# src: quiver.cc:1312
+You can't see any hostile targets in range.
+
+You can't see any hostile targets in range.
+%%%%
+# src: quiver.cc:1473
+No targets found!
+
+No targets found!
+%%%%
+# src: quiver.cc:2783
+Clearing quiver.
+
+Clearing quiver.
+%%%%
+# src: quiver.cc:2965
+You have nothing to quiver.
+
+You have nothing to quiver.
+%%%%
+# src: tilereg-skl.cc:75
+You cannot train this skill.
+
+You cannot train this skill.
+%%%%
+# src: tilereg-skl.cc:77
+You can't change your training allocations!
+
+You can't change your training allocations!
+%%%%
+# src: tilereg-skl.cc:79
+There's no point to toggling this skill anymore.
+
+There's no point to toggling this skill anymore.
+%%%%

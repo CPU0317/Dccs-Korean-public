@@ -1,0 +1,2053 @@
+# 자동 생성: tools/extract_messages.py (DCSS 0.35.0 C++ 소스)
+# 값(value)은 영문 원문. 번역은 translations/ko/strings/ 의 같은 파일에 작성.
+%%%%
+# src: attack.cc:647
+{0} {1} {2} vigour!
+
+{0} {1} {2} vigour!
+%%%%
+# src: attack.cc:728
+You catch {0} completely off-guard!
+
+You catch {0} completely off-guard!
+%%%%
+# src: attack.cc:733
+You {0} {1} from behind!
+
+You {0} {1} from behind!
+%%%%
+# src: attack.cc:741
+You pounce on the unaware {0}!
+
+You pounce on the unaware {0}!
+%%%%
+# src: attack.cc:745
+{0} fails to defend {1}.
+
+{0} fails to defend {1}.
+%%%%
+# src: attack.cc:1246
+{0} draws vitality from your wounds!
+
+{0} draws vitality from your wounds!
+%%%%
+# src: attack.cc:1251
+{0} is healed.
+
+{0} is healed.
+%%%%
+# src: attack.cc:1320
+{0} is completely immune to your confusing touch!
+
+{0} is completely immune to your confusing touch!
+%%%%
+# src: attack.cc:1355
+{0} becomes entangled by vines.
+
+{0} becomes entangled by vines.
+%%%%
+# src: attack.cc:1460
+You feel devious.
+
+You feel devious.
+%%%%
+# src: attack.cc:1474
+The winds around you quicken.
+
+The winds around you quicken.
+%%%%
+# src: attack.cc:1620
+Your autodazzler retaliates!
+
+Your autodazzler retaliates!
+%%%%
+# src: attack.cc:1632
+Your paragon deflects {0} attack away from you.
+
+Your paragon deflects {0} attack away from you.
+%%%%
+# src: beam.cc:727
+{0} appears from out of thin air!
+
+{0} appears from out of thin air!
+%%%%
+# src: beam.cc:920
+You hear a grinding noise.
+
+You hear a grinding noise.
+%%%%
+# src: beam.cc:934
+The damaged grate falls apart.
+
+The damaged grate falls apart.
+%%%%
+# src: beam.cc:944
+{0} {1} shatters into small pieces.
+
+{0} {1} shatters into small pieces.
+%%%%
+# src: beam.cc:1051
+{0} begins to grow on the wall!
+
+{0} begins to grow on the wall!
+%%%%
+# src: beam.cc:1441
+{0} appears from out of your range of vision.
+
+{0} appears from out of your range of vision.
+%%%%
+# src: beam.cc:1527, beam.cc:1561, beam.cc:1582 ...
+{0} completely resists.
+
+{0} completely resists.
+%%%%
+# src: beam.cc:1532, beam.cc:1566, beam.cc:1587 ...
+{0} resists.
+
+{0} resists.
+%%%%
+# src: beam.cc:1537, beam.cc:1778
+{0} melts!
+
+{0} melts!
+%%%%
+# src: beam.cc:1541
+{0} is on fire!
+
+{0} is on fire!
+%%%%
+# src: beam.cc:1544, beam.cc:1783
+{0} is burned terribly!
+
+{0} is burned terribly!
+%%%%
+# src: beam.cc:1546
+{0} is scalded terribly!
+
+{0} is scalded terribly!
+%%%%
+# src: beam.cc:1553
+{0} is doused terribly!
+
+{0} is doused terribly!
+%%%%
+# src: beam.cc:1571, beam.cc:1761
+{0} is chilled terribly!
+
+{0} is chilled terribly!
+%%%%
+# src: beam.cc:1592
+{0} is electrocuted!
+
+{0} is electrocuted!
+%%%%
+# src: beam.cc:1644, beam.cc:1756, beam.cc:1771
+{0} partially resists.
+
+{0} partially resists.
+%%%%
+# src: beam.cc:1676
+The mercury splashes!
+
+The mercury splashes!
+%%%%
+# src: beam.cc:1708
+{0} is drained terribly!
+
+{0} is drained terribly!
+%%%%
+# src: beam.cc:1852
+The bolas passes through {0}!
+
+The bolas passes through {0}!
+%%%%
+# src: beam.cc:1861
+The bolas wraps around {0} and binds {1} in place!
+
+The bolas wraps around {0} and binds {1} in place!
+%%%%
+# src: beam.cc:1905, beam.cc:1913, beam.cc:1923 ...
+{0} is unaffected.
+
+{0} is unaffected.
+%%%%
+# src: beam.cc:2012
+{0} becomes paralysed!
+
+{0} becomes paralysed!
+%%%%
+# src: beam.cc:2032
+{0} begins to petrify.
+
+{0} begins to petrify.
+%%%%
+# src: beam.cc:2047
+{0} struggles to breathe.
+
+{0} struggles to breathe.
+%%%%
+# src: beam.cc:2134
+{0} is covered in liquid fire!
+
+{0} is covered in liquid fire!
+%%%%
+# src: beam.cc:2156
+You have difficulty breathing.
+
+You have difficulty breathing.
+%%%%
+# src: beam.cc:2331
+{0} life force is offered up.
+
+{0} life force is offered up.
+%%%%
+# src: beam.cc:2345, mon-death.cc:1682
+{0} {1} healed.
+
+{0} {1} healed.
+%%%%
+# src: beam.cc:2358
+{0} {1} life force from {2}{3}
+
+{0} {1} life force from {2}{3}
+%%%%
+# src: beam.cc:2365
+...but it dissipates before reaching you.
+
+...but it dissipates before reaching you.
+%%%%
+# src: beam.cc:2380
+{0} is healed by the life force!
+
+{0} is healed by the life force!
+%%%%
+# src: beam.cc:2390
+You feel life coursing into your body{0}
+
+You feel life coursing into your body{0}
+%%%%
+# src: beam.cc:2658
+Your projectile teleports!
+
+Your projectile teleports!
+%%%%
+# src: beam.cc:2680
+The wave splashes down.
+
+The wave splashes down.
+%%%%
+# src: beam.cc:2682
+You hear a splash.
+
+You hear a splash.
+%%%%
+# src: beam.cc:2745
+The mud splashes down.
+
+The mud splashes down.
+%%%%
+# src: beam.cc:3040
+You hear a sizzling sound!
+
+You hear a sizzling sound!
+%%%%
+# src: beam.cc:3652, ranged-attack.cc:209
+The {0} is repelled.
+
+The {0} is repelled.
+%%%%
+# src: beam.cc:3657
+The {0} misses you.
+
+The {0} misses you.
+%%%%
+# src: beam.cc:3682
+Something tries to affect you, but you {0}.
+
+Something tries to affect you, but you {0}.
+%%%%
+# src: beam.cc:3696
+You{0}
+
+You{0}
+%%%%
+# src: beam.cc:3707
+Your will lashes out at {0}{1}
+
+Your will lashes out at {0}{1}
+%%%%
+# src: beam.cc:3752
+Strange energies course through your body.
+
+Strange energies course through your body.
+%%%%
+# src: beam.cc:3856
+This spell isn't strong enough to banish yourself.
+
+This spell isn't strong enough to banish yourself.
+%%%%
+# src: beam.cc:3871
+Pain shoots through your body!
+
+Pain shoots through your body!
+%%%%
+# src: beam.cc:3892
+You convulse!
+
+You convulse!
+%%%%
+# src: beam.cc:3902
+Your mind is blasted!
+
+Your mind is blasted!
+%%%%
+# src: beam.cc:3921
+You feel a momentary urge to oink.
+
+You feel a momentary urge to oink.
+%%%%
+# src: beam.cc:3940
+You feel {0}firmly anchored in space.
+
+You feel {0}firmly anchored in space.
+%%%%
+# src: beam.cc:3946
+Your teleport is interrupted.
+
+Your teleport is interrupted.
+%%%%
+# src: beam.cc:4019
+You feel yourself grow more vulnerable to poison.
+
+You feel yourself grow more vulnerable to poison.
+%%%%
+# src: beam.cc:4037
+Your magic feels {0}tainted.
+
+Your magic feels {0}tainted.
+%%%%
+# src: beam.cc:4076
+You feel an ill-omen....
+
+You feel an ill-omen....
+%%%%
+# src: beam.cc:4086
+Your body is warped painfully!
+
+Your body is warped painfully!
+%%%%
+# src: beam.cc:4096
+Software bugs nibble your toes!
+
+Software bugs nibble your toes!
+%%%%
+# src: beam.cc:4162
+You feel your light-headedness will last longer.
+
+You feel your light-headedness will last longer.
+%%%%
+# src: beam.cc:4164
+You feel light-headed.
+
+You feel light-headed.
+%%%%
+# src: beam.cc:4178
+You feel your inability to drink will last longer.
+
+You feel your inability to drink will last longer.
+%%%%
+# src: beam.cc:4180
+You feel unable to drink.
+
+You feel unable to drink.
+%%%%
+# src: beam.cc:4198
+You feel your silence will last longer.
+
+You feel your silence will last longer.
+%%%%
+# src: beam.cc:4200
+An unnatural silence engulfs you.
+
+An unnatural silence engulfs you.
+%%%%
+# src: beam.cc:4217
+{0} looks more vulnerable to fire.
+
+{0} looks more vulnerable to fire.
+%%%%
+# src: beam.cc:4226
+You feel your vulnerability to fire will last longer.
+
+You feel your vulnerability to fire will last longer.
+%%%%
+# src: beam.cc:4230
+Cherry-coloured flames burn away your fire resistance!
+
+Cherry-coloured flames burn away your fire resistance!
+%%%%
+# src: beam.cc:4335
+The {0} {1} {2}!
+
+The {0} {1} {2}!
+%%%%
+# src: beam.cc:4384, beam.cc:5766, ranged-attack.cc:812
+The {0} {1} {2}{3}{4}{5}
+
+The {0} {1} {2}{3}{4}{5}
+%%%%
+# src: beam.cc:4465
+You are skewered in place!
+
+You are skewered in place!
+%%%%
+# src: beam.cc:4550
+You are encased in ice.
+
+You are encased in ice.
+%%%%
+# src: beam.cc:4559
+A part of your body evaporates into steam!
+
+A part of your body evaporates into steam!
+%%%%
+# src: beam.cc:5147
+{0} shatters and turns to gold!
+
+{0} shatters and turns to gold!
+%%%%
+# src: beam.cc:5149
+{0} is frozen into a solid block of ice!
+
+{0} is frozen into a solid block of ice!
+%%%%
+# src: beam.cc:5306
+{0} is flash-frozen.
+
+{0} is flash-frozen.
+%%%%
+# src: beam.cc:5318, spl-damage.cc:2109
+{0} fire resistance burns away.
+
+{0} fire resistance burns away.
+%%%%
+# src: beam.cc:5345
+{0} is paralysed.
+
+{0} is paralysed.
+%%%%
+# src: beam.cc:5356
+{0} is blinded.
+
+{0} is blinded.
+%%%%
+# src: beam.cc:5367
+{0} is empowered.
+
+{0} is empowered.
+%%%%
+# src: beam.cc:5372
+{0} is pinned in place!
+
+{0} is pinned in place!
+%%%%
+# src: beam.cc:5406
+{0} is distracted by the glint of gold.
+
+{0} is distracted by the glint of gold.
+%%%%
+# src: beam.cc:5499
+{0} {1} yanked forward by the {2}.
+
+{0} {1} yanked forward by the {2}.
+%%%%
+# src: beam.cc:5571
+{0} absorbs the {1} as it strikes your slime.
+
+{0} absorbs the {1} as it strikes your slime.
+%%%%
+# src: beam.cc:5589
+The {0} passes through {1}.
+
+The {0} passes through {1}.
+%%%%
+# src: beam.cc:5627
+The {0} {1} {2}.
+
+The {0} {1} {2}.
+%%%%
+# src: beam.cc:6243
+{0} is dispelled{1}
+
+{0} is dispelled{1}
+%%%%
+# src: beam.cc:6272
+{0} writhes in agony{1}
+
+{0} writhes in agony{1}
+%%%%
+# src: beam.cc:6305
+{0} is cursed with the promise of agony.
+
+{0} is cursed with the promise of agony.
+%%%%
+# src: beam.cc:6317
+{0} is blasted smooth{1}
+
+{0} is blasted smooth{1}
+%%%%
+# src: beam.cc:6321
+{0} mind{1} blasted{2}
+
+{0} mind{1} blasted{2}
+%%%%
+# src: beam.cc:6335
+{0} looks drowsy...
+
+{0} looks drowsy...
+%%%%
+# src: beam.cc:6370
+{0} seems to speed up.
+
+{0} seems to speed up.
+%%%%
+# src: beam.cc:6382
+{0} seems to grow stronger.
+
+{0} seems to grow stronger.
+%%%%
+# src: beam.cc:6391
+{0} surges with doubled vitality!
+
+{0} surges with doubled vitality!
+%%%%
+# src: beam.cc:6416
+{0} wounds heal themselves!
+
+{0} wounds heal themselves!
+%%%%
+# src: beam.cc:6419
+{0} is healed somewhat.
+
+{0} is healed somewhat.
+%%%%
+# src: beam.cc:6464
+{0} appears confused.
+
+{0} appears confused.
+%%%%
+# src: beam.cc:6475
+{0} falls asleep!
+
+{0} falls asleep!
+%%%%
+# src: beam.cc:6503
+{0} is charmed!
+
+{0} is charmed!
+%%%%
+# src: beam.cc:6521
+{0} is charmed.
+
+{0} is charmed.
+%%%%
+# src: beam.cc:6575
+{0} is firmly anchored in space.
+
+{0} is firmly anchored in space.
+%%%%
+# src: beam.cc:6622
+{0} grows more vulnerable to poison.
+
+{0} grows more vulnerable to poison.
+%%%%
+# src: beam.cc:6635
+{0} suddenly seems more agile.
+
+{0} suddenly seems more agile.
+%%%%
+# src: beam.cc:6646
+{0} seems less certain of {1} magic.
+
+{0} seems less certain of {1} magic.
+%%%%
+# src: beam.cc:6667
+{0} suddenly seems more resistant.
+
+{0} suddenly seems more resistant.
+%%%%
+# src: beam.cc:6678
+The magic binding {0} to this plane unravels!
+
+The magic binding {0} to this plane unravels!
+%%%%
+# src: beam.cc:6692
+{0} is infested!
+
+{0} is infested!
+%%%%
+# src: beam.cc:6719
+{0} venom grows more potent.
+
+{0} venom grows more potent.
+%%%%
+# src: beam.cc:6732
+A stygian plague fills {0} body.
+
+A stygian plague fills {0} body.
+%%%%
+# src: beam.cc:6751
+{0} body is warped painfully!
+
+{0} body is warped painfully!
+%%%%
+# src: beam.cc:7017
+By Zin's power, the {0} is contained.
+
+By Zin's power, the {0} is contained.
+%%%%
+# src: fight.cc:451
+{0} pins {1} in place with {2} attack.
+
+{0} pins {1} in place with {2} attack.
+%%%%
+# src: melee-attack.cc:240
+{0} strikes at {1} from the darkness!
+
+{0} strikes at {1} from the darkness!
+%%%%
+# src: melee-attack.cc:264
+The grapnel guides your strike.
+
+The grapnel guides your strike.
+%%%%
+# src: melee-attack.cc:308
+{0} turn{1} aside {2} attack!
+
+{0} turn{1} aside {2} attack!
+%%%%
+# src: melee-attack.cc:343
+{0} is struck blind by the light.
+
+{0} is struck blind by the light.
+%%%%
+# src: melee-attack.cc:350
+You are blinded by the light!
+
+You are blinded by the light!
+%%%%
+# src: melee-attack.cc:374
+{0}{1} misses {2}.
+
+{0}{1} misses {2}.
+%%%%
+# src: melee-attack.cc:412
+You furiously retaliate!
+
+You furiously retaliate!
+%%%%
+# src: melee-attack.cc:561
+{0} is struck blind.
+
+{0} is struck blind.
+%%%%
+# src: melee-attack.cc:594
+You knock {0} out of {1} grip!
+
+You knock {0} out of {1} grip!
+%%%%
+# src: melee-attack.cc:623
+You sink your fangs into {0} and drink {1} {2}.
+
+You sink your fangs into {0} and drink {1} {2}.
+%%%%
+# src: melee-attack.cc:630
+You sink your fangs into {0} and drain {1} dry!
+
+You sink your fangs into {0} and drain {1} dry!
+%%%%
+# src: melee-attack.cc:669
+{0} crush{1} {2} against the {3}{4}
+
+{0} crush{1} {2} against the {3}{4}
+%%%%
+# src: melee-attack.cc:720
+{0} begins to glow.
+
+{0} begins to glow.
+%%%%
+# src: melee-attack.cc:722
+{0} glows dangerously bright.
+
+{0} glows dangerously bright.
+%%%%
+# src: melee-attack.cc:731
+The last of your unstable energy dissipates and you return to your previous form.
+
+The last of your unstable energy dissipates and you return to your previous form.
+%%%%
+# src: melee-attack.cc:736
+You feel the transmutational energy in your body is nearly expended.
+
+You feel the transmutational energy in your body is nearly expended.
+%%%%
+# src: melee-attack.cc:754
+{0} orb emits a pulse of dizzying energy.
+
+{0} orb emits a pulse of dizzying energy.
+%%%%
+# src: melee-attack.cc:811
+Mushrooms sprout behind {0}.
+
+Mushrooms sprout behind {0}.
+%%%%
+# src: melee-attack.cc:826
+A bog forms beneath {0}!
+
+A bog forms beneath {0}!
+%%%%
+# src: melee-attack.cc:941
+{0} {1} {2} but {3} no damage.
+
+{0} {1} {2} but {3} no damage.
+%%%%
+# src: melee-attack.cc:1008, melee-attack.cc:4590
+{0} and strikes {1}{2}
+
+{0} and strikes {1}{2}
+%%%%
+# src: melee-attack.cc:1034
+{0} is engulfed in spores.
+
+{0} is engulfed in spores.
+%%%%
+# src: melee-attack.cc:1118
+Your {0} shimmers with wild colours.
+
+Your {0} shimmers with wild colours.
+%%%%
+# src: melee-attack.cc:1143
+{0} decays.
+
+{0} decays.
+%%%%
+# src: melee-attack.cc:1152
+your slimy shroud breaks as it bends {0} attack away{1}
+
+your slimy shroud breaks as it bends {0} attack away{1}
+%%%%
+# src: melee-attack.cc:1221
+You devour {0}{1}!
+
+You devour {0}{1}!
+%%%%
+# src: melee-attack.cc:1230
+It tastes like {0}.
+
+It tastes like {0}.
+%%%%
+# src: melee-attack.cc:1236
+Spicy!
+
+Spicy!
+%%%%
+# src: melee-attack.cc:1284
+You spit out {0} as {1} {2} & {3} in your maw!
+
+You spit out {0} as {1} {2} & {3} in your maw!
+%%%%
+# src: melee-attack.cc:1306
+You revel in your kill!
+
+You revel in your kill!
+%%%%
+# src: melee-attack.cc:1322
+You raise your head to howl, but no sound comes out.
+
+You raise your head to howl, but no sound comes out.
+%%%%
+# src: melee-attack.cc:1327
+You let out a blood-chilling howl!
+
+You let out a blood-chilling howl!
+%%%%
+# src: melee-attack.cc:1335
+{0} freezes in fear!
+
+{0} freezes in fear!
+%%%%
+# src: melee-attack.cc:1858
+{0} prevents your attack.
+
+{0} prevents your attack.
+%%%%
+# src: melee-attack.cc:1891
+You attempt to attack {0}, but flinch away in fear!
+
+You attempt to attack {0}, but flinch away in fear!
+%%%%
+# src: melee-attack.cc:1977
+Your {0} flash{1} viciously!
+
+Your {0} flash{1} viciously!
+%%%%
+# src: melee-attack.cc:1980
+{0} {1} flashes viciously!
+
+{0} {1} flashes viciously!
+%%%%
+# src: melee-attack.cc:2632
+Your {0} misses {1}.
+
+Your {0} misses {1}.
+%%%%
+# src: melee-attack.cc:2750, throw.cc:864
+You {0} {1}{2}.
+
+You {0} {1}{2}.
+%%%%
+# src: melee-attack.cc:2775
+You sap {0} willpower!
+
+You sap {0} willpower!
+%%%%
+# src: melee-attack.cc:2787
+You drain {0} {1}.
+
+You drain {0} {1}.
+%%%%
+# src: melee-attack.cc:2802
+You feel invigorated.
+
+You feel invigorated.
+%%%%
+# src: melee-attack.cc:2840
+You{0} miss {1}{2}.
+
+You{0} miss {1}{2}.
+%%%%
+# src: melee-attack.cc:2863
+Your blow resonates through {0}.
+
+Your blow resonates through {0}.
+%%%%
+# src: melee-attack.cc:3228
+{0} fire resistance is stripped away!
+
+{0} fire resistance is stripped away!
+%%%%
+# src: melee-attack.cc:3282
+The flame cauterises the wound!
+
+The flame cauterises the wound!
+%%%%
+# src: melee-attack.cc:3290
+{0} grows two more!
+
+{0} grows two more!
+%%%%
+# src: melee-attack.cc:3404
+{0} {1} {2} last head off!
+
+{0} {1} {2} last head off!
+%%%%
+# src: melee-attack.cc:3424
+{0} {1} one of {2} heads off!
+
+{0} {1} one of {2} heads off!
+%%%%
+# src: melee-attack.cc:3457
+{0} is burned by acid!
+
+{0} is burned by acid!
+%%%%
+# src: melee-attack.cc:3550
+You draw in some of the released energy.
+
+You draw in some of the released energy.
+%%%%
+# src: melee-attack.cc:3765
+You {0} {1}{2}{3}{4}{5}{6}
+
+You {0} {1}{2}{3}{4}{5}{6}
+%%%%
+# src: melee-attack.cc:3799
+{0} poisons {1}!
+
+{0} poisons {1}!
+%%%%
+# src: melee-attack.cc:3979
+{0} {1} engulfed in flames{2}
+
+{0} {1} engulfed in flames{2}
+%%%%
+# src: melee-attack.cc:4052
+{0} {1} vitality from {2} injuries!
+
+{0} {1} vitality from {2} injuries!
+%%%%
+# src: melee-attack.cc:4085
+{0} {1} engulfed in a cloud of dizzying spores!
+
+{0} {1} engulfed in a cloud of dizzying spores!
+%%%%
+# src: melee-attack.cc:4095
+{0} {1} afflicted by dizzying energies!
+
+{0} {1} afflicted by dizzying energies!
+%%%%
+# src: melee-attack.cc:4118
+{0} {1} skewered by barbed spikes.
+
+{0} {1} skewered by barbed spikes.
+%%%%
+# src: melee-attack.cc:4132, melee-attack.cc:4149
+Your divine stamina protects you from poison!
+
+Your divine stamina protects you from poison!
+%%%%
+# src: melee-attack.cc:4266
+{0} drains {1} {2}.
+
+{0} drains {1} {2}.
+%%%%
+# src: melee-attack.cc:4442
+A spider bursts forth from the wound!
+
+A spider bursts forth from the wound!
+%%%%
+# src: melee-attack.cc:4455
+Faint brimstone surges around {0}!
+
+Faint brimstone surges around {0}!
+%%%%
+# src: melee-attack.cc:4477
+{0} enters a blood-rage!
+
+{0} enters a blood-rage!
+%%%%
+# src: melee-attack.cc:4482
+{0} tastes blood and grows stronger!
+
+{0} tastes blood and grows stronger!
+%%%%
+# src: melee-attack.cc:4496
+{0} {1} engulfed in a cloud of soporific spores!
+
+{0} {1} engulfed in a cloud of soporific spores!
+%%%%
+# src: melee-attack.cc:4520
+{0} protects your body from unnatural transformation!
+
+{0} protects your body from unnatural transformation!
+%%%%
+# src: melee-attack.cc:4534
+You {0}!
+
+You {0}!
+%%%%
+# src: melee-attack.cc:4545
+{0} vents fumes.
+
+{0} vents fumes.
+%%%%
+# src: melee-attack.cc:4639
+Your doom draws closer.
+
+Your doom draws closer.
+%%%%
+# src: melee-attack.cc:4684
+{0} is burned by your cloak of flames.
+
+{0} is burned by your cloak of flames.
+%%%%
+# src: melee-attack.cc:4717
+{0} is very cold.
+
+{0} is very cold.
+%%%%
+# src: melee-attack.cc:4744
+The eyeballs on your body gaze at {0}.
+
+The eyeballs on your body gaze at {0}.
+%%%%
+# src: melee-attack.cc:4764
+Your tendrils lash around {0} {1} and pull it to the ground!
+
+Your tendrils lash around {0} {1} and pull it to the ground!
+%%%%
+# src: melee-attack.cc:4791
+{0} is struck by your spines.
+
+{0} is struck by your spines.
+%%%%
+# src: melee-attack.cc:4804
+{0} is struck by your quills.
+
+{0} is struck by your quills.
+%%%%
+# src: melee-attack.cc:4828
+{0} {1} struck by {2} {3}.
+
+{0} {1} struck by {2} {3}.
+%%%%
+# src: melee-attack.cc:4866
+{0} is seared by the foul flame within you{1}
+
+{0} is seared by the foul flame within you{1}
+%%%%
+# src: melee-attack.cc:4893
+You emit a cloud of foul miasma!
+
+You emit a cloud of foul miasma!
+%%%%
+# src: melee-attack.cc:4934
+{0} riposte{1}.
+
+{0} riposte{1}.
+%%%%
+# src: melee-attack.cc:5036
+{0} {1} held in place!
+
+{0} {1} held in place!
+%%%%
+# src: melee-attack.cc:5042
+{0} {1} {2} ground!
+
+{0} {1} {2} ground!
+%%%%
+# src: melee-attack.cc:5059
+{0} {1} backwards!
+
+{0} {1} backwards!
+%%%%
+# src: melee-attack.cc:5112
+{0} drags {1} backwards!
+
+{0} drags {1} backwards!
+%%%%
+# src: melee-attack.cc:5472
+Your spellmotor activates!
+
+Your spellmotor activates!
+%%%%
+# src: melee-attack.cc:5542
+You rip the existence from {0} to re-knit yourself!
+
+You rip the existence from {0} to re-knit yourself!
+%%%%
+# src: mon-death.cc:257
+Error, exp for monster with no damage: {0}
+
+Error, exp for monster with no damage: {0}
+%%%%
+# src: mon-death.cc:315
+You feel a bit more experienced.
+
+You feel a bit more experienced.
+%%%%
+# src: mon-death.cc:412
+{0} {1} intact enough to wear.
+
+{0} {1} intact enough to wear.
+%%%%
+# src: mon-death.cc:440
+{0} bone magically twists into {1}.
+
+{0} bone magically twists into {1}.
+%%%%
+# src: mon-death.cc:794
+{0} rises to serve you!
+
+{0} rises to serve you!
+%%%%
+# src: mon-death.cc:856
+Death convert attempt on {0}, HD: {1}, your xl: {2}
+
+Death convert attempt on {0}, HD: {1}, your xl: {2}
+%%%%
+# src: mon-death.cc:949
+{0} attempts to avoid another deathblow, but is too exhausted to transform.
+
+{0} attempts to avoid another deathblow, but is too exhausted to transform.
+%%%%
+# src: mon-death.cc:1013
+{0} attempts to avoid the deathblow, but fails!
+
+{0} attempts to avoid the deathblow, but fails!
+%%%%
+# src: mon-death.cc:1019
+{0} avoids the killing blow by scattering into a rainbow of bats!
+
+{0} avoids the killing blow by scattering into a rainbow of bats!
+%%%%
+# src: mon-death.cc:1175
+{0} pulls their child back from the Abyss.
+
+{0} pulls their child back from the Abyss.
+%%%%
+# src: mon-death.cc:1221
+With an infernal shudder, the power ruling this place vanishes!
+
+With an infernal shudder, the power ruling this place vanishes!
+%%%%
+# src: mon-death.cc:1226
+With an infernal noise, the power ruling this place vanishes!
+
+With an infernal noise, the power ruling this place vanishes!
+%%%%
+# src: mon-death.cc:1375
+{0} binds the souls of nearby monsters.
+
+{0} binds the souls of nearby monsters.
+%%%%
+# src: mon-death.cc:1666
+With its final breath, {0} offers up its power to the beasts of the wild!
+
+With its final breath, {0} offers up its power to the beasts of the wild!
+%%%%
+# src: mon-death.cc:1689
+{0} seems to grow more fierce.
+
+{0} seems to grow more fierce.
+%%%%
+# src: mon-death.cc:1711
+For just a moment, {0} begins to look like {1}, then it explodes!
+
+For just a moment, {0} begins to look like {1}, then it explodes!
+%%%%
+# src: mon-death.cc:1780, mon-death.cc:1786
+{0} wails in agony as it relives its own death.
+
+{0} wails in agony as it relives its own death.
+%%%%
+# src: mon-death.cc:1860, mon-death.cc:1920
+You feel as though you may have cheated fate.
+
+You feel as though you may have cheated fate.
+%%%%
+# src: mon-death.cc:1918
+You feel an ambush drawing close....
+
+You feel an ambush drawing close....
+%%%%
+# src: mon-death.cc:2230
+Lua death function for monster '{0}' didn't load: {1}
+
+Lua death function for monster '{0}' didn't load: {1}
+%%%%
+# src: mon-death.cc:2321
+You siphon power from {0}'s fading {1}.
+
+You siphon power from {0}'s fading {1}.
+%%%%
+# src: mon-death.cc:2357
+You feel the power of {0} in you as your rage grows.
+
+You feel the power of {0} in you as your rage grows.
+%%%%
+# src: mon-death.cc:2365
+The necklace of Bloodlust glows a violent red.
+
+The necklace of Bloodlust glows a violent red.
+%%%%
+# src: mon-death.cc:2371
+You feel the ancient rage of your axe.
+
+You feel the ancient rage of your axe.
+%%%%
+# src: mon-death.cc:2391
+The wailing of the fallen reaches a fever pitch!
+
+The wailing of the fallen reaches a fever pitch!
+%%%%
+# src: mon-death.cc:2467
+{0} allies are healed!
+
+{0} allies are healed!
+%%%%
+# src: mon-death.cc:2683
+{0} returns to where it belongs.
+
+{0} returns to where it belongs.
+%%%%
+# src: mon-death.cc:2693
+You feel your strength returning.
+
+You feel your strength returning.
+%%%%
+# src: mon-death.cc:2732
+{0} falls apart, revealing its core!
+
+{0} falls apart, revealing its core!
+%%%%
+# src: mon-death.cc:2756
+{0} falls apart and the last of its fire goes out.
+
+{0} falls apart and the last of its fire goes out.
+%%%%
+# src: mon-death.cc:2809
+You feel your sun fade away.
+
+You feel your sun fade away.
+%%%%
+# src: mon-death.cc:2828
+Your magic returns to you!
+
+Your magic returns to you!
+%%%%
+# src: mon-death.cc:2860
+{0} broadcasts a psychic alarm as it {1}.
+
+{0} broadcasts a psychic alarm as it {1}.
+%%%%
+# src: mon-death.cc:2865
+You feel something broadcast a psychic alarm.
+
+You feel something broadcast a psychic alarm.
+%%%%
+# src: mon-death.cc:2898
+Tendrils of ice devour {0} body!
+
+Tendrils of ice devour {0} body!
+%%%%
+# src: mon-death.cc:2917
+{0} detonates feebly.
+
+{0} detonates feebly.
+%%%%
+# src: mon-death.cc:2926
+{0} vaporises!
+
+{0} vaporises!
+%%%%
+# src: mon-death.cc:2937
+{0} is driven back to you.
+
+{0} is driven back to you.
+%%%%
+# src: mon-death.cc:2952
+{0} returns to the armoury!
+
+{0} returns to the armoury!
+%%%%
+# src: mon-death.cc:2972
+{0} turns to gold and falls from the air.
+
+{0} turns to gold and falls from the air.
+%%%%
+# src: mon-death.cc:2979
+{0} briefly glints gold and then vanishes.
+
+{0} briefly glints gold and then vanishes.
+%%%%
+# src: mon-death.cc:2989
+{0} falls from the air.
+
+{0} falls from the air.
+%%%%
+# src: mon-death.cc:3072
+You {0} {1}!
+
+You {0} {1}!
+%%%%
+# src: mon-death.cc:3092
+That felt strangely unrewarding.
+
+That felt strangely unrewarding.
+%%%%
+# src: mon-death.cc:3278
+A nearby {0} perishes wretchedly.
+
+A nearby {0} perishes wretchedly.
+%%%%
+# src: mon-death.cc:3281
+A nearby {0} withers and dies.
+
+A nearby {0} withers and dies.
+%%%%
+# src: mon-death.cc:3405
+A wave of disorienting energy ripples outward as you feel the reach of Zot diminish.
+
+A wave of disorienting energy ripples outward as you feel the reach of Zot diminish.
+%%%%
+# src: mon-death.cc:3426
+{0} is cast back into {1} original reality.
+
+{0} is cast back into {1} original reality.
+%%%%
+# src: mon-death.cc:3446
+The kraken's tentacles disappear.
+
+The kraken's tentacles disappear.
+%%%%
+# src: mon-death.cc:3448
+The starspawn's tentacles wither and die.
+
+The starspawn's tentacles wither and die.
+%%%%
+# src: mon-death.cc:3482
+Plague seeps from the dead {0}.
+
+Plague seeps from the dead {0}.
+%%%%
+# src: mon-death.cc:3659
+{0} has departed this plane of existence.
+
+{0} has departed this plane of existence.
+%%%%
+# src: mon-death.cc:3711
+The terrible wounds on {0} body vanish.
+
+The terrible wounds on {0} body vanish.
+%%%%
+# src: mon-death.cc:3895
+{0} falls into the {1}!
+
+{0} falls into the {1}!
+%%%%
+# src: mon-death.cc:3903
+{0} is incinerated.
+
+{0} is incinerated.
+%%%%
+# src: mon-death.cc:3908
+{0} drowns.
+
+{0} drowns.
+%%%%
+# src: mon-death.cc:3913
+{0} sinks to the bottom.
+
+{0} sinks to the bottom.
+%%%%
+# src: mon-death.cc:3918
+{0} falls apart.
+
+{0} falls apart.
+%%%%
+# src: mon-death.cc:4338
+{0} seems to find hidden reserves of power!
+
+{0} seems to find hidden reserves of power!
+%%%%
+# src: mon-death.cc:4380
+{0} likewise turns neutral.
+
+{0} likewise turns neutral.
+%%%%
+# src: mon-death.cc:4409
+{0} gets angry again!
+
+{0} gets angry again!
+%%%%
+# src: ouch.cc:91
+Your icy defences dissipate!
+
+Your icy defences dissipate!
+%%%%
+# src: ouch.cc:93
+Your condensation shield dissipates!
+
+Your condensation shield dissipates!
+%%%%
+# src: ouch.cc:132
+You shrug off the wave.
+
+You shrug off the wave.
+%%%%
+# src: ouch.cc:141
+The steam scalds you terribly!
+
+The steam scalds you terribly!
+%%%%
+# src: ouch.cc:152
+The fire burns you terribly!
+
+The fire burns you terribly!
+%%%%
+# src: ouch.cc:166
+The cold chills you terribly!
+
+The cold chills you terribly!
+%%%%
+# src: ouch.cc:251
+The ice freezes you terribly!
+
+The ice freezes you terribly!
+%%%%
+# src: ouch.cc:263
+The lava burns you terribly!
+
+The lava burns you terribly!
+%%%%
+# src: ouch.cc:291
+You writhe in agony!
+
+You writhe in agony!
+%%%%
+# src: ouch.cc:324
+The bolas passes through you!
+
+The bolas passes through you!
+%%%%
+# src: ouch.cc:326
+You slip free of the bolas.
+
+You slip free of the bolas.
+%%%%
+# src: ouch.cc:388
+The heat overwhelms you.
+
+The heat overwhelms you.
+%%%%
+# src: ouch.cc:405
+The cold chills your senses.
+
+The cold chills your senses.
+%%%%
+# src: ouch.cc:425
+The electricity makes your body seize.
+
+The electricity makes your body seize.
+%%%%
+# src: ouch.cc:432
+The flames go out!
+
+The flames go out!
+%%%%
+# src: ouch.cc:440
+Your body starts to freeze solid!
+
+Your body starts to freeze solid!
+%%%%
+# src: ouch.cc:458
+You are now level {0}!
+
+You are now level {0}!
+%%%%
+# src: ouch.cc:545
+You feel {0}drained.
+
+You feel {0}drained.
+%%%%
+# src: ouch.cc:690
+{0} scurries out from under your cloak.
+
+{0} scurries out from under your cloak.
+%%%%
+# src: ouch.cc:745
+Your atemporal blood churns to no real effect.
+
+Your atemporal blood churns to no real effect.
+%%%%
+# src: ouch.cc:767
+The spilling of your atemporal blood hastes your allies!
+
+The spilling of your atemporal blood hastes your allies!
+%%%%
+# src: ouch.cc:817
+A shower of butterflies erupts from you!
+
+A shower of butterflies erupts from you!
+%%%%
+# src: ouch.cc:822
+You shudder from the {0} and a {1}!
+
+You shudder from the {0} and a {1}!
+%%%%
+# src: ouch.cc:874
+Protean flesh bursts from your body and begins taking on the form of {0}!
+
+Protean flesh bursts from your body and begins taking on the form of {0}!
+%%%%
+# src: ouch.cc:896, ouch.cc:905, ouch.cc:909
+You focus on the pain.
+
+You focus on the pain.
+%%%%
+# src: ouch.cc:921
+You emit a cloud of colourful smoke!
+
+You emit a cloud of colourful smoke!
+%%%%
+# src: ouch.cc:966
+You splash onto the ground.
+
+You splash onto the ground.
+%%%%
+# src: ouch.cc:1003
+Angry insects swarm out of your body to defend their hive!
+
+Angry insects swarm out of your body to defend their hive!
+%%%%
+# src: ouch.cc:1027
+Your pain echoes through the poison around you!
+
+Your pain echoes through the poison around you!
+%%%%
+# src: ouch.cc:1108
+Your spilled blood starts moving with violent intent!
+
+Your spilled blood starts moving with violent intent!
+%%%%
+# src: ouch.cc:1188
+You feel a bracing wind giving you strength to keep fighting!
+
+You feel a bracing wind giving you strength to keep fighting!
+%%%%
+# src: ouch.cc:1207
+Your shape twists and changes as you die.
+
+Your shape twists and changes as you die.
+%%%%
+# src: ouch.cc:1319
+Your body crumbles into a pile of gold.
+
+Your body crumbles into a pile of gold.
+%%%%
+# src: ouch.cc:1498
+{0} protects you from harm!
+
+{0} protects you from harm!
+%%%%
+# src: ouch.cc:1518
+Ouch! That really hurt!
+
+Ouch! That really hurt!
+%%%%
+# src: ouch.cc:1643
+Thought so.
+
+Thought so.
+%%%%
+# src: ranged-attack.cc:222
+The {0}{1} misses {2}.
+
+The {0}{1} misses {2}.
+%%%%
+# src: ranged-attack.cc:244
+Your attached jelly eats the {0}!
+
+Your attached jelly eats the {0}!
+%%%%
+# src: ranged-attack.cc:300
+The {0} {1} {2}{3} but does no damage.
+
+The {0} {1} {2}{3} but does no damage.
+%%%%
+# src: ranged-attack.cc:710
+You become untethered in space!
+
+You become untethered in space!
+%%%%
+# src: ranged-attack.cc:720
+{0} becomes untethered in space!
+
+{0} becomes untethered in space!
+%%%%
+# src: spl-damage.cc:124
+That is beyond the maximum range.
+
+That is beyond the maximum range.
+%%%%
+# src: spl-damage.cc:131
+You can't place the storm on {0}.
+
+You can't place the storm on {0}.
+%%%%
+# src: spl-damage.cc:180
+You call forth a pillar of damnation!
+
+You call forth a pillar of damnation!
+%%%%
+# src: spl-damage.cc:312
+Lightning arcs from {0} {1}!
+
+Lightning arcs from {0} {1}!
+%%%%
+# src: spl-damage.cc:451
+The {0} grounds out.
+
+The {0} grounds out.
+%%%%
+# src: spl-damage.cc:459
+A swirling arc of seething chaos appears!
+
+A swirling arc of seething chaos appears!
+%%%%
+# src: spl-damage.cc:463
+The {0} arcs out of your line of sight!
+
+The {0} arcs out of your line of sight!
+%%%%
+# src: spl-damage.cc:465
+The {0} suddenly appears!
+
+The {0} suddenly appears!
+%%%%
+# src: spl-damage.cc:912
+You freeze {0}{1}{2}
+
+You freeze {0}{1}{2}
+%%%%
+# src: spl-damage.cc:1014
+{0} and strikes {1}{2}{3}
+
+{0} and strikes {1}{2}{3}
+%%%%
+# src: spl-damage.cc:1070
+The momentum dissipates harmlessly.
+
+The momentum dissipates harmlessly.
+%%%%
+# src: spl-damage.cc:1182, spl-damage.cc:3279
+You can't see anything to fire at!
+
+You can't see anything to fire at!
+%%%%
+# src: spl-damage.cc:1205
+Bitter cold erupts, blasting rock from the ceiling!
+
+Bitter cold erupts, blasting rock from the ceiling!
+%%%%
+# src: spl-damage.cc:1585
+You can't deconstruct that!
+
+You can't deconstruct that!
+%%%%
+# src: spl-damage.cc:1651
+The {0} shatters!
+
+The {0} shatters!
+%%%%
+# src: spl-damage.cc:1656
+You shatter{0}
+
+You shatter{0}
+%%%%
+# src: spl-damage.cc:1673
+{0} shatters{1}
+
+{0} shatters{1}
+%%%%
+# src: spl-damage.cc:1795
+A door shatters!
+
+A door shatters!
+%%%%
+# src: spl-damage.cc:1797
+An iron grate is ripped into pieces!
+
+An iron grate is ripped into pieces!
+%%%%
+# src: spl-damage.cc:1835
+The dungeon shakes!
+
+The dungeon shakes!
+%%%%
+# src: spl-damage.cc:1839
+The dungeon rumbles!
+
+The dungeon rumbles!
+%%%%
+# src: spl-damage.cc:1869, spl-damage.cc:1972
+Ka-crash!
+
+Ka-crash!
+%%%%
+# src: spl-damage.cc:1912
+The dungeon shakes around {0}!
+
+The dungeon shakes around {0}!
+%%%%
+# src: spl-damage.cc:1918
+The dungeon rumbles around {0}!
+
+The dungeon rumbles around {0}!
+%%%%
+# src: spl-damage.cc:2027
+There is a shattering impact!
+
+There is a shattering impact!
+%%%%
+# src: spl-damage.cc:2061
+You can't see anything to scorch!
+
+You can't see anything to scorch!
+%%%%
+# src: spl-damage.cc:2070
+Flames lash {0}{1}.
+
+Flames lash {0}{1}.
+%%%%
+# src: spl-damage.cc:2116
+Your fire resistance burns away!
+
+Your fire resistance burns away!
+%%%%
+# src: spl-damage.cc:2172
+{0} {1} blasted with magical radiation{2}
+
+{0} {1} blasted with magical radiation{2}
+%%%%
+# src: spl-damage.cc:2218
+You erupt in a fountain of uncontrolled magic!
+
+You erupt in a fountain of uncontrolled magic!
+%%%%
+# src: spl-damage.cc:2221
+{0} erupts in a fountain of uncontrolled magic!
+
+{0} erupts in a fountain of uncontrolled magic!
+%%%%
+# src: spl-damage.cc:2400
+{0} seems to burn from within{1}
+
+{0} seems to burn from within{1}
+%%%%
+# src: spl-damage.cc:2460
+You feel like your blood is boiling!
+
+You feel like your blood is boiling!
+%%%%
+# src: spl-damage.cc:2462
+The poison in your system burns terribly!
+
+The poison in your system burns terribly!
+%%%%
+# src: spl-damage.cc:2464
+The poison in your system burns!
+
+The poison in your system burns!
+%%%%
+# src: spl-damage.cc:2471
+You are no longer poisoned.
+
+You are no longer poisoned.
+%%%%
+# src: spl-damage.cc:2620
+{0} {1} the poison in {2} surroundings!
+
+{0} {1} the poison in {2} surroundings!
+%%%%
+# src: spl-damage.cc:2696
+The air bursts into flame!
+
+The air bursts into flame!
+%%%%
+# src: spl-damage.cc:2801
+You are struck by an arc of lightning{0}
+
+You are struck by an arc of lightning{0}
+%%%%
+# src: spl-damage.cc:2819
+{0} is struck by an arc of lightning{1}
+
+{0} is struck by an arc of lightning{1}
+%%%%
+# src: spl-damage.cc:2843
+The lightning grounds out.
+
+The lightning grounds out.
+%%%%
+# src: spl-damage.cc:2914
+The air crackles with electrical energy.
+
+The air crackles with electrical energy.
+%%%%
+# src: spl-damage.cc:2918
+{0} blue arc{1} ground{2} harmlessly.
+
+{0} blue arc{1} ground{2} harmlessly.
+%%%%
+# src: spl-damage.cc:3045
+You are struck by an electric surge{0}
+
+You are struck by an electric surge{0}
+%%%%
+# src: spl-damage.cc:3050
+{0} is struck by an electric surge{1}
+
+{0} is struck by an electric surge{1}
+%%%%
+# src: spl-damage.cc:3103
+Electricity surges outward!
+
+Electricity surges outward!
+%%%%
+# src: spl-damage.cc:3106
+{0} emits a burst of electricity!
+
+{0} emits a burst of electricity!
+%%%%
+# src: spl-damage.cc:3135
+Your {0} violently discharge electricity!
+
+Your {0} violently discharge electricity!
+%%%%
+# src: spl-damage.cc:3315
+You reach out to the water around you and turn it against your foes!
+
+You reach out to the water around you and turn it against your foes!
+%%%%
+# src: spl-damage.cc:3365
+You exhale a blast of multi-hued devastation!
+
+You exhale a blast of multi-hued devastation!
+%%%%
+# src: spl-damage.cc:3646
+You begin to radiate toxic energy.
+
+You begin to radiate toxic energy.
+%%%%
+# src: spl-damage.cc:3648
+Your toxic radiance grows in intensity.
+
+Your toxic radiance grows in intensity.
+%%%%
+# src: spl-damage.cc:3662
+{0} begins to radiate toxic energy.
+
+{0} begins to radiate toxic energy.
+%%%%
+# src: spl-damage.cc:3784
+{0} {1} no magical effects to unravel.
+
+{0} {1} no magical effects to unravel.
+%%%%
+# src: spl-damage.cc:3895
+Poisonous fumes billow around {0}!
+
+Poisonous fumes billow around {0}!
+%%%%
+# src: spl-damage.cc:3897
+Poisonous fumes billow in the air!
+
+Poisonous fumes billow in the air!
+%%%%
+# src: spl-damage.cc:3976
+Your wave of flame reaches its maximum intensity and dissipates.
+
+Your wave of flame reaches its maximum intensity and dissipates.
+%%%%
+# src: spl-damage.cc:4009
+You focus your ray upon {0}.
+
+You focus your ray upon {0}.
+%%%%
+# src: spl-damage.cc:4058
+{0} stops channelling.
+
+{0} stops channelling.
+%%%%
+# src: spl-damage.cc:4078
+You finish channelling your searing ray.
+
+You finish channelling your searing ray.
+%%%%
+# src: spl-damage.cc:4089
+{0} finishes channelling their searing ray.
+
+{0} finishes channelling their searing ray.
+%%%%
+# src: spl-damage.cc:4145
+{0} {1} a mighty blast of ice!
+
+{0} {1} a mighty blast of ice!
+%%%%
+# src: spl-damage.cc:4296
+A giggling sprite leaps out and {0}
+
+A giggling sprite leaps out and {0}
+%%%%
+# src: spl-damage.cc:4300
+A giggling sprite leaps out and plays with {0}.
+
+A giggling sprite leaps out and plays with {0}.
+%%%%
+# src: spl-damage.cc:4395
+A cannonade of hail descends around you!
+
+A cannonade of hail descends around you!
+%%%%
+# src: spl-damage.cc:4452
+You erupt in a blast of force!
+
+You erupt in a blast of force!
+%%%%
+# src: spl-damage.cc:4530
+You fester in the toxic bog{0}
+
+You fester in the toxic bog{0}
+%%%%
+# src: spl-damage.cc:4538
+{0} festers in the toxic bog{1}
+
+{0} festers in the toxic bog{1}
+%%%%
+# src: spl-damage.cc:4601
+There are no walls around you to affect.
+
+There are no walls around you to affect.
+%%%%
+# src: spl-damage.cc:4618
+The walls around you are covered in ice.
+
+The walls around you are covered in ice.
+%%%%
+# src: spl-damage.cc:4717
+You can't see anything to vaporise!
+
+You can't see anything to vaporise!
+%%%%
+# src: spl-damage.cc:4727
+You begin accumulating electric charge.
+
+You begin accumulating electric charge.
+%%%%
+# src: spl-damage.cc:4745
+Your charge dissipates without a target.
+
+Your charge dissipates without a target.
+%%%%
+# src: spl-damage.cc:4757
+The electricity discharges through {0}{1}
+
+The electricity discharges through {0}{1}
+%%%%
+# src: spl-damage.cc:4765
+{0} vaporises and condenses as gold!
+
+{0} vaporises and condenses as gold!
+%%%%
+# src: spl-damage.cc:4768
+{0} vaporises in an electric haze!
+
+{0} vaporises in an electric haze!
+%%%%
+# src: spl-damage.cc:4793
+You feel charge building up...
+
+You feel charge building up...
+%%%%
+# src: spl-damage.cc:4828
+There are no places for you to create a bog.
+
+There are no places for you to create a bog.
+%%%%
+# src: spl-damage.cc:4852
+You spew toxic sludge!
+
+You spew toxic sludge!
+%%%%
+# src: spl-damage.cc:4883
+{0} barrels into {1}{2}
+
+{0} barrels into {1}{2}
+%%%%
+# src: spl-damage.cc:4986
+Your magnetic shrapnel fails to attach to any target and your spell fizzles.
+
+Your magnetic shrapnel fails to attach to any target and your spell fizzles.
+%%%%
+# src: spl-damage.cc:4995
+Magnetic shrapnel attaches itself to {0}.
+
+Magnetic shrapnel attaches itself to {0}.
+%%%%
+# src: spl-damage.cc:5000
+Electricity arcs towards the magnetite!
+
+Electricity arcs towards the magnetite!
+%%%%
+# src: spl-damage.cc:5023
+You conjure up an array of volatile reagents!
+
+You conjure up an array of volatile reagents!
+%%%%
+# src: spl-damage.cc:5181
+Your magical reserves are too exhausted to conjure more reagents.
+
+Your magical reserves are too exhausted to conjure more reagents.
+%%%%
+# src: spl-damage.cc:5189
+Flasks of reagents rain from above!
+
+Flasks of reagents rain from above!
+%%%%
+# src: spl-damage.cc:5262
+Your rain of reagents ends.
+
+Your rain of reagents ends.
+%%%%
+# src: spl-damage.cc:5279
+You unleash the spiteful dead!
+
+You unleash the spiteful dead!
+%%%%
+# src: spl-damage.cc:5293
+The last of your harvested death is exhausted.
+
+The last of your harvested death is exhausted.
+%%%%
+# src: spl-damage.cc:5318
+You have harvested as much death for Grave Claw as you can hold at once.
+
+You have harvested as much death for Grave Claw as you can hold at once.
+%%%%
+# src: spl-damage.cc:5323
+You have harvested enough death to cast Grave Claw an additional time.
+
+You have harvested enough death to cast Grave Claw an additional time.
+%%%%
+# src: spl-damage.cc:5337
+You anchor yourself in place and focus your resilience into a mighty blast.
+
+You anchor yourself in place and focus your resilience into a mighty blast.
+%%%%
+# src: spl-damage.cc:5362
+You unleash {0} concussive blast!
+
+You unleash {0} concussive blast!
+%%%%
+# src: spl-damage.cc:5493
+You can't tap into the dragon vein in your current state.
+
+You can't tap into the dragon vein in your current state.
+%%%%
+# src: spl-damage.cc:5498
+You don't have enough magical energy left to tap into this dragon vein.
+
+You don't have enough magical energy left to tap into this dragon vein.
+%%%%
+# src: spl-damage.cc:5516
+You attempt to draw power from the ground, but there is nothing in range to harm.
+
+You attempt to draw power from the ground, but there is nothing in range to harm.
+%%%%
+# src: spl-damage.cc:5566
+You draw {0} magic from the ground and channel it!
+
+You draw {0} magic from the ground and channel it!
+%%%%
+# src: spl-damage.cc:5592
+{0} is staggered.
+
+{0} is staggered.
+%%%%
+# src: throw.cc:294
+You have nothing you can fire or use right now.
+
+You have nothing you can fire or use right now.
+%%%%
+# src: throw.cc:336
+You cannot throw/fire anything while {0}.
+
+You cannot throw/fire anything while {0}.
+%%%%
+# src: throw.cc:346
+You cannot shoot with your {0} while {1}.
+
+You cannot shoot with your {0} while {1}.
+%%%%

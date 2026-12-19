@@ -1,0 +1,2273 @@
+# 자동 생성: tools/extract_messages.py (DCSS 0.35.0 C++ 소스)
+# 값(value)은 영문 원문. 번역은 translations/ko/strings/ 의 같은 파일에 작성.
+%%%%
+# src: cloud.cc:531
+The forest fire spreads!
+
+The forest fire spreads!
+%%%%
+# src: cloud.cc:707
+The rain has left you waist-deep in water!
+
+The rain has left you waist-deep in water!
+%%%%
+# src: cloud.cc:1189
+You condense the glimmer around your {0} and fire it at {1}!
+
+You condense the glimmer around your {0} and fire it at {1}!
+%%%%
+# src: cloud.cc:1224
+You choke on the stench!
+
+You choke on the stench!
+%%%%
+# src: cloud.cc:1294
+The mutagenic energy flows into you.
+
+The mutagenic energy flows into you.
+%%%%
+# src: cloud.cc:1348
+You feel dizzy.
+
+You feel dizzy.
+%%%%
+# src: cloud.cc:1377
+The haze blurs your vision!
+
+The haze blurs your vision!
+%%%%
+# src: cloud.cc:1942
+{0} {1} in the rain.
+
+{0} {1} in the rain.
+%%%%
+# src: cloud.cc:2128
+The air resumes its normal movements.
+
+The air resumes its normal movements.
+%%%%
+# src: evoke.cc:89
+You produce a hideous howling noise!
+
+You produce a hideous howling noise!
+%%%%
+# src: evoke.cc:114
+Nothing answers your call.
+
+Nothing answers your call.
+%%%%
+# src: evoke.cc:189
+You can't zap that!
+
+You can't zap that!
+%%%%
+# src: evoke.cc:232
+You conserve a charge of your wand.
+
+You conserve a charge of your wand.
+%%%%
+# src: evoke.cc:241
+The now-empty wand crumbles to dust.
+
+The now-empty wand crumbles to dust.
+%%%%
+# src: evoke.cc:271
+You open the lid...
+
+You open the lid...
+%%%%
+# src: evoke.cc:291, evoke.cc:391
+...but nothing happens.
+
+...but nothing happens.
+%%%%
+# src: evoke.cc:295
+...and {0} {1} out!
+
+...and {0} {1} out!
+%%%%
+# src: evoke.cc:382
+You reach into the sack...
+
+You reach into the sack...
+%%%%
+# src: evoke.cc:386
+...and things crawl out!
+
+...and things crawl out!
+%%%%
+# src: evoke.cc:396
+...but only cobwebs fall out.
+
+...but only cobwebs fall out.
+%%%%
+# src: evoke.cc:408
+You can't place a gateway to a ziggurat here.
+
+You can't place a gateway to a ziggurat here.
+%%%%
+# src: evoke.cc:413
+Finish your current ziggurat first!
+
+Finish your current ziggurat first!
+%%%%
+# src: evoke.cc:420
+You set the figurine down, and a mystic portal to a ziggurat forms.
+
+You set the figurine down, and a mystic portal to a ziggurat forms.
+%%%%
+# src: evoke.cc:482
+A mighty gale blasts forth from the card!
+
+A mighty gale blasts forth from the card!
+%%%%
+# src: evoke.cc:484
+A fierce wind blows from the card.
+
+A fierce wind blows from the card.
+%%%%
+# src: evoke.cc:675
+You reflect {0} with the mirror!
+
+You reflect {0} with the mirror!
+%%%%
+# src: evoke.cc:829
+The tremorstone explodes into fragments!
+
+The tremorstone explodes into fragments!
+%%%%
+# src: evoke.cc:921
+Clouds condense from the air!
+
+Clouds condense from the air!
+%%%%
+# src: evoke.cc:980
+You don't have enough room in your inventory!
+
+You don't have enough room in your inventory!
+%%%%
+# src: evoke.cc:1141
+You crush the flux bauble in your {0} and feel its energy flooding your body.
+
+You crush the flux bauble in your {0} and feel its energy flooding your body.
+%%%%
+# src: evoke.cc:1201
+The box is emptied!
+
+The box is emptied!
+%%%%
+# src: evoke.cc:1210
+The sack is emptied!
+
+The sack is emptied!
+%%%%
+# src: evoke.cc:1220
+The lightning rod overheats!
+
+The lightning rod overheats!
+%%%%
+# src: evoke.cc:1227
+QUAD DAMAGE!
+
+QUAD DAMAGE!
+%%%%
+# src: evoke.cc:1244
+The mirror clouds!
+
+The mirror clouds!
+%%%%
+# src: evoke.cc:1267
+The tin is emptied!
+
+The tin is emptied!
+%%%%
+# src: evoke.cc:1284
+The condenser dries out!
+
+The condenser dries out!
+%%%%
+# src: mon-cast.cc:282
+{0} vitality is bolstered.
+
+{0} vitality is bolstered.
+%%%%
+# src: mon-cast.cc:298
+{0} form blurs.
+
+{0} form blurs.
+%%%%
+# src: mon-cast.cc:300
+{0} form wavers for a moment.
+
+{0} form wavers for a moment.
+%%%%
+# src: mon-cast.cc:463
+{0} liquefies the ground around {1}!
+
+{0} liquefies the ground around {1}!
+%%%%
+# src: mon-cast.cc:600
+Mutagenic energy flows into you.
+
+Mutagenic energy flows into you.
+%%%%
+# src: mon-cast.cc:859
+Failed to place prism at ({0}, {1})
+
+Failed to place prism at ({0}, {1})
+%%%%
+# src: mon-cast.cc:910
+{0} is pinned to {1} own shadow.
+
+{0} is pinned to {1} own shadow.
+%%%%
+# src: mon-cast.cc:923
+{0} draws nearby shadows into {1}.
+
+{0} draws nearby shadows into {1}.
+%%%%
+# src: mon-cast.cc:967
+{0} shreds {1}{2}
+
+{0} shreds {1}{2}
+%%%%
+# src: mon-cast.cc:1041
+{0} begins winding a clockwork bee!
+
+{0} begins winding a clockwork bee!
+%%%%
+# src: mon-cast.cc:1091
+You feel a dangerous fate closing in on you...
+
+You feel a dangerous fate closing in on you...
+%%%%
+# src: mon-cast.cc:1173
+You feel very mighty all of a sudden.
+
+You feel very mighty all of a sudden.
+%%%%
+# src: mon-cast.cc:1509
+{0} is smitten.
+
+{0} is smitten.
+%%%%
+# src: mon-cast.cc:1529
+Something gnaws heavily on your mind!
+
+Something gnaws heavily on your mind!
+%%%%
+# src: mon-cast.cc:1533
+Something gnaws on your mind!
+
+Something gnaws on your mind!
+%%%%
+# src: mon-cast.cc:1542
+{0} mind is heavily gnawed upon.
+
+{0} mind is heavily gnawed upon.
+%%%%
+# src: mon-cast.cc:1545
+{0} mind is gnawed upon.
+
+{0} mind is gnawed upon.
+%%%%
+# src: mon-cast.cc:1641
+A beckoning whirlwind drags {0} forward!
+
+A beckoning whirlwind drags {0} forward!
+%%%%
+# src: mon-cast.cc:1646
+A beckoning whirlwind swirls around {0}.
+
+A beckoning whirlwind swirls around {0}.
+%%%%
+# src: mon-cast.cc:1694
+{0} wounds begin to rapidly close.
+
+{0} wounds begin to rapidly close.
+%%%%
+# src: mon-cast.cc:1737
+{0} allies begin to heal rapidly.
+
+{0} allies begin to heal rapidly.
+%%%%
+# src: mon-cast.cc:1786
+{0} stumbles on the uneven ground.
+
+{0} stumbles on the uneven ground.
+%%%%
+# src: mon-cast.cc:1911
+Stolen life floods into {0}!
+
+Stolen life floods into {0}!
+%%%%
+# src: mon-cast.cc:1913
+Stolen life floods into an unseen void!
+
+Stolen life floods into an unseen void!
+%%%%
+# src: mon-cast.cc:3086
+{0} goes into a battle-frenzy!
+
+{0} goes into a battle-frenzy!
+%%%%
+# src: mon-cast.cc:3091
+{0} picks up the pace!
+
+{0} picks up the pace!
+%%%%
+# src: mon-cast.cc:3116
+{0} {1} go into a battle-frenzy!
+
+{0} {1} go into a battle-frenzy!
+%%%%
+# src: mon-cast.cc:3121
+{0} {1} pick up the pace!
+
+{0} {1} pick up the pace!
+%%%%
+# src: mon-cast.cc:3317
+Chaos surges forth from {0} of flesh, awakening new unlife!
+
+Chaos surges forth from {0} of flesh, awakening new unlife!
+%%%%
+# src: mon-cast.cc:3369
+{0} corrupts the dungeon around {1}!
+
+{0} corrupts the dungeon around {1}!
+%%%%
+# src: mon-cast.cc:3724
+{0} activates a sealing rune.
+
+{0} activates a sealing rune.
+%%%%
+# src: mon-cast.cc:3727
+The doors slam shut!
+
+The doors slam shut!
+%%%%
+# src: mon-cast.cc:3729
+A door slams shut!
+
+A door slams shut!
+%%%%
+# src: mon-cast.cc:3732
+You are pushed out of the doorway!
+
+You are pushed out of the doorway!
+%%%%
+# src: mon-cast.cc:4057
+{0} calls on {1} to defend {2}!
+
+{0} calls on {1} to defend {2}!
+%%%%
+# src: mon-cast.cc:4063
+{0} goads {1} on!
+
+{0} goads {1} on!
+%%%%
+# src: mon-cast.cc:4198
+{0} is recalled away.
+
+{0} is recalled away.
+%%%%
+# src: mon-cast.cc:4247
+Sorry, this spell isn't supported for dummies!
+
+Sorry, this spell isn't supported for dummies!
+%%%%
+# src: mon-cast.cc:4315
+Vines fly forth from the trees!
+
+Vines fly forth from the trees!
+%%%%
+# src: mon-cast.cc:4445
+Thorny briars emerge from the ground!
+
+Thorny briars emerge from the ground!
+%%%%
+# src: mon-cast.cc:4604
+{0} spells are empowered by the prayer of brilliance!
+
+{0} spells are empowered by the prayer of brilliance!
+%%%%
+# src: mon-cast.cc:4714
+{0} animating energy erupts into ghostly fire!
+
+{0} animating energy erupts into ghostly fire!
+%%%%
+# src: mon-cast.cc:4863
+{0} collapses into a mass of ice!
+
+{0} collapses into a mass of ice!
+%%%%
+# src: mon-cast.cc:5349
+The residue of {0} spell condenses into glimmer.
+
+The residue of {0} spell condenses into glimmer.
+%%%%
+# src: mon-cast.cc:5604
+{0} protects your fellow warrior from evil magic!
+
+{0} protects your fellow warrior from evil magic!
+%%%%
+# src: mon-cast.cc:5614
+{0} shields your ally from puny magic!
+
+{0} shields your ally from puny magic!
+%%%%
+# src: mon-cast.cc:5621
+Zin's power protects your fellow warrior from evil magic!
+
+Zin's power protects your fellow warrior from evil magic!
+%%%%
+# src: mon-cast.cc:5643
+Send 'em back where they came from!
+
+Send 'em back where they came from!
+%%%%
+# src: mon-cast.cc:5983
+{0} {1} frozen{2}
+
+{0} {1} frozen{2}
+%%%%
+# src: mon-cast.cc:6133
+{0} starts stampeding towards {1}.
+
+{0} starts stampeding towards {1}.
+%%%%
+# src: mon-cast.cc:6274
+{0} trance deepens.
+
+{0} trance deepens.
+%%%%
+# src: mon-cast.cc:6276
+{0} is mesmerised by {1}!
+
+{0} is mesmerised by {1}!
+%%%%
+# src: mon-cast.cc:6309
+{0} attempts to bespell {1}!
+
+{0} attempts to bespell {1}!
+%%%%
+# src: mon-cast.cc:6315
+{0} draws you further into {1} thrall.
+
+{0} draws you further into {1} thrall.
+%%%%
+# src: mon-cast.cc:6348
+{0} radiates an aura of fear!
+
+{0} radiates an aura of fear!
+%%%%
+# src: mon-cast.cc:6350
+An aura of fear fills the air!
+
+An aura of fear fills the air!
+%%%%
+# src: mon-cast.cc:6422
+{0} looks frightened!
+
+{0} looks frightened!
+%%%%
+# src: mon-cast.cc:6579
+{0} blinks into view!
+
+{0} blinks into view!
+%%%%
+# src: mon-cast.cc:6847
+Terrible wounds spread across more of {0} body!
+
+Terrible wounds spread across more of {0} body!
+%%%%
+# src: mon-cast.cc:6852
+Terrible wounds open up all over {0} body!
+
+Terrible wounds open up all over {0} body!
+%%%%
+# src: mon-cast.cc:6952
+A blast of power from the earth{0} strikes {1}!
+
+A blast of power from the earth{0} strikes {1}!
+%%%%
+# src: mon-cast.cc:7036
+Motes of dream dust float from an unseen source.{0}
+
+Motes of dream dust float from an unseen source.{0}
+%%%%
+# src: mon-cast.cc:7055
+Motes of dream dust float from an unseen source.
+
+Motes of dream dust float from an unseen source.
+%%%%
+# src: mon-cast.cc:7060
+As motes of dream dust float from an unseen source, {0} falls asleep.
+
+As motes of dream dust float from an unseen source, {0} falls asleep.
+%%%%
+# src: mon-cast.cc:7069
+As the sheep sparkle{0} and sway{1}, {2} falls asleep.
+
+As the sheep sparkle{0} and sway{1}, {2} falls asleep.
+%%%%
+# src: mon-cast.cc:7077
+The dream sheep attempt{0} to lull {1} to sleep.
+
+The dream sheep attempt{0} to lull {1} to sleep.
+%%%%
+# src: mon-cast.cc:7237
+A freezing vortex appears {0}{1}{2}!
+
+A freezing vortex appears {0}{1}{2}!
+%%%%
+# src: mon-cast.cc:7243
+A freezing vortex appears out of thin air!
+
+A freezing vortex appears out of thin air!
+%%%%
+# src: mon-cast.cc:7409
+{0} arms its allies with {1}.
+
+{0} arms its allies with {1}.
+%%%%
+# src: mon-cast.cc:7630
+{0} is compelled to serve!
+
+{0} is compelled to serve!
+%%%%
+# src: mon-cast.cc:7880
+The water {0} and strikes {1}{2}
+
+The water {0} and strikes {1}{2}
+%%%%
+# src: mon-cast.cc:7957
+The long-dead rise up around you.
+
+The long-dead rise up around you.
+%%%%
+# src: mon-cast.cc:7959
+The long-dead rise up around {0}.
+
+The long-dead rise up around {0}.
+%%%%
+# src: mon-cast.cc:7972
+You feel haunted.
+
+You feel haunted.
+%%%%
+# src: mon-cast.cc:7974
+You sense an evil presence.
+
+You sense an evil presence.
+%%%%
+# src: mon-cast.cc:8031
+{0} movement is quickened by the wind!
+
+{0} movement is quickened by the wind!
+%%%%
+# src: mon-cast.cc:8037
+{0} surroundings become eerily quiet.
+
+{0} surroundings become eerily quiet.
+%%%%
+# src: mon-cast.cc:8047
+{0} sings a water chant to call the tide!
+
+{0} sings a water chant to call the tide!
+%%%%
+# src: mon-cast.cc:8062
+{0} squirts a massive cloud of ink into the water!
+
+{0} squirts a massive cloud of ink into the water!
+%%%%
+# src: mon-cast.cc:8122
+{0} shimmers and seems to become {1}!
+
+{0} shimmers and seems to become {1}!
+%%%%
+# src: mon-cast.cc:8435
+{0} commands the forest to attack, but nothing happens.
+
+{0} commands the forest to attack, but nothing happens.
+%%%%
+# src: mon-cast.cc:8466, spl-summoning.cc:991
+An electric hum fills the air.
+
+An electric hum fills the air.
+%%%%
+# src: mon-cast.cc:8543
+{0} radiates an aura of cold.
+
+{0} radiates an aura of cold.
+%%%%
+# src: mon-cast.cc:8545
+A wave of cold passes over you.
+
+A wave of cold passes over you.
+%%%%
+# src: mon-cast.cc:8627
+{0} shimmers and seems to become two!
+
+{0} shimmers and seems to become two!
+%%%%
+# src: mon-cast.cc:8714
+{0} begins deflecting missiles!
+
+{0} begins deflecting missiles!
+%%%%
+# src: mon-cast.cc:8832
+{0} launches a sporangium.
+
+{0} launches a sporangium.
+%%%%
+# src: mon-cast.cc:8839
+{0} curls into a ball and begins rolling!
+
+{0} curls into a ball and begins rolling!
+%%%%
+# src: mon-cast.cc:9507
+{0} throws {1} {2}!
+
+{0} throws {1} {2}!
+%%%%
+# src: mon-cast.cc:9570
+{0} unleashes a {1} howl, {2}
+
+{0} unleashes a {1} howl, {2}
+%%%%
+# src: mon-cast.cc:9611
+You hear {0}.
+
+You hear {0}.
+%%%%
+# src: spl-book.cc:353
+You need no library to learn spells.
+
+You need no library to learn spells.
+%%%%
+# src: spl-book.cc:355
+Your library has no spells.
+
+Your library has no spells.
+%%%%
+# src: spl-book.cc:456
+You add the spell{0} {1} to your library.
+
+You add the spell{0} {1} to your library.
+%%%%
+# src: spl-book.cc:1027, spl-cast.cc:2922
+Sorry, the spell '{0}' is gone!
+
+Sorry, the spell '{0}' is gone!
+%%%%
+# src: spl-book.cc:1045
+You already know that spell!
+
+You already know that spell!
+%%%%
+# src: spl-book.cc:1051
+Your mind is already too full of spells!
+
+Your mind is already too full of spells!
+%%%%
+# src: spl-book.cc:1057
+You're too inexperienced to learn that spell!
+
+You're too inexperienced to learn that spell!
+%%%%
+# src: spl-book.cc:1063
+You can't memorise that many levels of magic yet!
+
+You can't memorise that many levels of magic yet!
+%%%%
+# src: spl-book.cc:1069
+You haven't found that spell!
+
+You haven't found that spell!
+%%%%
+# src: spl-book.cc:1096
+This spell is impossible to cast!
+
+This spell is impossible to cast!
+%%%%
+# src: spl-book.cc:1099
+This spell is {0} to cast{1}
+
+This spell is {0} to cast{1}
+%%%%
+# src: spl-book.cc:1171
+You don't know of any spells!
+
+You don't know of any spells!
+%%%%
+# src: spl-book.cc:1221
+You don't know any spells that your servitor could cast!
+
+You don't know any spells that your servitor could cast!
+%%%%
+# src: spl-cast.cc:104
+You feel {0} {1}
+
+You feel {0} {1}
+%%%%
+# src: spl-cast.cc:117
+You feel a {0}surge of power{1}
+
+You feel a {0}surge of power{1}
+%%%%
+# src: spl-cast.cc:757
+You are unable to access your magic!
+
+You are unable to access your magic!
+%%%%
+# src: spl-cast.cc:765
+Something interferes with your magic!
+
+Something interferes with your magic!
+%%%%
+# src: spl-cast.cc:779
+You're too confused to cast spells.
+
+You're too confused to cast spells.
+%%%%
+# src: spl-cast.cc:787
+You cannot cast spells while {0}!
+
+You cannot cast spells while {0}!
+%%%%
+# src: spl-cast.cc:831, spl-cast.cc:839
+Magical energy flows into your mind!
+
+Magical energy flows into your mind!
+%%%%
+# src: spl-cast.cc:833
+Magical energy flows from {0} into your mind!
+
+Magical energy flows from {0} into your mind!
+%%%%
+# src: spl-cast.cc:970
+Cast which spell? (? or * to list)
+
+Cast which spell? (? or * to list)
+%%%%
+# src: spl-cast.cc:974
+Casting: <w>{0}</w> <lightgrey>({1})</lightgrey>
+
+Casting: <w>{0}</w> <lightgrey>({1})</lightgrey>
+%%%%
+# src: spl-cast.cc:977
+Confirm with . or Enter, or press ? or * to list all spells.
+
+Confirm with . or Enter, or press ? or * to list all spells.
+%%%%
+# src: spl-cast.cc:1020, spl-cast.cc:1030
+You don't know that spell.
+
+You don't know that spell.
+%%%%
+# src: spl-cast.cc:1051
+You can't see any susceptible monsters within range!{0}
+
+You can't see any susceptible monsters within range!{0}
+%%%%
+# src: spl-cast.cc:1150
+You lose access to your magic!
+
+You lose access to your magic!
+%%%%
+# src: spl-cast.cc:1171
+The residue of your spell condenses into glimmer.
+
+The residue of your spell condenses into glimmer.
+%%%%
+# src: spl-cast.cc:1196
+Couldn't try casting monster spell because you're on top of a monster.
+
+Couldn't try casting monster spell because you're on top of a monster.
+%%%%
+# src: spl-cast.cc:1204
+Couldn't try casting monster spell because there is no empty monster slot.
+
+Couldn't try casting monster spell because there is no empty monster slot.
+%%%%
+# src: spl-cast.cc:1209
+Invalid player spell, attempting to cast it as monster spell.
+
+Invalid player spell, attempting to cast it as monster spell.
+%%%%
+# src: spl-cast.cc:1298
+It is impossible to cast this spell (100% risk of failure)!
+
+It is impossible to cast this spell (100% risk of failure)!
+%%%%
+# src: spl-cast.cc:2354
+Sorry, this spell works on others only.
+
+Sorry, this spell works on others only.
+%%%%
+# src: spl-cast.cc:2387
+You feel a surge of divine spite.
+
+You feel a surge of divine spite.
+%%%%
+# src: spl-cast.cc:2398
+{0} does not allow the disloyal to dabble in death!
+
+{0} does not allow the disloyal to dabble in death!
+%%%%
+# src: spl-cast.cc:2415
+{0} does not allow the disloyal to dabble in destruction!
+
+{0} does not allow the disloyal to dabble in destruction!
+%%%%
+# src: spl-cast.cc:2468
+You miscast {0}.
+
+You miscast {0}.
+%%%%
+# src: spl-cast.cc:2493
+Spell '{0}' is not a player castable spell.
+
+Spell '{0}' is not a player castable spell.
+%%%%
+# src: spl-cast.cc:2497
+Invalid spell!
+
+Invalid spell!
+%%%%
+# src: spl-cast.cc:3841
+Malevolent energies surge around you.
+
+Malevolent energies surge around you.
+%%%%
+# src: spl-cast.cc:3868
+Your unholy armour drains life force from {0}.
+
+Your unholy armour drains life force from {0}.
+%%%%
+# src: spl-cast.cc:3942
+Without enough magic to sustain it, your {0} dissipates.
+
+Without enough magic to sustain it, your {0} dissipates.
+%%%%
+# src: spl-cast.cc:3970
+Attempting to channel buggy spell: {0}
+
+Attempting to channel buggy spell: {0}
+%%%%
+# src: spl-cast.cc:3987
+You stop channelling waves of flame.
+
+You stop channelling waves of flame.
+%%%%
+# src: spl-cast.cc:3991
+You stop channelling your searing ray.
+
+You stop channelling your searing ray.
+%%%%
+# src: spl-cast.cc:3995
+The insufficient charge dissipates harmlessly.
+
+The insufficient charge dissipates harmlessly.
+%%%%
+# src: spl-cast.cc:3999
+You stop assembling your clockwork bee.
+
+You stop assembling your clockwork bee.
+%%%%
+# src: spl-clouds.cc:56
+Rot billows forth from {0} wounds!
+
+Rot billows forth from {0} wounds!
+%%%%
+# src: spl-clouds.cc:67
+There's already a cloud here!
+
+There's already a cloud here!
+%%%%
+# src: spl-clouds.cc:79
+A cloud of volatile blastmotes flares up around you! Run!
+
+A cloud of volatile blastmotes flares up around you! Run!
+%%%%
+# src: spl-clouds.cc:186
+Blessed fire suddenly surrounds you!
+
+Blessed fire suddenly surrounds you!
+%%%%
+# src: spl-clouds.cc:188
+{0} is surrounded by blessed fire!
+
+{0} is surrounded by blessed fire!
+%%%%
+# src: spl-clouds.cc:211
+The air fills with toxic fumes!
+
+The air fills with toxic fumes!
+%%%%
+# src: spl-clouds.cc:216
+There's no open space to fill with poison.
+
+There's no open space to fill with poison.
+%%%%
+# src: spl-goditem.cc:260
+The light of Elyvilon fails to reach {0}.
+
+The light of Elyvilon fails to reach {0}.
+%%%%
+# src: spl-goditem.cc:268
+The light of Elyvilon almost touches upon {0}.
+
+The light of Elyvilon almost touches upon {0}.
+%%%%
+# src: spl-goditem.cc:293
+{0} turns neutral.
+
+{0} turns neutral.
+%%%%
+# src: spl-goditem.cc:428
+Your magical effects refuse to unravel!
+
+Your magical effects refuse to unravel!
+%%%%
+# src: spl-goditem.cc:444
+You feel limber!
+
+You feel limber!
+%%%%
+# src: spl-goditem.cc:454
+You are no longer on fire.
+
+You are no longer on fire.
+%%%%
+# src: spl-goditem.cc:470
+Your magical effects are unravelling.
+
+Your magical effects are unravelling.
+%%%%
+# src: spl-goditem.cc:542
+{0} magical effects unravel!
+
+{0} magical effects unravel!
+%%%%
+# src: spl-goditem.cc:735
+You briefly glimpse something next to {0}.
+
+You briefly glimpse something next to {0}.
+%%%%
+# src: spl-goditem.cc:740
+You need more space to imprison {0}.
+
+You need more space to imprison {0}.
+%%%%
+# src: spl-goditem.cc:834
+Zin imprisons {0} with walls of pure silver!
+
+Zin imprisons {0} with walls of pure silver!
+%%%%
+# src: spl-goditem.cc:838
+Walls emerge from the floor!
+
+Walls emerge from the floor!
+%%%%
+# src: spl-goditem.cc:874
+Beogh will not strike down an ally of the cause.
+
+Beogh will not strike down an ally of the cause.
+%%%%
+# src: spl-goditem.cc:885
+{0} booms: This is a trial of mortal prowess. Fight with your own strength!
+
+{0} booms: This is a trial of mortal prowess. Fight with your own strength!
+%%%%
+# src: spl-goditem.cc:898
+You smite {0}{1}
+
+You smite {0}{1}
+%%%%
+# src: spl-goditem.cc:924
+You are blasted by holy energy!
+
+You are blasted by holy energy!
+%%%%
+# src: spl-goditem.cc:971
+{0} is blasted by Zin's holy word!
+
+{0} is blasted by Zin's holy word!
+%%%%
+# src: spl-goditem.cc:994
+{0} {1} a Word of immense power!
+
+{0} {1} a Word of immense power!
+%%%%
+# src: spl-goditem.cc:1041
+{0} shields you from torment!
+
+{0} shields you from torment!
+%%%%
+# src: spl-goditem.cc:1048
+{0} partially shields you from torment!
+
+{0} partially shields you from torment!
+%%%%
+# src: spl-goditem.cc:1055
+You feel a surge of unholy energy.
+
+You feel a surge of unholy energy.
+%%%%
+# src: spl-goditem.cc:1059
+Your body is wracked with pain!
+
+Your body is wracked with pain!
+%%%%
+# src: spl-goditem.cc:1143
+Something is bathed in an unholy light!
+
+Something is bathed in an unholy light!
+%%%%
+# src: spl-goditem.cc:1281
+Your necklace shatters, unleashing a wave of protective dreams!
+
+Your necklace shatters, unleashing a wave of protective dreams!
+%%%%
+# src: spl-miscast.cc:348
+{0} protects you from your miscast necromantic spell!
+
+{0} protects you from your miscast necromantic spell!
+%%%%
+# src: spl-monench.cc:85
+You radiate an aura of cold.
+
+You radiate an aura of cold.
+%%%%
+# src: spl-monench.cc:105
+{0} is outlined in light.
+
+{0} is outlined in light.
+%%%%
+# src: spl-monench.cc:107
+{0} glows brighter for a moment.
+
+{0} glows brighter for a moment.
+%%%%
+# src: spl-monench.cc:120
+{0} seems to slow down.
+
+{0} seems to slow down.
+%%%%
+# src: spl-monench.cc:133
+{0} loses the ability to speak.
+
+{0} loses the ability to speak.
+%%%%
+# src: spl-monench.cc:176
+{0} is enfeebled!
+
+{0} is enfeebled!
+%%%%
+# src: spl-monench.cc:217
+You are enfeebled!
+
+You are enfeebled!
+%%%%
+# src: spl-monench.cc:303
+{0} is afflicted with rimeblight.
+
+{0} is afflicted with rimeblight.
+%%%%
+# src: spl-monench.cc:329
+Shards of ice erupt from {0} body!
+
+Shards of ice erupt from {0} body!
+%%%%
+# src: spl-monench.cc:383
+The sign of ruin forms upon you!
+
+The sign of ruin forms upon you!
+%%%%
+# src: spl-monench.cc:389
+The sign of ruin forms upon {0}!
+
+The sign of ruin forms upon {0}!
+%%%%
+# src: spl-monench.cc:406
+A magical hammer augments {0} in a flurry of sparks and slag.
+
+A magical hammer augments {0} in a flurry of sparks and slag.
+%%%%
+# src: spl-monench.cc:521
+{0} glares at {1}!
+
+{0} glares at {1}!
+%%%%
+# src: spl-monench.cc:647
+{0} is enveloped in gloom.
+
+{0} is enveloped in gloom.
+%%%%
+# src: spl-other.cc:38
+You can't draw power from your own body while in death's door.
+
+You can't draw power from your own body while in death's door.
+%%%%
+# src: spl-other.cc:40
+Your body is bloodless.
+
+Your body is bloodless.
+%%%%
+# src: spl-other.cc:42, spl-other.cc:66
+Your attempt to draw power from your own body fails.
+
+Your attempt to draw power from your own body fails.
+%%%%
+# src: spl-other.cc:64
+You draw magical energy from your own body!
+
+You draw magical energy from your own body!
+%%%%
+# src: spl-other.cc:75
+Malign forces permeate your being, awaiting release.
+
+Malign forces permeate your being, awaiting release.
+%%%%
+# src: spl-other.cc:110
+You dismiss your zombies and call upon the dead to rise afresh.
+
+You dismiss your zombies and call upon the dead to rise afresh.
+%%%%
+# src: spl-other.cc:112
+You call upon the dead to rise.
+
+You call upon the dead to rise.
+%%%%
+# src: spl-other.cc:157
+Nothing appears to have answered your call.
+
+Nothing appears to have answered your call.
+%%%%
+# src: spl-other.cc:459
+{0} looks rather confused.
+
+{0} looks rather confused.
+%%%%
+# src: spl-other.cc:482
+You attempt to intoxicate your foes!
+
+You attempt to intoxicate your foes!
+%%%%
+# src: spl-other.cc:490
+The world spins around you!
+
+The world spins around you!
+%%%%
+# src: spl-other.cc:539
+There was nowhere nearby to inscribe sigils!
+
+There was nowhere nearby to inscribe sigils!
+%%%%
+# src: spl-other.cc:590
+You inscribe a pair of binding sigils.
+
+You inscribe a pair of binding sigils.
+%%%%
+# src: spl-other.cc:592
+You inscribe a binding sigil.
+
+You inscribe a binding sigil.
+%%%%
+# src: spl-other.cc:602
+You slip past the binding sigil.
+
+You slip past the binding sigil.
+%%%%
+# src: spl-other.cc:605
+{0} cannot be bound by the sigil due to {1} high momentum!
+
+{0} cannot be bound by the sigil due to {1} high momentum!
+%%%%
+# src: spl-other.cc:613
+You move over the binding sigil and are bound in place!
+
+You move over the binding sigil and are bound in place!
+%%%%
+# src: spl-other.cc:628
+{0} moves over the binding sigil and is bound in place!
+
+{0} moves over the binding sigil and is bound in place!
+%%%%
+# src: spl-other.cc:670
+{0} shape{1} a spike launcher from a nearby wall.
+
+{0} shape{1} a spike launcher from a nearby wall.
+%%%%
+# src: spl-other.cc:730
+You cannot tap into any power from your present location.
+
+You cannot tap into any power from your present location.
+%%%%
+# src: spl-other.cc:745
+You tap into the flow of magic beneath your {0}.
+
+You tap into the flow of magic beneath your {0}.
+%%%%
+# src: spl-other.cc:769
+Thorns of ice sprout around {0}.
+
+Thorns of ice sprout around {0}.
+%%%%
+# src: spl-selfench.cc:38
+You stand defiantly in death's doorway!
+
+You stand defiantly in death's doorway!
+%%%%
+# src: spl-selfench.cc:39
+You seem to hear sand running through an hourglass...
+
+You seem to hear sand running through an hourglass...
+%%%%
+# src: spl-selfench.cc:55
+Your icy armour melts away.
+
+Your icy armour melts away.
+%%%%
+# src: spl-selfench.cc:71
+Your icy armour thickens.
+
+Your icy armour thickens.
+%%%%
+# src: spl-selfench.cc:73
+A film of ice covers your body!
+
+A film of ice covers your body!
+%%%%
+# src: spl-selfench.cc:85
+Your cloak of flame flares fiercely!
+
+Your cloak of flame flares fiercely!
+%%%%
+# src: spl-selfench.cc:88
+A sizzling cloak of flame settles atop your icy armour.
+
+A sizzling cloak of flame settles atop your icy armour.
+%%%%
+# src: spl-selfench.cc:93
+A protective cloak of flame settles atop you.
+
+A protective cloak of flame settles atop you.
+%%%%
+# src: spl-selfench.cc:122
+Your body is healed in an amazingly painful way.
+
+Your body is healed in an amazingly painful way.
+%%%%
+# src: spl-selfench.cc:129
+Your life is in your own hands once again.
+
+Your life is in your own hands once again.
+%%%%
+# src: spl-selfench.cc:198
+You release your grip on the fallen and begin the cycle anew!
+
+You release your grip on the fallen and begin the cycle anew!
+%%%%
+# src: spl-selfench.cc:200
+You call out to the remnants of the fallen!
+
+You call out to the remnants of the fallen!
+%%%%
+# src: spl-selfench.cc:227
+The fallen lash out in pain!
+
+The fallen lash out in pain!
+%%%%
+# src: spl-selfench.cc:251
+A profound silence engulfs you.
+
+A profound silence engulfs you.
+%%%%
+# src: spl-selfench.cc:292
+The ground around you becomes liquefied!
+
+The ground around you becomes liquefied!
+%%%%
+# src: spl-selfench.cc:318
+There is nobody nearby that the sprites are interested in.
+
+There is nobody nearby that the sprites are interested in.
+%%%%
+# src: spl-selfench.cc:324
+You beckon {0} vexing sprites to accompany your attacks.
+
+You beckon {0} vexing sprites to accompany your attacks.
+%%%%
+# src: spl-selfench.cc:358
+You ready an explosive catalyst.
+
+You ready an explosive catalyst.
+%%%%
+# src: spl-summoning.cc:212
+{0} appears in a puff of smoke.
+
+{0} appears in a puff of smoke.
+%%%%
+# src: spl-summoning.cc:248
+Your familiar is too far away to imbue with magic.
+
+Your familiar is too far away to imbue with magic.
+%%%%
+# src: spl-summoning.cc:273
+You call for your canine familiar and it appears with a howl!
+
+You call for your canine familiar and it appears with a howl!
+%%%%
+# src: spl-summoning.cc:281
+You imbue your familiar with magical energy and its fangs glint viciously.
+
+You imbue your familiar with magical energy and its fangs glint viciously.
+%%%%
+# src: spl-summoning.cc:312
+A prickly colossus appears in a rush of desert wind.
+
+A prickly colossus appears in a rush of desert wind.
+%%%%
+# src: spl-summoning.cc:327
+You aren't wearing any armour!
+
+You aren't wearing any armour!
+%%%%
+# src: spl-summoning.cc:354
+You draw out an echo of {0}.
+
+You draw out an echo of {0}.
+%%%%
+# src: spl-summoning.cc:377
+A chill wind blows around you.
+
+A chill wind blows around you.
+%%%%
+# src: spl-summoning.cc:442
+A pair of sphinxes answers {0} call!
+
+A pair of sphinxes answers {0} call!
+%%%%
+# src: spl-summoning.cc:448
+{0} answers {1} call!
+
+{0} answers {1} call!
+%%%%
+# src: spl-summoning.cc:474
+{0} appears.
+
+{0} appears.
+%%%%
+# src: spl-summoning.cc:509
+You call out to the draconic realm, and the dragon horde roars back!
+
+You call out to the draconic realm, and the dragon horde roars back!
+%%%%
+# src: spl-summoning.cc:551
+A dragon tries to answer your call, but you don't have enough magical power!
+
+A dragon tries to answer your call, but you don't have enough magical power!
+%%%%
+# src: spl-summoning.cc:564
+A dragon arrives to answer your call!
+
+A dragon arrives to answer your call!
+%%%%
+# src: spl-summoning.cc:663
+A dragon appears.
+
+A dragon appears.
+%%%%
+# src: spl-summoning.cc:685
+A mana viper appears with a sibilant hiss.
+
+A mana viper appears with a sibilant hiss.
+%%%%
+# src: spl-summoning.cc:746
+You are momentarily dazzled by a brilliant light.
+
+You are momentarily dazzled by a brilliant light.
+%%%%
+# src: spl-summoning.cc:828
+{0} is already dancing.
+
+{0} is already dancing.
+%%%%
+# src: spl-summoning.cc:833
+{0} vibrate{1} crazily for a second.
+
+{0} vibrate{1} crazily for a second.
+%%%%
+# src: spl-summoning.cc:843
+{0} forbids you from animating such a foul weapon!
+
+{0} forbids you from animating such a foul weapon!
+%%%%
+# src: spl-summoning.cc:876
+{0} twitches for a moment.
+
+{0} twitches for a moment.
+%%%%
+# src: spl-summoning.cc:884
+{0} dances into the air!
+
+{0} dances into the air!
+%%%%
+# src: spl-summoning.cc:957
+You create some ball lightning!
+
+You create some ball lightning!
+%%%%
+# src: spl-summoning.cc:1013
+You bind the heart of a blast furnace in slag iron.
+
+You bind the heart of a blast furnace in slag iron.
+%%%%
+# src: spl-summoning.cc:1041
+A tiny devil pulls itself out of the air.
+
+A tiny devil pulls itself out of the air.
+%%%%
+# src: spl-summoning.cc:1078
+Somewhere, a butterfly flaps its wings.
+
+Somewhere, a butterfly flaps its wings.
+%%%%
+# src: spl-summoning.cc:1080
+You hear the flapping of tiny wings.
+
+You hear the flapping of tiny wings.
+%%%%
+# src: spl-summoning.cc:1138
+Wisps of shadow whirl around you...
+
+Wisps of shadow whirl around you...
+%%%%
+# src: spl-summoning.cc:1181
+The shadows disperse without effect.
+
+The shadows disperse without effect.
+%%%%
+# src: spl-summoning.cc:1221
+You hear a cheerful croaking...
+
+You hear a cheerful croaking...
+%%%%
+# src: spl-summoning.cc:1224
+You hear a very distant croak, but nothing seems to happen.
+
+You hear a very distant croak, but nothing seems to happen.
+%%%%
+# src: spl-summoning.cc:1303
+The dungeon shakes, a horrible noise fills the air, and a portal to some otherworldly place is opened!
+
+The dungeon shakes, a horrible noise fills the air, and a portal to some otherworldly place is opened!
+%%%%
+# src: spl-summoning.cc:1385
+You open a gateway and unleash terrible monstrosities upon the world.
+
+You open a gateway and unleash terrible monstrosities upon the world.
+%%%%
+# src: spl-summoning.cc:1484
+A forested plane collides here with a resounding crunch!
+
+A forested plane collides here with a resounding crunch!
+%%%%
+# src: spl-summoning.cc:1586
+You call forth a shade to shield your allies.
+
+You call forth a shade to shield your allies.
+%%%%
+# src: spl-summoning.cc:1589
+{0} calls forth a shade to shield themselves.
+
+{0} calls forth a shade to shield themselves.
+%%%%
+# src: spl-summoning.cc:1708
+{0} {1} a servant imbued with {2} destructive magic!
+
+{0} {1} a servant imbued with {2} destructive magic!
+%%%%
+# src: spl-summoning.cc:1714, spl-summoning.cc:1866
+{0} appears!
+
+{0} appears!
+%%%%
+# src: spl-summoning.cc:1827
+You recall your battlesphere and imbue it with additional charge.
+
+You recall your battlesphere and imbue it with additional charge.
+%%%%
+# src: spl-summoning.cc:1831
+You imbue your battlesphere with additional charge.
+
+You imbue your battlesphere with additional charge.
+%%%%
+# src: spl-summoning.cc:1857
+You conjure a globe of magical energy.
+
+You conjure a globe of magical energy.
+%%%%
+# src: spl-summoning.cc:1862
+{0} conjures a globe of magical energy!
+
+{0} conjures a globe of magical energy!
+%%%%
+# src: spl-summoning.cc:1900
+Your battlesphere expends the last of its energy and dissipates.
+
+Your battlesphere expends the last of its energy and dissipates.
+%%%%
+# src: spl-summoning.cc:1904
+Your battlesphere wavers and loses cohesion.
+
+Your battlesphere wavers and loses cohesion.
+%%%%
+# src: spl-summoning.cc:1907
+You feel your bond with your battlesphere wane.
+
+You feel your bond with your battlesphere wane.
+%%%%
+# src: spl-summoning.cc:1983
+{0} fires at {1}!
+
+{0} fires at {1}!
+%%%%
+# src: spl-summoning.cc:2193
+{0} violently unleashes its stored power!
+
+{0} violently unleashes its stored power!
+%%%%
+# src: spl-summoning.cc:2236, spl-summoning.cc:2865, spl-summoning.cc:2912
+That's too far away.
+
+That's too far away.
+%%%%
+# src: spl-summoning.cc:2243
+You can't conjure that within a solid object!
+
+You can't conjure that within a solid object!
+%%%%
+# src: spl-summoning.cc:2253
+You can't place the prism on a creature.
+
+You can't place the prism on a creature.
+%%%%
+# src: spl-summoning.cc:2280
+{0} {1} a prism of {2} energy!
+
+{0} {1} a prism of {2} energy!
+%%%%
+# src: spl-summoning.cc:2287
+A prism of {0} energy appears from nowhere!
+
+A prism of {0} energy appears from nowhere!
+%%%%
+# src: spl-summoning.cc:2365
+{0} disappears.
+
+{0} disappears.
+%%%%
+# src: spl-summoning.cc:2473
+You call forth a plague of scarabs!
+
+You call forth a plague of scarabs!
+%%%%
+# src: spl-summoning.cc:2757
+A briar patch grows up from the ground.
+
+A briar patch grows up from the ground.
+%%%%
+# src: spl-summoning.cc:2788
+Something you can't see blocks your briars from growing!
+
+Something you can't see blocks your briars from growing!
+%%%%
+# src: spl-summoning.cc:2812
+Something unseen blocks growth in {0}.
+
+Something unseen blocks growth in {0}.
+%%%%
+# src: spl-summoning.cc:2829
+{0} is torn apart as {1} grows in its place.
+
+{0} is torn apart as {1} grows in its place.
+%%%%
+# src: spl-summoning.cc:2834
+{0} falls apart, but nothing grows.
+
+{0} falls apart, but nothing grows.
+%%%%
+# src: spl-summoning.cc:2871
+You can't grow a ballistomycete there.
+
+You can't grow a ballistomycete there.
+%%%%
+# src: spl-summoning.cc:2880, spl-summoning.cc:2927
+That space is already occupied.
+
+That space is already occupied.
+%%%%
+# src: spl-summoning.cc:2887
+Something you can't see occupies that space!
+
+Something you can't see occupies that space!
+%%%%
+# src: spl-summoning.cc:2901
+A ballistomycete grows from the ground.
+
+A ballistomycete grows from the ground.
+%%%%
+# src: spl-summoning.cc:2918
+You can't grow an oklob plant there.
+
+You can't grow an oklob plant there.
+%%%%
+# src: spl-summoning.cc:2934
+Something you can't see is occupying that space!
+
+Something you can't see is occupying that space!
+%%%%
+# src: spl-summoning.cc:2948
+An oklob plant grows from the ground.
+
+An oklob plant grows from the ground.
+%%%%
+# src: spl-summoning.cc:3006
+{0} has no space to call forth the wretched!
+
+{0} has no space to call forth the wretched!
+%%%%
+# src: spl-summoning.cc:3008
+{0} calls piteous wretches from the earth!
+
+{0} calls piteous wretches from the earth!
+%%%%
+# src: spl-summoning.cc:3061
+There is not enough space to conjure foxfire!
+
+There is not enough space to conjure foxfire!
+%%%%
+# src: spl-summoning.cc:3080
+{0} conjure{1} some {2}!
+
+{0} conjure{1} some {2}!
+%%%%
+# src: spl-summoning.cc:3108
+Flames leap up around you!
+
+Flames leap up around you!
+%%%%
+# src: spl-summoning.cc:3113
+There's no space to create foxfire here.
+
+There's no space to create foxfire here.
+%%%%
+# src: spl-summoning.cc:3172
+Another {0} is drawn to the feast!
+
+Another {0} is drawn to the feast!
+%%%%
+# src: spl-summoning.cc:3239
+Something unseen is already there!
+
+Something unseen is already there!
+%%%%
+# src: spl-summoning.cc:3271
+{0} send{1} a boulder barrelling forward!
+
+{0} send{1} a boulder barrelling forward!
+%%%%
+# src: spl-summoning.cc:3302
+You sublimate a sliver of {0} essence and reconstitute it in ice.
+
+You sublimate a sliver of {0} essence and reconstitute it in ice.
+%%%%
+# src: spl-summoning.cc:3395
+{0} sculpt{1} a pair of cannons out of ice!
+
+{0} sculpt{1} a pair of cannons out of ice!
+%%%%
+# src: spl-summoning.cc:3401
+{0} sculpt{1} a cannon out of ice!
+
+{0} sculpt{1} a cannon out of ice!
+%%%%
+# src: spl-summoning.cc:3460
+{0} is in the way!
+
+{0} is in the way!
+%%%%
+# src: spl-summoning.cc:3465
+There's no room!
+
+There's no room!
+%%%%
+# src: spl-summoning.cc:3476, spl-summoning.cc:3529
+Something prevents your mortar from forming!
+
+Something prevents your mortar from forming!
+%%%%
+# src: spl-summoning.cc:3546
+With a deafening crack, the ground splits apart in the path of {0} chthonic artillery!
+
+With a deafening crack, the ground splits apart in the path of {0} chthonic artillery!
+%%%%
+# src: spl-summoning.cc:3566
+A fragment of {0} is already outside their body!
+
+A fragment of {0} is already outside their body!
+%%%%
+# src: spl-summoning.cc:3585
+A fragment of {0} soul is dislodged from {1} body.
+
+A fragment of {0} soul is dislodged from {1} body.
+%%%%
+# src: spl-summoning.cc:3605
+There's no room for the soul wisp to form!
+
+There's no room for the soul wisp to form!
+%%%%
+# src: spl-summoning.cc:3647
+You continue winding your clockwork bee...
+
+You continue winding your clockwork bee...
+%%%%
+# src: spl-summoning.cc:3679
+Without a target, your clockwork bee falls to the ground.
+
+Without a target, your clockwork bee falls to the ground.
+%%%%
+# src: spl-summoning.cc:3692
+Without a target and with nowhere to land, your clockwork bee falls apart in a shower of cogs and coils.
+
+Without a target and with nowhere to land, your clockwork bee falls apart in a shower of cogs and coils.
+%%%%
+# src: spl-summoning.cc:3728
+With a metallic buzz, {0} clockwork bee launches itself at {1}.
+
+With a metallic buzz, {0} clockwork bee launches itself at {1}.
+%%%%
+# src: spl-summoning.cc:3738
+Your bee fails to deploy!
+
+Your bee fails to deploy!
+%%%%
+# src: spl-summoning.cc:3749
+You lock target on {0} and prepare to deploy your bee.
+
+You lock target on {0} and prepare to deploy your bee.
+%%%%
+# src: spl-summoning.cc:3758
+Your existing bee falls apart.
+
+Your existing bee falls apart.
+%%%%
+# src: spl-summoning.cc:3770
+{0} clockwork bee winds down and falls to the ground.
+
+{0} clockwork bee winds down and falls to the ground.
+%%%%
+# src: spl-summoning.cc:3800
+If you tried to rewind gears in your present state, you'd only break them.
+
+If you tried to rewind gears in your present state, you'd only break them.
+%%%%
+# src: spl-summoning.cc:3811
+You need a visible target to rewind your bee! (Use ctrl+direction or * direction to deconstruct it instead.)
+
+You need a visible target to rewind your bee! (Use ctrl+direction or * direction to deconstruct it instead.)
+%%%%
+# src: spl-summoning.cc:3821
+You lack sufficient magical power to recharge your bee.
+
+You lack sufficient magical power to recharge your bee.
+%%%%
+# src: spl-summoning.cc:3828
+{0} wind{1} {2} clockwork bee back up and it locks its sights upon {3}!
+
+{0} wind{1} {2} clockwork bee back up and it locks its sights upon {3}!
+%%%%
+# src: spl-summoning.cc:3861
+{0} clockwork bee locks its sights upon {1}.
+
+{0} clockwork bee locks its sights upon {1}.
+%%%%
+# src: spl-summoning.cc:3924
+You try to forge sawblades, but something it already there!
+
+You try to forge sawblades, but something it already there!
+%%%%
+# src: spl-summoning.cc:3948
+You forge a whirling saw of razor-sharp crystal.
+
+You forge a whirling saw of razor-sharp crystal.
+%%%%
+# src: spl-summoning.cc:3950
+You forge whirling saws of razor-sharp crystal.
+
+You forge whirling saws of razor-sharp crystal.
+%%%%
+# src: spl-summoning.cc:4058
+Something unseen prevents your spell from working!
+
+Something unseen prevents your spell from working!
+%%%%
+# src: spl-summoning.cc:4095
+A crocodile bursts forth beneath {0} and grabs {1} in its jaws!
+
+A crocodile bursts forth beneath {0} and grabs {1} in its jaws!
+%%%%
+# src: spl-summoning.cc:4118
+{0} dismount{1} {2} crocodile.
+
+{0} dismount{1} {2} crocodile.
+%%%%
+# src: spl-summoning.cc:4188
+Your paragon expends all of its energy in an overwhelming flurry of blows!
+
+Your paragon expends all of its energy in an overwhelming flurry of blows!
+%%%%
+# src: spl-summoning.cc:4246
+You craft a gleaming metal champion and it leaps into the fray!
+
+You craft a gleaming metal champion and it leaps into the fray!
+%%%%
+# src: spl-summoning.cc:4307
+Your paragon attacks with you!
+
+Your paragon attacks with you!
+%%%%
+# src: spl-summoning.cc:4340
+Your paragon has reached its maximum power!
+
+Your paragon has reached its maximum power!
+%%%%
+# src: spl-summoning.cc:4342
+Your paragon is now ready to unleash a masterful attack.
+
+Your paragon is now ready to unleash a masterful attack.
+%%%%
+# src: spl-summoning.cc:4368
+A lumbering aparatus takes shape within a cloud of fumes.
+
+A lumbering aparatus takes shape within a cloud of fumes.
+%%%%
+# src: spl-summoning.cc:4382
+The potion freezes solid before it can reach you!
+
+The potion freezes solid before it can reach you!
+%%%%
+# src: spl-summoning.cc:4387
+You sigh wistfully at the memory of the taste.
+
+You sigh wistfully at the memory of the taste.
+%%%%
+# src: spl-summoning.cc:4415
+Mmmm... tastes like {0}.
+
+Mmmm... tastes like {0}.
+%%%%
+# src: spl-summoning.cc:4428
+You extract {0}magical energy from the potion.
+
+You extract {0}magical energy from the potion.
+%%%%
+# src: spl-summoning.cc:4466
+{0} finishes brewing potions and dispenses them!
+
+{0} finishes brewing potions and dispenses them!
+%%%%
+# src: spl-summoning.cc:4474
+But you're too far away!
+
+But you're too far away!
+%%%%
+# src: spl-summoning.cc:4491
+{0} collapses with a clattering noise.
+
+{0} collapses with a clattering noise.
+%%%%
+# src: spl-summoning.cc:4514
+{0} construct{1} an explosive harbinger and set it loose.
+
+{0} construct{1} an explosive harbinger and set it loose.
+%%%%
+# src: spl-summoning.cc:4535
+{0} deploys a bomblet.
+
+{0} deploys a bomblet.
+%%%%
+# src: spl-summoning.cc:4580
+{0} command{1} {2} explosives to detonate!
+
+{0} command{1} {2} explosives to detonate!
+%%%%
+# src: spl-summoning.cc:4690
+You construct a shell of ice in front of yourself.
+
+You construct a shell of ice in front of yourself.
+%%%%
+# src: spl-summoning.cc:4693
+{0} constructs a shell of ice in front of {1}.
+
+{0} constructs a shell of ice in front of {1}.
+%%%%
+# src: spl-summoning.cc:4743
+A rock-encrusted egg appears nearby and begins to stir.
+
+A rock-encrusted egg appears nearby and begins to stir.
+%%%%
+# src: spl-summoning.cc:4773
+You forge a skittering defender to stand by your side.
+
+You forge a skittering defender to stand by your side.
+%%%%
+# src: spl-summoning.cc:4778
+{0} forges a skittering defender to stand by {1} side.
+
+{0} forges a skittering defender to stand by {1} side.
+%%%%
+# src: spl-summoning.cc:4814
+You condense your magic into a crackling blade!
+
+You condense your magic into a crackling blade!
+%%%%
+# src: spl-transloc.cc:147
+You feel jittery for a moment.
+
+You feel jittery for a moment.
+%%%%
+# src: spl-transloc.cc:172
+You jump in place.
+
+You jump in place.
+%%%%
+# src: spl-transloc.cc:205
+You jump through the air!
+
+You jump through the air!
+%%%%
+# src: spl-transloc.cc:246
+Cancelling {0} due to HUP.
+
+Cancelling {0} due to HUP.
+%%%%
+# src: spl-transloc.cc:267
+You cannot {0} away from {1}!
+
+You cannot {0} away from {1}!
+%%%%
+# src: spl-transloc.cc:276
+You cannot {0} closer to {1}!
+
+You cannot {0} closer to {1}!
+%%%%
+# src: spl-transloc.cc:285
+You can't {0} into that!
+
+You can't {0} into that!
+%%%%
+# src: spl-transloc.cc:292
+You can't {0} onto {1}!
+
+You can't {0} onto {1}!
+%%%%
+# src: spl-transloc.cc:346
+Please don't blink into the map border.
+
+Please don't blink into the map border.
+%%%%
+# src: spl-transloc.cc:353
+Please don't try to blink into monsters.
+
+Please don't try to blink into monsters.
+%%%%
+# src: spl-transloc.cc:471, spl-transloc.cc:1710
+That's out of range!
+
+That's out of range!
+%%%%
+# src: spl-transloc.cc:485
+You tried to hop, but there was no room to land!
+
+You tried to hop, but there was no room to land!
+%%%%
+# src: spl-transloc.cc:494
+Boing!
+
+Boing!
+%%%%
+# src: spl-transloc.cc:719
+You are hurled out of the way!
+
+You are hurled out of the way!
+%%%%
+# src: spl-transloc.cc:785
+{0} is immovably fixed there.
+
+{0} is immovably fixed there.
+%%%%
+# src: spl-transloc.cc:802
+You charge forward in eerie silence!
+
+You charge forward in eerie silence!
+%%%%
+# src: spl-transloc.cc:804
+You charge forward with an electric crackle!
+
+You charge forward with an electric crackle!
+%%%%
+# src: spl-transloc.cc:813
+...but somehow remain{0} in the same place.
+
+...but somehow remain{0} in the same place.
+%%%%
+# src: spl-transloc.cc:902
+You feel the Orb interfering with your translocation!
+
+You feel the Orb interfering with your translocation!
+%%%%
+# src: spl-transloc.cc:917
+Oops! There was something there already!
+
+Oops! There was something there already!
+%%%%
+# src: spl-transloc.cc:986
+You feel space start to destabilise around you!
+
+You feel space start to destabilise around you!
+%%%%
+# src: spl-transloc.cc:988
+You feel a distressing malevolence running through your instability!
+
+You feel a distressing malevolence running through your instability!
+%%%%
+# src: spl-transloc.cc:990
+You feel strangely unstable.
+
+You feel strangely unstable.
+%%%%
+# src: spl-transloc.cc:996
+You feel the power of the Abyss delaying your translocation{0}!
+
+You feel the power of the Abyss delaying your translocation{0}!
+%%%%
+# src: spl-transloc.cc:1002
+You feel the Orb delaying your translocation!
+
+You feel the Orb delaying your translocation!
+%%%%
+# src: spl-transloc.cc:1060
+Your surroundings flicker for a moment.
+
+Your surroundings flicker for a moment.
+%%%%
+# src: spl-transloc.cc:1065
+Your surroundings seem slightly different.
+
+Your surroundings seem slightly different.
+%%%%
+# src: spl-transloc.cc:1070
+Your surroundings suddenly seem different.
+
+Your surroundings suddenly seem different.
+%%%%
+# src: spl-transloc.cc:1127
+Controlled teleport interrupted by HUP signal, cancelling teleport.
+
+Controlled teleport interrupted by HUP signal, cancelling teleport.
+%%%%
+# src: spl-transloc.cc:1145
+Even you can't go there right now. Sorry!
+
+Even you can't go there right now. Sorry!
+%%%%
+# src: spl-transloc.cc:1274
+You are hurled through space towards {0} monster{1}!
+
+You are hurled through space towards {0} monster{1}!
+%%%%
+# src: spl-transloc.cc:1295
+{0} tunnels through space-time and arrives with you!
+
+{0} tunnels through space-time and arrives with you!
+%%%%
+# src: spl-transloc.cc:1398
+You feel the abyssal rune grow more distant.
+
+You feel the abyssal rune grow more distant.
+%%%%
+# src: spl-transloc.cc:1426
+You create a dimensional link between your ranged weaponry and {0}.
+
+You create a dimensional link between your ranged weaponry and {0}.
+%%%%
+# src: spl-transloc.cc:1495
+You can't see anything to attack.
+
+You can't see anything to attack.
+%%%%
+# src: spl-transloc.cc:1497
+You can't see anything you can safely attack.
+
+You can't see anything you can safely attack.
+%%%%
+# src: spl-transloc.cc:1519
+Space folds impossibly around {0} blade!
+
+Space folds impossibly around {0} blade!
+%%%%
+# src: spl-transloc.cc:1521
+Space momentarily warps into an impossible shape!
+
+Space momentarily warps into an impossible shape!
+%%%%
+# src: spl-transloc.cc:1591
+You don't see anything to apport there.
+
+You don't see anything to apport there.
+%%%%
+# src: spl-transloc.cc:1599
+You cannot apport that!
+
+You cannot apport that!
+%%%%
+# src: spl-transloc.cc:1640
+Not with that terrain in the way!
+
+Not with that terrain in the way!
+%%%%
+# src: spl-transloc.cc:1683
+Yoink! You pull the item{0} {1}towards yourself.
+
+Yoink! You pull the item{0} {1}towards yourself.
+%%%%
+# src: spl-transloc.cc:1702
+A magic seal in the Gauntlet prevents you from opening a passage!
+
+A magic seal in the Gauntlet prevents you from opening a passage!
+%%%%
+# src: spl-transloc.cc:1716
+You can't create a passage there!
+
+You can't create a passage there!
+%%%%
+# src: spl-transloc.cc:1734
+Creating a passage of Golubria requires sufficient empty space.
+
+Creating a passage of Golubria requires sufficient empty space.
+%%%%
+# src: spl-transloc.cc:1785
+The air shimmers briefly around you.
+
+The air shimmers briefly around you.
+%%%%
+# src: spl-transloc.cc:1857
+You rattle the tambourine.
+
+You rattle the tambourine.
+%%%%
+# src: spl-transloc.cc:1859
+Waves of gravity draw inward{0}{1}.
+
+Waves of gravity draw inward{0}{1}.
+%%%%
+# src: spl-transloc.cc:1887
+{0} is pinned by gravity.
+
+{0} is pinned by gravity.
+%%%%
+# src: spl-transloc.cc:1952
+{0} {1} suddenly forward!
+
+{0} {1} suddenly forward!
+%%%%
+# src: spl-transloc.cc:1992
+{0} is attracted toward you.
+
+{0} is attracted toward you.
+%%%%
+# src: spl-transloc.cc:2051
+You speak a word of chaos!
+
+You speak a word of chaos!
+%%%%
+# src: spl-transloc.cc:2082
+You see nothing there to target!
+
+You see nothing there to target!
+%%%%
+# src: spl-transloc.cc:2095
+You cannot blinkbolt away from {0}!
+
+You cannot blinkbolt away from {0}!
+%%%%
+# src: spl-transloc.cc:2103
+You cannot blinkbolt closer to {0}!
+
+You cannot blinkbolt closer to {0}!
+%%%%
+# src: spl-transloc.cc:2277
+Space begins to contract around you, but something blocks your path.
+
+Space begins to contract around you, but something blocks your path.
+%%%%
+# src: spl-transloc.cc:2282
+Space contracts around you and {0} and then re-expands violently!
+
+Space contracts around you and {0} and then re-expands violently!
+%%%%
+# src: spl-transloc.cc:2406
+Gravity reorients to the {0}!
+
+Gravity reorients to the {0}!
+%%%%
+# src: spl-transloc.cc:2586
+You pounce on {0} with bestial fury!
+
+You pounce on {0} with bestial fury!
+%%%%
+# src: spl-util.cc:374
+Spell assigned to '{0}'.
+
+Spell assigned to '{0}'.
+%%%%
+# src: spl-util.cc:379
+(You may use Imbue Servitor from the <w>{0}</w>bility menu to change which spell your servitor casts.)
+
+(You may use Imbue Servitor from the <w>{0}</w>bility menu to change which spell your servitor casts.)
+%%%%
+# src: spl-util.cc:386
+(You may use Imprint Weapon from the <w>{0}</w>bility menu to change which weapon your Paragon wields.)
+
+(You may use Imprint Weapon from the <w>{0}</w>bility menu to change which weapon your Paragon wields.)
+%%%%
+# src: spl-util.cc:430
+Your memory of {0} unravels.
+
+Your memory of {0} unravels.
+%%%%
+# src: spl-vortex.cc:132
+A great freezing vortex {0}.
+
+A great freezing vortex {0}.
+%%%%
+# src: spl-vortex.cc:318
+A tree falls to the furious winds!
+
+A tree falls to the furious winds!
+%%%%
+# src: spl-vortex.cc:366
+The freezing vortex lifts you up.
+
+The freezing vortex lifts you up.
+%%%%
+# src: spl-vortex.cc:471
+Careful! You are now flying above {0}.
+
+Careful! You are now flying above {0}.
+%%%%

@@ -1,0 +1,1718 @@
+# 자동 생성: tools/extract_messages.py (DCSS 0.35.0 C++ 소스)
+# 값(value)은 영문 원문. 번역은 translations/ko/strings/ 의 같은 파일에 작성.
+%%%%
+# src: attitude-change.cc:265
+{0} stares at you suspiciously for a moment, then relaxes.
+
+{0} stares at you suspiciously for a moment, then relaxes.
+%%%%
+# src: attitude-change.cc:272
+{0} trembles before you.
+
+{0} trembles before you.
+%%%%
+# src: behold.cc:32
+You are mesmerised by {0}!
+
+You are mesmerised by {0}!
+%%%%
+# src: behold.cc:134
+You can no longer hear {0} singing!
+
+You can no longer hear {0} singing!
+%%%%
+# src: behold.cc:136
+The silence clears your mind.
+
+The silence clears your mind.
+%%%%
+# src: behold.cc:139
+{0} stops singing.
+
+{0} stops singing.
+%%%%
+# src: behold.cc:143
+{0} loses {1} grip on your mind.
+
+{0} loses {1} grip on your mind.
+%%%%
+# src: behold.cc:204
+You are no longer mesmerised.
+
+You are no longer mesmerised.
+%%%%
+# src: dactions.cc:213
+{0} returns to the mists of memory.
+
+{0} returns to the mists of memory.
+%%%%
+# src: dactions.cc:244
+{0} departs this earthly plane.
+
+{0} departs this earthly plane.
+%%%%
+# src: dactions.cc:312
+Pikel's spell is broken, but his former {0} can only feel hate for you!
+
+Pikel's spell is broken, but his former {0} can only feel hate for you!
+%%%%
+# src: dactions.cc:320
+With Pikel's spell broken, his former {0} freedom.
+
+With Pikel's spell broken, his former {0} freedom.
+%%%%
+# src: dactions.cc:493
+The hog vanishes!
+
+The hog vanishes!
+%%%%
+# src: ghost.cc:1295
+Saving ghost: {0}
+
+Saving ghost: {0}
+%%%%
+# src: mon-abil.cc:100
+{0} is empowered by the presence of the orb!
+
+{0} is empowered by the presence of the orb!
+%%%%
+# src: mon-abil.cc:277
+{0} separates from {1}.
+
+{0} separates from {1}.
+%%%%
+# src: mon-abil.cc:281
+{0} splits.
+
+{0} splits.
+%%%%
+# src: mon-abil.cc:388
+Two slime creatures merge to form {0}.
+
+Two slime creatures merge to form {0}.
+%%%%
+# src: mon-abil.cc:394
+Something merges into {0}, and it vanishes!
+
+Something merges into {0}, and it vanishes!
+%%%%
+# src: mon-abil.cc:408
+{0} merges with something you can't see.
+
+{0} merges with something you can't see.
+%%%%
+# src: mon-abil.cc:646
+A slime creature is ejected from {0} body as it begins to warp and change.
+
+A slime creature is ejected from {0} body as it begins to warp and change.
+%%%%
+# src: mon-abil.cc:651
+{0} slime creatures are ejected from {1} body as it begins to warp and change.
+
+{0} slime creatures are ejected from {1} body as it begins to warp and change.
+%%%%
+# src: mon-abil.cc:722
+{0} writhes{1} as voices assail {2} {3}.
+
+{0} writhes{1} as voices assail {2} {3}.
+%%%%
+# src: mon-abil.cc:884
+{0} sacrifices itself to reknit {1}!
+
+{0} sacrifices itself to reknit {1}!
+%%%%
+# src: mon-abil.cc:890
+{0} assumes the form of {1}{2}!
+
+{0} assumes the form of {1}{2}!
+%%%%
+# src: mon-abil.cc:933
+Jet-black ravens fly out from beneath {0} foliage!
+
+Jet-black ravens fly out from beneath {0} foliage!
+%%%%
+# src: mon-abil.cc:938
+Angry insects surge out from beneath {0} foliage!
+
+Angry insects surge out from beneath {0} foliage!
+%%%%
+# src: mon-abil.cc:1014
+{0} cracks slightly.
+
+{0} cracks slightly.
+%%%%
+# src: mon-abil.cc:1019
+{0} shakes eagerly.
+
+{0} shakes eagerly.
+%%%%
+# src: mon-abil.cc:1025
+{0} hatches with a roar like a landslide!
+
+{0} hatches with a roar like a landslide!
+%%%%
+# src: mon-abil.cc:1092
+{0} absorbs {1} nearby slime creatures and {2}.
+
+{0} absorbs {1} nearby slime creatures and {2}.
+%%%%
+# src: mon-abil.cc:1097
+{0} absorbs a nearby slime creature and {1}.
+
+{0} absorbs a nearby slime creature and {1}.
+%%%%
+# src: mon-abil.cc:1233
+{0} flows with the water.
+
+{0} flows with the water.
+%%%%
+# src: mon-abil.cc:1257
+{0} flows through the trees.
+
+{0} flows through the trees.
+%%%%
+# src: mon-abil.cc:1313
+{0} is distracted by {1}.
+
+{0} is distracted by {1}.
+%%%%
+# src: mon-abil.cc:1440
+{0} ignites a memory of {1}{2}.
+
+{0} ignites a memory of {1}{2}.
+%%%%
+# src: mon-abil.cc:1513
+{0} glows brighter.
+
+{0} glows brighter.
+%%%%
+# src: mon-abil.cc:1528
+{0} blazes with a fierce heat.
+
+{0} blazes with a fierce heat.
+%%%%
+# src: mon-abil.cc:1540
+The solar flare engulfs {0}{1}.
+
+The solar flare engulfs {0}{1}.
+%%%%
+# src: mon-abil.cc:1603
+You feel the power of Zot begin to gather its forces!
+
+You feel the power of Zot begin to gather its forces!
+%%%%
+# src: mon-abil.cc:1759
+{0} raises briars to defend itself!
+
+{0} raises briars to defend itself!
+%%%%
+# src: mon-act.cc:200, mon-act.cc:1678
+{0} is stunned by your conviction and fails to attack.
+
+{0} is stunned by your conviction and fails to attack.
+%%%%
+# src: mon-act.cc:234, mon-act.cc:1685
+You redirect {0}'s attack!
+
+You redirect {0}'s attack!
+%%%%
+# src: mon-act.cc:833
+{0} swoops through the air toward {1}!
+
+{0} swoops through the air toward {1}!
+%%%%
+# src: mon-act.cc:839
+{0} slips past {1}!
+
+{0} slips past {1}!
+%%%%
+# src: mon-act.cc:920
+{0} crumbles as it rolls away.
+
+{0} crumbles as it rolls away.
+%%%%
+# src: mon-act.cc:930
+{0} slams into {1} and falls apart!
+
+{0} slams into {1} and falls apart!
+%%%%
+# src: mon-act.cc:985
+{0} crushes {1} against {2} and falls apart!
+
+{0} crushes {1} against {2} and falls apart!
+%%%%
+# src: mon-act.cc:1000
+{0} crumbles against {1}.
+
+{0} crumbles against {1}.
+%%%%
+# src: mon-act.cc:1034
+{0} is abraded by the {1} and falls apart.
+
+{0} is abraded by the {1} and falls apart.
+%%%%
+# src: mon-act.cc:1096
+{0} sinks back into the magma.
+
+{0} sinks back into the magma.
+%%%%
+# src: mon-act.cc:1121
+sinks back into the magma.
+
+sinks back into the magma.
+%%%%
+# src: mon-act.cc:1146
+{0} core grows cold and it stops moving.
+
+{0} core grows cold and it stops moving.
+%%%%
+# src: mon-act.cc:1156
+{0} core flares to life once more.
+
+{0} core flares to life once more.
+%%%%
+# src: mon-act.cc:1241
+{0} flashes!
+
+{0} flashes!
+%%%%
+# src: mon-act.cc:1405
+{0} violently releases its spores.
+
+{0} violently releases its spores.
+%%%%
+# src: mon-act.cc:1432
+{0} is dazed by the spores.
+
+{0} is dazed by the spores.
+%%%%
+# src: mon-act.cc:1434
+You are dazed by the spores!
+
+You are dazed by the spores!
+%%%%
+# src: mon-act.cc:1504
+{0} zaps a wand.
+
+{0} zaps a wand.
+%%%%
+# src: mon-act.cc:1507
+You hear a zap.
+
+You hear a zap.
+%%%%
+# src: mon-act.cc:1750, mon-act.cc:1755
+for monster '{0}' consumed no energy
+
+for monster '{0}' consumed no energy
+%%%%
+# src: mon-act.cc:2030
+Monster {0} became detached from env.mgrid in handle_monster_move() loop
+
+Monster {0} became detached from env.mgrid in handle_monster_move() loop
+%%%%
+# src: mon-act.cc:2041
+Monster {0} re-attached itself to env.mgrid in handle_monster_move() loop
+
+Monster {0} re-attached itself to env.mgrid in handle_monster_move() loop
+%%%%
+# src: mon-act.cc:2075
+{0} crackles loudly.
+
+{0} crackles loudly.
+%%%%
+# src: mon-act.cc:2079
+You hear a loud crackle.
+
+You hear a loud crackle.
+%%%%
+# src: mon-act.cc:2143
+{0} returns to your side.
+
+{0} returns to your side.
+%%%%
+# src: mon-act.cc:2285
+{0} searing ray is interrupted.
+
+{0} searing ray is interrupted.
+%%%%
+# src: mon-act.cc:2308
+{0} is distracted by your dazzling golden aura.
+
+{0} is distracted by your dazzling golden aura.
+%%%%
+# src: mon-act.cc:2534
+Something you can't see is thrashing in a web.
+
+Something you can't see is thrashing in a web.
+%%%%
+# src: mon-act.cc:2536
+{0} struggles to get unstuck from the web.
+
+{0} struggles to get unstuck from the web.
+%%%%
+# src: mon-act.cc:2542
+{0} tears free of the web.
+
+{0} tears free of the web.
+%%%%
+# src: mon-act.cc:2551
+Something wriggles in the net.
+
+Something wriggles in the net.
+%%%%
+# src: mon-act.cc:2553
+{0} struggles against the net.
+
+{0} struggles against the net.
+%%%%
+# src: mon-act.cc:2573
+The net rips apart, and {0} comes free!
+
+The net rips apart, and {0} comes free!
+%%%%
+# src: mon-act.cc:2577
+All of a sudden the net rips apart!
+
+All of a sudden the net rips apart!
+%%%%
+# src: mon-act.cc:2621
+You feel yourself growing ill in the presence of {0}.
+
+You feel yourself growing ill in the presence of {0}.
+%%%%
+# src: mon-act.cc:2687
+{0} watery aura covers {1}.
+
+{0} watery aura covers {1}.
+%%%%
+# src: mon-act.cc:2822
+{0} leaves your sight.
+
+{0} leaves your sight.
+%%%%
+# src: mon-act.cc:2939
+{0} splits in two!
+
+{0} splits in two!
+%%%%
+# src: mon-act.cc:2942
+You hear a squelching noise.
+
+You hear a squelching noise.
+%%%%
+# src: mon-act.cc:2994, mon-act.cc:3657
+You hear a{0} slurping noise.
+
+You hear a{0} slurping noise.
+%%%%
+# src: mon-act.cc:3146
+Something unseen {0}
+
+Something unseen {0}
+%%%%
+# src: mon-act.cc:3839
+{0} struggles to escape constriction.
+
+{0} struggles to escape constriction.
+%%%%
+# src: mon-act.cc:3893
+The door bursts into shrapnel!
+
+The door bursts into shrapnel!
+%%%%
+# src: mon-act.cc:3897
+{0} bursts through the door, destroying it!
+
+{0} bursts through the door, destroying it!
+%%%%
+# src: mon-act.cc:3921
+The door mysteriously vanishes.
+
+The door mysteriously vanishes.
+%%%%
+# src: mon-act.cc:3925
+{0} eats the door!
+
+{0} eats the door!
+%%%%
+# src: mon-act.cc:3976
+{0} rages.
+
+{0} rages.
+%%%%
+# src: mon-act.cc:4006, mon-act.cc:4022, monster.cc:5606
+{0} flops around on dry land!
+
+{0} flops around on dry land!
+%%%%
+# src: mon-act.cc:4135
+{0} falters for a moment.
+
+{0} falters for a moment.
+%%%%
+# src: mon-act.cc:4152
+{0} knocks down a tree!
+
+{0} knocks down a tree!
+%%%%
+# src: mon-act.cc:4305
+stealth: {0}
+
+stealth: {0}
+%%%%
+# src: mon-aura.cc:44
+Being near {0} leaves you feeling lethargic.
+
+Being near {0} leaves you feeling lethargic.
+%%%%
+# src: mon-aura.cc:54
+{0} gaze reveals you to all!
+
+{0} gaze reveals you to all!
+%%%%
+# src: mon-behv.cc:838
+It's been too long! Stop travelling.
+
+It's been too long! Stop travelling.
+%%%%
+# src: mon-behv.cc:1185
+{0} attack snaps {1} out of {2} fear.
+
+{0} attack snaps {1} out of {2} fear.
+%%%%
+# src: mon-behv.cc:1246
+{0} snaps out of {1} daze.
+
+{0} snaps out of {1} daze.
+%%%%
+# src: mon-behv.cc:1525
+{0} passes through the gate.
+
+{0} passes through the gate.
+%%%%
+# src: mon-behv.cc:1545
+The shaft crumbles and collapses.
+
+The shaft crumbles and collapses.
+%%%%
+# src: mon-clone.cc:121
+{0} seems to step out of {1}!
+
+{0} seems to step out of {1}!
+%%%%
+# src: mon-clone.cc:126
+{0} seems to draw {1} out of {2}!
+
+{0} seems to draw {1} out of {2}!
+%%%%
+# src: mon-clone.cc:216
+Suddenly you stand beside yourself.
+
+Suddenly you stand beside yourself.
+%%%%
+# src: mon-clone.cc:218
+There is a horrible, sudden wrenching feeling in your soul!
+
+There is a horrible, sudden wrenching feeling in your soul!
+%%%%
+# src: mon-clone.cc:389
+{0} is duplicated!
+
+{0} is duplicated!
+%%%%
+# src: mon-ench.cc:317
+You {0}detect the {1} {2}.
+
+You {0}detect the {1} {2}.
+%%%%
+# src: mon-ench.cc:434
+{0} is no longer in a wild frenzy.
+
+{0} is no longer in a wild frenzy.
+%%%%
+# src: mon-ench.cc:456, mon-ench.cc:695
+{0} is no longer berserk.
+
+{0} is no longer berserk.
+%%%%
+# src: mon-ench.cc:471
+{0} looks more energetic.
+
+{0} looks more energetic.
+%%%%
+# src: mon-ench.cc:482
+{0} divine vigour fades away.
+
+{0} divine vigour fades away.
+%%%%
+# src: mon-ench.cc:488, mon-ench.cc:497
+{0} is no longer moving quickly.
+
+{0} is no longer moving quickly.
+%%%%
+# src: mon-ench.cc:495
+{0} slows down.
+
+{0} slows down.
+%%%%
+# src: mon-ench.cc:506
+{0} becomes audible again.
+
+{0} becomes audible again.
+%%%%
+# src: mon-ench.cc:508
+As {0} {1}, the sound returns.
+
+As {0} {1}, the sound returns.
+%%%%
+# src: mon-ench.cc:516
+{0} no longer looks unusually strong.
+
+{0} no longer looks unusually strong.
+%%%%
+# src: mon-ench.cc:521
+{0} is no longer moving slowly.
+
+{0} is no longer moving slowly.
+%%%%
+# src: mon-ench.cc:527
+{0} is no longer overcome with frustration.
+
+{0} is no longer overcome with frustration.
+%%%%
+# src: mon-ench.cc:532
+{0} is no longer paralysed.
+
+{0} is no longer paralysed.
+%%%%
+# src: mon-ench.cc:539
+{0} is no longer petrified.
+
+{0} is no longer petrified.
+%%%%
+# src: mon-ench.cc:582
+{0} seems less confused.
+
+{0} seems less confused.
+%%%%
+# src: mon-ench.cc:599
+{0} appears from thin air!
+
+{0} appears from thin air!
+%%%%
+# src: mon-ench.cc:615
+{0} is no longer {1}.
+
+{0} is no longer {1}.
+%%%%
+# src: mon-ench.cc:620
+You can {0} detect {1}.
+
+You can {0} detect {1}.
+%%%%
+# src: mon-ench.cc:666
+{0} stops glowing.
+
+{0} stops glowing.
+%%%%
+# src: mon-ench.cc:669
+{0} stops glowing and disappears.
+
+{0} stops glowing and disappears.
+%%%%
+# src: mon-ench.cc:679
+{0} stops burning.
+
+{0} stops burning.
+%%%%
+# src: mon-ench.cc:685
+{0} looks more healthy.
+
+{0} looks more healthy.
+%%%%
+# src: mon-ench.cc:703
+You lose your grip on {0} soul.
+
+You lose your grip on {0} soul.
+%%%%
+# src: mon-ench.cc:717
+{0} is no longer liquefying the ground.
+
+{0} is no longer liquefying the ground.
+%%%%
+# src: mon-ench.cc:727
+{0} is no longer dazed.
+
+{0} is no longer dazed.
+%%%%
+# src: mon-ench.cc:732
+{0} inner flame fades away.
+
+{0} inner flame fades away.
+%%%%
+# src: mon-ench.cc:739
+{0} is no longer mute.
+
+{0} is no longer mute.
+%%%%
+# src: mon-ench.cc:744
+{0} is no longer blind.
+
+{0} is no longer blind.
+%%%%
+# src: mon-ench.cc:752
+{0} is no longer stupefied.
+
+{0} is no longer stupefied.
+%%%%
+# src: mon-ench.cc:760
+{0} is no longer mad.
+
+{0} is no longer mad.
+%%%%
+# src: mon-ench.cc:768
+{0} is no longer regenerating.
+
+{0} is no longer regenerating.
+%%%%
+# src: mon-ench.cc:773
+{0} is no longer strong-willed.
+
+{0} is no longer strong-willed.
+%%%%
+# src: mon-ench.cc:801
+{0} is no longer weakened.
+
+{0} is no longer weakened.
+%%%%
+# src: mon-ench.cc:806
+{0} toxic aura wanes.
+
+{0} toxic aura wanes.
+%%%%
+# src: mon-ench.cc:811
+{0} is no longer more vulnerable to fire.
+
+{0} is no longer more vulnerable to fire.
+%%%%
+# src: mon-ench.cc:820
+{0} is no longer more vulnerable to poison.
+
+{0} is no longer more vulnerable to poison.
+%%%%
+# src: mon-ench.cc:825
+{0} is no longer unusually agile.
+
+{0} is no longer unusually agile.
+%%%%
+# src: mon-ench.cc:830
+{0} is no longer encased in ice.
+
+{0} is no longer encased in ice.
+%%%%
+# src: mon-ench.cc:835
+{0} sign of ruin fades away.
+
+{0} sign of ruin fades away.
+%%%%
+# src: mon-ench.cc:840
+{0} is no longer being sapped.
+
+{0} is no longer being sapped.
+%%%%
+# src: mon-ench.cc:845
+{0} is no longer corroded.
+
+{0} is no longer corroded.
+%%%%
+# src: mon-ench.cc:850
+{0} seems less drained.
+
+{0} seems less drained.
+%%%%
+# src: mon-ench.cc:855
+{0} is no longer deflecting missiles.
+
+{0} is no longer deflecting missiles.
+%%%%
+# src: mon-ench.cc:860
+{0} is no longer unusually resistant.
+
+{0} is no longer unusually resistant.
+%%%%
+# src: mon-ench.cc:865
+{0} seems less brilliant.
+
+{0} seems less brilliant.
+%%%%
+# src: mon-ench.cc:870
+{0} loses the glow of perfection.
+
+{0} loses the glow of perfection.
+%%%%
+# src: mon-ench.cc:875
+{0} soul is no longer bound.
+
+{0} soul is no longer bound.
+%%%%
+# src: mon-ench.cc:880
+{0} is no longer infested.
+
+{0} is no longer infested.
+%%%%
+# src: mon-ench.cc:891
+The zombie hands constricting {0} return to the earth.
+
+The zombie hands constricting {0} return to the earth.
+%%%%
+# src: mon-ench.cc:896
+The roots constricting {0} sink back into the ground.
+
+The roots constricting {0} sink back into the ground.
+%%%%
+# src: mon-ench.cc:912
+{0} finishes expelling the {1} from {2} {3}.
+
+{0} finishes expelling the {1} from {2} {3}.
+%%%%
+# src: mon-ench.cc:923
+{0} stops rolling and uncurls.
+
+{0} stops rolling and uncurls.
+%%%%
+# src: mon-ench.cc:928
+{0} no longer looks unusually toxic.
+
+{0} no longer looks unusually toxic.
+%%%%
+# src: mon-ench.cc:936
+{0} lost momentum returns!
+
+{0} lost momentum returns!
+%%%%
+# src: mon-ench.cc:960
+{0} shapes itself into a furious {1}!
+
+{0} shapes itself into a furious {1}!
+%%%%
+# src: mon-ench.cc:979
+{0} is freed from {1} curse.
+
+{0} is freed from {1} curse.
+%%%%
+# src: mon-ench.cc:1010
+{0} turns {1} attention back to you.
+
+{0} turns {1} attention back to you.
+%%%%
+# src: mon-ench.cc:1022
+The grapnel comes loose from {0}.
+
+The grapnel comes loose from {0}.
+%%%%
+# src: mon-ench.cc:1027
+{0} looks more stable.
+
+{0} looks more stable.
+%%%%
+# src: mon-ench.cc:1032
+{0} is no longer laced with chaos.
+
+{0} is no longer laced with chaos.
+%%%%
+# src: mon-ench.cc:1039
+{0} wakes up again.
+
+{0} wakes up again.
+%%%%
+# src: mon-ench.cc:1046
+{0} memory burns away to nothing.
+
+{0} memory burns away to nothing.
+%%%%
+# src: mon-ench.cc:1054
+{0} is no longer touched by paradox.
+
+{0} is no longer touched by paradox.
+%%%%
+# src: mon-ench.cc:1067
+The ward upon {0} fades away.
+
+The ward upon {0} fades away.
+%%%%
+# src: mon-ench.cc:1072
+{0} spells are no longer diminished.
+
+{0} spells are no longer diminished.
+%%%%
+# src: mon-ench.cc:1077
+{0} magic is no longer disrupted.
+
+{0} magic is no longer disrupted.
+%%%%
+# src: mon-ench.cc:1082
+{0} dark mirror aura disappears.
+
+{0} dark mirror aura disappears.
+%%%%
+# src: mon-ench.cc:1092
+{0} is no longer exposed.
+
+{0} is no longer exposed.
+%%%%
+# src: mon-ench.cc:1097
+{0} stops stampeding.
+
+{0} stops stampeding.
+%%%%
+# src: mon-ench.cc:1107
+{0} divine shield fades away.
+
+{0} divine shield fades away.
+%%%%
+# src: mon-ench.cc:1115
+{0} is no longer glowing with power.
+
+{0} is no longer glowing with power.
+%%%%
+# src: mon-ench.cc:1121
+{0} is no longer insubstantial
+
+{0} is no longer insubstantial
+%%%%
+# src: mon-ench.cc:1251
+The pull of {0} song draws you forwards.
+
+The pull of {0} song draws you forwards.
+%%%%
+# src: mon-ench.cc:1297
+The shadowy forms in the deep grow still as others approach.
+
+The shadowy forms in the deep grow still as others approach.
+%%%%
+# src: mon-ench.cc:1316
+Shadowy forms rise from the deep at {0} song!
+
+Shadowy forms rise from the deep at {0} song!
+%%%%
+# src: mon-ench.cc:1528
+The flames covering {0} go out.
+
+The flames covering {0} go out.
+%%%%
+# src: mon-ench.cc:1598
+{0} suddenly becomes enraged!
+
+{0} suddenly becomes enraged!
+%%%%
+# src: mon-ench.cc:1600
+You hear a distant and violent thrashing sound.
+
+You hear a distant and violent thrashing sound.
+%%%%
+# src: mon-ench.cc:1613
+{0} writhes!
+
+{0} writhes!
+%%%%
+# src: mon-ench.cc:1657
+The winds around {0} start to calm down.
+
+The winds around {0} start to calm down.
+%%%%
+# src: mon-ench.cc:1668
+{0} is seared!
+
+{0} is seared!
+%%%%
+# src: mon-ench.cc:1683
+{0} chant is interrupted.
+
+{0} chant is interrupted.
+%%%%
+# src: mon-ench.cc:1703
+{0} stops winding {1} clockwork bee.
+
+{0} stops winding {1} clockwork bee.
+%%%%
+# src: mon-ench.cc:1713
+{0} continues winding {1} clockwork bee....
+
+{0} continues winding {1} clockwork bee....
+%%%%
+# src: mon-ench.cc:1733
+{0} gasps for air!
+
+{0} gasps for air!
+%%%%
+# src: mon-ench.cc:1776
+The winds around {0} calm down.
+
+The winds around {0} calm down.
+%%%%
+# src: mon-ench.cc:1788
+{0} song is interrupted.
+
+{0} song is interrupted.
+%%%%
+# src: mon-ench.cc:1814
+{0} is no longer haunted by guilt.
+
+{0} is no longer haunted by guilt.
+%%%%
+# src: mon-ench.cc:1847
+Your grip on {0} soul is slipping...
+
+Your grip on {0} soul is slipping...
+%%%%
+# src: mon-ench.cc:1876
+{0} recovers from rimeblight.
+
+{0} recovers from rimeblight.
+%%%%
+# src: mon-movetarget.cc:68
+No path found!
+
+No path found!
+%%%%
+# src: mon-movetarget.cc:144
+{0}: Target out of reach! What now?
+
+{0}: Target out of reach! What now?
+%%%%
+# src: mon-movetarget.cc:178
+Need to calculate a path... (dist = {0})
+
+Need to calculate a path... (dist = {0})
+%%%%
+# src: mon-movetarget.cc:186
+Distance too great, don't attempt pathfinding! ({0})
+
+Distance too great, don't attempt pathfinding! ({0})
+%%%%
+# src: mon-movetarget.cc:193
+Need a path for {0} from ({1}, {2}) to ({3}, {4}), max. dist = {5}
+
+Need a path for {0} from ({1}, {2}) to ({3}, {4}), max. dist = {5}
+%%%%
+# src: mon-movetarget.cc:319
+merfolk avatar target is ({0}, {1}), dist = {2}
+
+merfolk avatar target is ({0}, {1}), dist = {2}
+%%%%
+# src: mon-movetarget.cc:403
+Found a path to ({0}, {1}) with {2} surrounding water squares
+
+Found a path to ({0}, {1}) with {2} surrounding water squares
+%%%%
+# src: mon-movetarget.cc:420
+Monster {0} reached target ({1}, {2})
+
+Monster {0} reached target ({1}, {2})
+%%%%
+# src: mon-movetarget.cc:428
+Arrived at first waypoint.
+
+Arrived at first waypoint.
+%%%%
+# src: mon-movetarget.cc:434
+We reached the end of our path: stop travelling.
+
+We reached the end of our path: stop travelling.
+%%%%
+# src: mon-movetarget.cc:443, mon-movetarget.cc:502
+Next waypoint: ({0}, {1})
+
+Next waypoint: ({0}, {1})
+%%%%
+# src: mon-movetarget.cc:453
+Can't see waypoint grid.
+
+Can't see waypoint grid.
+%%%%
+# src: mon-movetarget.cc:479
+Need to erase {0} of {1} waypoints.
+
+Need to erase {0} of {1} waypoints.
+%%%%
+# src: mon-movetarget.cc:687
+Monster {0} (pp: {1}, {2}) is now patrolling to ({3}, {4})
+
+Monster {0} (pp: {1}, {2}) is now patrolling to ({3}, {4})
+%%%%
+# src: mon-pathfind.cc:107
+The monster is already there!
+
+The monster is already there!
+%%%%
+# src: mon-pathfind.cc:193
+Couldn't find a path from ({0},{1}) to ({2},{3}).
+
+Couldn't find a path from ({0},{1}) to ({2},{3}).
+%%%%
+# src: mon-pathfind.cc:232
+Looking at neighbour ({0},{1})
+
+Looking at neighbour ({0},{1})
+%%%%
+# src: mon-pathfind.cc:258
+old dist: {0}, new dist: {1}, infinite: {2}
+
+old dist: {0}, new dist: {1}, infinite: {2}
+%%%%
+# src: mon-pathfind.cc:270
+Adding ({0},{1}) to hash (total dist = {2})
+
+Adding ({0},{1}) to hash (total dist = {2})
+%%%%
+# src: mon-pathfind.cc:280
+Improving ({0},{1}) to total dist {2}
+
+Improving ({0},{1}) to total dist {2}
+%%%%
+# src: mon-pathfind.cc:302
+Arrived at target.
+
+Arrived at target.
+%%%%
+# src: mon-pathfind.cc:330
+Returning ({0}, {1}) as best pos with total dist {2}.
+
+Returning ({0}, {1}) as best pos with total dist {2}.
+%%%%
+# src: mon-pathfind.cc:337
+No positions for path length {0}.
+
+No positions for path length {0}.
+%%%%
+# src: mon-pathfind.cc:350
+Backtracking...
+
+Backtracking...
+%%%%
+# src: mon-pathfind.cc:366
+prev: ({0}, {1}), pos: ({2}, {3})
+
+prev: ({0}, {1}), pos: ({2}, {3})
+%%%%
+# src: mon-pathfind.cc:399
+Waypoints:
+
+Waypoints:
+%%%%
+# src: mon-pathfind.cc:410
+waypoint: ({0}, {1})
+
+waypoint: ({0}, {1})
+%%%%
+# src: mon-place.cc:285
+in spawn_random_monsters()
+
+in spawn_random_monsters()
+%%%%
+# src: mon-place.cc:629
+in place_monster()
+
+in place_monster()
+%%%%
+# src: mon-place.cc:688
+Choose band members...
+
+Choose band members...
+%%%%
+# src: mon-place.cc:1415
+Monster {0} is patrolling around ({1}, {2}).
+
+Monster {0} is patrolling around ({1}, {2}).
+%%%%
+# src: mon-place.cc:1600
+Warning: monster '{0}' is not yet fully coded.
+
+Warning: monster '{0}' is not yet fully coded.
+%%%%
+# src: mon-place.cc:2196
+in _choose_band()
+
+in _choose_band()
+%%%%
+# src: mon-place.cc:3037
+in mons_place()
+
+in mons_place()
+%%%%
+# src: mon-place.cc:3043
+Set class RANDOM_MONSTER
+
+Set class RANDOM_MONSTER
+%%%%
+# src: mon-place.cc:3054
+Call _pick_zot_exit_defender()
+
+Call _pick_zot_exit_defender()
+%%%%
+# src: mon-place.cc:3248
+{0} feels only hate for you!
+
+{0} feels only hate for you!
+%%%%
+# src: mon-poly.cc:244
+{0} form twists and warps, and jellies spill out!
+
+{0} form twists and warps, and jellies spill out!
+%%%%
+# src: mon-poly.cc:622
+{0} appearance momentarily alters.
+
+{0} appearance momentarily alters.
+%%%%
+# src: mon-poly.cc:628
+{0} shudders.
+
+{0} shudders.
+%%%%
+# src: mon-poly.cc:637
+{0} looks momentarily different.
+
+{0} looks momentarily different.
+%%%%
+# src: mon-poly.cc:666
+{0} appears out of thin air!
+
+{0} appears out of thin air!
+%%%%
+# src: mon-poly.cc:739
+{0} quivers momentarily.
+
+{0} quivers momentarily.
+%%%%
+# src: mon-project.cc:61
+Failed to spawn projectile.
+
+Failed to spawn projectile.
+%%%%
+# src: mon-project.cc:250
+{0} dissipates.
+
+{0} dissipates.
+%%%%
+# src: mon-project.cc:418
+{0} detonates violently!
+
+{0} detonates violently!
+%%%%
+# src: mon-project.cc:578
+{0} hits {1}.
+
+{0} hits {1}.
+%%%%
+# src: mon-project.cc:596, mon-project.cc:604
+The orb fizzles.
+
+The orb fizzles.
+%%%%
+# src: mon-project.cc:612
+The orbs collide in a blinding explosion!
+
+The orbs collide in a blinding explosion!
+%%%%
+# src: mon-project.cc:614
+You hear a loud magical explosion!
+
+You hear a loud magical explosion!
+%%%%
+# src: mon-tentacle.cc:262
+Error! failed to place monster in tentacle connect change
+
+Error! failed to place monster in tentacle connect change
+%%%%
+# src: mon-tentacle.cc:299
+connector placement failed at {0} {1}
+
+connector placement failed at {0} {1}
+%%%%
+# src: mon-tentacle.cc:767
+link information corruption!!! tentacle in chain doesn't match mindex
+
+link information corruption!!! tentacle in chain doesn't match mindex
+%%%%
+# src: mon-tentacle.cc:972
+The vine drags {0} backwards!
+
+The vine drags {0} backwards!
+%%%%
+# src: mon-tentacle.cc:991
+tentacle connect failed! What the heck!  severed status {0}
+
+tentacle connect failed! What the heck!  severed status {0}
+%%%%
+# src: mon-tentacle.cc:993
+pathed to {0} {1} from {2} {3} mid {4} count {5}
+
+pathed to {0} {1} from {2} {3} mid {4} count {5}
+%%%%
+# src: mon-tentacle.cc:1157
+The tentacle pulls {0} backwards!
+
+The tentacle pulls {0} backwards!
+%%%%
+# src: mon-tentacle.cc:1319
+A tentacle reaches out from the kraken!
+
+A tentacle reaches out from the kraken!
+%%%%
+# src: mon-tentacle.cc:1321
+Tentacles reach out from the kraken!
+
+Tentacles reach out from the kraken!
+%%%%
+# src: mon-tentacle.cc:1326
+A tentacle flies out from the starspawn's body!
+
+A tentacle flies out from the starspawn's body!
+%%%%
+# src: mon-tentacle.cc:1328
+Tentacles burst from the starspawn's body!
+
+Tentacles burst from the starspawn's body!
+%%%%
+# src: mon-transit.cc:127
+{0} abandons {1} pursuit.
+
+{0} abandons {1} pursuit.
+%%%%
+# src: mon-util.cc:1022
+The {0} mimic {1}vanishes{2}!
+
+The {0} mimic {1}vanishes{2}!
+%%%%
+# src: mon-util.cc:1073
+{0} {1} a mimic!
+
+{0} {1} a mimic!
+%%%%
+# src: mon-util.cc:5648
+{0} is hit by a flying piece of {1}!
+
+{0} is hit by a flying piece of {1}!
+%%%%
+# src: mon-util.cc:5735
+{0} regains {1} memory of {2}.
+
+{0} regains {1} memory of {2}.
+%%%%
+# src: mon-util.cc:5846
+{0} avoids your attack.
+
+{0} avoids your attack.
+%%%%
+# src: mon-util.cc:5860
+Your guardian avoids your attack.
+
+Your guardian avoids your attack.
+%%%%
+# src: mon-util.cc:5937
+{0} protects your slime from harm.
+
+{0} protects your slime from harm.
+%%%%
+# src: monster.cc:747
+It bursts into flame!
+
+It bursts into flame!
+%%%%
+# src: monster.cc:754
+It softly glows with a divine radiance!
+
+It softly glows with a divine radiance!
+%%%%
+# src: monster.cc:757
+It glows horrifically with a foul blackness!
+
+It glows horrifically with a foul blackness!
+%%%%
+# src: monster.cc:760
+You hear the crackle of electricity.
+
+You hear the crackle of electricity.
+%%%%
+# src: monster.cc:763
+It begins to drip with poison!
+
+It begins to drip with poison!
+%%%%
+# src: monster.cc:766
+You sense an unholy aura.
+
+You sense an unholy aura.
+%%%%
+# src: monster.cc:769, monster.cc:886
+Its appearance distorts for a moment.
+
+Its appearance distorts for a moment.
+%%%%
+# src: monster.cc:772
+It is briefly surrounded by a scintillating aura of random colours.
+
+It is briefly surrounded by a scintillating aura of random colours.
+%%%%
+# src: monster.cc:779
+{0} {1} briefly {2} through it before {3} {4} to get a firm grip on it.
+
+{0} {1} briefly {2} through it before {3} {4} to get a firm grip on it.
+%%%%
+# src: monster.cc:790
+It is briefly surrounded by shifting shadows.
+
+It is briefly surrounded by shifting shadows.
+%%%%
+# src: monster.cc:793
+It begins to drip corrosive slime!
+
+It begins to drip corrosive slime!
+%%%%
+# src: monster.cc:869
+It stops flaming.
+
+It stops flaming.
+%%%%
+# src: monster.cc:874
+It stops glowing.
+
+It stops glowing.
+%%%%
+# src: monster.cc:878
+It stops crackling.
+
+It stops crackling.
+%%%%
+# src: monster.cc:882
+It stops dripping with poison.
+
+It stops dripping with poison.
+%%%%
+# src: monster.cc:964
+{0} picks up {1}.
+
+{0} picks up {1}.
+%%%%
+# src: monster.cc:982
+Monster {0} already holding item {1}.
+
+Monster {0} already holding item {1}.
+%%%%
+# src: monster.cc:989
+Item {0} thinks it's already held by monster {1}.
+
+Item {0} thinks it's already held by monster {1}.
+%%%%
+# src: monster.cc:997
+Item {0}, held by dead monster, being picked up by monster {1}.
+
+Item {0}, held by dead monster, being picked up by monster {1}.
+%%%%
+# src: monster.cc:1004
+Item {0}, held by monster {1}, being picked up by monster {2}.
+
+Item {0}, held by monster {1}, being picked up by monster {2}.
+%%%%
+# src: monster.cc:1122
+{0} drops {1}.
+
+{0} drops {1}.
+%%%%
+# src: monster.cc:2632
+You hear a splashing noise.
+
+You hear a splashing noise.
+%%%%
+# src: monster.cc:2670
+{0} flies into a frenzy!
+
+{0} flies into a frenzy!
+%%%%
+# src: monster.cc:2702
+{0} goes berserk!
+
+{0} goes berserk!
+%%%%
+# src: monster.cc:2755
+{0} wobbles for a moment.
+
+{0} wobbles for a moment.
+%%%%
+# src: monster.cc:2771
+{0} wobbles defiantly for a moment.
+
+{0} wobbles defiantly for a moment.
+%%%%
+# src: monster.cc:2775
+{0} is devoured by a tear in reality.
+
+{0} is devoured by a tear in reality.
+%%%%
+# src: monster.cc:4196
+{0} is drained!
+
+{0} is drained!
+%%%%
+# src: monster.cc:4231
+{0} corrodes {1}!
+
+{0} corrodes {1}!
+%%%%
+# src: monster.cc:4233
+{0} seems to be corroded for longer.
+
+{0} seems to be corroded for longer.
+%%%%
+# src: monster.cc:4258
+{0} is splashed with acid{1}
+
+{0} is splashed with acid{1}
+%%%%
+# src: monster.cc:4286
+{0} is warded from harm.
+
+{0} is warded from harm.
+%%%%
+# src: monster.cc:4486
+{0} begins to crumble.
+
+{0} begins to crumble.
+%%%%
+# src: monster.cc:4488
+{0} begins to collapse.
+
+{0} begins to collapse.
+%%%%
+# src: monster.cc:4490
+{0} begins to die.
+
+{0} begins to die.
+%%%%
+# src: monster.cc:4543
+{0} is overwhelmed by frustration!
+
+{0} is overwhelmed by frustration!
+%%%%
+# src: monster.cc:4961
+{0} looks sick.
+
+{0} looks sick.
+%%%%
+# src: monster.cc:5299
+{0} twists and deforms.
+
+{0} twists and deforms.
+%%%%
+# src: monster.cc:5354
+Doom befalls {0}, leaving {1} {2}.
+
+Doom befalls {0}, leaving {1} {2}.
+%%%%
+# src: monster.cc:5611
+{0} dives back into the {1}!
+
+{0} dives back into the {1}!
+%%%%
+# src: monster.cc:5661
+The bloodstain on {0} disappears!
+
+The bloodstain on {0} disappears!
+%%%%
+# src: monster.cc:5857
+{0} looks weaker.
+
+{0} looks weaker.
+%%%%
+# src: monster.cc:5859
+{0} looks even weaker.
+
+{0} looks even weaker.
+%%%%
+# src: monster.cc:5871
+{0} spells grow weaker.
+
+{0} spells grow weaker.
+%%%%
+# src: monster.cc:5873
+{0} spells grow weaker yet longer.
+
+{0} spells grow weaker yet longer.
+%%%%
+# src: monster.cc:5886
+{0} willpower is stripped away!
+
+{0} willpower is stripped away!
+%%%%
+# src: monster.cc:5906
+{0} magic leaks into the air.
+
+{0} magic leaks into the air.
+%%%%
+# src: monster.cc:5934
+{0} looks even more glass-like.
+
+{0} looks even more glass-like.
+%%%%
+# src: monster.cc:5936
+{0} becomes as fragile as glass!
+
+{0} becomes as fragile as glass!
+%%%%
+# src: monster.cc:5955
+{0} floods into {1} {2}!
+
+{0} floods into {1} {2}!
+%%%%
+# src: monster.cc:6121
+Your spectral weapon shares its damage with you!
+
+Your spectral weapon shares its damage with you!
+%%%%
+# src: monster.cc:6184
+Flame seeps out of {0}.
+
+Flame seeps out of {0}.
+%%%%
+# src: monster.cc:6208
+A bracing wind gives {0} the strength to keep fighting!
+
+A bracing wind gives {0} the strength to keep fighting!
+%%%%
+# src: monster.cc:6284
+As {0} mount dies, {1} plunges down into {2}!
+
+As {0} mount dies, {1} plunges down into {2}!
+%%%%
+# src: monster.cc:6294
+{0} falls from {1} now dead mount.
+
+{0} falls from {1} now dead mount.
+%%%%
+# src: monster.cc:6349
+{0} roars in fury and transforms into a fierce dragon!
+
+{0} roars in fury and transforms into a fierce dragon!
+%%%%
+# src: monster.cc:6361
+{0} blaze of memory is extinguished!
+
+{0} blaze of memory is extinguished!
+%%%%
+# src: monster.cc:6518
+{0} steals {1} gold piece{2}!
+
+{0} steals {1} gold piece{2}!
+%%%%
+# src: monster.cc:6531
+You now have {0} gold piece{1}.
+
+You now have {0} gold piece{1}.
+%%%%
+# src: monster.cc:6588
+{0} steals {1} of {2}!
+
+{0} steals {1} of {2}!
+%%%%
+# src: monster.cc:6595
+{0} steals {1}!
+
+{0} steals {1}!
+%%%%
+# src: shout.cc:534
+What are your orders?
+
+What are your orders?
+%%%%
+# src: shout.cc:544
+Orders for allies: a - Attack new target.
+
+Orders for allies: a - Attack new target.
+%%%%
+# src: shout.cc:545
+r - Retreat!             s - Stop attacking.
+
+r - Retreat!             s - Stop attacking.
+%%%%
+# src: shout.cc:546
+g - Guard the area.      f - Follow me.
+
+g - Guard the area.      f - Follow me.
+%%%%
+# src: shout.cc:548
+Anything else - Cancel.
+
+Anything else - Cancel.
+%%%%
+# src: shout.cc:594
+Follow me!
+
+Follow me!
+%%%%
+# src: shout.cc:597
+Stop fighting!
+
+Stop fighting!
+%%%%
+# src: shout.cc:601
+Guard this area!
+
+Guard this area!
+%%%%
+# src: shout.cc:637
+{0} is invisible, and you have no allies that can see {1}.
+
+{0} is invisible, and you have no allies that can see {1}.
+%%%%
+# src: shout.cc:665
+Fall back!
+
+Fall back!
+%%%%
+# src: shout.cc:709
+{0} is invisible, and {1} can't see {2}.
+
+{0} is invisible, and {1} can't see {2}.
+%%%%
+# src: shout.cc:727
+You're too berserk to give orders, and you can't shout!
+
+You're too berserk to give orders, and you can't shout!
+%%%%
+# src: shout.cc:750
+Attack!
+
+Attack!
+%%%%
+# src: shout.cc:773
+You feel {0} rip itself from your throat, but you make no sound!
+
+You feel {0} rip itself from your throat, but you make no sound!
+%%%%
+# src: shout.cc:779
+You feel a strong urge to {0}, but you are unable to make a sound!
+
+You feel a strong urge to {0}, but you are unable to make a sound!
+%%%%
+# src: shout.cc:785
+You are unable to make a sound!
+
+You are unable to make a sound!
+%%%%
+# src: shout.cc:792
+You {0}{1} at {2}!
+
+You {0}{1} at {2}!
+%%%%
+# src: shout.cc:802
+You {0}{1}{2}!
+
+You {0}{1}{2}!
+%%%%
+# src: shout.cc:1068
+Writing noise grid with {0} noise sources
+
+Writing noise grid with {0} noise sources
+%%%%

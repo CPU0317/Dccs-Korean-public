@@ -1,0 +1,968 @@
+# 자동 생성: tools/extract_messages.py (DCSS 0.35.0 C++ 소스)
+# 값(value)은 영문 원문. 번역은 translations/ko/strings/ 의 같은 파일에 작성.
+%%%%
+# src: acquire.cc:1034
+The demon of the infinite void smiles upon you.
+
+The demon of the infinite void smiles upon you.
+%%%%
+# src: acquire.cc:1417
+{0} snickers.
+
+{0} snickers.
+%%%%
+# src: acquire.cc:1528
+You assemble {0} and install it in your exoskeleton!
+
+You assemble {0} and install it in your exoskeleton!
+%%%%
+# src: acquire.cc:1760, acquire.cc:1823, acquire.cc:1863 ...
+Lua error: {0}
+
+Lua error: {0}
+%%%%
+# src: acquire.cc:1817
+{0} offers you a choice of weapons!
+
+{0} offers you a choice of weapons!
+%%%%
+# src: acquire.cc:1857
+{0} offers you a choice of armour!
+
+{0} offers you a choice of armour!
+%%%%
+# src: acquire.cc:1989
+You don't have room to hold a gizmo! Drop something first.
+
+You don't have room to hold a gizmo! Drop something first.
+%%%%
+# src: acquire.cc:2031
+Your brain swirls with designs for {0}. You just need some more time...
+
+Your brain swirls with designs for {0}. You just need some more time...
+%%%%
+# src: artefact.cc:1258
+Ignoring fixed artefact property {0} with value {1} that's incompatible with the item {2}.
+
+Ignoring fixed artefact property {0} with value {1} that's incompatible with the item {2}.
+%%%%
+# src: decks.cc:320
+{0} goes to deal, but finds you have enough {1} cards.
+
+{0} goes to deal, but finds you have enough {1} cards.
+%%%%
+# src: decks.cc:616, decks.cc:1014
+You {0} a card...
+
+You {0} a card...
+%%%%
+# src: decks.cc:640, decks.cc:888, decks.cc:929
+That deck is empty!
+
+That deck is empty!
+%%%%
+# src: decks.cc:670
+You are out of cards!
+
+You are out of cards!
+%%%%
+# src: decks.cc:945
+There's only one card left!
+
+There's only one card left!
+%%%%
+# src: decks.cc:973
+You draw... (choose one card, ? for their descriptions)
+
+You draw... (choose one card, ? for their descriptions)
+%%%%
+# src: decks.cc:1140
+You radiate a wave of entropy!
+
+You radiate a wave of entropy!
+%%%%
+# src: decks.cc:1161
+You reveal a symbol of torment!
+
+You reveal a symbol of torment!
+%%%%
+# src: decks.cc:1214
+You begin rapidly regenerating health and magic.
+
+You begin rapidly regenerating health and magic.
+%%%%
+# src: decks.cc:1229
+You somehow manage to escape divine attention...
+
+You somehow manage to escape divine attention...
+%%%%
+# src: decks.cc:1266, decks.cc:1312
+You see a puff of smoke.
+
+You see a puff of smoke.
+%%%%
+# src: decks.cc:1272
+You sense the presence of something unfriendly.
+
+You sense the presence of something unfriendly.
+%%%%
+# src: decks.cc:1464
+Clouds appear around your foes!
+
+Clouds appear around your foes!
+%%%%
+# src: decks.cc:1538
+You {0} {1}{2} peal{3} of thunder!
+
+You {0} {1}{2} peal{3} of thunder!
+%%%%
+# src: decks.cc:1588
+{0} is dazed by the mutagenic energy.
+
+{0} is dazed by the mutagenic energy.
+%%%%
+# src: decks.cc:1639
+You feel a surge of magic.
+
+You feel a surge of magic.
+%%%%
+# src: decks.cc:1693
+You have {0} {1}.
+
+You have {0} {1}.
+%%%%
+# src: decks.cc:1740
+You have {0} a buggy card!
+
+You have {0} a buggy card!
+%%%%
+# src: invent.cc:1847
+{0} (<w>?</w> for menu, <w>Esc</w> to quit)
+
+{0} (<w>?</w> for menu, <w>Esc</w> to quit)
+%%%%
+# src: invent.cc:1961
+You don't have any such object.
+
+You don't have any such object.
+%%%%
+# src: invent.cc:1963
+That's the wrong kind of item!
+
+That's the wrong kind of item!
+%%%%
+# src: item-name.cc:3738
+Bad name for item name cache: {0}
+
+Bad name for item name cache: {0}
+%%%%
+# src: item-prop.cc:3415
+You learned that {0} {1} actually {2}.
+
+You learned that {0} {1} actually {2}.
+%%%%
+# src: item-use.cc:913
+You can't wear anything.
+
+You can't wear anything.
+%%%%
+# src: item-use.cc:916
+You can't remove your {0}, sorry.
+
+You can't remove your {0}, sorry.
+%%%%
+# src: item-use.cc:924
+You can't {0} anything in your present form.
+
+You can't {0} anything in your present form.
+%%%%
+# src: item-use.cc:984
+You can't {0} jewellery{1}.
+
+You can't {0} jewellery{1}.
+%%%%
+# src: item-use.cc:1087, item-use.cc:1389, item-use.cc:3587 ...
+You can't carry that many items.
+
+You can't carry that many items.
+%%%%
+# src: item-use.cc:1199
+To do this, you must remove one of the following items:
+
+To do this, you must remove one of the following items:
+%%%%
+# src: item-use.cc:1201
+(<w>?</w> for menu, <w>Esc</w> to cancel)
+
+(<w>?</w> for menu, <w>Esc</w> to cancel)
+%%%%
+# src: item-use.cc:1359
+Removing {0} right now would cause you to {1}!
+
+Removing {0} right now would cause you to {1}!
+%%%%
+# src: item-use.cc:1552
+A cursed item is preventing you from removing {0}.
+
+A cursed item is preventing you from removing {0}.
+%%%%
+# src: item-use.cc:1651
+You rip the centipede off your {0} and it falls limp.
+
+You rip the centipede off your {0} and it falls limp.
+%%%%
+# src: item-use.cc:1656
+You {0} {1}.
+
+You {0} {1}.
+%%%%
+# src: item-use.cc:1704
+{0} is melded into your body!
+
+{0} is melded into your body!
+%%%%
+# src: item-use.cc:1714
+{0} is chained to your body!
+
+{0} is chained to your body!
+%%%%
+# src: item-use.cc:1724
+Your thirst for blood prevents you from unwielding your weapon!
+
+Your thirst for blood prevents you from unwielding your weapon!
+%%%%
+# src: item-use.cc:1734
+It would be unfitting for someone so glorious to remove their crown in front of an audience.
+
+It would be unfitting for someone so glorious to remove their crown in front of an audience.
+%%%%
+# src: item-use.cc:1931
+You don't have anything to inscribe.
+
+You don't have anything to inscribe.
+%%%%
+# src: item-use.cc:1970
+You take an eager swig of the potion and {0}. Strong stuff!
+
+You take an eager swig of the potion and {0}. Strong stuff!
+%%%%
+# src: item-use.cc:1972
+You take a swig of the potion and {0}.
+
+You take a swig of the potion and {0}.
+%%%%
+# src: item-use.cc:2072
+Your mutated metabolism churns, savouring the {0}.
+
+Your mutated metabolism churns, savouring the {0}.
+%%%%
+# src: item-use.cc:2080, item-use.cc:3426
+The energy of discovery flows from your fingertips!
+
+The energy of discovery flows from your fingertips!
+%%%%
+# src: item-use.cc:2203
+{0} becomes incredibly heavy!
+
+{0} becomes incredibly heavy!
+%%%%
+# src: item-use.cc:2208
+{0} projects an invisible shield of force!
+
+{0} projects an invisible shield of force!
+%%%%
+# src: item-use.cc:2213
+{0} is engulfed in flames!
+
+{0} is engulfed in flames!
+%%%%
+# src: item-use.cc:2218
+{0} is covered with a thin layer of ice!
+
+{0} is covered with a thin layer of ice!
+%%%%
+# src: item-use.cc:2223
+{0} craves living souls!
+
+{0} craves living souls!
+%%%%
+# src: item-use.cc:2228
+{0} thirsts for the lives of mortals!
+
+{0} thirsts for the lives of mortals!
+%%%%
+# src: item-use.cc:2233
+{0} drips with poison.
+
+{0} drips with poison.
+%%%%
+# src: item-use.cc:2238
+{0} crackles with electricity.
+
+{0} crackles with electricity.
+%%%%
+# src: item-use.cc:2243
+{0} erupts in a glittering mayhem of colour.
+
+{0} erupts in a glittering mayhem of colour.
+%%%%
+# src: item-use.cc:2248
+{0} oozes corrosive slime.
+
+{0} oozes corrosive slime.
+%%%%
+# src: item-use.cc:2253
+{0} acquires a faint afterimage.
+
+{0} acquires a faint afterimage.
+%%%%
+# src: item-use.cc:2258
+{0} quivers with indignation.
+
+{0} quivers with indignation.
+%%%%
+# src: item-use.cc:2263
+{0} thrums with vital power.
+
+{0} thrums with vital power.
+%%%%
+# src: item-use.cc:2268
+{0} erupts in a tangle of vines.
+
+{0} erupts in a tangle of vines.
+%%%%
+# src: item-use.cc:2273
+{0} becomes viciously sharp.
+
+{0} becomes viciously sharp.
+%%%%
+# src: item-use.cc:2278
+{0} begins to exert an overwhelming pressure.
+
+{0} begins to exert an overwhelming pressure.
+%%%%
+# src: item-use.cc:2283
+{0} glints wickedly in the shadows.
+
+{0} glints wickedly in the shadows.
+%%%%
+# src: item-use.cc:2402
+{0} glows red for a {1}.
+
+{0} glows red for a {1}.
+%%%%
+# src: item-use.cc:2569
+{0} {1} green for a {2}.
+
+{0} {1} green for a {2}.
+%%%%
+# src: item-use.cc:2643
+A wave of despondency washes over your surroundings.
+
+A wave of despondency washes over your surroundings.
+%%%%
+# src: item-use.cc:2670
+A flurry of pebbles and grit begins flying from you!
+
+A flurry of pebbles and grit begins flying from you!
+%%%%
+# src: item-use.cc:2684
+A final flurry of detritus flies from you.
+
+A final flurry of detritus flies from you.
+%%%%
+# src: item-use.cc:3163
+This is a scroll of acquirement!
+
+This is a scroll of acquirement!
+%%%%
+# src: item-use.cc:3171
+Anything you acquired here would fall and be lost!
+
+Anything you acquired here would fall and be lost!
+%%%%
+# src: item-use.cc:3181
+You assume a fearsome visage.
+
+You assume a fearsome visage.
+%%%%
+# src: item-use.cc:3238
+The creatures around you are filled with an inner flame!
+
+The creatures around you are filled with an inner flame!
+%%%%
+# src: item-use.cc:3240
+The air around you briefly surges with heat, but it dissipates.
+
+The air around you briefly surges with heat, but it dissipates.
+%%%%
+# src: item-use.cc:3260
+It is a scroll of enchant weapon.
+
+It is a scroll of enchant weapon.
+%%%%
+# src: item-use.cc:3274
+It is a scroll of brand weapon.
+
+It is a scroll of brand weapon.
+%%%%
+# src: item-use.cc:3288
+It is a scroll of identify.
+
+It is a scroll of identify.
+%%%%
+# src: item-use.cc:3304
+It is a scroll of enchant armour.
+
+It is a scroll of enchant armour.
+%%%%
+# src: item-use.cc:3321
+This item has been removed, sorry!
+
+This item has been removed, sorry!
+%%%%
+# src: item-use.cc:3339
+It is a scroll of amnesia.
+
+It is a scroll of amnesia.
+%%%%
+# src: item-use.cc:3344
+You feel forgetful for a moment.
+
+You feel forgetful for a moment.
+%%%%
+# src: item-use.cc:3360
+Read a buggy scroll, please report this.
+
+Read a buggy scroll, please report this.
+%%%%
+# src: item-use.cc:3600
+{0} responds to your shapeshifting skill and transforms into a {1}!
+
+{0} responds to your shapeshifting skill and transforms into a {1}!
+%%%%
+# src: item-use.cc:3634, items.cc:1377, items.cc:1755
+You can't pick that up.
+
+You can't pick that up.
+%%%%
+# src: items.cc:215
+Too many items on level, removing some.
+
+Too many items on level, removing some.
+%%%%
+# src: items.cc:512
+Item {0} claims to be held by monster {1}, but it isn't in the monster's inventory.
+
+Item {0} claims to be held by monster {1}, but it isn't in the monster's inventory.
+%%%%
+# src: items.cc:566
+BUG WARNING: Problems unlinking item '{0}', ({1}, {2})!!!
+
+BUG WARNING: Problems unlinking item '{0}', ({1}, {2})!!!
+%%%%
+# src: items.cc:618
+BUG WARNING: Item didn't seem to be linked at all.
+
+BUG WARNING: Item didn't seem to be linked at all.
+%%%%
+# src: items.cc:933
+Items here: {0}.
+
+Items here: {0}.
+%%%%
+# src: items.cc:936
+Things that are here:
+
+Things that are here:
+%%%%
+# src: items.cc:1456
+There are no items here.
+
+There are no items here.
+%%%%
+# src: items.cc:1475
+There are no objects that can be picked up here.
+
+There are no objects that can be picked up here.
+%%%%
+# src: items.cc:1477
+There are several objects here.
+
+There are several objects here.
+%%%%
+# src: items.cc:1736
+You now have {0} gold piece{1}{2}.
+
+You now have {0} gold piece{1}{2}.
+%%%%
+# src: items.cc:1838
+{0} burns to shimmering ash in your grasp.
+
+{0} burns to shimmering ash in your grasp.
+%%%%
+# src: items.cc:1842
+You pick up {0} and begin reading...
+
+You pick up {0} and begin reading...
+%%%%
+# src: items.cc:1845
+Unfortunately, you learned nothing new or useful.
+
+Unfortunately, you learned nothing new or useful.
+%%%%
+# src: items.cc:1858
+You pick up {0}. Unfortunately, it's quite useless to you.
+
+You pick up {0}. Unfortunately, it's quite useless to you.
+%%%%
+# src: items.cc:1865
+You pick up {0}, but it has nothing more to teach you.
+
+You pick up {0}, but it has nothing more to teach you.
+%%%%
+# src: items.cc:1871
+You pick up another {0} and continue studying.
+
+You pick up another {0} and continue studying.
+%%%%
+# src: items.cc:1873
+You pick up {0} and begin studying.
+
+You pick up {0} and begin studying.
+%%%%
+# src: items.cc:1923
+You pick up the {0} rune and feel its power.
+
+You pick up the {0} rune and feel its power.
+%%%%
+# src: items.cc:1927
+You have collected all the runes! Now go and win!
+
+You have collected all the runes! Now go and win!
+%%%%
+# src: items.cc:1931
+{0} runes! That's enough to enter the realm of Zot.
+
+{0} runes! That's enough to enter the realm of Zot.
+%%%%
+# src: items.cc:1937
+You've emptied out Pandemonium! Nothing left here but demons.
+
+You've emptied out Pandemonium! Nothing left here but demons.
+%%%%
+# src: items.cc:1938
+You now have {0} runes.
+
+You now have {0} runes.
+%%%%
+# src: items.cc:1941
+Press } to see all the runes you have collected.
+
+Press } to see all the runes you have collected.
+%%%%
+# src: items.cc:1945
+You feel the abyssal rune guiding you out of this place.
+
+You feel the abyssal rune guiding you out of this place.
+%%%%
+# src: items.cc:1990
+You pick up {0} and feel its impossibly delicate weight in your {1}.
+
+You pick up {0} and feel its impossibly delicate weight in your {1}.
+%%%%
+# src: items.cc:1994
+You've found all the gems! Together, they sparkle an otherworldly {0}!
+
+You've found all the gems! Together, they sparkle an otherworldly {0}!
+%%%%
+# src: items.cc:1997
+Press } and ! to see all the gems you have collected.
+
+Press } and ! to see all the gems you have collected.
+%%%%
+# src: items.cc:2008
+You pick up the Orb of Zot!
+
+You pick up the Orb of Zot!
+%%%%
+# src: items.cc:2011
+Zot can harm you no longer.
+
+Zot can harm you no longer.
+%%%%
+# src: items.cc:2073
+{0}{1} (gained {2})
+
+{0}{1} (gained {2})
+%%%%
+# src: items.cc:2101
+{0} cannot be improved any further.
+
+{0} cannot be improved any further.
+%%%%
+# src: items.cc:2116
+{0} (improved by +1).
+
+{0} (improved by +1).
+%%%%
+# src: items.cc:2155
+{0} (gained {1} charge{2})
+
+{0} (gained {1} charge{2})
+%%%%
+# src: items.cc:2640
+You see here {0}.
+
+You see here {0}.
+%%%%
+# src: items.cc:2831
+You will have to take that off first.
+
+You will have to take that off first.
+%%%%
+# src: items.cc:2858
+Too many items on this level, not dropping the item.
+
+Too many items on this level, not dropping the item.
+%%%%
+# src: items.cc:2862
+You drop {0}.
+
+You drop {0}.
+%%%%
+# src: items.cc:2892
+No item to drop.
+
+No item to drop.
+%%%%
+# src: items.cc:2966
+Autopickup disabled for {0}.
+
+Autopickup disabled for {0}.
+%%%%
+# src: items.cc:2970
+Autopickup disabled for {0} items.
+
+Autopickup disabled for {0} items.
+%%%%
+# src: items.cc:3183
+ch_force_autopickup failed: {0}
+
+ch_force_autopickup failed: {0}
+%%%%
+# src: items.cc:4433
+weird detected item
+
+weird detected item
+%%%%
+# src: items.cc:4438
+undefined item
+
+undefined item
+%%%%
+# src: items.cc:4447
+weird item subtype and no info
+
+weird item subtype and no info
+%%%%
+# src: items.cc:4449
+huge item subtype
+
+huge item subtype
+%%%%
+# src: items.cc:4451
+unided item of a type that can't be
+
+unided item of a type that can't be
+%%%%
+# src: items.cc:4457
+item color invalid
+
+item color invalid
+%%%%
+# src: items.cc:4462
+item has uninitialized rnd
+
+item has uninitialized rnd
+%%%%
+# src: items.cc:4540
+Which rune (ESC to exit)?
+
+Which rune (ESC to exit)?
+%%%%
+# src: items.cc:4747
+Sorry, no books on that skill today.
+
+Sorry, no books on that skill today.
+%%%%
+# src: items.cc:4759
+That parchment doesn't seem to exist.
+
+That parchment doesn't seem to exist.
+%%%%
+# src: items.cc:4967
+You have identified the last {0}.
+
+You have identified the last {0}.
+%%%%
+# src: items.cc:5063
+You welcome {0}{1} into your grasp.
+
+You welcome {0}{1} into your grasp.
+%%%%
+# src: items.cc:5072
+You whisper farewell to {0}.
+
+You whisper farewell to {0}.
+%%%%
+# src: makeitem.cc:2367
+<cyan>Lucky! {0} is actually {1}</cyan>!
+
+<cyan>Lucky! {0} is actually {1}</cyan>!
+%%%%
+# src: makeitem.cc:2407
+Running generate_weapon_item tests.
+
+Running generate_weapon_item tests.
+%%%%
+# src: makeitem.cc:2432
+Running generate_armour_item tests.
+
+Running generate_armour_item tests.
+%%%%
+# src: makeitem.cc:2452
+Running acquirement tests.
+
+Running acquirement tests.
+%%%%
+# src: potion.cc:134, potion.cc:200
+You feel queasy.
+
+You feel queasy.
+%%%%
+# src: potion.cc:145
+That felt strangely inert.
+
+That felt strangely inert.
+%%%%
+# src: potion.cc:205
+That seemed strangely inert.
+
+That seemed strangely inert.
+%%%%
+# src: potion.cc:216
+You feel much better.
+
+You feel much better.
+%%%%
+# src: potion.cc:280
+You feel {0} all of a sudden.
+
+You feel {0} all of a sudden.
+%%%%
+# src: potion.cc:322
+You feel {0}clever all of a sudden.
+
+You feel {0}clever all of a sudden.
+%%%%
+# src: potion.cc:349
+You feel {0}attractive to monsters.
+
+You feel {0}attractive to monsters.
+%%%%
+# src: potion.cc:410
+You feel magically purged.
+
+You feel magically purged.
+%%%%
+# src: potion.cc:415
+You feel slightly less contaminated with magical energies.
+
+You feel slightly less contaminated with magical energies.
+%%%%
+# src: potion.cc:438
+You feel{0} invigorated.
+
+You feel{0} invigorated.
+%%%%
+# src: potion.cc:446
+You feel briefly invigorated.
+
+You feel briefly invigorated.
+%%%%
+# src: potion.cc:479
+You become {0}transparent, but the glow from {1} {2} prevents you from becoming completely invisible.
+
+You become {0}transparent, but the glow from {1} {2} prevents you from becoming completely invisible.
+%%%%
+# src: potion.cc:548
+{0} appreciates the memories.
+
+{0} appreciates the memories.
+%%%%
+# src: potion.cc:559
+You feel more experienced!
+
+You feel more experienced!
+%%%%
+# src: potion.cc:565
+A flood of memories washes over you.
+
+A flood of memories washes over you.
+%%%%
+# src: potion.cc:618
+Magic washes over you without effect.
+
+Magic washes over you without effect.
+%%%%
+# src: potion.cc:623
+{0} enhances the restoration.
+
+{0} enhances the restoration.
+%%%%
+# src: potion.cc:627
+You savour every drop.
+
+You savour every drop.
+%%%%
+# src: potion.cc:629
+Magic courses through your body.
+
+Magic courses through your body.
+%%%%
+# src: potion.cc:655, potion.cc:698
+You feel slightly irritated.
+
+You feel slightly irritated.
+%%%%
+# src: potion.cc:704
+You gain both the wisdom and the impatience of a great sage.
+
+You gain both the wisdom and the impatience of a great sage.
+%%%%
+# src: potion.cc:760
+You feel protected.
+
+You feel protected.
+%%%%
+# src: potion.cc:794
+You're too dead to put down roots!
+
+You're too dead to put down roots!
+%%%%
+# src: potion.cc:829
+You feel woody for a moment.
+
+You feel woody for a moment.
+%%%%
+# src: potion.cc:858
+{0} cleanses your potion of mutation!
+
+{0} cleanses your potion of mutation!
+%%%%
+# src: potion.cc:860
+You feel extremely strange.
+
+You feel extremely strange.
+%%%%
+# src: potion.cc:936
+You feel tipsy.
+
+You feel tipsy.
+%%%%
+# src: potion.cc:965
+You become very slightly more insubstantial.
+
+You become very slightly more insubstantial.
+%%%%
+# src: potion.cc:967
+Your body becomes insubstantial.
+
+Your body becomes insubstantial.
+%%%%
+# src: potion.cc:974
+The liquid fire falls away from your body.
+
+The liquid fire falls away from your body.
+%%%%
+# src: potion.cc:979
+You body stops petrifying.
+
+You body stops petrifying.
+%%%%
+# src: potion.cc:985
+The spiked barbs fall from your body.
+
+The spiked barbs fall from your body.
+%%%%
+# src: potion.cc:1016
+You feel in a tremendous hurry.
+
+You feel in a tremendous hurry.
+%%%%
+# src: potion.cc:1101
+Your fungus emits {0} spores!
+
+Your fungus emits {0} spores!
+%%%%
+# src: potion.cc:1123
+It was {0}.
+
+It was {0}.
+%%%%
+# src: potion.cc:1132
+You extract magical energy from the potion.
+
+You extract magical energy from the potion.
+%%%%
+# src: potion.cc:1232
+{0} magic is enhanced!
+
+{0} magic is enhanced!
+%%%%
+# src: potion.cc:1237, potion.cc:1242
+{0} is healed!
+
+{0} is healed!
+%%%%
+# src: potion.cc:1250
+{0} is enlightened!
+
+{0} is enlightened!
+%%%%
+# src: potion.cc:1274
+{0} becomes insubstantial!
+
+{0} becomes insubstantial!
+%%%%
+# src: shopping.cc:1569
+Help! Non-existent shop.
+
+Help! Non-existent shop.
+%%%%
+# src: shopping.cc:1579
+{0} appears to be closed.
+
+{0} appears to be closed.
+%%%%
+# src: shopping.cc:1612
+Thank you for shopping at {0}!
+
+Thank you for shopping at {0}!
+%%%%
+# src: shopping.cc:1614, shopping.cc:2359
+You can access your shopping list by pressing '$'.
+
+You can access your shopping list by pressing '$'.
+%%%%
+# src: shopping.cc:2087, shopping.cc:2095, shopping.cc:2202
+Shopping list: removing {0}
+
+Shopping list: removing {0}
+%%%%
+# src: shopping.cc:2590
+Your shopping list is now empty.
+
+Your shopping list is now empty.
+%%%%

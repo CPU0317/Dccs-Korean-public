@@ -1,0 +1,1613 @@
+# 자동 생성: tools/extract_messages.py (DCSS 0.35.0 C++ 소스)
+# 값(value)은 영문 원문. 번역은 translations/ko/strings/ 의 같은 파일에 작성.
+%%%%
+# src: god-abil.cc:226
+Your {0} shines brightly!
+
+Your {0} shines brightly!
+%%%%
+# src: god-abil.cc:228
+{0} booms: Use this gift wisely!
+
+{0} booms: Use this gift wisely!
+%%%%
+# src: god-abil.cc:285
+A donation of ${0} amounts to an increase of piety by {1}.
+
+A donation of ${0} amounts to an increase of piety by {1}.
+%%%%
+# src: god-abil.cc:297
+{0} finds your generosity lacking.
+
+{0} finds your generosity lacking.
+%%%%
+# src: god-abil.cc:311
+You feel that you will soon be absolved of all your sins.
+
+You feel that you will soon be absolved of all your sins.
+%%%%
+# src: god-abil.cc:313
+You feel that your burden of sins will soon be lighter.
+
+You feel that your burden of sins will soon be lighter.
+%%%%
+# src: god-abil.cc:770
+Finish your current sermon first, please.
+
+Finish your current sermon first, please.
+%%%%
+# src: god-abil.cc:777
+You're not ready to recite again yet.
+
+You're not ready to recite again yet.
+%%%%
+# src: god-abil.cc:916
+{0} guffaws at your puny god.
+
+{0} guffaws at your puny god.
+%%%%
+# src: god-abil.cc:918
+{0} sneers at your recitation.
+
+{0} sneers at your recitation.
+%%%%
+# src: god-abil.cc:1070
+{0} is dazed by your recitation.
+
+{0} is dazed by your recitation.
+%%%%
+# src: god-abil.cc:1080
+{0} is confused by your recitation.
+
+{0} is confused by your recitation.
+%%%%
+# src: god-abil.cc:1082
+{0} stumbles about in disarray.
+
+{0} stumbles about in disarray.
+%%%%
+# src: god-abil.cc:1100
+{0} is smitten by the wrath of Zin.
+
+{0} is smitten by the wrath of Zin.
+%%%%
+# src: god-abil.cc:1102
+{0} is blasted by the fury of Zin!
+
+{0} is blasted by the fury of Zin!
+%%%%
+# src: god-abil.cc:1113
+{0} is struck blind by the wrath of Zin!
+
+{0} is struck blind by the wrath of Zin!
+%%%%
+# src: god-abil.cc:1122
+{0} is limned with silver light.
+
+{0} is limned with silver light.
+%%%%
+# src: god-abil.cc:1142
+{0} is struck mute by the wrath of Zin!
+
+{0} is struck mute by the wrath of Zin!
+%%%%
+# src: god-abil.cc:1150
+{0} is driven mad by the wrath of Zin!
+
+{0} is driven mad by the wrath of Zin!
+%%%%
+# src: god-abil.cc:1158
+{0} is left stupefied by the wrath of Zin!
+
+{0} is left stupefied by the wrath of Zin!
+%%%%
+# src: god-abil.cc:1189
+{0} melts away into a sizzling puddle of chaotic flesh.
+
+{0} melts away into a sizzling puddle of chaotic flesh.
+%%%%
+# src: god-abil.cc:1230
+{0} is turned into a pillar of salt by the wrath of Zin!
+
+{0} is turned into a pillar of salt by the wrath of Zin!
+%%%%
+# src: god-abil.cc:1254
+{0} grants you divine stamina.
+
+{0} grants you divine stamina.
+%%%%
+# src: god-abil.cc:1271
+Your divine stamina fades away.
+
+Your divine stamina fades away.
+%%%%
+# src: god-abil.cc:1284
+You can see no monster there to imprison!
+
+You can see no monster there to imprison!
+%%%%
+# src: god-abil.cc:1290
+You cannot imprison that!
+
+You cannot imprison that!
+%%%%
+# src: god-abil.cc:1296
+You cannot imprison a law-abiding creature!
+
+You cannot imprison a law-abiding creature!
+%%%%
+# src: god-abil.cc:1311
+You hear a choir sing!
+
+You hear a choir sing!
+%%%%
+# src: god-abil.cc:1313
+You are suddenly bathed in radiance!
+
+You are suddenly bathed in radiance!
+%%%%
+# src: god-abil.cc:1327
+A divine shield manifests in front of you!
+
+A divine shield manifests in front of you!
+%%%%
+# src: god-abil.cc:1329
+Your divine shield is renewed.
+
+Your divine shield is renewed.
+%%%%
+# src: god-abil.cc:1337
+You feel purified!
+
+You feel purified!
+%%%%
+# src: god-abil.cc:1401
+The light of Elyvilon comforts {0}{1}.
+
+The light of Elyvilon comforts {0}{1}.
+%%%%
+# src: god-abil.cc:1410
+{0} grants you and your allies divine vigour.
+
+{0} grants you and your allies divine vigour.
+%%%%
+# src: god-abil.cc:1435
+Your divine vigour fades away.
+
+Your divine vigour fades away.
+%%%%
+# src: god-abil.cc:1462
+Your skin stops crawling.
+
+Your skin stops crawling.
+%%%%
+# src: god-abil.cc:1546
+You lift the black torch aloft and begin your conquest of {0} in Yredelemnul's name!
+
+You lift the black torch aloft and begin your conquest of {0} in Yredelemnul's name!
+%%%%
+# src: god-abil.cc:1586
+Yredelemnul sends servants to aid you!
+
+Yredelemnul sends servants to aid you!
+%%%%
+# src: god-abil.cc:1671
+The black torch howls with new intensity!
+
+The black torch howls with new intensity!
+%%%%
+# src: god-abil.cc:1885
+{0} soul {1}.
+
+{0} soul {1}.
+%%%%
+# src: god-abil.cc:1905
+{0} has no more spells that you can make use of!
+
+{0} has no more spells that you can make use of!
+%%%%
+# src: god-abil.cc:1919
+{0} grants you forbidden knowledge!
+
+{0} grants you forbidden knowledge!
+%%%%
+# src: god-abil.cc:1955
+The flow of time bends around you.
+
+The flow of time bends around you.
+%%%%
+# src: god-abil.cc:2061
+You can feel time thicken for a moment.
+
+You can feel time thicken for a moment.
+%%%%
+# src: god-abil.cc:2110
+You warp the flow of time around you!
+
+You warp the flow of time around you!
+%%%%
+# src: god-abil.cc:2159
+You step out of the flow of time.
+
+You step out of the flow of time.
+%%%%
+# src: god-abil.cc:2224
+You return to the normal time flow.
+
+You return to the normal time flow.
+%%%%
+# src: god-abil.cc:2484
+Ashenzari invites you to chain yourself with knowledge{0}.
+
+Ashenzari invites you to chain yourself with knowledge{0}.
+%%%%
+# src: god-abil.cc:2490
+You bind {0} in chains and feel the brush of Ashenzari's sight against your mind.
+
+You bind {0} in chains and feel the brush of Ashenzari's sight against your mind.
+%%%%
+# src: god-abil.cc:2530
+You cannot bind that!
+
+You cannot bind that!
+%%%%
+# src: god-abil.cc:2563
+You cannot unchain and destroy that!
+
+You cannot unchain and destroy that!
+%%%%
+# src: god-abil.cc:2569
+You cannot shatter the chains on {0} while it is melded with your body!
+
+You cannot shatter the chains on {0} while it is melded with your body!
+%%%%
+# src: god-abil.cc:2590
+You shatter the chains binding {0}!
+
+You shatter the chains binding {0}!
+%%%%
+# src: god-abil.cc:2595, religion.cc:2832
+{0} falls away from you.
+
+{0} falls away from you.
+%%%%
+# src: god-abil.cc:2604
+{0} withdraws the invitation to bind yourself further.
+
+{0} withdraws the invitation to bind yourself further.
+%%%%
+# src: god-abil.cc:2646
+(press <w>{0}</w> on the <w>{1}</w>bility menu to convert to Beogh)
+
+(press <w>{0}</w> on the <w>{1}</w>bility menu to convert to Beogh)
+%%%%
+# src: god-abil.cc:2703
+The priest grants you succour and welcomes you into the fold.
+
+The priest grants you succour and welcomes you into the fold.
+%%%%
+# src: god-abil.cc:2705
+The other orcs roar their approval!
+
+The other orcs roar their approval!
+%%%%
+# src: god-abil.cc:2757
+You place your {0} atop {1}'s lifeless body and utter a vengeful prayer.
+
+You place your {0} atop {1}'s lifeless body and utter a vengeful prayer.
+%%%%
+# src: god-abil.cc:2887
+You reach the end of your prayer and your brethren are recalled.
+
+You reach the end of your prayer and your brethren are recalled.
+%%%%
+# src: god-abil.cc:2937
+{0} {1}{2}invigorated by your prowess.
+
+{0} {1}{2}invigorated by your prowess.
+%%%%
+# src: god-abil.cc:2956
+Beogh appreciates your bravery.
+
+Beogh appreciates your bravery.
+%%%%
+# src: god-abil.cc:2981
+Your orcish features manifest fully.
+
+Your orcish features manifest fully.
+%%%%
+# src: god-abil.cc:3035
+You swap places with your shadow and weave the vestiges of your form into it.
+
+You swap places with your shadow and weave the vestiges of your form into it.
+%%%%
+# src: god-abil.cc:3079
+{0} turns {1} attention towards your shadow.
+
+{0} turns {1} attention towards your shadow.
+%%%%
+# src: god-abil.cc:3104
+The world around you is engulfed in lightless night!
+
+The world around you is engulfed in lightless night!
+%%%%
+# src: god-abil.cc:3305
+You grasp {0} shadow with your own and put on a performance!
+
+You grasp {0} shadow with your own and put on a performance!
+%%%%
+# src: god-abil.cc:3360
+Your performance comes to an abrupt end.
+
+Your performance comes to an abrupt end.
+%%%%
+# src: god-abil.cc:3365
+{0} shadow slips away and your performance ends.
+
+{0} shadow slips away and your performance ends.
+%%%%
+# src: god-abil.cc:3440
+You need at least {0} gold to purchase potions right now!
+
+You need at least {0} gold to purchase potions right now!
+%%%%
+# src: god-abil.cc:3529
+Purchase which blessing?
+
+Purchase which blessing?
+%%%%
+# src: god-abil.cc:3536
+You don't have enough gold for that!
+
+You don't have enough gold for that!
+%%%%
+# src: god-abil.cc:3590
+You currently need {0} gold to open negotiations with a merchant.
+
+You currently need {0} gold to open negotiations with a merchant.
+%%%%
+# src: god-abil.cc:3598
+No merchants are willing to come to this location.
+
+No merchants are willing to come to this location.
+%%%%
+# src: god-abil.cc:3604
+You need to be standing on open floor to call a merchant.
+
+You need to be standing on open floor to call a merchant.
+%%%%
+# src: god-abil.cc:3720
+Fund which merchant?
+
+Fund which merchant?
+%%%%
+# src: god-abil.cc:3727
+You don't have enough gold to fund that merchant!
+
+You don't have enough gold to fund that merchant!
+%%%%
+# src: god-abil.cc:3786
+{0} invites you to visit {1} {2}{3}{4}.
+
+{0} invites you to visit {1} {2}{3}{4}.
+%%%%
+# src: god-abil.cc:3934
+Your bribe of {0} has been exhausted.
+
+Your bribe of {0} has been exhausted.
+%%%%
+# src: god-abil.cc:3946
+You need at least {0} gold to offer a bribe.
+
+You need at least {0} gold to offer a bribe.
+%%%%
+# src: god-abil.cc:3974
+You can't bribe {0} or {1}.
+
+You can't bribe {0} or {1}.
+%%%%
+# src: god-abil.cc:3976, god-abil.cc:4019
+You can't bribe {0}.
+
+You can't bribe {0}.
+%%%%
+# src: god-abil.cc:4119
+There is {0} there.
+
+There is {0} there.
+%%%%
+# src: god-abil.cc:4332
+Clouds arounds you coalesce and take form!
+
+Clouds arounds you coalesce and take form!
+%%%%
+# src: god-abil.cc:4376
+There isn't enough space here!
+
+There isn't enough space here!
+%%%%
+# src: god-abil.cc:4390
+Nature churns violently around you!
+
+Nature churns violently around you!
+%%%%
+# src: god-abil.cc:5100
+{0} believes you are ready to make a new sacrifice.
+
+{0} believes you are ready to make a new sacrifice.
+%%%%
+# src: god-abil.cc:5139
+Ru asks you to {0}.
+
+Ru asks you to {0}.
+%%%%
+# src: god-abil.cc:5383
+{0} indicates that your awakening is complete.
+
+{0} indicates that your awakening is complete.
+%%%%
+# src: god-abil.cc:5416
+{0} will take longer to evaluate your readiness.
+
+{0} will take longer to evaluate your readiness.
+%%%%
+# src: god-abil.cc:5499
+You focus your inner power and drain {0}'s magic in retribution!
+
+You focus your inner power and drain {0}'s magic in retribution!
+%%%%
+# src: god-abil.cc:5505
+You focus your inner power and paralyse {0} in retribution!
+
+You focus your inner power and paralyse {0} in retribution!
+%%%%
+# src: god-abil.cc:5511
+You focus your inner power and slow {0} in retribution!
+
+You focus your inner power and slow {0} in retribution!
+%%%%
+# src: god-abil.cc:5517
+You focus your inner power and blind {0} in retribution!
+
+You focus your inner power and blind {0} in retribution!
+%%%%
+# src: god-abil.cc:5523
+You focus your inner power and illuminate {0} in retribution!
+
+You focus your inner power and illuminate {0} in retribution!
+%%%%
+# src: god-abil.cc:5531
+You are restored by drawing out deep reserves of power within.
+
+You are restored by drawing out deep reserves of power within.
+%%%%
+# src: god-abil.cc:5537
+You burst free from the webs!
+
+You burst free from the webs!
+%%%%
+# src: god-abil.cc:5539
+You burst free from the net!
+
+You burst free from the net!
+%%%%
+# src: god-abil.cc:5587
+You are too terrified to leap around!
+
+You are too terrified to leap around!
+%%%%
+# src: god-abil.cc:5611
+Cancelling leap due to HUP.
+
+Cancelling leap due to HUP.
+%%%%
+# src: god-abil.cc:5625
+You cannot leap away from {0}!
+
+You cannot leap away from {0}!
+%%%%
+# src: god-abil.cc:5634
+You cannot leap closer to {0}!
+
+You cannot leap closer to {0}!
+%%%%
+# src: god-abil.cc:5643
+You can't leap on top of the monster!
+
+You can't leap on top of the monster!
+%%%%
+# src: god-abil.cc:5650
+You can't leap into the sea!
+
+You can't leap into the sea!
+%%%%
+# src: god-abil.cc:5656
+You can't leap into the sea of lava!
+
+You can't leap into the sea of lava!
+%%%%
+# src: god-abil.cc:5685
+Something unexpectedly blocks you, preventing you from leaping!
+
+Something unexpectedly blocks you, preventing you from leaping!
+%%%%
+# src: god-abil.cc:5710
+You perform a powerful leap!
+
+You perform a powerful leap!
+%%%%
+# src: god-abil.cc:5818
+You reveal the great annihilating truth to your foes!
+
+You reveal the great annihilating truth to your foes!
+%%%%
+# src: god-abil.cc:5866
+You stomp with the beat, sending a shockwave through the revellers around you!
+
+You stomp with the beat, sending a shockwave through the revellers around you!
+%%%%
+# src: god-abil.cc:5919
+Cancelling line pass due to HUP.
+
+Cancelling line pass due to HUP.
+%%%%
+# src: god-abil.cc:5930
+You cannot move away from {0}!
+
+You cannot move away from {0}!
+%%%%
+# src: god-abil.cc:5939
+You cannot move closer to {0}!
+
+You cannot move closer to {0}!
+%%%%
+# src: god-abil.cc:5948
+You can't stand on top of the monster!
+
+You can't stand on top of the monster!
+%%%%
+# src: god-abil.cc:5955
+You can't line pass into the sea!
+
+You can't line pass into the sea!
+%%%%
+# src: god-abil.cc:5961
+You can't line pass into the sea of lava!
+
+You can't line pass into the sea of lava!
+%%%%
+# src: god-abil.cc:5967
+You can't walk through walls!
+
+You can't walk through walls!
+%%%%
+# src: god-abil.cc:5992
+Something unexpectedly blocks you, preventing you from passing!
+
+Something unexpectedly blocks you, preventing you from passing!
+%%%%
+# src: god-abil.cc:6034
+Cancelling grand finale due to HUP.
+
+Cancelling grand finale due to HUP.
+%%%%
+# src: god-abil.cc:6048
+You can't see a target there!
+
+You can't see a target there!
+%%%%
+# src: god-abil.cc:6059
+You cannot occupy {0}.
+
+You cannot occupy {0}.
+%%%%
+# src: god-abil.cc:6085
+{0} explodes violently{1}
+
+{0} explodes violently{1}
+%%%%
+# src: god-abil.cc:6102
+You spring back to your original position.
+
+You spring back to your original position.
+%%%%
+# src: god-abil.cc:6125
+You can't make this choice while your ancestor is elsewhere.
+
+You can't make this choice while your ancestor is elsewhere.
+%%%%
+# src: god-abil.cc:6159
+It is so.
+
+It is so.
+%%%%
+# src: god-abil.cc:6194
+{0} is fully restored!
+
+{0} is fully restored!
+%%%%
+# src: god-abil.cc:6220
+{0} is drained by nostalgia.
+
+{0} is drained by nostalgia.
+%%%%
+# src: god-abil.cc:6253
+{0} swap{1} with {2}!
+
+{0} swap{1} with {2}!
+%%%%
+# src: god-abil.cc:6297
+Yes, {0} is definitely a better name.
+
+Yes, {0} is definitely a better name.
+%%%%
+# src: god-abil.cc:6315
+Was {0} a) male, b) female, or c) neither? (Currently {1}.)
+
+Was {0} a) male, b) female, or c) neither? (Currently {1}.)
+%%%%
+# src: god-abil.cc:6347
+{0} was always {1}, you're pretty sure.
+
+{0} was always {1}, you're pretty sure.
+%%%%
+# src: god-abil.cc:6541
+Cancelling wall jump due to HUP.
+
+Cancelling wall jump due to HUP.
+%%%%
+# src: god-abil.cc:6566
+The air is filled with shimmering golden clouds!
+
+The air is filled with shimmering golden clouds!
+%%%%
+# src: god-abil.cc:6594
+You can see no monster there to duel!
+
+You can see no monster there to duel!
+%%%%
+# src: god-abil.cc:6603, god-abil.cc:6626
+You cannot duel that!
+
+You cannot duel that!
+%%%%
+# src: god-abil.cc:6609
+{0} is not worthy to be dueled!
+
+{0} is not worthy to be dueled!
+%%%%
+# src: god-abil.cc:6616
+You challenge {0} to single combat, but {1} is merely a clone!
+
+You challenge {0} to single combat, but {1} is merely a clone!
+%%%%
+# src: god-abil.cc:6632
+You enter into single combat with {0}!
+
+You enter into single combat with {0}!
+%%%%
+# src: god-abil.cc:6657
+You feel invigorated by the roar of the crowd!
+
+You feel invigorated by the roar of the crowd!
+%%%%
+# src: god-abil.cc:6662
+You feel like a meek peon again.
+
+You feel like a meek peon again.
+%%%%
+# src: god-abil.cc:6763
+Slime begins to ooze from the nearby walls!
+
+Slime begins to ooze from the nearby walls!
+%%%%
+# src: god-abil.cc:6890
+Your accumulated destruction dissipates without a target.
+
+Your accumulated destruction dissipates without a target.
+%%%%
+# src: god-abil.cc:6894
+Your destruction surges wildly!
+
+Your destruction surges wildly!
+%%%%
+# src: god-abil.cc:7087
+{0} appears in a burst of {1}!
+
+{0} appears in a burst of {1}!
+%%%%
+# src: god-abil.cc:7094
+{0} answers its master's command!
+
+{0} answers its master's command!
+%%%%
+# src: god-abil.cc:7099
+{0} answers the call of your {1}!
+
+{0} answers the call of your {1}!
+%%%%
+# src: god-abil.cc:7125
+A traitorous {0} dares provoke your wrath!
+
+A traitorous {0} dares provoke your wrath!
+%%%%
+# src: god-abil.cc:7130
+A jealous {0} pursues it!
+
+A jealous {0} pursues it!
+%%%%
+# src: god-abil.cc:7135
+A rebellious {0} escapes with it!
+
+A rebellious {0} escapes with it!
+%%%%
+# src: god-abil.cc:7153
+You utter a prayer to Makhleb and carve the {0} into yourself.
+
+You utter a prayer to Makhleb and carve the {0} into yourself.
+%%%%
+# src: god-abil.cc:7186
+You are already unleashing the legions of chaos!
+
+You are already unleashing the legions of chaos!
+%%%%
+# src: god-abil.cc:7194
+You carve a gateway into yourself and beckon forth the legions of chaos!
+
+You carve a gateway into yourself and beckon forth the legions of chaos!
+%%%%
+# src: god-abil.cc:7233
+You offer yourself as an instrument of Makhleb's will and feel overwhelming power flowing through you!
+
+You offer yourself as an instrument of Makhleb's will and feel overwhelming power flowing through you!
+%%%%
+# src: god-abil.cc:7379
+{0} says: Flay and bleed and purify yourself, if you wish to be found worthy of leaving this place!
+
+{0} says: Flay and bleed and purify yourself, if you wish to be found worthy of leaving this place!
+%%%%
+# src: god-abil.cc:7383
+(Slaughtering mortal victims (and sometimes even demons) will eventually satisfy Makhleb and create an exit.)
+
+(Slaughtering mortal victims (and sometimes even demons) will eventually satisfy Makhleb and create an exit.)
+%%%%
+# src: god-abil.cc:7436
+{0} acknowledges your contrition and permits you to depart the Crucible.
+
+{0} acknowledges your contrition and permits you to depart the Crucible.
+%%%%
+# src: god-companions.cc:80
+{0} is freed.
+
+{0} is freed.
+%%%%
+# src: god-companions.cc:156
+{0} is recalled.
+
+{0} is recalled.
+%%%%
+# src: god-companions.cc:209
+You have no companions.
+
+You have no companions.
+%%%%
+# src: god-companions.cc:329
+Removing corrupted ex-follower from level: {0}.
+
+Removing corrupted ex-follower from level: {0}.
+%%%%
+# src: god-companions.cc:374
+Beogh sends your followers elsewhere.
+
+Beogh sends your followers elsewhere.
+%%%%
+# src: god-companions.cc:606
+Beogh is disappointed with your cowardice.
+
+Beogh is disappointed with your cowardice.
+%%%%
+# src: god-companions.cc:607
+"Reflect upon your actions, mortal!"
+
+"Reflect upon your actions, mortal!"
+%%%%
+# src: god-companions.cc:679
+{0} is recalled by Beogh.
+
+{0} is recalled by Beogh.
+%%%%
+# src: god-companions.cc:701
+{0} is recalled by the power of Beogh.
+
+{0} is recalled by the power of Beogh.
+%%%%
+# src: god-companions.cc:809
+You release {0} from your service.
+
+You release {0} from your service.
+%%%%
+# src: god-companions.cc:951
+You swear to avenge {0} death!
+
+You swear to avenge {0} death!
+%%%%
+# src: god-companions.cc:998
+You feel as though your fallen companions have been avenged.
+
+You feel as though your fallen companions have been avenged.
+%%%%
+# src: god-companions.cc:1077
+{0} has fought their way back out of the Abyss!
+
+{0} has fought their way back out of the Abyss!
+%%%%
+# src: god-companions.cc:1088
+Your apostles return to your side.
+
+Your apostles return to your side.
+%%%%
+# src: god-conduct.cc:332
+{0} is not enthusiastic about the mutagenic glow surrounding you.
+
+{0} is not enthusiastic about the mutagenic glow surrounding you.
+%%%%
+# src: god-conduct.cc:339
+{0} does not appreciate the extra mutagenic glow surrounding you!
+
+{0} does not appreciate the extra mutagenic glow surrounding you!
+%%%%
+# src: god-conduct.cc:682
+<white>{0} is honoured by your kill.</white>
+
+<white>{0} is honoured by your kill.</white>
+%%%%
+# src: god-conduct.cc:687, god-conduct.cc:703
+{0} accepts your kill.
+
+{0} accepts your kill.
+%%%%
+# src: god-conduct.cc:701
+{0} appreciates your contribution to the ecosystem.
+
+{0} appreciates your contribution to the ecosystem.
+%%%%
+# src: god-conduct.cc:724
+With your torch unlit, {0} soul goes wasted...
+
+With your torch unlit, {0} soul goes wasted...
+%%%%
+# src: god-conduct.cc:730
+{0} {1}soul becomes fuel for the torch.
+
+{0} {1}soul becomes fuel for the torch.
+%%%%
+# src: god-conduct.cc:918
+{0} thoroughly appreciates the change of pace.
+
+{0} thoroughly appreciates the change of pace.
+%%%%
+# src: god-conduct.cc:922
+{0} appreciates the change of pace.
+
+{0} appreciates the change of pace.
+%%%%
+# src: god-conduct.cc:1065
+Your tail finishes growing back.
+
+Your tail finishes growing back.
+%%%%
+# src: god-conduct.cc:1081
+You have finished assembling a new disguise.
+
+You have finished assembling a new disguise.
+%%%%
+# src: god-passive.cc:382
+You hear a distant slurping noise.
+
+You hear a distant slurping noise.
+%%%%
+# src: god-passive.cc:771, religion.cc:970, religion.cc:3117
+Your resistance to fire fades away.
+
+Your resistance to fire fades away.
+%%%%
+# src: god-passive.cc:777, religion.cc:975, religion.cc:3122
+Your resistance to cold fades away.
+
+Your resistance to cold fades away.
+%%%%
+# src: god-passive.cc:783, religion.cc:980, religion.cc:3127
+Your resistance to electricity fades away.
+
+Your resistance to electricity fades away.
+%%%%
+# src: god-passive.cc:789, religion.cc:986, religion.cc:3133
+Your resistance to physical damage fades away.
+
+Your resistance to physical damage fades away.
+%%%%
+# src: god-passive.cc:794
+You feel {0}protected from {1}.
+
+You feel {0}protected from {1}.
+%%%%
+# src: god-passive.cc:1827
+Your supernatural speed expires.
+
+Your supernatural speed expires.
+%%%%
+# src: god-passive.cc:1871
+The heavenly storm settles.
+
+The heavenly storm settles.
+%%%%
+# src: god-passive.cc:1931
+You lunge{0} at {1}{2}.
+
+You lunge{0} at {1}{2}.
+%%%%
+# src: god-passive.cc:1991
+You spin and attack {0}{1}{2}.
+
+You spin and attack {0}{1}{2}.
+%%%%
+# src: god-passive.cc:2089
+You {0}attack {1} from above{2}.
+
+You {0}attack {1} from above{2}.
+%%%%
+# src: god-passive.cc:2177
+{0} prepares the audience for your solo!
+
+{0} prepares the audience for your solo!
+%%%%
+# src: god-passive.cc:2218
+{0} links your audience in an emotional bond!
+
+{0} links your audience in an emotional bond!
+%%%%
+# src: god-passive.cc:2297
+{0} is spurred on by your onslaught.
+
+{0} is spurred on by your onslaught.
+%%%%
+# src: god-passive.cc:2317
+A whirlwind of blades manifests around you!
+
+A whirlwind of blades manifests around you!
+%%%%
+# src: god-prayer.cc:165
+{0} dispels your loathsome form.
+
+{0} dispels your loathsome form.
+%%%%
+# src: god-prayer.cc:177
+{0} removes {1}.
+
+{0} removes {1}.
+%%%%
+# src: god-prayer.cc:184
+{0} accepts your prayer!
+
+{0} accepts your prayer!
+%%%%
+# src: god-prayer.cc:218
+A being of your status worships no god.
+
+A being of your status worships no god.
+%%%%
+# src: god-prayer.cc:239
+You offer a {0}prayer to {1}.
+
+You offer a {0}prayer to {1}.
+%%%%
+# src: god-prayer.cc:269
+You pay a tithe of {0} gold.
+
+You pay a tithe of {0} gold.
+%%%%
+# src: god-prayer.cc:274
+{0} ignores your late donation.
+
+{0} ignores your late donation.
+%%%%
+# src: god-wrath.cc:223
+{0} sends the divine host to punish you for your evil ways!
+
+{0} sends the divine host to punish you for your evil ways!
+%%%%
+# src: god-wrath.cc:228
+{0} divine host fails to appear.
+
+{0} divine host fails to appear.
+%%%%
+# src: god-wrath.cc:238
+{0} booms out: Take the path of righteousness! REPENT!
+
+{0} booms out: Take the path of righteousness! REPENT!
+%%%%
+# src: god-wrath.cc:248
+You feel the Shining One's silent rage upon you!
+
+You feel the Shining One's silent rage upon you!
+%%%%
+# src: god-wrath.cc:291
+{0} draws some chaos from your body!
+
+{0} draws some chaos from your body!
+%%%%
+# src: god-wrath.cc:309
+{0} rids your body of chaos!
+
+{0} rids your body of chaos!
+%%%%
+# src: god-wrath.cc:330
+{0} recites the Axioms of Law to you!
+
+{0} recites the Axioms of Law to you!
+%%%%
+# src: god-wrath.cc:356
+{0} booms out: Turn to the light! REPENT!
+
+{0} booms out: Turn to the light! REPENT!
+%%%%
+# src: god-wrath.cc:388
+You lose track of time!
+
+You lose track of time!
+%%%%
+# src: god-wrath.cc:394
+The world leaves you behind!
+
+The world leaves you behind!
+%%%%
+# src: god-wrath.cc:401
+{0} strikes the hour, and time shudders.
+
+{0} strikes the hour, and time shudders.
+%%%%
+# src: god-wrath.cc:434
+{0} does not welcome meddling.
+
+{0} does not welcome meddling.
+%%%%
+# src: god-wrath.cc:445
+{0} rains destruction down upon you!
+
+{0} rains destruction down upon you!
+%%%%
+# src: god-wrath.cc:547, god-wrath.cc:1081, god-wrath.cc:1089
+{0} has no time to deal with you just now.
+
+{0} has no time to deal with you just now.
+%%%%
+# src: god-wrath.cc:632, god-wrath.cc:994
+{0} minions fail to arrive.
+
+{0} minions fail to arrive.
+%%%%
+# src: god-wrath.cc:705
+{0} servants fail to arrive.
+
+{0} servants fail to arrive.
+%%%%
+# src: god-wrath.cc:709
+{0} binds you in chains!
+
+{0} binds you in chains!
+%%%%
+# src: god-wrath.cc:725
+{0} tears away your strength and self-control!
+
+{0} tears away your strength and self-control!
+%%%%
+# src: god-wrath.cc:868
+{0} sends forces against you!
+
+{0} sends forces against you!
+%%%%
+# src: god-wrath.cc:870
+{0} forces are busy with other wars.
+
+{0} forces are busy with other wars.
+%%%%
+# src: god-wrath.cc:880
+{0} wrath finds you.
+
+{0} wrath finds you.
+%%%%
+# src: god-wrath.cc:926
+{0} wrath scatters you!
+
+{0} wrath scatters you!
+%%%%
+# src: god-wrath.cc:932
+{0} draws you home!
+
+{0} draws you home!
+%%%%
+# src: god-wrath.cc:992
+{0} sends minions to punish you.
+
+{0} sends minions to punish you.
+%%%%
+# src: god-wrath.cc:1105
+{0} makes you draw from the deck of Punishment.
+
+{0} makes you draw from the deck of Punishment.
+%%%%
+# src: god-wrath.cc:1117
+You feel Jiyva alter your body.
+
+You feel Jiyva alter your body.
+%%%%
+# src: god-wrath.cc:1130
+Mutagenic energy floods into your body!
+
+Mutagenic energy floods into your body!
+%%%%
+# src: god-wrath.cc:1195
+Fedhas booms out: Become one with the cycle of life!
+
+Fedhas booms out: Become one with the cycle of life!
+%%%%
+# src: god-wrath.cc:1267
+Plants grow around you in an ominous manner.
+
+Plants grow around you in an ominous manner.
+%%%%
+# src: god-wrath.cc:1345
+You feel lethargic.
+
+You feel lethargic.
+%%%%
+# src: god-wrath.cc:1370
+You feel overwhelmed by the shadows around you.
+
+You feel overwhelmed by the shadows around you.
+%%%%
+# src: god-wrath.cc:1375
+{0} tears the darkness away from you.
+
+{0} tears the darkness away from you.
+%%%%
+# src: god-wrath.cc:1426
+{0} incites the elements against you!
+
+{0} incites the elements against you!
+%%%%
+# src: god-wrath.cc:1431
+{0} fails to incite the elements against you.
+
+{0} fails to incite the elements against you.
+%%%%
+# src: god-wrath.cc:1441
+{0} strips away your elemental protection.
+
+{0} strips away your elemental protection.
+%%%%
+# src: god-wrath.cc:1457
+Your {0} grows more durable.
+
+Your {0} grows more durable.
+%%%%
+# src: god-wrath.cc:1475
+{0} causes a mighty clap of thunder!
+
+{0} causes a mighty clap of thunder!
+%%%%
+# src: god-wrath.cc:1564
+{0} divine weapons fail to arrive.
+
+{0} divine weapons fail to arrive.
+%%%%
+# src: god-wrath.cc:1584
+{0} divine wrath fails to arrive.
+
+{0} divine wrath fails to arrive.
+%%%%
+# src: god-wrath.cc:1594
+{0} burns the ground from beneath your feet!
+
+{0} burns the ground from beneath your feet!
+%%%%
+# src: god-wrath.cc:1670
+{0} {1} shrouded in protective flame, covering ground quickly, and attacking fiercely!
+
+{0} {1} shrouded in protective flame, covering ground quickly, and attacking fiercely!
+%%%%
+# src: god-wrath.cc:1724
+{0} booms out: Time for someone else to take a solo!
+
+{0} booms out: Time for someone else to take a solo!
+%%%%
+# src: god-wrath.cc:1733
+{0} booms out: Revellers, it's time to dance!
+
+{0} booms out: Revellers, it's time to dance!
+%%%%
+# src: god-wrath.cc:1797
+No retribution defined for {0}.
+
+No retribution defined for {0}.
+%%%%
+# src: god-wrath.cc:1815
+The divine experience confuses you!
+
+The divine experience confuses you!
+%%%%
+# src: god-wrath.cc:1821
+The divine experience drains your vigour!
+
+The divine experience drains your vigour!
+%%%%
+# src: god-wrath.cc:1841
+{0} blasts you with cleansing flame!
+
+{0} blasts you with cleansing flame!
+%%%%
+# src: god-wrath.cc:1881
+{0} smites you!
+
+{0} smites you!
+%%%%
+# src: god-wrath.cc:1947
+{0} spells are empowered.
+
+{0} spells are empowered.
+%%%%
+# src: religion.cc:685
+Decreasing penance by {0}
+
+Decreasing penance by {0}
+%%%%
+# src: religion.cc:699
+{0}, with one final cry of rage, burns out of existence.
+
+{0}, with one final cry of rage, burns out of existence.
+%%%%
+# src: religion.cc:727
+Your divine halo returns!
+
+Your divine halo returns!
+%%%%
+# src: religion.cc:732
+Your aura of darkness returns!
+
+Your aura of darkness returns!
+%%%%
+# src: religion.cc:737
+Your vision regains its divine sight.
+
+Your vision regains its divine sight.
+%%%%
+# src: religion.cc:742
+{0} restores the support of your attributes.
+
+{0} restores the support of your attributes.
+%%%%
+# src: religion.cc:749
+A storm instantly forms around you!
+
+A storm instantly forms around you!
+%%%%
+# src: religion.cc:773
+Your full life essence returns.
+
+Your full life essence returns.
+%%%%
+# src: religion.cc:815
+Your water-walking will last only until you reach solid ground.
+
+Your water-walking will last only until you reach solid ground.
+%%%%
+# src: religion.cc:900, religion.cc:2941
+Your divine halo fades away.
+
+Your divine halo fades away.
+%%%%
+# src: religion.cc:905, religion.cc:2946
+Your aura of darkness fades away.
+
+Your aura of darkness fades away.
+%%%%
+# src: religion.cc:965
+The storm surrounding you dissipates.
+
+The storm surrounding you dissipates.
+%%%%
+# src: religion.cc:1180
+{0} deals you some cards!
+
+{0} deals you some cards!
+%%%%
+# src: religion.cc:1181
+You now have {0}.
+
+You now have {0}.
+%%%%
+# src: religion.cc:1192
+{0} alters your body.
+
+{0} alters your body.
+%%%%
+# src: religion.cc:1395
+{0} grants you throwing weapons!
+
+{0} grants you throwing weapons!
+%%%%
+# src: religion.cc:1398
+{0} grants you a weapon!
+
+{0} grants you a weapon!
+%%%%
+# src: religion.cc:1401
+{0} grants you bugs!
+
+{0} grants you bugs!
+%%%%
+# src: religion.cc:1410
+...but nothing appears.
+
+...but nothing appears.
+%%%%
+# src: religion.cc:1445
+You feel as though nothing has changed.
+
+You feel as though nothing has changed.
+%%%%
+# src: religion.cc:1487, religion.cc:1568
+{0} grants you a gift!
+
+{0} grants you a gift!
+%%%%
+# src: religion.cc:1566
+{0} has no new spells for you at this time.
+
+{0} has no new spells for you at this time.
+%%%%
+# src: religion.cc:1785
+{0} regains the memory of {1} {2}.
+
+{0} regains the memory of {1} {2}.
+%%%%
+# src: religion.cc:1866
+{0} remembers more of {1} old skill.
+
+{0} remembers more of {1} old skill.
+%%%%
+# src: religion.cc:1872
+{0} remembers how to cast {1} spells more powerfully.
+
+{0} remembers how to cast {1} spells more powerfully.
+%%%%
+# src: religion.cc:1879
+{0} remembers how to pin enemies in place with {1} attacks.
+
+{0} remembers how to pin enemies in place with {1} attacks.
+%%%%
+# src: religion.cc:1886
+{0} remembers the full extent of {1} fortitude.
+
+{0} remembers the full extent of {1} fortitude.
+%%%%
+# src: religion.cc:1915
+{0} remembers {1} {2} {3}.
+
+{0} remembers {1} {2} {3}.
+%%%%
+# src: religion.cc:2121
+Current number of gifts from this god: {0}
+
+Current number of gifts from this god: {0}
+%%%%
+# src: religion.cc:2126
+Total number of gifts from this god: {0}
+
+Total number of gifts from this god: {0}
+%%%%
+# src: religion.cc:2299
+You feel{0}guilty.
+
+You feel{0}guilty.
+%%%%
+# src: religion.cc:2409
+A divine halo surrounds you!
+
+A divine halo surrounds you!
+%%%%
+# src: religion.cc:2411
+You are shrouded in an aura of darkness!
+
+You are shrouded in an aura of darkness!
+%%%%
+# src: religion.cc:2414
+{0} begins accelerating your health and magic regeneration.
+
+{0} begins accelerating your health and magic regeneration.
+%%%%
+# src: religion.cc:2432
+{0} will now unseal the treasures of the Slime Pits.
+
+{0} will now unseal the treasures of the Slime Pits.
+%%%%
+# src: religion.cc:2449
+You may now remember your ancestor's life.
+
+You may now remember your ancestor's life.
+%%%%
+# src: religion.cc:2827
+Your curses shatter.
+
+Your curses shatter.
+%%%%
+# src: religion.cc:2849
+{0} gift of slime is revoked.
+
+{0} gift of slime is revoked.
+%%%%
+# src: religion.cc:2917
+You have lost your religion!
+
+You have lost your religion!
+%%%%
+# src: religion.cc:2930
+{0} blazes with a vengeful fury!
+
+{0} blazes with a vengeful fury!
+%%%%
+# src: religion.cc:2962
+You sense decay.
+
+You sense decay.
+%%%%
+# src: religion.cc:2998
+{0} voice booms out: Traitor to your kin!
+
+{0} voice booms out: Traitor to your kin!
+%%%%
+# src: religion.cc:2999
+All of your followers decide to abandon you.
+
+All of your followers decide to abandon you.
+%%%%
+# src: religion.cc:3026
+Your access to {0}'s decks is revoked.
+
+Your access to {0}'s decks is revoked.
+%%%%
+# src: religion.cc:3060
+All of your fellow slimes turn on you.
+
+All of your fellow slimes turn on you.
+%%%%
+# src: religion.cc:3070
+The plants of the dungeon turn on you.
+
+The plants of the dungeon turn on you.
+%%%%
+# src: religion.cc:3089
+Gozag exacts a cancellation fee of {0} gold.
+
+Gozag exacts a cancellation fee of {0} gold.
+%%%%
+# src: religion.cc:3094
+Your funded stores close, unable to pay their debts without your funds.
+
+Your funded stores close, unable to pay their debts without your funds.
+%%%%
+# src: religion.cc:3112
+Your storm instantly dissipates.
+
+Your storm instantly dissipates.
+%%%%
+# src: religion.cc:3148
+{0} continues to slow your movements.
+
+{0} continues to slow your movements.
+%%%%
+# src: religion.cc:3176
+{0} burns away your resistance to fire.
+
+{0} burns away your resistance to fire.
+%%%%
+# src: religion.cc:3181
+Your cloak of flame burns out.
+
+Your cloak of flame burns out.
+%%%%
+# src: religion.cc:3187
+Your rising flame fizzles out.
+
+Your rising flame fizzles out.
+%%%%
+# src: religion.cc:3441
+Your amulet flashes!
+
+Your amulet flashes!
+%%%%
+# src: religion.cc:3456
+{0} removes the imprint of {1} from your paragon.
+
+{0} removes the imprint of {1} from your paragon.
+%%%%
+# src: religion.cc:3732
+You pay a service fee of {0} gold.
+
+You pay a service fee of {0} gold.
+%%%%
+# src: religion.cc:3737
+{0} waives the service fee.
+
+{0} waives the service fee.
+%%%%
+# src: religion.cc:3770
+Your summoned allies are dismissed!
+
+Your summoned allies are dismissed!
+%%%%
+# src: religion.cc:3814
+Zin cleanses your body of Beogh's taint.
+
+Zin cleanses your body of Beogh's taint.
+%%%%
+# src: religion.cc:3822
+{0} begins to support your attributes as your movement slows.
+
+{0} begins to support your attributes as your movement slows.
+%%%%
+# src: religion.cc:3831
+Your {0} burns with power once more.
+
+Your {0} burns with power once more.
+%%%%
+# src: religion.cc:3885
+The plants of the dungeon cease their hostilities.
+
+The plants of the dungeon cease their hostilities.
+%%%%
+# src: religion.cc:4025
+You bow before the missionary of Beogh.
+
+You bow before the missionary of Beogh.
+%%%%
+# src: religion.cc:4028
+You {0} the altar of {1}.
+
+You {0} the altar of {1}.
+%%%%
+# src: religion.cc:4049
+{0} refuses to forgive you so easily!
+
+{0} refuses to forgive you so easily!
+%%%%
+# src: religion.cc:4941
+You feel a momentary loss of self-confidence.
+
+You feel a momentary loss of self-confidence.
+%%%%
+# src: religion.cc:4946
+...but the rich have no need for faith.
+
+...but the rich have no need for faith.
+%%%%
+# src: religion.cc:4951
+...but you know Xom will still be watching.
+
+...but you know Xom will still be watching.
+%%%%
+# src: religion.cc:4956
+...but the divine are already as distant as possible.
+
+...but the divine are already as distant as possible.
+%%%%
+# src: religion.cc:4960
+You feel the divine grow more distant.
+
+You feel the divine grow more distant.
+%%%%
+# src: religion.cc:4985
+You feel the divine notice you fully once more.
+
+You feel the divine notice you fully once more.
+%%%%
