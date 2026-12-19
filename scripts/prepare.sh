@@ -24,7 +24,14 @@ SUBMODULES="${SUBMODULES:-all}"   # "all" | "console" (lua+sqlite only)
 
 if [ ! -d "$BUILD/.git" ]; then
     mkdir -p "$(dirname "$BUILD")"
-    git clone --quiet --depth 1 --branch "$UPSTREAM_TAG" "$UPSTREAM_URL" "$BUILD"
+    # Prefer the pinned submodule upstream/crawl (original 0.35.0 source)
+    # when it is checked out; otherwise clone the tag from GitHub.
+    if [ "$(git -C "$ROOT/upstream/crawl" rev-parse HEAD 2>/dev/null)" = "$UPSTREAM_COMMIT" ]; then
+        git clone --quiet --no-local "$ROOT/upstream/crawl" "$BUILD"
+        git -C "$BUILD" remote set-url origin "$UPSTREAM_URL"
+    else
+        git clone --quiet --depth 1 --branch "$UPSTREAM_TAG" "$UPSTREAM_URL" "$BUILD"
+    fi
 fi
 cd "$BUILD"
 actual="$(git rev-parse HEAD)"

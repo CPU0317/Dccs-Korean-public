@@ -1,0 +1,4 @@
+[submodule "upstream/crawl"]
+	path = upstream/crawl
+	url = https://github.com/crawl/crawl.git
+	shallow = true

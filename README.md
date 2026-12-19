@@ -12,6 +12,7 @@ Dungeon Crawl Stone Soup **0.35.0** 안드로이드판 100% 한글화 프로젝�
 translations/ko/descript/   설명 DB 번역 (게임의 dat/descript/ko 를 통째로 교체)
 translations/ko/database/   대사·FAQ·도움말 번역 (dat/database/ko)
 translations/ko/strings/    게임 메시지 카탈로그 (dat/strings/ko, 신규)
+upstream/crawl/             원본 DCSS 0.35.0 소스 (서브모듈, 수정 금지)
 reference/en/               0.35.0 영문 원문 (번역 기준, 자동 생성)
 engine/                     한글 출력 모듈 (메시지 번역 + 조사 자동 선택)
 patches/                    업스트림 0.35.0 패치 (출력 훅, 기본 언어, 폰트 폭)
