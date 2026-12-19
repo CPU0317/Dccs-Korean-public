@@ -7,6 +7,58 @@ A broken pillar
  그가 이르기를, 내 이름을 기억하게 할 아들이 내게 없다 하였음이라...”
     -킹 제임스 성경, 사무엘하 18:18.
 %%%%
+#ko-verified: 0.35.0
+calcifying dust cloud
+
+“이 붉은 바위 아래에는 그늘이 있다,
+ (이 붉은 바위 그늘 아래로 들어오라),
+ 그러면 보여 주리라, 아침에 네 뒤를 성큼성큼 따르는
+ 그림자와도, 저녁에 너를 맞으러 일어서는
+ 그림자와도 다른 무언가를.
+ 한 줌의 먼지 속에 든 공포를 보여 주리라.”
+    -T.S. Eliot, “The Waste Land”. 1922
+%%%%
+#ko-verified: 0.35.0
+A crumbling gateway
+
+<Desolation>
+%%%%
+#ko-verified: 0.35.0
+A faded altar of an unknown god
+
+“바울이 아레오바고 가운데 서서 말하되, 아테네 사람들아, 너희를 보니 범사에 종교심이
+ 많도다. 내가 두루 다니며 너희가 위하는 것들을 보다가 '알지 못하는 신에게'라고 새긴
+ 제단도 보았노라.”
+    -KJV Bible, Acts 17:22-23.
+%%%%
+#ko-verified: 0.35.0
+A flagged portal
+
+“우리는 원정을 떠났네,
+ 적의 무리를 만나 쳐부쉈네,
+ 굳건한 진지를 빼앗고,
+ 지키던 자들을 죽였네.
+ ...
+“사나운 용사들이 우리를 맞으러 달려왔네,
+ 우리는 맞서 그들을 꺾었네.
+ 그들은 우리를 이기려 애썼으나,
+ 우리가 이겨 그들을 베었네.”
+    -Thomas Love Peacock, “The War Song of Dinas Vawr”. 1829.
+%%%%
+#ko-verified: 0.35.0
+A gateway back into the Dungeon
+
+“오 하늘의 자손들이여! 천상의 왕좌들이여!
+ 깊은 침묵과 망설임이 우리를 사로잡은 것은
+ 까닭이 있으나, 우리는 굴하지 않았노라. 지옥에서 빛으로
+ 나아가는 길은 멀고도 험하도다.”
+    -John Milton, _Paradise Lost_. 1674 (2nd Ed.).
+%%%%
+#ko-verified: 0.35.0
+A gateway leading deeper into the Abyss.
+
+<Abyss>
+%%%%
 A gateway to Hell
 
 “나를 지나는 사람은 슬픔의 도시로,
@@ -22,11 +74,10 @@ A gateway to Hell
  여기 들어오는 그대, 모든 희망을 버려라.”
     -단테 알리기에리,_신곡_, “지옥 편”, 장편시 3. 1315년 경.
 %%%%
-A gateway to a ziggurat
+#ko-verified: 0.35.0
+A gateway to the decaying netherworld of Tartarus
 
-“함장: 모든 ‘지그’를 벗어라!!
- 함장: 위대한 정의를 위해.”
-    -제로 윙
+<Tartarus>
 %%%%
 #ko-verified: 0.35.0
 A granite statue
@@ -46,6 +97,19 @@ A granite statue
  썩어 가는 자리 둘레로, 끝없이 헐벗은
  쓸쓸하고 평평한 모래만이 아득히 펼쳐져 있을 뿐.”
     -퍼시 비시 셸리, 「오지만디아스」. 1818.
+%%%%
+#ko-verified: 0.35.0
+A one-way gate to the infinite horrors of the Abyss
+
+“그리고 네가 오랫동안 심연을 들여다보면, 심연도 너를 들여다본다.”
+    -Friedrich Nietzsche, _Beyond Good and Evil_ , Aphorism 146. 1886.
+
+“음, 우리 나라에서는,” 앨리스가 아직 조금 숨을 헐떡이며 말했다. “우리처럼 오랫동안
+ 아주 빨리 달리면 대개는 다른 곳에 가게 돼요.” “참 느린 나라로구나!” 여왕이 말했다.
+ “여기서는 보다시피, 같은 자리에 있으려면 있는 힘껏 달려야 한단다. 다른 곳에 가고
+ 싶다면 적어도 그 두 배는 빨리 달려야 해!”
+    -Lewis Carroll, _Through the Looking-Glass, and What Alice Found There_,
+ch. 2 “The Garden of Live Flowers”. 1871.
 %%%%
 #ko-verified: 0.35.0
 A portal to a secret trove of treasure
@@ -72,6 +136,41 @@ A rock wall
     -오스카 와일드, 「레딩 감옥의 노래」. 1898.
 %%%%
 #ko-verified: 0.35.0
+A shaft
+
+“중력은 크리스천에게는 그저 성가신 것이었지만, 교황과 이교도와 절망에게는 공포였다.
+ 생쥐나 그보다 작은 동물에게는 중력이 거의 아무 위험도 되지 않는다. 생쥐를 천 야드
+ 깊이의 광산 수직굴에 떨어뜨려도, 바닥이 웬만큼 부드럽다면 바닥에 닿아 살짝 놀라고는
+ 걸어가 버린다. 쥐는 죽고, 사람은 부서지고, 말은 터져 버린다.”
+    -J.B.S. Haldane, “On Being The Right Size”. March 1926.
+%%%%
+#ko-verified: 0.35.0
+A staircase to the Ecumenical Temple
+
+<Temple>
+%%%%
+#ko-verified: 0.35.0
+A staircase to the Elven Halls
+
+<Elven Halls>
+%%%%
+#ko-verified: 0.35.0
+A staircase to the Orcish Mines
+
+<Orcish Mines>
+%%%%
+#ko-verified: 0.35.0
+A staircase to the Shoals
+
+<Shoals>
+%%%%
+#ko-verified: 0.35.0
+A staircase to the Tomb
+
+“온 세상으로도 모자랐던 이에게 이제는 무덤 하나로 족하다.”
+    -Alexander the Great's epitaph.
+%%%%
+#ko-verified: 0.35.0
 A tree
 
 “나는 나무가 좋다. 나무는 다른 무엇보다도 자기가 살아야 하는 방식을 체념하고 받아들인 것처럼
@@ -88,6 +187,13 @@ Tartarus
     -에드윈 알링턴 로빈슨, 「지고」. 1897.
 %%%%
 #ko-verified: 0.35.0
+Temple
+
+“또 내가 들으니 성전에서 큰 음성이 나서 일곱 천사에게 말하되, 너희는 가서 하나님의
+ 진노의 일곱 대접을 땅에 쏟으라 하더라.”
+    -KJV Bible, Revelations 16:1.
+%%%%
+#ko-verified: 0.35.0
 Tomb
 
 “모든 마음 깊은 곳에는 무덤과 지하 감옥이 있다. 그 위의 불빛과 음악과 흥청거림 때문에 우리는
@@ -98,23 +204,185 @@ Tomb
     -너새니얼 호손, 「유령 들린 마음」. 1835.
 %%%%
 #ko-verified: 0.35.0
+Agony spell
+
+<Curse of Agony spell>
+%%%%
+#ko-verified: 0.35.0
+Alistair's Walking Alembic spell
+
+볼품없는 겉모습에도 불구하고 알리스테어의 가장 인기 있는 작품으로 널리 꼽힌다. 지상의 도서관에는 바닥
+광택제부터 채소 수프까지 온갖 것을 만들도록 손본 이 주문의 변형이 셀 수 없이 많다. 하지만 던전 깊은 곳의
+마법사들은 대부분 전투에 쓸모 있는 고전판을 선호한다.
+%%%%
+#ko-verified: 0.35.0
+Animate Dead spell
+
+“기억하십시오, 나는 미치광이의 환상을 기록하는 것이 아닙니다. 지금 내가 참이라고
+ 단언하는 것은 하늘에 해가 빛나는 것만큼이나 확실합니다. 어떤 기적이 그것을
+ 일으켰는지도 모르지만, 발견의 단계들은 뚜렷하고 그럴듯했습니다. 믿을 수 없는 노고와
+ 피로 속에 며칠 밤낮을 보낸 끝에, 나는 생식과 생명의 원인을 밝혀내는 데 성공했습니다.
+ 아니, 그 이상으로, 나 자신이 생명 없는 물질에 생기를 불어넣을 수 있게 되었습니다.”
+    -Mary Shelley, _Frankenstein, or the Modern Prometheus_,
+     Vol. I, Chapter 3. 1818 (1st Ed.)
+%%%%
+#ko-verified: 0.35.0
+Awaken Armour spell
+
+"대장장이가 강철의 심장을 빚는 것은 지휘관이 병사의 마음을 빚는 것과 다르지 않다. 내 이 갑옷이 말을 할
+수 있다면, 분명 우리가 같은 대의를 위해 싸운다고 말할 것이다."
+%%%%
+#ko-verified: 0.35.0
 Banishment spell
 
 “망각의 거대한 강이 우리를 이름 없는 심연으로 휩쓸어 가고 있다.”
     -에르네스트 르낭, 『회상』
 %%%%
-Fire Storm spell
+#ko-verified: 0.35.0
+Call Canine Familiar spell
 
-“몇몇 사람들은 파괴하는 데엔 신경쓸 게 없다고 말했었지. 그거 알아? 그랬던
-놈들은 전부 죽었어.”
-    -자야 발라드, 작업 마법사 (매직: 더 개더링)
+“모든 것 위에 기묘한 고요가 내려앉은 것 같았다. 그러나 귀를 기울이자 저 아래 골짜기에서
+ 들려오는 듯한 수많은 늑대의 울음소리가 들렸다. 백작의 눈이 번뜩이더니 그가 말했다.
+
+ ‘들어 보시오, 밤의 자식들이오. 참으로 아름다운 음악을 내지 않소!’ 아마도 내 얼굴에서
+ 그에게는 낯선 표정을 보았는지, 그가 덧붙였다. ‘아, 선생, 도시에 사는 분들은 사냥꾼의
+ 심정을 알 수 없지요.’”
+    -Bram Stoker, _Dracula_. 1897.
 %%%%
-Sticky Flame spell
+#ko-verified: 0.35.0
+Chain Lightning spell
 
-“어떤 사내에게 그저 불씨 하나를 준다면, 그 사내는 하루 동안만 따뜻할 뿐이겠지.
-하지만 불을 피우는 법을 가르쳐 준다면, 그 사내는 평생을 따뜻하게 지낼 수
-있다네.”
-    -테리 프래쳇, “징고”
+“문제는 바보가 너무 많다는 게 아니라,
+ 번개가 제대로 나눠지지 않는다는 거요.”
+    -traditionally attributed to Samuel Clemens.
+%%%%
+#ko-verified: 0.35.0
+Charm spell
+
+“그가 손을 들자 그들이 모두 멈추었고, 그는 이렇게 말하는 것 같았다. ‘네가 엎드려 나를
+ 섬긴다면, 이 모든 목숨을, 그래, 셀 수 없는 세월에 걸쳐 더 많고 더 큰 목숨을 너에게
+ 주리라!’ 그러자 피처럼 붉은 구름이 내 눈 위로 덮이는 것 같았고, 내가 무엇을 하는지
+ 깨닫기도 전에 나는 창틀을 열며 그에게 말하고 있었다. ‘들어오소서, 주인이시여!’”
+    -Bram Stoker, _Dracula_. 1897.
+%%%%
+#ko-verified: 0.35.0
+Duel ability
+
+결투(명사): 두 원수가 화해하기 전에 치르는 격식 있는 의식. 만족스럽게 치르려면 대단한 솜씨가 필요하며,
+서투르게 치르면 이따금 전혀 뜻밖의 한탄스러운 결과가 뒤따른다. 오래전 어떤 사람은 결투에서 목숨을 잃었다.
+    -Ambrose Bierce, _The Devil's Dictionary_, 1906.
+%%%%
+#ko-verified: 0.35.0
+Eringya's Surprising Crocodile spell
+
+에린갸가 습지 보존을 두고 벌어진 유난히 험악한 논쟁의 마무리 발언으로 이 주문을 처음 선보였다는 전설이
+널리 퍼져 있지만, 오늘날 학자들은 대부분 지어낸 이야기로 본다.
+%%%%
+#ko-verified: 0.35.0
+Lee's Rapid Deconstruction spell
+
+“그 집에 남녀가 가득하니 블레셋 모든 방백들도 거기 있고, 지붕에 있는 남녀도 삼천
+ 명가량이라, 다 삼손의 재주 부림을 보더라.
+
+ 삼손이 여호와께 부르짖어 이르되, 주 여호와여 구하옵나니 나를 생각하옵소서. 하나님이여
+ 구하옵나니 이번만 나를 강하게 하사, 블레셋 사람이 나의 두 눈을 뺀 원수를 단번에 갚게
+ 하옵소서 하고,
+
+ 삼손이 집을 버틴 두 가운데 기둥 하나는 왼손으로, 하나는 오른손으로 껴 의지하고,
+
+ 블레셋 사람과 함께 죽기를 원하노라 하고 힘을 다하여 몸을 굽히매, 그 집이 곧 무너져 그
+ 안에 있는 모든 방백과 온 백성에게 덮이니, 삼손이 죽을 때에 죽인 자가 살았을 때에 죽인
+ 자보다 더 많았더라.”
+    -KJV Bible, Judges 16:27-30.
+%%%%
+#ko-verified: 0.35.0
+Mass Confusion spell
+
+“자, 우리가 내려가서 거기서 그들의 언어를 혼잡하게 하여 그들이 서로 알아듣지 못하게
+ 하자 하시고, 여호와께서 거기서 그들을 온 지면에 흩으셨으므로 그들이 그 도시를 세우기를
+ 그쳤더라.”
+    -KJV Bible, Genesis 11:7-8.
+%%%%
+#ko-verified: 0.35.0
+Maxwell's Portable Piledriver spell
+
+원래는 산업 건설용으로 고안되었지만, 수완 좋은 모방자들은 한 물체를 다른 물체 속으로 아주, 아주 빠르게
+옮기면 해결되는 다른 문제가 수없이 많다는 것을 금세 알아냈다.
+%%%%
+#ko-verified: 0.35.0
+Mephitic Cloud spell
+
+“이미 몇 해 전부터 인도 콜레라는 더욱 거세게 퍼져 나가고 떠돌려는 기세를 보이고
+ 있었다. 갠지스강 삼각주의 따뜻한 늪에서 생겨나, 사람이 꺼리는 그 무성하고 쓸모없는
+ 태고의 섬 황야, 호랑이가 대나무 덤불에 웅크린 그곳의 독기 서린 숨결과 함께 피어오른
+ 이 역병은, 힌두스탄 전역에서 끊임없이 유례없이 맹렬하게 날뛰었고, 동쪽으로는 중국,
+ 서쪽으로는 아프가니스탄과 페르시아까지 번졌으며, 대상 무역의 큰길을 따라 그 공포를
+ 아스트라한까지, 아니 모스크바에까지 실어 날랐다.”
+    -Thomas Mann, _Der Tod in Venedig_, 1911.
+%%%%
+#ko-verified: 0.35.0
+Nazja's Percussive Tempering spell
+
+학자들은 오랫동안 망치가 이 주문을 떠받치는 복잡한 구조 강화 마법을 감추려는 연출일 뿐이라고 여겼지만,
+주문에서 망치를 빼려는 시도는 하나같이 주문의 효과를 잃게 만들었다. 이것이 무엇을 뜻하는지는 지금도
+뜨거운 논쟁거리다.
+%%%%
+#ko-verified: 0.35.0
+Passwall spell
+
+“그이는 빠져나가는 가장 좋은 길은 언제나 뚫고 지나가는 거래요.”
+    -Robert Frost, _A Servant to Servants_. 1915.
+%%%%
+#ko-verified: 0.35.0
+Sacrifice Love ability
+
+“그 안에는 나의 저주받은 기원에 관한 모든 것이 적혀 있었다. 나를 만들어 낸 그
+ 역겨운 일들의 전말이 낱낱이 드러나 있었고, 나의 끔찍하고 혐오스러운 몸이 아주
+ 세세하게, 당신 자신의 공포를 그대로 그려 낸 말로, 내 공포를 지울 수 없게 만드는 말로
+ 묘사되어 있었다. 읽으면서 나는 메스꺼워졌다. ‘내가 생명을 받은 그 증오스러운 날이여!’
+ 나는 괴로움에 외쳤다. ‘저주받은 창조주여! 어째서 당신조차 역겨워 외면할 만큼 끔찍한
+ 괴물을 만들었는가? 신은 자비로 사람을 자신의 형상대로 아름답고 매력 있게 지었건만,
+ 내 모습은 당신을 더럽게 본뜬 것이라, 닮았기에 더욱 끔찍하다. 사탄에게는 그를
+ 우러르고 북돋아 줄 동료, 동료 악마들이 있었다. 그러나 나는 외롭고 미움받는다.’”
+    -Mary Shelley, _Frankenstein, or the Modern Prometheus_,
+     Vol. II, Chapter 7. 1818 (1st Ed.)
+%%%%
+#ko-verified: 0.35.0
+Shatter spell
+
+“이에 백성은 외치고 제사장들은 나팔을 불매, 백성이 나팔 소리를 들을 때에 크게 소리 질러
+ 외치니, 성벽이 무너져 내린지라. 백성이 각기 앞으로 나아가 그 성에 들어가서 그 성을
+ 점령하고,
+
+ 그 성에 있는 모든 것을 온전히 바치되, 남녀 노소와 소와 양과 나귀를 칼날로 멸하니라.”
+    -KJV Bible, Joshua 6:20-21.
+%%%%
+#ko-verified: 0.35.0
+Spellspark Servitor spell
+
+<spellspark servitor>
+%%%%
+#ko-verified: 0.35.0
+Summon Demon spell
+
+“지금은 바로 마녀들이 날뛰는 한밤중,
+ 묘지가 입을 벌리고 지옥이 몸소
+ 이 세상에 역병을 내뿜는 때로다.”
+    -William Shakespeare, _The Tragedy of Hamlet, Prince of Denmark_, III, 2.
+%%%%
+#ko-verified: 0.35.0
+Summon Seismosaurus Egg spell
+
+동물학자들은 이 동물이 수백 년 전에 멸종했다고 굳게 믿었다. 그러다 엉뚱한 귀족의 머리카락을 빠지게 만든
+끝에 몰락한 어느 사람 싫어하는 은둔자의 유품에서 이 주문의 사본이 발굴되었다.
+
+발견 직후 넉넉한 자금을 지원받은 탐사대가 여럿 꾸려졌지만, 이 박물학자들 사이의 때로는 폭력적인 경쟁에도
+불구하고(아니, 어쩌면 그 때문에) 이 도마뱀들의 둥지가 어디인지는 오늘날까지도 알려지지 않았다.
+%%%%
+#ko-verified: 0.35.0
+acid dragon scales
+
+<steam dragon scales>
 %%%%
 #ko-verified: 0.35.0
 amulet
@@ -122,6 +390,154 @@ amulet
 “그랭구아르는 작은 주머니를 받으려고 손을 내밀었지만, 그녀는 몸을 뒤로 뺐다. ‘만지지 마세요!
  이건 부적이에요. 당신이 부적의 힘을 망가뜨리거나, 부적이 당신을 해칠 거예요.’”
     -빅토르 마리 위고, 『노트르담 드 파리』, 제2권 7장 「결혼 첫날밤」. 1831.
+%%%%
+#ko-verified: 0.35.0
+amulet of faith
+
+<amulet>
+%%%%
+#ko-verified: 0.35.0
+amulet of guardian spirit
+
+<amulet>
+%%%%
+#ko-verified: 0.35.0
+amulet of magic regeneration
+
+<amulet>
+%%%%
+#ko-verified: 0.35.0
+amulet of reflection
+
+<amulet>
+%%%%
+#ko-verified: 0.35.0
+amulet of regeneration
+
+<amulet>
+%%%%
+#ko-verified: 0.35.0
+amulet of the acrobat
+
+<amulet>
+%%%%
+#ko-verified: 0.35.0
+amulet of nothing
+
+<amulet>
+%%%%
+#ko-verified: 0.35.0
+animal skin
+
+“그는 고귀한 무드조키비스를 죽였네.
+ 그 가죽으로 벙어리장갑을 만들었네,
+ 털 쪽을 안쪽으로 해서 만들었네,
+ 가죽 쪽을 바깥쪽으로 해서 만들었네.
+ 그는 따뜻한 쪽을 안쪽에 두려고,
+ 안쪽 가죽 쪽을 바깥쪽으로 두었네.
+ 그는 차가운 쪽을 바깥쪽에 두려고,
+ 따뜻한 쪽 털 쪽을 안쪽으로 두었네.
+ 그래서 털 쪽을 안쪽으로 두었고,
+ 그래서 가죽 쪽을 바깥쪽으로 두었고,
+ 그래서 안팎을 뒤집었다네.”
+    -Anonymous, in Wells' _A Parody Anthology_, p. 120. 1904.
+%%%%
+#ko-verified: 0.35.0
+arbalest
+
+“(텔이 석궁을 들고 등장한다)
+ 빌헬름 텔:
+ 이제 나의 귀한 보배여, 나의 가장 소중한 보물이여,
+ 너에게 과녁을 하나 정해 주마. 슬픔의 외침으로는
+ 결코 꿰뚫지 못했던 과녁이나, 너는 꿰뚫으리라.
+ 그리고 너, 그토록 자주 놀이에서
+ 충실히 나를 섬겨 온 믿음직한 시위여,
+ 이 끔찍하게 절박한 시간에 나를 저버리지 마라.
+ 그토록 자주 날카로운 화살에 날개를 달아 준
+ 나의 좋은 줄이여, 이번 한 번만 진실하여라.
+ 네가 내 손을 떠나 헛되이 날아간다면,
+ 너를 뒤따라 보낼 두 번째 화살은 없으니.”
+    -Friedrich Schiller, _Wilhelm Tell_, IV, iii. 1804.
+     trans. Sir Theodore Martin, 1898.
+%%%%
+#ko-verified: 0.35.0
+bardiche
+
+“공화국은 타타르인의 침입을 막으려고 국경에 언제나 정규군 칠팔천 명을 둔다. 왕은 이
+ 군대를 부양하지 않고, 하이두크와 세멜레와 예니체리에게만 급료를 준다. 하이두크는
+ 큼직한 단추와 주석판이 달린 푸른 옷을 입고, 머리에는 펠트 모자를 쓴다. 그들은 화승총과
+ 베르디슈를 지니는데, 베르디슈는 아주 좋은 무기라고들 한다.”
+    -John Pinkerton, _A General Collection of the Best and Most Interesting
+     Voyages and Travels in all parts of the World, many of which are now first
+     translated into English. Digested on a New Plan_. 1808.
+%%%%
+#ko-verified: 0.35.0
+battleaxe
+
+“꽤 후대의 것이긴 하지만 카리아의 주화에서, 기둥 같은 긴 자루 위에 세워지고 장식 끈
+ 두 가닥이 늘어진 라브리스는 영락없는 숭배 대상의 모습을 하고 있다.”
+    -Sir Arthur John Evans, “Mycenaean tree and pillar cult and its
+     Mediterranean relations,” _Journal of Hellenic Studies_ XXI, p. 109. 1901.
+%%%%
+#ko-verified: 0.35.0
+book
+
+“야자 잎에, 사초로 엮은 두루마리에,
+ 무른 진흙과 가죽 두루마리에,
+ 사람은 제 생각을 적었네. 세월이 흘러,
+ 보라! 마침내 인쇄기가 나타났네!”
+    -John Greenleaf Whittier, _The Library_, st. 4.
+%%%%
+#ko-verified: 0.35.0
+boomerang
+
+“20~30야드 거리에서 던진 그 무기는 놀라운 속도로 공중에서 빙빙 돌다가 상대 한 사람의
+ 오른팔에 떨어졌고, 실제로 70~80야드도 넘게 튕겨 나가 끔찍한 멍을 남기며 모두의 감탄을
+ 자아냈다.”
+    -The Sydney Gazette and New South Wales Advertiser, 23 December 1804
+%%%%
+#ko-verified: 0.35.0
+broad axe
+
+“무기여, 맵시 있고, 벌거벗고, 창백한 것이여!
+ 어머니의 창자에서 뽑아낸 머리여!
+ 나무의 살과 쇠의 뼈여! 팔다리도 하나, 입술도 하나뿐인 것이여!
+ 붉은 열기로 자란 회청색 잎이여! 작은 씨앗을 심어 나온 자루여!
+ 풀 사이에, 풀 위에 쉬며,
+ 기대어지고, 또 기댈 것이여.”
+    -Walt Whitman, _Song of the Broad-Axe_, l. 1-6. 1867.
+%%%%
+#ko-verified: 0.35.0
+buckler
+
+“전장에서의 용기를 자랑할 자는 자랑하라,
+ 나는 방패에서 별 안전을 찾지 못하노라.
+ 우리는 명예가 아닌 자연의 법을 따라야 하니,
+ 그래서 나는 쓸모없는 방패를 내던졌고,
+ 슬기로운 도망과 꾀로 무덤에서 건졌노라,
+ 용기로는 건지지 못했을 목숨을.
+ 더 좋은 방패는 곧 다시 얻을 수 있으나,
+ 누가 목숨을 다시 얻을 수 있으랴?”
+    -Archilochos. 7th cent. B.C.
+     trans. William H. Goodwin, 1878.
+%%%%
+#ko-verified: 0.35.0
+chain mail
+
+<leather armour>
+%%%%
+#ko-verified: 0.35.0
+cloak
+
+“오 벨, 나의 아내여, 왜 그리 바가지를 긁소?
+   지금은 지금이고, 그때는 그때요.
+ 이제 온 세상을 다 뒤져 보시오,
+   어릿광대와 신사를 가려낼 수 없을 테니.
+ 다들 검정, 초록, 노랑, 파랑으로 차려입고
+   제 신분보다 훨씬 높이 굴지 않소.
+ 내 평생 한 번은 나도 멋을 부려 보겠소.
+   새 망토를 둘러야겠소.”
+    -Anonymous, “The Old Cloak”. 16th Century.
 %%%%
 #ko-verified: 0.35.0
 club
@@ -147,11 +563,129 @@ dagger
     -영국 전래 발라드, 「토머스 경과 고운 애닛」, 1650년경.
 %%%%
 #ko-verified: 0.35.0
+demon blade
+
+“Quemadmodum gladius neminem occidit: occidentis telum est.”
+ “칼은 그 자체로는 아무도 죽이지 않는다. 죽이는 자가 쓰는 무기일 뿐이다.”
+    -Lucius Annaeus Seneca, _Epistulae Morales ad Lucilium_, Letter LXXXVII:
+     Some arguments in favor of the simple life, l. 30. ca. 65 A.D.
+     trans. Richard Mott Gummere, 1917.
+%%%%
+#ko-verified: 0.35.0
+demon trident
+
+“이 말에 그는 벌떡 일어나 보았다. 그의 소피아가 아니었다. 아니, 대군주의 후궁으로 가려고
+ 화려하고 우아하게 차려입은 체르케스 처녀도 아니었다. 아니었다. 겉옷도 없이, 꽤 거칠고
+ 전혀 깨끗하지 않은 속옷 차림에, 하루 노동이 빚어낸 향기로운 땀내까지 촉촉이 배어든 채,
+ 손에 쇠스랑을 든 몰리 시그림이 다가오고 있었다.”
+    -Henry Fielding, _The History of Tom Jones, a Foundling_, Book V, ch. X.
+     1749.
+%%%%
+#ko-verified: 0.35.0
+dire flail
+
+“‘하! 하! 하!’ 그의 부하 둘이 웃었다. ‘우리 용감한 동포가 그 용맹한 기사의 해골을 박살 내는
+걸 보면, 노르만 악당 놈들 콧대가 꺾이겠군.’”
+    -_Tales of Chivalry; or, Perils by Flood and Field_. 1830.
+%%%%
+#ko-verified: 0.35.0
+dreamdust necklace
+
+<dreamshard necklace>
+%%%%
+#ko-verified: 0.35.0
+eudemon blade
+
+<demon blade>
+%%%%
+#ko-verified: 0.35.0
+eveningstar
+
+“이것은 노르만 사제들이 가장 좋아한 무기였다고 한다. 그들은 피를 흘리는 것은 꺼렸지만,
+ 머리를 박살 내는 데는 아무 거리낌이 없었다.”
+    -T. M. Allison, “The Flail and Kindred Tools (from a historical and
+     literary standpoint)”, _Archaeologia Aeliana_, Third Series, vol. IV.
+     1908.
+%%%%
+#ko-verified: 0.35.0
+executioner's axe
+
+“그녀는 춤추었고, 춤출 수밖에 없었다. 어두운 밤에도 춤추어야 했다. 구두는 그녀를 가시와
+ 찔레 위로 데려갔고, 그녀는 피가 나도록 긁혔다. 그녀는 황야를 가로질러 외딴 작은 집까지
+ 춤추며 갔다. 그곳에 사형 집행인이 산다는 것을 그녀는 알았다. 그녀는 손가락으로 창유리를
+ 두드리며 불렀다. ‘나와 주세요, 나와 주세요! 저는 들어갈 수 없어요, 춤을 춰야 하니까요!’
+
+ 그러자 사형 집행인이 말했다. ‘내가 누군지 모르는 모양이구나? 나는 나쁜 사람들의 목을
+ 이 도끼로 자른다. 내 도끼가 얼마나 울리는지 들어 보아라!’
+
+ ‘제 목은 자르지 마세요.’ 카렌이 말했다. ‘그러면 제 죄를 뉘우칠 수 없으니까요. 대신 빨간
+ 구두를 신은 제 발을 잘라 주세요.’
+
+ 그리고 그녀는 자기 죄를 모두 고백했고, 사형 집행인은 빨간 구두를 신은 그녀의 발을
+ 잘랐다. 하지만 구두는 그 작은 발을 신은 채 들판을 지나 깊은 숲속으로 춤추며 가 버렸다.
+
+ 그는 그녀에게 나무 발과 목발을 만들어 주고, 죄인들이 늘 부르는 찬송가 하나를 가르쳐
+ 주었다. 그녀는 도끼를 쥐었던 그 손에 입을 맞추고 황야를 가로질러 떠났다.”
+    -Hans Christian Andersen, “The Red Shoes”, _Nye Eventyr. Første Bind.
+     Tredie Samling._. 1845.
+%%%%
+#ko-verified: 0.35.0
+falchion
+
+“내 잘 드는 언월도로 그놈들을 펄쩍펄쩍
+ 뛰게 해 주던 시절도 있었건만. 이제 나도 늙었고,
+ 이런 고난들이 나를 망쳐 놓는구나.”
+    -William Shakespeare, _King Lear_, V, iii. 1608.
+%%%%
+#ko-verified: 0.35.0
+fire dragon scales
+
+<steam dragon scales>
+%%%%
+#ko-verified: 0.35.0
+flail
+
+“엄청난 노력과 손실을 치르고 이 이중 방어선을 뚫고 나서도, [독일군]은 여전히 불리한
+ 처지에 놓였다. 그들의 갑옷으로는 적의 투박하지만 무시무시한 무기에 맞서 대등하게 싸우기
+ 어려웠기 때문이다. 보헤미아인들은 긴 쇠 도리깨로 무장하고 엄청난 힘으로 휘둘렀다. 그들은
+ 좀처럼 빗나가지 않았고, 맞히면 도리깨가 청동 투구와 해골을 한꺼번에 박살 냈다.”
+    -James A. Wylie, _The History of Protestantism_, vol. I, book 3, ch. 15
+     “John Huss and the Hussite Wars”. 1878.
+%%%%
+#ko-verified: 0.35.0
+giant club
+
+“그러자 거인은 싸울 채비를 하였으니,
+ 경멸 어린 분노와 드높은 오만에 불타올라,
+ 울퉁불퉁한 혹과 옹이투성이 결로 무장한
+ 무시무시한 몽둥이를 높이 치켜들고,
+ 첫 일격에 그를 죽이리라 생각하였다.”
+    -Edmund Spenser, _The Faerie Queene_, Book I, “The Legend of the Knight of
+     the Red Crosse”, Canto VIII, stanza vii, l. 55-9. 1590.
+%%%%
+#ko-verified: 0.35.0
 giant spiked club
 
  오니니카나보(鬼に金棒)
  “쇠몽둥이를 든 도깨비”
     -압도적인 힘을 뜻하는 일본 속담
+%%%%
+#ko-verified: 0.35.0
+glaive
+
+“짧은 창이나 반창, 숲도끼창, 파르티잔, 글레이브처럼 길이가 유리한 무기의 알맞은 길이를
+ 알려면, 몸 가까이에 창을 똑바로 세워 왼손으로 잡고 똑바로 선 다음, 오른손을 창 위로
+ 최대한 높이 뻗으라. 그리고 그 길이에 싸울 때 두 손을 놓을 자리를 더하라. 그 사이에서
+ 편하게 치고, 찌르고, 막을 수 있으면 그것이 당신의 키에 맞는 길이다. 이 길이는 대개 8~9피트가
+ 되며, 꼭 맞지는 않더라도 모든 사람의 키에 맞아 싸움에 전혀 방해가 되지 않음을 알아 두라.
+ 손을 옮겨 가며 마음대로 무기를 길게도 짧게도 쓸 수 있는 무기라면, 뒤쪽 손 뒤로 한 자쯤
+ 남는 자루는 아무 해가 없기 때문이다.”
+    -George Silver,_Paradoxes of Defence_.1599.
+%%%%
+#ko-verified: 0.35.0
+golden dragon scales
+
+<steam dragon scales>
 %%%%
 #ko-verified: 0.35.0
 gold piece
@@ -161,6 +695,120 @@ gold piece
  금이 필요 없으며, 금을 가지는 것보다 금을 가진 자들을 정복하는 것이 더 명예롭다고 생각한다고.”
     -플루타르코스, 「마르쿠스 카토」, 『영웅전』. 75년.
     존 드라이든 영역, 1683.
+%%%%
+#ko-verified: 0.35.0
+great mace
+
+“페리둔이라는 자가 일어나 네 왕좌를 물려받고
+ 네 운명을 뒤집으며, 소머리 철퇴로 너를 쳐 쓰러뜨리리라.”
+    -Firdausi, _Shahnameh_. ca. 1000 A.D.
+     trans. Helen Zimmern, 1883.
+%%%%
+#ko-verified: 0.35.0
+great sword
+
+<demon blade>
+%%%%
+#ko-verified: 0.35.0
+halberd
+
+“그리고 디아르미드, 오 디아르미드는 싸움 속에 스러졌네.
+ 그의 머리는 높이 치켜든 미늘창에 꿰였네.
+ 그의 깃발은 짓밟혔네. 살아남을 길이 없었네,
+ 주 하나님이 몸소 곁에 서 계셨더라도!
+  아아, 슬프도다!”
+    -James Clarence Mangan , _A Farewell to Patrick Sarsfield, Earl of Lucan_.
+     ca. 1840.
+%%%%
+#ko-verified: 0.35.0
+hand axe
+
+“리지 보든이 도끼를 들고
+ 엄마를 마흔 번 내리쳤네.
+ 제가 한 짓을 보고 나서는
+ 아빠를 마흔한 번 내리쳤네.”
+    -A popular skipping-rope rhyme, after 1893.
+%%%%
+#ko-verified: 0.35.0
+ice dragon scales
+
+<steam dragon scales>
+%%%%
+#ko-verified: 0.35.0
+javelin
+
+“형제가 아내와 한 침대에 있는 것을 보고 둘을 한꺼번에 창으로 꿰뚫는다면, 당신은 정당하며,
+ 그들은 죄를 속죄하고 하나님의 나라에 받아들여질 것입니다.”
+    -Brigham Young, _Journal of Discourses_, 3:247. 1856.
+%%%%
+#ko-verified: 0.35.0
+kite shield
+
+“...방패는 칼이나 창만큼 승리에 중요할 수 있다.”
+    -Charles Darwin, “The Origin of Species”. 1859.
+%%%%
+#ko-verified: 0.35.0
+lajatang
+
+“잔디에 내려앉는 눈송이처럼
+ 소리 없이 내려오는 무기,
+ 그러나 번개가 하나님의 뜻을 이루듯
+ 자유인의 뜻을 이루는 무기.”
+    -John Pierpont, “The Ballot”. ca. 1850.
+%%%%
+#ko-verified: 0.35.0
+tower shield
+
+<buckler>
+%%%%
+#ko-verified: 0.35.0
+leather armour
+
+“인간을 그 무엇도 일그러뜨리지 못하리,
+ 갑옷의 쇠 죔쇠만큼은.”
+    -William Blake, “Auguries of Innocence”, 99-100. 1803.
+%%%%
+#ko-verified: 0.35.0
+longbow
+
+“로빈은 튼튼한 활을 한껏 당겨,
+ 마음먹은 대로 화살을 걸었네.
+ 오만한 장관을 맞히니
+ 장관은 땅에 꼼짝없이 쓰러졌네.”
+    -_A Gest of Robyn Hode_ Sixth Fytte, l. 120-123. ca. 1450.
+%%%%
+#ko-verified: 0.35.0
+mace
+
+“[제 안은] 이 로비를 말다툼하는 식민지 대리인들로 채워, 그들 사이의 평화를 지키려고 매 순간
+ 의장의 지휘봉이 끼어들어야 하게 만들려는 것이 아닙니다.”
+    -Edmund Burke, “On Conciliation with America”, speech in Parliament. 1775.
+%%%%
+#ko-verified: 0.35.0
+morningstar
+
+“그때 아스테카인의 화려한 깃털 장식도,
+ 번쩍이는 금의 자랑도 담금질한 칼 앞에서는
+ 아무 소용이 없었네. 깃털 관을 쓴
+ 화려한 투구도, 무시무시한 조각으로 꾸민 투구도
+ 아무 소용이 없었네. 브리튼인의 손이
+ 가시 철퇴로 투구와 머리를 함께 박살 내거나,
+ 쇠뭉치를 박살 내는 기세로 휘두를 때면,
+ 그것이 떨어진 곳마다 파멸이 있었네.”
+    -Robert Southey, _Madoc_. 1805.
+%%%%
+#ko-verified: 0.35.0
+morningstar "Eos"
+
+“이윽고 장밋빛 손가락의 새벽이 이르게 나타나자, 사람들이 영광스러운 헥토르의 화장
+ 장작더미 주위로 모여들었다.”
+    -Homer, _The Iliad_, XXIV, 776.
+     trans. A. T. Murray, 1857.
+%%%%
+#ko-verified: 0.35.0
+pearl dragon scales
+
+<steam dragon scales>
 %%%%
 #ko-verified: 0.35.0
 potion
@@ -175,6 +823,74 @@ potion
     -윌리엄 셰익스피어, 『로미오와 줄리엣』
 %%%%
 #ko-verified: 0.35.0
+potion of invisibility
+
+“나는 그 새벽을, 내 손이 흐린 유리처럼 변한 것을 보던 그 기묘한 공포를, 날이 저물수록 손이
+ 점점 더 맑고 얇아져 마침내 투명한 눈꺼풀을 감아도 그 너머로 방 안의 어수선한 꼴이 보이게
+ 되던 것을 결코 잊지 못할 것이다. 팔다리는 유리처럼 되었고, 뼈와 동맥이 흐려지다 사라졌으며,
+ 작고 하얀 신경이 맨 나중에 사라졌다. 나는 이를 악물고 끝까지 버텼다. 마침내 창백하고 하얀
+ 손톱 끝의 죽은 부분과, 손가락에 묻은 어떤 산의 갈색 얼룩만 남았다.”
+    -H.G. Wells, _The Invisible Man_, Chapter 20. 1897
+%%%%
+#ko-verified: 0.35.0
+potion of lignification
+
+“기도가 채 끝나기도 전에, 마비가 온몸을
+ 사로잡았고, 얇은 나무껍질이 그녀의 부드러운
+ 가슴을 감쌌으며, 머리카락은
+ 흔들리는 잎이 되었네. 두 팔은
+ 너울대는 가지로 바뀌었고, 날렵하던 두 발은
+ 움켜쥐는 뿌리가 되어 땅에 박혔네.
+ 그 얼굴은 둘러싼 잎사귀에 가려졌네.”
+    -Ovid, _Metamorphoses_, Book I:253-259, trans. Brookes More. 1922
+%%%%
+#ko-verified: 0.35.0
+potion of resistance
+
+“하! 운명이 나를 농락하려는가? 원소들이 나를 해치려고 음모를 꾸미는가? 불과 공기와 물이
+ 한꺼번에 나를 공격하려는가? 좋다, 굳게 마음먹은 사람이 무엇을 할 수 있는지 보여 주마. 나는
+ 굴복하지 않겠다. 한 발짝도 물러서지 않겠다. 사람과 자연 가운데 누가 이기는지 두고 보자!”
+    -Jules Verne, _Journey into the Interior of the Earth_. 1864
+     trans. F.A. Malleson, 1877
+%%%%
+#ko-verified: 0.35.0
+quarterstaff
+
+“로빈은 허리띠를 풀고
+ 긴 활을 내려놓았네.
+ 다른 참나무 가지로 만든 지팡이를 집으니
+ 뻣뻣하고 튼튼한 것이었네.
+ ‘먼저 재어 보세,’ 쾌활한 로빈이 말했네,
+ ‘싸움을 시작하기 전에.
+ 내 것이 자네 것보다 길면 안 되지,
+ 그건 반칙으로 칠 테니.’
+ ‘길이는 상관없네,’ 대담한 아서가 답했네,
+ ‘내 지팡이는 좋은 참나무라네.
+ 여덟 자 반이면 송아지도 쓰러뜨리니,
+ 자네도 쓰러뜨리길 바라네.’
+ 그러자 로빈은 더 참지 못하고
+ 그에게 한 방을 먹였네.
+ 열 시가 되기도 전에
+ 금세 피가 흘러내렸네.
+ 둘은 빙글빙글 빙글빙글 돌았네,
+ 쫓고 쫓기는 두 멧돼지처럼,
+ 서로 다리든 팔이든 어디든
+ 불구로 만들려고 겨누면서.
+ 둘은 한 방 한 방 서둘러 주고받으며
+ 두 시간 넘게 버텼네.
+ 한 방 칠 때마다 온 숲이 울렸네,
+ 그토록 세차게 싸웠네.”
+    -Anonymous, “Robin Hood and the Tanner”.
+%%%%
+#ko-verified: 0.35.0
+rapier
+
+“치명적인 칼날을 처음 벼린 자는 누구였던가?
+ 그의 잔인한 영혼은 거친 강철로 빚어졌으리라...”
+    -Albius Tibullus, _Elegies_ I, xi. ca. 25 B.C.
+     trans. James Grainger, 1822.
+%%%%
+#ko-verified: 0.35.0
 ring
 
 “금반지와 우윳빛 비둘기는
@@ -183,14 +899,320 @@ ring
  나무에 목을 매달도록.”
     -오스카 와일드, 「샹송」. 1881.
 %%%%
-staff
+#ko-verified: 0.35.0
+ring of the Octopus King
 
-“배쇼 오쇼가 제자들에게 말하길, ‘만약 너가 지팡이를 갖고있다면, 난 너에게
-지팡이를 줄것이다. 만약 너가 지팡이를 갖고있지 않다면, 난 그걸 너한테서
-빼앗아갈 것이다.’ 미몬의 평가 그건 다리가 무너졌을 때 내가 강을 헤쳐 넘어가는
-걸 도와줬지. 그건 달도 안뜬 밤에 마을까지 나와 함께했지. 만약 너가 그걸
-지팡이라고 부른다면, 넌 쏜살같이 지옥으로 들어서게 될 것이야.”
-    -미몬 에카이, 문없는 문, 케이스44 1228. 역자 카스키 세키다
+“노래하길 좋아하던 인어 아가씨가
+ 문어 왕의 욕정을 깨웠네.
+ 꿈틀꿈틀 구혼자는
+ 그녀를 얻으려 애썼지만,
+ 그녀는 그의 반지를 다 낄 수 없었네.”
+%%%%
+#ko-verified: 0.35.0
+ring mail
+
+<leather armour>
+%%%%
+#ko-verified: 0.35.0
+ring of dexterity
+
+<ring>
+%%%%
+#ko-verified: 0.35.0
+ring of evasion
+
+<ring>
+%%%%
+#ko-verified: 0.35.0
+ring of ice
+
+“어떤 이는 세상이 불로 끝나리라 하고,
+ 어떤 이는 얼음으로 끝나리라 한다.
+ 내가 맛본 욕망으로 보건대
+ 나는 불을 꼽는 이들 편에 서겠다.
+ 하지만 세상이 두 번 멸망해야 한다면,
+ 나는 증오를 충분히 알기에
+ 파괴에는 얼음도
+ 대단하고
+ 충분하리라 말하겠다.”
+    -Robert Frost, “Fire and Ice”. 1920.
+%%%%
+#ko-verified: 0.35.0
+ring of magical power
+
+<ring>
+%%%%
+#ko-verified: 0.35.0
+ring of positive energy
+
+<ring>
+%%%%
+#ko-verified: 0.35.0
+ring of protection
+
+<ring>
+%%%%
+#ko-verified: 0.35.0
+ring of protection from cold
+
+<ring>
+%%%%
+#ko-verified: 0.35.0
+ring of protection from fire
+
+“이 세 사람 사드락과 메삭과 아벳느고는 결박된 채 맹렬히 타는 풀무 불 가운데에
+ 떨어졌더라.
+
+ 그 때에 느부갓네살 왕이 놀라 급히 일어나서 모사들에게 물어 이르되, 우리가 결박하여 불
+ 가운데에 던진 자는 세 사람이 아니었느냐 하니, 그들이 왕에게 대답하여 이르되, 왕이여
+ 옳소이다 하더라.
+
+ 왕이 또 말하여 이르되, 내가 보니 결박되지 아니한 네 사람이 불 가운데로 다니는데 상하지도
+ 아니하였고 그 넷째의 모양은 신들의 아들과 같도다 하고,
+
+ 느부갓네살이 맹렬히 타는 풀무 아귀 가까이 가서 불러 이르되, 지극히 높으신 하나님의 종
+ 사드락, 메삭, 아벳느고야 나와서 이리로 오라 하매, 사드락과 메삭과 아벳느고가 불 가운데에서
+ 나온지라.
+
+ 총독과 지사와 행정관과 왕의 모사들이 모여 이 사람들을 본즉 불이 능히 그들의 몸을 해하지
+ 못하였고, 머리털도 그을리지 아니하였고, 겉옷 빛도 변하지 아니하였고, 불탄 냄새도 없었더라.”
+    -KJV Bible, Daniel 3:23-27.
+%%%%
+#ko-verified: 0.35.0
+ring of resist corrosion
+
+<ring>
+%%%%
+#ko-verified: 0.35.0
+ring of slaying
+
+“이미 죽인 것을 두 번 이상 죽이는 일에 매달리기에는 인생이 너무 짧다.”
+    -Thomas Huxley
+%%%%
+#ko-verified: 0.35.0
+ring of strength
+
+“우리를 죽이지 못하는 것은 우리를 더 강하게 만든다.”
+    -Friedrich Nietzsche
+%%%%
+#ko-verified: 0.35.0
+ring of willpower
+
+“나는 참으로 왕이다. 나 자신을 다스릴 줄 알기 때문이다.”
+    -Pietro Aretino, letter to Mr. Agostino Ricchi, May 10th, 1537. from
+      _The Works of Aretino, Translated into English from the original Italian_,
+      trans. Samuel Putnam. 1926
+%%%%
+#ko-verified: 0.35.0
+ring of wizardry
+
+<ring>
+%%%%
+#ko-verified: 0.35.0
+robe
+
+“클레오파트라: 내 예복을 다오, 내 왕관을 씌워라. 내 안에
+ 불멸을 향한 갈망이 있도다.”
+    -William Shakespeare, _Anthony & Cleopatra_, V, ii. ca. 1605.
+%%%%
+#ko-verified: 0.35.0
+scale mail
+
+<leather armour>
+%%%%
+#ko-verified: 0.35.0
+scroll
+
+“모든 열정에 떠밀려 다니다 내 영혼이
+ 어떤 바람이든 연주할 수 있는 현악기 류트가 되는 것,
+ 이것을 위해 내가 내버렸단 말인가,
+ 나의 오랜 지혜와 엄격한 절제를?
+ 내 삶은 어느 소년의 휴일에 끄적인
+ 두 번 쓴 두루마리인 것만 같구나.”
+    -Oscar Wilde, _Helas_. 1881.
+%%%%
+#ko-verified: 0.35.0
+scroll of blinking
+
+<scroll>
+%%%%
+#ko-verified: 0.35.0
+scroll of brand weapon
+
+<scroll>
+%%%%
+#ko-verified: 0.35.0
+scroll of enchant armour
+
+<scroll>
+%%%%
+#ko-verified: 0.35.0
+scroll of enchant weapon
+
+<scroll>
+%%%%
+#ko-verified: 0.35.0
+scroll of fear
+
+“나는 내가 받은 상처를 복수하겠다. 사랑을 불러일으킬 수 없다면, 공포를 불러일으키겠다.”
+    -Mary Shelley, _Frankenstein, or the Modern Prometheus_,
+     Vol. II, Chapter 9. 1818 (1st Ed.)
+%%%%
+#ko-verified: 0.35.0
+scroll of identify
+
+“이것은 그 자체로, 그 본래의 구성에 따라 무엇인가? 그 실체는 무엇인가? 그 재료, 혹은 본래의
+ 쓰임은 무엇인가? 그 형상, 혹은 작용인은 무엇인가? 이 세상에서 무엇을 위해 있으며, 얼마나
+ 오래 머무를 것인가? 너에게 나타나는 모든 것을 이렇게 살펴야 한다.”
+    -Marcus Aurelius, _Marcus Aurelius Antoninus - His Meditations concerning
+     himselfe_, Book VIII, X. trans. Meric Casaubon, 1634.
+%%%%
+#ko-verified: 0.35.0
+scroll of immolation
+
+<scroll>
+%%%%
+#ko-verified: 0.35.0
+scroll of revelation
+
+“‘주머니 지도란 참 쓸모 있는 물건이군요!’ 내가 말했다.
+ ‘그것도 당신네 나라에서 배운 것이지요.’ 마인 헤어가 말했다.
+    ‘지도 만들기 말입니다. 하지만 우리는 당신들보다 훨씬 더 나아갔소. 정말로 쓸모 있는
+    가장 큰 지도는 어느 정도라고 생각하시오?’
+ ‘1마일에 6인치 정도지요.’
+ ‘겨우 6인치!’ 마인 헤어가 외쳤다. ‘우리는 금세 1마일에 6야드까지 갔소. 그다음엔 1마일에
+     100야드를 시도했지. 그리고 가장 웅대한 생각이 떠올랐소! 우리는 정말로 1마일에 1마일
+     축척으로 나라 지도를 만들었다오!’
+ ‘그 지도를 많이 쓰셨나요?’ 내가 물었다.
+ ‘아직 한 번도 펼쳐 본 적이 없소.’ 마인 헤어가 말했다. ‘농부들이 반대했거든. 지도가 온
+     나라를 덮어 햇빛을 가릴 거라더군! 그래서 지금은 나라 자체를 나라의 지도로 쓰는데,
+     장담하건대 거의 그만큼 쓸 만하다오.’”
+    -Lewis Carroll, _Sylvie and Bruno Concluded_, Chapter XI. 1895
+%%%%
+#ko-verified: 0.35.0
+scroll of summoning
+
+“그대가 하늘로부터 영광스럽게 수행원을 거느리고 하늘에 나타나, 그대의 소환하는 대천사들을
+ 보내어 그대의 두려운 심판을 선포하게 하실 때.”
+    -John Milton, _Paradise Lost_, Book III, 1667.
+%%%%
+#ko-verified: 0.35.0
+scroll of torment
+
+<scroll>
+%%%%
+#ko-verified: 0.35.0
+scroll of vulnerability
+
+<scroll>
+%%%%
+#ko-verified: 0.35.0
+shortbow
+
+“그대들은 활이요, 그대들의 아이들은 그 활에서 쏘아 보내는 살아 있는 화살이다.”
+    -Khalil Ghibran, _The Prophet_, “On Children”. 1923.
+%%%%
+#ko-verified: 0.35.0
+short sword
+
+“치명적인 칼날을 처음 벼린 자는 누구였던가?
+ 그의 잔인한 영혼은 거친 강철로 빚어졌으리라”
+    -Albius Tibullus, _Elegies_ I, xi. ca. 25 B.C.
+     trans. James Grainger, 1822.
+%%%%
+#ko-verified: 0.35.0
+sling
+
+“다윗이 손을 주머니에 넣어 돌을 가지고 물매로 던져 블레셋 사람의 이마를 치매, 돌이 그의
+ 이마에 박히니 땅에 엎드러지니라.”
+    -KJV Bible, 1 Samuel 17:49.
+%%%%
+#ko-verified: 0.35.0
+greatsling "Punk"
+
+“휘파람 소리 내는 가죽끈을
+ 머리 위로 세 번 돌리며 메젠티우스가 겨누었네.
+ 녹은 납덩이가 쉭 소리를 내며 관자놀이를 꿰뚫으니,
+ 용감한 젊은이는 먼지 속에 엎어져 죽었네.”
+    -Virgil, Aeneid 9
+     trans. E. Fairfax Taylor
+%%%%
+#ko-verified: 0.35.0
+giant club "Skullcrusher"
+
+“아니면 사라진 영웅의 높은 무덤을 허물라.
+ 그는 멀리 외로운 바닷가에 잠들어 있네.
+ 그가 쓰러지자 쓰러지는 민족들이 둘러서 애도했건만,
+ 이제는 슬퍼하던 수천 가운데 한 사람도 울지 않고,
+ 기록이 전하듯 반신들이 나타났던 곳에서
+ 밤을 지키는 호전적인 숭배자도 없네.
+ 흩어진 무더기에서 저 해골을 꺼내 보라.
+ 저것이 신이 머물 만한 신전이던가?
+ 벌레조차 끝내는 그 부서진 방을 업신여기는구나!
+
+ 그 부서진 아치를, 무너진 벽을,
+ 텅 빈 방들을, 더러워진 문을 보라.
+ 그렇다, 이곳은 한때 야망의 드높은 전당이었고,
+ 생각의 둥근 지붕이었고, 영혼의 궁전이었네.
+ 빛 잃은 눈 없는 구멍마다 들여다보라,
+ 지혜와 재치가 머물던 즐거운 구석과
+ 결코 통제를 참지 못하던 열정의 무리가 있던 곳을.
+ 성자와 현자와 궤변가가 써 온 그 모든 것이
+ 이 외로운 탑을 다시 채우고, 이 집을 다시 꾸밀 수 있겠는가?”
+    -Lord Byron, _Childe Harold's Pilgrimage_, Canto the Second, Stanzas V-VI
+%%%%
+#ko-verified: 0.35.0
+staff of air
+
+<staff>
+%%%%
+#ko-verified: 0.35.0
+staff of alchemy
+
+<staff>
+%%%%
+#ko-verified: 0.35.0
+staff of cold
+
+<staff>
+%%%%
+#ko-verified: 0.35.0
+staff of conjuration
+
+<staff>
+%%%%
+#ko-verified: 0.35.0
+staff of necromancy
+
+“‘나는 에스 루아이드의 에드 아바이드, 곧 투아하 데 다넌의 선한 마법의 신이며, 루아드
+ 로페사와 에오하이드 올라하르가 나의 세 이름이다.’
+
+ 그는 그렇게, 아일랜드의 대왕인 키안의 아들 루에게 싸움과 결투에서 쓰러진 아들 케르마트
+ 밀벨을 등에 업고 있었다. 다그다는 자신의 지식과 학식에 기대어, 케르마트의 몸 주위에 유향과
+ 몰약과 약초를 두르고는 그를 등에 업은 채 세상을 찾아 헤매다 위대한 동쪽 세계에 이르렀다.
+
+ 그는 길을 따라 아버지의 보물을 가지고 가는 세 남자를 만났다. 다그다가 그들에게 소식을
+ 묻자 그들이 말했다. ‘우리는 한 아버지와 한 어머니의 세 아들인데, 아버지의 보물을 나누고
+ 있소.’
+ ‘무엇을 가졌소?’ 다그다가 물었다.
+ ‘셔츠 하나와 지팡이 하나와 망토 하나요.’ 그들이 말했다.
+ ‘그것들에는 무슨 힘이 있소?’ 다그다가 물었다.
+ ‘당신이 보는 이 큰 지팡이는,’ 그가 말했다. ‘한쪽 끝은 매끄럽고 다른 쪽 끝은 거칠다오. 한쪽
+ 끝은 산 자를 죽이고, 다른 쪽 끝은 죽은 자를 되살리지.’”
+    -Osborn Bergin, “How the Dagda Got His Magic Staff”, _Medieval Studies in
+     Memory of Gertrude Schoepperle Loomis_. 1927.
+%%%%
+#ko-verified: 0.35.0
+staff of earth
+
+<staff>
+%%%%
+#ko-verified: 0.35.0
+steam dragon scales
+
+“그것의 비늘은 그것의 자랑이로다. 단단히 봉인한 것처럼 서로 붙어 있어, 하나하나가 서로
+ 가까워 바람이 그 사이로 들어가지 못하는구나. 서로 이어져 붙어 있어 나눌 수 없도다.”
+    -KJV Bible, Job 41:15-17.
 %%%%
 #ko-verified: 0.35.0
 stone
@@ -208,11 +1230,143 @@ stone
     -에밀리 디킨슨, 「얼마나 행복한가, 작은 돌멩이는」. 1865년경.
 %%%%
 #ko-verified: 0.35.0
+storm dragon scales
+
+<steam dragon scales>
+%%%%
+#ko-verified: 0.35.0
+swamp dragon scales
+
+<steam dragon scales>
+%%%%
+#ko-verified: 0.35.0
 throwing net
 
 “그물에 갇혀 앉은
  겁먹은 것의 얼굴!”
     -에드나 세인트 빈센트 밀레이, 「한 해가 저물 때」. 1917.
+%%%%
+#ko-verified: 0.35.0
+trident
+
+“사냥과 몰이 같은 평범한 숲속 놀이로 보낸 하루 이틀은 독자를 붙잡아 둘 만큼 흥미로운 일이
+ 없으니 넘어가고, 다소 스코틀랜드 특유의 일로, 일종의 연어 사냥이라 부를 만한 것으로 넘어가자.
+ 미늘 달린 작살이나 웨스터라 부르는 자루 긴 삼지창 같은 것으로 물고기를 쫓아 찌르는 이 사냥은
+ 에스크강 어귀와 스코틀랜드의 다른 연어 강에서 많이 행해진다.”
+    -Sir Walter Scott, _Guy Mannering_, ch. XXVI. 1815.
+%%%%
+#ko-verified: 0.35.0
+triple crossbow
+
+“기세는 쇠뇌를 당기는 것에 비할 수 있고,
+ 결단은 방아쇠를 당기는 것에 비할 수 있다.”
+    -Sun Tzu
+%%%%
+#ko-verified: 0.35.0
+triple sword
+
+<demon blade>
+%%%%
+#ko-verified: 0.35.0
+troll leather armour
+
+“트롤 왕: 자, 들어라, 페르 왕자여, 이치에 따르라!
+ 너는 트롤이 될 재목이다. 보아라, 벌써
+ 꽤 트롤다운 몸가짐을 하고 있지 않으냐!
+ 그리고 너도 트롤이 되고 싶지, 그렇지?
+ 페르 귄트: 물론이지요.
+ 신부와 잘 갖춘 왕국을 얻는 대가로
+ 무언가를 희생할 마음은 있습니다.
+ 하지만 모든 일에는 당연한 한도가 있지요.
+ 꼬리를 단 건 사실입니다만,
+ 우리 친구가 묶은 매듭을 풀면
+ 떼어 낼 수 있습니다. 바지도 벗었지만,
+ 낡고 기운 것이었으니, 마음만 먹으면
+ 다시 입는 데는 아무 문제가 없지요.
+ 당신네 트롤식 생활 방식도
+ 아마 그만큼 쉽게 다룰 수 있을 겁니다.
+ 암소가 처녀라고 맹세하는 것쯤은 쉽지요.
+ 맹세 하나 삼키는 건 어렵지 않으니까요.
+ 하지만 다시는 자유를 얻을 수 없다니,
+ 사람으로 죽을 수조차 없다니,
+ 산의 트롤로 생을 마쳐야 한다니,
+ 당신 말대로 결코 돌아갈 수 없다니,
+ 그것만은 따를 수 없습니다.”
+    -Henrik Ibsen, _Peer Gynt_ . 1867.
+%%%%
+#ko-verified: 0.35.0
+wand
+
+“[선택의 원리는] 마법사의 지팡이와 같아서, 그것으로 그는 원하는 어떤 형태와 틀이든 생명으로
+ 불러낼 수 있다.”
+    -William Youatt, _Sheep: their breeds, management, and diseases; to which
+     is added the Mountain Shepherd's Manual_, ch. III. 1837.
+%%%%
+#ko-verified: 0.35.0
+wand of acid
+
+<wand>
+%%%%
+#ko-verified: 0.35.0
+wand of digging
+
+“땅의 숨구멍으로 족해야 할 곳에 큰 구멍들이 몰래 파였고, 기어야 할 것들이 걷는 법을 배웠다.”
+    -H.P. Lovecraft, “The Festival”. 1925
+%%%%
+#ko-verified: 0.35.0
+wand of flame
+
+<wand>
+%%%%
+#ko-verified: 0.35.0
+wand of iceblast
+
+<wand>
+%%%%
+#ko-verified: 0.35.0
+wand of light
+
+<wand>
+%%%%
+#ko-verified: 0.35.0
+wand of mindburst
+
+<wand>
+%%%%
+#ko-verified: 0.35.0
+wand of paralysis
+
+<wand>
+%%%%
+#ko-verified: 0.35.0
+wand of polymorph
+
+“어느 날 아침 그레고르 잠자가 뒤숭숭한 꿈에서 깨어났을 때, 그는 침대 속에서 한 마리 거대한
+ 해충으로 변해 있었다.”
+    -Franz Kafka, _Die Verwandlung_. 1915
+%%%%
+#ko-verified: 0.35.0
+wand of quicksilver
+
+<wand>
+%%%%
+#ko-verified: 0.35.0
+wand of roots
+
+<wand>
+%%%%
+#ko-verified: 0.35.0
+wand of warping
+
+<wand>
+%%%%
+#ko-verified: 0.35.0
+war axe
+
+“‘입맞춤에 신의 가호를,’ 맥스가 말하자, 케이티는 한숨지으며
+ 기도하듯 두 손을 꼭 모으고 말했다. ‘도끼에 신의 가호를!’”
+    -Isabella Valancey Crawford, “Malcolm's Katie: A Love Story”, Part I, _Old
+     Spookses' Pass, Malcolm's Katie and Other Poems_. 1884.
 %%%%
 #ko-verified: 0.35.0
 whip
@@ -227,24 +1381,6 @@ whip
  그때 말하기엔 너무나 고귀했네.”
     -에밀리 디킨슨, 「몽둥이로 마음이 부서지는 게 아니라네」. 1865년경.
 %%%%
-Aizul
-
-"나는 천국으로 갔어—
- 작은 마을이었어—
- 루비로— 불을 켜고—
- 솜털로— 욋가지를 엮었지—
-    -에밀리 디킨슨,_나는 천국에 갔다_
-%%%%
-Antaeus
-
-“그 나라는 포세이돈의 아들이며, 외부인에게 레슬링을 시켜 죽여버리곤 하는
-안타에우스의 지배를 받고 있었다. 안타에우스와 레슬링을 하게 되자, 헤라클레스는
-그를 부등켜안고, 높이 들어올려, 목을 부러트려 죽였다. 안타에우스가 지면에
-닿았을 때 그의 몸은 땅과 녹아붙었는데, 어떤 이들은 그것을 안타에우스가 대지의
-아들이기 때문이라 말하였다.”
-    -슈도-아폴로도투스, _도서관과 요약집_, 2.5.11. ca. 150 BC. 번역자. 제임스
-조지 프레이저 경, 1913.
-%%%%
 #ko-verified: 0.35.0
 Asmodeus
 
@@ -253,6 +1389,20 @@ Asmodeus
  화학을 들여온 것도 나라네. 나는 최초의 요리책을 쓴 저자요, 축제와 춤과 음악과 연극과 최신 유행을
  만든 장본인이지. 한마디로 나는 ‘두 지팡이의 악마’라는 별명을 지닌 아스모데우스라네.”
     -알랭 르네 르사주, 『아스모데우스, 또는 절름발이 악마』. 1707.
+%%%%
+#ko-verified: 0.35.0
+Azrael
+
+“알라께서 말씀하셨다.
+ ‘네가 그 일을 해냈으니, 이제 그 직분을 네게 맡기노라, 오 아즈라엘이여.
+  때가 이른 남녀의 영혼을 나를 위해 거두어라.
+  성자와 죄인의 영혼을, 거지와 왕자의 영혼을,
+  늙은이든 젊은이든, 무슨 일이 있든. 벗들이 울고
+  사랑하는 이를 잃은 이들의 마음이
+  슬픔과 고뇌로 아플지라도.’
+ 그리하여 아즈라엘은 죽음의 전령이 되었다.”
+    -J. E. Hanauer, _Folk-lore of the Holy Land, Moslem, Christian and Jewish_.
+1907.
 %%%%
 #ko-verified: 0.35.0
 Crazy Yiuf
@@ -265,10 +1415,35 @@ Crazy Yiuf
     -에드워드 리어, 『넌센스 책 [제1권]』. 1846.
 %%%%
 #ko-verified: 0.35.0
+Dispater
+
+“유피테르의 더 오래된 이름은 이것을 더욱 잘 보여 준다. 그는 옛날에 디오비스, 그리고
+ 디에스피테르, 곧 '낮의 아버지'라 불렸다. 그에게서 신들이 '데이'라 불렸고, 또 '디우스'와
+ '디부스'가 나왔으며, 여기서 '하늘 아래(수브 디보)'와 디우스 피디우스가 나왔다. 그래서 그의
+ 신전 지붕에는 구멍이 뚫려 있어 하늘, 곧 '디부스'가 보이게 한다. 어떤 이들은 지붕 아래에서는
+ 그의 이름으로 맹세해서는 안 된다고 말한다. 아일리우스는 디우스 피디우스가 디오비스의
+ 아들이라 했으니, 그리스인들이 카스토르를 디오스쿠로스라 부르는 것과 같다. 그는 이 신이
+ 사비니어로는 상쿠스, 그리스어로는 헤라클레스라고 여겼다. 같은 신이 가장 아래에 있을 때는
+ 디스 파테르라 불리는데, 그는 땅과 맞닿아 있어 모든 것이 거기서 생겨나고 거기서 스러진다.
+ 그것들은 생겨난 것의 끝이므로 오르쿠스라 불린다.”
+    -Marcus Terentius Varro, _De Lingua Latina_, Liber V, circa 40 BC.
+%%%%
+#ko-verified: 0.35.0
 Dowan
 
 “기교와 우아함, 쌍둥이 남매가 그대의 손끝에서 장난스럽게 춤추고 있구나.”
     -라빈드라나트 타고르, 『치트라』, 제1막 4장. 1914.
+%%%%
+#ko-verified: 0.35.0
+Duvessa
+
+“쌍둥이 아이들: 누이는 수수했고,
+ 오빠는 잘생겼고 허영심이 많았네.
+ ‘외모 자랑은 하게 내버려 두렴,’
+ 아버지가 말했네. ‘너는 책을 보거라!
+ 가장 좋은 아름다움은 머릿속에서 자란단다.’”
+    -Aesop & Walter Crane, _The Baby's Own Aesop_, 36: “Brother & Sister”.
+1887.
 %%%%
 #ko-verified: 0.35.0
 Edmund
@@ -317,10 +1492,30 @@ Maurice
  깨우고, 닭들을 놀라게 한다. 거리와 광장과 뜰마다 그 소리가 메아리친다.”
     -찰스 디킨스, 『올리버 트위스트』. 1838.
 %%%%
+#ko-verified: 0.35.0
+Menkaure
+
+“이집트 사람들아, 너희 왕의 말을 들었노라!
+ 나는 가서 돌아오지 않으리라. 그러나 위대한 신들의
+ 뜻은 분명하니, 너희는 악한 행실과 악한 정념을
+ 그들의 뜻을 열심히 이루어 그들의 발아래로
+ 가져가야 하리라. 그리고 그 칭송을 거두어라,
+ 신들의 칭송, 넉넉한 은총을! 그리고 긴 수명을.”
+    -Matthew Arnold, _Mycerinus_
+%%%%
 Murray
 
 “뒤를 봐요! 머리 셋 달린 원숭이에요!”
     -가이브러쉬 쓰립우드,_원숭이 섬의 비밀_
+%%%%
+#ko-verified: 0.35.0
+Natasha
+
+“고양이에게도 다른 모든 짐승처럼 서로를 알아듣는 일종의 이성과 언어가 있는 것으로 보인다.
+ 그러나 이 그리말킨으로 말하자면, 나는 고양이라기보다 마귀할멈이나 마녀로 여긴다. 마녀들은
+ 흔히 그런 모습으로 다녔고, 그래서 고양이는 목숨이 아홉이라는, 흔한 만큼 참된 속담이 나왔다.
+ 곧 마녀는 고양이의 몸을 아홉 번 입을 수 있다는 말이다.”
+    -William Baldwin, “Beware the Cat”, 1584
 %%%%
 #ko-verified: 0.35.0
 Nikola
@@ -368,6 +1563,38 @@ Sigmund
     -윌리엄 모리스, 『볼숭가의 시구르드와 니벨룽족의 몰락 이야기』. 1891.
 %%%%
 #ko-verified: 0.35.0
+Tiamat
+
+“그가 말하기를, 우리의 어머니 티아마트가 우리를 미워하게 되었으니,
+ 온 힘을 다해 분노로 가득 차 날뛴다 하노라.
+ 모든 신들이 그녀에게로 돌아섰고,
+ 너희가 만든 자들과 함께 그녀 곁으로 가노라.
+ 그들은 한데 뭉쳐 티아마트 곁에서 나아가니,
+ 노하여 밤낮 쉬지 않고 해코지를 꾀하노라.
+ 그들은 씩씩거리며 날뛰며 싸움을 준비하노라.
+ 힘을 합쳐 전쟁을 벌이노라.
+ 만물을 빚은 티아마트는
+ 무적의 무기를 더 만들었으니, 괴물 뱀들을 낳았노라.
+ 이빨은 날카롭고 송곳니는 무자비하며,
+ 그 몸을 피 대신 독으로 채웠노라.
+ 사나운 괴물 독사들에게 공포를 입히고,
+ 광휘로 꾸미고, 키를 드높게 만들었노라.
+ 그들을 보는 자는 누구나 공포에 사로잡혔고,
+ 그들의 몸은 우뚝 솟아 아무도 그 공격을 견디지 못했노라.”
+    -Enuma Elish, Third Tablet. circa 668 BCE.
+%%%%
+#ko-verified: 0.35.0
+Urug
+
+“_Urug_, 무너져 내린, 부스러져 쓰러진. 산비탈에서 흙이 미끄러지듯, 쌓아 둔 돌 같은 것이
+ 흘러내리다. 폭포에서 물이 떨어지듯 떨어지다. 우묵한 곳에 흙을 넣어 메우다. 길에 자갈이나
+ 재료를 깔다. 산사태.
+
+ _Ururugan_, 'Urug'의 복수형으로 보인다. 여러 사람과 함께 어떤 일에 나서다. 전쟁을 하다,
+ 군대로 공격하다. 떼를 지어 덤벼들다. 말하자면 무리 지어 쏟아져 덮치다.”
+   -Jonathan Rigg, A dictionary of the Sunda language of Java. 1862.
+%%%%
+#ko-verified: 0.35.0
 Cigotuvi's Monster
 
 “나는 그 비참한 것을 — 내가 만들어 낸
@@ -378,10 +1605,45 @@ Cigotuvi's Monster
     -메리 셸리, 『프랑켄슈타인』. 1818.
 %%%%
 #ko-verified: 0.35.0
+ghost-faced bat
+
+<bat>
+%%%%
+#ko-verified: 0.35.0
+giga bat
+
+<bat>
+%%%%
+#ko-verified: 0.35.0
+ice bat
+
+<bat>
+%%%%
+#ko-verified: 0.35.0
 mad acolyte of Lugonu
 
 “그리고 그대가 오랫동안 심연을 들여다볼 때, 심연 또한 그대를 들여다본다.”
     -프리드리히 니체, 『선악의 저편』. 1886.
+%%%%
+#ko-verified: 0.35.0
+microbat
+
+<bat>
+%%%%
+#ko-verified: 0.35.0
+phase bat
+
+<bat>
+%%%%
+#ko-verified: 0.35.0
+rotten bat
+
+<bat>
+%%%%
+#ko-verified: 0.35.0
+skeletal bat
+
+<bat>
 %%%%
 #ko-verified: 0.35.0
 witch
@@ -399,12 +1661,165 @@ __d_suffix
     -The Brothers Chaps, “Trogdor”. 2003.
 %%%%
 #ko-verified: 0.35.0
+__q_suffix
+
+<__d_suffix>
+%%%%
+#ko-verified: 0.35.0
 __r_suffix
 
 햄릿 [칼을 뽑으며]: 이게 뭐냐! 쥐새끼냐? 죽어라, 금화 한 닢 걸고, 죽어라!
        [휘장 너머로 찌른다.]
     -윌리엄 셰익스피어, 『덴마크의 왕자 햄릿의 비극』, 3막 4장.
 1603.
+%%%%
+#ko-verified: 0.35.0
+__s_suffix
+
+“벌레가 그대의 수의를 꿰뚫기 전에, 거미가
+ 그대의 묘비명 위에 얇은 장막을 치기 전에.”
+    - John Webster, _The White Devil_, V, 6. 1612.
+%%%%
+#ko-verified: 0.35.0
+__cap-D_suffix
+
+“한편 공자는 제자들에게 이렇게 말했다고 한다. ‘나는 새가 어떻게 날고, 물고기가 어떻게
+ 헤엄치고, 짐승이 어떻게 달리는지 안다. 그러나 달리는 것은 덫에 걸릴 수 있고, 헤엄치는 것은
+ 낚싯바늘에 걸릴 수 있고, 나는 것은 화살에 맞을 수 있다. 그런데 용이 있다. 나는 용이 어떻게
+ 바람을 타고 구름을 지나 하늘로 오르는지 알 수 없다. 오늘 나는 노자를 보았는데, 그를 용에
+ 견줄 수밖에 없구나.’”
+    -Life of Confucius
+
+“이 용에게는 사나운 날개가 둘,
+   어깨마다 하나씩 달렸고,
+ 꼬리에는 도리깨만큼 긴 독침이 있어
+   점점 더 대담해졌네.
+ 기다란 발톱이 있었고, 아가리에는
+   쇠 이빨이 마흔네 개,
+ 어떤 무소 가죽만큼이나 질긴 가죽이
+   그 몸을 두르고 있었네.”
+
+    -“An Excellent Ballad of a most dreadful Combat, fought between Moore of
+Moore-Hall, and the Dragon of Wantley”, retold by Ambrose Philips, _A
+Collection of Old Ballads. Corrected from the Best and Most Ancient Copies
+Extant. With Introductions Historical, Critical, Or Humorous_. 1723.
+%%%%
+#ko-verified: 0.35.0
+__cap-K_suffix
+
+“북쪽 지방에는 이런 정령들이 많이 출몰한다.. 광석을 캐는 곳 주변에 말이다. 그리스인과
+ 독일인은 그들을 코발리라 부른다.”
+    -Thomas Heywood, _The Hierarchy of the Blessed Angels_, Book IX, l. 568.
+1635.
+%%%%
+#ko-verified: 0.35.0
+__cap-S_suffix
+
+“멜람푸스는 시골에 살았는데, 그의 집 앞에 참나무가 하나 있었고 그 안에 뱀 굴이 있었다.
+ 그의 하인들이 뱀을 죽였지만, 멜람푸스는 장작을 모아 그 뱀들을 화장하고 새끼들을 길렀다.
+ 새끼들이 다 자라자, 그가 잠든 동안 양 어깨 곁에 서서 혀로 그의 귀를 씻어 주었다. 그는 몹시
+ 놀라 벌떡 일어났지만, 머리 위를 나는 새들의 말을 알아들었고, 새들에게서 배운 것으로 사람들에게
+ 앞으로 일어날 일을 예언했다.”
+    -Pseudo-Apollodorus , _Library and Epitome_, 1.9.11. circa 150 BC.
+    trans. Sir James George Frazer, 1913.
+
+“얼룩무늬도 드문 뱀 한 마리가
+ 내 방 바닥을 살피고 있었네,
+ 생김새는 아까 그 벌레 같았으나,
+ 힘의 고리를 두르고 있었네.”
+    -Emily Dickinson, “In Winter In My Room”. circa 1860.
+%%%%
+#ko-verified: 0.35.0
+__cap-T_suffix
+
+“대담한 벅섕크와 엘핀스톤,
+ 그리고 여기 다 적지 못할 더 많은 이들이
+ 아주 튼튼한 배를 짓게 하고는,
+ 아이슬란드로 키를 돌렸네.
+
+ 그들은 배를 바다에 띄웠고,
+ 바다는 성난 곰처럼 울부짖었네.
+ 배는 바닥까지 가라앉았네,
+ 흉측한 트롤이 끌고 들어갔네.”
+    -George Borrow, _Lavengro: The Scholar, the Gypsy, the Priest_. 1851.
+%%%%
+#ko-verified: 0.35.0
+adder
+
+독사(adder, 명사): 뱀의 한 종류. 살림 비용에 장례비를 더하는(add) 습성 때문에 이렇게 불린다.
+    -Ambrose Bierce, _The Devil's Dictionary_, 1906.
+%%%%
+#ko-verified: 0.35.0
+alderking
+
+““아버지, 아버지, 그가 나를 꽉 붙잡아요,
+ 마왕이 끝내 나를 몹시 아프게 했어요.”
+
+ 아버지는 이제 반쯤 넋이 나간 채 말을 달리네,
+ 떨고 있는 가엾은 아이를 품에 꼭 안고서.
+ 애를 쓰고 두려움에 떨며 집 마당에 닿으니,
+ 품 안의 아이는 꼼짝없이 죽어 있었네.”
+    -Johann Wolfgang von Goethe, _Erlkönig_, 1782.
+    trans. Edgar Alfred Bowring, 1853.
+%%%%
+#ko-verified: 0.35.0
+alligator
+
+“앨리게이터는 식단에서 실수를 저지른다.”
+    -Bennet Bowler, M.D., _Contributions to the Natural History of the
+     Alligator, (Crocodilus Mississipiensis), with a Microscopic Addendum_,
+     p. 17. 1846.
+%%%%
+#ko-verified: 0.35.0
+apocalypse crab
+
+“나는 차라리 고요한 바다 밑바닥을 허둥지둥 기어가는
+ 한 쌍의 너덜너덜한 집게발이었어야 했다.”
+    -T.S. Eliot, _The Love Song of J. Alfred Prufrock_. 1915.
+%%%%
+#ko-verified: 0.35.0
+arcanist
+
+<occultist>
+%%%%
+#ko-verified: 0.35.0
+basilisk
+
+“그대는 위엄 있는 바실리스크처럼 되어라,
+ 보이지 않는 상처로 적을 죽이는!
+ 압제를 노려보라, 그 무서운 위험 앞에
+ 압제가 질려 땅 위에서 사라질 때까지.
+ 두려워 말고 노려보라. 자유인은 적을 노려볼수록
+ 더 강해지고, 노예는 더 약해지나니.
+ 희망과 진리와 정의가 힘을 쓸 수 있다면,
+ 그대는 위대해지리라. 만세!”
+    -Percy Bysshe Shelley, “Posthumous Poems”. 1824.
+%%%%
+#ko-verified: 0.35.0
+bat
+
+“해가 졌고, 밤이 빠르게 다가왔네,
+ 내리는 이슬이 온 곳을 적셨네.
+ 박쥐는 가죽 날개로 공중을 맴돌고,
+ 쉰 목소리의 올빼미는 구슬픈 만가를 부르네.”
+    -John Gay, Shepherd's Week, Wednesday; or, The Dumps.
+
+“박쥐가 회랑 속을
+ 날아다니기 전에.”
+    -William Shakespeare, _Macbeth_, III, 2, line 40. 1605.
+%%%%
+#ko-verified: 0.35.0
+boggart
+
+“그는 덤불마다 보가트로 여긴다.”
+    -John Ray, _A Compleat Collection of English Proverbs_. 1768.
+
+“어떤 보가트가, 무슨 구실로 무슨 권리로 그랬는지는 알 수 없지만, 조용하고 순하고 부지런한 어느
+ 농부의 집에 끼어들었다. 그리고 일단 자리를 차지하자 합법적인 필멸의 세입자와 이웃답지 못하게
+ 제멋대로 거주권을 다투었다. 특히 그것은 아이들을 몹시 싫어하는 것 같았다. 부모에게 자식이
+ 괴롭힘당하는 것만큼 가슴 아픈 일은 없기에, 아버지와 특히 그 착한 아내의 마음은 이 사악하고
+ 보이지 않는 보가트의 악의로 날마다, 그래, 밤마다 갈가리 찢겼다.”
+    -C.J.T., _Folk-lore and Legends: English_  1890.
 %%%%
 #ko-verified: 0.35.0
 bush
@@ -421,6 +1836,26 @@ butterfly
     -너새니얼 호손
 %%%%
 #ko-verified: 0.35.0
+cacodemon
+
+“그놈을 카코데몬이라 부르세. 저기 시커먼 수고양이에, 서큐버스에, 악마의 씨앗에, 플레게톤의
+ 자식이니, 맹세코 코키투스의 거품에서 태어난 놈일세.”
+    -John Fletcher, _The Knight of Malta_. 1647.
+%%%%
+#ko-verified: 0.35.0
+catoblepas
+
+“그렇게 그는 아낙시우스의 두 형제를 데리고 섬으로 건너갔다. 그곳에서 그는 버림받은 기사가
+ 자기 문장의 옷을 입은 것을 보았는데, 슬픔 자체가 가장 검은 거울에 비친 모습만큼이나 검었다.
+ 장식도 같은 색이었으나 썩은 고기를 찾아 입을 벌린 듯한 까마귀 모양이었다. 오직 고삐만은
+ 뱀으로 되어 있었는데, 서로 우아하게 휘감긴 뱀들의 머리가 재갈의 뺨과 장식 돌기에 모여 있어,
+ 마치 뱀들이 말을 무는 것 같고, 말이 재갈을 씹을 때면 말이 뱀을 무는 것 같았으며, 하얀 거품은
+ 그 싸움의 독기 어린 분노에서 생겨난 것 같았다. 그의 문장은 카토블레파스였는데, 이 짐승은
+ (본디 깊이 감응하는) 달이 빛을 잃은 동안 죽은 듯 누워 있다. 그 표어는 달이 빛을 잃은 것이
+ 아니라, 가엾은 짐승이 달빛을 잃었다는 뜻이었다.”
+    -Sir Philip Sidney
+%%%%
+#ko-verified: 0.35.0
 cherub
 
 “여호와의 영광이 그룹에서 올라 성전 문지방에 이르니, 구름이 성전에 가득하며 여호와의 영화로운
@@ -430,6 +1865,11 @@ cherub
     -WEB 성경, 에스겔 10:4-5
 %%%%
 #ko-verified: 0.35.0
+clockwork bee
+
+<Launch Clockwork Bee spell>
+%%%%
+#ko-verified: 0.35.0
 crimson imp
 
 “악마는 때때로 사람의 아이도 훔쳐 간다. 갓 태어난 지 여섯 주 안 된 아기를 데려가고 그 자리에
@@ -437,22 +1877,158 @@ crimson imp
     -마르틴 루터
 %%%%
 #ko-verified: 0.35.0
+crocodile
+
+“작은 악어는 어떻게
+  반짝이는 꼬리를 가꿀까,
+ 나일강의 물을
+  황금 비늘마다 끼얹으며!
+
+ 얼마나 즐겁게 웃는 것 같은지,
+  얼마나 깔끔하게 발톱을 펴는지,
+ 부드럽게 미소 짓는 턱으로
+  작은 물고기들을 반기네!”
+    -Lewis Carroll, _Alice's Adventures in Wonderland_, 1865.
+%%%%
+#ko-verified: 0.35.0
+curse skull
+
+“좋은 벗이여, 예수를 위해 삼가라,
+ 여기 묻힌 흙을 파헤치는 일을.
+ 이 돌을 아끼는 자에게 복이 있고,
+ 내 뼈를 옮기는 자에게 저주가 있으라.”
+    -Epitaph on William Shakespeare's grave
+%%%%
+#ko-verified: 0.35.0
+dormant clockwork bee
+
+<Launch Clockwork Bee spell>
+%%%%
+#ko-verified: 0.35.0
+oblivion hound
+
+“휴고 위에 서서 그의 목을 물어뜯고 있는 것은 더러운 무언가였다. 사냥개 모양이었지만 필멸자의 눈이
+ 본 어떤 사냥개보다도 큰 거대하고 검은 짐승이었다. 그리고 그들이 지켜보는 사이에도 그것은 휴고
+ 배스커빌의 목을 찢어 내고 있었다...”
+    -Arthur Conan Doyle, _The Hound of the Baskervilles_. 1902.
+%%%%
+#ko-verified: 0.35.0
 electric golem
 
 “나는 전기의 몸을 노래하노라”
     -월트 휘트먼, 「나는 전기의 몸을 노래하노라」, 『풀잎』. 1867.
 %%%%
-ghost moth
+#ko-verified: 0.35.0
+elephant
 
-“Always in focus 항상 집중하고 있어
+“그리고 왕은 눈먼 이들이 있는 곳으로 가서 가까이 다가가 그들에게 말했다.
+ ‘이제 코끼리가 어떻게 생겼는지 알겠느냐?’
+ ‘물론입니다, 왕이시여. 이제 코끼리가 어떻게 생겼는지 압니다.’
+ ‘그럼 말해 보아라, 눈먼 이들아. 코끼리는 어떻게 생겼느냐?’
+ 그러자 비구들이여, 코끼리의 머리를 만진 눈먼 이들은 말했다.
+ ‘왕이시여, 코끼리는 커다랗고 둥근 항아리 같습니다.’
+ 귀를 만진 이들은 말했다. ‘키 같습니다.’
+ 엄니를 만진 이들은 말했다. ‘보습 같습니다.’
+ 코를 만진 이들은 말했다. ‘쟁기 같습니다.’
+ 몸통을 만진 이들은 말했다. ‘곳간 같습니다.’
+ 발을 만진 이들은 말했다. ‘기둥 같습니다.’
+ 등을 만진 이들은 말했다. ‘절구 같습니다.’
+ 꼬리를 만진 이들은 말했다. ‘절굿공이 같습니다.’
+ 꼬리 끝 털을 만진 이들은 말했다. ‘빗자루 같습니다.’
+ 그리고 그들은 모두 ‘코끼리는 이렇다, 코끼리는 그렇지 않다, 코끼리는 저렇지 않고 이렇다’ 하며
+ 서로 주먹다짐을 했다.”
+ 그러자 비구들이여, 왕은 몹시 기뻐했다.
+    -_Udāna_, VI “Jaccandhavagga”. ca. 5th cent. B.C.
+     trans. Dawsonne Melanchthon Strong, 1902.
+%%%%
+#ko-verified: 0.35.0
+emperor scorpion
 
-You can't feel my stare. 당신은 나의 응시를 느낄 수 없어.
+“오래도록 보이던 혜성과 아우구스투스의 영묘가 저절로 열린 일처럼, [티투스 플라비우스
+ 베스파시아누스의] 죽음이 다가왔음을 알리는 전조들이 있었다. 병중에도 평소대로 생활하며 직무를
+ 모두 돌본다고 의사들이 나무라자, 그는 이렇게 답했다. ‘황제는 선 채로 죽어야 하오.’”
+    -Cassius Dio, _Roman History_, LXVI, xvii, 2. 222 A.D.
+     trans. Earnest Cary, 1925.
+%%%%
+#ko-verified: 0.35.0
+endoplasm
 
-I zoom into you 나는 당신을 주시하고 있지
+“끈적한 진흙 속에서 허우적대는 해마들이
+ 고개를 치켜들고 주위로 진흙을 튀기네.”
+    -John Dryden. _All For Love_, I, i, 15-17. 1678.
+%%%%
+#ko-verified: 0.35.0
+entropy weaver
 
-You don't know I'm there. 당신은 내가 있다는것을 모르고 있지 ”
+“보라! 날실이 펼쳐졌다,
+ 용사의 쓰러짐을 위해.
+ 보라, 베틀 위의 씨실,
+ 피로 젖었구나.
+ 이제 싸움을 예고하며,
+ 벗들의 날랜 손가락 아래
+ 우리의 잿빛 피륙이 자라네,
+ 전쟁의 경보와 함께.
+ 우리의 날실은 핏빛,
+ 우리의 씨실은 시체빛.
 
-    -Judas Priest, “Electric Eye”
+ 이 피륙은 짜였네,
+ 사람의 창자로.
+ 이 날실은 무겁게 달렸네,
+ 죽은 자의 머리로.
+ 피 튄 창을
+ 우리는 북으로 쓰고,
+ 우리의 베틀은 쇠로 묶였고,
+ 화살은 우리의 실패라네.
+ 칼을 북 삼아
+ 이 전쟁의 피륙을 짜네.
+ 그렇게 우리는 짜네, 운명의 자매들은,
+ 전쟁에 이기는 피륙을.
+
+ 이제 전쟁을 이기는 자가 걸어와
+ 제 차례에 짜고,
+ 이제 칼을 휘두르는 자가 다가오고,
+ 이제 날랜 일격이, 이제 폭풍이.
+ 그들이 북을 재촉할 때
+ 창끝이 얼마나 번쩍이랴!
+ 방패가 부서지고, 투구를 갉는 것이
+ 갑옷을 세게 물어뜯으리라!”
+    -_The Story of Burnt Njal_, trans. George Dasent. 1861
+%%%%
+#ko-verified: 0.35.0
+ettin
+
+“그러나 그가 숨을 곳에 숨은 지 얼마 되지 않아 무시무시한 에틴이 들어왔다. 들어오자마자 그가
+ 외치는 소리가 들렸다.
+ ‘이쪽도 킁킁 저쪽도 킁킁,
+  땅의 인간 냄새가 나는구나.
+  살아 있든 죽었든,
+  오늘 밤 그 심장을 내 빵에 곁들이리라.’”
+    -Joseph Jacobs, _The Red Ettin_
+%%%%
+#ko-verified: 0.35.0
+fenstrider witch
+
+“해가 늪과 습지와 갯벌에서
+ 빨아올리는 모든 독기여, 프로스페로에게 떨어져
+ 그를 조금씩 병으로 만들어라! 그의 정령들이 듣겠지만,
+ 그래도 나는 저주해야겠다.”
+    -William Shakespeare, _The Tempest_, II, 2. 1611.
+%%%%
+#ko-verified: 0.35.0
+flayed ghost
+
+“Solamen miseris socios habuisse doloris.”
+ (불행한 자에게는 고통을 함께한 동료가 있었다는 것이 위안이다.)
+    -Christopher Marlowe, _Doctor Faustus_. 1604
+%%%%
+#ko-verified: 0.35.0
+formless jellyfish
+
+“이 이야기로 보아 옛날에는 해파리에게도 거북처럼 껍데기와 뼈가 있었던 것이 분명하다. 하지만 용왕의
+판결이 해파리의 조상에게 내려진 뒤로, 그 후손들은 오늘날 일본 해안 높이 파도에 밀려 올라온 모습
+그대로 모두 흐물흐물하고 뼈가 없게 되었다.”
+    -“The Jellyfish and the Monkey”, adapted by Yei Theodora Ozaki, _Young
+     Folk's Treasury_, vol. II. 1909.
 %%%%
 #ko-verified: 0.35.0
 ghoul
@@ -469,11 +2045,57 @@ ghoul
  그리고 내 심장이기 때문에.’”
     -스티븐 크레인, 『검은 기사들 외』. 1895.
 %%%%
-hell knight
+#ko-verified: 0.35.0
+glass eye
 
-“좋아, 다시 검토해 보자. 반짝이는 갑옷을 입은 기사님을 불을 뿜는 용에게서
-구해내는 일은 금발의 젊은 아가씨에게 달려있어.”
-    -엑시에른
+“네가 보는 눈은
+ 네가 보기 때문에 눈인 것이 아니라,
+ 너를 보기 때문에 눈인 것이다.”
+    -Antonio Machado, Campos de Castilla. 1912-1917.
+%%%%
+#ko-verified: 0.35.0
+gnoll
+
+“그러고 나서 그는 살며시 내려와 누스에게 손짓했다. 그러나 놀들은 나무줄기에 뚫어 놓은 교활한
+ 구멍으로 그를 지켜보고 있었고, 이 세상 것 같지 않던 고요는 마치 우아하게 물러나듯 톤커의 다급한
+ 비명에 자리를 내주었다. 놀들이 뒤에서 그를 들어 올리자 비명은 점점 빨라져 마침내 알아들을 수
+ 없게 되었다. 그들이 그를 어디로 데려갔는지는 묻지 않는 게 좋고, 그를 어떻게 했는지는 말하지
+ 않겠다.”
+    -Lord Dunsany, “How Nuth Would Have Practised His Art Upon the Gnoles”.
+1912.
+%%%%
+#ko-verified: 0.35.0
+golden eye
+
+“탐욕도 시기도 타오르지 않네,
+   그대의 맑은 황금빛 눈에는.
+ 그 눈은 고요하고 순진하게
+   하늘 아래 모든 것을 바라보네.”
+    -Hannah Flagg Gould, _The Youth's Coronal_
+%%%%
+#ko-verified: 0.35.0
+guardian sphinx
+
+“재림이라니! 그 말이 채 나오기도 전에
+ 세계령에서 나온 거대한 형상이
+ 내 시야를 어지럽힌다. 사막 모래 어딘가에서
+ 사자의 몸에 사람의 머리를 한 형체가,
+ 해처럼 공허하고 무자비한 눈길로,
+ 느린 허벅지를 움직이고, 그 주위로는
+ 성난 사막 새들의 그림자가 어지러이 돈다.”
+    -W. B. Yeats, "The Second Coming". 1920.
+%%%%
+#ko-verified: 0.35.0
+hell hound
+
+“그녀의 허리 둘레에는
+ 지옥 사냥개 무리가 쉴 새 없이 짖어 댔네,
+ 케르베로스 같은 큰 아가리로 요란하게,
+ 끔찍한 소리를 울리며. 그러다 마음 내키면,
+ 무엇이 그 소란을 방해하면, 그녀의 태 속으로 기어들어
+ 거기 웅크렸네. 그래도 거기서 여전히
+ 보이지 않게 짖고 울부짖었네.”
+    -John Milton, _Paradise Lost_, Book II, 1667.
 %%%%
 #ko-verified: 0.35.0
 hobgoblin
@@ -483,17 +2105,6 @@ hobgoblin
     -랠프 월도 에머슨, 『수상록: 제1집』, 제2편 「자기 신뢰」.
      1841.
 %%%%
-hog
-
-“펀은 계단에서 천천히 걸어내려왔다. 우느라 두 눈은 빨개져 있었다. 그녀가
-의자로 다가갔을 때, 상자가 흔들거렸고, 긁는 소리가 났다. 펀은 아버지를
-쳐다보았다. 그러더니 상자의 뚜껑을 들어올렸다. 그 상자 안에는, 그녀를 올려다
-보는, 태어난 지 얼마 안된 아기 돼지가 있었다. 하얀색 털을 지닌 돼지였다. 아침
-햇살이 돼지의 귀를 비추어, 귀를 분홍빛을 띄게 만들었다.
- “이 아이는 네 것이란다,” 애러블 씨가 말했다. “때 이른 죽음을 피한 녀석이지.
-그리고 신께서 내 어리석음을 용서해 주시기를.”
-    -E.B. 화이트, _샬롯의 거미줄_
-%%%%
 #ko-verified: 0.35.0
 hound
 
@@ -501,14 +2112,24 @@ hound
  그 기이한 문구가 적힌 깃발을. 엑셀시오르!”
     -헨리 워즈워스 롱펠로, 「엑셀시오르」
 %%%%
-human
+#ko-verified: 0.35.0
+iguana
 
-“너는 아니
- 내가 알까
- ‘인간’이라 불리는 이게 뭔지?
- 신만이 인간이 무엇인지 아시지!
- 난 그놈들의 가격만 알 뿐이라고.”
-    -베르톨트 브레히트, "방법이 취해지다”. 1930.
+“옛날 브라흐마닷타가 바라나시를 다스릴 때, 보살은 이구아나로 태어났다. 그는 자라서 수백 마리의
+ 다른 이구아나를 거느리고 강둑의 큰 굴에서 살았다. 그런데 보살에게는 어린 이구아나 아들이
+ 있었는데, 그 아들은 카멜레온과 아주 친해서 늘 끌어안고 어울렸다. 이 친분이 이구아나 왕에게
+ 알려지자, 그는 어린 아들을 불러 그런 우정은 잘못된 것이라고 말했다. 카멜레온은 천한 짐승이며,
+ 친분을 계속하면 이구아나 족속 전체에 재앙이 닥칠 것이라 했다. 그리고 아들에게 다시는 카멜레온과
+ 어울리지 말라고 일렀다. 그러나 아들은 계속 어울렸다.”
+    -_Khuddaka Nikāya_, Jātaka 141 “Godha-jātaka”. ca. 4th cent. B.C.
+     trans. Robert Chalmers, 1895.
+%%%%
+#ko-verified: 0.35.0
+jackal
+
+“유리한 기회라면 언제나 놓치지 않는 자칼은 서글픈 기생자라서, 더 큰 육식 동물이 먹이를 찾아
+ 돌아다닐 때 그 뒤를 따라다니며 그들이 죽이거나 다치게 한 짐승을 조금이라도 얻어먹으려 한다.”
+    -John George Wood, _The Illustrated Natural History: Mammalia_. 1865.
 %%%%
 Killer Klown
 
@@ -521,6 +2142,113 @@ kobold
     -대담한 베어런드의 묘비(매직: 더 개더링)
 %%%%
 #ko-verified: 0.35.0
+large abomination
+
+<small abomination>
+%%%%
+#ko-verified: 0.35.0
+lindwurm
+
+“물론 용이나 린트부름을 긴 목 끝에 독수리나 사자나 돌고래 머리가 달리고, 넓은 등에 그리핀이나
+ 박쥐의 날개를 달고, 여러 번 감긴 꼬리에 미늘 달린 침이 있으며, 불을 뿜고, 처녀에게 반해 납치하고,
+ 이 모습 저 모습으로 바뀌며, 힘들게 모은 보물 위에 누워 있는 괴물, 한마디로 우화가 지어 붙인 온갖
+ 성질을 다 가진 괴물로 상상한다면, 그런 짐승이 있다는 것을 보증하는 말은 한마디도 없다. 그렇다면
+ 용과 린트부름을 믿으려는 것은 미친 짓일 것이다. 그러나 그 대신 이제는 우리 대륙에서 사라진
+ 무시무시한 괴물 일반을 뜻한다고 본다면, 그것을 믿는 데는 우스울 것이 하나도 없다.”
+    -Leopold Ziegelhauſer, _Schattenbilder der Vorzeit: Ein Kranz von
+     Geschichten, Sagen, Legenden, Märchen, Skizzen und Heldenmahlen, Aus allen
+     Gegenden Deutschlands und des österreichischen Kaiserstaates_. 1844.
+%%%%
+#ko-verified: 0.35.0
+manticore
+
+“크테시아스가 쓰기를, 에티오피아에도 그가 만티코라라 부르는 짐승이 있는데, 이빨이 세 줄이라
+ 맞물리면 빗살처럼 서로 엇갈려 들어간다고 한다. 사람의 얼굴과 귀에 붉은 눈을 하고, 몸빛은 핏빛이며,
+ 몸은 사자 같고, 꼬리에는 전갈처럼 독침이 달려 있다. 그 목소리는 피리와 나팔을 함께 부는 소리와
+ 비슷하다. 아주 날쌔며, 무엇보다 사람의 살을 가장 탐낸다.”
+    -Pliny the Elder, _Natural History_, Book 8, Chapter XXI
+%%%%
+#ko-verified: 0.35.0
+meliai
+
+“그리고 하늘이 밤을 데려오며 사랑을 갈망하여 다가와, 땅 위에 온몸을 펼쳐 누웠다. 그러자 매복해 있던
+ 아들이 왼손을 뻗고, 오른손에 들쭉날쭉한 이가 난 길고 큰 낫을 들어, 재빨리 제 아버지의 생식기를
+ 잘라 뒤로 던졌다. 그것은 헛되이 그의 손에서 떨어진 것이 아니었다. 솟구친 핏방울을 모두 땅이
+ 받았고, 계절이 돌자 땅은 강한 에리니에스와, 번쩍이는 갑옷을 입고 긴 창을 든 거대한 기간테스와,
+ 끝없는 땅 곳곳의 멜리아이라 불리는 님프들을 낳았다.”
+    -Hesiod, _Theogony_, 182-187, trans. H.G. Evelyn-White. 1920
+%%%%
+#ko-verified: 0.35.0
+merfolk
+
+“이윽고 다시 정신이 돌아왔을 때,
+ 나는 더 이상 예전의 내가 아니었네.
+ 그때 처음으로 이 바다빛 수염이 자라고,
+ 넓은 이마에 이 커다란 뿔이 돋는 것을 느꼈네.
+ 길게 늘어진 머리칼은 물결을 쓸고,
+ 넓은 어깨는 순순한 깊은 바다를 가르네.
+ 물고기 꼬리, 하늘빛 팔,
+ 신성하게 바뀐 온몸을 나는 보네.”
+    -Ovid, _Metamorphoses_, XIII, 546-7. 8 A.D.
+     trans. Garth, Dryden, et al.
+%%%%
+#ko-verified: 0.35.0
+merfolk aquamancer
+
+“주여, 주여! 물에 빠져 죽는 것이 얼마나 괴로운 일이던지!
+ 귓속에서 울리던 물소리는 얼마나 무시무시하던지!
+ 눈앞에 보이던 죽음의 광경은 얼마나 흉측하던지!
+ 무서운 난파선 천 척이 보이는 것 같았소,
+ 물고기가 갉아먹는 사람 만 명과,
+ 금덩이와, 큰 닻과, 진주 더미와,
+ 값을 매길 수 없는 보석과 귀한 구슬이
+ 바다 밑바닥에 온통 흩어져 있었소.
+ 어떤 것은 죽은 자의 해골 속에 놓여 있었고, 한때 눈이
+ 살던 그 구멍 속으로는, 마치 눈을 비웃듯
+ 빛을 되비추는 보석들이 기어들어 가 있었소.”
+    -William Shakespeare, _King Richard III_, I, iv. 1597
+%%%%
+#ko-verified: 0.35.0
+merfolk javelineer
+
+<merfolk>
+%%%%
+#ko-verified: 0.35.0
+merfolk siren
+
+“목소리가 닿을 만큼 노 저어 가자,
+ 소리 없이 다가가는 우리를 세이렌들이 곧 알아채고,
+ 그토록 강한 매혹을 지닌 달콤한 가락을 고르더니,
+ 이 능숙한 운율로 세이렌의 노래를 불렀네.
+ ‘이리 오라, 온 세상의 찬사를 받을 만한 이여,
+ 그리스의 영광을 그토록 드높인 이여,
+ 오디세우스여! 배를 멈추고 이 노래를 들으라.
+ 지나간 이 가운데 귀 기울이지 않은 이가 없었고,
+ 모두 넋을 잃은 채, 우리에게서 누구보다
+ 더 많은 것을 배우고 떠났노라.
+ 우리는 넓은 트로이에서 벌어진 일이라면
+ 무엇이든 아노라. 신들이 정한 높은 뜻에 따라
+ 그리스인과 트로이인이 함께 겪은 일이라면 무엇이든.
+ 그리고 공로를 알게 해 줄 것이라면
+ 온 땅이 보여 줄 수 있는 무엇이든 우리는 아노라.’”
+    -Homer, _The Odyssey_, XII, 268-82.
+     trans. George Chapman, 1857.
+%%%%
+#ko-verified: 0.35.0
+molten gargoyle
+
+<war gargoyle>
+%%%%
+#ko-verified: 0.35.0
+moth of wrath
+
+“적이 눈에 들어오면 광전사들은 스스로를 광란 상태로 몰아넣어, 방패를 물어뜯고 방어구를 내던진 채
+ 어떤 위험도 아랑곳하지 않고 공격하러 돌진했다. 때로는 몽둥이 하나만 들었는데, 그것이 가는 곳마다
+ 죽음과 파괴가 따랐다.”
+    -Paul Belloni Du Chaillu,_The Viking Age: the Early History, Manners, and
+     Customs of the Ancestors of the English Speaking Nations_. 1889.
+%%%%
+#ko-verified: 0.35.0
 mummy
 
 “나는 이집트와 이집트인들을 본다 — 피라미드와 오벨리스크를 본다.
@@ -531,6 +2259,88 @@ mummy
  쓰러진 테베인을 바라본다, 커다란 눈알, 옆으로 늘어진
      목, 가슴 위에 포갠 두 손을.”
     -월트 휘트먼, 「세계에 인사를」
+%%%%
+#ko-verified: 0.35.0
+naga
+
+“신들과 아수라와 천상의 선인들 가운데, 오 상냥한 부인이여, 나가들은 큰 힘을 지녔습니다. 그들은 몹시
+ 빠르고, 또한 훌륭한 향기를 지녔습니다. 그들은 숭배받아 마땅하며, 소원을 들어줄 수 있습니다. 참으로
+ 우리 또한 뒤따르는 무리를 거느릴 만합니다. 부인이여, 말하노니 우리는 사람의 눈에 보이지 않습니다.”
+    -Mahābhārata, Santi Parva, Mokshadharma Parva, section CCCLX. ca. 500 B.C.
+     trans. Kisari Mohan Ganguli, 1883.
+%%%%
+#ko-verified: 0.35.0
+naga mage
+
+<naga>
+%%%%
+#ko-verified: 0.35.0
+naga warrior
+
+<naga>
+%%%%
+#ko-verified: 0.35.0
+neqoxec
+
+“변이가 이처럼 자연 선택의 영향을 받는다면, 어떤 변이든 해당 종에게 유리한 방향으로 나아가야 한다는
+ 뜻이 된다. 실제로 화석 동물에서 알려진 변이의 많은 예는 그 변화가 가져온 이점 때문인 것으로 보인다.
+ 그러나 여기서 덧붙여야 할 것은, (고생물학적 의미의) 변이가 모두 자연 선택 때문은 아닐 것이며,
+ 많은 변이는 실제로 개선을 뜻하지 않는다는 점이다.”
+    -_Proceedings of the American Philosophical Society_, Volume XXV, no. 150.
+     1896.
+%%%%
+#ko-verified: 0.35.0
+occultist
+
+“가족이나 부족마다 마법사나 주술 의사가 하나씩 있지만, 그 직무가 무엇인지는 끝내 분명히 알아낼 수
+ 없었다.”
+    -Charles Darwin, _The Voyage of the Beagle_, ch. X. 1839.
+%%%%
+#ko-verified: 0.35.0
+ogre mage
+
+<ogre>
+%%%%
+#ko-verified: 0.35.0
+oklob plant
+
+“탄산은 식물 성장의 출발점이 되는 세 가지 물질 가운데 하나이며, 나머지 둘은 물과 질산이다. 이 산은
+ 탄소 한 부분과 산소 두 부분이 화학적으로 결합해 이루어진다. 색이 없는 기체로, 신맛과 신 냄새가 나며,
+ 물에 녹고, 공기보다 절반이 더 무거워 액체처럼 한 그릇에서 다른 그릇으로 부을 수 있다. 물 100부는
+ 이 기체 106부를 녹이며, 식물의 뿌리는 바로 이 원천에서 필요한 탄산을 얻는다.”
+    -Henry Stuart, _The Culture of Farm Crops: A Manual of the Science of
+    Agriculture, and a Hand-book of Practice for American Farmers_, ch X. 1887.
+%%%%
+#ko-verified: 0.35.0
+oklob sapling
+
+<oklob plant>
+%%%%
+#ko-verified: 0.35.0
+orb of fire
+
+“그대가 바라보는 가장 작은 별조차
+ 그 움직임 속에서 천사처럼 노래하며,
+ 앳된 눈의 아기 천사들에게 끊임없이 화답하지 않는 것이 없다오.”
+    -William Shakespeare, _The Merchant of Venice_, V, i. 1597.
+%%%%
+#ko-verified: 0.35.0
+pandemonium lord
+
+“그사이 날개 달린 전령들은 지존한 권세의
+ 명을 받아, 엄숙한 의식과
+ 나팔 소리로 온 군대에 선포하였으니,
+ 곧 장엄한 회의가 열리리라,
+ 사탄과 그 동료들의 드높은 수도
+ 판데모니움에서...”
+    -John Milton, _Paradise Lost_, Book I, 1667.
+%%%%
+#ko-verified: 0.35.0
+phantom
+
+“우리의 안위에 관한 놀라운 일들과
+ 기이한 환영을 자주 미리 보게 하는 이.”
+    -Spenser, _The Faerie Queene_ II. xii. 47
 %%%%
 #ko-verified: 0.35.0
 pillar of salt
@@ -546,25 +2356,63 @@ player ghost
 “너 자신을 알라.”
     -델포이 아폴론 신전 전실의 명문
 %%%%
-profane servitor
+#ko-verified: 0.35.0
+polar bear
 
-“주문이 외쳐졌고 하늘은 붉게 물들었지
- 천사의 심장은 얼어붙게 되었다
- 어두운 하늘에는 검은 구름이 모이고
- 비명소리가 침묵을 깨트렸어
- 주문이 외쳐졌고 하늘은 붉게 물들었지
- 천사의 심장은 얼어붙게 되었다
- 어두운 하늘 — 죽은 천사들이 잠든 곳에는 침묵이 감돈다
-
- 눈을 만져보아라... 생기없는 조각상을 어루만져라
- 죽어라!!!”
-    -디섹션, “죽은 천사들이 잠들어 있는 곳”
+“북극곰은 엄청난 힘과 사나움을 지닌 동물이다. 중국으로 가는 북동 항로를 찾아 항해하던 바렌츠는
+ 노바야제믈랴섬에서 이 동물의 흉포함을 직접 겪었다. 곰들은 그의 선원들을 덮쳐 입에 물고는 아주
+ 손쉽게 끌고 가 동료들이 보는 앞에서 먹어 치웠다. 곰들은 해안에서 아주 멀리 떨어진 곳에서도 무장한
+ 배를 공격해 올라타려 하며, 때로는 아주 힘들게 겨우 물리쳤다고 한다.”
+    -George Shaw, _General Zoology, or, Systematic Natural History_, vol. I,
+     p. 2. 1800.
 %%%%
-program bug
+#ko-verified: 0.35.0
+rakshasa
 
-“만일 건축가들이 프로그래머가 프로그램을 짜는 방식으로 건물을 짓는다면, 문명은
-맨 처음 날아든 딱따구리에 의해 파괴될 것이다.”
-    -제랄드 바인베르크, 바인베르크의 두 번째 법칙
+“바이샴파야나가 말했다. '판다바 형제들이 잠든 곳에서 멀지 않은 살라나무 위에 히딤바라는 락샤사가
+ 살았다. 큰 힘과 용맹을 지닌 그는 잔인한 식인귀였고, 날카롭고 긴 이빨 때문에 얼굴이 험상궂었다. 그는
+ 지금 배가 고파 사람의 살을 갈망하고 있었다. 다리가 길고 배가 컸으며, 머리카락과 수염은 모두 붉은
+ 빛이었다. 어깨는 나무 목처럼 넓었고, 귀는 화살 같았으며, 생김새는 무시무시했다.”
+    -_Mahābhārata_, Adi Parva, Hidimva-vadha Parva, section CLIV. ca. 500 B.C.
+     trans. Kisari Mohan Ganguli, 1883.
+%%%%
+#ko-verified: 0.35.0
+raven
+
+“이 말을 들은 모자 장수는 눈을 크게 떴지만, 한 말은 이것뿐이었다. ‘까마귀와 책상은 어떤 점이
+닮았게?’”
+    -Lewis Carroll, Alice’s Adventures in Wonderland
+%%%%
+#ko-verified: 0.35.0
+ribbon worm
+
+“그동안 천사들은 모두 창백하고 핏기 없이
+   일어서서 베일을 벗고 단언하네,
+ 이 연극은 ‘인간’이라는 비극이며,
+   그 주인공은 정복자 벌레라고.”
+    -Edgar Allan Poe
+%%%%
+#ko-verified: 0.35.0
+royal mummy
+
+<mummy>
+%%%%
+#ko-verified: 0.35.0
+salamander
+
+“예를 들면 이렇다. 도마뱀 모양에 별 같은 반점이 있는 살라만드라는 큰비가 올 때가 아니면 밖에 나와
+ 모습을 드러내지 않는다. 날씨가 좋을 때는 보이지 않기 때문이다. 그 체질이 몹시 차가워서 불에 닿기만
+ 해도 얼음을 넣은 듯 곧바로 불을 꺼 버린다. 살라만드라는 입으로 젖 같은 독물을 토하는데, 그것이
+ 남녀의 맨살에 한 번이라도 닿으면 털이 모두 빠지고, 닿은 곳의 피부는 하얀 반점으로 색이 변한다.”
+    -Gaius Plinius Secundus, _Naturalis Historia_, Book X, ch. LXVII. 79 A.D.
+     trans. Philemon Holland, 1601.
+%%%%
+#ko-verified: 0.35.0
+scorpion
+
+“무성한 풀로 덮인 저 독 서린 들판,
+ 거기서 검은 전갈이 주위에 죽음을 모으네.”
+    -Oliver Goldsmith, “The Deserted Village”, l. 351-2. 1770.
 %%%%
 #ko-verified: 0.35.0
 seraph
@@ -597,12 +2445,6 @@ shadowghast
      삶은 참으로 길다”
     -T. S. 엘리엇, 「텅 빈 사람들」. 1925.
 %%%%
-shadow demon
-
-“우리는 나이를 먹어가면서, 죽음이 가까이 오고 있다는 것을 의식하게 된다,
- 죽음의 그림자가 우리의 길에 드리워지는 것이다...”
-    -슈테판 츠바이크, _어느 여인의 24시간_. 1927.
-%%%%
 #ko-verified: 0.35.0
 shadow dragon
 
@@ -615,6 +2457,145 @@ shadow dragon
   네가 내미는 것은 악하니 / 그 독은 네가 마셔라.]”
     -악령을 물리치기 위해 지니는 성 베네딕도 메달에 새겨진 머리글자의 전문. 11~15세기의
      명문으로, 18세기에 교황 베네딕도 14세가 공식 승인했다.
+%%%%
+#ko-verified: 0.35.0
+shadow wraith
+
+“어제 계단에서
+ 거기 없는 사람을 만났네.
+ 오늘도 그는 거기 없었네.
+ 제발, 제발 그가 가 버렸으면...”
+    -Hughes Mearns ,_Antigonish_, 1-4. 1899.
+%%%%
+#ko-verified: 0.35.0
+shapeshifter
+
+“그러자 늙은 바다의 신이
+ 깊은 곳에서 기어 나와 살진 물개들을 찾아,
+ 둘러보고 세어 보았으나, 우리가 쓴 꾀에는
+ 가까이 오지 않고 우리 다섯도 물개로 셌네.
+ 그러고는 잠으로 관자놀이를 달래려 할 때,
+ 우리는 끔찍한 고함을 지르며 달려들어
+ 사내답게 모두 손을 뻗어 그를 붙잡았네.
+ 그러자 늙은 위조꾼은 온갖 모습을 시작했네.
+ 처음엔 거대한 갈기의 사자가 되었고,
+ 그다음엔 용이, 그다음엔 얼룩 표범이,
+ 그다음엔 커다란 멧돼지가 되더니, 갑자기
+ 온몸이 물로 흘러내렸네. 마지막으로 그는 나무가 되어
+ 꼭대기가 온통 휘감긴 채 하늘로 솟았네.”
+    -Homer, _The Odyssey_, IV, 602-14.
+     trans. George Chapman, 1857.
+%%%%
+#ko-verified: 0.35.0
+silent spectre
+
+“소리가 있었던 적 없는 곳에 고요가 있고,
+ 소리가 있을 수 없는 곳에 고요가 있네.
+ 차가운 무덤 속에, 깊고 깊은 바다 밑에,
+ 생명이라곤 없는 넓은 사막에.”
+    -Thomas Hood, “Silence”. Early 19th cent.
+%%%%
+#ko-verified: 0.35.0
+sixfirhy
+
+“나는 조롱하는 입을 보았다. 녹은 붉은 쇠 같은 웃음이 그 위로 흘렀다. 그 웃음에는 덜그럭거리는 못이
+ 가득했다. 그것은 어린아이가 꿈꾼 입이었다.
+ 주먹 하나가 그 입을 쳤다. 전기로 움직이는 손목과 어깨가 휘두르는 포금 같은 주먹마디였다. 그것은
+ 어린아이가 꿈꾼 팔이었다.
+ 주먹은 그 입을 치고 또 쳤다, 거듭거듭. 입은 녹은 쇠를 피로 흘리며 덜그럭거리는 못의 웃음을 웃었다.
+ 그리고 나는 보았다, 주먹이 두드릴수록 입이 더 웃는 것을. 주먹은 두드리고 또 두드리고, 입은 대답한다.”
+    -Carl Sandburg, “Gargoyle”, _Cornhusker_. 1918.
+%%%%
+#ko-verified: 0.35.0
+skeletal warrior
+
+“말하라! 말하라! 무서운 손님이여!
+ 텅 빈 가슴에
+ 아직도 거친 갑옷을 걸치고
+ 나를 겁주러 온 자여!
+ 동방의 향유로 감싸지도 않고,
+ 살 없는 손바닥을
+ 구걸하듯 내밀며,
+ 어찌하여 나를 따라다니는가?”
+    -Henry Wadsworth Longfellow, “The Skeleton in Armor”. 1841.
+%%%%
+#ko-verified: 0.35.0
+slime creature
+
+“깊은 바다마저 썩어 들었네. 오 그리스도여!
+ 이런 일이 있을 줄이야!
+ 그래, 끈적한 것들이 다리로 기어 다녔네,
+ 끈적한 바다 위를.”
+    -Samuel Tayor Coleridge, “The Rime of the Ancient Mariner”. 1798.
+%%%%
+#ko-verified: 0.35.0
+small abomination
+
+“아니야, 전혀 그런 게 아니었어. 그건 어디에나 있었어. 젤라틴이었고, 점액이었지만 모양이 있었어. 기억을
+ 넘어서는 천 가지 공포의 모양이. 눈이 있었고, 얼룩이 있었어. 그건 구렁이었고, 소용돌이였고, 궁극의
+ 혐오였어. 카터, 그건 이름 붙일 수 없는 것이었어!”
+    -H.P. Lovecraft, _The Unnamable_. 1925.
+%%%%
+#ko-verified: 0.35.0
+smoke demon
+
+“잊고 있던 손가락 사이의 담배에서
+ 피어오르는
+ 가느다란 잿빛 실 한 가닥이
+ 어찌하여 나를 괴롭히는가?”
+    -D.H. Lawrence, “Sorrow”. 1916.
+%%%%
+#ko-verified: 0.35.0
+snapping turtle
+
+“얼마 뒤 그들은 한 마을에 이르렀다. “자, 그럼,” 늑대거북이 말했다. “친구들, 내일 아침 동이 트면
+ 공격하자. 내가 먼저 그곳에 가겠다,” 전쟁 원정대의 우두머리가 그들에게 말했다.
+
+ “좋아,” 다른 작은 녀석이 말했다. “우리가 무엇을 할지는 네가 정하는 거야,” 그들이 그 늑대거북에게
+ 말했다. “자, 그럼,” 늑대거북이 말했다. “이제 내가 무엇을 할지 정말로 말해 주겠다.” 그렇게 그가
+ 말했다. “이제 나는 이 마을을 향해 걸어가기 시작할 것이다. 정말로 내가 추장의 딸을 죽이는 때는 날이
+ 밝아 올 때이며, 바로 그때 내일이 오는 쪽 하늘이 붉게 빛날 것이다. ‘저기, 우리 동료가 그녀를
+ 죽였구나!’ 너희 마음에 그런 생각이 들 것이다. 그때 너희는 크게 소리를 질러야 한다. 모두 함성을
+ 지르며 계속 질러라. 그때가 이 마을을 공격하러 가는 때다.” 그렇게 그는 젊은이들에게 말했다.
+
+ “좋아!” 다른 작은 녀석들이 말했다.”
+    -“When Snapping Turtle went to War”, _Publications of the American
+     Ethnological Society, Volume IX: Kickapoo Tales_. 1915.
+     trans. Truman Michelson
+%%%%
+#ko-verified: 0.35.0
+spatial vortex
+
+“그것은 그저 우주에서 온 색채였다. 우리가 아는 모든 자연 너머, 형체 없는 무한의 영역에서 온 끔찍한
+ 전령이었다. 그 영역은 존재하는 것만으로도 뇌를 멍하게 하고, 광란하는 우리 눈앞에 열어젖힌 우주 밖의
+ 검은 심연으로 우리를 마비시킨다.”
+    -H.P. Lovecraft, “The Colour out of Space”. 1927.
+%%%%
+#ko-verified: 0.35.0
+spectral thing
+
+“굶주려 갈망하는 바람을 타고
+ 나의 유령이 그대 뒤를 따르네.”
+    -William Blake, “Broken Love”. ca. 1800.
+%%%%
+#ko-verified: 0.35.0
+sphinx marauder
+
+“오이디푸스가 말한다. '나는 비겁의 죄와 수치와는 거리가 멀며, 나의 용기는 비열한 두려움을 모른다[...]
+ 어둑한 운율로 말을 엮는 스핑크스에게서 나는 달아나지 않았다. 나는 그 잔인한 예언자의 피 묻은
+ 아가리와 흩어진 뼈로 하얀 땅을 마주했다. 그녀가 높은 절벽에서 이미 먹이 위를 맴돌며 날개를 펴고,
+ 사나운 사자처럼 꼬리를 휘두르며 위협적인 분노를 끓어올릴 때, 나는 그녀의 수수께끼를 물었다.
+ 그러자 무시무시한 소리가 났다. 그녀의 턱이 부딪쳤고, 지체를 참지 못한 발톱이 내 내장을 탐하며
+ 바위를 할퀴었다. 운명의 복잡하고 간계에 얽힌 말을, 날개 달린 짐승의 무서운 수수께끼를 나는 풀었다.'”
+    -Seneca, _Oedipus_, 1st cent. A.D.
+     trans. Frank Justus Miller, 1917.
+%%%%
+#ko-verified: 0.35.0
+star jelly
+
+"동료들은 목격담을 깜빡개구리 알집으로 치부했을지 모르지만, 오늘 나는 이 생물이 창공 너머에서 왔다는
+것을 증명하겠소. 해부를 시작하지."
+        -Ardun Idrick, cryptozoologist, last words
 %%%%
 #ko-verified: 0.35.0
 swamp drake
@@ -630,13 +2611,102 @@ swamp drake
  그것이 가는 곳엔 간계가 있네.”
     -에밀리 디킨슨, 「뱀」. 1865년경.
 %%%%
-very ugly thing
+#ko-verified: 0.35.0
+swamp worm
 
-“All the infections that sun sucks up
- From bogs, fens, flats, on Prosper fall and make him
- By inch-meal a disease! His spirits hear me
- And yet I needs must curse. ”
-    -William Shakespeare, _The Tempest_, II, 2. 1611.
+“바보는, 내 생각에, 깊은 틈의 벼랑 끝에서,
+ 늪가나 습지 곁에 엎드려,
+ 결국 나처럼 기뻐했으리라,
+ 죽음의 목소리야말로 그분의 참된 목소리일 테니.”
+    -Arthur Edward Waite, “At The End of Things”. 1906.
+%%%%
+#ko-verified: 0.35.0
+tengu
+
+“새 한 마리가 길로 내려왔네.
+ 내가 보는 줄은 몰랐지.
+ 지렁이를 반으로 물어 끊고
+ 그 녀석을 날로 먹었네.”
+    -Emily Dickinson, “A Bird came down the Walk”. ca. 1865.
+%%%%
+#ko-verified: 0.35.0
+titan
+
+“한편 티탄들도 열심히 대열을 굳혔고, 양쪽 모두 한꺼번에 제 손의 솜씨와 힘을 드러냈다. 끝없는 바다가
+ 주위에서 무섭게 울렸고, 땅은 크게 부서지는 소리를 냈다. 넓은 하늘이 흔들리며 신음했고, 높은
+ 올림포스는 죽지 않는 신들의 돌격에 밑바닥부터 휘청거렸다. 무거운 진동이 어둑한 타르타로스까지 닿았고,
+ 무시무시한 공격 속 그들의 발소리와 단단한 투척물의 깊은 소리도 닿았다. 그렇게 그들은 서로에게 고통스러운
+ 화살을 쏘아 댔고, 외치는 두 군대의 함성은 별이 빛나는 하늘까지 닿았다. 그리고 그들은 커다란 함성과 함께
+ 맞부딪쳤다.”
+    -Hesiod, _Theogony_, 8th cent. B.C.
+     trans. H.G. Evelyn-White, 1914.
+%%%%
+#ko-verified: 0.35.0
+toadstool
+
+“그러나 집사는 독버섯 파리잡이를 모았다.”
+    -Adam Mickiewicz, _Pan Tadeusz_, III. 1834.
+     trans. G.R. Noyes, 1917.
+%%%%
+#ko-verified: 0.35.0
+tormentor
+
+“그대는 나에게 달콤한 고문이다.”
+    -Ralph Waldo Emerson, _Essays: First Series_, Essay VI: Friendship. 1841.
+%%%%
+#ko-verified: 0.35.0
+torpor snail
+
+“달팽이야, 달팽이야, 굼벵이처럼 느린 달팽이야,
+ 네 뿔 네 개를 내게 보여 다오.
+ 네 개를 보여 주지 않으면,
+ 문밖으로 던져 버릴 테다,
+ 도랑의 까마귀가
+ 버터 바른 빵처럼 먹게.”
+    -Silesian rhyme. Quoted by S.W. Singer in _Notes and Queries_, no. 69.
+     1851.
+%%%%
+#ko-verified: 0.35.0
+two-headed ogre
+
+<ogre>
+%%%%
+#ko-verified: 0.35.0
+ugly thing
+
+“아름다움은 사물 자체에 있는 성질이 아니다. 그것을 바라보는 마음속에만 있으며, 마음마다 다른 아름다움을
+ 본다. 어떤 사람이 아름다움을 느끼는 곳에서 다른 사람은 추함을 볼 수도 있다. 그러니 저마다 자기 감정을
+ 받아들일 뿐, 남의 감정을 다스리려 해서는 안 된다.”
+    -David Hume
+%%%%
+#ko-verified: 0.35.0
+unseen horror
+
+“보이지 않는 어떤 힘의 무시무시한 그림자가
+ 보이지 않게 우리 사이를 떠다니네.”
+    -Percy Bysshe Shelley, “Hymn to Intellectual Beauty”, I, 1-2. 1816.
+%%%%
+#ko-verified: 0.35.0
+wandering mushroom
+
+“오랜 말다툼에 지친 텔리메나는 바깥바람을 쐬고 싶었지만, 함께 갈 사람을 찾았다. 그녀는 못에서 작은
+ 바구니를 집어 들었다. “여러분은 안에 계시고 싶은 모양이군요.” 그녀가 붉은 캐시미어 숄을 머리에
+ 두르며 말했다. “하지만 저는 버섯을 따러 가요. 따라올 분은 따라오세요!” 그녀는 한 팔로는 시종장의
+ 어린 딸을 끼고, 다른 손으로는 치맛자락을 발목까지 들어 올렸다. 타데우시는 말없이 서둘러 그녀를
+ 뒤따랐다. 버섯을 찾으러!”
+    -Adam Mickiewicz, _Pan Tadeusz_, II. 1834.
+     trans. G.R. Noyes, 1917.
+%%%%
+#ko-verified: 0.35.0
+war gargoyle
+
+“수많은 악마와 용 조각상들이 음울한 모습을 띠었다. 불꽃의 흔들리는 빛이 그것들을 눈앞에서 움직이게
+ 했다. 웃는 듯한 그리핀, 깽깽 짖는 소리가 들리는 듯한 가고일, 불을 향해 숨을 내뿜는 살라만드라, 연기
+ 속에서 재채기하는 타라스크가 있었다. 그리고 이 불꽃과 이 소음에 돌의 잠에서 깨어난 괴물들 가운데,
+ 걸어 다니는 것이 하나 있었는데, 그것은 이따금 촛불 앞의 박쥐처럼 불타는 장작더미의 빛나는 면을 가로질러
+ 지나가는 것이 보였다.”
+    -Victor Hugo, _The Hunchback of Notre-Dame_, 10, ch. IV. 1831.
+     trans. Isabel F. Hapgood
 %%%%
 #ko-verified: 0.35.0
 weeping skull
@@ -645,16 +2715,47 @@ weeping skull
  친구였네. 나를 천 번은 업어 주었는데, 지금은 상상만 해도 얼마나 끔찍한지! 속이 뒤집히는군.”
     -윌리엄 셰익스피어, 『덴마크의 왕자 햄릿의 비극』, 5막 1장. 1603
 %%%%
-zombie
+#ko-verified: 0.35.0
+wolf
 
-“좀비가 무덤에서 나오는 동안 짐작되기를, 유령 또한 아니었으며, 그렇지만
-나사로와 같이 부활한 것 또한 아니었다. 좀비는, 사람들이 말하기를, 영혼이 없는
-인간의 시체이며, 죽어있으나, 무덤에서 파헤쳐져 비밀스러운 마법을 부여받아
-기계와도 같은 모습의 삶을 지니게 된다고 한다—좀비는 죽은 자의 몸이 마치 산 자의
-것처럼 걷고 움직이게 된 것이다. 이러한 능력을 지닌 사람들은 매장된 지 얼마
-지나지 않은 무덤으로 가서, 시체가 썩기 전에 파내어, 충격을 가해 움직이도록
-만드며, 하인이나 노예로 삼거나, 때로는 범죄를 수행하기 위해, 대체로는 단순히
-부락 혹은 농장에서 노역을 시키기 위해 부활시켜, 지루하고 고된 일을 시키고,
-동작이 굼떠지면 둔한 짐승을 다루듯 때린다. ”
-    -윌리엄 시브룩, _마술의 섬_. 1929년.
+“선생님: 개는 어떻게 냄새를 맡지?
+ 학생: 몰라요(No sé).
+ 선생님: 정답이야! (코, nose)”
+    -Traditional Spanish joke.
+%%%%
+#ko-verified: 0.35.0
+wight
+
+“불행한 자여, 비참한 최후를 맞으려고 태어나,
+ 그토록 긴 시중살이에 목숨을 바치는구나!”
+    -Edmund Spenser, “Mother Hubberds Tale”, _Complaints_. 1591.
+%%%%
+#ko-verified: 0.35.0
+worm
+
+<ribbon worm>
+%%%%
+#ko-verified: 0.35.0
+wraith
+
+“하나님, 이 삶이 그저 허깨비일지라도,
+ 우리가 무엇을 쓰는지 모를지라도,
+ 작은 믿음으로 더듬어 갈지라도,
+ 싸울, 그리고 질 수 있는 마음을 주소서.”
+    -Louis Untermeyer, “Prayer”. 1919.
+%%%%
+#ko-verified: 0.35.0
+ynoxinul
+
+“그가 문을 응시하자, 문이 천천히 열리며 위엄 있는 풍채에 험상궂은 얼굴을 한 낯선 이가 나타나 엄하게
+ 물었다. 왜 나를 불렀느냐? ‘저는 당신을 부르지 않았습니다.’ 떨고 있는 학생이 말했다. ‘불렀다!’ 낯선
+ 이가 성난 얼굴로 다가오며 말했다. ‘악마는 헛되이 불러내는 것이 아니다.’ 학생은 아무 대답도 할 수
+ 없었고, 입문하지도 않은 자가 그저 주제넘게 자신을 불러냈다는 데 격분한 악마는 그의 목을 움켜쥐고
+ 졸라 죽였다.
+
+ 며칠 뒤 아그리파가 돌아왔을 때, 그의 집은 악마들로 둘러싸여 있었다. 어떤 놈들은 굴뚝 위에 앉아 다리를
+ 허공에 차올렸고, 어떤 놈들은 난간 끄트머리에서 등 짚고 뛰어넘기를 하고 있었다. 서재는 악마로 가득 차서
+ 책상까지 가기도 힘들 지경이었다.”
+    -Charles Mackay, _Memoirs of Extraordinary Popular Delusions_, Vol. III,
+     Part I. 1841.
 %%%%

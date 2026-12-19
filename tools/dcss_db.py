@@ -132,6 +132,9 @@ LATIN_WORD = re.compile(r"[A-Za-z]{3,}")
 
 
 REDIRECT = re.compile(r"^\s*<[^<>\n]+>\s*$")
+# Quote attributions ("    -Author, _Title_. 1897." and its indented
+# continuation lines) stay in the original language by design.
+ATTRIBUTION = re.compile(r"(?m)^[ \t]*[-\u2014][ ]?[A-Za-z_\u201c\"'(].*(?:\n[ \t]*\S.*)*")
 # "[[other entry]]" includes another entry's text (monstatus, status ...).
 INCLUDE = re.compile(r"\[\[[^\[\]\n]+\]\]|\$cmd\[[A-Z_]+\]|\$item\[[^\]\n]+\]")
 
@@ -144,7 +147,7 @@ def hangul_ratio(text: str) -> float:
     """
     if REDIRECT.match(text):
         return 1.0
-    stripped = INCLUDE.sub("", text)
+    stripped = ATTRIBUTION.sub("", INCLUDE.sub("", text))
     for p in TOKEN_PATTERNS:
         stripped = p.sub("", stripped)
     h = len(HANGUL.findall(stripped))

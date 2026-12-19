@@ -1,0 +1,165 @@
+# 원문 유지 항목 (<section>/<file>:<소문자 키>)
+# 사용자 결정(2026-12-19): 노래 가사는 번역하지 않고 원문 그대로 인용한다.
+# 1929년 이후 발표된 저작물(또는 현대 번역본) 인용문도 저작권 때문에 번역하지 않는다.
+# 여기 적힌 항목은 한국어 파일에 넣지 않으며, 게임은 영어 원문을 그대로 보여 준다.
+descript/quotes.txt:a gateway to a ziggurat
+descript/quotes.txt:a hide-covered altar of uskayaw
+descript/quotes.txt:a portal to somewhere
+descript/quotes.txt:a sacrificial altar of ru
+descript/quotes.txt:a shimmering altar of xom
+descript/quotes.txt:a staircase leading out of the dungeon
+descript/quotes.txt:a stormy altar of qazlal
+descript/quotes.txt:abyss
+descript/quotes.txt:aizul
+descript/quotes.txt:an opulent altar of gozag
+descript/quotes.txt:antaeus
+descript/quotes.txt:asterion
+descript/quotes.txt:awaken forest spell
+descript/quotes.txt:bat form ability
+descript/quotes.txt:bend time ability
+descript/quotes.txt:brain bite spell
+descript/quotes.txt:cause fear spell
+descript/quotes.txt:cloud mage
+descript/quotes.txt:corrupt ability
+descript/quotes.txt:curse of agony spell
+descript/quotes.txt:desolation
+descript/quotes.txt:dragon's call spell
+descript/quotes.txt:elven halls
+descript/quotes.txt:ensorcelled hibernation spell
+descript/quotes.txt:executioner
+descript/quotes.txt:fire storm spell
+descript/quotes.txt:frozen ramparts spell
+descript/quotes.txt:geryon
+descript/quotes.txt:harold
+descript/quotes.txt:irradiate spell
+descript/quotes.txt:iskenderun's battlesphere spell
+descript/quotes.txt:kirke
+descript/quotes.txt:launch clockwork bee spell
+descript/quotes.txt:lernaean hydra
+descript/quotes.txt:lodul
+descript/quotes.txt:magic dart spell
+descript/quotes.txt:mara
+descript/quotes.txt:mercury arrow spell
+descript/quotes.txt:norris
+descript/quotes.txt:orb guardian
+descript/quotes.txt:orcish mines
+descript/quotes.txt:parghit
+descript/quotes.txt:petrify spell
+descript/quotes.txt:poison arrow spell
+descript/quotes.txt:shoals
+descript/quotes.txt:slimify ability
+descript/quotes.txt:slouch ability
+descript/quotes.txt:step from time ability
+descript/quotes.txt:sticky flame spell
+descript/quotes.txt:summon illusion spell
+descript/quotes.txt:swiftness spell
+descript/quotes.txt:temporal distortion ability
+descript/quotes.txt:the open sea
+descript/quotes.txt:vv
+descript/quotes.txt:waterstrike spell
+descript/quotes.txt:__c_suffix
+descript/quotes.txt:battlesphere
+descript/quotes.txt:bes kemwar
+descript/quotes.txt:bullfrog
+descript/quotes.txt:chonchon
+descript/quotes.txt:daeva
+descript/quotes.txt:dark maul
+descript/quotes.txt:demon whip
+descript/quotes.txt:demonspawn soul scholar
+descript/quotes.txt:diamond obelisk
+descript/quotes.txt:dream sheep
+descript/quotes.txt:dreamshard necklace
+descript/quotes.txt:dryad
+descript/quotes.txt:efreet
+descript/quotes.txt:eidolon
+descript/quotes.txt:eveningstar "brilliance"
+descript/quotes.txt:fire crab
+descript/quotes.txt:frozen axe "frostbite"
+descript/quotes.txt:ghost moth
+descript/quotes.txt:goblin
+descript/quotes.txt:golden dragon
+descript/quotes.txt:guardian golem
+descript/quotes.txt:hammer
+descript/quotes.txt:hand cannon
+descript/quotes.txt:harpy
+descript/quotes.txt:hell knight
+descript/quotes.txt:hog
+descript/quotes.txt:horn of geryon
+descript/quotes.txt:human
+descript/quotes.txt:iron giant
+descript/quotes.txt:jelly
+descript/quotes.txt:komodo dragon
+descript/quotes.txt:kraken
+descript/quotes.txt:large rock
+descript/quotes.txt:long sword
+descript/quotes.txt:lost soul
+descript/quotes.txt:manual
+descript/quotes.txt:merfolk avatar
+descript/quotes.txt:merfolk impaler
+descript/quotes.txt:nagaraja
+descript/quotes.txt:nameless horror
+descript/quotes.txt:necromancer
+descript/quotes.txt:nekomata
+descript/quotes.txt:octopode
+descript/quotes.txt:ogre
+descript/quotes.txt:oni incarcerator
+descript/quotes.txt:ophan
+descript/quotes.txt:orange demon
+descript/quotes.txt:phantom mirror
+descript/quotes.txt:potion of curing
+descript/quotes.txt:potion of enlightenment
+descript/quotes.txt:potion of moonshine
+descript/quotes.txt:profane servitor
+descript/quotes.txt:program bug
+descript/quotes.txt:protean progenitor
+descript/quotes.txt:quick blade
+descript/quotes.txt:reaper
+descript/quotes.txt:ring of fire
+descript/quotes.txt:ring of flight
+descript/quotes.txt:ring of intelligence
+descript/quotes.txt:ring of poison resistance
+descript/quotes.txt:ring of see invisible
+descript/quotes.txt:ring of stealth
+descript/quotes.txt:scimitar
+descript/quotes.txt:scroll of acquirement
+descript/quotes.txt:scroll of amnesia
+descript/quotes.txt:scroll of butterflies
+descript/quotes.txt:scroll of fog
+descript/quotes.txt:scroll of noise
+descript/quotes.txt:scroll of silence
+descript/quotes.txt:scroll of teleportation
+descript/quotes.txt:scythe
+descript/quotes.txt:shadow demon
+descript/quotes.txt:shambling mangrove
+descript/quotes.txt:shillelagh "devastator"
+descript/quotes.txt:simulacrum
+descript/quotes.txt:soul eater
+descript/quotes.txt:spatial maelstrom
+descript/quotes.txt:spear
+descript/quotes.txt:spellspark servitor
+descript/quotes.txt:spriggan baker
+descript/quotes.txt:staff
+descript/quotes.txt:staff of fire
+descript/quotes.txt:starcursed mass
+descript/quotes.txt:stone giant
+descript/quotes.txt:storm talisman
+descript/quotes.txt:sun demon
+descript/quotes.txt:talisman of death
+descript/quotes.txt:tengu warrior
+descript/quotes.txt:tentacled monstrosity
+descript/quotes.txt:toenail golem
+descript/quotes.txt:tower shield of ignorance
+descript/quotes.txt:training dummy
+descript/quotes.txt:tyrant leech
+descript/quotes.txt:ufetubus
+descript/quotes.txt:ushabti
+descript/quotes.txt:vampire
+descript/quotes.txt:vampire bat
+descript/quotes.txt:vampire mosquito
+descript/quotes.txt:very ugly thing
+descript/quotes.txt:vine stalker
+descript/quotes.txt:wand of charming
+descript/quotes.txt:water nymph
+descript/quotes.txt:wretched star
+descript/quotes.txt:wyrmhole
+descript/quotes.txt:zombie

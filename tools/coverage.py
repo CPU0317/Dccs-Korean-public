@@ -35,6 +35,16 @@ VERIFIED_MARK = "#ko-verified:"
 SECTIONS = ("descript", "database", "strings")
 # Files that are never shown to players (developer data) – excluded.
 SKIP = {"database/randname.txt"}
+# Entries intentionally left in the original language (song lyrics and
+# copyrighted quotes): "<section>/<file>:<lowercased key>" per line.
+KEEP_ORIGINAL = Path(__file__).resolve().parent / "keep_original.txt"
+
+
+def keep_original() -> set[str]:
+    if not KEEP_ORIGINAL.exists():
+        return set()
+    return {l.strip() for l in KEEP_ORIGINAL.read_text(encoding="utf-8").splitlines()
+            if l.strip() and not l.startswith("#")}
 
 
 def verified_keys(path: Path) -> set[str]:
@@ -59,6 +69,7 @@ def verified_keys(path: Path) -> set[str]:
 
 def analyse():
     result = {}
+    kept = keep_original()
     for sec in SECTIONS:
         for en_path in sorted((EN / sec).glob("*.txt")):
             rel = f"{sec}/{en_path.name}"
@@ -74,6 +85,8 @@ def analyse():
             for k, e in en.entries.items():
                 if not e.value.strip():
                     status = "empty"   # nothing to translate
+                elif f"{rel}:{k}" in kept and (ko is None or k not in ko.entries):
+                    status = "ok"      # original kept on purpose (keep_original.txt)
                 elif ko is None or k not in ko.entries:
                     status = "missing"
                 elif k in verified:
@@ -84,7 +97,7 @@ def analyse():
                     status = "ok"
                 else:
                     status = "stale"
-                if status == "ok" and ko and hangul_ratio(ko.entries[k].value) < 0.5:
+                if status == "ok" and ko and k in ko.entries and hangul_ratio(ko.entries[k].value) < 0.5:
                     status = "untranslated"   # entry exists but is English
                 rows.append({"key": e.key, "status": status,
                              "words": len(e.value.split())})
