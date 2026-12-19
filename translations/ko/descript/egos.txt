@@ -1,0 +1,440 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/descript/egos.txt
+%%%%
+#ko-verified: 0.35.0
+acid (acid) weapon ego
+
+맞은 자에게 산을 끼얹는다(2d4 피해, 부식).
+%%%%
+#ko-verified: 0.35.0
+antimagic (antimagic) weapon ego
+
+당신의 마력을 줄이며, 맞은 자의 주문과 마법 능력을 교란한다. 타고난 능력과 신의 권능은 영향을 받지 않는다.
+%%%%
+#ko-verified: 0.35.0
+chaos (chaos) weapon ego
+
+맞힐 때마다 무작위로 다른 효과를 낸다.
+%%%%
+#ko-verified: 0.35.0
+concussion (concuss) weapon ego
+
+맞은 자를 뒤로 밀어내며 잠시 기절시킨다. 단단한 지형에 부딪히게 하면, 대신 방어구를 뚫은 피해의 3분의 1을
+추가로 받는다.
+%%%%
+#ko-verified: 0.35.0
+distortion (distort) weapon ego
+
+주위의 공간을 뒤틀어, 맞은 자를 단거리 순간이동시키거나, 추방하거나, 추가 피해를 줄 수 있다. 내려놓으면
+당신이 적에게 순간이동하거나 어비스로 추방될 수 있다.
+%%%%
+#ko-verified: 0.35.0
+devious (devious) weapon ego
+
+취약한 대상에게 기습 공격을 할 확률이 높으며, 기습할 때마다 든 자의 EV와 살상이 일시적으로 오른다.
+%%%%
+#ko-verified: 0.35.0
+draining (drain) weapon ego
+
+살아 있는 대상의 생명력을 이따금(1/2 확률) 흡수한다. 방어구를 뚫은 피해의 4분의 1과 고정 피해 2~4를
+추가로 주며, 대상을 조금 약하게 만든다.
+%%%%
+#ko-verified: 0.35.0
+electrocution (elec) weapon ego
+
+이따금(1/4 확률) 대상을 감전시킨다(8~20 피해).
+%%%%
+#ko-verified: 0.35.0
+entangling (entangle) weapon ego
+
+공격한 대상을 이따금 덩굴로 조인다(1/2 확률, 2~4 피해).
+%%%%
+#ko-verified: 0.35.0
+flaming (flame) weapon ego
+
+대상을 불태워, 방어구를 뚫은 피해의 4분의 1을 추가로 준다.
+%%%%
+#ko-verified: 0.35.0
+flaming (flame) weapon ego blade
+
+대상을 불태워, 방어구를 뚫은 피해의 4분의 1을 추가로 준다. 크고 불타는 칼날은 히드라 사냥꾼의 필수 무장이기도
+하다.
+%%%%
+#ko-verified: 0.35.0
+freezing (freeze) weapon ego
+
+대상을 얼려, 방어구를 뚫은 피해의 4분의 1을 추가로 준다. 냉혈 생물을 느리게 할 수도 있다.
+%%%%
+#ko-verified: 0.35.0
+foul flame (foul flame) weapon ego
+
+사악한 불꽃이 깃들어, 방어구를 뚫기만 하면 신성한 존재에게는 4분의 3, 언데드와 악마에게는 4분의 1, 그 밖의
+모든 대상에게는 절반의 피해를 추가로 준다. 신성한 존재와 선한 신의 신도는 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+heavy (heavy) weapon ego
+
+피해가 크게 늘지만, 공격이 훨씬 느리다.
+%%%%
+#ko-verified: 0.35.0
+heavy (heavy) weapon ego ranged
+
+이 무기로 쏜 탄환은 피해가 크게 늘지만, 공격이 훨씬 느리다.
+%%%%
+#ko-verified: 0.35.0
+holy wrath (holy) weapon ego
+
+빛나는 자의 축복을 받아, 언데드와 악마의 방어구를 뚫은 피해의 4분의 3을 추가로 준다. 언데드와 악마는 쓸 수
+없다.
+%%%%
+#ko-verified: 0.35.0
+pain (pain) weapon ego
+
+살아 있는 생물에게 강령술 기술에 비례한 추가 피해를 준다.{{
+    if you.god() == "Trog" then
+        return " 트로그 때문에 이 효과를 끌어낼 수 없다.";
+    end
+}}{{
+    if you.is_useless_skill("necromancy") then
+        return " 강령술을 배울 수 없어서 이 무기의 힘을 온전히 끌어낼 수 없다.";
+    end
+}}
+%%%%
+#ko-verified: 0.35.0
+penetration (penet) weapon ego
+
+이 무기로 쏜 탄환은 대상을 맞힌 뒤에도 계속 날아가, 시야를 벗어날 때까지 경로에 있는 모든 것을 맞힐 수 있다.
+%%%%
+#ko-verified: 0.35.0
+protection (protect) weapon ego
+
+공격이 맞은 뒤 일시적인 보호를 준다(AC +7).
+%%%%
+#ko-verified: 0.35.0
+reaping (reap) weapon ego
+
+이 무기로 피해를 입은 살아 있거나 신성하거나 악마인 적은 죽을 때 우호적인 영체로 잠시 되살아날 수 있으며,
+준 피해가 클수록 확률이 높다.
+%%%%
+#ko-verified: 0.35.0
+rebuke (rebuke) weapon ego
+
+든 자의 마지막 행동이 근접 공격이었다면 방패 효과를 주고(SH +10), 막아 낸 근접 공격을 근처의 다른 적에게
+돌린다.
+%%%%
+#ko-verified: 0.35.0
+spectralising (spect) weapon ego
+
+이 무기로 공격하면 무기의 영혼이 튀어나와 조금 약한 두 번째 공격을 한다. 영혼이 받는 피해의 일부는 당신도
+함께 받는다.
+%%%%
+#ko-verified: 0.35.0
+speed (speed) weapon ego
+
+공격이 훨씬 빠르다.
+%%%%
+#ko-verified: 0.35.0
+sundering (sunder) weapon ego
+
+여러 번 연속으로 공격하면 다음 공격의 피해가 크게 늘고, 한 칸 더 떨어진 대상까지 휩쓴다.
+%%%%
+#ko-verified: 0.35.0
+valour (valour) weapon ego
+
+든 자의 체력이 최대치의 80% 이상일 때 적을 맞힐 때마다 에너지 광선을 쏜다. 내려놓으면 든 자가 잠시 약해진다.
+%%%%
+#ko-verified: 0.35.0
+vampirism (vamp) weapon ego
+
+살아 있는 생물에게 상처를 입히면 이따금 준 피해의 일부만큼 당신을 회복시킨다.
+%%%%
+#ko-verified: 0.35.0
+venom (venom) weapon ego
+
+맞은 자를 중독시킨다.
+%%%%
+#ko-verified: 0.35.0
+air (Air) armour ego
+
+대기 마법을 강화한다.
+%%%%
+#ko-verified: 0.35.0
+archery (Archery) armour ego
+
+원거리 전투에서는 장비 부담이 평소의 3분의 1이며, 착용자의 갑옷 착용 기술에 따라 원거리 피해를 조금 높인다.
+%%%%
+#ko-verified: 0.35.0
+attunement (Attunement) armour ego
+
+마법 지팡이와 함께 착용하면 그 지팡이의 주된 강화 효과를 두 배로 하고, 그 지팡이로 하는 근접 공격이 MP를
+조금 회복시킨다.
+%%%%
+#ko-verified: 0.35.0
+cold resistance (rC+) armour ego
+
+냉기로부터 보호한다.
+%%%%
+#ko-verified: 0.35.0
+command (Command) armour ego
+
+갑옷 착용 기술에 비례해 소환 마법 주문의 위력과 성공률을 높인다.
+%%%%
+#ko-verified: 0.35.0
+corrosion resistance (rCorr) armour ego
+
+산과 부식의 효과로부터 보호한다.
+%%%%
+#ko-verified: 0.35.0
+death (Death) armour ego
+
+강령술 주문을 강화하고 성공률을 높인다. 강령술 주문을 시전하면 영향을 받는 인접한 적의 생명력을 흡수해 당신을
+회복시킬 수 있으며, 그 확률과 위력은 주문 레벨에 따라 달라진다.
+%%%%
+#ko-verified: 0.35.0
+dexterity (Dex+3) armour ego
+
+민첩을 높인다(민첩 +3).
+%%%%
+#ko-verified: 0.35.0
+earth (Earth) armour ego
+
+대지 마법을 강화한다.
+%%%%
+#ko-verified: 0.35.0
+energy (Energy) armour ego
+
+주문 시전에 쓴 마력을 되돌려 줄 수 있지만, 주문 성공률이 낮아진다. 실패한 주문에 쓴 마력은 언제나 되돌려 준다.
+되돌려 받을 확률은 마도구술 기술로 높아진다.
+%%%%
+#ko-verified: 0.35.0
+fire (Fire) armour ego
+
+화염 마법을 강화한다.
+%%%%
+#ko-verified: 0.35.0
+fire resistance (rF+) armour ego
+
+화염으로부터 보호한다.
+%%%%
+#ko-verified: 0.35.0
+flying (Fly) armour ego
+
+비행 능력을 준다.
+%%%%
+#ko-verified: 0.35.0
+glass (Glass) armour ego
+
+공격이 아닌 피해를 적에게 줄 때 적을 유리화해, 이후 피해에 더 취약하게 만들 수 있다. 마도구술 기술이 유리화
+확률과 지속 시간을 높인다.
+%%%%
+#ko-verified: 0.35.0
+guile (Guile) armour ego
+
+당신의 의지력과 당신이 저주 마법을 거는 모든 대상의 의지력을 함께 약하게 하며, 대상 쪽 효과는 마도구술 기술로
+커진다.
+%%%%
+#ko-verified: 0.35.0
+harm (Harm) armour ego
+
+주는 피해와 받는 피해를 모두 늘린다.
+%%%%
+#ko-verified: 0.35.0
+hurling (Hurl) armour ego
+
+돌이나 투창 같은 투척 무기의 명중률과 피해를 높인다(Slay +4).
+%%%%
+#ko-verified: 0.35.0
+ice (Ice) armour ego
+
+냉기 마법을 강화한다.
+%%%%
+#ko-verified: 0.35.0
+infusion (Infuse) armour ego
+
+근접 공격이 맞을 때마다 마력을 조금씩 실어 강화한다.
+%%%%
+#ko-verified: 0.35.0
+intelligence (Int+3) armour ego
+
+지능을 높인다(지능 +3).
+%%%%
+#ko-verified: 0.35.0
+invisibility (+Inv) armour ego
+
+사용하면 일시적으로 투명해지지만, 최대 체력도 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+light (Light) armour ego
+
+빛나는 후광으로 당신을 둘러싸, 투명한 생물을 드러내고, 후광 안에 있는 당신 이외의 모든 대상에 대한 명중률을
+높이며, 은신을 낮춘다.
+%%%%
+#ko-verified: 0.35.0
+mayhem (Mayhem) armour ego
+
+당신이 적을 죽이는 것을 본 자들을 광란에 빠뜨려, 엄청난 힘과 속도로 근처의 모든 것을 공격하게 만든다.
+%%%%
+#ko-verified: 0.35.0
+mesmerism (Mesmerism) armour ego
+
+근접 공격을 받으면 근처의 모든 적을 잠시 멍하게 만들고, 그 뒤 한동안 가만히 서 있어야 다시 충전된다. 지속 시간,
+반경, 충전 속도는 마도구술 기술로 좋아진다.
+
+다른 층에 들어설 때마다 잠시 휴면한다.
+%%%%
+#ko-verified: 0.35.0
+parrying (Parrying) armour ego
+
+마지막 행동이 근접 공격이었다면 방패 효과를 준다. 보조 손에 무기가 아닌 물건을 들고 있으면 효과가 절반이 된다.
+%%%%
+#ko-verified: 0.35.0
+poison resistance (rPois) armour ego
+
+독으로부터 보호한다.
+%%%%
+#ko-verified: 0.35.0
+ponderousness (Ponderous) armour ego
+
+몹시 거추장스러워 이동이 느려진다.
+%%%%
+#ko-verified: 0.35.0
+positive energy (rN+) armour ego
+
+음에너지의 효과로부터 보호한다.
+%%%%
+#ko-verified: 0.35.0
+protection (AC+3) armour ego
+
+대부분의 피해로부터 보호한다(AC +3).
+%%%%
+#ko-verified: 0.35.0
+pyromania (Pyromania) armour ego
+
+화염 마법을 강화하며, 공격이 아닌 수단으로 적을 죽일 때마다 주위에 불꽃 폭발을 일으킬 수 있다. 폭발 확률과 피해는
+마도구술 기술에 비례하며, 한 턴에 한 번까지만 일어난다.
+%%%%
+#ko-verified: 0.35.0
+rampaging (Rampage) armour ego
+
+적을 향해 움직일 때 한 걸음 더 나아가며, 그 결과 공격하게 되면 적을 잠시 기절시킨다.
+%%%%
+#ko-verified: 0.35.0
+reflection (Reflect) armour ego
+
+막아 낸 투사체 공격을 되돌려 보낸다.
+%%%%
+#ko-verified: 0.35.0
+repulsion (Repulsion) armour ego
+
+마법이든 아니든 투사체를 피하는 데 도움을 준다(EV +15).
+%%%%
+#ko-verified: 0.35.0
+resistance (rC+ rF+) armour ego
+
+화염과 냉기의 효과로부터 모두 보호한다.
+%%%%
+#ko-verified: 0.35.0
+resonance (Resonance) armour ego
+
+주조 마법 주문의 성공률을 높이며, 당신의 구조물에 인접한 적을 근접 공격할 때 주조 마법 기술에 비례해 근접
+공격을 강화한다.
+%%%%
+#ko-verified: 0.35.0
+see invisible (SInv) armour ego
+
+투명한 것을 볼 수 있게 해 준다.
+%%%%
+#ko-verified: 0.35.0
+shadows (Shadows) armour ego
+
+남에게 보이는 거리와 당신이 볼 수 있는 거리를 줄인다.
+%%%%
+#ko-verified: 0.35.0
+sniping (Snipe) armour ego
+
+무력해진 대상에게 원거리 무기와 투척 무기로 주는 피해를 50% 더 늘린다. 무력해진 대상이란 잠들었거나, 마비되었거나,
+석화되었거나, 혼란에 빠졌거나, 그물에 걸린 대상이다.
+%%%%
+#ko-verified: 0.35.0
+spirit shield (Spirit) armour ego
+
+받는 피해를 체력과 마력에 나누어 받게 한다.
+%%%%
+#ko-verified: 0.35.0
+stardust (Stardust) armour ego
+
+전투마다 처음으로 MP를 써서 주문이나 능력을 쓸 때 별똥별 세례를 불러낸다. MP가 회복되고 남은 적이 없을 때만
+다시 충전된다. 마도구술 기술이 별의 수와 피해를 늘리며, 쓴 MP가 많을수록 피해가 더 늘어난다.
+%%%%
+#ko-verified: 0.35.0
+stealth (Stlth+) armour ego
+
+은신을 높인다.
+%%%%
+#ko-verified: 0.35.0
+strength (Str+3) armour ego
+
+힘을 높인다(힘 +3).
+%%%%
+#ko-verified: 0.35.0
+the Archmagi (Archmagi) armour ego
+
+마법 주문의 위력을 높인다.
+%%%%
+#ko-verified: 0.35.0
+willpower (Will+) armour ego
+
+의지력을 높여 특정 마법 효과로부터 보호한다.
+%%%%
+#ko-verified: 0.35.0
+wrath (*Rage) armour ego
+
+근접 공격을 할 때 광폭해지게 만든다(20% 확률).
+%%%%
+#ko-verified: 0.35.0
+atropa-tipped (atropa) missile ego
+
+실명과 짧은 혼란을 일으키는 물질이 끝에 발려 있다.
+
+효과가 걸릴 확률은 투척 기술과 은신술 기술이 높을수록 오른다.
+%%%%
+#ko-verified: 0.35.0
+chaos (chaos) missile ego
+
+던지면 무작위 효과를 낸다.
+%%%%
+#ko-verified: 0.35.0
+curare-tipped (curare) missile ego
+
+질식을 일으키는 물질이 끝에 발려 있어, 맞은 자에게 직접 피해를 주고 중독시키며 느리게 만든다.
+
+다른 다트보다 맞을 때 부서질 확률이 두 배다.
+%%%%
+#ko-verified: 0.35.0
+datura-tipped (datura) missile ego
+
+맞은 자를 정신없는 광란에 빠뜨려 아군과 적을 가리지 않고 공격하게 만드는 물질이 끝에 발려 있다.
+
+효과가 걸릴 확률은 투척 기술과 은신술 기술이 높을수록 오른다.
+%%%%
+#ko-verified: 0.35.0
+disjunction (disjunct) missile ego
+
+맞은 대상을 일시적으로 공간에서 떨어져 나가게 해, 몇 턴 동안 당신에게서 단거리 순간이동으로 멀어지며 그때마다
+약간의 피해를 입게 한다.
+%%%%
+#ko-verified: 0.35.0
+dispersal (disperse) missile ego
+
+맞은 대상을 단거리 순간이동시키며, 당신에게서 더 멀리 이동하는 경향이 있다.
+%%%%
+#ko-verified: 0.35.0
+poisoned (poison) missile ego
+
+독이 발려 있다.
+%%%%
+#ko-verified: 0.35.0
+silver (silver) missile ego
+
+보통 투사체보다 피해가 크며, 혼돈의 존재와 마법으로 변신한 존재에게는 훨씬 큰 피해를 준다. 변이된 존재에게도
+변이 정도에 따라 추가 피해를 준다.
+%%%%

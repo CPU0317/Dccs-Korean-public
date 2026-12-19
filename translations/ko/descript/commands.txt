@@ -21,6 +21,28 @@ CMD_EXPLORE verbose
 현재 층을 자동으로 탐색하며 가는 길에 아이템을 줍는다. 적대적인 몬스터가 시야에 들어오거나 새로운 아이템 또는 지형을 발견하면 탐색이 멈춘다.
 %%%%
 #ko-verified: 0.35.0
+CMD_EXPLORE_NO_REST
+
+쉬지 않고 현재 층 자동 탐험
+%%%%
+#ko-verified: 0.35.0
+CMD_EXPLORE_NO_REST verbose
+
+현재 층을 자동으로 탐험하며 가는 길에 물건을 줍는다. 적대적인 몬스터가 보이거나 새 물건이나 지형을 만나면 곧바로
+탐험을 멈춘다. CMD_EXPLORE와 달리 explore_auto_rest를 false로, explore_auto_rest_status를 빈 값으로 취급한다.
+%%%%
+#ko-verified: 0.35.0
+CMD_IGNORE_INVISIBLE
+
+근처에 투명한 생물이 있을 수 있을 때 나오는 휴식 경고를 잠시 끈다.
+%%%%
+#ko-verified: 0.35.0
+CMD_IGNORE_INVISIBLE verbose
+
+근처에 보이지 않는 투명한 생물이 있다는 최근 기억을 지워, 플레이어는 안전하다고 판단할 수 있지만 UI는 알 수 없는
+드문 경우(예: 문을 열 줄 모르는 몬스터 앞에서 문을 닫은 뒤)에 휴식과 자동 탐험이 작동하게 한다.
+%%%%
+#ko-verified: 0.35.0
 CMD_INTERLEVEL_TRAVEL
 
 먼 층으로 이동
@@ -136,6 +158,28 @@ CMD_DISPLAY_COMMANDS verbose
 명령어 목록을 표시한다.
 %%%%
 #ko-verified: 0.35.0
+CMD_SHOW_CHARACTER_DUMP
+
+캐릭터 진행 상황 저장 후 보기
+%%%%
+#ko-verified: 0.35.0
+CMD_SHOW_CHARACTER_DUMP verbose
+
+캐릭터의 자세한 정보를 morgue 폴더의 ‘playername.txt’ 파일에 저장하고 게임 안에서 보여 준다. 주요 능력치, 장비,
+주문, 기술, 기록 등이 들어 있다.
+%%%%
+#ko-verified: 0.35.0
+CMD_CHARACTER_DUMP
+
+캐릭터 진행 상황 저장
+%%%%
+#ko-verified: 0.35.0
+CMD_CHARACTER_DUMP verbose
+
+캐릭터의 자세한 정보를 morgue 폴더의 ‘playername.txt’ 파일에 저장해 두고 나중에 천천히 볼 수 있게 한다. 주요
+능력치, 장비, 주문, 기술, 기록 등이 들어 있다.
+%%%%
+#ko-verified: 0.35.0
 CMD_AUTOFIGHT
 
 가장 가까운 몬스터 공격
@@ -164,6 +208,16 @@ CMD_WAIT
 CMD_WAIT verbose
 
 한 턴 동안 기다리며 쉰다.
+%%%%
+#ko-verified: 0.35.0
+CMD_SAFE_WAIT
+
+안전할 때만 한 턴 기다리기
+%%%%
+#ko-verified: 0.35.0
+CMD_SAFE_WAIT verbose
+
+시야에 적대적인 몬스터가 없을 때만 한 턴 동안 기다리며 쉰다.
 %%%%
 #ko-verified: 0.35.0
 CMD_DISPLAY_INVENTORY
@@ -196,6 +250,16 @@ CMD_MEMORISE_SPELL verbose
 주문 목록에서 고른 주문을 암기한다.
 %%%%
 #ko-verified: 0.35.0
+CMD_LOOKUP_HELP
+
+도움말 찾기
+%%%%
+#ko-verified: 0.35.0
+CMD_LOOKUP_HELP verbose
+
+몬스터, 주문, 능력, 물건 등의 설명을 찾아본다.
+%%%%
+#ko-verified: 0.35.0
 CMD_DROP
 
 아이템 내려놓기
@@ -211,6 +275,11 @@ CMD_DISPLAY_MAP
 지도 모드로 전환
 %%%%
 #ko-verified: 0.35.0
+CMD_MAP_EXIT_MAP
+
+지도 모드 나가기
+%%%%
+#ko-verified: 0.35.0
 CMD_DISPLAY_MAP verbose
 
 현재 층의 지도를 표시한다.
@@ -224,6 +293,16 @@ CMD_MAP_GOTO_TARGET
 CMD_MAP_GOTO_TARGET verbose
 
 커서가 있는 위치로 이동을 시작한다.
+%%%%
+#ko-verified: 0.35.0
+CMD_MAP_EXPLORE
+
+다음 자동 탐험 목표 찾기
+%%%%
+#ko-verified: 0.35.0
+CMD_MAP_EXPLORE verbose
+
+자동 탐험이 다음에 이동할 위치로 커서를 옮긴다.
 %%%%
 #ko-verified: 0.35.0
 CMD_MAP_ADD_WAYPOINT
@@ -394,4 +473,24 @@ CMD_ZOOM_OUT
 CMD_ZOOM_OUT verbose
 
 던전 영역을 축소한다.
+%%%%
+#ko-verified: 0.35.0
+CMD_TOGGLE_KEYBOARD
+
+키보드 켜기/끄기
+%%%%
+#ko-verified: 0.35.0
+CMD_TOGGLE_KEYBOARD verbose
+
+화면 키보드를 보이거나 숨긴다.
+%%%%
+#ko-verified: 0.35.0
+CMD_GAME_MENU
+
+게임 메뉴 보기
+%%%%
+#ko-verified: 0.35.0
+CMD_GAME_MENU verbose
+
+게임 메뉴를 보여 준다.
 %%%%

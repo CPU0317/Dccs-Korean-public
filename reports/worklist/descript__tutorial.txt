@@ -1,7 +1,0 @@
-missing	tutorial death
-missing	tutorial2 boomerangs
-missing	tutorial3 battle
-missing	tutorial3 trap
-missing	tutorial3 wand_digging
-missing	tutorial4 spellbook
-missing	tutorial4 spellquivering

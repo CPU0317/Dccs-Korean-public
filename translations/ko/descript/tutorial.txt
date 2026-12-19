@@ -8,6 +8,14 @@ tutorial intro
 <cyan>--more--</cyan> 표시를 넘길 수 있다.
 %%%%
 #ko-verified: 0.35.0
+tutorial death
+
+당신은 죽었다...
+
+크롤에서 죽음은 슬프지만 흔한 일이다. 대개는 살아남을 방법이 있었다는 점을 기억하라. 이를테면 어떤 물건을
+쓰거나, 도망치거나, 싸움 사이에 쉬거나, 아예 전투를 피할 수도 있었다. 계속 도전하라, 결국에는 이겨 낼 것이다!
+%%%%
+#ko-verified: 0.35.0
 tutorial1 start
 
 이번 과정에서는 층을 돌아다니며 탐험하는 법을 배운다.
@@ -199,6 +207,12 @@ tutorial2 newlevel
 기억하자. <input>$cmd[CMD_REPLAY_MESSAGES]</input>로 지난 메시지를 다시 읽을 수 있다.
 %%%%
 #ko-verified: 0.35.0
+tutorial2 boomerangs
+
+이제 원거리 전투다! <input>$cmd[CMD_PICKUP]</input>나 <input>g</input><localtiles>, 또는
+<input>마우스 클릭</input>으로</localtiles> 이 부메랑을 줍고 계속하라.
+%%%%
+#ko-verified: 0.35.0
 tutorial2 throwing
 
 <input>$cmd[CMD_FIRE]</input>를 눌러<localtiles>(또는 소지품 창에서 부메랑을
@@ -307,6 +321,12 @@ tutorial3 inventory
 </localtiles>아이템 명령은 모두 아이템 설명 화면에서도 쓸 수 있다는 점을 알아 두자.
 %%%%
 #ko-verified: 0.35.0
+tutorial3 battle
+
+몬스터를 중독시키는 데 성공했다면, 물러나서 독이 일하게 두는 것이 좋을 때가 있다. 필요하면 회복하러 물러나는
+것도 잊지 마라.
+%%%%
+#ko-verified: 0.35.0
 tutorial3 downstairs
 
 잘 싸웠다! 필요하면 <input>$cmd[CMD_REST]</input>로 쉰 뒤 <input>$cmd[CMD_GO_DOWNSTAIRS]</input>를
@@ -318,6 +338,13 @@ tutorial3 command_help
 명령이 너무 많아 헷갈린다면 명령 도움말 <input>$cmd[CMD_DISPLAY_COMMANDS]</input>에서 찾아볼 수도 있다.
 <localtiles>여러 명령은 화면 오른쪽의 클릭할 수 있는 <w>명령 패널</w>에서도 쓸 수 있다.
 </localtiles>평소처럼 <input>$cmd[CMD_REPLAY_MESSAGES]</input>로 지난 메시지를 다시 읽을 수도 있다.
+%%%%
+#ko-verified: 0.35.0
+tutorial3 trap
+
+함정은 몬스터에게 경보를 울리거나 당신을 위험한 곳으로 순간이동시키는 등 여러 불쾌한 효과를 낼 수 있다. 어떤
+함정은 영구적이라 늘 지도에 드러나지만, 어떤 함정은 새 타일을 탐험할 때 작동하며 한 번 작동하면 사라진다. 돌아갈
+길이 없다면 함정을 작동시키고 그 결과를 감당해야 한다.
 %%%%
 #ko-verified: 0.35.0
 tutorial3 potion
@@ -340,6 +367,13 @@ tutorial3 wand_fire
 
 <input>$cmd[CMD_EVOKE]</input>를 눌러<localtiles>(또는 소지품 창에서 <input>마우스 클릭</input>해)</localtiles>
 마법봉을 발동할 수 있다.
+%%%%
+#ko-verified: 0.35.0
+tutorial3 wand_digging
+
+굴착 마법봉은 바위벽을 부술 수 있다. 벽의 종류는
+<input>$cmd[CMD_LOOK_AROUND]][$cmd[CMD_TARGET_DESCRIBE]</input> <localtiles>또는
+<input>마우스 올리기</input>/<input>오른쪽 클릭</input></localtiles>으로 확인하라.
 %%%%
 #ko-verified: 0.35.0
 tutorial3 amulet
@@ -426,6 +460,13 @@ tutorial4 start
 이번 과정에서는 주문을 기억하고 시전하는 법을 배운다.
 %%%%
 #ko-verified: 0.35.0
+tutorial4 spellbook
+
+<input>$cmd[CMD_MEMORISE_SPELL]</input><localtiles>, 또는 암기 탭을 <input>클릭</input>하고 주문 타일을
+골라서</localtiles> 주문 목록의 주문을 외울 수 있다. 경험 레벨 1에서는 1레벨 주문만 쓸 수 있다. 경험이 쌓이면
+달라진다. 새 주문을 찾으려면 주문서를 찾아 주우라. 그러면 주문이 목록에 추가된다.
+%%%%
+#ko-verified: 0.35.0
 tutorial4 spellcasting
 
 주문을 시전하려면 먼저 <input>$cmd[CMD_MEMORISE_SPELL]</input>로 기억해야 한다.
@@ -433,6 +474,15 @@ tutorial4 spellcasting
 <input>클릭</input>해)</localtiles> 시전할 수 있다.
 
 <input>$cmd[CMD_CAST_SPELL]</input>를 누른 뒤 <input>?</input>를 누르면 주문 목록을 볼 수 있다.
+%%%%
+#ko-verified: 0.35.0
+tutorial4 spellquivering
+
+주문도 탄환처럼 화살통 칸에 표시되므로, <input>$cmd[CMD_QUIVER_ITEM]</input>로 화살통에 주문을 준비할 수 있다.
+<input>$cmd[CMD_FIRE]</input>나 <input>shift-tab</input>으로 지금 화살통에 든 주문을 쏘라.
+
+마력이 다 떨어지면 물러나서 <input>$cmd[CMD_REST]</input><localtiles>, 또는 명령 패널의 휴식 아이콘을
+<input>클릭</input>해</localtiles> 쉬며 마력을 되찾아라.
 %%%%
 #ko-verified: 0.35.0
 tutorial4 ring_power

@@ -1,0 +1,102 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/descript/passives.txt
+%%%%
+#ko-verified: 0.35.0
+no teleportation passive
+
+순간이동이나 단거리 순간이동을 할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+no spellcasting passive
+
+주문을 시전할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+random rage passive
+
+근접 공격을 할 때 광폭해질 확률이 있다.
+%%%%
+#ko-verified: 0.35.0
+corrode self passive
+
+피해를 받을 때 부식될 확률이 있다.
+%%%%
+#ko-verified: 0.35.0
+slow self passive
+
+피해를 받을 때 느려질 확률이 있다.
+%%%%
+#ko-verified: 0.35.0
+harm passive
+
+주는 피해와 받는 피해가 모두 늘어난다.
+%%%%
+#ko-verified: 0.35.0
+mayhem passive
+
+적을 죽일 때 보이는 몬스터들을 광란에 빠뜨릴 확률이 있다.
+%%%%
+#ko-verified: 0.35.0
+repel missiles passive
+
+투사체를 튕겨 내어 피할 확률이 높아진다.
+%%%%
+#ko-verified: 0.35.0
+reflection passive
+
+막아 낸 원거리 공격을 공격자에게 되돌려 보낸다.
+%%%%
+#ko-verified: 0.35.0
+acrobat passive
+
+움직이거나 기다리는 동안 회피가 오른다.
+%%%%
+#ko-verified: 0.35.0
+clarity passive
+
+원치 않는 혼란, 광폭화, 공포, 현혹으로부터 보호받는다.
+%%%%
+#ko-verified: 0.35.0
+resist mutation passive
+
+변이로부터 부분적으로 보호받는다.
+%%%%
+#ko-verified: 0.35.0
+guardian spirit passive
+
+받는 피해를 체력과 마력에 나누어 받는다.
+%%%%
+#ko-verified: 0.35.0
+rampage passive
+
+적을 향해 움직일 때 공짜로 한 걸음 더 나아간다.
+%%%%
+#ko-verified: 0.35.0
+roll passive
+
+<rollpage mutation>
+%%%%
+#ko-verified: 0.35.0
+faith passive
+
+신의 총애를 빨리 얻지만, 종교적인 위반도 더 눈에 띈다.
+%%%%
+#ko-verified: 0.35.0
+wizardry passive
+
+주문 성공률이 오른다.
+%%%%
+#ko-verified: 0.35.0
+archmagi passive
+
+주문 위력이 오른다.
+%%%%
+#ko-verified: 0.35.0
+channel magic passive
+
+주문 시전에 성공하면 쓴 마력을 되찾을 확률이 있으며, 실패하면 쓴 마력을 언제나 되찾는다.
+%%%%
+#ko-verified: 0.35.0
+infuse magic passive
+
+근접 공격을 할 때마다 마력을 써서 공격을 강화한다.
+%%%%

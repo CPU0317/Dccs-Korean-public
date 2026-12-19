@@ -3,8 +3,8 @@
 > 자동 생성 파일 — `tools/coverage.py`가 만든다. 직접 수정하지 말 것.
 
 - 대상 항목: **10787**개 / 영문 단어 수 **209,872**
-- 완료(ok): **8136** (75.4%) — 단어 기준 67.2%
-- 재번역 필요(stale): 0 / 미번역(missing): 2599 / 영문 잔존(untranslated): 52
+- 완료(ok): **8405** (77.9%) — 단어 기준 71.0%
+- 재번역 필요(stale): 0 / 미번역(missing): 2330 / 영문 잔존(untranslated): 52
 
 | 파일 | 항목 | ok | stale | missing | 영문잔존 | 고아 | 미완료 단어 |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -31,12 +31,12 @@
 | database/shout.txt | 148 | 0 | 0 | 148 | 0 | 0 | 475 |
 | database/wpnnoise.txt | 69 | 0 | 0 | 69 | 0 | 0 | 5,445 |
 | descript/ability.txt | 156 | 156 | 0 | 0 | 0 | 0 | 0 |
-| descript/backgrounds.txt | 28 | 17 | 0 | 11 | 0 | 0 | 224 |
-| descript/branches.txt | 38 | 4 | 0 | 34 | 0 | 0 | 1,949 |
-| descript/cards.txt | 24 | 3 | 0 | 21 | 0 | 0 | 615 |
-| descript/clouds.txt | 42 | 0 | 0 | 42 | 0 | 0 | 1,037 |
-| descript/commands.txt | 98 | 79 | 0 | 19 | 0 | 0 | 239 |
-| descript/egos.txt | 80 | 0 | 0 | 80 | 0 | 0 | 1,483 |
+| descript/backgrounds.txt | 28 | 28 | 0 | 0 | 0 | 0 | 0 |
+| descript/branches.txt | 38 | 38 | 0 | 0 | 0 | 0 | 0 |
+| descript/cards.txt | 24 | 24 | 0 | 0 | 0 | 0 | 0 |
+| descript/clouds.txt | 42 | 42 | 0 | 0 | 0 | 0 | 0 |
+| descript/commands.txt | 98 | 98 | 0 | 0 | 0 | 0 | 0 |
+| descript/egos.txt | 80 | 80 | 0 | 0 | 0 | 0 | 0 |
 | descript/features.txt | 299 | 299 | 0 | 0 | 0 | 0 | 0 |
 | descript/gods.txt | 82 | 82 | 0 | 0 | 0 | 0 | 0 |
 | descript/hints.txt | 217 | 217 | 0 | 0 | 0 | 0 | 0 |
@@ -44,13 +44,13 @@
 | descript/monstatus.txt | 145 | 145 | 0 | 0 | 0 | 0 | 0 |
 | descript/monsters.txt | 743 | 743 | 0 | 0 | 0 | 0 | 0 |
 | descript/mutations.txt | 265 | 265 | 0 | 0 | 0 | 0 | 0 |
-| descript/passives.txt | 20 | 0 | 0 | 20 | 0 | 0 | 204 |
+| descript/passives.txt | 20 | 20 | 0 | 0 | 0 | 0 | 0 |
 | descript/quotes.txt | 469 | 467 | 0 | 0 | 2 | 0 | 60 |
-| descript/skills.txt | 29 | 6 | 0 | 23 | 0 | 0 | 1,522 |
-| descript/species.txt | 27 | 15 | 0 | 12 | 0 | 0 | 265 |
+| descript/skills.txt | 29 | 29 | 0 | 0 | 0 | 0 | 0 |
+| descript/species.txt | 27 | 27 | 0 | 0 | 0 | 0 | 0 |
 | descript/spells.txt | 411 | 411 | 0 | 0 | 0 | 0 | 0 |
 | descript/status.txt | 269 | 269 | 0 | 0 | 0 | 0 | 0 |
-| descript/tutorial.txt | 88 | 81 | 0 | 7 | 0 | 0 | 288 |
+| descript/tutorial.txt | 88 | 88 | 0 | 0 | 0 | 0 | 0 |
 | descript/unident.txt | 7 | 7 | 0 | 0 | 0 | 0 | 0 |
 | descript/unrand.txt | 154 | 154 | 0 | 0 | 0 | 0 | 0 |
 | strings/messages-combat-core.txt | 54 | 54 | 0 | 0 | 0 | 0 | 0 |
