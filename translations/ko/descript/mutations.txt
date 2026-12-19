@@ -1,0 +1,1607 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/descript/mutations.txt
+%%%%
+#ko-verified: 0.35.0
+tough skin mutation
+
+표피가 단단해져 약간의 보호를 받는다. 이 변이는 단계마다 AC +1을 준다.
+%%%%
+#ko-verified: 0.35.0
+shaggy fur mutation
+
+몸이 털로 덮여 약간의 보호를 받는다. 이 변이는 단계마다 AC +1을 준다. 3단계에서는 냉기 저항도 준다.
+%%%%
+#ko-verified: 0.35.0
+repulsion field mutation
+
+반발장에 둘러싸여 약간의 회피를 얻는다. 이 변이는 단계마다 EV를 더 준다. 3단계에서는 투사체도 튕겨 내어
+그런 공격에 대한 EV가 크게 늘어난다.
+%%%%
+#ko-verified: 0.35.0
+icy blue scales mutation
+
+푸른 비늘로 덮여 약간의 보호를 받는다. 이 변이는 단계마다 AC를 더 준다. 3단계에서는 냉기 저항도 준다.
+%%%%
+#ko-verified: 0.35.0
+molten scales mutation
+
+녹아내리는 비늘로 덮여 약간의 보호를 받는다. 이 변이는 단계마다 AC를 더 준다. 3단계에서는 화염 저항도
+준다.
+%%%%
+#ko-verified: 0.35.0
+slimy green scales mutation
+
+초록 비늘로 덮여 약간의 보호를 받는다. 이 변이는 단계마다 AC를 더 준다. 3단계에서는 독 저항도 준다.
+%%%%
+#ko-verified: 0.35.0
+yellow scales mutation
+
+노란 비늘로 덮여 약간의 보호를 받는다. 이 변이는 단계마다 AC를 더 준다. 3단계에서는 산성과 부식 저항도
+준다.
+%%%%
+#ko-verified: 0.35.0
+thin metallic scales mutation
+
+금속 비늘로 덮여 약간의 보호를 받는다. 이 변이는 단계마다 AC를 더 준다. 3단계에서는 전기 저항도 준다.
+%%%%
+#ko-verified: 0.35.0
+rugged brown scales mutation
+
+갈색 비늘로 덮여 약간의 보호를 받는다. 이 변이는 단계마다 AC +1을 주고 체력도 조금 늘려 준다.
+%%%%
+#ko-verified: 0.35.0
+sharp scales mutation
+
+날카로운 비늘로 덮여 약간의 보호를 받는다. 이 변이는 단계마다 AC +1과 Slay +1을 주어 근접 공격과 원거리
+공격의 명중률과 피해를 높인다.
+%%%%
+#ko-verified: 0.35.0
+iridescent scales mutation
+
+무지갯빛 비늘로 덮여 약간의 보호를 받는다. 이 변이는 단계마다 AC +2를 준다.
+%%%%
+#ko-verified: 0.35.0
+large bone plates mutation
+
+뼈판으로 덮여 약간의 방어를 받는다. 이 변이는 단계마다 SH를 더 준다.
+%%%%
+#ko-verified: 0.35.0
+thin skeletal structure mutation
+
+뼈가 가볍고 구멍이 많다. 이 변이는 단계마다 민첩 +2와 은신+를 준다.
+%%%%
+#ko-verified: 0.35.0
+strong mutation
+
+근육이 비정상적으로 강해졌다. 이 변이는 단계마다 힘 +4를 주지만, 늘어난 근육 때문에 움직임과 생각이
+느려져 단계마다 지능과 민첩이 각각 1씩 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+clever mutation
+
+정신이 비정상적으로 예리해졌다. 이 변이는 단계마다 지능 +4를 주지만, 머리로 피가 몰려 몸이 약해져
+단계마다 힘과 민첩이 각각 1씩 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+agile mutation
+
+반사 신경이 비정상적으로 빨라졌다. 이 변이는 단계마다 민첩 +4를 주지만, 몸의 나머지가 그 속도를 따라가지
+못해 단계마다 힘과 지능이 각각 1씩 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+weak mutation
+
+근육이 비정상적으로 약해졌다. 이 변이는 단계마다 힘 -3을 준다.
+%%%%
+#ko-verified: 0.35.0
+dopey mutation
+
+정신이 비정상적으로 멍해졌다. 이 변이는 단계마다 지능 -3을 준다.
+%%%%
+#ko-verified: 0.35.0
+clumsy mutation
+
+반사 신경이 비정상적으로 굼떠졌다. 이 변이는 단계마다 민첩 -3을 준다.
+%%%%
+#ko-verified: 0.35.0
+high mp mutation
+
+마력 저장량이 늘었다. 이 변이는 단계마다 MP +10%를 준다.
+%%%%
+#ko-verified: 0.35.0
+low mp mutation
+
+마력 용량이 적다. 이 변이는 단계마다 MP -10%를 준다.
+%%%%
+#ko-verified: 0.35.0
+efficient magic mutation
+
+마력의 흐름을 타고난 감각으로 이해하고 더 정밀하게 다룰 수 있어, 주문을 더 효율적으로 시전한다. 이 변이는
+단계마다 주문 비용을 MP 1씩 줄여 준다(최소 MP 1).
+%%%%
+#ko-verified: 0.35.0
+ephemeral shield mutation
+
+비용이 드는 주문이나 신의 능력을 쓸 때마다, 남아 흩어지는 마력이나 영적 에너지가 방패를 이루어 당신을
+지킨다. 주문의 마력은 방패를 아주 잠깐만 유지하지만, 신의 능력에서 나온 영적 에너지는 조금 더 오래간다.
+%%%%
+#ko-verified: 0.35.0
+camouflage mutation
+
+피부 색이 주변에 맞게 바뀐다. 이 변이는 단계마다 은신+를 준다.
+%%%%
+#ko-verified: 0.35.0
+passive freeze mutation
+
+당신을 근접 공격한 적은 얼어붙어 피해를 입는다. 적이 피해를 조금이라도 주면 반드시 발동한다.
+%%%%
+#ko-verified: 0.35.0
+time-warped blood mutation
+
+피가 시간의 흐름과 어긋나 있다. 체력이 최대치의 66% 아래로 떨어질 때마다 흘린 피가 주위로 기묘하게
+퍼져, 이 변이의 단계마다 시야 안의 가장 강한 아군 둘을 가속한다. 그 뒤로는 체력이 완전히 회복될 때까지
+다시 시간을 늘이지 못한다.
+%%%%
+#ko-verified: 0.35.0
+efficient metabolism mutation
+
+바뀐 소화 기관이 특정 물약에서 더 많은 것을 뽑아내, 물약으로 얻는 모든 상태 효과의 지속 시간이 두 배가 된다.
+%%%%
+#ko-verified: 0.35.0
+protean grace mutation
+
+팔다리에 형태를 바꾸는 힘이 넘쳐 모든 움직임을 이끈다. 타고나지 않은 다른 변이 하나마다 EV +1과 Slay +1을
+얻어(최대 7) 근접 공격과 원거리 공격의 명중률과 피해가 오른다. 다른 형태 때문에 변이가 억제되어도 이 효과는
+그대로 적용된다.
+
+현재 이 변이로 얻는 보너스:
+{{
+    num = math.min(you.how_mutated(true, false, false, true, false) - 1, 7)
+    return "EV +" .. num .. ", Slay +" .. num .. "."
+}}
+%%%%
+#ko-verified: 0.35.0
+feed off suffering mutation
+
+비열하지만 힘을 북돋는 에너지가 영혼에 스며들어, 죽음의 순간에 풀려나는 특정 에너지와 공명한다. 중독되거나
+생명력을 흡수당한 적이 시야 안에서 죽을 때마다, 그 생명력과 마력의 일부를 빨아들일 확률이 있다. 이 변이는
+단계마다 그 확률과 빨아들이는 양을 늘린다.
+%%%%
+#ko-verified: 0.35.0
+lucky mutation
+
+남들이 평범하다고 넘길 물건에서 숨은 속성을 찾아내는 묘한 재주가 있다. 바닥에서 새 물건을 처음 볼 때마다,
+그것이 사실 아티팩트일 아주 작은 확률이 있다. 이 변이는 단계마다 그 확률을 높인다.
+%%%%
+#ko-verified: 0.35.0
+reckless mutation
+
+무모함 때문에 SH가 절반이 되지만, 양손 근접 무기로 주는 피해가 15% 늘어난다.
+%%%%
+#ko-verified: 0.35.0
+spark swarm mutation
+
+열성적인 불꽃과 밝은 불씨 무리가 당신의 움직임을 살며시 뒤쫓는다. rFire∞가 없는 적에게 화염 피해를 주거나
+rElec∞가 없는 적에게 전기 피해를 줄 때마다, 그 적을 은은한 빛으로 둘러 맞히기 쉽게 하고 투명하면 모습을
+드러낼 확률이 있다. 이 변이는 단계마다 그 확률을 높인다.
+%%%%
+#ko-verified: 0.35.0
+horns mutation
+
+머리에 뿔이 나서 근접 공격할 때 적을 들이받을 수 있지만, 투구를 쓸 수 없다. 이 변이는 단계마다 들이받기
+피해를 늘린다. 3단계에서는 어떤 머리 장비도 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+beak mutation
+
+입이 부리라서 근접 공격할 때 적을 쪼을 수 있지만, 투구를 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+fangs mutation
+
+이빨이 날카로워 근접 공격할 때 적을 물 수 있다. 이 변이는 단계마다 이빨을 더 날카롭고, 길고, 튼튼하게
+만든다.
+%%%%
+#ko-verified: 0.35.0
+acidic bite mutation
+
+침이 산성이라 근접 공격할 때 적을 물어 부식시킬 수 있다.
+%%%%
+#ko-verified: 0.35.0
+antimagic bite mutation
+
+마력에 굶주려 있어 근접 공격할 때 적을 물 수 있다. 물면 마력이 회복되며, 마법을 쓰는 적을 교란해 이따금
+행동하지 못하게 만든다.
+%%%%
+#ko-verified: 0.35.0
+claws mutation
+
+손톱이 날카로워, 장갑을 끼지 않았다면 주 손의 맨손 공격이 강해진다. 보조 손이 비어 있으면 보조 손의 주먹
+공격도 강해진다. 이 변이는 단계마다 손톱을 더 날카롭고, 길고, 튼튼하게 만든다. 3단계에서는 장갑을 낄 수 없다.
+%%%%
+#ko-verified: 0.35.0
+demonic touch mutation
+
+손이 불경한 에너지로 빛나, 보조 손이 비어 있는 한 근접 공격할 때 저항할 수 없는 피해를 줄 수 있다. 접촉
+공격은 방어구를 무시하는 피해를 주며, 이 변이는 단계마다 그 피해를 늘린다. 3단계에서는 장갑을 낄 수 없고,
+접촉 공격이 적의 의지력도 깎는다.
+%%%%
+#ko-verified: 0.35.0
+hooves mutation
+
+발굽이 있어, 장화를 신지 않았다면 근접 공격할 때 적을 걷어찰 수 있다. 이 변이는 단계마다 발굽을 더 단단하고
+튼튼하게 만든다. 3단계에서는 장화를 신을 수 없다.
+%%%%
+#ko-verified: 0.35.0
+talons mutation
+
+발톱이 날카로워, 장화를 신지 않았다면 근접 공격할 때 적을 걷어찰 수 있다. 이 변이는 단계마다 발톱을 더
+날카롭고, 길고, 튼튼하게 만든다. 3단계에서는 장화를 신을 수 없다.
+%%%%
+#ko-verified: 0.35.0
+antennae mutation
+
+더듬이가 있어 근처의 몬스터를 감지할 수 있지만, 투구를 쓸 수 없다. 이 변이는 단계마다 더 먼 곳의 몬스터를
+감지하게 해 준다. 3단계에서는 어떤 머리 장비도 쓸 수 없고, 투명한 몬스터를 볼 수 있다.
+%%%%
+#ko-verified: 0.35.0
+tentacle spike mutation
+
+가시 달린 촉수가 있어 근접 공격할 때 적을 꿰뚫을 수 있다. 이 변이는 단계마다 가시를 더 날카롭고, 길고,
+튼튼하게 만든다.
+%%%%
+#ko-verified: 0.35.0
+naga tail mutation
+
+발 대신 길고 뱀 같은 꼬리가 있다. 물속에서 안정적이지만, 대부분의 종족보다 훨씬 느리게 움직인다.
+
+2단계에서는 근접 공격할 때 꼬리로 적을 조일 수 있다. 꼬리로는 한 번에 적 하나만 조일 수 있으며, 이 단계에서는
+공격할 때마다 조이기를 새로 시도하거나 다시 건다. 성공 확률은 주로 민첩, 전투 기술, 살상 보너스에 따라
+정해진다.
+%%%%
+#ko-verified: 0.35.0
+stinger mutation
+
+꼬리 끝에 독침이 있어 근접 공격할 때 적을 찌를 수 있다. 이 변이는 단계마다 독침을 더 날카롭고, 길고,
+튼튼하게 만든다.
+%%%%
+#ko-verified: 0.35.0
+weakness stinger mutation
+
+가늘고 주황색인 꼬리가 있어 근접 공격할 때 적을 공격할 수 있다. 이 변이는 단계마다 꼬리가 날카로운 침으로
+변하며 강해진다. 3단계에서는 망토나 스카프를 걸칠 수 없고, 침에 맞은 적이 잠시 약해진다.
+%%%%
+#ko-verified: 0.35.0
+armoured tail mutation
+
+비늘 덮인 커다란 꼬리가 있어 근접 공격할 때 꼬리로 적을 후려칠 수 있다.
+%%%%
+#ko-verified: 0.35.0
+pseudopods mutation
+
+몸이 위족으로 덮여 근접 공격할 때 적을 후려칠 수 있지만, 몸 방어구가 주는 보호가 다소 줄어든다. 방어구
+강화 수치로 얻는 보호에는 영향이 없다. 이 변이는 단계마다 위족을 더 크고 튼튼하게 만든다.
+%%%%
+#ko-verified: 0.35.0
+steam resistance mutation
+
+증기 숨결과 증기 구름의 피해에 면역이다.
+%%%%
+#ko-verified: 0.35.0
+mutation resistance mutation
+
+유전 정보가 유난히 안정적이라 변이가 생기거나 기존 변이가 사라질 가능성이 낮다. 이 변이는 단계마다 저항을
+높인다.
+%%%%
+#ko-verified: 0.35.0
+torment resistance mutation
+
+체력을 절반으로 깎는 불경한 고문의 영향을 덜 받는다. 2단계에서는 완전히 면역이 된다.
+%%%%
+#ko-verified: 0.35.0
+poison resistance mutation
+
+독, 독소, 그 밖의 오염 물질에 저항한다. 완전한 면역은 아니지만, 영향을 받을 확률이 원래의 약 3분의 1로
+줄어든다.
+%%%%
+#ko-verified: 0.35.0
+fire resistance mutation
+
+열에 저항한다. 이 변이는 단계마다 화염에서 받는 피해를 줄인다.
+%%%%
+#ko-verified: 0.35.0
+cold resistance mutation
+
+냉기에 저항한다. 이 변이는 단계마다 냉기에서 받는 피해를 줄인다.
+%%%%
+#ko-verified: 0.35.0
+electricity resistance mutation
+
+전기에 저항하여(rElec) 받는 피해가 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+acid resistance mutation
+
+산성에 저항하여(rCorr) 받는 피해가 줄어든다. 또한 부식될 가능성도 낮다.
+%%%%
+#ko-verified: 0.35.0
+negative energy resistance mutation
+
+음에너지에 저항한다. 이 변이는 단계마다 음에너지에서 받는 피해와 체력이 흡수되는 양을 줄인다.
+%%%%
+#ko-verified: 0.35.0
+heat vulnerability mutation
+
+화염에 취약해 화염에서 더 많은 피해를 받는다.
+%%%%
+#ko-verified: 0.35.0
+cold vulnerability mutation
+
+냉기에 취약해 냉기에서 더 많은 피해를 받는다.
+%%%%
+#ko-verified: 0.35.0
+temperature sensitive mutation
+
+냉기와 화염 모두에 취약해 그런 효과에서 더 많은 피해를 받는다.
+%%%%
+#ko-verified: 0.35.0
+electricity vulnerability mutation
+
+전기에 취약해 전기에서 더 많은 피해를 받는다.
+%%%%
+#ko-verified: 0.35.0
+strong-willed mutation
+
+의지가 비정상적으로 강해 특정한 적대 마법에 대한 저항이 높다. 이 변이는 단계마다 의지력을 더 높인다.
+%%%%
+#ko-verified: 0.35.0
+weak-willed mutation
+
+의지가 비정상적으로 약해 특정한 적대 마법에 대한 저항이 낮다. 이 변이는 단계마다 의지력을 더 낮춘다.
+%%%%
+#ko-verified: 0.35.0
+see invisible mutation
+
+초자연적으로 예리한 시력으로 평범한 눈에는 보이지 않는 몬스터를 볼 수 있다. 그 밖에 명중률에는 영향이 없다.
+%%%%
+#ko-verified: 0.35.0
+clarity mutation
+
+정신이 유난히 맑아 혼란, 현혹, 초자연적인 공포에 빠지지 않는다. 또한 원치 않게 광폭해지지도 않는다.
+%%%%
+#ko-verified: 0.35.0
+sense surroundings mutation
+
+던전에 대한 육감이 있어 아직 보지 못한 지형을 감지할 수 있다. 이 변이는 단계마다 더 넓고 더 자세히 감지하게
+해 준다.
+%%%%
+#ko-verified: 0.35.0
+MP-powered wands mutation
+
+마법봉이 당신의 마력을 끌어 쓰며 그만큼 조금 더 강해진다. 끌어 쓸 마력이 남아 있지 않으면 마법봉은 평소대로
+작동한다.
+%%%%
+#ko-verified: 0.35.0
+regeneration mutation
+
+상처가 빨리 아문다. 이 변이는 단계마다 회복 속도를 높인다.
+%%%%
+#ko-verified: 0.35.0
+inhibited regeneration mutation
+
+시야에 적이 있는 동안에는 시간이 지나도 회복되지 않는다. 물약 같은 다른 회복 수단에는 영향이 없다.
+%%%%
+#ko-verified: 0.35.0
+speed mutation
+
+땅을 빨리 가로지른다. 새 위치로 움직이는 데 시간이 덜 든다. 공격이나 주문 시전 같은 다른 행동에는 영향이
+없다. 이 변이는 단계마다 더 빨리 움직이게 해 준다.
+%%%%
+#ko-verified: 0.35.0
+slowness mutation
+
+땅을 느리게 가로지른다. 새 위치로 움직이는 데 시간이 더 든다. 공격이나 주문 시전 같은 다른 행동에는 영향이
+없다. 이 변이는 단계마다 더 느리게 움직이게 만든다.
+%%%%
+#ko-verified: 0.35.0
+robust mutation
+
+맷집이 좋다. 이 변이는 단계마다 체력을 더 늘려 준다(HP +10%).
+%%%%
+#ko-verified: 0.35.0
+frail mutation
+
+몸이 허약하다. 이 변이는 단계마다 체력을 더 줄인다(HP -10%).
+%%%%
+#ko-verified: 0.35.0
+evolution mutation
+
+경험을 쌓을수록 몸에 숨은 잠재력이 새로운 이로운 변이로 드러난다.
+%%%%
+#ko-verified: 0.35.0
+devolution mutation
+
+경험을 쌓을수록 몸에 숨은 잠재력이 새로운 해로운 변이로 드러난다.
+%%%%
+#ko-verified: 0.35.0
+wild magic mutation
+
+주문을 시전하기가 조금 어려워지지만(실패 확률과 그 여파가 커진다) 더 강력해진다. 이 변이는 단계마다 두
+효과를 모두 키운다.
+%%%%
+#ko-verified: 0.35.0
+subdued magic mutation
+
+주문을 시전하기가 조금 쉬워지지만(실패 확률과 그 여파가 줄어든다) 덜 강력해진다. 이 변이는 단계마다 두
+효과를 모두 키운다.
+%%%%
+#ko-verified: 0.35.0
+teleportitis mutation
+
+주기적으로 적대적인 몬스터 쪽으로 순간이동한다. 그 일이 일어나기 몇 턴 전에 몸이 불안정해지는 것을 느끼며,
+순간이동 두루마리를 읽으면 잠시 억누를 수 있다.
+
+이 변이는 단계마다 순간이동이 시작되는 빈도를 높인다.
+%%%%
+#ko-verified: 0.35.0
+deformed body mutation
+
+몸이 사람과 다른 모양이라 몸 방어구가 주는 보호가 다소 줄어든다. 방어구 강화 수치로 얻는 보호에는 영향이
+없다.
+%%%%
+#ko-verified: 0.35.0
+screaming mutation
+
+다칠 때마다 이따금 비명을 지르고 싶은 참을 수 없는 충동에 사로잡힌다. 외치는 소리도 모두 평소보다 크다.
+
+2단계에서는 이 충동을 참기가 더 어려워지고 외치는 소리가 더욱 커진다.
+%%%%
+#ko-verified: 0.35.0
+poor constitution mutation
+
+몸이 부상에 약하다. 피해를 입으면 잠시 동안 공격이 약해질 확률이 있다. 2단계에서는 이따금 느려지기도 한다.
+%%%%
+#ko-verified: 0.35.0
+no potion heal mutation
+
+몸이 만병통치약에 내성이 있어 모든 회복 물약의 효과가 줄어든다. 2단계에서는 물약으로 회복하는 것이 완전히
+막힌다. (고자그 신의 도움에는 영향이 없다.)
+%%%%
+#ko-verified: 0.35.0
+persistent drain mutation
+
+생명력 흡수에서 체력이 두 배 느리게 회복된다. (필요한 경험치 총량이 두 배가 된다.)
+%%%%
+#ko-verified: 0.35.0
+contamination susceptible mutation
+
+오염될 때 변이 에너지를 두 배로 흡수한다.
+%%%%
+#ko-verified: 0.35.0
+initially attractive mutation
+
+몬스터를 처음 볼 때, 그 몬스터가 마법으로 당신 쪽으로 끌려올 수 있다. 자고 있는 몬스터가 깰 수도 있지만,
+반드시 당신의 위치를 알아차리지는 않는다.
+
+2단계에서는 이런 일이 일어날 확률이 높아진다.
+%%%%
+#ko-verified: 0.35.0
+booming voice mutation
+
+적대적인 몬스터가 보이는 곳에서 두루마리를 읽으면 목소리가 정말 엄청나게 크게 울려 퍼진다.
+%%%%
+#ko-verified: 0.35.0
+potion fungus mutation
+
+몸이 균류로 덮여 있다. 이 균류는 당신이 마신 이로운 물약을 대사하며, 이따금 포자를 내뿜어 그 효과를 근처의
+몬스터에게 옮긴다. 아군이든 적이든.
+%%%%
+#ko-verified: 0.35.0
+spiteful blood mutation
+
+피가 기묘하고 포식자 같은 악의로 고동친다. 크게 다치면 피의 일부가 일어나 당신을 공격할 수 있다. 다만
+체력을 완전히 회복하기 전에는 다시 일어나지 않는다.
+
+2단계에서는 적혈 악령이 한 번에 둘씩 생겨난다.
+%%%%
+#ko-verified: 0.35.0
+spatial entanglement mutation
+
+공간 이동을 할 때마다 다른 몬스터가 함께 새 위치로 끌려올 확률이 있다. 짧은 거리를 이동했다면 언제나 이전
+위치에서 보이던 몬스터가 끌려오지만, 먼 거리를 순간이동하면 층 어디에 있던 몬스터든 끌려올 수 있다.
+
+끌려온 몬스터는 다소 어리둥절해서 끌려온 직후에는 바로 행동하지 못한다.
+%%%%
+#ko-verified: 0.35.0
+meek mutation
+
+모든 공격의 효과가 떨어져 피해가 줄고 명중률도 조금 낮아진다. 이 변이는 단계마다 효과가 심해진다.
+%%%%
+#ko-verified: 0.35.0
+demonic guardian mutation
+
+해를 입으면 악마 수호자가 도우러 달려올 확률이 있다. 입은 피해가 크고 죽음에 가까울수록 확률이 높다. 이
+변이는 단계마다 수호자를 더 강하게 만든다.
+%%%%
+#ko-verified: 0.35.0
+powered by pain mutation
+
+해를 입으면 이따금 힘을 얻어 마력이 다시 차거나 일시적으로 민첩이나 힘이 오른다. 이 변이는 단계마다 이
+효과를 키운다.
+%%%%
+#ko-verified: 0.35.0
+foul stench mutation
+
+근접 공격으로 당신을 때린 적 때문에 이따금 역겨운 독기 구름을 내뿜어, 그 안에 있는 자를 느리게 하고 심하게
+중독시킨다. 이 변이는 어디서 생긴 독기든 면역도 준다.
+%%%%
+#ko-verified: 0.35.0
+spiny mutation
+
+근접 공격으로 당신을 때린 적은 50% 확률로 가시에 찔려 피해를 입는다. 이 변이는 단계마다 그 피해를 늘린다.
+조이기에도 면역이 된다.
+%%%%
+#ko-verified: 0.35.0
+augmentation mutation
+
+체력이 좋은 동안에는 더 강해져 주문 시전과 적 처치가 더 효과적이다. 이 변이는 단계마다 이 효과를 키운다.
+%%%%
+#ko-verified: 0.35.0
+magic shield mutation
+
+해를 입으면 피해의 일부가 대신 마력을 깎는다.
+%%%%
+#ko-verified: 0.35.0
+magic regeneration mutation
+
+마력이 빠르게 재생된다.
+%%%%
+#ko-verified: 0.35.0
+magic link mutation
+
+마력이 부족하면 체력 대신 마력이 회복된다.
+%%%%
+#ko-verified: 0.35.0
+demonic magic mutation
+
+주문을 시전하면 인접한 몬스터가 마비될 확률이 있다. 높은 레벨의 주문을 시전할수록 효과가 강하지만, 의지력이
+높은 몬스터는 저항할 수 있다. 이 변이는 단계마다 더 먼 곳의 몬스터까지 영향을 준다. 3단계에서는 마법봉을
+쓸 때도 같은 방식으로 몬스터를 마비시킬 수 있다.
+%%%%
+#ko-verified: 0.35.0
+icemail mutation
+
+보호용 얼음층에 덮여 있다. 화염 공격은 얼음을 잠시 녹여, 얼음이 다시 생길 때까지 보호가 사라진다. 이
+변이는 단계마다 주는 보호를 늘린다.
+%%%%
+#ko-verified: 0.35.0
+condensation shield mutation
+
+서리 방패가 당신을 지키며 들어오는 공격 일부를 막는다. 화염 공격은 방패를 잠시 녹일 수 있다.
+%%%%
+#ko-verified: 0.35.0
+powered by death mutation
+
+죽음이 힘을 준다. 목숨을 하나 거둘 때마다 체력이 조금 회복된다. 이 변이는 단계마다 회복량을 늘린다.
+%%%%
+#ko-verified: 0.35.0
+sturdy frame mutation
+
+방어구 때문에 움직임이 덜 둔해져, 주문 성공률, 회피, 원거리 무기 공격 속도에 대한 불이익이 줄어든다. 이
+변이는 단계마다 방어구의 ER을 2씩 줄인다.
+%%%%
+#ko-verified: 0.35.0
+sanguine armour mutation
+
+크게 다치면 피가 몸 주위에 엉겨 방어구를 이룬다. 이 변이는 단계마다 그 방어구가 주는 AC를 늘린다.
+%%%%
+#ko-verified: 0.35.0
+big brain mutation
+
+웬일이야? 뇌가 크다. 이 변이는 단계마다 지능 +2를 준다. 3단계에서는 주문 시전에 실패할 가능성도 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+ignite blood mutation
+
+(당신의 것이든 남의 것이든) 피가 흐르는 것을 볼 때마다 그 피가 불붙어 불꽃 구름으로 터질 수 있다. 이
+변이는 단계마다 그 확률을 높인다. 불꽃 구름에 대한 면역도 준다.
+%%%%
+#ko-verified: 0.35.0
+corrupting presence mutation
+
+적을 다치게 하면 당신의 존재가 피해를 키워 적의 무기와 방어구를 부식시킬 수 있다. 2단계에서는 상황이 더
+나빠져, 불쌍한 희생자에게 변이가 생겨 일그러질 확률이 더해진다.
+%%%%
+#ko-verified: 0.35.0
+black mark mutation
+
+적을 근접 공격하면 몸에 새겨진 검은 표식이 적을 쇠약하게 할 수 있다. 적을 약하게 하거나, 생명력을 흡수하거나,
+마법을 교란한다.
+%%%%
+#ko-verified: 0.35.0
+aura of silence mutation
+
+정적의 기운에 둘러싸여 있다. 당신에게 인접한 자는 어떤 소리도 낼 수 없다. 이 때문에 대부분의 주문 시전과
+기도가 막히지만, 소리가 없는 악마의 마법은 영향을 받지 않는다.
+%%%%
+#ko-verified: 0.35.0
+bedevilling mutation
+
+저주 마법 주문을 더 높은 위력으로 시전한다.
+%%%%
+#ko-verified: 0.35.0
+demonic willpower mutation
+
+의지력에 제 의지가 있어, 당신에게 저주 마법을 걸려는 자를 이따금 다치게 한다. 의지력도 높여 준다.
+%%%%
+#ko-verified: 0.35.0
+hurl damnation mutation
+
+<input>$cmd[CMD_USE_ABILITY]</input>로 저주를 던질 수 있다. 적들이여, 조심하라!
+%%%%
+#ko-verified: 0.35.0
+word of chaos mutation
+
+<input>$cmd[CMD_USE_ABILITY]</input>로 혼돈의 말을 외칠 수 있다.
+%%%%
+#ko-verified: 0.35.0
+freezing cloud immunity mutation
+
+얼어붙는 구름에 면역이다.
+%%%%
+#ko-verified: 0.35.0
+flame cloud immunity mutation
+
+불꽃 구름에 면역이다.
+%%%%
+#ko-verified: 0.35.0
+spit poison mutation
+
+<input>$cmd[CMD_USE_ABILITY]</input>로 독을 뱉을 수 있다. 2단계에서는 독이 한 덩이에서 커다란 구름으로 강해진다.
+%%%%
+#ko-verified: 0.35.0
+in touch with death mutation
+
+강령술 주문이 더 강해진다. 2단계에서는 강령술 주문 위력이 더 오른다.
+%%%%
+#ko-verified: 0.35.0
+acrobatic mutation
+
+마법적인 본성 덕분에 속이 빈 뼈로 곡예하듯 몸을 굴려, 움직이거나 기다리는 동안 공격을 피할 수 있다.
+%%%%
+#ko-verified: 0.35.0
+evasive flight mutation
+
+공중을 요리조리 날아다녀 회피가 다소 높아진다.
+%%%%
+#ko-verified: 0.35.0
+big wings mutation
+
+크고 튼튼한 날개가 있어 몸을 띄워 날 수 있다.
+%%%%
+#ko-verified: 0.35.0
+float mutation
+
+공중에 떠다니며 땅의 무뚝뚝한 속박에서 영원히 자유롭다.
+%%%%
+#ko-verified: 0.35.0
+innate caster mutation
+
+책으로 주문을 배울 수 없다. 대신 경험을 쌓을수록 불타는 심장에서 점점 더 높은 레벨의 주문이 솟아난다. 이
+주문들은 예측할 수 없으며, 어떤 신을 믿는지에 영향을 받지 않는다. 특정 주문 계열만 수련할 수는 없고, 모든
+계열을 한꺼번에 수련하거나 아예 수련하지 않거나 둘 중 하나다.
+%%%%
+#ko-verified: 0.35.0
+hp casting mutation
+
+따로 마력 저장고가 없어서 MP에 영향을 주는 것은 당신에게 아무 효과가 없다. 주문을 시전하거나, 능력을 쓰거나,
+보통 종족이라면 MP가 *드는* 일을 하면 대신 HP를 쓴다.
+%%%%
+#ko-verified: 0.35.0
+extra vitality mutation
+
+대부분의 종족과 몸의 구조가 달라 죽이기가 조금 더 어렵다. 이 변이는 단계마다 최대 체력을 4씩 늘린다.
+%%%%
+#ko-verified: 0.35.0
+frog-like legs mutation
+
+남다르게 근육질인 다리로 <input>$cmd[CMD_USE_ABILITY]</input>를 눌러 눈 깜짝할 사이에 짧은 거리를 뛰어오를
+수 있지만, 걷는 속도는 평균보다 느리다.
+
+2단계에서는 더 멀리 뛸 수 있다.
+%%%%
+#ko-verified: 0.35.0
+forlorn mutation
+
+어떤 신도 믿을 수 없고, 믿지 않을 것이며, 앞으로도 절대 믿지 않는다.
+%%%%
+#ko-verified: 0.35.0
+nightstalker mutation
+
+그림자에 익숙해져 볼 수 있는 거리와 남에게 보이는 거리가 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+stone body mutation
+
+피해에 매우 강한 살아 있는 돌로 이루어져 있다. 경험 레벨에 따라 커지는 큰 AC 보너스를 얻으며, 석화, 독,
+질병, 수면 등 몇몇 효과에 면역이다.
+%%%%
+#ko-verified: 0.35.0
+cold-blooded mutation
+
+냉기 공격에 맞으면 피가 다시 따뜻해질 때까지 느려질 수 있다.
+%%%%
+#ko-verified: 0.35.0
+stealthy paws mutation
+
+눈치채지 못했거나 무력해진 적을 공격하면, 인간이 단검류로 공격할 때처럼 추가 피해를 준다.
+%%%%
+#ko-verified: 0.35.0
+four strong arms mutation
+
+팔이 두 쌍이라, 한 쌍으로 양손 무기를 들고 다른 한 쌍으로 방패를 들 수 있으며 장갑도 한 켤레 더 낄 수 있다.
+거인의 몽둥이 같은 아주 큰 무기도 들 수 있지만, 그러려면 두 쌍의 팔을 모두 써야 한다.
+%%%%
+#ko-verified: 0.35.0
+retaliatory headbutt mutation
+
+적의 근접 공격이 빗나가면 반사적으로 뿔로 공격자를 들이받으려 반격할 수 있다. 한 적에게는 당신이 한 번
+행동할 때마다 한 번까지만 반격할 수 있다.
+%%%%
+#ko-verified: 0.35.0
+multi-lived mutation
+
+경험 레벨이 3 오를 때마다 목숨을 하나 더 얻는다. 목숨이 남아 있는 상태에서 죽으면 현재 층의 다른 곳에 다시
+나타난다. 최대 경험 레벨에 이른 뒤에도 목숨을 계속 얻을 수 있지만, 여분의 목숨은 한 번에 둘까지만 가질 수 있다.
+%%%%
+#ko-verified: 0.35.0
+distributed training mutation
+
+경험치를 얻을 때마다 모든 기술에 나뉘어 들어간다. 특정 기술에 집중하도록 고를 수 없다. 신의 제약처럼 특정
+기술을 수련하지 못하게 하는 효과가 있어도 다른 기술이 더 빨리 오르지는 않는다.
+%%%%
+#ko-verified: 0.35.0
+nimble swimmer mutation
+
+물속을 헤엄치거나 물 위를 날 때 파도에 섞여 들어 은신+를 얻는다. 2단계에서는 물속이나 물 위에 있을 때 회피도
+좋아지고 이동 속도가 빨라진다.
+%%%%
+#ko-verified: 0.35.0
+divine attributes mutation
+
+신의 혈통 덕분에 레벨이 오를 때 다른 종족보다 능력치(힘, 지능, 민첩)가 훨씬 많이 오르며, 성장 방향도 더 많이
+조절할 수 있다. 레벨이 3 오를 때마다 능력치 하나를 골라 4만큼 올린다.
+%%%%
+#ko-verified: 0.35.0
+tentacles mutation
+
+젤라틴 같은 몸에 촉수 여덟 개가 있어 얕은 물이나 깊은 물에서 움직이는 데 도움이 되고, 근접 공격할 때 적을
+조이는 데 쓸 수 있다. 촉수마다 반지를 낄 수 있지만, 움직이는 데 촉수 넷이 필요하고, 무기를 드는 데는 크기에
+따라 촉수 둘이나 넷, 방패를 드는 데는 촉수 둘이 필요하다.
+
+근접 공격하는 적을 촉수로 조이려 한다. (당신보다 큰 몬스터는 조일 수 없다.) 이와 별개로, 근접 공격할 때마다
+3분의 2 확률로 피해를 주는 '쥐어짜기' 공격을 한다.
+%%%%
+#ko-verified: 0.35.0
+mertail mutation
+
+형태 형성 기질이 불안정해, 얕은 물이나 깊은 물에 들어가면 하반신이 강력한 물고기 꼬리로 바뀐다. 물에서
+나오면 금세 다리로 돌아온다. 물고기 모습일 때는 근접 공격할 때 꼬리로 적을 후려칠 수 있다.
+%%%%
+#ko-verified: 0.35.0
++LOS mutation
+
+어둠이 당신 앞에서 물러나 시야와 원거리 공격 거리가 늘어나지만(시야 +1), 더 먼 곳에서도 눈에 띄어 공격받을
+수 있다.
+%%%%
+#ko-verified: 0.35.0
+no regeneration mutation
+
+휴식하는 동안 체력이 재생되지 않으며, 재생 속도를 높이는 마법의 효과도 받을 수 없다. 물약이나 신의 권능 같은
+HP 회복 수단으로는 여전히 회복되며, 몇몇 신의 권능은 일시적으로 재생 능력을 줄 수 있다. 그 대신
+<input>$cmd[CMD_USE_ABILITY]</input> 키로 영구적인 MP를 치르고 스스로 회복할 수 있다.
+%%%%
+#ko-verified: 0.35.0
+treasure sense mutation
+
+물건이 어디에 있는지 아는 묘한 재주가 있다. 던전을 탐험하면 직접 볼 수 없는 근처의 물건 위치에 아직 발견하지
+못한 물건이라는 표시가 생긴다.
+%%%%
+#ko-verified: 0.35.0
+gelatinous body mutation
+
+몸은 고무 같고 적은 풀 같다. 이 변이는 단계마다 AC +1과 EV +1을 준다.
+%%%%
+#ko-verified: 0.35.0
+eyeballs mutation
+
+황금 눈알이 버섯처럼 살에서 돋아나 적을 혼란스럽게 한다. 이 변이는 단계마다 무기, 맨손 공격, 보조 공격,
+주문의 명중률을 높인다. 3단계에서는 투명한 적도 볼 수 있다.
+%%%%
+#ko-verified: 0.35.0
+translucent skin mutation
+
+피부가 투명해 은신이 좋아지고 당신을 향한 적의 공격 명중률이 떨어진다. 이 변이는 단계마다 적의 명중률을
+더 떨어뜨린다.
+%%%%
+#ko-verified: 0.35.0
+slime shroud mutation
+
+근접 공격을 받으면 몸을 덮은 점액 장막이 공격을 쳐 낼 수 있다. 하지만 쳐 내면 장막이 깨지며, 다시 만들어지는
+데 시간이 걸린다.
+%%%%
+#ko-verified: 0.35.0
+tendrils mutation
+
+근접 공격을 받으면 몸을 덮은 점액 덩굴손이 공격자의 무기를 붙잡아 손에서 낚아채 무장을 해제할 수 있다.
+%%%%
+#ko-verified: 0.35.0
+jelly sensing items mutation
+
+몸에 붙은 작은 젤리가 근처의 물건을 감지한다.
+%%%%
+#ko-verified: 0.35.0
+jelly absorbing missiles mutation
+
+(화살이나 석궁 화살 같은) 투사체에 맞으면 몸의 젤리가 그것을 먹어 치워 체력을 조금 회복시킬 수 있다.
+%%%%
+#ko-verified: 0.35.0
+ooze flood mutation
+
+근접 공격으로 적의 기도를 점액으로 채울 수 있다. 공기로 숨 쉬는 적은 침묵에 걸리고 시간이 지나며 질식 피해를
+입는다.
+%%%%
+#ko-verified: 0.35.0
+otherworldly mutation
+
+이 세계의 존재가 아니라서 어둠의 세력에게 쉽게 들킨다. 각 던전 층에서 조트가 당신을 찾아내 체력을 영구히
+줄이기까지 걸리는 시간이 평소의 10분의 1밖에 되지 않는다.
+%%%%
+#ko-verified: 0.35.0
+foul shadow mutation
+
+몸이 사악한 불꽃의 그림자에 덮여 있다. 적의 공격이 덜 맞고 은신이 크게 좋아진다. 근접 공격으로 당신을 때린
+적은 이따금 사악한 불꽃에 그을린다. 언데드와 악마는 피해를 덜 받고, 신성한 존재와 선한 신의 신도는 더 받는다.
+%%%%
+#ko-verified: 0.35.0
+explore regen mutation
+
+미지의 것을 발견하면 힘이 솟는다. 던전을 탐험하면 상처가 아물고 마력이 다시 찬다.
+%%%%
+#ko-verified: 0.35.0
+faith mutation
+
+성스러운 기름과 향료로 방부 처리되고 축복받은 천으로 감싸였다. 이제 신과 특별한 연결이 있어, 택한 신의 총애를
+더 빨리 얻는다.
+%%%%
+#ko-verified: 0.35.0
+devour on kill mutation
+
+살아 있는 생물을 죽이면 그 생명력을 삼켜 체력을 회복할 확률이 있다.
+%%%%
+#ko-verified: 0.35.0
+rollpage mutation
+
+적을 향해 움직일 때 본능적으로 몸을 굴려 한 칸 더 돌진한다. 구르는 동안 마력이 재생되며, 2단계에서는 마력과
+체력이 모두 재생된다.
+%%%%
+#ko-verified: 0.35.0
+double potion healing mutation
+
+물약으로 체력이나 마력이 회복될 때마다 두 배로 회복된다.
+%%%%
+#ko-verified: 0.35.0
+drunken brawling mutation
+
+물약을 마실 때마다 근접 사거리 안의 모든 적을 즉시 공격한다.
+%%%%
+#ko-verified: 0.35.0
+artefact enchanting mutation
+
+무기 속성 부여, 무기 강화, 방어구 강화 두루마리를 무작위 아티팩트에 쓸 수 있다.
+
+같은 종류의 평범한 물건에서 보통 가능한 수치보다 높게 강화할 수는 없으며, 특히 특이한 아티팩트에는 아예 쓸
+수 없다.
+%%%%
+#ko-verified: 0.35.0
+runic magic mutation
+
+방어구에 새긴 문양의 도움으로 주문을 시전해, 원래 필요했을 복잡한 동작이 크게 줄어든다.
+
+(주문 성공률을 계산할 때 입고 있는 모든 방어구의 장비 부담 수치가 절반으로 줄어든다.)
+%%%%
+#ko-verified: 0.35.0
+off-hand wielding mutation
+
+양손 무기를 들지 않았고 방패나 오브를 들지 않았다면 보조 손에 한손 무기를 들 수 있다. 주 무기로 공격한 뒤
+보조 무기로 이어서 공격하며, 공격 지연은 두 무기의 평균으로 정해진다. 원거리 무기는 원거리 무기 공격에만,
+근접 무기는 근접 무기 공격에만 이어진다.
+%%%%
+#ko-verified: 0.35.0
+slow wielding mutation
+
+무기를 들거나 내려놓을 때 붙잡는 팔을 다시 맞춰야 한다. 방어구를 입는 것만큼 시간이 걸린다.
+%%%%
+#ko-verified: 0.35.0
+warmup strikes mutation
+
+붙잡는 팔이 몸을 푸는 데 시간이 걸려, 매 싸움의 처음 몇 번의 공격이 덜 효과적이다. 빠른 공격보다는 느리고
+무거운 공격이 더 도움이 된다. 무기 공격과 맨손 공격 모두 영향을 받는다.
+%%%%
+#ko-verified: 0.35.0
+no rings mutation
+
+손이 붙잡는 팔의 조종 장치에 박혀 있어, 끔찍한 마법 간섭 없이 마법 반지를 낄 자리가 없다.
+%%%%
+#ko-verified: 0.35.0
+iron-fused scales mutation
+
+비늘이 두꺼운 철층과 융합되어 갑옷 한 벌만큼 튼튼하다(AC +5).
+%%%%
+#ko-verified: 0.35.0
+inviolate magic mutation
+
+마법이 외부의 힘에 쉽게 교란되지 않는다. MP를 흡수하는 적대 효과는 3분의 1만 흡수하며, 당신 자신 말고는
+누구도 당신의 마법 효과를 없앨 수 없다.
+%%%%
+#ko-verified: 0.35.0
+formless mutation
+
+육체가 없어 물건에 깃들어 세상과 상호작용한다. 그래서 장화, 장갑, 망토, 투구를 어떤 조합으로든 최대 6개까지
+'장착'할 수 있지만, 몸 방어구는 너무 커서 이런 식으로 제대로 다룰 수 없다.
+
+높은 레벨에서는 깃들어 있는 방어구를 내보내 잠시 동안 독자적으로 적을 공격하게 할 수도 있다.
+%%%%
+#ko-verified: 0.35.0
+trickster mutation
+
+불운을 퍼뜨릴수록 산 자의 세계와의 연결이 강해진다.
+
+당신이나 아군이 근처의 적에게 새로운 해로운 상태 이상(독 제외)을 걸 때마다 AC가 일시적으로 오른다. 영향을
+받은 적의 수가 많을수록 보너스가 커지지만, 새 불운을 계속 퍼뜨리지 않으면 시간이 지나며 줄어든다.
+
+현재 경험 레벨에서 이렇게 얻을 수 있는 최대 보너스는 AC
+{{return 6 + you.xl() * 4 / 5;}}이다.
+%%%%
+#ko-verified: 0.35.0
+mnemnophage mutation
+
+당신이 죽인 자의 기억과 존재 자체를 삼켜, 몸을 감싼 불경한 불꽃 속에 녹여 넣는다.
+
+기억이 충분히 쌓이면 그것을 모두 연료로 태워 잠시 동안 피해를 주는 주문을 크게 강화할 수 있다.
+
+현재 경험 레벨에서는 이렇게 연달아 최대
+{{return 3 + math.floor(you.xl() * 3 / 20);}}번 주문을 시전할 만큼 기억을 담아 둘 수 있다.
+
+이 능력을 처음 얻으면 언데드로서의 기원 한 조각을 떠올려, 이렇게 강화할 수 있는 피해 주문 하나를 알게 된다.
+%%%%
+#ko-verified: 0.35.0
+spellclaws mutation
+
+본능적으로 파괴 마법을 발톱으로 흘려보낸다. 피해를 주는 주문을 시전하면 공격 범위 안에서 체력이 가장 많은
+적에게 근접 공격도 한다.
+
+공격 속도가 시전 속도보다 느리면 이 공격의 피해가 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+accursed mutation
+
+저주받은 본성 때문에 몸에서 해로운 에너지를 몰아내기 어려워, 파멸과 재앙에서 회복하는 속도가 느려진다.
+%%%%
+#ko-verified: 0.35.0
+stampede mutation
+
+적을 향해 빠르게 돌진하며, 적에게 닿은 뒤에도 계속 짓밟으며 나아가 공격하면서 적의 줄 전체를 뒤로 밀어낼 수
+있다.
+
+돌진 이동 말고 다른 행동을 하면 짓밟기가 끝난다.
+
+2단계에서는 가장 높은 기술에 따라 네 바람 중 하나의 축복이 짓밟기를 강화한다:
+
+ 북풍: 근접 무기 기술(단검류 제외)\n
+남풍: 단검류 또는 은신술\n
+동풍: 마법 기술(주문 시전 제외)\n
+서풍: 원거리 무기 기술\n
+%%%%
+#ko-verified: 0.35.0
+North Wind's embodiment mutation
+
+짓밟는 동안 받은 모든 피해의 최대 70%를 빠르게 재생한다. 재생 속도는 최대 HP가 높을수록 빨라진다.
+%%%%
+#ko-verified: 0.35.0
+West Wind's embodiment mutation
+
+원거리 무기를 든 채로 적을 향해 돌진할 때마다 피해가 늘어난 관통 사격도 하며, 다음 일반 공격이 여러 적에게
+한꺼번에 쏠 수 있도록 강화된다.
+%%%%
+#ko-verified: 0.35.0
+East Wind's embodiment mutation
+
+돌진할 때마다 최대 MP의 일부를 되찾고 매서운 바람을 일으켜, 2칸 안의 모든 적을 노출 상태로 만든다. 노출된
+적은 공격이 아닌 출처에서 받는 피해가 35% 늘고, 그런 효과에 맞거나 걸릴 확률도 높아진다.
+
+또한 주문을 시전해도 짓밟기가 끝나지 않는다.
+%%%%
+#ko-verified: 0.35.0
+South Wind's embodiment mutation
+
+돌진하는 동안 은신이 50% 늘며, 기습 공격에 성공할 때마다 다음 돌진 이동이 즉시 이루어진다.
+%%%%
+#ko-verified: 0.35.0
+fleshless physiology mutation
+
+몸에 독이나 질병의 영향을 받을 신진대사가 없다. 숨을 쉴 필요가 없어 버섯 포자와 익사 공격에서 안전하다.
+또한 잠들지 않는다.
+%%%%
+#ko-verified: 0.35.0
+plant physiology mutation
+
+공기로 숨을 쉴 필요가 없어 버섯 포자와 익사 공격에서 안전하다. 눈이 멀거나 잠들지 않는다.
+%%%%
+#ko-verified: 0.35.0
+undead mutation
+
+완전한 언데드라서 독, 독기, 공포, 수면, 음에너지, 고문, 익사, 포자 공격의 효과에 면역이다.
+
+마법으로 형태를 더 바꿀 수 없어 변형에서 안전하지만, 부적도 쓸 수 없다. 변이를 일으키는 효과를 받으면 대신
+체력이 일시적으로 흡수된다.
+
+신성한 분노 무기와 특정 마법에 취약하며, 광폭해질 수 없다.
+%%%%
+#ko-verified: 0.35.0
+vampire fangs mutation
+
+피가 있는 살아 있는 몬스터에게 기습 공격을 하면 준 피해의 일부만큼 체력이 회복된다. 최대 HP의 50% 이하일
+때는 모든 근접 공격에서 3분의 2 확률로 이 효과가 일어난다.
+%%%%
+#ko-verified: 0.35.0
+bloodcurse mutation
+
+살아 있는 몬스터를 기습 공격으로 죽이면, 그 몬스터가 흡혈 노예로 다시 일어나 당신을 섬길 수 있다. 노예는
+살아 있을 때의 능력을 모두 지니지만 언데드가 되며, 흡혈 물기 공격과 잠든 적에 대한 높은 근접 피해를 얻는다.
+주문을 쓰는 노예는 흡혈 흡수 주문도 알게 된다.
+
+노예는 이미 하나가 없을 때만 만들 수 있으며, 얼마 지나지 않아 결국 먼지로 변한다.
+%%%%
+#ko-verified: 0.35.0
+insubstantial mutation
+
+실체가 없어 단단한 몸이 있어야 하는 여러 효과에 면역이다. 조이기, 석화, 가시, 끈적한 불, 거미줄, 그물,
+볼라스에 걸리지 않는다.
+%%%%
+#ko-verified: 0.35.0
+frigid aura mutation
+
+숨결이 강렬한 냉기를 내뿜어, 싸우는 동안 근처의 벽을 꽁꽁 얼린다.
+
+공격할 때마다 대상이나 당신에게 인접한 벽 하나를 무작위로 얼어붙은 벽으로 바꾼다. 얼어붙은 벽은 매 턴 인접한
+적에게 피해를 주며, 적이 그런 벽에 최대한 많이 인접해 있으면 피해가 최대 두 배가 된다. 이 피해는 변신술
+기술이 높을수록 늘어난다.
+
+공격을 멈추면 벽은 금세 다시 녹는다.
+%%%%
+#ko-verified: 0.35.0
+hive swarm mutation
+
+부상으로 체력이 50% 미만이 될 때마다 성난 벌 떼가 몸에서 쏟아져 나와 당신을 지킨다.
+
+체력이 완전히 회복될 때까지 이 효과는 다시 일어나지 않는다.
+%%%%
+#ko-verified: 0.35.0
+water reaching mutation
+
+몸이 자유롭게 모양을 바꾸는 원소의 물로 이루어져, 몇 칸 떨어진 곳까지 뻗어 근접 공격을 할 수 있다. 온갖
+보조 공격도 마찬가지다.
+
+다만 기습 공격에 필요한 정밀함은 대상에게 인접해 있지 않으면 여전히 불가능하며, 도끼는 어디를 치든 당신에게
+인접한 적에게만 휩쓸기가 적용된다.
+%%%%
+#ko-verified: 0.35.0
+water splatter mutation
+
+다치면 물로 된 몸의 일부가 근처에 얕은 물웅덩이로 튈 수 있다. 한 번에 받는 피해가 클수록 더 많은 물이 퍼진다.
+%%%%
+#ko-verified: 0.35.0
+freeze response mutation
+
+냉기 피해를 받을 때마다 얼어붙어 잠시 동안 이동 속도가 줄어들 확률이 있다.
+%%%%
+#ko-verified: 0.35.0
+steam response mutation
+
+투사체에 화염 피해를 받을 때마다 (받은 피해가 클수록 높아지는) 확률로 주위에 증기 구름을 퍼뜨린다.
+%%%%
+#ko-verified: 0.35.0
+airstrike attack mutation
+
+적을 근접 공격할 때마다 바람이 휘감아 추가 피해를 주며, 이 피해는 대상에게 인접한 빈 칸 하나마다 늘어난다.
+%%%%
+#ko-verified: 0.35.0
+hex mastery mutation
+
+저주 마법 주문을 훨씬 쉽게 시전하며(실패 확률과 그 여파가 줄어든다), 적은 당신의 모든 효과에 대해 의지력이
+낮아진다.
+%%%%
+#ko-verified: 0.35.0
+riddle compulsion mutation
+
+적을 마주칠 때마다 참지 못하고 수수께끼를 낸다. 이따금 적을 혼란에 빠뜨리거나 짜증 나게 할 수도 있지만, 대개는
+그저 적의 주의를 끌 뿐이다.
+%%%%
+#ko-verified: 0.35.0
+werefury mutation
+
+근접 공격으로 적을 죽일 때마다 변신술 기술에 따라 커지는 일시적인 살상 보너스를 얻는다.
+
+이 보너스는 +12까지 쌓이며, 근접 공격을 계속하는 한 사라지지 않는다.
+%%%%
+#ko-verified: 0.35.0
+werehowl mutation
+
+근접 공격으로 적을 죽일 때 늑대인간의 분노 보너스가 5 이상이면, 무시무시한 울부짖음으로 의지력을 꺾은 근처의
+모든 적을 공포로 그 자리에 얼어붙게 할 수 있다.
+%%%%
+#ko-verified: 0.35.0
+stinger hair mutation
+
+머리카락이 해파리 같은 길고 잡을 수 있는 촉수로 되어 있다. 근접 공격할 때마다 촉수가 휘둘러져, 2칸 안에 있는
+보이는 적 몇을 무작위로 중독시키려 한다.
+
+한 번에 걸 수 있는 적의 수는 변신술 기술로 늘어난다.
+%%%%
+#ko-verified: 0.35.0
+lithotoxin mutation
+
+체력이 최대 HP의 60% 이하로 떨어지면 촉수가 반사적으로 3칸 안의 중독된 모든 적을 석화시키려 한다.
+
+체력이 완전히 회복될 때까지 이 효과는 다시 발동하지 않으며, 성공 확률은 변신술 기술로 높아진다.
+%%%%
+#ko-verified: 0.35.0
+contaminating mutation
+
+적을 근접 공격하면 몸에 흐르는 변성 에너지의 일부가 적을 오염시킨다. 세 번 연속으로 맞히면 오염이 극심해져
+적의 몸이 뒤틀리며, AC를 무시하는 큰 피해를 입고 해로운 변이가 생긴다.
+%%%%
+#ko-verified: 0.35.0
+maw attack mutation
+
+아가리가 이따금 근접 공격 중에 적을 문다. 그 빈도는 당신의 공격 속도와 상관없다(평균 15 aut마다 한 번). 기본
+피해는 힘의 75%만큼 직접 늘어난다.
+%%%%
+#ko-verified: 0.35.0
+devouring maw mutation
+
+먹을 수 있는 적(소환되지 않은 적대적인 살아 있는 몬스터나 식물 몬스터)을 근접 공격으로 죽이면 아가리가 그것을
+삼켜 잠시 동안 재생이 크게 빨라진다. 강한 적일수록 효과가 오래간다.
+%%%%
+#ko-verified: 0.35.0
+growling stomach mutation
+
+아가리의 식욕은 끝이 없다. 먹을 수 있는 몬스터를 처음 마주칠 때마다 그 몬스터에게 현혹되어 크게 꼬르륵거릴
+확률이 있다.
+%%%%
+#ko-verified: 0.35.0
+eel punch mutation
+
+근접 공격이 맞으면 50% 확률로 전기 아크를 방출해 이어져 있는 여러 적 사이를 타고 흐른다.
+%%%%
+#ko-verified: 0.35.0
+eeljolt mutation
+
+체력이 최대 HP의 40%로 떨어지면 뱀장어가 격렬하게 전기를 방출해, 2칸 안의 이어져 있는 모든 대상(아군이든
+적이든)에게 평소 전기 피해의 두 배를 준다.
+
+체력이 완전히 회복될 때까지 이 효과는 다시 발동하지 않는다.
+%%%%
+#ko-verified: 0.35.0
+blade parry mutation
+
+근접 공격을 할 때마다 잠시 동안 살상 수치만큼의 SH를 얻는다(변신술 기술에 따른 고정 보너스가 더해진다).
+%%%%
+#ko-verified: 0.35.0
+sporulate mutation
+
+근접 공격하면 대상 뒤쪽의 빈 칸에 폭발 버섯 여러 개가 자라기 시작한다. 몇 턴 동안 자라게 두면 포자를 터뜨려
+근처의 적에게 피해를 주고 잠시 멍하게 만들 수 있다.
+%%%%
+#ko-verified: 0.35.0
+armoured shell mutation
+
+몸 방어구가 껍데기와 융합되어, 기본 AC가 변신술 기술에 따라 커지는 배수만큼 늘어난다. 방어구 속성과 대부분의
+아티팩트 속성의 효과도 두 배가 되지만, 특정한 희귀 아티팩트는 너무 특이해서 이렇게 강화되지 않을 수 있다.
+%%%%
+#ko-verified: 0.35.0
+hypnotic gaze mutation
+
+당신의 시선은 여러 생물에게 최면 효과를 준다. 살아 있거나, 악마이거나, 신성한 몬스터가 당신을 처음 알아챌 때
+잠시 멍해져 소리치지 못할 수 있다. 의지력 판정에 실패한 생물은 더 오래 멍해진다.
+%%%%
+#ko-verified: 0.35.0
+glimmercast mutation
+
+적이 보이는 곳에서 주문을 시전할 때마다(또는 몬스터가 주문을 시전하는 것을 볼 때마다) 남은 마력이 짧게
+유지되는 반짝임 구름으로 응축된다. 그 구름을 건드리면 근처의 적을 어김없이 맞히는 작은 투사체로 바뀐다.
+
+다른 생물이 그 구름으로 걸어 들어가면 구름을 밀어낼 뿐이다.
+%%%%
+#ko-verified: 0.35.0
+elemental crystals mutation
+
+원소 수정 네 개가 곁에 떠다닌다. 각각 대지, 화염, 대기, 냉기 마법에 대응한다. 그 계열의 주문을 시전하면, 사거리
+안에 적이 있는 해당 수정이 힘을 뿜어 3칸 안의 적을 최대 3명까지 공격하고 충전된다.
+
+모든 수정이 완전히 충전되면 일시적으로 원소 피해 저항을 얻고 시간이 지나며 체력이 조금씩 재생된다.
+%%%%
+#ko-verified: 0.35.0
+autotomy mutation
+
+심하게 다치면 방어 반응으로 저절로 꼬리를 떼어 내고 인접한 칸으로 물러난다. 떨어진 꼬리는 반짝이는 색으로
+고동쳐 근처의 모든 몬스터의 주의를 끌고, 당신 대신 꼬리를 공격하게 만든다.
+
+던전을 더 탐험하면 꼬리는 결국 다시 자란다.
+%%%%
+#ko-verified: 0.35.0
+gather mist mutation
+
+탐험하는 동안 던전의 공기를 서서히 응축해 안개 물약을 만든다. 이 물약을 마시면 실체가 흐려진다.
+
+한 번에 다섯 개까지만 들고 다닐 수 있으며, 이 형태를 영구히 벗어나면 파괴된다.
+%%%%
+#ko-verified: 0.35.0
+potion clouds mutation
+
+물약을 마실 때마다 그 기운이 갈기 속에서 변성된다. 그 직후 근접 공격을 하면 공격 방향으로 넓게 해로운 구름을
+뿜으며, 구름의 양과 지속 시간은 변신술 기술로 늘어난다.
+
+생기는 구름의 종류는 마신 물약에 따라 다르다:
+
+ 안개, 치료: 눈을 멀게 하는 연무\n
+광폭화: 불꽃\n
+변이: 변이 안개\n
+그 밖의 모든 물약: 유독 가스\n
+%%%%
+#ko-verified: 0.35.0
+Gehenna destruction mutation
+
+파괴의 해방 능력이 게헨나의 힘으로 강화되었다. 냉기 대신 용암 화살을 던질 수 있으며, 화염 화살은 희생자의
+화염 저항을 벗겨 낼 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Cocytus destruction mutation
+
+파괴의 해방 능력이 코키투스의 힘으로 강화되었다. 화염 대신 얼음 화살을 던질 수 있으며, 냉기 화살은 희생자를
+꽁꽁 얼려 이동을 느리게 한다.
+%%%%
+#ko-verified: 0.35.0
+Tartarus destruction mutation
+
+파괴의 해방 능력이 타르타로스의 힘으로 강화되었다. 번개 대신 희생자의 의지력을 낮추는 황폐의 화살을 던질 수
+있으며, 음에너지 화살이 더 강해진다.
+%%%%
+#ko-verified: 0.35.0
+Dis destruction mutation
+
+파괴의 해방 능력이 디스의 힘으로 강화되었다. 음에너지 대신 부식성 산과 금속 파편 화살을 던질 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Mark of the Tyrant mutation
+
+지옥의 하인이 더 오래 머물며, 기원술이 아주 높으면 (추가 신앙심을 들여) 더 강한 하인을 소환할 수 있다. 적을
+죽이면 무작위 하인 하나가 가속, 힘, 재생, 총명 중 하나를 얻을 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Mark of Carnage mutation
+
+지옥의 하인이 이제 당신 근처가 아니라 무작위 적 옆에 소환된다. 나타날 때 당신 고유의 파괴의 힘으로 폭발을
+일으킨다(당신이나 다른 아군은 다치지 않는다).
+
+(당신의 하인은
+{{
+    if you.get_base_mutation_level("Dis destruction") == 1 then
+        return "산성이나 금속 파편"
+    elseif you.get_base_mutation_level("Tartarus destruction") == 1 then
+        return "음에너지나 황폐"
+    elseif you.get_base_mutation_level("Gehenna destruction") == 1 then
+        return "화염이나 용암"
+    elseif you.get_base_mutation_level("Cocytus destruction") == 1 then
+        return "냉기나 얼음"
+    end
+}} 폭발을 일으킨다.)
+%%%%
+#ko-verified: 0.35.0
+Mark of the Legion mutation
+
+지옥의 하인 능력이 지옥의 군단으로 바뀌어, 시간이 지나며 작은 악마 군대를 불러낼 수 있다. 하나하나는 오래가지
+못하지만 상태가 이어지는 동안 그 수는 끝이 없으며, 결코 당신에게 적대하지 않는다.
+
+또한 소환한 아군을 통해 마클렙의 파괴를 해방해도 그들은 다치지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Mark of Annihilation mutation
+
+지옥의 하인 능력이 소멸의 구체로 바뀌어, 강렬한 파괴력을 지닌 느린 구체를 던질 수 있다. 구체는 당신 고유의
+파괴의 힘으로 거대한 폭발을 일으킨다.
+
+(당신의 소멸의 구체는
+{{
+    if you.get_base_mutation_level("Dis destruction") == 1 then
+        return "산성이나 금속 파편"
+    elseif you.get_base_mutation_level("Tartarus destruction") == 1 then
+        return "음에너지나 황폐"
+    elseif you.get_base_mutation_level("Gehenna destruction") == 1 then
+        return "화염이나 용암"
+    elseif you.get_base_mutation_level("Cocytus destruction") == 1 then
+        return "냉기나 얼음"
+    end
+}} 폭발을 일으킨다.)
+%%%%
+#ko-verified: 0.35.0
+Mark of Haemoclasm mutation
+
+적을 죽이면 그 적이 낮은 확률로 맹렬한 피와 살점의 비가 되어 폭발해, 희생자의 최대 체력에 비례하는 피해를 인접한
+적에게 준다.
+
+이 폭발로 죽은 적은 언제나 자신도 폭발한다.
+%%%%
+#ko-verified: 0.35.0
+Mark of the Celebrant mutation
+
+체력이 최대 HP의 3분의 1 아래로 떨어질 때마다 지옥의 의식을 치러 근처의 적을 겨냥한 피의 화살을 쏟아 낸다.
+유효한 대상마다 적어도 하나씩 쏘며, 대상이 적으면 더 쏠 수도 있다. 기원술이 화살의 피해를 높이며, 이 화살로
+죽인 적마다 마클렙이 언제나 당신을 회복시켜 준다.
+
+피의 의식을 치른 뒤에는 체력이 완전히 회복될 때까지 다시 치를 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Mark of Execution mutation
+
+살육의 악마 화신이 영혼 속에 잠들어 있다. 근접 공격으로 적을 죽일 때마다 그것이 깨어나, 당신을 감싸는 낫 같은
+칼날의 소용돌이로 나타날 낮은 확률이 있다. 이 칼날은 당신이 공격할 때마다 함께 공격하며, 적의 공격을 피해 낼
+때마다 반격한다.
+
+빙의된 동안에는 적을 향해 빠르게 돌진할 수 있지만, 공격 말고 다른 일을 잠시라도 오래 하면 악마의 존재가 다시
+당신 안에서 잠든다.
+%%%%
+#ko-verified: 0.35.0
+Mark of Atrocity mutation
+
+파괴의 해방을 쉬지 않고 연달아 쓸수록 강해져 피해와 체력 비용이 모두 늘어난다. 네 번 연속으로 쓰면 무작위
+대상을 겨눈 추가 화살을 저절로 마구 쏟아 내고 이 강화는 초기화된다.
+%%%%
+#ko-verified: 0.35.0
+Mark of the Fanatic mutation
+
+살육의 그릇 능력을 준다. 잠시 동안 공격과 방어가 크게 강화된 강력한 악마의 화신으로 변신할 수 있지만, 그 대가로
+나중에 살덩이 도가니로 끌려 내려가 자유를 위해 싸워야 한다.
+%%%%
+#ko-verified: 0.35.0
+renounce potions mutation
+
+크게 다치지 않는 한 전투 중에 물약을 마시지 않는다. 시야에 적이 있는 동안(그리고 그 뒤 몇 턴 동안)에는 HP가
+최대치의 50% 미만이 아니면 아무것도 마실 수 없다.
+%%%%
+#ko-verified: 0.35.0
+renounce scrolls mutation
+
+크게 다치지 않는 한 전투 중에 두루마리를 읽지 않는다. 시야에 적이 있는 동안(그리고 그 뒤 몇 턴 동안)에는 HP가
+최대치의 50% 미만이 아니면 아무것도 읽을 수 없다.
+%%%%
+#ko-verified: 0.35.0
+missing a hand mutation
+
+예전보다 손재주가 훨씬 떨어진다. 양손 무기를 들거나, 방패를 들거나, 보조 손 공격을 하거나, 마법 반지를 한 번에
+둘 이상 낄 수 없다.
+%%%%
+#ko-verified: 0.35.0
+no stealth mutation
+
+은신이 전혀 없다. 몬스터가 당신을 보면 언제나 경계하며, 매우 효과적으로 당신을 추적한다.
+%%%%
+#ko-verified: 0.35.0
+no forms mutation
+
+부적, 물약 등 어떤 수단으로도 스스로 형태를 바꿀 수 없다. 변형 마법봉 같은 효과로 원치 않게 변신할 수는 있다.
+%%%%
+#ko-verified: 0.35.0
+inability to use devices mutation
+
+마도구를 쓸 수 없다. 마법봉과 <input>$cmd[CMD_EVOKE]</input>로 사용하는 대부분의 물건이 여기에 포함되며, 긴
+무기, 부적, 지구라트 조각상은 예외다. 마법 지팡이도 근접 전투에서 훨씬 덜 효과적이 된다.
+%%%%
+#ko-verified: 0.35.0
+hated by all mutation
+
+모두에게 미움을 받아 어떤 수단으로도 일시적이든 영구적이든 아군을 얻을 수 없다. 영체 무기, 파괴의 오브,
+전투 구체처럼 단순하고 생각이 없는 마법 구조물은 영향을 받지 않는다.
+%%%%
+#ko-verified: 0.35.0
+cowardly mutation
+
+위협적인 몬스터를 보면 두려움에 사로잡혀 주문 위력과 근접·원거리 공격으로 몬스터를 처치하는 능력이 떨어진다.
+그런 몬스터를 여럿 한꺼번에 보거나 아주 위협적인 몬스터를 보면 더 심해진다.
+%%%%
+#ko-verified: 0.35.0
+disrupted magic mutation
+
+주문 시전에 실패할 확률이 높다. 이 희생은 단계마다 실패 확률을 더 높인다.
+%%%%
+#ko-verified: 0.35.0
+unskilled mutation
+
+기술을 올리는 데 경험치가 더 든다. 이 희생은 단계마다 기술 비용을 더 늘린다.
+%%%%
+#ko-verified: 0.35.0
+reduced AC mutation
+
+쉽게 얻어맞고 멍들어 방어구의 이점이 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+reduced EV mutation
+
+반사 신경이 느려 적이 당신을 더 쉽게 맞힌다.
+%%%%
+#ko-verified: 0.35.0
+inexperienced mutation
+
+경험이 부족해 27레벨까지 완전히 오를 수 없다.
+%%%%
+#ko-verified: 0.35.0
+missing an eye mutation
+
+눈 하나가 없어 물리 공격과 마법 공격의 명중률이 떨어진다.
+%%%%
+#ko-verified: 0.35.0
+no potions mutation
+
+물약을 마실 수 없다.
+%%%%
+#ko-verified: 0.35.0
+no weapons or thrown items mutation
+
+무기를 들거나 물건을 던질 수 없다.
+%%%%
+#ko-verified: 0.35.0
+no armour mutation
+
+방어구를 입을 수 없다.
+%%%%
+#ko-verified: 0.35.0
+inability to train dodging mutation
+
+회피술 기술이 0이며 수련할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+inability to train armour mutation
+
+갑옷 착용 기술이 0이며 수련할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+no air magic mutation
+
+대기 마법 기술이 0이며 수련할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+no conjurations magic mutation
+
+파괴 마법 기술이 0이며 수련할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+no earth magic mutation
+
+대지 마법 기술이 0이며 수련할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+no fire magic mutation
+
+화염 마법 기술이 0이며 수련할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+no hexes magic mutation
+
+저주 마법 기술이 0이며 수련할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+no ice magic mutation
+
+냉기 마법 기술이 0이며 수련할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+no necromancy magic mutation
+
+강령술 기술이 0이며 수련할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+no alchemy magic mutation
+
+연금술 기술이 0이며 수련할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+no summoning magic mutation
+
+소환 마법 기술이 0이며 수련할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+no translocations magic mutation
+
+공간 마법 기술이 0이며 수련할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+no forgecraft magic mutation
+
+주조 마법 기술이 0이며 수련할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+lethargy bane
+
+땅을 느리게 가로지른다. 새 위치로 움직이는 데 평소보다 시간이 30% 더 든다. 공격이나 주문 시전 같은 다른
+행동에는 영향이 없다.
+%%%%
+#ko-verified: 0.35.0
+heatstroke bane
+
+화염 피해를 받으면 높은 확률로 꽤 오랫동안 느려진다. 이 확률은 현재 화염 저항 단계가 높을수록 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+snow-blindness bane
+
+냉기 피해를 받으면 높은 확률로 꽤 오랫동안 약해지고 눈이 먼다. 이 확률은 현재 냉기 저항 단계가 높을수록 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+electrospasm bane
+
+전기 피해를 받으면 잠시 동안 그 자리에 묶여 움직이지 못할 확률이 있다. 이 확률은 현재 전기 저항 단계가 높을수록
+줄어든다.
+%%%%
+#ko-verified: 0.35.0
+claustrophobia bane
+
+지금 인접해 있는 단단한 지형의 수에 따라 공격의 피해와 명중률, 주문 위력에 불이익을 받는다. (단단한 지형 하나마다
+살상 -2, 주문 위력 -10%.)
+%%%%
+#ko-verified: 0.35.0
+stumbling bane
+
+움직이거나 밀려난 턴에는 회피가 25 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+succour bane
+
+적을 죽일 때마다 근처의 다른 모든 적이 죽은 적의 최대 체력의 상당 부분만큼 회복된다.
+%%%%
+#ko-verified: 0.35.0
+multiplicity bane
+
+시야 안의 적이 매 턴 낮은 확률로 자신의 복제를 여럿 만든다. 복제는 아주 연약하고 공격과 주문의 피해가 적지만,
+저절로 사라지지 않는다.
+%%%%
+#ko-verified: 0.35.0
+dilettante bane
+
+(이 재앙에 걸린 시점에) 가장 높은 무기 기술이 50% 줄고, 마법 계열, 기원술, 마도구술 가운데 가장 높은 두 기술이
+25% 줄었다.
+%%%%
+#ko-verified: 0.35.0
+paradox bane
+
+몬스터를 처음 발견할 때마다 그 몬스터가 역설의 손길을 받을 확률이 있다. 그러면 다중 공격을 타고난 능력처럼 쓸 수
+있게 된다(그 뒤 낮은 확률로 무작위로 단거리 순간이동도 한다).
+%%%%
+#ko-verified: 0.35.0
+warding bane
+
+마주치는 적 무리가 수호를 지닐 수 있다. 수호를 지닌 적은 지금 인접해 있지 않은 출처의 피해를 모두 받지 않는다
+(구름을 만든 자가 인접해 있지 않으면 구름도 포함).
+%%%%
+#ko-verified: 0.35.0
+hunted bane
+
+적이 당신을 노리고 몬스터를 소환하면 대개 소환자가 아니라 당신 옆에 나타난다. 지속 시간도 늘어나며, 당신이 어디로
+달아나든 결코 위치를 놓치지 않는다.
+%%%%
+#ko-verified: 0.35.0
+mortality bane
+
+크게 다치고 혼자일 때 사신이 당신을 데리러 올 수 있다. 사신은 인접하지 않은 출처의 피해에 모두 면역이며, 경험
+레벨이 14 미만이면 느리기도 하다. 경험 레벨이 높으면 사신이 한꺼번에 여럿 나타날 수 있다.
+
+이 재앙이 풀리면 이렇게 소환된 사신은 모두 즉시 사라진다.
+%%%%
