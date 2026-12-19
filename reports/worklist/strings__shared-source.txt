@@ -1,0 +1,3 @@
+untranslated	For earlier changes, see changelog.txt in the docs/ directory.
+untranslated	For a list of changes, see changelog.txt in the docs/ directory.
+untranslated	For full 16-colour-mode, try setting a better TERM value than `xterm`, e.g. `xterm-256color` (most terminals) or `putty-256color` (for PuTTY).

@@ -1,0 +1,777 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/nouns-unrands.txt
+%%%%
+#ko-verified: 0.35.0
+singing sword
+
+노래하는 검
+%%%%
+#ko-verified: 0.35.0
+wrath of trog
+
+트로그의 분노
+%%%%
+#ko-verified: 0.35.0
+mace of variability
+
+변덕의 메이스
+%%%%
+#ko-verified: 0.35.0
+partisan of prune
+
+가지의 파르티잔
+%%%%
+#ko-verified: 0.35.0
+sword of power
+
+힘의 검
+%%%%
+#ko-verified: 0.35.0
+staff of olgreb
+
+올그렙의 지팡이
+%%%%
+#ko-verified: 0.35.0
+crystal ball of wucad mu
+
+우카드 무의 수정 구슬
+%%%%
+#ko-verified: 0.35.0
+vampire's tooth
+
+뱀파이어의 송곳니
+%%%%
+#ko-verified: 0.35.0
+scythe of curses
+
+저주의 낫
+%%%%
+#ko-verified: 0.35.0
+sceptre of torment
+
+고문의 홀
+%%%%
+#ko-verified: 0.35.0
+sword of zonguldrok
+
+존굴드록의 검
+%%%%
+#ko-verified: 0.35.0
+sword of cerebov
+
+케레보프의 검
+%%%%
+#ko-verified: 0.35.0
+great serpentine sword
+
+뱀처럼 굽은 대검
+%%%%
+#ko-verified: 0.35.0
+orb of dispater
+
+디스파테르의 오브
+%%%%
+#ko-verified: 0.35.0
+sceptre of asmodeus
+
+아스모데우스의 홀
+%%%%
+#ko-verified: 0.35.0
+ruby sceptre
+
+루비 홀
+%%%%
+#ko-verified: 0.35.0
+faerie dragon scales
+
+요정 드래곤 비늘
+%%%%
+#ko-verified: 0.35.0
+demon blade "bloodbane"
+
+악마의 검 "블러드베인"
+%%%%
+#ko-verified: 0.35.0
+scimitar of flaming death
+
+불타는 죽음의 시미터
+%%%%
+#ko-verified: 0.35.0
+eveningstar "brilliance"
+
+이브닝스타 "광휘"
+%%%%
+#ko-verified: 0.35.0
+demon blade "leech"
+
+악마의 검 "거머리"
+%%%%
+#ko-verified: 0.35.0
+dagger of chilly death
+
+서늘한 죽음의 단검
+%%%%
+#ko-verified: 0.35.0
+dagger "morg"
+
+단검 "모르그"
+%%%%
+#ko-verified: 0.35.0
+scythe "finisher"
+
+낫 "마무리꾼"
+%%%%
+#ko-verified: 0.35.0
+greatsling "punk"
+
+대형 투석구 "펑크"
+%%%%
+#ko-verified: 0.35.0
+longbow "zephyr"
+
+장궁 "제피로스"
+%%%%
+#ko-verified: 0.35.0
+giant club "skullcrusher"
+
+거인의 곤봉 "해골 분쇄자"
+%%%%
+#ko-verified: 0.35.0
+glaive of the guard
+
+수호의 글레이브
+%%%%
+#ko-verified: 0.35.0
+zealot's sword
+
+광신자의 검
+%%%%
+#ko-verified: 0.35.0
+arbalest "damnation"
+
+아르발레스트 "천벌"
+%%%%
+#ko-verified: 0.35.0
+sword of the dread knight
+
+공포의 기사의 검
+%%%%
+#ko-verified: 0.35.0
+morningstar "eos"
+
+모닝스타 "에오스"
+%%%%
+#ko-verified: 0.35.0
+spear of the botono
+
+보토노의 창
+%%%%
+#ko-verified: 0.35.0
+trident of the octopus king
+
+문어 왕의 삼지창
+%%%%
+#ko-verified: 0.35.0
+mithril axe "arga"
+
+미스릴 도끼 "아르가"
+%%%%
+#ko-verified: 0.35.0
+elemental staff
+
+원소의 지팡이
+%%%%
+#ko-verified: 0.35.0
+heavy crossbow "sniper"
+
+중석궁 "저격수"
+%%%%
+#ko-verified: 0.35.0
+longbow "piercer"
+
+장궁 "관통자"
+%%%%
+#ko-verified: 0.35.0
+blowgun of the assassin
+
+암살자의 취관
+%%%%
+#ko-verified: 0.35.0
+lance "wyrmbane"
+
+창 "용사냥꾼"
+%%%%
+#ko-verified: 0.35.0
+spriggan's knife
+
+스프리건의 칼
+%%%%
+#ko-verified: 0.35.0
+plutonium sword
+
+플루토늄 검
+%%%%
+#ko-verified: 0.35.0
+great mace "undeadhunter"
+
+대형 메이스 "언데드 사냥꾼"
+%%%%
+#ko-verified: 0.35.0
+whip "snakebite"
+
+채찍 "뱀의 이빨"
+%%%%
+#ko-verified: 0.35.0
+knife of accuracy
+
+정확성의 칼
+%%%%
+#ko-verified: 0.35.0
+captain's cutlass
+
+선장의 커틀러스
+%%%%
+#ko-verified: 0.35.0
+storm bow
+
+폭풍의 활
+%%%%
+#ko-verified: 0.35.0
+tower shield of ignorance
+
+무지의 타워 실드
+%%%%
+#ko-verified: 0.35.0
+robe of augmentation
+
+강화의 로브
+%%%%
+#ko-verified: 0.35.0
+cloak of the thief
+
+도둑의 망토
+%%%%
+#ko-verified: 0.35.0
+tower shield "bullseye"
+
+타워 실드 "과녁"
+%%%%
+#ko-verified: 0.35.0
+crown of dyrovepreva
+
+디로베프레바의 왕관
+%%%%
+#ko-verified: 0.35.0
+hat of the bear spirit
+
+곰 정령의 모자
+%%%%
+#ko-verified: 0.35.0
+robe of misfortune
+
+불운의 로브
+%%%%
+#ko-verified: 0.35.0
+cloak of flash
+
+섬광의 망토
+%%%%
+#ko-verified: 0.35.0
+hood of the assassin
+
+암살자의 두건
+%%%%
+#ko-verified: 0.35.0
+lear's hauberk
+
+리어의 쇠사슬 갑옷
+%%%%
+#ko-verified: 0.35.0
+skin of zhor
+
+조르의 가죽
+%%%%
+#ko-verified: 0.35.0
+salamander hide armour
+
+도롱뇽 가죽 갑옷
+%%%%
+#ko-verified: 0.35.0
+gauntlets of war
+
+전쟁의 건틀릿
+%%%%
+#ko-verified: 0.35.0
+shield of resistance
+
+저항의 방패
+%%%%
+#ko-verified: 0.35.0
+robe of folly
+
+어리석음의 로브
+%%%%
+#ko-verified: 0.35.0
+maxwell's patent armour
+
+맥스웰의 특허 갑옷
+%%%%
+#ko-verified: 0.35.0
+mask of the dragon
+
+드래곤의 가면
+%%%%
+#ko-verified: 0.35.0
+robe of night
+
+밤의 로브
+%%%%
+#ko-verified: 0.35.0
+scales of the dragon king
+
+드래곤 왕의 비늘
+%%%%
+#ko-verified: 0.35.0
+hat of the alchemist
+
+연금술사의 모자
+%%%%
+#ko-verified: 0.35.0
+fencer's gloves
+
+검객의 장갑
+%%%%
+#ko-verified: 0.35.0
+cloak of starlight
+
+별빛의 망토
+%%%%
+#ko-verified: 0.35.0
+ratskin cloak
+
+쥐 가죽 망토
+%%%%
+#ko-verified: 0.35.0
+shield of the gong
+
+징의 방패
+%%%%
+#ko-verified: 0.35.0
+amulet of the air
+
+대기의 목걸이
+%%%%
+#ko-verified: 0.35.0
+ring of shadows
+
+그림자의 반지
+%%%%
+#ko-verified: 0.35.0
+amulet of cekugob
+
+체쿠곱의 목걸이
+%%%%
+#ko-verified: 0.35.0
+amulet of tranquillity
+
+평온의 목걸이
+%%%%
+#ko-verified: 0.35.0
+necklace of bloodlust
+
+피의 갈증의 목걸이
+%%%%
+#ko-verified: 0.35.0
+ring of the hare
+
+토끼의 반지
+%%%%
+#ko-verified: 0.35.0
+ring of the tortoise
+
+거북의 반지
+%%%%
+#ko-verified: 0.35.0
+ring of the mage
+
+마법사의 반지
+%%%%
+#ko-verified: 0.35.0
+brooch of shielding
+
+방어의 브로치
+%%%%
+#ko-verified: 0.35.0
+robe of clouds
+
+구름의 로브
+%%%%
+#ko-verified: 0.35.0
+hat of pondering
+
+사색의 모자
+%%%%
+#ko-verified: 0.35.0
+obsidian axe
+
+흑요석 도끼
+%%%%
+#ko-verified: 0.35.0
+lightning scales
+
+번개 비늘
+%%%%
+#ko-verified: 0.35.0
+black knight's barding
+
+흑기사의 마갑
+%%%%
+#ko-verified: 0.35.0
+amulet of vitality
+
+활력의 목걸이
+%%%%
+#ko-verified: 0.35.0
+autumn katana
+
+가을 카타나
+%%%%
+#ko-verified: 0.35.0
+shillelagh "devastator"
+
+몽둥이 "파괴자"
+%%%%
+#ko-verified: 0.35.0
+dragonskin cloak
+
+드래곤 가죽 망토
+%%%%
+#ko-verified: 0.35.0
+opalescent scaly cloak
+
+유백색 비늘 망토
+%%%%
+#ko-verified: 0.35.0
+ring of the octopus king
+
+문어 왕의 반지
+%%%%
+#ko-verified: 0.35.0
+axe of woe
+
+비애의 도끼
+%%%%
+#ko-verified: 0.35.0
+moon troll leather armour
+
+달 트롤 가죽 갑옷
+%%%%
+#ko-verified: 0.35.0
+macabre finger necklace
+
+섬뜩한 손가락 목걸이
+%%%%
+#ko-verified: 0.35.0
+boots of the spider
+
+거미의 장화
+%%%%
+#ko-verified: 0.35.0
+dark maul
+
+어둠의 망치
+%%%%
+#ko-verified: 0.35.0
+hat of the high council
+
+고등 평의회의 모자
+%%%%
+#ko-verified: 0.35.0
+arc blade
+
+아크 블레이드
+%%%%
+#ko-verified: 0.35.0
+demon whip "spellbinder"
+
+악마 채찍 "마법 속박자"
+%%%%
+#ko-verified: 0.35.0
+lajatang of order
+
+질서의 라자탕
+%%%%
+#ko-verified: 0.35.0
+great mace "firestarter"
+
+대형 메이스 "불씨꾼"
+%%%%
+#ko-verified: 0.35.0
+orange crystal plate armour
+
+주황 수정 판금 갑옷
+%%%%
+#ko-verified: 0.35.0
+majin-bo
+
+마진보
+%%%%
+#ko-verified: 0.35.0
+pair of quick blades "gyre" and "gimble"
+
+퀵 블레이드 한 쌍 "자이어"와 "김블"
+%%%%
+#ko-verified: 0.35.0
+maxwell's etheric cage
+
+맥스웰의 에테르 우리
+%%%%
+#ko-verified: 0.35.0
+crown of eternal torment
+
+영원한 고문의 왕관
+%%%%
+#ko-verified: 0.35.0
+robe of vines
+
+덩굴의 로브
+%%%%
+#ko-verified: 0.35.0
+kryia's mail coat
+
+크리야의 사슬 외투
+%%%%
+#ko-verified: 0.35.0
+frozen axe "frostbite"
+
+얼어붙은 도끼 "동상"
+%%%%
+#ko-verified: 0.35.0
+armour of talos
+
+탈로스의 갑옷
+%%%%
+#ko-verified: 0.35.0
+warlock's mirror
+
+흑마법사의 거울
+%%%%
+#ko-verified: 0.35.0
+amulet of invisibility
+
+투명의 목걸이
+%%%%
+#ko-verified: 0.35.0
+maxwell's thermic engine
+
+맥스웰의 열기관
+%%%%
+#ko-verified: 0.35.0
+demon trident "rift"
+
+악마의 삼지창 "균열"
+%%%%
+#ko-verified: 0.35.0
+sphere of battle
+
+전투의 구체
+%%%%
+#ko-verified: 0.35.0
+cigotuvi's embrace
+
+치고투비의 포옹
+%%%%
+#ko-verified: 0.35.0
+seven-league boots
+
+일곱 리그 장화
+%%%%
+#ko-verified: 0.35.0
+mad mage's maulers
+
+미친 마법사의 강타 장갑
+%%%%
+#ko-verified: 0.35.0
+dreamshard necklace
+
+꿈조각 목걸이
+%%%%
+#ko-verified: 0.35.0
+delatra's gloves
+
+델라트라의 장갑
+%%%%
+#ko-verified: 0.35.0
+woodcutter's axe
+
+나무꾼의 도끼
+%%%%
+#ko-verified: 0.35.0
+throatcutter
+
+목 따는 칼
+%%%%
+#ko-verified: 0.35.0
+staff of the meek
+
+온순한 자의 지팡이
+%%%%
+#ko-verified: 0.35.0
+trishula "condemnation"
+
+트리슐라 "단죄"
+%%%%
+#ko-verified: 0.35.0
+amulet of elemental vulnerability
+
+원소 취약의 목걸이
+%%%%
+#ko-verified: 0.35.0
+mountain boots
+
+산악 장화
+%%%%
+#ko-verified: 0.35.0
+lochaber axe
+
+로카버 도끼
+%%%%
+#ko-verified: 0.35.0
+hermit's pendant
+
+은자의 펜던트
+%%%%
+#ko-verified: 0.35.0
+slick slippers
+
+미끄러운 슬리퍼
+%%%%
+#ko-verified: 0.35.0
+consecrated labrys
+
+축성된 라브리스
+%%%%
+#ko-verified: 0.35.0
+toga "victory"
+
+토가 "승리"
+%%%%
+#ko-verified: 0.35.0
+storm queen's shield
+
+폭풍 여왕의 방패
+%%%%
+#ko-verified: 0.35.0
+dreamdust necklace
+
+꿈가루 목걸이
+%%%%
+#ko-verified: 0.35.0
+hand cannon "mule"
+
+핸드 캐넌 "노새"
+%%%%
+#ko-verified: 0.35.0
+gloves of the gadgeteer
+
+기계공의 장갑
+%%%%
+#ko-verified: 0.35.0
+charlatan's orb
+
+사기꾼의 오브
+%%%%
+#ko-verified: 0.35.0
+justicar's regalia
+
+심판관의 예복
+%%%%
+#ko-verified: 0.35.0
+skull of zonguldrok
+
+존굴드록의 해골
+%%%%
+#ko-verified: 0.35.0
+fungal fisticloak
+
+균류 주먹 망토
+%%%%
+#ko-verified: 0.35.0
+crown of vainglory
+
+허영의 왕관
+%%%%
+#ko-verified: 0.35.0
+scarf of invisibility
+
+투명의 스카프
+%%%%
+#ko-verified: 0.35.0
+swamp witch's dragon scales
+
+늪 마녀의 드래곤 비늘
+%%%%
+#ko-verified: 0.35.0
+athame "fimbulwinter"
+
+아타메 "핌불베트르"
+%%%%
+#ko-verified: 0.35.0
+fire dragon occultist's scales
+
+화염 드래곤 비술사의 비늘
+%%%%
+#ko-verified: 0.35.0
+ice dragon arcanist's scales
+
+얼음 드래곤 마도사의 비늘
+%%%%
+#ko-verified: 0.35.0
+giant spiked club "carina at dusk"
+
+거인의 가시 곤봉 "황혼의 카리나"
+%%%%
+#ko-verified: 0.35.0
+coolibah bardiche
+
+쿨리바 바르디슈
+%%%%
+#ko-verified: 0.35.0
+staff of five virtues
+
+다섯 덕목의 지팡이
+%%%%
+#ko-verified: 0.35.0
+stagehand's sword
+
+무대 담당의 검
+%%%%
+#ko-verified: 0.35.0
+hana's scimitar
+
+하나의 시미터
+%%%%
+#ko-verified: 0.35.0
+arcane splint mail
+
+비전 판금 갑옷
+%%%%
+#ko-verified: 0.35.0
+bone dragon armour
+
+뼈 드래곤 갑옷
+%%%%
+#ko-verified: 0.35.0
+forgewarden's cuirass
+
+단조 감시자의 흉갑
+%%%%
+#ko-verified: 0.35.0
+ghost crab claws
+
+유령 게 집게발
+%%%%
+#ko-verified: 0.35.0
+boreal bulwark
+
+북방의 방벽
+%%%%

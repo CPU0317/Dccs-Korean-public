@@ -12,6 +12,7 @@
 #      translations/ko/descript  -> dat/descript/ko   (upstream ko deleted first)
 #      translations/ko/database  -> dat/database/ko
 #      translations/ko/strings   -> dat/strings/ko
+# 4b. install the Korean manual and quick-start guide into docs/
 # 5. install the Korean font into contrib/fonts
 #
 # The original under upstream/ is never modified. Re-running rebuilds the
@@ -60,6 +61,23 @@ for f in "$SRC"/dat/database/ko/*.txt; do
     [ -e "$f" ] || continue
     [ -e "$SRC/dat/database/$(basename "$f")" ] || { echo "stray $f" >&2; exit 1; }
 done
+
+# --- 4b. Korean docs (manual and quick-start guide) ------------------------
+# The in-game help reads docs/crawl_manual.txt and docs/quickstart.txt. The
+# Makefile would rebuild crawl_manual.txt with util/unrest.pl, which wraps
+# by bytes and breaks Korean lines, so the .txt files are written here,
+# after the sources, and are newer than them: make leaves them alone.
+DOCS="$BUILD/crawl-ref/docs"
+if [ -f "$ROOT/translations/ko/docs/crawl_manual.rst" ]; then
+    cp "$ROOT/translations/ko/docs/crawl_manual.rst" "$DOCS/crawl_manual.rst"
+    python3 "$ROOT/tools/unrest_ko.py" --ko \
+        < "$DOCS/crawl_manual.rst" > "$DOCS/crawl_manual.txt"
+fi
+if [ -f "$ROOT/translations/ko/docs/quickstart.md" ]; then
+    cp "$ROOT/translations/ko/docs/quickstart.md" "$DOCS/quickstart.md"
+    cp "$DOCS/quickstart.md" "$DOCS/quickstart.txt"
+fi
+touch "$DOCS/crawl_manual.txt" "$DOCS/quickstart.txt" 2>/dev/null || true
 
 # --- 5. font ---------------------------------------------------------------
 mkdir -p "$SRC/contrib/fonts"

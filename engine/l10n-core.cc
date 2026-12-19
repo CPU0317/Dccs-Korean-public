@@ -856,6 +856,28 @@ std::string Catalog::translate_fragment(const std::string &frag, int depth) cons
     std::string r = translate_impl(frag, depth);
     if (r != frag)
         return r;
+    // DCSS-Korean: a list cut at the end of a screen line keeps its comma
+    // ("fleshless physiology, stone body,").
+    if (frag.size() > 2 && frag.back() == ','
+        && frag.find(", ") != std::string::npos)
+    {
+        const std::string head = frag.substr(0, frag.size() - 1);
+        const std::string t = translate_fragment(head, depth + 1);
+        if (t != head)
+            return t + ",";
+    }
+    // a mutation level after its name ("tough skin 2")
+    {
+        size_t k = frag.size();
+        while (k > 0 && isdigit(static_cast<unsigned char>(frag[k - 1])))
+            --k;
+        if (k > 1 && k < frag.size() && frag[k - 1] == ' ')
+        {
+            auto nn = nouns_.find(lower(frag.substr(0, k - 1)));
+            if (nn != nouns_.end())
+                return nn->second + frag.substr(k - 1);
+        }
+    }
     // DCSS-Korean: "a bat and a rat", "a bat, a rat and a goblin"
     // or a plain comma list ("constriction, wandering")
     const size_t and_at = frag.rfind(" and ");
@@ -1146,6 +1168,16 @@ std::string Catalog::translate_item(const std::string &frag) const
         {
             const std::string inner = s.substr(lp + 2, s.size() - lp - 3);
             std::string st = noun(s.substr(lp + 1));
+            // a place in parentheses: "rune of Zot (the Swamp)"
+            if (st.empty() && !inner.empty())
+            {
+                std::string in = inner;
+                if (in.compare(0, 4, "the ") == 0)
+                    in = in.substr(4);
+                const std::string place = noun(in);
+                if (!place.empty())
+                    st = "(" + place + ")";
+            }
             // wand charges "(5)" stay as they are
             if (st.empty() && !inner.empty()
                 && inner.find_first_not_of("0123456789") == std::string::npos)

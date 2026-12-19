@@ -1,0 +1,727 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/nouns-statuses.txt
+%%%%
+#ko-verified: 0.35.0
+berserking
+
+광폭화 중
+%%%%
+#ko-verified: 0.35.0
+on berserk cooldown
+
+광폭화 재사용 대기
+%%%%
+#ko-verified: 0.35.0
+short of breath
+
+숨 고르는 중
+%%%%
+#ko-verified: 0.35.0
+brilliant
+
+총명함
+%%%%
+#ko-verified: 0.35.0
+death channelling
+
+죽음 흡수 중
+%%%%
+#ko-verified: 0.35.0
+vitalised
+
+활력 충전
+%%%%
+#ko-verified: 0.35.0
+divinely vigorous
+
+신성한 활력
+%%%%
+#ko-verified: 0.35.0
+exhausted
+
+탈진
+%%%%
+#ko-verified: 0.35.0
+ice-armoured
+
+얼음 갑옷 두름
+%%%%
+#ko-verified: 0.35.0
+fiery-armoured
+
+불꽃 갑옷 두름
+%%%%
+#ko-verified: 0.35.0
+on fire
+
+불붙음
+%%%%
+#ko-verified: 0.35.0
+mighty
+
+강력함
+%%%%
+#ko-verified: 0.35.0
+fragile (+50% incoming damage)
+
+허약 (받는 피해 +50%)
+%%%%
+#ko-verified: 0.35.0
+calling ooze
+
+진흙 부르는 중
+%%%%
+#ko-verified: 0.35.0
+sleeping
+
+잠듦
+%%%%
+#ko-verified: 0.35.0
+unswift
+
+느려짐
+%%%%
+#ko-verified: 0.35.0
+in death's door
+
+죽음의 문턱
+%%%%
+#ko-verified: 0.35.0
+on death's door cooldown
+
+죽음의 문턱 재사용 대기
+%%%%
+#ko-verified: 0.35.0
+silenced
+
+침묵
+%%%%
+#ko-verified: 0.35.0
+afraid
+
+겁먹음
+%%%%
+#ko-verified: 0.35.0
+in a vortex
+
+소용돌이 속
+%%%%
+#ko-verified: 0.35.0
+raining reagents
+
+시약 비 내림
+%%%%
+#ko-verified: 0.35.0
+chanting a vengeful prayer
+
+복수의 기도 영창 중
+%%%%
+#ko-verified: 0.35.0
+enshackling
+
+족쇄 채우는 중
+%%%%
+#ko-verified: 0.35.0
+liquefying
+
+액화 중
+%%%%
+#ko-verified: 0.35.0
+heroic
+
+영웅적
+%%%%
+#ko-verified: 0.35.0
+finesse-ful
+
+정교함
+%%%%
+#ko-verified: 0.35.0
+on vortex cooldown
+
+소용돌이 재사용 대기
+%%%%
+#ko-verified: 0.35.0
+disjoining
+
+분해 중
+%%%%
+#ko-verified: 0.35.0
+marked
+
+표식 붙음
+%%%%
+#ko-verified: 0.35.0
+fugue
+
+둔주
+%%%%
+#ko-verified: 0.35.0
+weakened
+
+약화
+%%%%
+#ko-verified: 0.35.0
+untranslocatable
+
+전이 불가
+%%%%
+#ko-verified: 0.35.0
+immotile
+
+이동 불가
+%%%%
+#ko-verified: 0.35.0
+no stairs
+
+계단 이용 불가
+%%%%
+#ko-verified: 0.35.0
+enlightened
+
+깨달음
+%%%%
+#ko-verified: 0.35.0
+radiating poison
+
+독 발산 중
+%%%%
+#ko-verified: 0.35.0
+reciting
+
+낭송 중
+%%%%
+#ko-verified: 0.35.0
+on recite cooldown
+
+낭송 재사용 대기
+%%%%
+#ko-verified: 0.35.0
+fire vulnerable
+
+불 취약
+%%%%
+#ko-verified: 0.35.0
+spiked
+
+가시 돋음
+%%%%
+#ko-verified: 0.35.0
+poison vulnerable
+
+독 취약
+%%%%
+#ko-verified: 0.35.0
+portalling projectiles
+
+투사체 차원문
+%%%%
+#ko-verified: 0.35.0
+forested
+
+숲 소환 중
+%%%%
+#ko-verified: 0.35.0
+calling dragons
+
+용 부르는 중
+%%%%
+#ko-verified: 0.35.0
+on dragon call cooldown
+
+용 부르기 재사용 대기
+%%%%
+#ko-verified: 0.35.0
+protected from fire
+
+불에서 보호됨
+%%%%
+#ko-verified: 0.35.0
+protected from cold
+
+냉기에서 보호됨
+%%%%
+#ko-verified: 0.35.0
+protected from electricity
+
+전기에서 보호됨
+%%%%
+#ko-verified: 0.35.0
+protected from physical damage
+
+물리 피해에서 보호됨
+%%%%
+#ko-verified: 0.35.0
+horrified
+
+공포에 질림
+%%%%
+#ko-verified: 0.35.0
+ephemerally shielded
+
+덧없는 방패
+%%%%
+#ko-verified: 0.35.0
+ambrosia-drunk
+
+암브로시아에 취함
+%%%%
+#ko-verified: 0.35.0
+channelling
+
+흡수 중
+%%%%
+#ko-verified: 0.35.0
+oblivion-hounded
+
+망각 사냥개에 쫓김
+%%%%
+#ko-verified: 0.35.0
+vertiginous
+
+현기증
+%%%%
+#ko-verified: 0.35.0
+sanguine armoured
+
+피의 갑옷 두름
+%%%%
+#ko-verified: 0.35.0
+under a protective aura
+
+보호의 기운 아래
+%%%%
+#ko-verified: 0.35.0
+unable to hop
+
+도약 불가
+%%%%
+#ko-verified: 0.35.0
+blinkbolt cooldown
+
+점멸 탄 재사용 대기
+%%%%
+#ko-verified: 0.35.0
+attractive
+
+끌어당김
+%%%%
+#ko-verified: 0.35.0
+elixired
+
+영약 효과
+%%%%
+#ko-verified: 0.35.0
+on word of chaos cooldown
+
+혼돈의 말 재사용 대기
+%%%%
+#ko-verified: 0.35.0
+unable to cast spells
+
+주문 시전 불가
+%%%%
+#ko-verified: 0.35.0
+rising
+
+떠오르는 중
+%%%%
+#ko-verified: 0.35.0
+on blink cooldown
+
+점멸 재사용 대기
+%%%%
+#ko-verified: 0.35.0
+on gavotte cooldown
+
+가보트 재사용 대기
+%%%%
+#ko-verified: 0.35.0
+on hellfire mortar cooldown
+
+지옥불 박격포 재사용 대기
+%%%%
+#ko-verified: 0.35.0
+animating dead
+
+시체 되살리는 중
+%%%%
+#ko-verified: 0.35.0
+on siphon cooldown
+
+흡수 재사용 대기
+%%%%
+#ko-verified: 0.35.0
+on bloodrite cooldown
+
+피의 의식 재사용 대기
+%%%%
+#ko-verified: 0.35.0
+on swarm cooldown
+
+무리 소환 재사용 대기
+%%%%
+#ko-verified: 0.35.0
+on stardust cooldown
+
+별가루 재사용 대기
+%%%%
+#ko-verified: 0.35.0
+on mesmerism cooldown
+
+매혹 재사용 대기
+%%%%
+#ko-verified: 0.35.0
+on lithotoxin cooldown
+
+석화독 재사용 대기
+%%%%
+#ko-verified: 0.35.0
+on eeljolt cooldown
+
+장어 전격 재사용 대기
+%%%%
+#ko-verified: 0.35.0
+jinxed
+
+징크스 걸림
+%%%%
+#ko-verified: 0.35.0
+unable to call your familiar
+
+사역마 소환 불가
+%%%%
+#ko-verified: 0.35.0
+nightfall
+
+해 질 녘
+%%%%
+#ko-verified: 0.35.0
+blinded
+
+눈멂
+%%%%
+#ko-verified: 0.35.0
+unleashing the legion
+
+군단 풀어놓는 중
+%%%%
+#ko-verified: 0.35.0
+surrounded by blades
+
+칼날에 둘러싸임
+%%%%
+#ko-verified: 0.35.0
+growing destruction
+
+커지는 파괴
+%%%%
+#ko-verified: 0.35.0
+blinking rapidly
+
+빠르게 점멸 중
+%%%%
+#ko-verified: 0.35.0
+making a cacophony
+
+소음 내는 중
+%%%%
+#ko-verified: 0.35.0
+enkindled
+
+불타오름
+%%%%
+#ko-verified: 0.35.0
+catalyst
+
+촉매
+%%%%
+#ko-verified: 0.35.0
+shroud timeout
+
+장막 대기
+%%%%
+#ko-verified: 0.35.0
+full of bloodlust
+
+피에 굶주림
+%%%%
+#ko-verified: 0.35.0
+parry
+
+받아넘기기
+%%%%
+#ko-verified: 0.35.0
+engorged
+
+배부름
+%%%%
+#ko-verified: 0.35.0
+ready to rush forward
+
+돌진 준비
+%%%%
+#ko-verified: 0.35.0
+on sirocco cooldown
+
+열풍 재사용 대기
+%%%%
+#ko-verified: 0.35.0
+insubstantial
+
+실체 없음
+%%%%
+#ko-verified: 0.35.0
+extra reach
+
+사거리 증가
+%%%%
+#ko-verified: 0.35.0
+irate
+
+격분
+%%%%
+#ko-verified: 0.35.0
+rampage 7
+
+돌격 7
+%%%%
+#ko-verified: 0.35.0
+perfectly disguised
+
+완벽한 변장
+%%%%
+#ko-verified: 0.35.0
+stumbling
+
+비틀거림
+%%%%
+#ko-verified: 0.35.0
+on second wind cooldown
+
+재기 재사용 대기
+%%%%
+#ko-verified: 0.35.0
+gold aura
+
+황금 기운
+%%%%
+#ko-verified: 0.35.0
+spewing sludge
+
+진창 토하는 중
+%%%%
+#ko-verified: 0.35.0
+freezing walls
+
+얼어붙는 벽
+%%%%
+#ko-verified: 0.35.0
+in a heavenly storm
+
+천상의 폭풍 속
+%%%%
+#ko-verified: 0.35.0
+phalanx barrier
+
+방진 장벽
+%%%%
+#ko-verified: 0.35.0
+ooze regen
+
+진흙 재생
+%%%%
+#ko-verified: 0.35.0
+lit torch
+
+횃불 켬
+%%%%
+#ko-verified: 0.35.0
+unable to drink
+
+마시기 불가
+%%%%
+#ko-verified: 0.35.0
+mesmerised
+
+매혹됨
+%%%%
+#ko-verified: 0.35.0
+peeking
+
+엿보는 중
+%%%%
+#ko-verified: 0.35.0
+wreathed by umbra
+
+그늘에 휩싸임
+%%%%
+#ko-verified: 0.35.0
+held
+
+붙잡힘
+%%%%
+#ko-verified: 0.35.0
+slowed movement
+
+이동 느려짐
+%%%%
+#ko-verified: 0.35.0
+studying
+
+연구 중
+%%%%
+#ko-verified: 0.35.0
+constricted (roots)
+
+조여짐 (뿌리)
+%%%%
+#ko-verified: 0.35.0
+constricted (zombie hands)
+
+조여짐 (좀비 손)
+%%%%
+#ko-verified: 0.35.0
+constricted
+
+조여짐
+%%%%
+#ko-verified: 0.35.0
+flooded lungs
+
+폐에 물 참
+%%%%
+#ko-verified: 0.35.0
+extremely drained
+
+극심한 기력 소모
+%%%%
+#ko-verified: 0.35.0
+very heavily drained
+
+매우 심한 기력 소모
+%%%%
+#ko-verified: 0.35.0
+overwhelmed with horror
+
+공포에 압도됨
+%%%%
+#ko-verified: 0.35.0
+extremely horrified
+
+극도의 공포
+%%%%
+#ko-verified: 0.35.0
+duelling
+
+결투 중
+%%%%
+#ko-verified: 0.35.0
+inugami summoned
+
+이누가미 소환됨
+%%%%
+#ko-verified: 0.35.0
+unable to read
+
+읽기 불가
+%%%%
+#ko-verified: 0.35.0
+fire susceptible
+
+불에 약함
+%%%%
+#ko-verified: 0.35.0
+teleporting to hostiles
+
+적에게 순간이동 중
+%%%%
+#ko-verified: 0.35.0
+slimy shroud
+
+점액 장막
+%%%%
+#ko-verified: 0.35.0
+on disguise cooldown
+
+변장 재사용 대기
+%%%%
+#ko-verified: 0.35.0
+missing status
+
+상태 없음
+%%%%
+#ko-verified: 0.35.0
+bezotted
+
+조트에 홀림
+%%%%
+#ko-verified: 0.35.0
+revving
+
+가속 중
+%%%%
+#ko-verified: 0.35.0
+revved
+
+가속됨
+%%%%
+#ko-verified: 0.35.0
+inhibited regen
+
+재생 억제
+%%%%
+#ko-verified: 0.35.0
+hasted and slowed
+
+가속과 감속
+%%%%
+#ko-verified: 0.35.0
+slowed
+
+느려짐
+%%%%
+#ko-verified: 0.35.0
+hasted
+
+가속됨
+%%%%
+#ko-verified: 0.35.0
+blessing of mannequins
+
+마네킹의 축복
+%%%%
+#ko-verified: 0.35.0
+blessing of battleshape
+
+전투 형태의 축복
+%%%%
+#ko-verified: 0.35.0
+blessing of protean form
+
+변화무쌍한 형태의 축복
+%%%%
+#ko-verified: 0.35.0
+blessing of disguise
+
+변장의 축복
+%%%%
+#ko-verified: 0.35.0
+very quick
+
+매우 빠름
+%%%%
+#ko-verified: 0.35.0
+quick
+
+빠름
+%%%%
+#ko-verified: 0.35.0
+very slow
+
+매우 느림
+%%%%
+#ko-verified: 0.35.0
+no striking features
+
+눈에 띄는 특징 없음
+%%%%

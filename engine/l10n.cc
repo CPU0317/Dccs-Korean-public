@@ -358,10 +358,25 @@ static std::string _localise_cell(const std::string &cell)
     std::string lead = cell.substr(0, body);
     std::string text = cell.substr(body);
     // hotkey prefix "a - "
-    if (text.size() > 4 && text[1] == ' ' && text[2] == '-' && text[3] == ' ')
+    // (also "a + " selected and "a # " partly selected)
+    if (text.size() > 4 && text[1] == ' '
+        && (text[2] == '-' || text[2] == '+' || text[2] == '#')
+        && text[3] == ' ')
     {
         const std::string rest = _localise_cell(text.substr(4));
         return rest == text.substr(4) ? cell : lead + text.substr(0, 4) + rest;
+    }
+    // a map glyph before the name ("(?) a scroll labelled X", "(>) an
+    // escape hatch"): keep it
+    if (text.size() > 4 && text[0] == '(')
+    {
+        const size_t rp = text.find(") ");
+        if (rp != std::string::npos && rp >= 2 && rp <= 4)
+        {
+            const std::string rest = _localise_cell(text.substr(rp + 2));
+            return rest == text.substr(rp + 2) ? cell
+                   : lead + text.substr(0, rp + 2) + rest;
+        }
     }
     if (!_has_letter(text) || has_hangul(text))
         return cell;
@@ -492,8 +507,10 @@ std::string localise_ui(const std::string &text)
         return text;
     if (!_get_catalog() || !_ui_catalog)
         return text;
-    const size_t a = text.find_first_not_of(' ');
-    const size_t b = text.find_last_not_of(' ');
+    // DCSS-Korean: line breaks around the text ("no status effects\n")
+    // stay outside the key, like spaces.
+    const size_t a = text.find_first_not_of(" \n");
+    const size_t b = text.find_last_not_of(" \n");
     const std::string core = text.substr(a, b - a + 1);
     // Already translated (the same text can be drawn more than once).
     if (has_hangul(core))
@@ -511,6 +528,24 @@ std::string localise_ui(const std::string &text)
         if (has_hangul(f))
             t = f;
     }
+    // a description ending in a full stop ("A staircase leading out of
+    // the dungeon.")
+    if (t == core && core.size() > 3 && core.back() == '.'
+        && core[core.size() - 2] != '.')
+    {
+        const std::string stem = core.substr(0, core.size() - 1);
+        const std::string f = _ui_catalog->translate_fragment(stem);
+        if (has_hangul(f))
+            t = f + ".";
+    }
+    // the rest of a list row after a coloured map glyph: "a - (" + glyph
+    // + ") a parchment of Magic Dart" reaches us as three pieces
+    if (t == core && core.size() > 4 && core.compare(0, 2, ") ") == 0)
+    {
+        const std::string rest = _localise_cell(core.substr(2));
+        if (rest != core.substr(2))
+            t = ") " + rest;
+    }
     if (t == core)
         t = _localise_runs(core);
     if (t == core)
@@ -524,7 +559,7 @@ std::string localise_ui(const std::string &text)
     // DCSS-Korean: text padded with trailing spaces to a column width
     // (chop_string(..., pad = true)) keeps that width after translation.
     std::string tail = text.substr(b + 1);
-    if (!tail.empty())
+    if (!tail.empty() && tail.find('\n') == std::string::npos)
     {
         const int delta = _columns(t) - _columns(core);
         if (delta > 0)

@@ -1,0 +1,52 @@
+diff -ru a/crawl-ref/source/describe.cc b/crawl-ref/source/describe.cc
+--- a/crawl-ref/source/describe.cc	2026-12-19 10:50:14.367804576 +0000
++++ b/crawl-ref/source/describe.cc	2026-12-19 10:50:14.398064268 +0000
+@@ -52,6 +52,7 @@
+ #include "jobs.h"
+ #include "lang-fake.h"
+ #include "libutil.h"
++#include "l10n.h" // DCSS-Korean
+ #include "macro.h"
+ #include "melee-attack.h" // describe_to_hit
+ #include "message.h"
+@@ -887,8 +888,11 @@
+     vector<string> out;
+ 
+     vector<string> lines = split_string("\n", dbrand);
+-    for (const auto &l : lines)
++    for (const auto &l_en : lines)
+     {
++        // DCSS-Korean: "Name: description" is translated as one line, then
++        // split at the colon as before.
++        const string l = l10n::localise_ui(l_en);
+         vector<string> brand = split_string(":", l, true, false, 1);
+         if (brand.size() == 0)
+             continue;
+diff -ru a/crawl-ref/source/menu.cc b/crawl-ref/source/menu.cc
+--- a/crawl-ref/source/menu.cc	2026-12-19 10:50:14.364542177 +0000
++++ b/crawl-ref/source/menu.cc	2026-12-19 10:50:14.396365390 +0000
+@@ -59,6 +59,7 @@
+ #endif
+ #include "ui.h"
+ #include "unicode.h"
++#include "l10n.h" // DCSS-Korean
+ #include "unwind.h"
+ #ifdef USE_TILE_LOCAL
+ #include "windowmanager.h"
+@@ -3661,6 +3662,16 @@
+     int breakcount = 0;
+     string res;
+ 
++    // DCSS-Korean: translate each line before it is wrapped; once wrapped,
++    // a sentence is split over several screen lines and no longer matches
++    // a catalog key.
++    {
++        vector<string> lines = split_string("\n", s, false, true);
++        for (string &line : lines)
++            line = l10n::localise_ui(line);
++        s = join_strings(lines.begin(), lines.end(), "\n");
++    }
++
+     while (!s.empty())
+     {
+         res += wordwrap_line(s, maxcol, true, indent, force_indent);

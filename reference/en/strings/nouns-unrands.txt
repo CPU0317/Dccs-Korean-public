@@ -1,0 +1,778 @@
+# 자동 생성: tools/extract_nouns.py (DCSS 0.35.0 원본 소스)
+# 키 = 관사 없는 영문 소문자 명사. 번역은 translations/ko/strings/ 의 같은 파일에 작성.
+%%%%
+# art-data.txt NAME
+singing sword
+
+Singing Sword
+%%%%
+# art-data.txt NAME
+wrath of trog
+
+Wrath of Trog
+%%%%
+# art-data.txt NAME
+mace of variability
+
+mace of Variability
+%%%%
+# art-data.txt NAME
+partisan of prune
+
+partisan of Prune
+%%%%
+# art-data.txt NAME
+sword of power
+
+sword of Power
+%%%%
+# art-data.txt NAME
+staff of olgreb
+
+staff of Olgreb
+%%%%
+# art-data.txt NAME
+crystal ball of wucad mu
+
+crystal ball of Wucad Mu
+%%%%
+# art-data.txt NAME
+vampire's tooth
+
+Vampire's Tooth
+%%%%
+# art-data.txt NAME
+scythe of curses
+
+scythe of Curses
+%%%%
+# art-data.txt NAME
+sceptre of torment
+
+sceptre of Torment
+%%%%
+# art-data.txt NAME
+sword of zonguldrok
+
+sword of Zonguldrok
+%%%%
+# art-data.txt NAME
+sword of cerebov
+
+sword of Cerebov
+%%%%
+# art-data.txt APPEAR
+great serpentine sword
+
+great serpentine sword
+%%%%
+# art-data.txt NAME
+orb of dispater
+
+orb of Dispater
+%%%%
+# art-data.txt NAME
+sceptre of asmodeus
+
+sceptre of Asmodeus
+%%%%
+# art-data.txt APPEAR
+ruby sceptre
+
+ruby sceptre
+%%%%
+# art-data.txt NAME
+faerie dragon scales
+
+faerie dragon scales
+%%%%
+# art-data.txt NAME
+demon blade "bloodbane"
+
+demon blade "Bloodbane"
+%%%%
+# art-data.txt NAME
+scimitar of flaming death
+
+scimitar of Flaming Death
+%%%%
+# art-data.txt NAME
+eveningstar "brilliance"
+
+eveningstar "Brilliance"
+%%%%
+# art-data.txt NAME
+demon blade "leech"
+
+demon blade "Leech"
+%%%%
+# art-data.txt NAME
+dagger of chilly death
+
+dagger of Chilly Death
+%%%%
+# art-data.txt NAME
+dagger "morg"
+
+dagger "Morg"
+%%%%
+# art-data.txt NAME
+scythe "finisher"
+
+scythe "Finisher"
+%%%%
+# art-data.txt NAME
+greatsling "punk"
+
+greatsling "Punk"
+%%%%
+# art-data.txt NAME
+longbow "zephyr"
+
+longbow "Zephyr"
+%%%%
+# art-data.txt NAME
+giant club "skullcrusher"
+
+giant club "Skullcrusher"
+%%%%
+# art-data.txt NAME
+glaive of the guard
+
+glaive of the Guard
+%%%%
+# art-data.txt NAME
+zealot's sword
+
+zealot's sword
+%%%%
+# art-data.txt NAME
+arbalest "damnation"
+
+arbalest "Damnation"
+%%%%
+# art-data.txt NAME
+sword of the dread knight
+
+sword of the Dread Knight
+%%%%
+# art-data.txt NAME
+morningstar "eos"
+
+morningstar "Eos"
+%%%%
+# art-data.txt NAME
+spear of the botono
+
+spear of the Botono
+%%%%
+# art-data.txt NAME
+trident of the octopus king
+
+trident of the Octopus King
+%%%%
+# art-data.txt NAME
+mithril axe "arga"
+
+mithril axe "Arga"
+%%%%
+# art-data.txt NAME
+elemental staff
+
+Elemental Staff
+%%%%
+# art-data.txt NAME
+heavy crossbow "sniper"
+
+heavy crossbow "Sniper"
+%%%%
+# art-data.txt NAME
+longbow "piercer"
+
+longbow "Piercer"
+%%%%
+# art-data.txt NAME
+blowgun of the assassin
+
+blowgun of the Assassin
+%%%%
+# art-data.txt NAME
+lance "wyrmbane"
+
+lance "Wyrmbane"
+%%%%
+# art-data.txt NAME
+spriggan's knife
+
+Spriggan's Knife
+%%%%
+# art-data.txt NAME
+plutonium sword
+
+plutonium sword
+%%%%
+# art-data.txt NAME
+great mace "undeadhunter"
+
+great mace "Undeadhunter"
+%%%%
+# art-data.txt NAME
+whip "snakebite"
+
+whip "Snakebite"
+%%%%
+# art-data.txt NAME
+knife of accuracy
+
+knife of Accuracy
+%%%%
+# art-data.txt NAME
+captain's cutlass
+
+captain's cutlass
+%%%%
+# art-data.txt NAME
+storm bow
+
+storm bow
+%%%%
+# art-data.txt NAME
+tower shield of ignorance
+
+tower shield of Ignorance
+%%%%
+# art-data.txt NAME
+robe of augmentation
+
+robe of Augmentation
+%%%%
+# art-data.txt NAME
+cloak of the thief
+
+cloak of the Thief
+%%%%
+# art-data.txt NAME
+tower shield "bullseye"
+
+tower shield "Bullseye"
+%%%%
+# art-data.txt NAME
+crown of dyrovepreva
+
+crown of Dyrovepreva
+%%%%
+# art-data.txt NAME
+hat of the bear spirit
+
+hat of the Bear Spirit
+%%%%
+# art-data.txt NAME
+robe of misfortune
+
+robe of Misfortune
+%%%%
+# art-data.txt NAME
+cloak of flash
+
+cloak of Flash
+%%%%
+# art-data.txt NAME
+hood of the assassin
+
+hood of the Assassin
+%%%%
+# art-data.txt NAME
+lear's hauberk
+
+Lear's hauberk
+%%%%
+# art-data.txt NAME
+skin of zhor
+
+skin of Zhor
+%%%%
+# art-data.txt NAME
+salamander hide armour
+
+salamander hide armour
+%%%%
+# art-data.txt NAME
+gauntlets of war
+
+gauntlets of War
+%%%%
+# art-data.txt NAME
+shield of resistance
+
+shield of Resistance
+%%%%
+# art-data.txt NAME
+robe of folly
+
+robe of Folly
+%%%%
+# art-data.txt NAME
+maxwell's patent armour
+
+Maxwell's patent armour
+%%%%
+# art-data.txt NAME
+mask of the dragon
+
+mask of the Dragon
+%%%%
+# art-data.txt NAME
+robe of night
+
+robe of Night
+%%%%
+# art-data.txt NAME
+scales of the dragon king
+
+scales of the Dragon King
+%%%%
+# art-data.txt NAME
+hat of the alchemist
+
+hat of the Alchemist
+%%%%
+# art-data.txt NAME
+fencer's gloves
+
+fencer's gloves
+%%%%
+# art-data.txt NAME
+cloak of starlight
+
+cloak of Starlight
+%%%%
+# art-data.txt NAME
+ratskin cloak
+
+ratskin cloak
+%%%%
+# art-data.txt NAME
+shield of the gong
+
+shield of the Gong
+%%%%
+# art-data.txt NAME
+amulet of the air
+
+amulet of the Air
+%%%%
+# art-data.txt NAME
+ring of shadows
+
+ring of Shadows
+%%%%
+# art-data.txt NAME
+amulet of cekugob
+
+amulet of Cekugob
+%%%%
+# art-data.txt NAME
+amulet of tranquillity
+
+amulet of Tranquillity
+%%%%
+# art-data.txt NAME
+necklace of bloodlust
+
+necklace of Bloodlust
+%%%%
+# art-data.txt NAME
+ring of the hare
+
+ring of the Hare
+%%%%
+# art-data.txt NAME
+ring of the tortoise
+
+ring of the Tortoise
+%%%%
+# art-data.txt NAME
+ring of the mage
+
+ring of the Mage
+%%%%
+# art-data.txt NAME
+brooch of shielding
+
+brooch of Shielding
+%%%%
+# art-data.txt NAME
+robe of clouds
+
+robe of Clouds
+%%%%
+# art-data.txt NAME
+hat of pondering
+
+hat of Pondering
+%%%%
+# art-data.txt NAME
+obsidian axe
+
+obsidian axe
+%%%%
+# art-data.txt NAME
+lightning scales
+
+lightning scales
+%%%%
+# art-data.txt NAME
+black knight's barding
+
+Black Knight's barding
+%%%%
+# art-data.txt NAME
+amulet of vitality
+
+amulet of Vitality
+%%%%
+# art-data.txt NAME
+autumn katana
+
+autumn katana
+%%%%
+# art-data.txt NAME
+shillelagh "devastator"
+
+shillelagh "Devastator"
+%%%%
+# art-data.txt NAME
+dragonskin cloak
+
+dragonskin cloak
+%%%%
+# art-data.txt APPEAR
+opalescent scaly cloak
+
+opalescent scaly cloak
+%%%%
+# art-data.txt NAME
+ring of the octopus king
+
+ring of the Octopus King
+%%%%
+# art-data.txt NAME
+axe of woe
+
+Axe of Woe
+%%%%
+# art-data.txt NAME
+moon troll leather armour
+
+moon troll leather armour
+%%%%
+# art-data.txt NAME
+macabre finger necklace
+
+macabre finger necklace
+%%%%
+# art-data.txt NAME
+boots of the spider
+
+boots of the spider
+%%%%
+# art-data.txt NAME
+dark maul
+
+dark maul
+%%%%
+# art-data.txt NAME
+hat of the high council
+
+hat of the High Council
+%%%%
+# art-data.txt NAME
+arc blade
+
+arc blade
+%%%%
+# art-data.txt NAME
+demon whip "spellbinder"
+
+demon whip "Spellbinder"
+%%%%
+# art-data.txt NAME
+lajatang of order
+
+lajatang of Order
+%%%%
+# art-data.txt NAME
+great mace "firestarter"
+
+great mace "Firestarter"
+%%%%
+# art-data.txt NAME
+orange crystal plate armour
+
+orange crystal plate armour
+%%%%
+# art-data.txt NAME
+majin-bo
+
+Majin-Bo
+%%%%
+# art-data.txt NAME
+pair of quick blades "gyre" and "gimble"
+
+pair of quick blades "Gyre" and "Gimble"
+%%%%
+# art-data.txt NAME
+maxwell's etheric cage
+
+Maxwell's etheric cage
+%%%%
+# art-data.txt NAME
+crown of eternal torment
+
+crown of Eternal Torment
+%%%%
+# art-data.txt NAME
+robe of vines
+
+robe of Vines
+%%%%
+# art-data.txt NAME
+kryia's mail coat
+
+Kryia's mail coat
+%%%%
+# art-data.txt NAME
+frozen axe "frostbite"
+
+frozen axe "Frostbite"
+%%%%
+# art-data.txt NAME
+armour of talos
+
+armour of Talos
+%%%%
+# art-data.txt NAME
+warlock's mirror
+
+warlock's mirror
+%%%%
+# art-data.txt NAME
+amulet of invisibility
+
+amulet of invisibility
+%%%%
+# art-data.txt NAME
+maxwell's thermic engine
+
+Maxwell's thermic engine
+%%%%
+# art-data.txt NAME
+demon trident "rift"
+
+demon trident "Rift"
+%%%%
+# art-data.txt NAME
+sphere of battle
+
+sphere of Battle
+%%%%
+# art-data.txt NAME
+cigotuvi's embrace
+
+Cigotuvi's embrace
+%%%%
+# art-data.txt NAME
+seven-league boots
+
+seven-league boots
+%%%%
+# art-data.txt NAME
+mad mage's maulers
+
+Mad Mage's Maulers
+%%%%
+# art-data.txt NAME
+dreamshard necklace
+
+dreamshard necklace
+%%%%
+# art-data.txt NAME
+delatra's gloves
+
+Delatra's gloves
+%%%%
+# art-data.txt NAME
+woodcutter's axe
+
+woodcutter's axe
+%%%%
+# art-data.txt NAME
+throatcutter
+
+Throatcutter
+%%%%
+# art-data.txt NAME
+staff of the meek
+
+staff of the Meek
+%%%%
+# art-data.txt NAME
+trishula "condemnation"
+
+trishula "Condemnation"
+%%%%
+# art-data.txt NAME
+amulet of elemental vulnerability
+
+amulet of Elemental Vulnerability
+%%%%
+# art-data.txt NAME
+mountain boots
+
+mountain boots
+%%%%
+# art-data.txt NAME
+lochaber axe
+
+Lochaber axe
+%%%%
+# art-data.txt NAME
+hermit's pendant
+
+Hermit's Pendant
+%%%%
+# art-data.txt NAME
+slick slippers
+
+slick slippers
+%%%%
+# art-data.txt NAME
+consecrated labrys
+
+consecrated labrys
+%%%%
+# art-data.txt NAME
+toga "victory"
+
+toga "Victory"
+%%%%
+# art-data.txt NAME
+storm queen's shield
+
+Storm Queen's Shield
+%%%%
+# art-data.txt NAME
+dreamdust necklace
+
+dreamdust necklace
+%%%%
+# art-data.txt NAME
+hand cannon "mule"
+
+hand cannon "Mule"
+%%%%
+# art-data.txt NAME
+gloves of the gadgeteer
+
+gloves of the gadgeteer
+%%%%
+# art-data.txt NAME
+charlatan's orb
+
+Charlatan's Orb
+%%%%
+# art-data.txt NAME
+justicar's regalia
+
+justicar's regalia
+%%%%
+# art-data.txt NAME
+skull of zonguldrok
+
+skull of Zonguldrok
+%%%%
+# art-data.txt NAME
+fungal fisticloak
+
+fungal fisticloak
+%%%%
+# art-data.txt NAME
+crown of vainglory
+
+crown of vainglory
+%%%%
+# art-data.txt NAME
+scarf of invisibility
+
+scarf of invisibility
+%%%%
+# art-data.txt NAME
+swamp witch's dragon scales
+
+swamp witch's dragon scales
+%%%%
+# art-data.txt NAME
+athame "fimbulwinter"
+
+athame "Fimbulwinter"
+%%%%
+# art-data.txt NAME
+fire dragon occultist's scales
+
+fire dragon occultist's scales
+%%%%
+# art-data.txt NAME
+ice dragon arcanist's scales
+
+ice dragon arcanist's scales
+%%%%
+# art-data.txt NAME
+giant spiked club "carina at dusk"
+
+giant spiked club "Carina at Dusk"
+%%%%
+# art-data.txt NAME
+coolibah bardiche
+
+coolibah bardiche
+%%%%
+# art-data.txt NAME
+staff of five virtues
+
+staff of Five Virtues
+%%%%
+# art-data.txt NAME
+stagehand's sword
+
+Stagehand's Sword
+%%%%
+# art-data.txt NAME
+hana's scimitar
+
+Hana's Scimitar
+%%%%
+# art-data.txt NAME
+arcane splint mail
+
+arcane splint mail
+%%%%
+# art-data.txt NAME
+bone dragon armour
+
+bone dragon armour
+%%%%
+# art-data.txt NAME
+forgewarden's cuirass
+
+Forgewarden's cuirass
+%%%%
+# art-data.txt NAME
+ghost crab claws
+
+ghost crab claws
+%%%%
+# art-data.txt NAME
+boreal bulwark
+
+Boreal Bulwark
+%%%%

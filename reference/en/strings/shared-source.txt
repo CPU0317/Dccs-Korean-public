@@ -1,0 +1,5483 @@
+# 자동 생성: tools/extract_data.py (DCSS 0.35.0 C++ 소스의 표·변수 문장)
+# 값(value)은 영문 원문. 번역은 translations/ko/strings/ 의 같은 파일에 작성.
+%%%%
+# src: ability.cc:1145
+You must catch your breath between uses of this ability.
+
+You must catch your breath between uses of this ability.
+%%%%
+# src: ability.cc:1148
+This ability takes some time before being effective.
+
+This ability takes some time before being effective.
+%%%%
+# src: ability.cc:1151
+Using this ability will hurt you for a large fraction of your current HP.
+
+Using this ability will hurt you for a large fraction of your current HP.
+%%%%
+# src: ability.cc:1154
+Using this ability invokes torment.
+
+Using this ability invokes torment.
+%%%%
+# src: ability.cc:1157
+This ability causes exhaustion, and cannot be used when exhausted.
+
+This ability causes exhaustion, and cannot be used when exhausted.
+%%%%
+# src: ability.cc:1160
+This ability is instantaneous.
+
+This ability is instantaneous.
+%%%%
+# src: ability.cc:1163
+You can use this ability even if confused.
+
+You can use this ability even if confused.
+%%%%
+# src: ability.cc:1175
+Gaining experience will replenish charges of this ability.
+
+Gaining experience will replenish charges of this ability.
+%%%%
+# src: ability.cc:1181
+This ability has a chance of reducing your maximum magic capacity when used.
+
+This ability has a chance of reducing your maximum magic capacity when used.
+%%%%
+# src: ability.cc:1623, decks.cc:413
+No description found.
+
+No description found.
+%%%%
+# src: ability.cc:1671
+Using this now could inflict up to {0}% magic contamination.
+
+Using this now could inflict up to {0}% magic contamination.
+%%%%
+# src: ability.cc:3199
+There are no victims visible. Siphon anyway?
+
+There are no victims visible. Siphon anyway?
+%%%%
+# src: ability.cc:3417
+Are you sure you want to shaft yourself?
+
+Are you sure you want to shaft yourself?
+%%%%
+# src: ability.cc:3469
+Select an artefact weapon to imprint upon your Paragon.
+
+Select an artefact weapon to imprint upon your Paragon.
+%%%%
+# src: ability.cc:3512
+You exhale a blast of poison gas.
+
+You exhale a blast of poison gas.
+%%%%
+# src: ability.cc:3738
+You feel more confident with your borrowed prowess.
+
+You feel more confident with your borrowed prowess.
+%%%%
+# src: ability.cc:3739
+You gain the combat prowess of a mighty hero.
+
+You gain the combat prowess of a mighty hero.
+%%%%
+# src: ability.cc:4234
+Really renounce your faith, foregoing its fabulous benefits?
+
+Really renounce your faith, foregoing its fabulous benefits?
+%%%%
+# src: ability.cc:4236
+Are you sure?
+
+Are you sure?
+%%%%
+# src: abyss.cc:130
+Writing a mock-up of old level.
+
+Writing a mock-up of old level.
+%%%%
+# src: abyss.cc:514
+Placing abyss feature: {0}.
+
+Placing abyss feature: {0}.
+%%%%
+# src: abyss.cc:612
+Xom snickers loudly.
+
+Xom snickers loudly.
+%%%%
+# src: abyss.cc:1763
+New area Abyss teleport.
+
+New area Abyss teleport.
+%%%%
+# src: abyss.cc:2314
+Hand of Corruption reaches out!
+
+Hand of Corruption reaches out!
+%%%%
+# src: acquire.cc:1135
+Destroying unusable weapon or armour!
+
+Destroying unusable weapon or armour!
+%%%%
+# src: acquire.cc:1140
+Destroying Trog-gifted Wrath of Trog!
+
+Destroying Trog-gifted Wrath of Trog!
+%%%%
+# src: acquire.cc:1144
+Destroying Oka-gifted reaping weapon.
+
+Destroying Oka-gifted reaping weapon.
+%%%%
+# src: acquire.cc:1148
+Destroying Oka-gifted command armour.
+
+Destroying Oka-gifted command armour.
+%%%%
+# src: acquire.cc:1152
+Destroying Oka-gifted Mask of the Dragon.
+
+Destroying Oka-gifted Mask of the Dragon.
+%%%%
+# src: acquire.cc:1158
+Destroying Mask of the Dragon after Love sac!
+
+Destroying Mask of the Dragon after Love sac!
+%%%%
+# src: acquire.cc:1165
+Destroying pain weapon after Necro sac!
+
+Destroying pain weapon after Necro sac!
+%%%%
+# src: acquire.cc:1174
+Destroying armour of command after Love, Armour or Summ sac!
+
+Destroying armour of command after Love, Armour or Summ sac!
+%%%%
+# src: acquire.cc:1181
+Destroying armour of death after Necro sac!
+
+Destroying armour of death after Necro sac!
+%%%%
+# src: acquire.cc:1188
+Destroying armour of resonance after Forgecraft sac!
+
+Destroying armour of resonance after Forgecraft sac!
+%%%%
+# src: acquire.cc:1192
+Destroying holy weapon for evil player!
+
+Destroying holy weapon for evil player!
+%%%%
+# src: acquire.cc:1195
+Destroying foul flame weapon for holy player!
+
+Destroying foul flame weapon for holy player!
+%%%%
+# src: acquire.cc:1268
+Destroying already-seen item!
+
+Destroying already-seen item!
+%%%%
+# src: acquire.cc:1489
+Choose a gizmo to assemble.
+
+Choose a gizmo to assemble.
+%%%%
+# src: acquire.cc:1491
+Choose an item to acquire.
+
+Choose an item to acquire.
+%%%%
+# src: beam.cc:295
+Beam cancelled.
+
+Beam cancelled.
+%%%%
+# src: beam.cc:967
+Fedhas protects the tree from harm.
+
+Fedhas protects the tree from harm.
+%%%%
+# src: beam.cc:975
+The tree burns like a torch!
+
+The tree burns like a torch!
+%%%%
+# src: beam.cc:977
+The mangrove smoulders and burns.
+
+The mangrove smoulders and burns.
+%%%%
+# src: beam.cc:979
+The demonic tree burns, releasing chaotic energy.
+
+The demonic tree burns, releasing chaotic energy.
+%%%%
+# src: beam.cc:982
+You smell burning wood.
+
+You smell burning wood.
+%%%%
+# src: beam.cc:2689
+Creating pool at {0},{1} with {2} tiles of water for {3} auts.
+
+Creating pool at {0},{1} with {2} tiles of water for {3} auts.
+%%%%
+# src: beam.cc:6791, beam.cc:6795
+The sphere of damnation explodes!
+
+The sphere of damnation explodes!
+%%%%
+# src: beam.cc:6799
+The fireball explodes!
+
+The fireball explodes!
+%%%%
+# src: beam.cc:6803
+The orb of electricity explodes!
+
+The orb of electricity explodes!
+%%%%
+# src: beam.cc:6807
+A raging storm of fire appears!
+
+A raging storm of fire appears!
+%%%%
+# src: beam.cc:6811
+The flask of dizzying concoctions shatters into a vile cloud!
+
+The flask of dizzying concoctions shatters into a vile cloud!
+%%%%
+# src: beam.cc:6815, beam.cc:6831
+The ghostly flame explodes!
+
+The ghostly flame explodes!
+%%%%
+# src: beam.cc:6819
+The enchantments explode!
+
+The enchantments explode!
+%%%%
+# src: beam.cc:6823, beam.cc:6835
+The mass of ice explodes!
+
+The mass of ice explodes!
+%%%%
+# src: beam.cc:6827
+Piercing cold boils outward!
+
+Piercing cold boils outward!
+%%%%
+# src: beam.cc:6839
+A wave of flame ripples out!
+
+A wave of flame ripples out!
+%%%%
+# src: beam.cc:6843
+The roots erupt in riotous growth!
+
+The roots erupt in riotous growth!
+%%%%
+# src: beam.cc:6847, spl-clouds.cc:94
+The cloud of blastmotes explodes!
+
+The cloud of blastmotes explodes!
+%%%%
+# src: beam.cc:6851
+The gout of umbral fire explodes!
+
+The gout of umbral fire explodes!
+%%%%
+# src: beam.cc:6855
+Space twists violently!
+
+Space twists violently!
+%%%%
+# src: beam.cc:6859
+The embers explode!
+
+The embers explode!
+%%%%
+# src: beam.cc:6863
+The antimagic surges outward!
+
+The antimagic surges outward!
+%%%%
+# src: beam.cc:6867
+The shards fragment into shrapnel!
+
+The shards fragment into shrapnel!
+%%%%
+# src: beam.cc:6871
+The flickering shadows explode!
+
+The flickering shadows explode!
+%%%%
+# src: beam.cc:6875
+The ball of acid explodes!
+
+The ball of acid explodes!
+%%%%
+# src: beam.cc:6900, mon-explode.cc:45
+You hear an explosion!
+
+You hear an explosion!
+%%%%
+# src: beam.cc:6909
+You hear {0}!
+
+You hear {0}!
+%%%%
+# src: beam.cc:6913
+The beam explodes into a cloud of software bugs!
+
+The beam explodes into a cloud of software bugs!
+%%%%
+# src: beam.cc:6914
+You hear the sound of one hand!
+
+You hear the sound of one hand!
+%%%%
+# src: beam.cc:7976
+That {0} could hit you up to {1} times. Continue anyway?
+
+That {0} could hit you up to {1} times. Continue anyway?
+%%%%
+# src: beam.cc:7983
+That {0} is likely to hit you. Continue anyway?
+
+That {0} is likely to hit you. Continue anyway?
+%%%%
+# src: beam.cc:8020, fight.cc:1708
+This would place you under penance!
+
+This would place you under penance!
+%%%%
+# src: behold.cc:123
+The Sanctuary denies {0} grip on your mind.
+
+The Sanctuary denies {0} grip on your mind.
+%%%%
+# src: branch.cc:367
+This branch contains the {0} rune{1} of Zot.
+
+This branch contains the {0} rune{1} of Zot.
+%%%%
+# src: chardump.cc:397
+You {0}collected {1} gold pieces.
+
+You {0}collected {1} gold pieces.
+%%%%
+# src: chardump.cc:404
+You {0}spent {1} gold pieces at shops.
+
+You {0}spent {1} gold pieces at shops.
+%%%%
+# src: chardump.cc:411
+You {0}donated {1} gold pieces to Zin.
+
+You {0}donated {1} gold pieces to Zin.
+%%%%
+# src: chardump.cc:418
+You {0}paid {1} gold pieces to Gozag.
+
+You {0}paid {1} gold pieces to Gozag.
+%%%%
+# src: chardump.cc:425
+You {0}used {1} gold pieces for miscellaneous purposes.
+
+You {0}used {1} gold pieces for miscellaneous purposes.
+%%%%
+# src: chardump.cc:548
+Note: time per level data comes from an upgraded game and may be incomplete.
+
+Note: time per level data comes from an upgraded game and may be incomplete.
+%%%%
+# src: cloud.cc:2122
+The air becomes perfectly still.
+
+The air becomes perfectly still.
+%%%%
+# src: command.cc:107
+Game is non-seeded.
+
+Game is non-seeded.
+%%%%
+# src: command.cc:204
+For earlier changes, see changelog.txt in the docs/ directory.
+
+For earlier changes, see changelog.txt in the docs/ directory.
+%%%%
+# src: command.cc:209
+For a list of changes, see changelog.txt in the docs/ directory.
+
+For a list of changes, see changelog.txt in the docs/ directory.
+%%%%
+# src: command.cc:723
+The webtiles client will display 16 colors.
+
+The webtiles client will display 16 colors.
+%%%%
+# src: command.cc:730
+Your terminal is in <red>compatibility mode</red> and may not display full colours.
+
+Your terminal is in <red>compatibility mode</red> and may not display full colours.
+%%%%
+# src: command.cc:733
+For full 16-colour-mode, try setting a better TERM value than `xterm`, e.g. `xterm-256color` (most terminals) or `putty-256color` (for PuTTY).
+
+For full 16-colour-mode, try setting a better TERM value than `xterm`, e.g. `xterm-256color` (most terminals) or `putty-256color` (for PuTTY).
+%%%%
+# src: death-curse.cc:112
+You feel homesick.
+
+You feel homesick.
+%%%%
+# src: death-curse.cc:113
+The world around you seems to dim momentarily.
+
+The world around you seems to dim momentarily.
+%%%%
+# src: death-curse.cc:114
+You feel numb.
+
+You feel numb.
+%%%%
+# src: death-curse.cc:115
+Strange energies run through your body.
+
+Strange energies run through your body.
+%%%%
+# src: death-curse.cc:116
+You shiver with cold.
+
+You shiver with cold.
+%%%%
+# src: death-curse.cc:117
+You sense a malignant aura.
+
+You sense a malignant aura.
+%%%%
+# src: death-curse.cc:118
+You feel very uncomfortable.
+
+You feel very uncomfortable.
+%%%%
+# src: death-curse.cc:119
+Something just walked over your grave. No, really!
+
+Something just walked over your grave. No, really!
+%%%%
+# src: death-curse.cc:123
+You smell decay.
+
+You smell decay.
+%%%%
+# src: death-curse.cc:127
+Your bandages flutter.
+
+Your bandages flutter.
+%%%%
+# src: death-curse.cc:130
+Your {0} prickle{1}.
+
+Your {0} prickle{1}.
+%%%%
+# src: death-curse.cc:135
+You hear strange and distant voices.
+
+You hear strange and distant voices.
+%%%%
+# src: death-curse.cc:138
+Your bones ache.
+
+Your bones ache.
+%%%%
+# src: death-curse.cc:184
+You feel doom gather around you.
+
+You feel doom gather around you.
+%%%%
+# src: death-curse.cc:185
+Doom gathers around @the_monster@.
+
+Doom gathers around @the_monster@.
+%%%%
+# src: death-curse.cc:195
+You feel horribly lethargic.
+
+You feel horribly lethargic.
+%%%%
+# src: death-curse.cc:206
+You are engulfed in negative energy!
+
+You are engulfed in negative energy!
+%%%%
+# src: death-curse.cc:208
+Something is engulfed in negative energy!
+
+Something is engulfed in negative energy!
+%%%%
+# src: decks.cc:379
+It is only found in Nemelex Xobeh's deck of punishment.
+
+It is only found in Nemelex Xobeh's deck of punishment.
+%%%%
+# src: decks.cc:383
+It is normally not part of any deck.
+
+It is normally not part of any deck.
+%%%%
+# src: decks.cc:652
+You can't repeat Stack Five.
+
+You can't repeat Stack Five.
+%%%%
+# src: decks.cc:661
+Replace your current stack?
+
+Replace your current stack?
+%%%%
+# src: decks.cc:674
+You have fewer than five cards, stack them anyway?
+
+You have fewer than five cards, stack them anyway?
+%%%%
+# src: decks.cc:822
+Press '<w>!</w>' or '<w>?</w>' to toggle between deck selection and description.
+
+Press '<w>!</w>' or '<w>?</w>' to toggle between deck selection and description.
+%%%%
+# src: decks.cc:916
+You can't repeat Triple Draw.
+
+You can't repeat Triple Draw.
+%%%%
+# src: decks.cc:933
+There's fewer than three cards, still triple draw?
+
+There's fewer than three cards, still triple draw?
+%%%%
+# src: decks.cc:1187
+Really abort (and waste the card)?
+
+Really abort (and waste the card)?
+%%%%
+# src: decks.cc:1517, mon-explode.cc:131
+You hear a clap of thunder!
+
+You hear a clap of thunder!
+%%%%
+# src: delay.cc:192
+Keep equipping yourself?
+
+Keep equipping yourself?
+%%%%
+# src: delay.cc:295
+Keep transforming yourself?
+
+Keep transforming yourself?
+%%%%
+# src: delay.cc:318
+Keep imbuing your servitor?
+
+Keep imbuing your servitor?
+%%%%
+# src: describe-god.cc:92
+Godly wrath is upon you!
+
+Godly wrath is upon you!
+%%%%
+# src: describe-god.cc:93
+You've transgressed heavily! Be penitent!
+
+You've transgressed heavily! Be penitent!
+%%%%
+# src: describe-god.cc:94
+You are under penance.
+
+You are under penance.
+%%%%
+# src: describe-god.cc:95
+You should show more discipline.
+
+You should show more discipline.
+%%%%
+# src: describe-god.cc:774
+Orcs frequently recognise you as Beogh's chosen one.
+
+Orcs frequently recognise you as Beogh's chosen one.
+%%%%
+# src: describe-god.cc:776
+Orcs sometimes recognise you as one of their own.
+
+Orcs sometimes recognise you as one of their own.
+%%%%
+# src: describe-god.cc:813
+You radiate a{0} righteous aura, and foes within it are easier to hit.
+
+You radiate a{0} righteous aura, and foes within it are easier to hit.
+%%%%
+# src: describe-god.cc:834
+Jellies are peaceful and will consume items off the floor.
+
+Jellies are peaceful and will consume items off the floor.
+%%%%
+# src: describe-god.cc:835
+Jiyva prevents you from harming jellies.
+
+Jiyva prevents you from harming jellies.
+%%%%
+# src: describe-god.cc:841
+Your health and magic regeneration is {0}accelerated.
+
+Your health and magic regeneration is {0}accelerated.
+%%%%
+# src: describe-god.cc:870
+You can memorise {0}.
+
+You can memorise {0}.
+%%%%
+# src: describe-god.cc:875
+You can memorise some of Vehumet's spells.
+
+You can memorise some of Vehumet's spells.
+%%%%
+# src: describe-god.cc:940
+Your Destruction is augmented by the power of Gehenna.
+
+Your Destruction is augmented by the power of Gehenna.
+%%%%
+# src: describe-god.cc:942
+Your Destruction is augmented by the power of Cocytus.
+
+Your Destruction is augmented by the power of Cocytus.
+%%%%
+# src: describe-god.cc:944
+Your Destruction is augmented by the power of Tartarus.
+
+Your Destruction is augmented by the power of Tartarus.
+%%%%
+# src: describe-god.cc:946
+Your Destruction is augmented by the power of Dis.
+
+Your Destruction is augmented by the power of Dis.
+%%%%
+# src: describe-god.cc:950
+Your Destruction will be augmented by one of the Four Hells.
+
+Your Destruction will be augmented by one of the Four Hells.
+%%%%
+# src: describe-god.cc:960
+You have been branded with the {0}.
+
+You have been branded with the {0}.
+%%%%
+# src: describe-god.cc:996
+Jiyva will unlock the Slime Pits vaults.
+
+Jiyva will unlock the Slime Pits vaults.
+%%%%
+# src: describe-god.cc:1253
+Are you sure you want to abandon {0}?
+
+Are you sure you want to abandon {0}?
+%%%%
+# src: describe.cc:347, describe.cc:2766
+It affects your AC ({0}).
+
+It affects your AC ({0}).
+%%%%
+# src: describe.cc:350, describe.cc:2771
+It affects your evasion ({0}).
+
+It affects your evasion ({0}).
+%%%%
+# src: describe.cc:353, describe.cc:2776
+It affects your strength ({0}).
+
+It affects your strength ({0}).
+%%%%
+# src: describe.cc:356, describe.cc:2781
+It affects your intelligence ({0}).
+
+It affects your intelligence ({0}).
+%%%%
+# src: describe.cc:359, describe.cc:2786
+It affects your dexterity ({0}).
+
+It affects your dexterity ({0}).
+%%%%
+# src: describe.cc:362
+It affects your accuracy & damage with ranged weapons and melee ({0}).
+
+It affects your accuracy & damage with ranged weapons and melee ({0}).
+%%%%
+# src: describe.cc:371
+It insulates you from electricity.
+
+It insulates you from electricity.
+%%%%
+# src: describe.cc:374
+It protects you from poison.
+
+It protects you from poison.
+%%%%
+# src: describe.cc:383
+It affects your health ({0}).
+
+It affects your health ({0}).
+%%%%
+# src: describe.cc:386
+It affects your magic capacity ({0}).
+
+It affects your magic capacity ({0}).
+%%%%
+# src: describe.cc:389
+It lets you see invisible.
+
+It lets you see invisible.
+%%%%
+# src: describe.cc:392
+It lets you turn invisible.
+
+It lets you turn invisible.
+%%%%
+# src: describe.cc:395
+It grants you flight.
+
+It grants you flight.
+%%%%
+# src: describe.cc:398
+It lets you blink.
+
+It lets you blink.
+%%%%
+# src: describe.cc:401
+It may make a loud noise when swung.
+
+It may make a loud noise when swung.
+%%%%
+# src: describe.cc:404
+It prevents spellcasting.
+
+It prevents spellcasting.
+%%%%
+# src: describe.cc:407
+It prevents most forms of teleportation.
+
+It prevents most forms of teleportation.
+%%%%
+# src: describe.cc:410
+It berserks you when you make melee attacks ({0}% chance).
+
+It berserks you when you make melee attacks ({0}% chance).
+%%%%
+# src: describe.cc:413
+It protects you from confusion, rage, mesmerisation and fear.
+
+It protects you from confusion, rage, mesmerisation and fear.
+%%%%
+# src: describe.cc:416
+It causes magical contamination when unequipped.
+
+It causes magical contamination when unequipped.
+%%%%
+# src: describe.cc:419
+It protects you from missiles.
+
+It protects you from missiles.
+%%%%
+# src: describe.cc:422
+It increases your rate of health regeneration.
+
+It increases your rate of health regeneration.
+%%%%
+# src: describe.cc:425
+It protects you from acid and corrosion.
+
+It protects you from acid and corrosion.
+%%%%
+# src: describe.cc:428
+It protects you from mutation.
+
+It protects you from mutation.
+%%%%
+# src: describe.cc:431
+It may corrode you when you take damage.
+
+It may corrode you when you take damage.
+%%%%
+# src: describe.cc:434
+It drains your maximum health when unequipped.
+
+It drains your maximum health when unequipped.
+%%%%
+# src: describe.cc:437
+It may slow you when you take damage.
+
+It may slow you when you take damage.
+%%%%
+# src: describe.cc:440
+It will be destroyed if unequipped.
+
+It will be destroyed if unequipped.
+%%%%
+# src: describe.cc:443
+It affects your SH ({0}).
+
+It affects your SH ({0}).
+%%%%
+# src: describe.cc:446, describe.cc:730
+It increases damage dealt and taken.
+
+It increases damage dealt and taken.
+%%%%
+# src: describe.cc:449
+It causes one to take an extra step when moving towards enemies, briefly stunning them if this results in an attack.
+
+It causes one to take an extra step when moving towards enemies, briefly stunning them if this results in an attack.
+%%%%
+# src: describe.cc:456
+It increases the power of your magical spells.
+
+It increases the power of your magical spells.
+%%%%
+# src: describe.cc:459
+It increases the power of your Conjurations spells.
+
+It increases the power of your Conjurations spells.
+%%%%
+# src: describe.cc:462
+It increases the power of your Hexes spells.
+
+It increases the power of your Hexes spells.
+%%%%
+# src: describe.cc:465
+It increases the power of your Summonings spells.
+
+It increases the power of your Summonings spells.
+%%%%
+# src: describe.cc:468
+It increases the power of your Necromancy spells.
+
+It increases the power of your Necromancy spells.
+%%%%
+# src: describe.cc:471
+It increases the power of your Translocations spells.
+
+It increases the power of your Translocations spells.
+%%%%
+# src: describe.cc:474
+It increases the power of your Fire spells.
+
+It increases the power of your Fire spells.
+%%%%
+# src: describe.cc:477
+It increases the power of your Ice spells.
+
+It increases the power of your Ice spells.
+%%%%
+# src: describe.cc:480
+It increases the power of your Air spells.
+
+It increases the power of your Air spells.
+%%%%
+# src: describe.cc:483
+It increases the power of your Earth spells.
+
+It increases the power of your Earth spells.
+%%%%
+# src: describe.cc:486
+It increases the power of your Alchemy spells.
+
+It increases the power of your Alchemy spells.
+%%%%
+# src: describe.cc:489
+It increases the power of your Forgecraft spells.
+
+It increases the power of your Forgecraft spells.
+%%%%
+# src: describe.cc:492
+It increases your evasion after moving or waiting.
+
+It increases your evasion after moving or waiting.
+%%%%
+# src: describe.cc:495
+It increases your rate of magic regeneration.
+
+It increases your rate of magic regeneration.
+%%%%
+# src: describe.cc:498
+It increases the success rate of your magical spells.
+
+It increases the success rate of your magical spells.
+%%%%
+# src: describe.cc:501
+It may silence you when you take damage.
+
+It may silence you when you take damage.
+%%%%
+# src: describe.cc:504
+It inflicts you with a random bane when you equip it.
+
+It inflicts you with a random bane when you equip it.
+%%%%
+# src: describe.cc:507
+It may inflict chaotic effects on those who attack you.
+
+It may inflict chaotic effects on those who attack you.
+%%%%
+# src: describe.cc:510
+It may inflict chaos on those you attack in melee.
+
+It may inflict chaos on those you attack in melee.
+%%%%
+# src: describe.cc:722
+It sustains your strength, intelligence and dexterity.
+
+It sustains your strength, intelligence and dexterity.
+%%%%
+# src: describe.cc:724
+It may teleport you next to monsters.
+
+It may teleport you next to monsters.
+%%%%
+# src: describe.cc:726
+It can be evoked for teleport control.
+
+It can be evoked for teleport control.
+%%%%
+# src: describe.cc:728
+It allows you to eat raw meat even when not hungry.
+
+It allows you to eat raw meat even when not hungry.
+%%%%
+# src: describe.cc:732
+It protects your inventory from destruction.
+
+It protects your inventory from destruction.
+%%%%
+# src: describe.cc:734
+It allows you to control your flight when levitating.
+
+It allows you to control your flight when levitating.
+%%%%
+# src: describe.cc:736
+It reduces the accuracy of all your attacks.
+
+It reduces the accuracy of all your attacks.
+%%%%
+# src: describe.cc:739
+It causes incoming damage to be divided between your reserves of health and magic.
+
+It causes incoming damage to be divided between your reserves of health and magic.
+%%%%
+# src: describe.cc:742
+It allows you to gain divine favour quickly.
+
+It allows you to gain divine favour quickly.
+%%%%
+# src: describe.cc:744
+It reflects blocked missile attacks.
+
+It reflects blocked missile attacks.
+%%%%
+# src: describe.cc:746
+It improves your skill with shapeshifting (+5).
+
+It improves your skill with shapeshifting (+5).
+%%%%
+# src: describe.cc:748
+It restores some MP whenever you drink a potion and also enhances your alchemy spells.
+
+It restores some MP whenever you drink a potion and also enhances your alchemy spells.
+%%%%
+# src: describe.cc:751
+It reduces the duration of hostile enchantments and decays magical contamination more quickly.
+
+It reduces the duration of hostile enchantments and decays magical contamination more quickly.
+%%%%
+# src: describe.cc:1029
+It seethes with hatred of the living.
+
+It seethes with hatred of the living.
+%%%%
+# src: describe.cc:1030
+Tiny orange flames dance around it.
+
+Tiny orange flames dance around it.
+%%%%
+# src: describe.cc:1031
+Tiny purple flames dance around it.
+
+Tiny purple flames dance around it.
+%%%%
+# src: describe.cc:1032
+It is surrounded by a weird haze.
+
+It is surrounded by a weird haze.
+%%%%
+# src: describe.cc:1033
+It glows with a malevolent light.
+
+It glows with a malevolent light.
+%%%%
+# src: describe.cc:1034
+It looks incredibly angry.
+
+It looks incredibly angry.
+%%%%
+# src: describe.cc:1035
+It oozes with slime.
+
+It oozes with slime.
+%%%%
+# src: describe.cc:1036
+It dribbles constantly.
+
+It dribbles constantly.
+%%%%
+# src: describe.cc:1037
+Mould grows all over it.
+
+Mould grows all over it.
+%%%%
+# src: describe.cc:1038
+Its body is covered in fungus.
+
+Its body is covered in fungus.
+%%%%
+# src: describe.cc:1039
+It is covered with lank hair.
+
+It is covered with lank hair.
+%%%%
+# src: describe.cc:1040
+It looks diseased.
+
+It looks diseased.
+%%%%
+# src: describe.cc:1041
+It looks as frightened of you as you are of it.
+
+It looks as frightened of you as you are of it.
+%%%%
+# src: describe.cc:1042
+It moves in a series of hideous convulsions.
+
+It moves in a series of hideous convulsions.
+%%%%
+# src: describe.cc:1043
+It moves with an unearthly grace.
+
+It moves with an unearthly grace.
+%%%%
+# src: describe.cc:1044
+It leaves a glistening oily trail.
+
+It leaves a glistening oily trail.
+%%%%
+# src: describe.cc:1045
+It shimmers before your eyes.
+
+It shimmers before your eyes.
+%%%%
+# src: describe.cc:1046
+It is surrounded by a brilliant glow.
+
+It is surrounded by a brilliant glow.
+%%%%
+# src: describe.cc:1047
+It radiates an aura of extreme power.
+
+It radiates an aura of extreme power.
+%%%%
+# src: describe.cc:1048
+It seems utterly heartbroken.
+
+It seems utterly heartbroken.
+%%%%
+# src: describe.cc:1049
+It seems filled with irrepressible glee.
+
+It seems filled with irrepressible glee.
+%%%%
+# src: describe.cc:1050
+It constantly shivers and twitches.
+
+It constantly shivers and twitches.
+%%%%
+# src: describe.cc:1051
+Blue sparks crawl across its body.
+
+Blue sparks crawl across its body.
+%%%%
+# src: describe.cc:1052
+It seems uncertain.
+
+It seems uncertain.
+%%%%
+# src: describe.cc:1053
+A cloud of flies swarms around it.
+
+A cloud of flies swarms around it.
+%%%%
+# src: describe.cc:1054
+The air around it ripples with heat.
+
+The air around it ripples with heat.
+%%%%
+# src: describe.cc:1055
+Crystalline structures grow on everything near it.
+
+Crystalline structures grow on everything near it.
+%%%%
+# src: describe.cc:1056
+It appears supremely confident.
+
+It appears supremely confident.
+%%%%
+# src: describe.cc:1057
+Its skin is covered in a network of cracks.
+
+Its skin is covered in a network of cracks.
+%%%%
+# src: describe.cc:1058
+Its skin has a disgusting oily sheen.
+
+Its skin has a disgusting oily sheen.
+%%%%
+# src: describe.cc:1059
+It seems somehow familiar.
+
+It seems somehow familiar.
+%%%%
+# src: describe.cc:1060
+It is somehow always in shadow.
+
+It is somehow always in shadow.
+%%%%
+# src: describe.cc:1061
+It is difficult to look away.
+
+It is difficult to look away.
+%%%%
+# src: describe.cc:1062
+It is constantly speaking in tongues.
+
+It is constantly speaking in tongues.
+%%%%
+# src: describe.cc:1063
+It babbles unendingly.
+
+It babbles unendingly.
+%%%%
+# src: describe.cc:1064
+Its body is scourged by damnation.
+
+Its body is scourged by damnation.
+%%%%
+# src: describe.cc:1065
+Its body is extensively scarred.
+
+Its body is extensively scarred.
+%%%%
+# src: describe.cc:1066
+You find it difficult to look away.
+
+You find it difficult to look away.
+%%%%
+# src: describe.cc:1067
+Oddly mechanical noises accompany its jarring movements.
+
+Oddly mechanical noises accompany its jarring movements.
+%%%%
+# src: describe.cc:1068
+Its skin looks unnervingly wrinkled.
+
+Its skin looks unnervingly wrinkled.
+%%%%
+# src: describe.cc:1073
+It smells of brimstone.
+
+It smells of brimstone.
+%%%%
+# src: describe.cc:1074
+It is surrounded by a sickening stench.
+
+It is surrounded by a sickening stench.
+%%%%
+# src: describe.cc:1075
+It smells of rotting flesh.
+
+It smells of rotting flesh.
+%%%%
+# src: describe.cc:1076
+It stinks of death.
+
+It stinks of death.
+%%%%
+# src: describe.cc:1077
+It stinks of decay.
+
+It stinks of decay.
+%%%%
+# src: describe.cc:1078
+It smells delicious!
+
+It smells delicious!
+%%%%
+# src: describe.cc:1110
+It changes colour whenever you look at it.
+
+It changes colour whenever you look at it.
+%%%%
+# src: describe.cc:1113
+It seems like it would really prefer not to be here right now.
+
+It seems like it would really prefer not to be here right now.
+%%%%
+# src: describe.cc:1130
+It is larval and weak, freshly emerged from its mother's pouch.
+
+It is larval and weak, freshly emerged from its mother's pouch.
+%%%%
+# src: describe.cc:1131
+It is a juvenile, no longer larval but below its mature strength.
+
+It is a juvenile, no longer larval but below its mature strength.
+%%%%
+# src: describe.cc:1132
+It is mature, stronger than a juvenile but weaker than its elders.
+
+It is mature, stronger than a juvenile but weaker than its elders.
+%%%%
+# src: describe.cc:1133
+It is an elder, stronger than mature beasts.
+
+It is an elder, stronger than mature beasts.
+%%%%
+# src: describe.cc:1134
+It is a primal beast, the most powerful of its kind.
+
+It is a primal beast, the most powerful of its kind.
+%%%%
+# src: describe.cc:1370
+You cannot currently reach {0}.{1}.
+
+You cannot currently reach {0}.{1}.
+%%%%
+# src: describe.cc:1400
+Current attack delay: {0}.
+
+Current attack delay: {0}.
+%%%%
+# src: describe.cc:1678
+Your inability to use magical devices prevents you from drawing on the full power of this staff in melee.
+
+Your inability to use magical devices prevents you from drawing on the full power of this staff in melee.
+%%%%
+# src: describe.cc:1692
+Your skills are insufficient to deal any additional {0} damage using this staff.
+
+Your skills are insufficient to deal any additional {0} damage using this staff.
+%%%%
+# src: describe.cc:1697
+At your current Evocations and {0} skills, it has a {1}% chance to deal up to {2} additional {3} damage{4}.
+
+At your current Evocations and {0} skills, it has a {1}% chance to deal up to {2} additional {3} damage{4}.
+%%%%
+# src: describe.cc:1826
+You are unable to wield it.
+
+You are unable to wield it.
+%%%%
+# src: describe.cc:1832
+It is too large for you to wield.
+
+It is too large for you to wield.
+%%%%
+# src: describe.cc:1854
+It is a weapon for {0} {1}.
+
+It is a weapon for {0} {1}.
+%%%%
+# src: describe.cc:1857
+It is a {0}-{1}{2} weapon.
+
+It is a {0}-{1}{2} weapon.
+%%%%
+# src: describe.cc:1901
+It is{0} good for stabbing helpless or unaware enemies.
+
+It is{0} good for stabbing helpless or unaware enemies.
+%%%%
+# src: describe.cc:1950
+The beam does {0}d{1} damage.
+
+The beam does {0}d{1} damage.
+%%%%
+# src: describe.cc:2328, describe.cc:2668
+It cannot be enchanted further.
+
+It cannot be enchanted further.
+%%%%
+# src: describe.cc:2438
+It is always destroyed on impact.
+
+It is always destroyed on impact.
+%%%%
+# src: describe.cc:2442
+It has a 1/{0} chance to be destroyed on impact.
+
+It has a 1/{0} chance to be destroyed on impact.
+%%%%
+# src: describe.cc:2578
+It is cumbersome to wear, and {0}impedes the evasion, spellcasting ability, and attack speed of the wearer. These penalties are reduced by the wearer's Shields skill and Strength; mastering Shields eliminates penalties.
+
+It is cumbersome to wear, and {0}impedes the evasion, spellcasting ability, and attack speed of the wearer. These penalties are reduced by the wearer's Shields skill and Strength; mastering Shields eliminates penalties.
+%%%%
+# src: describe.cc:2704
+If you quaff this potion your AC would be {0}.
+
+If you quaff this potion your AC would be {0}.
+%%%%
+# src: describe.cc:2738
+It cannot be found normally.
+
+It cannot be found normally.
+%%%%
+# src: describe.cc:2741
+It is {0} {1}.
+
+It is {0} {1}.
+%%%%
+# src: describe.cc:2758
+It affects your shielding ({0}).
+
+It affects your shielding ({0}).
+%%%%
+# src: describe.cc:2791
+It affects your accuracy and damage with ranged weapons and melee ({0}).
+
+It affects your accuracy and damage with ranged weapons and melee ({0}).
+%%%%
+# src: describe.cc:2825, describe.cc:2830
+It has a curse placed upon it.
+
+It has a curse placed upon it.
+%%%%
+# src: describe.cc:2852
+Your spells cost less MP as you Rev up. Whenever you cast a spell, you make a melee attack against a random enemy in range.
+
+Your spells cost less MP as you Rev up. Whenever you cast a spell, you make a melee attack against a random enemy in range.
+%%%%
+# src: describe.cc:2858
+Your evocable items recharge 30% faster and wands have a 30% chance to not spend a charge.
+
+Your evocable items recharge 30% faster and wands have a 30% chance to not spend a charge.
+%%%%
+# src: describe.cc:2863
+Your AC increases as you Rev (up to +5) and while fully Revved, your attacks may disarm enemies.
+
+Your AC increases as you Rev (up to +5) and while fully Revved, your attacks may disarm enemies.
+%%%%
+# src: describe.cc:2868
+It sometimes fires a blinding ray at enemies whose attacks you dodge.
+
+It sometimes fires a blinding ray at enemies whose attacks you dodge.
+%%%%
+# src: describe.cc:3052, describe.cc:3345, describe.cc:3367
+It is an ancient artefact.
+
+It is an ancient artefact.
+%%%%
+# src: describe.cc:3057
+It is a fabulous contraption, custom-made by your own hands.
+
+It is a fabulous contraption, custom-made by your own hands.
+%%%%
+# src: describe.cc:3070
+This item has been removed.
+
+This item has been removed.
+%%%%
+# src: describe.cc:3171
+It falls into the 'Staves' category.
+
+It falls into the 'Staves' category.
+%%%%
+# src: describe.cc:3204
+However, it recharges as you gain experience.
+
+However, it recharges as you gain experience.
+%%%%
+# src: describe.cc:3352
+Enchanting this artefact any further is beyond even your skills.
+
+Enchanting this artefact any further is beyond even your skills.
+%%%%
+# src: describe.cc:3358
+This ancient artefact cannot be changed by magic or mundane means.
+
+This ancient artefact cannot be changed by magic or mundane means.
+%%%%
+# src: describe.cc:3426
+A covering of ice.
+
+A covering of ice.
+%%%%
+# src: describe.cc:3436
+A halo.
+
+A halo.
+%%%%
+# src: describe.cc:3444
+An umbra.
+
+An umbra.
+%%%%
+# src: describe.cc:3452
+Liquefied ground.
+
+Liquefied ground.
+%%%%
+# src: describe.cc:3460
+Translocational energy.
+
+Translocational energy.
+%%%%
+# src: describe.cc:3617
+While standing here, you can exit the dungeon with the <w>{0}</w> key.
+
+While standing here, you can exit the dungeon with the <w>{0}</w> key.
+%%%%
+# src: describe.cc:3624
+While standing here, you can traverse {0} with the <w>{1}</w> key.
+
+While standing here, you can traverse {0} with the <w>{1}</w> key.
+%%%%
+# src: describe.cc:3631
+You have not yet explored it and cannot tell where it leads.
+
+You have not yet explored it and cannot tell where it leads.
+%%%%
+# src: describe.cc:3641
+You can view the location it leads to by examining it with <w>{0}</w> and pressing <w>{1}</w>.
+
+You can view the location it leads to by examining it with <w>{0}</w> and pressing <w>{1}</w>.
+%%%%
+# src: describe.cc:3658
+While standing here, you can {0}enter {1} with the <w>{2}</w> key; it will vanish after you do so.
+
+While standing here, you can {0}enter {1} with the <w>{2}</w> key; it will vanish after you do so.
+%%%%
+# src: describe.cc:3671
+While standing here, you can {0} {1} with the <w>{2}</w> key{3}.
+
+While standing here, you can {0} {1} with the <w>{2}</w> key{3}.
+%%%%
+# src: describe.cc:3683
+Pray here with <w>{0}</w> to learn more.
+
+Pray here with <w>{0}</w> to learn more.
+%%%%
+# src: describe.cc:3689
+While standing here, you can enter <w>{0}</w> with the <w>{1}</w> key.
+
+While standing here, you can enter <w>{0}</w> with the <w>{1}</w> key.
+%%%%
+# src: describe.cc:3697
+While standing here, you can enter {0} with with the <w>{1}</w> key.
+
+While standing here, you can enter {0} with with the <w>{1}</w> key.
+%%%%
+# src: describe.cc:3707
+Your adherence to the laws of Zin forbids you from using such a device.
+
+Your adherence to the laws of Zin forbids you from using such a device.
+%%%%
+# src: describe.cc:3713
+You must first come back to life before you may mutate.
+
+You must first come back to life before you may mutate.
+%%%%
+# src: describe.cc:3719
+This is completely useless to you, as you cannot mutate.
+
+This is completely useless to you, as you cannot mutate.
+%%%%
+# src: describe.cc:3735
+It does {0}d{1} damage.
+
+It does {0}d{1} damage.
+%%%%
+# src: describe.cc:3740
+It inflicts {0} damage when channelled.
+
+It inflicts {0} damage when channelled.
+%%%%
+# src: describe.cc:3750
+Stepping on it inflicts {0}d{1} damage.
+
+Stepping on it inflicts {0}d{1} damage.
+%%%%
+# src: describe.cc:3773
+While adjacent to it, you can {0}{1} it by pressing the <w>{2}</w> key.
+
+While adjacent to it, you can {0}{1} it by pressing the <w>{2}</w> key.
+%%%%
+# src: describe.cc:3779
+However, this will not work until the sealing runes wear off.
+
+However, this will not work until the sealing runes wear off.
+%%%%
+# src: describe.cc:3786
+It can be dug through.
+
+It can be dug through.
+%%%%
+# src: describe.cc:3795
+A suitable weapon or spell can reach past it.
+
+A suitable weapon or spell can reach past it.
+%%%%
+# src: describe.cc:3797
+Some spells can be cast through it.
+
+Some spells can be cast through it.
+%%%%
+# src: describe.cc:3801
+You are here.
+
+You are here.
+%%%%
+# src: describe.cc:4360
+It can be found on {0}.
+
+It can be found on {0}.
+%%%%
+# src: describe.cc:4551
+Replace inscription with what?
+
+Replace inscription with what?
+%%%%
+# src: describe.cc:4552
+Inscribe with what?
+
+Inscribe with what?
+%%%%
+# src: describe.cc:4723
+With your current stats and equipment, {0} this skill would increase your AC by {1} and your EV by {2}.
+
+With your current stats and equipment, {0} this skill would increase your AC by {1} and your EV by {2}.
+%%%%
+# src: describe.cc:4730
+With your current stats and equipment, {0} this skill would increase your EV by {1}.
+
+With your current stats and equipment, {0} this skill would increase your EV by {1}.
+%%%%
+# src: describe.cc:4736
+With your current stats and equipment, {0} this skill would increase your SH by {1}.
+
+With your current stats and equipment, {0} this skill would increase your SH by {1}.
+%%%%
+# src: describe.cc:4784
+Your current training target is {0}.
+
+Your current training target is {0}.
+%%%%
+# src: describe.cc:4796
+Your current base training target is {0}.
+
+Your current base training target is {0}.
+%%%%
+# src: describe.cc:4811
+How on earth did you manage to pick this up?
+
+How on earth did you manage to pick this up?
+%%%%
+# src: describe.cc:5014
+This would take {0}.
+
+This would take {0}.
+%%%%
+# src: describe.cc:5087
+Your servitor can be imbued with this spell.
+
+Your servitor can be imbued with this spell.
+%%%%
+# src: describe.cc:5090
+Your servitor could be imbued with this spell if your spell success rate were higher.
+
+Your servitor could be imbued with this spell if your spell success rate were higher.
+%%%%
+# src: describe.cc:5096
+This inflicts up to 40% magical contamination when cast by you.
+
+This inflicts up to 40% magical contamination when cast by you.
+%%%%
+# src: describe.cc:5118
+This spell is empowered while you are enkindled.
+
+This spell is empowered while you are enkindled.
+%%%%
+# src: describe.cc:5191
+This spell has no description. Casting it may therefore be unwise.
+
+This spell has no description. Casting it may therefore be unwise.
+%%%%
+# src: describe.cc:5194
+Instead, go fix it.
+
+Instead, go fix it.
+%%%%
+# src: describe.cc:5213
+If you are struck by this, you will no longer be {0}.
+
+If you are struck by this, you will no longer be {0}.
+%%%%
+# src: describe.cc:5218
+You currently have no enchantments that could be removed by this.
+
+You currently have no enchantments that could be removed by this.
+%%%%
+# src: describe.cc:5499
+This bane usually lasts a {0} time.
+
+This bane usually lasts a {0} time.
+%%%%
+# src: describe.cc:5589
+Sparks flare out of its mouth and nostrils.
+
+Sparks flare out of its mouth and nostrils.
+%%%%
+# src: describe.cc:5592
+Acidic fumes swirl around it.
+
+Acidic fumes swirl around it.
+%%%%
+# src: describe.cc:5595
+Venom drips from its jaws and stinger tail.
+
+Venom drips from its jaws and stinger tail.
+%%%%
+# src: describe.cc:5598
+Its outline shimmers with magical energy.
+
+Its outline shimmers with magical energy.
+%%%%
+# src: describe.cc:5601
+Smoke pours from its nostrils.
+
+Smoke pours from its nostrils.
+%%%%
+# src: describe.cc:5604
+Frost pours from its nostrils.
+
+Frost pours from its nostrils.
+%%%%
+# src: describe.cc:5607
+Its scales and tail are adapted to the water.
+
+Its scales and tail are adapted to the water.
+%%%%
+# src: describe.cc:5610
+It is cloaked in a pall of superheated steam.
+
+It is cloaked in a pall of superheated steam.
+%%%%
+# src: describe.cc:7159
+It will release varied jellies when damaged or killed, with the number of jellies proportional to the amount of damage.
+
+It will release varied jellies when damaged or killed, with the number of jellies proportional to the amount of damage.
+%%%%
+# src: describe.cc:7161
+It will release all of its jellies when polymorphed.
+
+It will release all of its jellies when polymorphed.
+%%%%
+# src: describe.cc:7377
+It looks just like you...spooky!
+
+It looks just like you...spooky!
+%%%%
+# src: describe.cc:7400
+It is quickly melting away.
+
+It is quickly melting away.
+%%%%
+# src: describe.cc:7407, describe.cc:7436
+It is quickly crumbling away.
+
+It is quickly crumbling away.
+%%%%
+# src: describe.cc:7438
+It is quickly withering away.
+
+It is quickly withering away.
+%%%%
+# src: describe.cc:7440
+If struck, it will crumble away soon after.
+
+If struck, it will crumble away soon after.
+%%%%
+# src: describe.cc:7442
+If struck, it will die soon after.
+
+If struck, it will die soon after.
+%%%%
+# src: describe.cc:7537
+Killing this monster yields no experience or items.
+
+Killing this monster yields no experience or items.
+%%%%
+# src: describe.cc:8465
+This cloud is opaque; one tile will not block vision, but multiple will.
+
+This cloud is opaque; one tile will not block vision, but multiple will.
+%%%%
+# src: describe.cc:8468
+Clouds of this kind an adventurer makes will vanish {0} once outside their sight.
+
+Clouds of this kind an adventurer makes will vanish {0} once outside their sight.
+%%%%
+# src: directn.cc:1004
+Really target yourself?
+
+Really target yourself?
+%%%%
+# src: directn.cc:1022
+Are you sure you want to fizzle?
+
+Are you sure you want to fizzle?
+%%%%
+# src: directn.cc:1748, target.cc:282, target.cc:439 ...
+Out of range.
+
+Out of range.
+%%%%
+# src: directn.cc:2843
+What do you want to examine?
+
+What do you want to examine?
+%%%%
+# src: directn.cc:2844
+What do you want to remember?
+
+What do you want to remember?
+%%%%
+# src: directn.cc:3637
+This square {0}.
+
+This square {0}.
+%%%%
+# src: evoke.cc:583
+Aim the phial where?
+
+Aim the phial where?
+%%%%
+# src: evoke.cc:813
+You can't see anything, release a tremorstone anyway?
+
+You can't see anything, release a tremorstone anyway?
+%%%%
+# src: evoke.cc:883
+You can't see anything. Try to condense clouds anyway?
+
+You can't see anything. Try to condense clouds anyway?
+%%%%
+# src: evoke.cc:1063, invent.cc:623
+You cannot evoke magical items.
+
+You cannot evoke magical items.
+%%%%
+# src: evoke.cc:1067
+Sorry, this item was removed!
+
+Sorry, this item was removed!
+%%%%
+# src: evoke.cc:1069
+You can't evoke that!
+
+You can't evoke that!
+%%%%
+# src: evoke.cc:1073
+This wand has no charges.
+
+This wand has no charges.
+%%%%
+# src: evoke.cc:1077
+That item cannot be used by those who cannot gain allies!
+
+That item cannot be used by those who cannot gain allies!
+%%%%
+# src: evoke.cc:1084, item-name.cc:3222
+The air is too still for clouds to form.
+
+The air is too still for clouds to form.
+%%%%
+# src: evoke.cc:1092
+You can't produce a sound!
+
+You can't produce a sound!
+%%%%
+# src: evoke.cc:1098
+The {0} is presently inert.
+
+The {0} is presently inert.
+%%%%
+# src: fight.cc:1090
+Really {0} while wielding {1}?
+
+Really {0} while wielding {1}?
+%%%%
+# src: fight.cc:1547, fight.cc:1627
+This attack would place you under penance!
+
+This attack would place you under penance!
+%%%%
+# src: fight.cc:1744
+Really {0} while {1}?
+
+Really {0} while {1}?
+%%%%
+# src: fineff.cc:1213
+Trying to spawn {0} jellies.
+
+Trying to spawn {0} jellies.
+%%%%
+# src: game-options.cc:92
+Option '{0}' is disabled in this build.
+
+Option '{0}' is disabled in this build.
+%%%%
+# src: god-abil.cc:167, item-use.cc:2336
+Brand which weapon?
+
+Brand which weapon?
+%%%%
+# src: god-abil.cc:275
+Do you wish to donate half of your money?
+
+Do you wish to donate half of your money?
+%%%%
+# src: god-abil.cc:339
+It was the word of Zin that there would not be @sin_noun@...
+
+It was the word of Zin that there would not be @sin_noun@...
+%%%%
+# src: god-abil.cc:345
+The voice of Zin, pure and clear, did say that the @sinners@...
+
+The voice of Zin, pure and clear, did say that the @sinners@...
+%%%%
+# src: god-abil.cc:351
+Zin spoke of the doctrine of @virtue@, and...
+
+Zin spoke of the doctrine of @virtue@, and...
+%%%%
+# src: god-abil.cc:357
+And so Zin bade the @sinners@ to come before...
+
+And so Zin bade the @sinners@ to come before...
+%%%%
+# src: god-abil.cc:363
+To the devout, Zin provideth. From the rest...
+
+To the devout, Zin provideth. From the rest...
+%%%%
+# src: god-abil.cc:369
+Zin saw the @sin_noun@ of the @sinners@, and...
+
+Zin saw the @sin_noun@ of the @sinners@, and...
+%%%%
+# src: god-abil.cc:375
+Zin said that @virtue@ shall be the law of the land, and...
+
+Zin said that @virtue@ shall be the law of the land, and...
+%%%%
+# src: god-abil.cc:381
+Damned, damned be the @sinners@ and...
+
+Damned, damned be the @sinners@ and...
+%%%%
+# src: god-abil.cc:388
+And Zin said to all in attendance, 'Which of ye...
+
+And Zin said to all in attendance, 'Which of ye...
+%%%%
+# src: god-abil.cc:394
+Yea, I say unto thee, bring forth...
+
+Yea, I say unto thee, bring forth...
+%%%%
+# src: god-abil.cc:400
+In a great set of silver scales are weighed the...
+
+In a great set of silver scales are weighed the...
+%%%%
+# src: god-abil.cc:406
+It is just that the @sinners@ shall be @smitten@...
+
+It is just that the @sinners@ shall be @smitten@...
+%%%%
+# src: god-abil.cc:412
+Thus the people made the covenant of @virtue@ with...
+
+Thus the people made the covenant of @virtue@ with...
+%%%%
+# src: god-abil.cc:418
+What of the @sinners@? @Smitten@ for their...
+
+What of the @sinners@? @Smitten@ for their...
+%%%%
+# src: god-abil.cc:424
+And lo, the wrath of Zin did find...
+
+And lo, the wrath of Zin did find...
+%%%%
+# src: god-abil.cc:430
+Zin looked out upon the remains of the @sinners@...
+
+Zin looked out upon the remains of the @sinners@...
+%%%%
+# src: god-abil.cc:436
+The law of Zin demands thee...
+
+The law of Zin demands thee...
+%%%%
+# src: god-abil.cc:442
+It was then that Zin bade them...
+
+It was then that Zin bade them...
+%%%%
+# src: god-abil.cc:448
+Only the @virtuous@ shall be judged worthy, and...
+
+Only the @virtuous@ shall be judged worthy, and...
+%%%%
+# src: god-abil.cc:454
+To those who would swear an oath of @virtue@ on my altar...
+
+To those who would swear an oath of @virtue@ on my altar...
+%%%%
+# src: god-abil.cc:460
+And Zin decreed that the people would be...
+
+And Zin decreed that the people would be...
+%%%%
+# src: god-abil.cc:466
+For those who would enter Zin's holy bosom...
+
+For those who would enter Zin's holy bosom...
+%%%%
+# src: god-abil.cc:472
+Zin hath not damned the @sinners@, but it is they...
+
+Zin hath not damned the @sinners@, but it is they...
+%%%%
+# src: god-abil.cc:478
+And Zin, furious at their @sin_noun@, held...
+
+And Zin, furious at their @sin_noun@, held...
+%%%%
+# src: god-abil.cc:484
+When the law of the land faltered, Zin rose...
+
+When the law of the land faltered, Zin rose...
+%%%%
+# src: god-abil.cc:490
+Zin descended from on high in a silver chariot...
+
+Zin descended from on high in a silver chariot...
+%%%%
+# src: god-abil.cc:496
+The @sinners@ stood before Zin, and in that instant...
+
+The @sinners@ stood before Zin, and in that instant...
+%%%%
+# src: god-abil.cc:842
+No audience found!
+
+No audience found!
+%%%%
+# src: god-abil.cc:848
+No sensible audience found!
+
+No sensible audience found!
+%%%%
+# src: god-abil.cc:1456
+Your skin crawls.
+
+Your skin crawls.
+%%%%
+# src: god-abil.cc:1523
+There are no souls to scour here; only the pathetic idols of powerless gods.
+
+There are no souls to scour here; only the pathetic idols of powerless gods.
+%%%%
+# src: god-abil.cc:1527
+There are no souls worth scouring here.
+
+There are no souls worth scouring here.
+%%%%
+# src: god-abil.cc:1529
+Not even a god could conquer a realm without end; waste no time trying.
+
+Not even a god could conquer a realm without end; waste no time trying.
+%%%%
+# src: god-abil.cc:1537
+You have raised the torch once already on this floor. Yredelemnul offers no second chances.
+
+You have raised the torch once already on this floor. Yredelemnul offers no second chances.
+%%%%
+# src: god-abil.cc:2048
+There's no one hasty visible. Invoke Slouch anyway?
+
+There's no one hasty visible. Invoke Slouch anyway?
+%%%%
+# src: god-abil.cc:2553
+Unbind and destroy which item?
+
+Unbind and destroy which item?
+%%%%
+# src: god-abil.cc:2578
+Ashenzari will withdraw the current offer of knowledge!
+
+Ashenzari will withdraw the current offer of knowledge!
+%%%%
+# src: god-abil.cc:2953
+Are you sure you wish to flee a divine trial? This will place you under penance!
+
+Are you sure you wish to flee a divine trial? This will place you under penance!
+%%%%
+# src: god-abil.cc:2963
+Your vengeful prayer will end if you leave here. Continue?
+
+Your vengeful prayer will end if you leave here. Continue?
+%%%%
+# src: god-abil.cc:3011
+Your shadow is still firmly attached to your body.
+
+Your shadow is still firmly attached to your body.
+%%%%
+# src: god-abil.cc:3013
+Your shadow isn't in sight!
+
+Your shadow isn't in sight!
+%%%%
+# src: god-abil.cc:3016
+It would be unwise to slip onto {0}.
+
+It would be unwise to slip onto {0}.
+%%%%
+# src: god-abil.cc:3287
+There isn't a suitable marionette in sight.
+
+There isn't a suitable marionette in sight.
+%%%%
+# src: god-abil.cc:3997, god-abil.cc:4024
+Do you want to bribe the denizens of {0}?
+
+Do you want to bribe the denizens of {0}?
+%%%%
+# src: god-abil.cc:4152, mon-cast.cc:7146
+Magma suddenly erupts from the ground!
+
+Magma suddenly erupts from the ground!
+%%%%
+# src: god-abil.cc:4159, mon-cast.cc:7153
+A blizzard blasts the area with ice!
+
+A blizzard blasts the area with ice!
+%%%%
+# src: god-abil.cc:4166, mon-cast.cc:7160
+A storm cloud blasts the area with cutting wind!
+
+A storm cloud blasts the area with cutting wind!
+%%%%
+# src: god-abil.cc:4173, mon-cast.cc:7166
+The ground shakes violently, spewing rubble!
+
+The ground shakes violently, spewing rubble!
+%%%%
+# src: god-abil.cc:4381
+There are friendlies around; are you sure you want to hurt them?
+
+There are friendlies around; are you sure you want to hurt them?
+%%%%
+# src: god-abil.cc:5141
+Do you really want to make this sacrifice?
+
+Do you really want to make this sacrifice?
+%%%%
+# src: god-abil.cc:5407
+Do you really want to reject the sacrifices Ru is offering?
+
+Do you really want to reject the sacrifices Ru is offering?
+%%%%
+# src: god-abil.cc:5582
+You can't repeat Power Leap.
+
+You can't repeat Power Leap.
+%%%%
+# src: god-abil.cc:5811
+There are no visible enemies. Unleash your apocalypse anyway?
+
+There are no visible enemies. Unleash your apocalypse anyway?
+%%%%
+# src: god-abil.cc:5860
+Stomp anyway?
+
+Stomp anyway?
+%%%%
+# src: god-abil.cc:5878
+You can't repeat Line Pass.
+
+You can't repeat Line Pass.
+%%%%
+# src: god-abil.cc:6012
+No encores!
+
+No encores!
+%%%%
+# src: god-abil.cc:6140
+Are you sure you want to remember your ancestor as {0}?
+
+Are you sure you want to remember your ancestor as {0}?
+%%%%
+# src: god-abil.cc:6276
+Remember {0} name as what?
+
+Remember {0} name as what?
+%%%%
+# src: god-abil.cc:6375
+Please select an adjacent position to wall jump against.
+
+Please select an adjacent position to wall jump against.
+%%%%
+# src: god-abil.cc:6398
+You cannot wall jump away from {0}!
+
+You cannot wall jump away from {0}!
+%%%%
+# src: god-abil.cc:6406
+You cannot wall jump closer to {0}!
+
+You cannot wall jump closer to {0}!
+%%%%
+# src: god-abil.cc:6420
+You have no room to wall jump there; {0} is in the way.
+
+You have no room to wall jump there; {0} is in the way.
+%%%%
+# src: god-abil.cc:6426
+You have no room to wall jump there.
+
+You have no room to wall jump there.
+%%%%
+# src: god-abil.cc:6484
+You can't repeat a wall jump.
+
+You can't repeat a wall jump.
+%%%%
+# src: god-abil.cc:7145
+Really brand yourself with the {0}?
+
+Really brand yourself with the {0}?
+%%%%
+# src: god-companions.cc:660
+Beogh will allow you to induct {0} into your service.
+
+Beogh will allow you to induct {0} into your service.
+%%%%
+# src: god-companions.cc:803
+Really dismiss {0}?
+
+Really dismiss {0}?
+%%%%
+# src: god-companions.cc:1255
+Xom returns {0} to life.
+
+Xom returns {0} to life.
+%%%%
+# src: god-prayer.cc:288
+Gold was acquired, reducing gains to {0}.
+
+Gold was acquired, reducing gains to {0}.
+%%%%
+# src: god-wrath.cc:657
+You hear Kikubaaqudgha cackling.
+
+You hear Kikubaaqudgha cackling.
+%%%%
+# src: god-wrath.cc:658
+Kikubaaqudgha's malice focuses upon you.
+
+Kikubaaqudgha's malice focuses upon you.
+%%%%
+# src: god-wrath.cc:928, player-equip.cc:2867
+Space warps around you!
+
+Space warps around you!
+%%%%
+# src: god-wrath.cc:1165
+Some slimes ooze up out of the ground!
+
+Some slimes ooze up out of the ground!
+%%%%
+# src: god-wrath.cc:1166
+The ground quivers slightly.
+
+The ground quivers slightly.
+%%%%
+# src: hiscores.cc:272
+No scores.
+
+No scores.
+%%%%
+# src: hiscores.cc:452
+No high scores yet...
+
+No high scores yet...
+%%%%
+# src: hiscores.cc:2092
+Was a {0}Plaything of Xom.
+
+Was a {0}Plaything of Xom.
+%%%%
+# src: invent.cc:588
+You aren't carrying any weapons.
+
+You aren't carrying any weapons.
+%%%%
+# src: invent.cc:590
+You aren't carrying any weapons that can be blessed.
+
+You aren't carrying any weapons that can be blessed.
+%%%%
+# src: invent.cc:594
+You aren't carrying any currently wearable armour.
+
+You aren't carrying any currently wearable armour.
+%%%%
+# src: invent.cc:596
+You aren't carrying any wearable armour.
+
+You aren't carrying any wearable armour.
+%%%%
+# src: invent.cc:599
+You don't currently have any unidentified items.
+
+You don't currently have any unidentified items.
+%%%%
+# src: invent.cc:601
+You aren't carrying any armour which can be enchanted further.
+
+You aren't carrying any armour which can be enchanted further.
+%%%%
+# src: invent.cc:603
+You don't have any corpses.
+
+You don't have any corpses.
+%%%%
+# src: invent.cc:605
+You aren't carrying any potions.
+
+You aren't carrying any potions.
+%%%%
+# src: invent.cc:607
+You aren't carrying any scrolls.
+
+You aren't carrying any scrolls.
+%%%%
+# src: invent.cc:609
+You don't have any books.
+
+You don't have any books.
+%%%%
+# src: invent.cc:611
+You aren't carrying any wands.
+
+You aren't carrying any wands.
+%%%%
+# src: invent.cc:613
+You aren't carrying any pieces of jewellery.
+
+You aren't carrying any pieces of jewellery.
+%%%%
+# src: invent.cc:615
+You aren't carrying any amulets.
+
+You aren't carrying any amulets.
+%%%%
+# src: invent.cc:617
+You aren't carrying any jewellery or talismans.
+
+You aren't carrying any jewellery or talismans.
+%%%%
+# src: invent.cc:619
+You aren't carrying any items that might be thrown or fired.
+
+You aren't carrying any items that might be thrown or fired.
+%%%%
+# src: invent.cc:624
+You aren't carrying any items that you can evoke.
+
+You aren't carrying any items that you can evoke.
+%%%%
+# src: invent.cc:626
+None of your equipped items are bound to you.
+
+None of your equipped items are bound to you.
+%%%%
+# src: invent.cc:628
+You aren't wearing any pieces of armour.
+
+You aren't wearing any pieces of armour.
+%%%%
+# src: invent.cc:630
+You aren't wearing any rings, amulets, or talismans.
+
+You aren't wearing any rings, amulets, or talismans.
+%%%%
+# src: invent.cc:632
+You aren't wearing anything.
+
+You aren't wearing anything.
+%%%%
+# src: invent.cc:634
+You aren't carrying anything that can be equipped.
+
+You aren't carrying anything that can be equipped.
+%%%%
+# src: invent.cc:636
+You aren't carrying any weapons that can be branded.
+
+You aren't carrying any weapons that can be branded.
+%%%%
+# src: invent.cc:638
+You aren't carrying any weapons that can be enchanted.
+
+You aren't carrying any weapons that can be enchanted.
+%%%%
+# src: invent.cc:640
+You aren't carrying any artefact melee weapons.
+
+You aren't carrying any artefact melee weapons.
+%%%%
+# src: invent.cc:642
+You aren't wearing any items which can be bound.
+
+You aren't wearing any items which can be bound.
+%%%%
+# src: invent.cc:644
+You aren't wearing any uncursed rings.
+
+You aren't wearing any uncursed rings.
+%%%%
+# src: invent.cc:646
+You don't have any quiverable items.
+
+You don't have any quiverable items.
+%%%%
+# src: invent.cc:649
+You aren't carrying any such object.
+
+You aren't carrying any such object.
+%%%%
+# src: item-name.cc:3087
+You cannot see clearly; the smoke and ash is too thick!
+
+You cannot see clearly; the smoke and ash is too thick!
+%%%%
+# src: item-name.cc:3096
+You cannot read scrolls in your current state!
+
+You cannot read scrolls in your current state!
+%%%%
+# src: item-name.cc:3099
+You cannot read scrolls while {0}!
+
+You cannot read scrolls while {0}!
+%%%%
+# src: item-name.cc:3102
+You refuse to depend on such disposable conveniences.
+
+You refuse to depend on such disposable conveniences.
+%%%%
+# src: item-name.cc:3128
+You don't have control over your spell memory.
+
+You don't have control over your spell memory.
+%%%%
+# src: item-name.cc:3133
+There's no point in enhancing weapons you can't use!
+
+There's no point in enhancing weapons you can't use!
+%%%%
+# src: item-name.cc:3137
+There's no point in enchanting armour you can't use!
+
+There's no point in enchanting armour you can't use!
+%%%%
+# src: item-name.cc:3142
+There is nothing left to identify.
+
+There is nothing left to identify.
+%%%%
+# src: item-name.cc:3144
+You have no need of identification.
+
+You have no need of identification.
+%%%%
+# src: item-name.cc:3151
+You cannot coerce anything to answer your summons.
+
+You cannot coerce anything to answer your summons.
+%%%%
+# src: item-name.cc:3187
+You can't read that!
+
+You can't read that!
+%%%%
+# src: item-name.cc:3204
+You have no spells to forget.
+
+You have no spells to forget.
+%%%%
+# src: item-name.cc:3227
+This place cannot be mapped!
+
+This place cannot be mapped!
+%%%%
+# src: item-name.cc:3242
+You can't drink.
+
+You can't drink.
+%%%%
+# src: item-name.cc:3272
+You cannot drink potions in your current state!
+
+You cannot drink potions in your current state!
+%%%%
+# src: item-name.cc:3278
+You refuse to indulge in frivolous drinking.
+
+You refuse to indulge in frivolous drinking.
+%%%%
+# src: item-name.cc:3281
+It's too cold; everything's frozen solid!
+
+It's too cold; everything's frozen solid!
+%%%%
+# src: item-name.cc:3285
+You can't drink that!
+
+You can't drink that!
+%%%%
+# src: item-use.cc:167
+Put on or remove which piece of jewellery?
+
+Put on or remove which piece of jewellery?
+%%%%
+# src: item-use.cc:168
+Put on which piece of jewellery?
+
+Put on which piece of jewellery?
+%%%%
+# src: item-use.cc:176
+Take off which piece of armour?
+
+Take off which piece of armour?
+%%%%
+# src: item-use.cc:178
+Remove which piece of jewellery?
+
+Remove which piece of jewellery?
+%%%%
+# src: item-use.cc:2012
+Really quaff the {0}?
+
+Really quaff the {0}?
+%%%%
+# src: item-use.cc:2027
+Really quaff with monsters nearby while wearing {0}?
+
+Really quaff with monsters nearby while wearing {0}?
+%%%%
+# src: item-use.cc:2313, item-use.cc:2657
+Really abort (and waste the scroll)?
+
+Really abort (and waste the scroll)?
+%%%%
+# src: item-use.cc:2337
+Enchant which weapon?
+
+Enchant which weapon?
+%%%%
+# src: item-use.cc:3041
+You can't even see any enemies this would affect.
+
+You can't even see any enemies this would affect.
+%%%%
+# src: item-use.cc:3049
+You can't see any enemies this would affect, really {0}?
+
+You can't see any enemies this would affect, really {0}?
+%%%%
+# src: item-use.cc:3064
+Really read with monsters nearby while wearing {0}?
+
+Really read with monsters nearby while wearing {0}?
+%%%%
+# src: item-use.cc:3102
+As you {0} the {1}, it {2}.
+
+As you {0} the {1}, it {2}.
+%%%%
+# src: item-use.cc:3186
+You hear a loud clanging noise!
+
+You hear a loud clanging noise!
+%%%%
+# src: item-use.cc:3508
+You can't see any enemy this would conceal you from. Use anyway?
+
+You can't see any enemy this would conceal you from. Use anyway?
+%%%%
+# src: item-use.cc:3615
+Still begin transforming?
+
+Still begin transforming?
+%%%%
+# src: item-use.cc:3641
+Pick up how many?
+
+Pick up how many?
+%%%%
+# src: item-use.cc:3663
+Drop how many?
+
+Drop how many?
+%%%%
+# src: items.cc:940
+There are many items here.
+
+There are many items here.
+%%%%
+# src: items.cc:1045
+Pick up what?
+
+Pick up what?
+%%%%
+# src: items.cc:1381
+Are you sure you want to pick up this pile of gold now?
+
+Are you sure you want to pick up this pile of gold now?
+%%%%
+# src: items.cc:1390
+Pick up how many of {0} (; or enter for all)?
+
+Pick up how many of {0} (; or enter for all)?
+%%%%
+# src: items.cc:2015
+Now all you have to do is get back out of the dungeon!
+
+Now all you have to do is get back out of the dungeon!
+%%%%
+# src: items.cc:3445
+Your pack is full.
+
+Your pack is full.
+%%%%
+# src: items.cc:4705
+What ego type?
+
+What ego type?
+%%%%
+# src: items.cc:4741
+A manual for which skill?
+
+A manual for which skill?
+%%%%
+# src: items.cc:4755
+What parchment spell?
+
+What parchment spell?
+%%%%
+# src: libw32c.cc:259
+Error initialising console input mode.
+
+Error initialising console input mode.
+%%%%
+# src: libw32c.cc:265
+Error initialising console output mode.
+
+Error initialising console output mode.
+%%%%
+# src: libw32c.cc:378
+Could not initialise libw32c console support.
+
+Could not initialise libw32c console support.
+%%%%
+# src: libw32c.cc:869
+Error in ReadConsoleInputW()!
+
+Error in ReadConsoleInputW()!
+%%%%
+# src: loading-screen.cc:56
+Loading complete, press any key to start.
+
+Loading complete, press any key to start.
+%%%%
+# src: lookup-help.cc:264
+Describe which?
+
+Describe which?
+%%%%
+# src: lookup-help.cc:1273
+This branch can only be {0}ed while carrying at least {1} rune{2} of Zot.
+
+This branch can only be {0}ed while carrying at least {1} rune{2} of Zot.
+%%%%
+# src: lookup-help.cc:1292
+This {0} is {1} levels deep.
+
+This {0} is {1} levels deep.
+%%%%
+# src: lookup-help.cc:1340
+This branch contains the entrance{0} to {1}.
+
+This branch contains the entrance{0} to {1}.
+%%%%
+# src: lookup-help.cc:1551
+Enter a single letter to list {0} displayed by that symbol.
+
+Enter a single letter to list {0} displayed by that symbol.
+%%%%
+# src: lookup-help.cc:1553
+Preface with '@' to search by school.
+
+Preface with '@' to search by school.
+%%%%
+# src: lookup-help.cc:1608
+No matching {0} for search string '{1}'.
+
+No matching {0} for search string '{1}'.
+%%%%
+# src: lookup-help.cc:1655
+Description must contain at least one non-space.
+
+Description must contain at least one non-space.
+%%%%
+# src: macro.cc:1177
+Really clear all {0}s?
+
+Really clear all {0}s?
+%%%%
+# src: macro.cc:1352
+Raw input: [<w>esc</w>] to abort, [<w>enter</w>] to accept.
+
+Raw input: [<w>esc</w>] to abort, [<w>enter</w>] to accept.
+%%%%
+# src: main.cc:251
+Webtiles require an UTF-8 locale.
+
+Webtiles require an UTF-8 locale.
+%%%%
+# src: main.cc:510
+Headless crawl tiles build: requires -objstat or -mapstat.
+
+Headless crawl tiles build: requires -objstat or -mapstat.
+%%%%
+# src: main.cc:512
+Headless crawl: requires -test, -script, -objstat, -builddb, or other similar parameter.
+
+Headless crawl: requires -test, -script, -objstat, -builddb, or other similar parameter.
+%%%%
+# src: main.cc:513
+A single argument will be interpreted as a script name.
+
+A single argument will be interpreted as a script name.
+%%%%
+# src: main.cc:581
+Defaults to entire dungeon; level ranges follow des DEPTH syntax.
+
+Defaults to entire dungeon; level ranges follow des DEPTH syntax.
+%%%%
+# src: main.cc:592
+Defaults to entire dungeon; same level syntax as -mapstat.
+
+Defaults to entire dungeon; same level syntax as -mapstat.
+%%%%
+# src: main.cc:762
+You started the game in wizard mode.
+
+You started the game in wizard mode.
+%%%%
+# src: main.cc:951
+Really repeat movement command while danger is nearby?
+
+Really repeat movement command while danger is nearby?
+%%%%
+# src: main.cc:1088, main.cc:1282, skills.cc:711
+Game saved, see you later!
+
+Game saved, see you later!
+%%%%
+# src: main.cc:1123
+Key pressed, interrupting command repetition.
+
+Key pressed, interrupting command repetition.
+%%%%
+# src: main.cc:1152
+Cannot control self, cancelling command repetition.
+
+Cannot control self, cancelling command repetition.
+%%%%
+# src: main.cc:1496
+A rune of Zot still resides in this realm, and once you leave you can never return. Are you sure you want to leave?
+
+A rune of Zot still resides in this realm, and once you leave you can never return. Are you sure you want to leave?
+%%%%
+# src: main.cc:1528
+Enter transporter anyway?
+
+Enter transporter anyway?
+%%%%
+# src: main.cc:1545
+Are you sure you want to leave this ziggurat?
+
+Are you sure you want to leave this ziggurat?
+%%%%
+# src: main.cc:1556
+Are you sure you want to leave this trove?
+
+Are you sure you want to leave this trove?
+%%%%
+# src: main.cc:1568
+Really leave the ziggurat figurine behind?
+
+Really leave the ziggurat figurine behind?
+%%%%
+# src: main.cc:1586
+Really leave the Orb behind?
+
+Really leave the Orb behind?
+%%%%
+# src: main.cc:1599
+This will make you lose the game!
+
+This will make you lose the game!
+%%%%
+# src: main.cc:1617
+Really go through this one-way escape hatch?
+
+Really go through this one-way escape hatch?
+%%%%
+# src: main.cc:1626
+Really dive through this shaft in the floor?
+
+Really dive through this shaft in the floor?
+%%%%
+# src: main.cc:1636
+You cannot leave the Vaults without holding a Rune of Zot, and the runes within are jealously guarded. Continue?
+
+You cannot leave the Vaults without holding a Rune of Zot, and the runes within are jealously guarded. Continue?
+%%%%
+# src: main.cc:1650
+You will be unable to climb back up again until you either destroy or join the power ruling this place. Continue?
+
+You will be unable to climb back up again until you either destroy or join the power ruling this place. Continue?
+%%%%
+# src: main.cc:1807
+You are forever immune to Zot's power.
+
+You are forever immune to Zot's power.
+%%%%
+# src: main.cc:1809
+You have unlimited time to explore this branch.
+
+You have unlimited time to explore this branch.
+%%%%
+# src: main.cc:1836
+Really rest while Zot is near?
+
+Really rest while Zot is near?
+%%%%
+# src: main.cc:1900
+Use [<white>Q</white>] to select from all actions.
+
+Use [<white>Q</white>] to select from all actions.
+%%%%
+# src: main.cc:2462
+Save game and return to main menu?
+
+Save game and return to main menu?
+%%%%
+# src: main.cc:2463
+Save game and exit?
+
+Save game and exit?
+%%%%
+# src: main.cc:2482
+Are you sure you want to abandon this character{0}?
+
+Are you sure you want to abandon this character{0}?
+%%%%
+# src: main.cc:2519
+Press <w>%</w> or <w>%</w> to pray at altars.
+
+Press <w>%</w> or <w>%</w> to pray at altars.
+%%%%
+# src: main.cc:2943
+Can't repeat a command which takes no turns, cancelling repetitions.
+
+Can't repeat a command which takes no turns, cancelling repetitions.
+%%%%
+# src: main.cc:3096
+No previous command to re-do.
+
+No previous command to re-do.
+%%%%
+# src: menu.cc:1813
+Select what (regex)?
+
+Select what (regex)?
+%%%%
+# src: mon-abil.cc:700
+A cacophony of accursed wailing tears at your sanity!
+
+A cacophony of accursed wailing tears at your sanity!
+%%%%
+# src: mon-abil.cc:706
+A deafening chorus of shrieks assaults your mind!
+
+A deafening chorus of shrieks assaults your mind!
+%%%%
+# src: mon-abil.cc:711
+A chorus of shrieks assaults your mind.
+
+A chorus of shrieks assaults your mind.
+%%%%
+# src: mon-abil.cc:713
+The starcursed mass shrieks in your mind.
+
+The starcursed mass shrieks in your mind.
+%%%%
+# src: mon-act.cc:4156
+You hear a crashing sound.
+
+You hear a crashing sound.
+%%%%
+# src: mon-act.cc:4162
+You hear a sizzling sound.
+
+You hear a sizzling sound.
+%%%%
+# src: mon-behv.cc:1379
+PLAIN:@The_monster@ returns to your side!
+
+PLAIN:@The_monster@ returns to your side!
+%%%%
+# src: mon-behv.cc:1385
+PLAIN:Cornered, @the_monster@ turns to fight!
+
+PLAIN:Cornered, @the_monster@ turns to fight!
+%%%%
+# src: mon-cast.cc:1183, potion.cc:490
+You fade into invisibility!
+
+You fade into invisibility!
+%%%%
+# src: mon-cast.cc:1184, potion.cc:491
+You fade further into invisibility.
+
+You fade further into invisibility.
+%%%%
+# src: mon-cast.cc:6738
+Unsupported branch summon spell {0}!
+
+Unsupported branch summon spell {0}!
+%%%%
+# src: mon-cast.cc:7015
+You are overwhelmed by glittering dream dust!
+
+You are overwhelmed by glittering dream dust!
+%%%%
+# src: mon-cast.cc:7017
+The dream sheep are wreathed in dream dust.
+
+The dream sheep are wreathed in dream dust.
+%%%%
+# src: mon-cast.cc:7020
+The dream sheep shake{0} wool and sparkle{1}.
+
+The dream sheep shake{0} wool and sparkle{1}.
+%%%%
+# src: mon-cast.cc:7026
+The dream sheep ruffle{0} wool and motes of dream dust sparkle, to no effect.
+
+The dream sheep ruffle{0} wool and motes of dream dust sparkle, to no effect.
+%%%%
+# src: mon-cast.cc:7033
+You feel drowsy...
+
+You feel drowsy...
+%%%%
+# src: mon-cast.cc:8451
+The forest starts to sway and rumble!
+
+The forest starts to sway and rumble!
+%%%%
+# src: mon-death.cc:218
+Trying to scatter gold to {0}, {1}...
+
+Trying to scatter gold to {0}, {1}...
+%%%%
+# src: mon-death.cc:226
+Cell is visible...
+
+Cell is visible...
+%%%%
+# src: mon-death.cc:1520
+The dead are swimming!
+
+The dead are swimming!
+%%%%
+# src: mon-death.cc:1523
+The dead are flying!
+
+The dead are flying!
+%%%%
+# src: mon-death.cc:1529
+The dead are slithering!
+
+The dead are slithering!
+%%%%
+# src: mon-death.cc:1532
+The dead are crawling!
+
+The dead are crawling!
+%%%%
+# src: mon-death.cc:1539
+The dead are hopping!
+
+The dead are hopping!
+%%%%
+# src: mon-death.cc:1542
+The dead are walking!
+
+The dead are walking!
+%%%%
+# src: mon-death.cc:1646
+Kikubaaqudgha cackles.
+
+Kikubaaqudgha cackles.
+%%%%
+# src: mon-death.cc:3016
+The tentacle is hauled back through the portal!
+
+The tentacle is hauled back through the portal!
+%%%%
+# src: mon-death.cc:3017
+With a roar, the tentacle is hauled back through the portal!
+
+With a roar, the tentacle is hauled back through the portal!
+%%%%
+# src: mon-death.cc:3308
+Non-damage {0} of {1}.
+
+Non-damage {0} of {1}.
+%%%%
+# src: mon-death.cc:3784
+The forest abruptly stops moving.
+
+The forest abruptly stops moving.
+%%%%
+# src: mon-death.cc:3861
+Mounted kill: marking the other monster as reaped as well.
+
+Mounted kill: marking the other monster as reaped as well.
+%%%%
+# src: mon-death.cc:4172
+No longer under Kirke's spell, the {0} {1} {2}!
+
+No longer under Kirke's spell, the {0} {1} {2}!
+%%%%
+# src: mon-ench.cc:710
+The forest calms down.
+
+The forest calms down.
+%%%%
+# src: mon-explode.cc:181
+You hear an otherworldly crackling!
+
+You hear an otherworldly crackling!
+%%%%
+# src: mon-explode.cc:232
+You hear an high-pitched explosion!
+
+You hear an high-pitched explosion!
+%%%%
+# src: mon-explode.cc:249
+You hear an extremely violent squelch.
+
+You hear an extremely violent squelch.
+%%%%
+# src: mon-explode.cc:386, spl-clouds.cc:95
+By Zin's power, the fiery explosion is contained.
+
+By Zin's power, the fiery explosion is contained.
+%%%%
+# src: mon-gear.cc:50
+Giving {0} to {1}...
+
+Giving {0} to {1}...
+%%%%
+# src: mon-gear.cc:80
+Destroying {0} because {1} doesn't want it!
+
+Destroying {0} because {1} doesn't want it!
+%%%%
+# src: mon-gear.cc:194
+Destroying {0} because {1} doesn't want a {2} wand.
+
+Destroying {0} because {1} doesn't want a {2} wand.
+%%%%
+# src: mon-place.cc:3721
+Level has a custom monster set.
+
+Level has a custom monster set.
+%%%%
+# src: mon-tentacle.cc:1041
+Missing tentacle in path.
+
+Missing tentacle in path.
+%%%%
+# src: mon-util.cc:5912
+The Sanctuary denies your attempt to harm {0}.
+
+The Sanctuary denies your attempt to harm {0}.
+%%%%
+# src: mon-util.cc:5924
+The Sanctuary protects {0} from harm.
+
+The Sanctuary protects {0} from harm.
+%%%%
+# src: monster.cc:750
+It is covered in frost.
+
+It is covered in frost.
+%%%%
+# src: monster.cc:751
+It glows with a cold blue light!
+
+It glows with a cold blue light!
+%%%%
+# src: movement.cc:135
+The barbs in your skin will harm you if you move.
+
+The barbs in your skin will harm you if you move.
+%%%%
+# src: movement.cc:160
+The barbed spikes snap loose.
+
+The barbed spikes snap loose.
+%%%%
+# src: movement.cc:305
+This could place you under penance!
+
+This could place you under penance!
+%%%%
+# src: movement.cc:532
+If you enter this portal you might not be able to return immediately. Continue?
+
+If you enter this portal you might not be able to return immediately. Continue?
+%%%%
+# src: movement.cc:536
+If you enter this portal you could be pulled as deep as Abyss:{0} and might not be able to return immediately. Continue?
+
+If you enter this portal you could be pulled as deep as Abyss:{0} and might not be able to return immediately. Continue?
+%%%%
+# src: movement.cc:541
+If you enter this portal, the magical contamination on the other side will temporarily mutate you thrice. Continue?
+
+If you enter this portal, the magical contamination on the other side will temporarily mutate you thrice. Continue?
+%%%%
+# src: movement.cc:553
+This entrance appears to skip some branches and may be quite dangerous. Continue anyway?
+
+This entrance appears to skip some branches and may be quite dangerous. Continue anyway?
+%%%%
+# src: mutation.cc:656
+You can breathe a blast of fire, cold, and poison.
+
+You can breathe a blast of fire, cold, and poison.
+%%%%
+# src: mutation.cc:659
+Your breath weapon is enhanced in this form.
+
+Your breath weapon is enhanced in this form.
+%%%%
+# src: mutation.cc:664, status.cc:1330
+You are flying.
+
+You are flying.
+%%%%
+# src: mutation.cc:667, mutation.cc:827
+You are amphibious.
+
+You are amphibious.
+%%%%
+# src: mutation.cc:673
+Your maximum health is {0}increased.
+
+Your maximum health is {0}increased.
+%%%%
+# src: mutation.cc:683
+Your maximum health is decreased{0}.
+
+Your maximum health is decreased{0}.
+%%%%
+# src: mutation.cc:689
+You cannot cast spells.
+
+You cannot cast spells.
+%%%%
+# src: mutation.cc:722
+Your body armour is {0} at protecting you.
+
+Your body armour is {0} at protecting you.
+%%%%
+# src: mutation.cc:767
+You can walk on water.
+
+You can walk on water.
+%%%%
+# src: mutation.cc:768
+You can walk on water until reaching land.
+
+You can walk on water until reaching land.
+%%%%
+# src: mutation.cc:775
+Your facial features look somewhat orcish.
+
+Your facial features look somewhat orcish.
+%%%%
+# src: mutation.cc:776
+Your facial features are unmistakably orcish.
+
+Your facial features are unmistakably orcish.
+%%%%
+# src: mutation.cc:838
+You can wear up to {0} rings at the same time.
+
+You can wear up to {0} rings at the same time.
+%%%%
+# src: mutation.cc:858
+You are too small for most types of armour.
+
+You are too small for most types of armour.
+%%%%
+# src: mutation.cc:860
+You are very small and have problems with some larger weapons.
+
+You are very small and have problems with some larger weapons.
+%%%%
+# src: mutation.cc:864
+You are small and have problems with some larger weapons.
+
+You are small and have problems with some larger weapons.
+%%%%
+# src: mutation.cc:868
+You are too large for most types of armour.
+
+You are too large for most types of armour.
+%%%%
+# src: mutation.cc:878
+You cannot fit into any form of body armour or wear helmets.
+
+You cannot fit into any form of body armour or wear helmets.
+%%%%
+# src: mutation.cc:887
+Your fleshless body is immune to poison, disease, and asphyxiation.
+
+Your fleshless body is immune to poison, disease, and asphyxiation.
+%%%%
+# src: mutation.cc:894
+Your plant body is immune to sleep, blinding, and asphyxiation.
+
+Your plant body is immune to sleep, blinding, and asphyxiation.
+%%%%
+# src: mutation.cc:901
+You are undead, granting you many immunities and vulnerabilities.
+
+You are undead, granting you many immunities and vulnerabilities.
+%%%%
+# src: mutation.cc:1000, mutation.cc:1170
+You are rather mundane.
+
+You are rather mundane.
+%%%%
+# src: mutation.cc:1503
+Delete mutation failed: {0} conflicting with {1}.
+
+Delete mutation failed: {0} conflicting with {1}.
+%%%%
+# src: mutation.cc:2792
+You expend health (3 HP) to strengthen your wands.
+
+You expend health (3 HP) to strengthen your wands.
+%%%%
+# src: mutation.cc:2797
+You have tentacles for arms and can constrict up to {0} enemies at once.
+
+You have tentacles for arms and can constrict up to {0} enemies at once.
+%%%%
+# src: mutation.cc:2801
+You have sharp claws.
+
+You have sharp claws.
+%%%%
+# src: mutation.cc:3184
+Innate mutation failed.
+
+Innate mutation failed.
+%%%%
+# src: mutation.cc:3485
+Your skill with {0}, {1}, and {2} is reduced.
+
+Your skill with {0}, {1}, and {2} is reduced.
+%%%%
+# src: newgame.cc:349
+Incompatible species and background ({0}) selected.
+
+Incompatible species and background ({0}) selected.
+%%%%
+# src: newgame.cc:361, newgame.cc:584
+You are a{0} {1} {2}.
+
+You are a{0} {1} {2}.
+%%%%
+# src: newgame.cc:842
+Play a game with a custom seed for version {0}.
+
+Play a game with a custom seed for version {0}.
+%%%%
+# src: newgame.cc:846
+Choose 0 for a random seed. [Tab]/[Shift-Tab] to cycle input focus.
+
+Choose 0 for a random seed. [Tab]/[Shift-Tab] to cycle input focus.
+%%%%
+# src: newgame.cc:1048
+No player name specified.
+
+No player name specified.
+%%%%
+# src: newgame.cc:2300
+No {0} maps found.
+
+No {0} maps found.
+%%%%
+# src: ng-init.cc:118
+No valid rare temples.
+
+No valid rare temples.
+%%%%
+# src: ouch.cc:330
+The bolas wraps around you and binds you in place!
+
+The bolas wraps around you and binds you in place!
+%%%%
+# src: ouch.cc:1266
+HP shaved: {0}.
+
+HP shaved: {0}.
+%%%%
+# src: ouch.cc:1648
+You cheat death using unusual wizardly powers.
+
+You cheat death using unusual wizardly powers.
+%%%%
+# src: package.cc:121
+Another game is already in progress using this save!
+
+Another game is already in progress using this save!
+%%%%
+# src: player-act.cc:726
+You're already berserk!
+
+You're already berserk!
+%%%%
+# src: player-act.cc:728
+You're still recovering from your berserk rage.
+
+You're still recovering from your berserk rage.
+%%%%
+# src: player-act.cc:730
+You are too mesmerised to rage.
+
+You are too mesmerised to rage.
+%%%%
+# src: player-act.cc:732
+You're too calm and focused to rage.
+
+You're too calm and focused to rage.
+%%%%
+# src: player-act.cc:734
+You cannot raise a blood rage in your lifeless body.
+
+You cannot raise a blood rage in your lifeless body.
+%%%%
+# src: player-act.cc:736
+Your stasis prevents you from going berserk.
+
+Your stasis prevents you from going berserk.
+%%%%
+# src: player-equip.cc:87
+You can't wield any weapon.
+
+You can't wield any weapon.
+%%%%
+# src: player-equip.cc:95
+You need the rest of your tentacles for walking.
+
+You need the rest of your tentacles for walking.
+%%%%
+# src: player-equip.cc:98
+You'd need another {0} to do that!
+
+You'd need another {0} to do that!
+%%%%
+# src: player-equip.cc:103
+You can't hold anything in your paws.
+
+You can't hold anything in your paws.
+%%%%
+# src: player-equip.cc:118
+You can't haunt something so large.
+
+You can't haunt something so large.
+%%%%
+# src: player-equip.cc:121
+Your wings{0} won't fit in that.
+
+Your wings{0} won't fit in that.
+%%%%
+# src: player-equip.cc:126
+You can't wear armour!
+
+You can't wear armour!
+%%%%
+# src: player-equip.cc:137
+You don't have a head.
+
+You don't have a head.
+%%%%
+# src: player-equip.cc:139
+That is much too large for your head.
+
+That is much too large for your head.
+%%%%
+# src: player-equip.cc:143
+You can't wear any headgear with your large horns!
+
+You can't wear any headgear with your large horns!
+%%%%
+# src: player-equip.cc:145
+You can't wear any headgear with your large antennae!
+
+You can't wear any headgear with your large antennae!
+%%%%
+# src: player-equip.cc:159
+You don't have hands.
+
+You don't have hands.
+%%%%
+# src: player-equip.cc:161, player-equip.cc:179
+Those are too big for your {0}.
+
+Those are too big for your {0}.
+%%%%
+# src: player-equip.cc:163, player-equip.cc:181
+Those are too small for your {0}.
+
+Those are too small for your {0}.
+%%%%
+# src: player-equip.cc:165
+Those can't fit on your {0}.
+
+Those can't fit on your {0}.
+%%%%
+# src: player-equip.cc:167
+Those can't fit over your huge {0}.
+
+Those can't fit over your huge {0}.
+%%%%
+# src: player-equip.cc:169
+Your demonic touch would destroy those.
+
+Your demonic touch would destroy those.
+%%%%
+# src: player-equip.cc:177
+You don't have any feet!
+
+You don't have any feet!
+%%%%
+# src: player-equip.cc:183
+You can't wear boots.
+
+You can't wear boots.
+%%%%
+# src: player-equip.cc:185
+Your hooves can't fit into boots.
+
+Your hooves can't fit into boots.
+%%%%
+# src: player-equip.cc:187
+Your talons can't fit into boots.
+
+Your talons can't fit into boots.
+%%%%
+# src: player-equip.cc:189
+You have no feet!
+
+You have no feet!
+%%%%
+# src: player-equip.cc:200
+You can't fit into that!
+
+You can't fit into that!
+%%%%
+# src: player-equip.cc:209
+You don't have any shoulders.
+
+You don't have any shoulders.
+%%%%
+# src: player-equip.cc:211
+You can't wear that.
+
+You can't wear that.
+%%%%
+# src: player-equip.cc:213
+You can't wear that with your sharp stinger!
+
+You can't wear that with your sharp stinger!
+%%%%
+# src: player-equip.cc:220
+You can't wear any rings.
+
+You can't wear any rings.
+%%%%
+# src: player-equip.cc:240
+You can't wear amulets.
+
+You can't wear amulets.
+%%%%
+# src: player-equip.cc:249
+You lack an exoframe to install that in.
+
+You lack an exoframe to install that in.
+%%%%
+# src: player-equip.cc:477
+That isn't an equippable item.
+
+That isn't an equippable item.
+%%%%
+# src: player-equip.cc:506
+You can't equip that in your current form.
+
+You can't equip that in your current form.
+%%%%
+# src: player-equip.cc:535
+That is too {0} for you to equip!
+
+That is too {0} for you to equip!
+%%%%
+# src: player-equip.cc:548
+This helmet is too small for your head.
+
+This helmet is too small for your head.
+%%%%
+# src: player-equip.cc:550
+This helmet is too large for your head.
+
+This helmet is too large for your head.
+%%%%
+# src: player-equip.cc:552
+You can't wear that with your reptilian head.
+
+You can't wear that with your reptilian head.
+%%%%
+# src: player-equip.cc:554
+Your can't wear that!
+
+Your can't wear that!
+%%%%
+# src: player-equip.cc:556
+You can't fit that over your horns.
+
+You can't fit that over your horns.
+%%%%
+# src: player-equip.cc:558
+You can't fit that over your antennae.
+
+You can't fit that over your antennae.
+%%%%
+# src: player-equip.cc:560
+You can't fit that over your beak.
+
+You can't fit that over your beak.
+%%%%
+# src: player-equip.cc:569
+That's too large for you to wield.
+
+That's too large for you to wield.
+%%%%
+# src: player-reacts.cc:814
+Your transformation is almost over.
+
+Your transformation is almost over.
+%%%%
+# src: player-reacts.cc:874
+Your icy armour evaporates.
+
+Your icy armour evaporates.
+%%%%
+# src: player-reacts.cc:877
+Your icy armour starts to melt.
+
+Your icy armour starts to melt.
+%%%%
+# src: player-reacts.cc:894
+You start to feel a little slower.
+
+You start to feel a little slower.
+%%%%
+# src: player-reacts.cc:906
+You no longer feel sluggish.
+
+You no longer feel sluggish.
+%%%%
+# src: player-reacts.cc:907
+You start to feel a little faster.
+
+You start to feel a little faster.
+%%%%
+# src: player-reacts.cc:957
+The winds around you start to calm down.
+
+The winds around you start to calm down.
+%%%%
+# src: player-reacts.cc:986
+You are starting to lose your buoyancy.
+
+You are starting to lose your buoyancy.
+%%%%
+# src: player-reacts.cc:1018
+Your trail of clouds dissipates.
+
+Your trail of clouds dissipates.
+%%%%
+# src: player-reacts.cc:1024
+Your catalyst becomes inert.
+
+Your catalyst becomes inert.
+%%%%
+# src: player-reacts.cc:1100
+You {0} the barbed spikes from your body.
+
+You {0} the barbed spikes from your body.
+%%%%
+# src: player-reacts.cc:1160
+Your cacophony subsides and your armour settles down once more.
+
+Your cacophony subsides and your armour settles down once more.
+%%%%
+# src: player-stats.cc:80
+Your experience leads to a{0} increase in your attributes!
+
+Your experience leads to a{0} increase in your attributes!
+%%%%
+# src: player.cc:203
+Really {0} into that {1}?
+
+Really {0} into that {1}?
+%%%%
+# src: player.cc:204
+You might {0} into a {1}, are you sure?
+
+You might {0} into a {1}, are you sure?
+%%%%
+# src: player.cc:258
+Do you really want to {0} into the Zot trap?
+
+Do you really want to {0} into the Zot trap?
+%%%%
+# src: player.cc:259
+You might {0} into a Zot trap, are you sure?
+
+You might {0} into a Zot trap, are you sure?
+%%%%
+# src: player.cc:275
+Really {0} into a trap?
+
+Really {0} into a trap?
+%%%%
+# src: player.cc:276
+You might {0} into a trap, are you sure?
+
+You might {0} into a trap, are you sure?
+%%%%
+# src: player.cc:282
+Really {0} {1} that {2}?
+
+Really {0} {1} that {2}?
+%%%%
+# src: player.cc:283
+You might {0} {1} that {2}, are you sure?
+
+You might {0} {1} that {2}, are you sure?
+%%%%
+# src: player.cc:345
+Are you sure you want to {0} onto a binding sigil?
+
+Are you sure you want to {0} onto a binding sigil?
+%%%%
+# src: player.cc:346
+You might {0} onto a binding sigil, are you sure?
+
+You might {0} onto a binding sigil, are you sure?
+%%%%
+# src: player.cc:399
+Are you sure you want to {0} {1} {2} {3}?
+
+Are you sure you want to {0} {1} {2} {3}?
+%%%%
+# src: player.cc:400
+You might {0} {1} {2} {3}, are you sure?
+
+You might {0} {1} {2} {3}, are you sure?
+%%%%
+# src: player.cc:440
+Are you sure you want to {0} into a toxic bog?
+
+Are you sure you want to {0} into a toxic bog?
+%%%%
+# src: player.cc:441
+You might {0} into a toxic bog, are you sure?
+
+You might {0} into a toxic bog, are you sure?
+%%%%
+# src: player.cc:509
+Really {0} into a travel-excluded area?
+
+Really {0} into a travel-excluded area?
+%%%%
+# src: player.cc:510
+You might {0} into a travel-excluded area, are you sure?
+
+You might {0} into a travel-excluded area, are you sure?
+%%%%
+# src: player.cc:634
+Do you really want to swap {0} into the Zot trap?
+
+Do you really want to swap {0} into the Zot trap?
+%%%%
+# src: player.cc:3451
+Discovered your monstrous ancestry.
+
+Discovered your monstrous ancestry.
+%%%%
+# src: player.cc:4626
+You are lightly contaminated with residual magic.
+
+You are lightly contaminated with residual magic.
+%%%%
+# src: player.cc:4627
+You are dangerously contaminated with residual magic.
+
+You are dangerously contaminated with residual magic.
+%%%%
+# src: player.cc:4628
+You are extremely contaminated with residual magic.
+
+You are extremely contaminated with residual magic.
+%%%%
+# src: player.cc:4629
+You are completely saturated with residual magic!
+
+You are completely saturated with residual magic!
+%%%%
+# src: player.cc:4801
+Cannot poison, you are immune!
+
+Cannot poison, you are immune!
+%%%%
+# src: player.cc:5520
+Your body glows too brightly to become invisible.
+
+Your body glows too brightly to become invisible.
+%%%%
+# src: player.cc:5584
+Your roots keep you in place.
+
+Your roots keep you in place.
+%%%%
+# src: player.cc:5585
+You can't fly in this form.
+
+You can't fly in this form.
+%%%%
+# src: player.cc:7501
+Long-range teleportation is disallowed in Dungeon Sprint.
+
+Long-range teleportation is disallowed in Dungeon Sprint.
+%%%%
+# src: player.cc:7504
+A magic seal in the Gauntlet prevents long-range teleports.
+
+A magic seal in the Gauntlet prevents long-range teleports.
+%%%%
+# src: player.cc:7553
+You cannot {0} because you are {1}.
+
+You cannot {0} because you are {1}.
+%%%%
+# src: player.cc:8678
+You now have enough gold to {0}.
+
+You now have enough gold to {0}.
+%%%%
+# src: player.cc:8680
+You no longer have enough gold to {0}.
+
+You no longer have enough gold to {0}.
+%%%%
+# src: player.cc:8966
+You have {0} tentacle{1} available for constriction.
+
+You have {0} tentacle{1} available for constriction.
+%%%%
+# src: player.cc:8979
+You are being constricted by {0}.
+
+You are being constricted by {0}.
+%%%%
+# src: player.cc:9225
+This {0}{1} is marked as excluded! Open it anyway?
+
+This {0}{1} is marked as excluded! Open it anyway?
+%%%%
+# src: player.cc:9297
+You reach down and open the {0}{1}.
+
+You reach down and open the {0}{1}.
+%%%%
+# src: player.cc:9304
+You open the {0}{1}.
+
+You open the {0}{1}.
+%%%%
+# src: potion.cc:108, potion.cc:184
+You cannot heal while in death's door.
+
+You cannot heal while in death's door.
+%%%%
+# src: potion.cc:114
+You have no ailments to cure.
+
+You have no ailments to cure.
+%%%%
+# src: potion.cc:175
+You cannot be healed by potions.
+
+You cannot be healed by potions.
+%%%%
+# src: potion.cc:177
+You cannot currently be healed by potions.
+
+You cannot currently be healed by potions.
+%%%%
+# src: potion.cc:243
+You are protected from being hasted by Cheibriados.
+
+You are protected from being hasted by Cheibriados.
+%%%%
+# src: potion.cc:306
+Trog doesn't allow you to cast spells!
+
+Trog doesn't allow you to cast spells!
+%%%%
+# src: potion.cc:312
+Your robe already provides the effects of brilliance.
+
+Your robe already provides the effects of brilliance.
+%%%%
+# src: potion.cc:400
+There is nothing to cancel.
+
+There is nothing to cancel.
+%%%%
+# src: potion.cc:510
+Use anyway?
+
+Use anyway?
+%%%%
+# src: potion.cc:600
+You have no magic to restore.
+
+You have no magic to restore.
+%%%%
+# src: potion.cc:606
+Your magic is already full.
+
+Your magic is already full.
+%%%%
+# src: potion.cc:741
+You cannot mutate{0}.
+
+You cannot mutate{0}.
+%%%%
+# src: potion.cc:812
+Really become a tree while standing in a cloud of {0}?
+
+Really become a tree while standing in a cloud of {0}?
+%%%%
+# src: potion.cc:891
+Really drink that potion of mutation while resistant to mutation?
+
+Really drink that potion of mutation while resistant to mutation?
+%%%%
+# src: potion.cc:927
+There's no one nearby to share it with.
+
+There's no one nearby to share it with.
+%%%%
+# src: potion.cc:929
+Now is no time to get drunk.
+
+Now is no time to get drunk.
+%%%%
+# src: quiver.cc:2823
+Quiver which action?
+
+Quiver which action?
+%%%%
+# src: quiver.cc:2979
+Really quiver {0}?
+
+Really quiver {0}?
+%%%%
+# src: randbook.cc:238
+Couldn't find any valid spell for slot {0}!
+
+Couldn't find any valid spell for slot {0}!
+%%%%
+# src: ranged-attack.cc:569
+Brand rolled {0} against defender HD: {1}.
+
+Brand rolled {0} against defender HD: {1}.
+%%%%
+# src: religion.cc:1615
+These spells will remain available as long as you worship Vehumet.
+
+These spells will remain available as long as you worship Vehumet.
+%%%%
+# src: religion.cc:1648
+Monster '{0}' was already a gift of god '{1}', now god '{2}'.
+
+Monster '{0}' was already a gift of god '{1}', now god '{2}'.
+%%%%
+# src: religion.cc:2315
+Furious gurgling surrounds you!
+
+Furious gurgling surrounds you!
+%%%%
+# src: religion.cc:2399, religion.cc:3997
+You can now {0}.
+
+You can now {0}.
+%%%%
+# src: religion.cc:2638
+You can no longer {0}.
+
+You can no longer {0}.
+%%%%
+# src: religion.cc:3231
+Your body glows slightly and disappears.
+
+Your body glows slightly and disappears.
+%%%%
+# src: religion.cc:3238
+Your body glows slightly brighter and disappears.
+
+Your body glows slightly brighter and disappears.
+%%%%
+# src: religion.cc:3374
+The service fee for joining is currently {0} gold; you have none.
+
+The service fee for joining is currently {0} gold; you have none.
+%%%%
+# src: religion.cc:3379
+The service fee for joining is currently {0} gold; you only have {1}.
+
+The service fee for joining is currently {0} gold; you only have {1}.
+%%%%
+# src: religion.cc:3745
+You have enough gold to {0}.
+
+You have enough gold to {0}.
+%%%%
+# src: religion.cc:4078
+Which god ({0})?
+
+Which god ({0})?
+%%%%
+# src: religion.cc:4269
+Bad god, no bishop!
+
+Bad god, no bishop!
+%%%%
+# src: shopping.cc:1172
+Purchasing will use your shop voucher and {0} gold piece{1}.
+
+Purchasing will use your shop voucher and {0} gold piece{1}.
+%%%%
+# src: shopping.cc:1181
+You are short {0} gold piece{1} for the purchase.
+
+You are short {0} gold piece{1} for the purchase.
+%%%%
+# src: shopping.cc:1190
+After the purchase, you will have {0} gold piece{1}.
+
+After the purchase, you will have {0} gold piece{1}.
+%%%%
+# src: shopping.cc:1315
+This will use your shop voucher.
+
+This will use your shop voucher.
+%%%%
+# src: shopping.cc:2580
+ERROR: Unable to delete thing from shopping list!
+
+ERROR: Unable to delete thing from shopping list!
+%%%%
+# src: shout.cc:392
+You hear a strange noise.
+
+You hear a strange noise.
+%%%%
+# src: shout.cc:612
+Gang up on whom?
+
+Gang up on whom?
+%%%%
+# src: shout.cc:653
+Retreat in which direction?
+
+Retreat in which direction?
+%%%%
+# src: skill-menu.cc:580
+In automatic mode, skills are trained as you use them.
+
+In automatic mode, skills are trained as you use them.
+%%%%
+# src: skill-menu.cc:582
+In manual mode, experience is spread evenly across all activated skills.
+
+In manual mode, experience is spread evenly across all activated skills.
+%%%%
+# src: skill-menu.cc:588
+Press the letter of a skill to choose whether you want to practise it. Skills marked with '<darkgrey>-</darkgrey>' will not be trained.
+
+Press the letter of a skill to choose whether you want to practise it. Skills marked with '<darkgrey>-</darkgrey>' will not be trained.
+%%%%
+# src: skill-menu.cc:592
+Press the letter of a skill to cycle between <darkgrey>disabled</darkgrey> (<darkgrey>-</darkgrey>), enabled (+) and <white>focused</white> (<white>*</white>). Focused skills train twice as fast relative to others.
+
+Press the letter of a skill to cycle between <darkgrey>disabled</darkgrey> (<darkgrey>-</darkgrey>), enabled (+) and <white>focused</white> (<white>*</white>). Focused skills train twice as fast relative to others.
+%%%%
+# src: skill-menu.cc:653
+The percentage of incoming experience used to train each skill is in <brown>brown</brown>.
+
+The percentage of incoming experience used to train each skill is in <brown>brown</brown>.
+%%%%
+# src: skill-menu.cc:659
+The current training targets, if any.
+
+The current training targets, if any.
+%%%%
+# src: skill-menu.cc:661
+The percentage of the progress done before reaching next level is in <cyan>cyan</cyan>.
+
+The percentage of the progress done before reaching next level is in <cyan>cyan</cyan>.
+%%%%
+# src: skill-menu.cc:1530
+Select the skills you want to be trained. The chosen skills will be raised to the level shown in <cyan>cyan</cyan>.
+
+Select the skills you want to be trained. The chosen skills will be raised to the level shown in <cyan>cyan</cyan>.
+%%%%
+# src: skill-menu.cc:1544
+The species aptitude is in <white>white</white>.
+
+The species aptitude is in <white>white</white>.
+%%%%
+# src: skill-menu.cc:1547
+Bonus from skill manuals is in <lightred>red</lightred>.
+
+Bonus from skill manuals is in <lightred>red</lightred>.
+%%%%
+# src: skill-menu.cc:1662
+You have gained great experience. Select the skills to train.
+
+You have gained great experience. Select the skills to train.
+%%%%
+# src: skills.cc:854
+Exercise {0} by {1}.
+
+Exercise {0} by {1}.
+%%%%
+# src: skills.cc:1039
+Trained all gnoll skills by 1 at total cost {0}.
+
+Trained all gnoll skills by 1 at total cost {0}.
+%%%%
+# src: skills.cc:1149
+Trained {0} by {1}.
+
+Trained {0} by {1}.
+%%%%
+# src: skills.cc:1294
+Total skill points gained: {0}, cost: {1} skill XP.
+
+Total skill points gained: {0}, cost: {1} skill XP.
+%%%%
+# src: species.cc:406
+Your teeth grow more tusk-like, and your ears lengthen.
+
+Your teeth grow more tusk-like, and your ears lengthen.
+%%%%
+# src: spl-book.cc:413
+You already know all available spells.
+
+You already know all available spells.
+%%%%
+# src: spl-book.cc:416
+You cannot currently memorise any of the available spells because you cannot use those schools of magic.
+
+You cannot currently memorise any of the available spells because you cannot use those schools of magic.
+%%%%
+# src: spl-book.cc:423
+You cannot memorise any of the available spells.
+
+You cannot memorise any of the available spells.
+%%%%
+# src: spl-cast.cc:2880
+You breathe a blast of explosive embers.
+
+You breathe a blast of explosive embers.
+%%%%
+# src: spl-cast.cc:2881
+You exhale a wave of glacial cold.
+
+You exhale a wave of glacial cold.
+%%%%
+# src: spl-cast.cc:2882
+You exhale a blast of scalding steam.
+
+You exhale a blast of scalding steam.
+%%%%
+# src: spl-cast.cc:2883
+You breathe a sphere of nullifying energy.
+
+You breathe a sphere of nullifying energy.
+%%%%
+# src: spl-cast.cc:2884
+You exhale a blast of noxious fumes.
+
+You exhale a blast of noxious fumes.
+%%%%
+# src: spl-cast.cc:2885
+You breathe a spray of caustic vapour.
+
+You breathe a spray of caustic vapour.
+%%%%
+# src: spl-cast.cc:2886
+You spew a torrent of mud.
+
+You spew a torrent of mud.
+%%%%
+# src: spl-cast.cc:2887
+You breathe wild lightning.
+
+You breathe wild lightning.
+%%%%
+# src: spl-cast.cc:4019
+Casting this now could dangerously contaminate you. Continue?
+
+Casting this now could dangerously contaminate you. Continue?
+%%%%
+# src: spl-damage.cc:704
+The heat is drained from your surroundings.
+
+The heat is drained from your surroundings.
+%%%%
+# src: spl-damage.cc:705
+Something drains the heat from around you.
+
+Something drains the heat from around you.
+%%%%
+# src: spl-damage.cc:708
+The ambient heat is drained!
+
+The ambient heat is drained!
+%%%%
+# src: spl-damage.cc:720
+You draw life from your surroundings.
+
+You draw life from your surroundings.
+%%%%
+# src: spl-damage.cc:721
+Something draws the life force from your surroundings.
+
+Something draws the life force from your surroundings.
+%%%%
+# src: spl-damage.cc:724
+The surrounding life force dissipates!
+
+The surrounding life force dissipates!
+%%%%
+# src: spl-damage.cc:731
+You send a blast of sound all around you.
+
+You send a blast of sound all around you.
+%%%%
+# src: spl-damage.cc:732
+Something sends a blast of sound all around you.
+
+Something sends a blast of sound all around you.
+%%%%
+# src: spl-damage.cc:734
+Sound blasts the surrounding area!
+
+Sound blasts the surrounding area!
+%%%%
+# src: spl-damage.cc:1078
+You are unable to move.
+
+You are unable to move.
+%%%%
+# src: spl-damage.cc:2539
+You might harm nearby allies! Ignite poison anyway?
+
+You might harm nearby allies! Ignite poison anyway?
+%%%%
+# src: spl-damage.cc:2900
+Attack anyway?
+
+Attack anyway?
+%%%%
+# src: spl-damage.cc:2900
+Cast it anyway?
+
+Cast it anyway?
+%%%%
+# src: spl-damage.cc:3358
+Breathe anyway?
+
+Breathe anyway?
+%%%%
+# src: spl-damage.cc:3549
+The trees move their gnarly branches around.
+
+The trees move their gnarly branches around.
+%%%%
+# src: spl-damage.cc:3550
+You feel roots moving beneath the ground.
+
+You feel roots moving beneath the ground.
+%%%%
+# src: spl-damage.cc:3551
+Branches wave dangerously above you.
+
+Branches wave dangerously above you.
+%%%%
+# src: spl-damage.cc:3552
+Trunks creak and shift.
+
+Trunks creak and shift.
+%%%%
+# src: spl-damage.cc:3553
+Tree limbs sway around you.
+
+Tree limbs sway around you.
+%%%%
+# src: spl-damage.cc:3774
+You can't see anything there. Cast anyway?
+
+You can't see anything there. Cast anyway?
+%%%%
+# src: spl-damage.cc:3794
+The unravelling is likely to hit you. Continue anyway?
+
+The unravelling is likely to hit you. Continue anyway?
+%%%%
+# src: spl-damage.cc:3826, spl-summoning.cc:3285, target.cc:2224
+You can't see anything there.
+
+You can't see anything there.
+%%%%
+# src: spl-damage.cc:3841
+You cannot harm {0}.
+
+You cannot harm {0}.
+%%%%
+# src: spl-damage.cc:4976
+You can't see a target there. Cast anyway?
+
+You can't see a target there. Cast anyway?
+%%%%
+# src: spl-goditem.cc:155
+You cannot pacify mindless monsters!
+
+You cannot pacify mindless monsters!
+%%%%
+# src: spl-goditem.cc:161
+You cannot pacify nonliving monsters!
+
+You cannot pacify nonliving monsters!
+%%%%
+# src: spl-goditem.cc:164
+You cannot pacify immobile monsters!
+
+You cannot pacify immobile monsters!
+%%%%
+# src: spl-goditem.cc:168
+You cannot pacify this monster while {0} {1} {2}!
+
+You cannot pacify this monster while {0} {1} {2}!
+%%%%
+# src: spl-goditem.cc:1244
+Majin bo might trigger, dam: {0}.
+
+Majin bo might trigger, dam: {0}.
+%%%%
+# src: spl-miscast.cc:237
+You are magically locked in place.
+
+You are magically locked in place.
+%%%%
+# src: spl-monench.cc:241
+The roots grab {0}!
+
+The roots grab {0}!
+%%%%
+# src: spl-monench.cc:243
+Zombie hands grab {0} from below!
+
+Zombie hands grab {0} from below!
+%%%%
+# src: spl-other.cc:304
+Please select a wall.
+
+Please select a wall.
+%%%%
+# src: spl-other.cc:310
+There is no adjacent passable wall in that direction.
+
+There is no adjacent passable wall in that direction.
+%%%%
+# src: spl-other.cc:316
+This rock feels extremely deep.
+
+This rock feels extremely deep.
+%%%%
+# src: spl-other.cc:322
+You sense an overwhelming volume of rock.
+
+You sense an overwhelming volume of rock.
+%%%%
+# src: spl-other.cc:329
+Something is blocking your path through the rock.
+
+Something is blocking your path through the rock.
+%%%%
+# src: spl-other.cc:356
+You sense a deep body of water on the other side of the rock.
+
+You sense a deep body of water on the other side of the rock.
+%%%%
+# src: spl-other.cc:358
+You sense an intense heat on the other side of the rock.
+
+You sense an intense heat on the other side of the rock.
+%%%%
+# src: spl-selfench.cc:178
+This spell is not in your library!
+
+This spell is not in your library!
+%%%%
+# src: spl-selfench.cc:333
+You feel your willpower being sapped.
+
+You feel your willpower being sapped.
+%%%%
+# src: spl-summoning.cc:1554
+Insubstantial figures form in the air.
+
+Insubstantial figures form in the air.
+%%%%
+# src: spl-summoning.cc:1555
+You sense hostile presences.
+
+You sense hostile presences.
+%%%%
+# src: spl-summoning.cc:1559
+An insubstantial figure forms in the air.
+
+An insubstantial figure forms in the air.
+%%%%
+# src: spl-summoning.cc:2019
+Battlesphere targeting {0} at ({1}, {2}).
+
+Battlesphere targeting {0} at ({1}, {2}).
+%%%%
+# src: spl-summoning.cc:3288
+You can't make a simulacrum of that!
+
+You can't make a simulacrum of that!
+%%%%
+# src: spl-summoning.cc:3291
+That would be terribly rude!
+
+That would be terribly rude!
+%%%%
+# src: spl-summoning.cc:3959
+A crocodile could not survive beneath you.
+
+A crocodile could not survive beneath you.
+%%%%
+# src: spl-summoning.cc:3963
+You can't see a valid target there.
+
+You can't see a valid target there.
+%%%%
+# src: spl-summoning.cc:3966
+Your crocodile wouldn't be able to see that.
+
+Your crocodile wouldn't be able to see that.
+%%%%
+# src: spl-summoning.cc:3973
+There's not enough room behind you.
+
+There's not enough room behind you.
+%%%%
+# src: spl-summoning.cc:3979
+It isn't safe to move backwards.
+
+It isn't safe to move backwards.
+%%%%
+# src: spl-transloc.cc:333
+Blink to where?
+
+Blink to where?
+%%%%
+# src: spl-transloc.cc:540
+You cannot do that while {0}.
+
+You cannot do that while {0}.
+%%%%
+# src: spl-transloc.cc:564
+You can't see anything there to charge at.
+
+You can't see anything there to charge at.
+%%%%
+# src: spl-transloc.cc:582
+You can't charge at yourself.
+
+You can't charge at yourself.
+%%%%
+# src: spl-transloc.cc:589
+You're already next to there.
+
+You're already next to there.
+%%%%
+# src: spl-transloc.cc:668
+You cannot charge away from {0}!
+
+You cannot charge away from {0}!
+%%%%
+# src: spl-transloc.cc:680
+You cannot charge closer to {0}!
+
+You cannot charge closer to {0}!
+%%%%
+# src: spl-transloc.cc:885
+You can't repeat controlled blinks.
+
+You can't repeat controlled blinks.
+%%%%
+# src: spl-transloc.cc:1658
+The Orb shrieks and becomes a dead weight against your magic!
+
+The Orb shrieks and becomes a dead weight against your magic!
+%%%%
+# src: spl-transloc.cc:1659
+The Orb lets out a furious burst of light and becomes a dead weight against your magic!
+
+The Orb lets out a furious burst of light and becomes a dead weight against your magic!
+%%%%
+# src: spl-transloc.cc:1666
+The Orb shrieks as your magic touches it!
+
+The Orb shrieks as your magic touches it!
+%%%%
+# src: spl-transloc.cc:1667
+The Orb lets out a furious burst of light as your magic touches it!
+
+The Orb lets out a furious burst of light as your magic touches it!
+%%%%
+# src: spl-transloc.cc:1668
+Now pick up the Orb and get out of here!
+
+Now pick up the Orb and get out of here!
+%%%%
+# src: spl-transloc.cc:2040
+You cannot see any enemies that you can affect. Speak a word of chaos anyway?
+
+You cannot see any enemies that you can affect. Speak a word of chaos anyway?
+%%%%
+# src: spl-util.cc:598
+Fragment what (e.g. wall or brittle monster)?
+
+Fragment what (e.g. wall or brittle monster)?
+%%%%
+# src: spl-vortex.cc:488
+Aborting vortex.
+
+Aborting vortex.
+%%%%
+# src: stairs.cc:81
+This staircase is marked as excluded!
+
+This staircase is marked as excluded!
+%%%%
+# src: stairs.cc:101
+This staircase leads to a travel-excluded area!
+
+This staircase leads to a travel-excluded area!
+%%%%
+# src: stairs.cc:112
+You have just {0} turns in {1} to find a new floor before Zot consumes you.
+
+You have just {0} turns in {1} to find a new floor before Zot consumes you.
+%%%%
+# src: stairs.cc:138
+Enter next level anyway?
+
+Enter next level anyway?
+%%%%
+# src: stairs.cc:875
+Voluntarily entered the Abyss.
+
+Voluntarily entered the Abyss.
+%%%%
+# src: stairs.cc:880
+Took an exit into the Abyss.
+
+Took an exit into the Abyss.
+%%%%
+# src: startup.cc:441
+Mode with a branching, one-way path through the Dungeon.
+
+Mode with a branching, one-way path through the Dungeon.
+%%%%
+# src: stash.cc:1141
+You have no stashes.
+
+You have no stashes.
+%%%%
+# src: stash.cc:1225
+Search for what{0}?
+
+Search for what{0}?
+%%%%
+# src: state.cc:79
+Non-UNIX Platform -> not running gdb.
+
+Non-UNIX Platform -> not running gdb.
+%%%%
+# src: state.cc:176
+Can't repeat that command.
+
+Can't repeat that command.
+%%%%
+# src: state.cc:184
+Can't redo that command.
+
+Can't redo that command.
+%%%%
+# src: state.cc:221, state.cc:271, state.cc:289
+Command repetition interrupted.
+
+Command repetition interrupted.
+%%%%
+# src: status.cc:252
+You have no {0}!
+
+You have no {0}!
+%%%%
+# src: status.cc:347
+You cannot drink potions.
+
+You cannot drink potions.
+%%%%
+# src: status.cc:373
+You are mesmerised.
+
+You are mesmerised.
+%%%%
+# src: status.cc:384
+You are peeking down the stairs.
+
+You are peeking down the stairs.
+%%%%
+# src: status.cc:396
+You are glowing.
+
+You are glowing.
+%%%%
+# src: status.cc:404
+You are wreathed by an umbra.
+
+You are wreathed by an umbra.
+%%%%
+# src: status.cc:414
+You are {0}.
+
+You are {0}.
+%%%%
+# src: status.cc:434
+Your movement is slowed on this liquid ground.
+
+Your movement is slowed on this liquid ground.
+%%%%
+# src: status.cc:537
+You are silenced.
+
+You are silenced.
+%%%%
+# src: status.cc:554
+You are moving at supernatural speed.
+
+You are moving at supernatural speed.
+%%%%
+# src: status.cc:634
+Your lungs are flooded with {0} and you cannot breathe.
+
+Your lungs are flooded with {0} and you cannot breathe.
+%%%%
+# src: status.cc:648
+Your life force is extremely drained.
+
+Your life force is extremely drained.
+%%%%
+# src: status.cc:655
+Your life force is very heavily drained.
+
+Your life force is very heavily drained.
+%%%%
+# src: status.cc:662
+Your life force is heavily drained.
+
+Your life force is heavily drained.
+%%%%
+# src: status.cc:669
+Your life force is drained.
+
+Your life force is drained.
+%%%%
+# src: status.cc:676
+Your life force is lightly drained.
+
+Your life force is lightly drained.
+%%%%
+# src: status.cc:739
+Horror overwhelms you!
+
+Horror overwhelms you!
+%%%%
+# src: status.cc:745
+You are extremely horrified!
+
+You are extremely horrified!
+%%%%
+# src: status.cc:751
+You are horrified!
+
+You are horrified!
+%%%%
+# src: status.cc:806
+You are engaged in single combat.
+
+You are engaged in single combat.
+%%%%
+# src: status.cc:816
+Your inugami has been summoned.
+
+Your inugami has been summoned.
+%%%%
+# src: status.cc:828
+You cannot read scrolls.
+
+You cannot read scrolls.
+%%%%
+# src: status.cc:844
+You cannot resist fire.
+
+You cannot resist fire.
+%%%%
+# src: status.cc:917
+Preparing a Fortress Blast.
+
+Preparing a Fortress Blast.
+%%%%
+# src: status.cc:926
+You are about to teleport to other enemies.
+
+You are about to teleport to other enemies.
+%%%%
+# src: status.cc:1100
+Missing status description.
+
+Missing status description.
+%%%%
+# src: status.cc:1178
+Zot is approaching!
+
+Zot is approaching!
+%%%%
+# src: status.cc:1234
+You're starting to limber up.
+
+You're starting to limber up.
+%%%%
+# src: status.cc:1241
+You're limbering up.
+
+You're limbering up.
+%%%%
+# src: status.cc:1248
+You're fully limbered up.
+
+You're fully limbered up.
+%%%%
+# src: status.cc:1260
+You are regenerating.
+
+You are regenerating.
+%%%%
+# src: status.cc:1268
+Your regeneration is inhibited by nearby monsters.
+
+Your regeneration is inhibited by nearby monsters.
+%%%%
+# src: status.cc:1299
+You are under both slowing and hasting effects.
+
+You are under both slowing and hasting effects.
+%%%%
+# src: status.cc:1306
+You are slowed.
+
+You are slowed.
+%%%%
+# src: status.cc:1313
+Your actions are hasted.
+
+Your actions are hasted.
+%%%%
+# src: target.cc:279, target.cc:436, target.cc:551 ...
+You cannot see that place.
+
+You cannot see that place.
+%%%%
+# src: target.cc:597
+Please select a direction to dig.
+
+Please select a direction to dig.
+%%%%
+# src: target.cc:619
+Digging in that direction won't affect any walls.
+
+Digging in that direction won't affect any walls.
+%%%%
+# src: target.cc:696
+You can't transfer that.
+
+You can't transfer that.
+%%%%
+# src: target.cc:699
+You can't see that clearly enough to target.
+
+You can't see that clearly enough to target.
+%%%%
+# src: target.cc:734
+You can't use the mirror on yourself.
+
+You can't use the mirror on yourself.
+%%%%
+# src: target.cc:740
+The mirror can't reflect that.
+
+The mirror can't reflect that.
+%%%%
+# src: target.cc:742
+You can't see that clearly enough.
+
+You can't see that clearly enough.
+%%%%
+# src: target.cc:956
+You cannot affect that.
+
+You cannot affect that.
+%%%%
+# src: target.cc:1002
+You can't get through.
+
+You can't get through.
+%%%%
+# src: target.cc:1044
+You can't reach that far!
+
+You can't reach that far!
+%%%%
+# src: target.cc:1118
+There's already a cloud there.
+
+There's already a cloud there.
+%%%%
+# src: target.cc:1121
+You can't place harmful clouds in a sanctuary.
+
+You can't place harmful clouds in a sanctuary.
+%%%%
+# src: target.cc:1213
+The effect is blocked.
+
+The effect is blocked.
+%%%%
+# src: target.cc:1659
+You cannot grow anything here.
+
+You cannot grow anything here.
+%%%%
+# src: target.cc:2129
+There's a thick-headed creature in the way.
+
+There's a thick-headed creature in the way.
+%%%%
+# src: target.cc:2133
+You can only roll a boulder in a compass direction.
+
+You can only roll a boulder in a compass direction.
+%%%%
+# src: target.cc:2139, target.cc:2146
+You cannot conjure a boulder there.
+
+You cannot conjure a boulder there.
+%%%%
+# src: target.cc:2144
+You cannot conjure a boulder in an occupied space.
+
+You cannot conjure a boulder in an occupied space.
+%%%%
+# src: target.cc:2229
+You cannot bind the soul of an ally.
+
+You cannot bind the soul of an ally.
+%%%%
+# src: target.cc:2231
+You are unable to grasp such an alien soul.
+
+You are unable to grasp such an alien soul.
+%%%%
+# src: target.cc:2233
+You cannot bind the soul of a summoned being.
+
+You cannot bind the soul of a summoned being.
+%%%%
+# src: target.cc:2235
+That does not possess a soul you can bind.
+
+That does not possess a soul you can bind.
+%%%%
+# src: target.cc:2239
+Their soul is too badly injured.
+
+Their soul is too badly injured.
+%%%%
+# src: target.cc:2395
+Gravity is already pointing downward.
+
+Gravity is already pointing downward.
+%%%%
+# src: target.cc:2400
+You can only reorient gravity in a cardinal direction.
+
+You can only reorient gravity in a cardinal direction.
+%%%%
+# src: target.cc:2560
+Their shadow is too faded to take hold of.
+
+Their shadow is too faded to take hold of.
+%%%%
+# src: target.cc:2563
+A summoned shadow is too ephemeral to take hold of.
+
+A summoned shadow is too ephemeral to take hold of.
+%%%%
+# src: target.cc:2566
+They have no useful spells to cast right now.
+
+They have no useful spells to cast right now.
+%%%%
+# src: target.cc:2586
+You cannot putrefy a friendly monster.
+
+You cannot putrefy a friendly monster.
+%%%%
+# src: target.cc:2589
+You can only putrefy natural creatures.
+
+You can only putrefy natural creatures.
+%%%%
+# src: target.cc:2592
+This isn't wounded badly enough.
+
+This isn't wounded badly enough.
+%%%%
+# src: target.cc:2711
+There's nothing to be tempered there.
+
+There's nothing to be tempered there.
+%%%%
+# src: target.cc:2714
+You cannot target a construct which is already augmented.
+
+You cannot target a construct which is already augmented.
+%%%%
+# src: target.cc:2717
+You can only target your own Forgecraft constructs.
+
+You can only target your own Forgecraft constructs.
+%%%%
+# src: target.cc:2764
+You see nothing there you can launch.
+
+You see nothing there you can launch.
+%%%%
+# src: target.cc:2818
+That cannot be teleported.
+
+That cannot be teleported.
+%%%%
+# src: target.cc:2881
+You can see nowhere safe to land near that.
+
+You can see nowhere safe to land near that.
+%%%%
+# src: target.cc:2887
+You must target an enemy who is afraid.
+
+You must target an enemy who is afraid.
+%%%%
+# src: target.cc:2929
+Your paragon could not survive being deployed there.
+
+Your paragon could not survive being deployed there.
+%%%%
+# src: target.cc:3009
+This spell must target an enemy.
+
+This spell must target an enemy.
+%%%%
+# src: target.cc:3016
+There is nowhere near that target where thorns could grow.
+
+There is nowhere near that target where thorns could grow.
+%%%%
+# src: terrain.cc:977
+The walls {0} {1}!
+
+The walls {0} {1}!
+%%%%
+# src: terrain.cc:977
+The wall {0}s {1}!
+
+The wall {0}s {1}!
+%%%%
+# src: throw.cc:93
+You are confused and cannot control your aim.
+
+You are confused and cannot control your aim.
+%%%%
+# src: throw.cc:531
+You hear a sling whirr.
+
+You hear a sling whirr.
+%%%%
+# src: throw.cc:536
+You hear a bow twang.
+
+You hear a bow twang.
+%%%%
+# src: throw.cc:539
+You hear a crossbow thunk.
+
+You hear a crossbow thunk.
+%%%%
+# src: throw.cc:542
+You hear a triple crossbow go thunk-thunk-thunk.
+
+You hear a triple crossbow go thunk-thunk-thunk.
+%%%%
+# src: throw.cc:546
+You hear a hand cannon's boom.
+
+You hear a hand cannon's boom.
+%%%%
+# src: transform.cc:97
+Your equipment is entirely melded.
+
+Your equipment is entirely melded.
+%%%%
+# src: transform.cc:101
+Your weapons and armour are melded.
+
+Your weapons and armour are melded.
+%%%%
+# src: transform.cc:117
+Your auxiliary armour is melded.
+
+Your auxiliary armour is melded.
+%%%%
+# src: transform.cc:122
+Your {0} {1} melded.
+
+Your {0} {1} melded.
+%%%%
+# src: transform.cc:255
+Your transformation has ended.
+
+Your transformation has ended.
+%%%%
+# src: transform.cc:613
+You {0} overflowing with transmutational energy.
+
+You {0} overflowing with transmutational energy.
+%%%%
+# src: transform.cc:619
+Your body destabilises.
+
+Your body destabilises.
+%%%%
+# src: transform.cc:624
+Your body stabilises again.
+
+Your body stabilises again.
+%%%%
+# src: transform.cc:641
+You {0} blades growing out of your body.
+
+You {0} blades growing out of your body.
+%%%%
+# src: transform.cc:650
+Blades grow out of your body!
+
+Blades grow out of your body!
+%%%%
+# src: transform.cc:658
+Your blades shrink back into your body and disappear.
+
+Your blades shrink back into your body and disappear.
+%%%%
+# src: transform.cc:688
+You inwardly fear your resemblance to a lawn ornament.
+
+You inwardly fear your resemblance to a lawn ornament.
+%%%%
+# src: transform.cc:707
+You revert to your normal fleshy form.
+
+You revert to your normal fleshy form.
+%%%%
+# src: transform.cc:842
+Your flesh twists and warps into a mockery of life!
+
+Your flesh twists and warps into a mockery of life!
+%%%%
+# src: transform.cc:850
+You feel yourself come back to life.
+
+You feel yourself come back to life.
+%%%%
+# src: transform.cc:864
+You feel less batty.
+
+You feel less batty.
+%%%%
+# src: transform.cc:874
+You feel less porcine.
+
+You feel less porcine.
+%%%%
+# src: transform.cc:903
+You feel less wooden.
+
+You feel less wooden.
+%%%%
+# src: transform.cc:928
+You condense into your normal self.
+
+You condense into your normal self.
+%%%%
+# src: transform.cc:951
+You stop sporulating.
+
+You stop sporulating.
+%%%%
+# src: transform.cc:969
+You feel less shadowy.
+
+You feel less shadowy.
+%%%%
+# src: transform.cc:970
+You emerge from the shadows.
+
+You emerge from the shadows.
+%%%%
+# src: transform.cc:1004
+Sharp quills grow all over your body.
+
+Sharp quills grow all over your body.
+%%%%
+# src: transform.cc:1009
+Your quills recede back into your body.
+
+Your quills recede back into your body.
+%%%%
+# src: transform.cc:1060
+Makhleb calls their payment due...
+
+Makhleb calls their payment due...
+%%%%
+# src: transform.cc:1147
+Your body {0} made of elemental water.
+
+Your body {0} made of elemental water.
+%%%%
+# src: transform.cc:1153
+Your body transforms into elemental water.
+
+Your body transforms into elemental water.
+%%%%
+# src: transform.cc:1158
+Your body returns to its normal shape and substance.
+
+Your body returns to its normal shape and substance.
+%%%%
+# src: transform.cc:1264
+A mane of stinging tendrils grows from your head.
+
+A mane of stinging tendrils grows from your head.
+%%%%
+# src: transform.cc:1269
+Your tendrils shrivel away.
+
+Your tendrils shrivel away.
+%%%%
+# src: transform.cc:1274
+You {0} a mane of long, stinging tendrils on your head.
+
+You {0} a mane of long, stinging tendrils on your head.
+%%%%
+# src: transform.cc:1313
+You {0} {1} for {2}.
+
+You {0} {1} for {2}.
+%%%%
+# src: transform.cc:1327
+Your {0} turn{1} into{2} wriggling electric eel{3}!
+
+Your {0} turn{1} into{2} wriggling electric eel{3}!
+%%%%
+# src: transform.cc:1340
+Your {0} revert{1} to {2} normal form.
+
+Your {0} revert{1} to {2} normal form.
+%%%%
+# src: transform.cc:1367
+Dense mycelia sprout from your {0} and {1}.
+
+Dense mycelia sprout from your {0} and {1}.
+%%%%
+# src: transform.cc:1377
+Your mycelia shrivel away.
+
+Your mycelia shrivel away.
+%%%%
+# src: transform.cc:1382
+Your {0} {1} a mass of colorful fungus.
+
+Your {0} {1} a mass of colorful fungus.
+%%%%
+# src: transform.cc:1401
+Your third eye {0} open.
+
+Your third eye {0} open.
+%%%%
+# src: transform.cc:1409
+Your third eye opens!
+
+Your third eye opens!
+%%%%
+# src: transform.cc:1417
+Your third eye closes.
+
+Your third eye closes.
+%%%%
+# src: transform.cc:1434
+Jade crystal {0} your upper body.
+
+Jade crystal {0} your upper body.
+%%%%
+# src: transform.cc:1443
+A mantle of jade grows out of you.
+
+A mantle of jade grows out of you.
+%%%%
+# src: transform.cc:1451
+Your mantle of jade crumbles away.
+
+Your mantle of jade crumbles away.
+%%%%
+# src: transform.cc:1510
+Your head {0} a mane of billowing mist.
+
+Your head {0} a mane of billowing mist.
+%%%%
+# src: transform.cc:1519
+Your head dissolves into a mane of billowing mist!
+
+Your head dissolves into a mane of billowing mist!
+%%%%
+# src: transform.cc:1527
+Your head returns to normal.
+
+Your head returns to normal.
+%%%%
+# src: transform.cc:2011
+You have sacrificed the ability to change form!
+
+You have sacrificed the ability to change form!
+%%%%
+# src: transform.cc:2015
+Your unliving flesh cannot be transformed in this way.
+
+Your unliving flesh cannot be transformed in this way.
+%%%%
+# src: transform.cc:2018
+You're already a statue.
+
+You're already a statue.
+%%%%
+# src: transform.cc:2024
+You are stuck in your current form!
+
+You are stuck in your current form!
+%%%%
+# src: transform.cc:2067
+This transformation would significantly lower your maximum hit points. Transform anyway?
+
+This transformation would significantly lower your maximum hit points. Transform anyway?
+%%%%
+# src: transform.cc:2078
+Becoming undead will pull you out of death's doorway! Transform anyway?
+
+Becoming undead will pull you out of death's doorway! Transform anyway?
+%%%%
+# src: transform.cc:2094
+Leaving this form will destroy all of your potions of mist! Transform anyway?
+
+Leaving this form will destroy all of your potions of mist! Transform anyway?
+%%%%
+# src: transform.cc:2854
+A tiny sun coalesces beside you.
+
+A tiny sun coalesces beside you.
+%%%%
+# src: transform.cc:2855
+You reconstitute your solar ember.
+
+You reconstitute your solar ember.
+%%%%
+# src: traps.cc:62
+You slip through the net.
+
+You slip through the net.
+%%%%
+# src: traps.cc:64
+The net passes straight through you.
+
+The net passes straight through you.
+%%%%
+# src: traps.cc:330
+Triggered dispersal.
+
+Triggered dispersal.
+%%%%
+# src: traps.cc:504
+The alarm trap emits a blaring wail!
+
+The alarm trap emits a blaring wail!
+%%%%
+# src: traps.cc:792
+Attempting to shaft player.
+
+Attempting to shaft player.
+%%%%
+# src: travel.cc:192
+Have to go through {0}. Continue?
+
+Have to go through {0}. Continue?
+%%%%
+# src: travel.cc:850
+Could not pick up {0} here; Ignore {1}?
+
+Could not pick up {0} here; Ignore {1}?
+%%%%
+# src: travel.cc:1432
+Pathfind with mode {0} without a game?
+
+Pathfind with mode {0} without a game?
+%%%%
+# src: travel.cc:3502
+Really explore while Zot is near?
+
+Really explore while Zot is near?
+%%%%
+# src: view.cc:628
+Recursive viewwindow call attempted!
+
+Recursive viewwindow call attempted!
+%%%%
+# src: xom.cc:219, xom.cc:229
+Xom is interested.
+
+Xom is interested.
+%%%%
+# src: xom.cc:220
+Xom is mildly amused.
+
+Xom is mildly amused.
+%%%%
+# src: xom.cc:221
+Xom is amused.
+
+Xom is amused.
+%%%%
+# src: xom.cc:222
+Xom is highly amused!
+
+Xom is highly amused!
+%%%%
+# src: xom.cc:223
+Xom thinks this is hilarious!
+
+Xom thinks this is hilarious!
+%%%%
+# src: xom.cc:224
+Xom roars with laughter!
+
+Xom roars with laughter!
+%%%%
+# src: xom.cc:230
+Xom is very interested.
+
+Xom is very interested.
+%%%%
+# src: xom.cc:231
+Xom is extremely interested.
+
+Xom is extremely interested.
+%%%%
+# src: xom.cc:232
+Xom is intrigued!
+
+Xom is intrigued!
+%%%%
+# src: xom.cc:233
+Xom is very intrigued!
+
+Xom is very intrigued!
+%%%%
+# src: xom.cc:234
+Xom is fascinated!
+
+Xom is fascinated!
+%%%%
+# src: xom.cc:296
+Xom makes something happen.
+
+Xom makes something happen.
+%%%%
+# src: xom.cc:1860
+The dungeon churns and warps with monstrous intensity.
+
+The dungeon churns and warps with monstrous intensity.
+%%%%
+# src: xom.cc:1862
+The dungeon churns and warps violently around you.
+
+The dungeon churns and warps violently around you.
+%%%%
+# src: xom.cc:1864
+The dungeon churns and shimmers intensely around you.
+
+The dungeon churns and shimmers intensely around you.
+%%%%
+# src: xom.cc:3091
+Your stasis prevents you from being hasted, but everything else in sight speeds up!
+
+Your stasis prevents you from being hasted, but everything else in sight speeds up!
+%%%%
+# src: xom.cc:3097
+You and everything else in sight speed up!
+
+You and everything else in sight speed up!
+%%%%
+# src: xom.cc:3109
+Your stasis prevents you from being slowed, but everything else in sight slows down!
+
+Your stasis prevents you from being slowed, but everything else in sight slows down!
+%%%%
+# src: xom.cc:3116
+You and everything else in sight slow down!
+
+You and everything else in sight slow down!
+%%%%
+# src: xom.cc:3128
+Your stasis prevents you from being paralysed, but everything else in sight stops moving!
+
+Your stasis prevents you from being paralysed, but everything else in sight stops moving!
+%%%%
+# src: xom.cc:3135
+You and everything else in sight suddenly stop moving!
+
+You and everything else in sight suddenly stop moving!
+%%%%
+# src: xom.cc:4726
+Trying emergency untransformation.
+
+Trying emergency untransformation.
+%%%%
+# src: xom.cc:5570, xom.cc:5576
+Xom snickers.
+
+Xom snickers.
+%%%%
+# src: xom.cc:6235
+Vines sprout from {0} and you feel ready to entangle everything with {1}.
+
+Vines sprout from {0} and you feel ready to entangle everything with {1}.
+%%%%
+# src: xom.cc:6710
+Your cleaving frenzy subsides.
+
+Your cleaving frenzy subsides.
+%%%%
+# src: xom.cc:6715
+Your divinely inspired misunderstanding of {0} fades.
+
+Your divinely inspired misunderstanding of {0} fades.
+%%%%
+# src: xom.cc:6721
+Xom sends your guardian{0} elsewhere.
+
+Xom sends your guardian{0} elsewhere.
+%%%%
+# src: xom.cc:6727
+Xom cuts the strings.
+
+Xom cuts the strings.
+%%%%
+# src: xom.cc:6738
+You no longer feel a connection to {0}.
+
+You no longer feel a connection to {0}.
+%%%%
+# src: xom.cc:6746
+Your body no longer feels quite so unstable.
+
+Your body no longer feels quite so unstable.
+%%%%
+# src: xom.cc:6751
+You feel abruptly conspicuous.
+
+You feel abruptly conspicuous.
+%%%%
+# src: xom.cc:6898
+Xom event {0} has no associated data!
+
+Xom event {0} has no associated data!
+%%%%
+# src: xom.cc:6903
+Duplicate name '{0}'!
+
+Duplicate name '{0}'!
+%%%%
+# src: xom.cc:6907
+No action for '{0}'!
+
+No action for '{0}'!
+%%%%
+# src: xom.cc:6996
+How many iterations per tension?
+
+How many iterations per tension?
+%%%%
+# src: xom.cc:7023
+You are under Xom's penance!
+
+You are under Xom's penance!
+%%%%
+# src: xom.cc:7024
+Running {0} effects at each tension from 0 to {1}.
+
+Running {0} effects at each tension from 0 to {1}.
+%%%%
+# src: zot.cc:236
+Glimpsed the power of Zot.
+
+Glimpsed the power of Zot.
+%%%%
+# src: zot.cc:408
+If you linger in this branch for another {0} turns, the power of Zot will shatter your {1} gem.
+
+If you linger in this branch for another {0} turns, the power of Zot will shatter your {1} gem.
+%%%%

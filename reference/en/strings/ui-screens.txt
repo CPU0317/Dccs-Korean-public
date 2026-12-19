@@ -1856,3 +1856,258 @@ Succumbed to poison
 
 {0} succumbed to poison ({1})
 %%%%
+# src: output.cc:2643
+HPRegen {0}/turn
+
+HPRegen {0}/turn
+%%%%
+# src: output.cc:2650
+MPRegen {0}/turn
+
+MPRegen {0}/turn
+%%%%
+# src: output.cc:2650
+MPRegen {0}/turn*
+
+MPRegen {0}/turn*
+%%%%
+# src: output.cc
+- Nothing wielded
+
+- Nothing wielded
+%%%%
+# src: output.cc
+Next:
+
+Next:
+%%%%
+# src: output.cc
+XL:     {0}   Next: {1}
+
+XL:     {0}   Next: {1}
+%%%%
+# src: dgn-overview.cc
+Gozag (${0})
+
+Gozag (${0})
+%%%%
+# src: stash.cc
+Search for what [? for help]?
+
+Search for what [? for help]?
+%%%%
+# src: item-name.cc:2302
+Runes of Zot (
+
+Runes of Zot (
+%%%%
+# src: item-name.cc:2302
+collected) & Orbs of Power
+
+collected) & Orbs of Power
+%%%%
+# src: item-name.cc:2310
+Gems ({0} collected
+
+Gems ({0} collected
+%%%%
+# src: item-name.cc:2310
+Gems ({0} collected)
+
+Gems ({0} collected)
+%%%%
+# src: item-name.cc:2327
+]: Show Gems
+
+]: Show Gems
+%%%%
+# src: item-name.cc:2327
+]: Show Runes
+
+]: Show Runes
+%%%%
+# src: item-name.cc:2327
+[!/^]: Show Gems
+
+[!/^]: Show Gems
+%%%%
+# src: item-name.cc:2327
+[!/^]: Show Runes
+
+[!/^]: Show Runes
+%%%%
+# src: item-name.cc:2329
+]: Less
+
+]: Less
+%%%%
+# src: item-name.cc:2329
+]: More
+
+]: More
+%%%%
+# src: directn.cc:521
+Visible Features
+
+Visible Features
+%%%%
+# src: directn.cc:521
+Visible Monsters
+
+Visible Monsters
+%%%%
+# src: directn.cc:521
+Visible Items
+
+Visible Items
+%%%%
+# src: directn.cc:521
+Visible Monsters/Items
+
+Visible Monsters/Items
+%%%%
+# src: directn.cc:521
+Visible Monsters/Features
+
+Visible Monsters/Features
+%%%%
+# src: directn.cc:521
+Visible Items/Features
+
+Visible Items/Features
+%%%%
+# src: directn.cc:521
+Visible Monsters/Items/Features
+
+Visible Monsters/Items/Features
+%%%%
+# src: directn.cc:524
+(select to examine)
+
+(select to examine)
+%%%%
+# src: directn.cc:526
+(select to target/travel, [
+
+(select to target/travel, [
+%%%%
+# src: directn.cc:526
+] to examine)
+
+] to examine)
+%%%%
+# src: directn.cc:646
+Features
+
+Features
+%%%%
+# src: directn.cc:646
+Monsters
+
+Monsters
+%%%%
+# src: directn.cc:646
+Items
+
+Items
+%%%%
+# src: command.cc
+Dungeon Crawl Help: Manual
+
+Dungeon Crawl Help: Manual
+%%%%
+# src: invent.cc
+[!] read|quaff
+
+[!] read|quaff
+%%%%
+# src: invent.cc
+read
+
+read
+%%%%
+# src: invent.cc
+quaff
+
+quaff
+%%%%
+# src: invent.cc
+|quaff
+
+|quaff
+%%%%
+# src: invent.cc
+] read|
+
+] read|
+%%%%
+# src: newgame.cc:1160
+Please select your
+
+Please select your
+%%%%
+# src: newgame.cc:1161
+background.
+
+background.
+%%%%
+# src: newgame.cc:1161
+species.
+
+species.
+%%%%
+# src: newgame.cc:1408
+Play a new game with your previous choice.
+
+Play a new game with your previous choice.
+%%%%
+# src: startup.cc:704
+quick-start last combo: {0} the {1}
+
+quick-start last combo: {0} the {1}
+%%%%
+# src: startup.cc:704
+quick-start last combo: {0}
+
+quick-start last combo: {0}
+%%%%
+# src: startup.cc:700
+quick-load last game: {0}
+
+quick-load last game: {0}
+%%%%
+# src: startup.cc:711
+Errors during initialization!
+
+Errors during initialization!
+%%%%
+# src: message.cc:2306
+Press Esc to close, arrows/pgup/pgdn to scroll.
+
+Press Esc to close, arrows/pgup/pgdn to scroll.
+%%%%
+# src: message.cc:2308
+Crawl encountered errors during initialization:
+
+Crawl encountered errors during initialization:
+%%%%
+# src: initfile.cc:1350
+Unknown background choice: {0}
+
+Unknown background choice: {0}
+%%%%
+# src: initfile.cc:1340
+Unknown species choice: {0}
+
+Unknown species choice: {0}
+%%%%
+# src: command.cc:1135
+Many commands have context sensitive help, among them <w>{0}</w>, <w>{1}</w>, <w>{2}</w> (or any form of targeting), <w>{3}</w>, and <w>{4}</w>.
+
+Many commands have context sensitive help, among them <w>{0}</w>, <w>{1}</w>, <w>{2}</w> (or any form of targeting), <w>{3}</w>, and <w>{4}</w>.
+%%%%
+# src: command.cc:1138
+You can read descriptions of your current spells (<w>{0}</w>), skills (<w>{1}?</w>) and abilities (<w>{2}!</w>).
+
+You can read descriptions of your current spells (<w>{0}</w>), skills (<w>{1}?</w>) and abilities (<w>{2}!</w>).
+%%%%

@@ -1,0 +1,5142 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/shared-source.txt
+%%%%
+#ko-verified: 0.35.0
+You must catch your breath between uses of this ability.
+
+이 능력은 쓸 때마다 숨을 골라야 한다.
+%%%%
+#ko-verified: 0.35.0
+This ability takes some time before being effective.
+
+이 능력은 효과가 나기까지 시간이 좀 걸린다.
+%%%%
+#ko-verified: 0.35.0
+Using this ability will hurt you for a large fraction of your current HP.
+
+이 능력을 쓰면 현재 HP의 큰 부분만큼 피해를 입는다.
+%%%%
+#ko-verified: 0.35.0
+Using this ability invokes torment.
+
+이 능력을 쓰면 고문이 일어난다.
+%%%%
+#ko-verified: 0.35.0
+This ability causes exhaustion, and cannot be used when exhausted.
+
+이 능력은 탈진을 일으키며, 탈진한 동안에는 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+This ability is instantaneous.
+
+이 능력은 즉시 발동한다.
+%%%%
+#ko-verified: 0.35.0
+You can use this ability even if confused.
+
+혼란 상태에서도 이 능력을 쓸 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Gaining experience will replenish charges of this ability.
+
+경험을 얻으면 이 능력의 충전이 채워진다.
+%%%%
+#ko-verified: 0.35.0
+This ability has a chance of reducing your maximum magic capacity when used.
+
+이 능력을 쓰면 최대 마력이 줄어들 수 있다.
+%%%%
+#ko-verified: 0.35.0
+No description found.
+
+설명이 없다.
+%%%%
+#ko-verified: 0.35.0
+Using this now could inflict up to {0}% magic contamination.
+
+지금 쓰면 마력 오염이 최대 {0}%까지 생길 수 있다.
+%%%%
+#ko-verified: 0.35.0
+There are no victims visible. Siphon anyway?
+
+보이는 희생자가 없다. 그래도 빨아들일까?
+%%%%
+#ko-verified: 0.35.0
+Are you sure you want to shaft yourself?
+
+정말 수직굴로 뛰어들까?
+%%%%
+#ko-verified: 0.35.0
+Select an artefact weapon to imprint upon your Paragon.
+
+파라곤에 새길 아티팩트 무기를 고르자.
+%%%%
+#ko-verified: 0.35.0
+You exhale a blast of poison gas.
+
+독 가스를 내뿜는다.
+%%%%
+#ko-verified: 0.35.0
+You feel more confident with your borrowed prowess.
+
+빌린 솜씨 덕분에 더 자신감이 생긴다.
+%%%%
+#ko-verified: 0.35.0
+You gain the combat prowess of a mighty hero.
+
+강력한 영웅의 전투 솜씨를 얻는다.
+%%%%
+#ko-verified: 0.35.0
+Really renounce your faith, foregoing its fabulous benefits?
+
+정말 신앙을 버리고 그 멋진 혜택을 포기할까?
+%%%%
+#ko-verified: 0.35.0
+Are you sure?
+
+정말인가?
+%%%%
+#ko-verified: 0.35.0
+Xom snickers loudly.
+
+좀이 크게 킬킬거린다.
+%%%%
+#ko-verified: 0.35.0
+Hand of Corruption reaches out!
+
+타락의 손이 뻗어 온다!
+%%%%
+#ko-verified: 0.35.0
+Choose a gizmo to assemble.
+
+조립할 기계 장치를 고르자.
+%%%%
+#ko-verified: 0.35.0
+Choose an item to acquire.
+
+얻을 아이템을 고르자.
+%%%%
+#ko-verified: 0.35.0
+Beam cancelled.
+
+광선을 취소했다.
+%%%%
+#ko-verified: 0.35.0
+Fedhas protects the tree from harm.
+
+페다스가 나무를 해로부터 지킨다.
+%%%%
+#ko-verified: 0.35.0
+The tree burns like a torch!
+
+나무가 횃불처럼 타오른다!
+%%%%
+#ko-verified: 0.35.0
+The mangrove smoulders and burns.
+
+맹그로브가 그을리며 탄다.
+%%%%
+#ko-verified: 0.35.0
+The demonic tree burns, releasing chaotic energy.
+
+악마의 나무가 타오르며 혼돈의 기운을 내뿜는다.
+%%%%
+#ko-verified: 0.35.0
+You smell burning wood.
+
+나무 타는 냄새가 난다.
+%%%%
+#ko-verified: 0.35.0
+The sphere of damnation explodes!
+
+파멸의 구체가 폭발한다!
+%%%%
+#ko-verified: 0.35.0
+The fireball explodes!
+
+화염구가 폭발한다!
+%%%%
+#ko-verified: 0.35.0
+The orb of electricity explodes!
+
+전기 구체가 폭발한다!
+%%%%
+#ko-verified: 0.35.0
+A raging storm of fire appears!
+
+불꽃 폭풍이 몰아친다!
+%%%%
+#ko-verified: 0.35.0
+The flask of dizzying concoctions shatters into a vile cloud!
+
+어지러운 혼합물 병이 깨지며 역겨운 구름이 된다!
+%%%%
+#ko-verified: 0.35.0
+The ghostly flame explodes!
+
+유령 불꽃이 폭발한다!
+%%%%
+#ko-verified: 0.35.0
+The enchantments explode!
+
+마법 부여가 폭발한다!
+%%%%
+#ko-verified: 0.35.0
+The mass of ice explodes!
+
+얼음 덩어리가 폭발한다!
+%%%%
+#ko-verified: 0.35.0
+Piercing cold boils outward!
+
+살을 에는 냉기가 밖으로 끓어오른다!
+%%%%
+#ko-verified: 0.35.0
+A wave of flame ripples out!
+
+불꽃의 물결이 퍼져 나간다!
+%%%%
+#ko-verified: 0.35.0
+The roots erupt in riotous growth!
+
+뿌리가 미친 듯이 자라나 솟구친다!
+%%%%
+#ko-verified: 0.35.0
+The cloud of blastmotes explodes!
+
+폭발 먼지 구름이 폭발한다!
+%%%%
+#ko-verified: 0.35.0
+The gout of umbral fire explodes!
+
+그림자 불길이 폭발한다!
+%%%%
+#ko-verified: 0.35.0
+Space twists violently!
+
+공간이 거세게 뒤틀린다!
+%%%%
+#ko-verified: 0.35.0
+The embers explode!
+
+불씨가 폭발한다!
+%%%%
+#ko-verified: 0.35.0
+The antimagic surges outward!
+
+반마법이 밖으로 솟구친다!
+%%%%
+#ko-verified: 0.35.0
+The shards fragment into shrapnel!
+
+파편이 산산이 흩어진다!
+%%%%
+#ko-verified: 0.35.0
+The flickering shadows explode!
+
+일렁이는 그림자가 폭발한다!
+%%%%
+#ko-verified: 0.35.0
+The ball of acid explodes!
+
+산성 구체가 폭발한다!
+%%%%
+#ko-verified: 0.35.0
+You hear an explosion!
+
+폭발 소리가 들린다!
+%%%%
+#ko-verified: 0.35.0
+You hear {0}!
+
+{0} 소리가 들린다!
+%%%%
+#ko-verified: 0.35.0
+The beam explodes into a cloud of software bugs!
+
+광선이 폭발하며 소프트웨어 버그 구름이 된다!
+%%%%
+#ko-verified: 0.35.0
+You hear the sound of one hand!
+
+한 손뼉 소리가 들린다!
+%%%%
+#ko-verified: 0.35.0
+That {0} could hit you up to {1} times. Continue anyway?
+
+그 {0:이} 최대 {1}번까지 맞힐 수 있다. 그래도 계속할까?
+%%%%
+#ko-verified: 0.35.0
+That {0} is likely to hit you. Continue anyway?
+
+그 {0:이} 맞힐 가능성이 크다. 그래도 계속할까?
+%%%%
+#ko-verified: 0.35.0
+This would place you under penance!
+
+이렇게 하면 속죄 상태가 된다!
+%%%%
+#ko-verified: 0.35.0
+The Sanctuary denies {0} grip on your mind.
+
+성역이 {0} 정신을 붙잡지 못하게 막는다.
+%%%%
+#ko-verified: 0.35.0
+This branch contains the {0} rune{1} of Zot.
+
+이 분기에는 조트의 {0} 룬{1}이 있다.
+%%%%
+#ko-verified: 0.35.0
+You {0}collected {1} gold pieces.
+
+금화 {1}개를 {0}모았다.
+%%%%
+#ko-verified: 0.35.0
+You {0}spent {1} gold pieces at shops.
+
+상점에서 금화 {1}개를 {0}썼다.
+%%%%
+#ko-verified: 0.35.0
+You {0}donated {1} gold pieces to Zin.
+
+진에게 금화 {1}개를 {0}기부했다.
+%%%%
+#ko-verified: 0.35.0
+You {0}paid {1} gold pieces to Gozag.
+
+고자그에게 금화 {1}개를 {0}냈다.
+%%%%
+#ko-verified: 0.35.0
+You {0}used {1} gold pieces for miscellaneous purposes.
+
+여러 용도로 금화 {1}개를 {0}썼다.
+%%%%
+#ko-verified: 0.35.0
+Note: time per level data comes from an upgraded game and may be incomplete.
+
+참고: 층별 시간 자료는 업그레이드된 게임에서 온 것이라 빠진 부분이 있을 수 있다.
+%%%%
+#ko-verified: 0.35.0
+The air becomes perfectly still.
+
+공기가 완전히 잠잠해진다.
+%%%%
+#ko-verified: 0.35.0
+Game is non-seeded.
+
+시드를 쓰지 않은 게임이다.
+%%%%
+#ko-verified: 0.35.0
+For earlier changes, see changelog.txt in the docs/ directory.
+
+이전 변경 사항은 docs/ 디렉터리의 changelog.txt를 보자.
+%%%%
+#ko-verified: 0.35.0
+For a list of changes, see changelog.txt in the docs/ directory.
+
+변경 사항 목록은 docs/ 디렉터리의 changelog.txt를 보자.
+%%%%
+#ko-verified: 0.35.0
+The webtiles client will display 16 colors.
+
+웹타일 클라이언트는 16색으로 표시한다.
+%%%%
+#ko-verified: 0.35.0
+Your terminal is in <red>compatibility mode</red> and may not display full colours.
+
+터미널이 <red>호환 모드</red>라서 색이 다 나오지 않을 수 있다.
+%%%%
+#ko-verified: 0.35.0
+For full 16-colour-mode, try setting a better TERM value than `xterm`, e.g. `xterm-256color` (most terminals) or `putty-256color` (for PuTTY).
+
+16색을 모두 쓰려면 TERM 값을 `xterm`보다 나은 것으로 설정해 보자. 예: `xterm-256color` (대부분의 터미널) 또는 `putty-256color` (PuTTY).
+%%%%
+#ko-verified: 0.35.0
+You feel homesick.
+
+집이 그리워진다.
+%%%%
+#ko-verified: 0.35.0
+The world around you seems to dim momentarily.
+
+주위의 세상이 잠깐 어두워지는 것 같다.
+%%%%
+#ko-verified: 0.35.0
+You feel numb.
+
+감각이 무뎌진다.
+%%%%
+#ko-verified: 0.35.0
+Strange energies run through your body.
+
+기이한 기운이 몸을 타고 흐른다.
+%%%%
+#ko-verified: 0.35.0
+You shiver with cold.
+
+추위에 몸을 떤다.
+%%%%
+#ko-verified: 0.35.0
+You sense a malignant aura.
+
+악의에 찬 기운이 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+You feel very uncomfortable.
+
+몹시 불편하다.
+%%%%
+#ko-verified: 0.35.0
+Something just walked over your grave. No, really!
+
+누가 방금 무덤 위를 걸어간 것 같다. 아니, 정말로!
+%%%%
+#ko-verified: 0.35.0
+You smell decay.
+
+썩은 냄새가 난다.
+%%%%
+#ko-verified: 0.35.0
+Your bandages flutter.
+
+붕대가 펄럭인다.
+%%%%
+#ko-verified: 0.35.0
+Your {0} prickle{1}.
+
+{0:이} 따끔거린다.
+%%%%
+#ko-verified: 0.35.0
+You hear strange and distant voices.
+
+이상한 목소리가 멀리서 들린다.
+%%%%
+#ko-verified: 0.35.0
+Your bones ache.
+
+뼈가 쑤신다.
+%%%%
+#ko-verified: 0.35.0
+You feel doom gather around you.
+
+주위에 파멸이 모여드는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Doom gathers around @the_monster@.
+
+@the_monster@ 주위에 파멸이 모여든다.
+%%%%
+#ko-verified: 0.35.0
+You feel horribly lethargic.
+
+끔찍하게 무기력해진다.
+%%%%
+#ko-verified: 0.35.0
+You are engulfed in negative energy!
+
+음에너지에 휩싸인다!
+%%%%
+#ko-verified: 0.35.0
+Something is engulfed in negative energy!
+
+무언가가 음에너지에 휩싸인다!
+%%%%
+#ko-verified: 0.35.0
+It is only found in Nemelex Xobeh's deck of punishment.
+
+네멜렉스 조베의 처벌의 덱에서만 나온다.
+%%%%
+#ko-verified: 0.35.0
+It is normally not part of any deck.
+
+보통은 어떤 덱에도 들어 있지 않다.
+%%%%
+#ko-verified: 0.35.0
+You can't repeat Stack Five.
+
+다섯 장 쌓기는 반복할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Replace your current stack?
+
+지금 쌓아 둔 카드를 바꿀까?
+%%%%
+#ko-verified: 0.35.0
+You have fewer than five cards, stack them anyway?
+
+카드가 다섯 장보다 적다. 그래도 쌓을까?
+%%%%
+#ko-verified: 0.35.0
+Press '<w>!</w>' or '<w>?</w>' to toggle between deck selection and description.
+
+'<w>!</w>'나 '<w>?</w>'를 누르면 덱 고르기와 설명 보기를 오간다.
+%%%%
+#ko-verified: 0.35.0
+You can't repeat Triple Draw.
+
+세 장 뽑기는 반복할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+There's fewer than three cards, still triple draw?
+
+카드가 세 장보다 적다. 그래도 세 장 뽑기를 할까?
+%%%%
+#ko-verified: 0.35.0
+Really abort (and waste the card)?
+
+정말 그만둘까 (카드는 버려진다)?
+%%%%
+#ko-verified: 0.35.0
+You hear a clap of thunder!
+
+천둥소리가 들린다!
+%%%%
+#ko-verified: 0.35.0
+Keep equipping yourself?
+
+계속 장비를 갖출까?
+%%%%
+#ko-verified: 0.35.0
+Keep transforming yourself?
+
+계속 변신할까?
+%%%%
+#ko-verified: 0.35.0
+Keep imbuing your servitor?
+
+계속 하인에게 힘을 불어넣을까?
+%%%%
+#ko-verified: 0.35.0
+Godly wrath is upon you!
+
+신의 진노가 내렸다!
+%%%%
+#ko-verified: 0.35.0
+You've transgressed heavily! Be penitent!
+
+크게 죄를 지었다! 속죄하라!
+%%%%
+#ko-verified: 0.35.0
+You are under penance.
+
+속죄 중이다.
+%%%%
+#ko-verified: 0.35.0
+You should show more discipline.
+
+더 절제해야 한다.
+%%%%
+#ko-verified: 0.35.0
+Orcs frequently recognise you as Beogh's chosen one.
+
+오크들이 자주 베오그의 선택받은 자로 알아본다.
+%%%%
+#ko-verified: 0.35.0
+Orcs sometimes recognise you as one of their own.
+
+오크들이 가끔 동족으로 알아본다.
+%%%%
+#ko-verified: 0.35.0
+You radiate a{0} righteous aura, and foes within it are easier to hit.
+
+{0} 의로운 오라를 내뿜으며, 그 안의 적은 맞히기 쉬워진다.
+%%%%
+#ko-verified: 0.35.0
+Jellies are peaceful and will consume items off the floor.
+
+젤리들은 평화로우며 바닥의 아이템을 먹어 치운다.
+%%%%
+#ko-verified: 0.35.0
+Jiyva prevents you from harming jellies.
+
+지바가 젤리를 해치지 못하게 막는다.
+%%%%
+#ko-verified: 0.35.0
+Your health and magic regeneration is {0}accelerated.
+
+체력과 마력 재생이 {0}빨라졌다.
+%%%%
+#ko-verified: 0.35.0
+You can memorise {0}.
+
+{0:을} 외울 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You can memorise some of Vehumet's spells.
+
+베후멧의 주문 몇 가지를 외울 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Your Destruction is augmented by the power of Gehenna.
+
+게헨나의 힘이 파괴를 강화한다.
+%%%%
+#ko-verified: 0.35.0
+Your Destruction is augmented by the power of Cocytus.
+
+코키투스의 힘이 파괴를 강화한다.
+%%%%
+#ko-verified: 0.35.0
+Your Destruction is augmented by the power of Tartarus.
+
+타르타로스의 힘이 파괴를 강화한다.
+%%%%
+#ko-verified: 0.35.0
+Your Destruction is augmented by the power of Dis.
+
+디스의 힘이 파괴를 강화한다.
+%%%%
+#ko-verified: 0.35.0
+Your Destruction will be augmented by one of the Four Hells.
+
+네 지옥 가운데 하나가 파괴를 강화할 것이다.
+%%%%
+#ko-verified: 0.35.0
+You have been branded with the {0}.
+
+{0:으로} 낙인찍혔다.
+%%%%
+#ko-verified: 0.35.0
+Jiyva will unlock the Slime Pits vaults.
+
+지바가 점액 구덩이의 금고를 열어 줄 것이다.
+%%%%
+#ko-verified: 0.35.0
+Are you sure you want to abandon {0}?
+
+정말 {0:을} 버릴까?
+%%%%
+#ko-verified: 0.35.0
+It affects your AC ({0}).
+
+AC에 영향을 준다 ({0}).
+%%%%
+#ko-verified: 0.35.0
+It affects your evasion ({0}).
+
+회피에 영향을 준다 ({0}).
+%%%%
+#ko-verified: 0.35.0
+It affects your strength ({0}).
+
+힘에 영향을 준다 ({0}).
+%%%%
+#ko-verified: 0.35.0
+It affects your intelligence ({0}).
+
+지능에 영향을 준다 ({0}).
+%%%%
+#ko-verified: 0.35.0
+It affects your dexterity ({0}).
+
+민첩에 영향을 준다 ({0}).
+%%%%
+#ko-verified: 0.35.0
+It affects your accuracy & damage with ranged weapons and melee ({0}).
+
+원거리 무기와 근접 공격의 명중률과 피해에 영향을 준다 ({0}).
+%%%%
+#ko-verified: 0.35.0
+It insulates you from electricity.
+
+전기로부터 몸을 절연한다.
+%%%%
+#ko-verified: 0.35.0
+It protects you from poison.
+
+독으로부터 지켜 준다.
+%%%%
+#ko-verified: 0.35.0
+It affects your health ({0}).
+
+체력에 영향을 준다 ({0}).
+%%%%
+#ko-verified: 0.35.0
+It affects your magic capacity ({0}).
+
+마력 용량에 영향을 준다 ({0}).
+%%%%
+#ko-verified: 0.35.0
+It lets you see invisible.
+
+투명한 것을 볼 수 있게 한다.
+%%%%
+#ko-verified: 0.35.0
+It lets you turn invisible.
+
+투명해질 수 있게 한다.
+%%%%
+#ko-verified: 0.35.0
+It grants you flight.
+
+비행할 수 있게 한다.
+%%%%
+#ko-verified: 0.35.0
+It lets you blink.
+
+점멸할 수 있게 한다.
+%%%%
+#ko-verified: 0.35.0
+It may make a loud noise when swung.
+
+휘두를 때 큰 소리를 낼 수 있다.
+%%%%
+#ko-verified: 0.35.0
+It prevents spellcasting.
+
+주문 시전을 막는다.
+%%%%
+#ko-verified: 0.35.0
+It prevents most forms of teleportation.
+
+대부분의 순간 이동을 막는다.
+%%%%
+#ko-verified: 0.35.0
+It berserks you when you make melee attacks ({0}% chance).
+
+근접 공격을 하면 광폭화한다 (확률 {0}%).
+%%%%
+#ko-verified: 0.35.0
+It protects you from confusion, rage, mesmerisation and fear.
+
+혼란, 분노, 매혹, 공포로부터 지켜 준다.
+%%%%
+#ko-verified: 0.35.0
+It causes magical contamination when unequipped.
+
+벗으면 마력 오염을 일으킨다.
+%%%%
+#ko-verified: 0.35.0
+It protects you from missiles.
+
+투사체로부터 지켜 준다.
+%%%%
+#ko-verified: 0.35.0
+It increases your rate of health regeneration.
+
+체력 재생 속도를 높여 준다.
+%%%%
+#ko-verified: 0.35.0
+It protects you from acid and corrosion.
+
+산과 부식으로부터 지켜 준다.
+%%%%
+#ko-verified: 0.35.0
+It protects you from mutation.
+
+변이로부터 지켜 준다.
+%%%%
+#ko-verified: 0.35.0
+It may corrode you when you take damage.
+
+피해를 입으면 부식시킬 수 있다.
+%%%%
+#ko-verified: 0.35.0
+It drains your maximum health when unequipped.
+
+벗으면 최대 체력을 빨아들인다.
+%%%%
+#ko-verified: 0.35.0
+It may slow you when you take damage.
+
+피해를 입으면 느려지게 할 수 있다.
+%%%%
+#ko-verified: 0.35.0
+It will be destroyed if unequipped.
+
+벗으면 파괴된다.
+%%%%
+#ko-verified: 0.35.0
+It affects your SH ({0}).
+
+SH에 영향을 준다 ({0}).
+%%%%
+#ko-verified: 0.35.0
+It increases damage dealt and taken.
+
+주는 피해와 받는 피해를 늘린다.
+%%%%
+#ko-verified: 0.35.0
+It causes one to take an extra step when moving towards enemies, briefly stunning them if this results in an attack.
+
+적을 향해 움직일 때 한 걸음 더 나아가게 하며, 그 결과 공격하게 되면 잠깐 적을 기절시킨다.
+%%%%
+#ko-verified: 0.35.0
+It increases the power of your magical spells.
+
+마법 주문의 위력을 높여 준다.
+%%%%
+#ko-verified: 0.35.0
+It increases the power of your Conjurations spells.
+
+파괴 주문의 위력을 높여 준다.
+%%%%
+#ko-verified: 0.35.0
+It increases the power of your Hexes spells.
+
+저주 주문의 위력을 높여 준다.
+%%%%
+#ko-verified: 0.35.0
+It increases the power of your Summonings spells.
+
+소환 주문의 위력을 높여 준다.
+%%%%
+#ko-verified: 0.35.0
+It increases the power of your Necromancy spells.
+
+강령술 주문의 위력을 높여 준다.
+%%%%
+#ko-verified: 0.35.0
+It increases the power of your Translocations spells.
+
+공간 주문의 위력을 높여 준다.
+%%%%
+#ko-verified: 0.35.0
+It increases the power of your Fire spells.
+
+화염 주문의 위력을 높여 준다.
+%%%%
+#ko-verified: 0.35.0
+It increases the power of your Ice spells.
+
+냉기 주문의 위력을 높여 준다.
+%%%%
+#ko-verified: 0.35.0
+It increases the power of your Air spells.
+
+대기 주문의 위력을 높여 준다.
+%%%%
+#ko-verified: 0.35.0
+It increases the power of your Earth spells.
+
+대지 주문의 위력을 높여 준다.
+%%%%
+#ko-verified: 0.35.0
+It increases the power of your Alchemy spells.
+
+연금술 주문의 위력을 높여 준다.
+%%%%
+#ko-verified: 0.35.0
+It increases the power of your Forgecraft spells.
+
+주조 마법 주문의 위력을 높여 준다.
+%%%%
+#ko-verified: 0.35.0
+It increases your evasion after moving or waiting.
+
+움직이거나 기다린 뒤 회피를 높여 준다.
+%%%%
+#ko-verified: 0.35.0
+It increases your rate of magic regeneration.
+
+마력 재생 속도를 높여 준다.
+%%%%
+#ko-verified: 0.35.0
+It increases the success rate of your magical spells.
+
+마법 주문의 성공률을 높여 준다.
+%%%%
+#ko-verified: 0.35.0
+It may silence you when you take damage.
+
+피해를 입으면 침묵시킬 수 있다.
+%%%%
+#ko-verified: 0.35.0
+It inflicts you with a random bane when you equip it.
+
+착용하면 무작위 재앙을 내린다.
+%%%%
+#ko-verified: 0.35.0
+It may inflict chaotic effects on those who attack you.
+
+공격해 오는 상대에게 혼돈의 효과를 줄 수 있다.
+%%%%
+#ko-verified: 0.35.0
+It may inflict chaos on those you attack in melee.
+
+근접 공격한 상대에게 혼돈을 줄 수 있다.
+%%%%
+#ko-verified: 0.35.0
+It sustains your strength, intelligence and dexterity.
+
+힘, 지능, 민첩을 유지해 준다.
+%%%%
+#ko-verified: 0.35.0
+It may teleport you next to monsters.
+
+괴물 옆으로 순간 이동시킬 수 있다.
+%%%%
+#ko-verified: 0.35.0
+It can be evoked for teleport control.
+
+발동하면 순간 이동을 조종할 수 있다.
+%%%%
+#ko-verified: 0.35.0
+It allows you to eat raw meat even when not hungry.
+
+배고프지 않아도 날고기를 먹을 수 있게 한다.
+%%%%
+#ko-verified: 0.35.0
+It protects your inventory from destruction.
+
+소지품이 파괴되지 않게 지켜 준다.
+%%%%
+#ko-verified: 0.35.0
+It allows you to control your flight when levitating.
+
+공중에 떠 있을 때 비행을 조종할 수 있게 한다.
+%%%%
+#ko-verified: 0.35.0
+It reduces the accuracy of all your attacks.
+
+모든 공격의 명중률을 떨어뜨린다.
+%%%%
+#ko-verified: 0.35.0
+It causes incoming damage to be divided between your reserves of health and magic.
+
+받는 피해를 체력과 마력에 나누어 받게 한다.
+%%%%
+#ko-verified: 0.35.0
+It allows you to gain divine favour quickly.
+
+신의 호의를 빨리 얻게 한다.
+%%%%
+#ko-verified: 0.35.0
+It reflects blocked missile attacks.
+
+막아 낸 투사체 공격을 되튕긴다.
+%%%%
+#ko-verified: 0.35.0
+It improves your skill with shapeshifting (+5).
+
+변신술 기술을 높여 준다 (+5).
+%%%%
+#ko-verified: 0.35.0
+It restores some MP whenever you drink a potion and also enhances your alchemy spells.
+
+물약을 마실 때마다 MP를 조금 회복하고, 연금술 주문도 강화한다.
+%%%%
+#ko-verified: 0.35.0
+It reduces the duration of hostile enchantments and decays magical contamination more quickly.
+
+적대적인 마법 부여의 지속 시간을 줄이고 마력 오염을 더 빨리 없앤다.
+%%%%
+#ko-verified: 0.35.0
+It seethes with hatred of the living.
+
+살아 있는 것에 대한 증오로 끓어오른다.
+%%%%
+#ko-verified: 0.35.0
+Tiny orange flames dance around it.
+
+작은 주황색 불꽃이 주위에서 춤춘다.
+%%%%
+#ko-verified: 0.35.0
+Tiny purple flames dance around it.
+
+작은 보라색 불꽃이 주위에서 춤춘다.
+%%%%
+#ko-verified: 0.35.0
+It is surrounded by a weird haze.
+
+기이한 아지랑이에 둘러싸여 있다.
+%%%%
+#ko-verified: 0.35.0
+It glows with a malevolent light.
+
+악의에 찬 빛으로 빛난다.
+%%%%
+#ko-verified: 0.35.0
+It looks incredibly angry.
+
+엄청나게 화가 나 보인다.
+%%%%
+#ko-verified: 0.35.0
+It oozes with slime.
+
+점액이 흘러나온다.
+%%%%
+#ko-verified: 0.35.0
+It dribbles constantly.
+
+쉴 새 없이 침을 흘린다.
+%%%%
+#ko-verified: 0.35.0
+Mould grows all over it.
+
+온몸에 곰팡이가 자라 있다.
+%%%%
+#ko-verified: 0.35.0
+Its body is covered in fungus.
+
+몸이 균류로 덮여 있다.
+%%%%
+#ko-verified: 0.35.0
+It is covered with lank hair.
+
+축 늘어진 털로 덮여 있다.
+%%%%
+#ko-verified: 0.35.0
+It looks diseased.
+
+병든 것 같다.
+%%%%
+#ko-verified: 0.35.0
+It looks as frightened of you as you are of it.
+
+당신이 그것을 무서워하는 만큼 그것도 당신을 무서워하는 것 같다.
+%%%%
+#ko-verified: 0.35.0
+It moves in a series of hideous convulsions.
+
+끔찍한 경련을 일으키며 움직인다.
+%%%%
+#ko-verified: 0.35.0
+It moves with an unearthly grace.
+
+이 세상 것이 아닌 우아함으로 움직인다.
+%%%%
+#ko-verified: 0.35.0
+It leaves a glistening oily trail.
+
+번들거리는 기름 자국을 남긴다.
+%%%%
+#ko-verified: 0.35.0
+It shimmers before your eyes.
+
+눈앞에서 일렁인다.
+%%%%
+#ko-verified: 0.35.0
+It is surrounded by a brilliant glow.
+
+눈부신 빛에 둘러싸여 있다.
+%%%%
+#ko-verified: 0.35.0
+It radiates an aura of extreme power.
+
+엄청난 힘의 기운을 내뿜는다.
+%%%%
+#ko-verified: 0.35.0
+It seems utterly heartbroken.
+
+완전히 상심한 것 같다.
+%%%%
+#ko-verified: 0.35.0
+It seems filled with irrepressible glee.
+
+억누를 수 없는 기쁨에 차 있는 것 같다.
+%%%%
+#ko-verified: 0.35.0
+It constantly shivers and twitches.
+
+쉴 새 없이 떨고 경련한다.
+%%%%
+#ko-verified: 0.35.0
+Blue sparks crawl across its body.
+
+푸른 불꽃이 몸 위를 기어다닌다.
+%%%%
+#ko-verified: 0.35.0
+It seems uncertain.
+
+망설이는 것 같다.
+%%%%
+#ko-verified: 0.35.0
+A cloud of flies swarms around it.
+
+파리 떼가 주위를 맴돈다.
+%%%%
+#ko-verified: 0.35.0
+The air around it ripples with heat.
+
+주위의 공기가 열기로 일렁인다.
+%%%%
+#ko-verified: 0.35.0
+Crystalline structures grow on everything near it.
+
+근처의 모든 것에 수정 구조물이 자란다.
+%%%%
+#ko-verified: 0.35.0
+It appears supremely confident.
+
+더없이 자신만만해 보인다.
+%%%%
+#ko-verified: 0.35.0
+Its skin is covered in a network of cracks.
+
+피부가 온통 갈라져 있다.
+%%%%
+#ko-verified: 0.35.0
+Its skin has a disgusting oily sheen.
+
+피부에 역겨운 기름기가 번들거린다.
+%%%%
+#ko-verified: 0.35.0
+It seems somehow familiar.
+
+어딘가 낯익은 것 같다.
+%%%%
+#ko-verified: 0.35.0
+It is somehow always in shadow.
+
+어째서인지 늘 그림자 속에 있다.
+%%%%
+#ko-verified: 0.35.0
+It is difficult to look away.
+
+눈을 떼기가 어렵다.
+%%%%
+#ko-verified: 0.35.0
+It is constantly speaking in tongues.
+
+쉴 새 없이 알 수 없는 말을 한다.
+%%%%
+#ko-verified: 0.35.0
+It babbles unendingly.
+
+끝없이 횡설수설한다.
+%%%%
+#ko-verified: 0.35.0
+Its body is scourged by damnation.
+
+몸이 저주로 고통받고 있다.
+%%%%
+#ko-verified: 0.35.0
+Its body is extensively scarred.
+
+몸에 흉터가 가득하다.
+%%%%
+#ko-verified: 0.35.0
+You find it difficult to look away.
+
+눈을 떼기가 어렵다.
+%%%%
+#ko-verified: 0.35.0
+Oddly mechanical noises accompany its jarring movements.
+
+삐걱거리는 움직임에 이상하게 기계적인 소리가 따른다.
+%%%%
+#ko-verified: 0.35.0
+Its skin looks unnervingly wrinkled.
+
+피부가 섬뜩하게 쭈글쭈글하다.
+%%%%
+#ko-verified: 0.35.0
+It smells of brimstone.
+
+유황 냄새가 난다.
+%%%%
+#ko-verified: 0.35.0
+It is surrounded by a sickening stench.
+
+역겨운 악취에 둘러싸여 있다.
+%%%%
+#ko-verified: 0.35.0
+It smells of rotting flesh.
+
+썩은 살 냄새가 난다.
+%%%%
+#ko-verified: 0.35.0
+It stinks of death.
+
+죽음의 악취가 난다.
+%%%%
+#ko-verified: 0.35.0
+It stinks of decay.
+
+썩은 냄새가 난다.
+%%%%
+#ko-verified: 0.35.0
+It smells delicious!
+
+맛있는 냄새가 난다!
+%%%%
+#ko-verified: 0.35.0
+It changes colour whenever you look at it.
+
+볼 때마다 색이 바뀐다.
+%%%%
+#ko-verified: 0.35.0
+It seems like it would really prefer not to be here right now.
+
+지금 당장은 정말 여기 있고 싶지 않은 것 같다.
+%%%%
+#ko-verified: 0.35.0
+It is larval and weak, freshly emerged from its mother's pouch.
+
+어미의 주머니에서 갓 나온 약한 유생이다.
+%%%%
+#ko-verified: 0.35.0
+It is a juvenile, no longer larval but below its mature strength.
+
+더 이상 유생은 아니지만 아직 다 자란 힘에는 못 미치는 어린 개체다.
+%%%%
+#ko-verified: 0.35.0
+It is mature, stronger than a juvenile but weaker than its elders.
+
+다 자란 개체로, 어린 개체보다 강하지만 늙은 개체보다는 약하다.
+%%%%
+#ko-verified: 0.35.0
+It is an elder, stronger than mature beasts.
+
+늙은 개체로, 다 자란 짐승보다 강하다.
+%%%%
+#ko-verified: 0.35.0
+It is a primal beast, the most powerful of its kind.
+
+원시의 짐승으로, 같은 종류 가운데 가장 강력하다.
+%%%%
+#ko-verified: 0.35.0
+You cannot currently reach {0}.{1}.
+
+지금은 {0}에 닿을 수 없다.{1}.
+%%%%
+#ko-verified: 0.35.0
+Current attack delay: {0}.
+
+현재 공격 지연: {0}.
+%%%%
+#ko-verified: 0.35.0
+Your inability to use magical devices prevents you from drawing on the full power of this staff in melee.
+
+마법 장치를 쓸 수 없어서 근접전에서 이 지팡이의 힘을 온전히 끌어낼 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Your skills are insufficient to deal any additional {0} damage using this staff.
+
+기술이 부족해서 이 지팡이로 추가 {0} 피해를 줄 수 없다.
+%%%%
+#ko-verified: 0.35.0
+At your current Evocations and {0} skills, it has a {1}% chance to deal up to {2} additional {3} damage{4}.
+
+지금의 마도구술과 {0} 기술로는 {1}% 확률로 추가 {3} 피해를 최대 {2}만큼 준다{4}.
+%%%%
+#ko-verified: 0.35.0
+You are unable to wield it.
+
+들 수 없다.
+%%%%
+#ko-verified: 0.35.0
+It is too large for you to wield.
+
+너무 커서 들 수 없다.
+%%%%
+#ko-verified: 0.35.0
+It is a weapon for {0} {1}.
+
+{0} {1}용 무기다.
+%%%%
+#ko-verified: 0.35.0
+It is a {0}-{1}{2} weapon.
+
+{0}-{1}{2} 무기다.
+%%%%
+#ko-verified: 0.35.0
+It is{0} good for stabbing helpless or unaware enemies.
+
+무방비하거나 눈치채지 못한 적을 기습하기에{0} 좋다.
+%%%%
+#ko-verified: 0.35.0
+The beam does {0}d{1} damage.
+
+광선은 {0}d{1}의 피해를 준다.
+%%%%
+#ko-verified: 0.35.0
+It cannot be enchanted further.
+
+더 이상 강화할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+It is always destroyed on impact.
+
+맞으면 반드시 부서진다.
+%%%%
+#ko-verified: 0.35.0
+It has a 1/{0} chance to be destroyed on impact.
+
+맞으면 1/{0} 확률로 부서진다.
+%%%%
+#ko-verified: 0.35.0
+It is cumbersome to wear, and {0}impedes the evasion, spellcasting ability, and attack speed of the wearer. These penalties are reduced by the wearer's Shields skill and Strength; mastering Shields eliminates penalties.
+
+착용하기 번거로우며, 착용자의 회피, 주문 시전 능력, 공격 속도를 {0}떨어뜨린다. 이 불이익은 착용자의 방패술 기술과 힘으로 줄어들며, 방패술을 통달하면 사라진다.
+%%%%
+#ko-verified: 0.35.0
+If you quaff this potion your AC would be {0}.
+
+이 물약을 마시면 AC가 {0:이} 된다.
+%%%%
+#ko-verified: 0.35.0
+It cannot be found normally.
+
+보통은 찾을 수 없다.
+%%%%
+#ko-verified: 0.35.0
+It is {0} {1}.
+
+{0} {1}이다.
+%%%%
+#ko-verified: 0.35.0
+It affects your shielding ({0}).
+
+방어에 영향을 준다 ({0}).
+%%%%
+#ko-verified: 0.35.0
+It affects your accuracy and damage with ranged weapons and melee ({0}).
+
+원거리 무기와 근접 공격의 명중률과 피해에 영향을 준다 ({0}).
+%%%%
+#ko-verified: 0.35.0
+It has a curse placed upon it.
+
+저주가 걸려 있다.
+%%%%
+#ko-verified: 0.35.0
+Your spells cost less MP as you Rev up. Whenever you cast a spell, you make a melee attack against a random enemy in range.
+
+가속할수록 주문의 MP가 줄어든다. 주문을 쓸 때마다 사거리 안의 무작위 적에게 근접 공격을 한다.
+%%%%
+#ko-verified: 0.35.0
+Your evocable items recharge 30% faster and wands have a 30% chance to not spend a charge.
+
+발동 아이템이 30% 더 빨리 충전되고, 마법봉은 30% 확률로 충전을 쓰지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Your AC increases as you Rev (up to +5) and while fully Revved, your attacks may disarm enemies.
+
+가속할수록 AC가 오르고 (최대 +5) 완전히 가속하면 공격이 적의 무장을 해제할 수 있다.
+%%%%
+#ko-verified: 0.35.0
+It sometimes fires a blinding ray at enemies whose attacks you dodge.
+
+공격을 피한 적에게 가끔 눈을 멀게 하는 광선을 쏜다.
+%%%%
+#ko-verified: 0.35.0
+It is an ancient artefact.
+
+고대의 아티팩트다.
+%%%%
+#ko-verified: 0.35.0
+It is a fabulous contraption, custom-made by your own hands.
+
+직접 맞춰 만든 멋진 장치다.
+%%%%
+#ko-verified: 0.35.0
+This item has been removed.
+
+이 아이템은 제거되었다.
+%%%%
+#ko-verified: 0.35.0
+It falls into the 'Staves' category.
+
+'지팡이' 분류에 속한다.
+%%%%
+#ko-verified: 0.35.0
+However, it recharges as you gain experience.
+
+하지만 경험을 쌓으면 다시 충전된다.
+%%%%
+#ko-verified: 0.35.0
+Enchanting this artefact any further is beyond even your skills.
+
+이 아티팩트를 더 강화하는 것은 아무리 뛰어난 솜씨로도 불가능하다.
+%%%%
+#ko-verified: 0.35.0
+This ancient artefact cannot be changed by magic or mundane means.
+
+이 고대 아티팩트는 마법으로도 평범한 방법으로도 바꿀 수 없다.
+%%%%
+#ko-verified: 0.35.0
+A covering of ice.
+
+얼음 덮개.
+%%%%
+#ko-verified: 0.35.0
+A halo.
+
+후광.
+%%%%
+#ko-verified: 0.35.0
+An umbra.
+
+그림자.
+%%%%
+#ko-verified: 0.35.0
+Liquefied ground.
+
+액체가 된 땅.
+%%%%
+#ko-verified: 0.35.0
+Translocational energy.
+
+전이 에너지.
+%%%%
+#ko-verified: 0.35.0
+While standing here, you can exit the dungeon with the <w>{0}</w> key.
+
+여기 서서 <w>{0}</w> 키를 누르면 던전에서 나갈 수 있다.
+%%%%
+#ko-verified: 0.35.0
+While standing here, you can traverse {0} with the <w>{1}</w> key.
+
+여기 서서 <w>{1}</w> 키를 누르면 {0:을} 지나갈 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You have not yet explored it and cannot tell where it leads.
+
+아직 탐험하지 않아서 어디로 이어지는지 알 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can view the location it leads to by examining it with <w>{0}</w> and pressing <w>{1}</w>.
+
+<w>{0}</w>(으)로 살펴보고 <w>{1}</w>을(를) 누르면 이어지는 곳을 볼 수 있다.
+%%%%
+#ko-verified: 0.35.0
+While standing here, you can {0}enter {1} with the <w>{2}</w> key; it will vanish after you do so.
+
+여기 서서 <w>{2}</w> 키를 누르면 {1}에 {0}들어갈 수 있다. 들어가면 사라진다.
+%%%%
+#ko-verified: 0.35.0
+While standing here, you can {0} {1} with the <w>{2}</w> key{3}.
+
+여기 서서 <w>{2}</w> 키를 누르면 {1:을} {0}할 수 있다{3}.
+%%%%
+#ko-verified: 0.35.0
+Pray here with <w>{0}</w> to learn more.
+
+여기서 <w>{0}</w>(으)로 기도하면 더 알 수 있다.
+%%%%
+#ko-verified: 0.35.0
+While standing here, you can enter <w>{0}</w> with the <w>{1}</w> key.
+
+여기 서서 <w>{1}</w> 키를 누르면 <w>{0}</w>에 들어갈 수 있다.
+%%%%
+#ko-verified: 0.35.0
+While standing here, you can enter {0} with with the <w>{1}</w> key.
+
+여기 서서 <w>{1}</w> 키를 누르면 {0}에 들어갈 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Your adherence to the laws of Zin forbids you from using such a device.
+
+진의 율법을 따르는 몸이라 이런 장치를 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You must first come back to life before you may mutate.
+
+변이하려면 먼저 되살아나야 한다.
+%%%%
+#ko-verified: 0.35.0
+This is completely useless to you, as you cannot mutate.
+
+변이할 수 없으므로 전혀 쓸모없다.
+%%%%
+#ko-verified: 0.35.0
+It does {0}d{1} damage.
+
+{0}d{1}의 피해를 준다.
+%%%%
+#ko-verified: 0.35.0
+It inflicts {0} damage when channelled.
+
+끌어오는 동안 {0} 피해를 준다.
+%%%%
+#ko-verified: 0.35.0
+Stepping on it inflicts {0}d{1} damage.
+
+밟으면 {0}d{1}의 피해를 입는다.
+%%%%
+#ko-verified: 0.35.0
+While adjacent to it, you can {0}{1} it by pressing the <w>{2}</w> key.
+
+옆에 서서 <w>{2}</w> 키를 누르면 {0}{1}할 수 있다.
+%%%%
+#ko-verified: 0.35.0
+However, this will not work until the sealing runes wear off.
+
+하지만 봉인 룬이 사라질 때까지는 소용없다.
+%%%%
+#ko-verified: 0.35.0
+It can be dug through.
+
+파고 지나갈 수 있다.
+%%%%
+#ko-verified: 0.35.0
+A suitable weapon or spell can reach past it.
+
+알맞은 무기나 주문은 너머까지 닿을 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Some spells can be cast through it.
+
+일부 주문은 이것을 통과해서 쓸 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You are here.
+
+현재 위치다.
+%%%%
+#ko-verified: 0.35.0
+It can be found on {0}.
+
+{0}에서 찾을 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Replace inscription with what?
+
+무엇으로 새김 글을 바꿀까?
+%%%%
+#ko-verified: 0.35.0
+Inscribe with what?
+
+무엇을 새길까?
+%%%%
+#ko-verified: 0.35.0
+With your current stats and equipment, {0} this skill would increase your AC by {1} and your EV by {2}.
+
+지금 능력치와 장비로 이 기술을 {0} AC가 {1}, EV가 {2} 오른다.
+%%%%
+#ko-verified: 0.35.0
+With your current stats and equipment, {0} this skill would increase your EV by {1}.
+
+지금 능력치와 장비로 이 기술을 {0} EV가 {1} 오른다.
+%%%%
+#ko-verified: 0.35.0
+With your current stats and equipment, {0} this skill would increase your SH by {1}.
+
+지금 능력치와 장비로 이 기술을 {0} SH가 {1} 오른다.
+%%%%
+#ko-verified: 0.35.0
+Your current training target is {0}.
+
+현재 훈련 목표는 {0}이다.
+%%%%
+#ko-verified: 0.35.0
+Your current base training target is {0}.
+
+현재 기본 훈련 목표는 {0}이다.
+%%%%
+#ko-verified: 0.35.0
+How on earth did you manage to pick this up?
+
+도대체 이걸 어떻게 주웠지?
+%%%%
+#ko-verified: 0.35.0
+This would take {0}.
+
+{0} 걸린다.
+%%%%
+#ko-verified: 0.35.0
+Your servitor can be imbued with this spell.
+
+이 주문을 하인에게 불어넣을 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Your servitor could be imbued with this spell if your spell success rate were higher.
+
+주문 성공률이 더 높으면 이 주문을 하인에게 불어넣을 수 있다.
+%%%%
+#ko-verified: 0.35.0
+This inflicts up to 40% magical contamination when cast by you.
+
+직접 쓰면 마력 오염이 최대 40%까지 생긴다.
+%%%%
+#ko-verified: 0.35.0
+This spell is empowered while you are enkindled.
+
+불타오름 상태에서는 이 주문이 강화된다.
+%%%%
+#ko-verified: 0.35.0
+This spell has no description. Casting it may therefore be unwise.
+
+이 주문에는 설명이 없다. 그러니 쓰는 것은 현명하지 않을 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Instead, go fix it.
+
+대신 고치러 가자.
+%%%%
+#ko-verified: 0.35.0
+If you are struck by this, you will no longer be {0}.
+
+이것에 맞으면 더 이상 {0} 상태가 아니게 된다.
+%%%%
+#ko-verified: 0.35.0
+You currently have no enchantments that could be removed by this.
+
+지금은 이것으로 없어질 마법 효과가 없다.
+%%%%
+#ko-verified: 0.35.0
+This bane usually lasts a {0} time.
+
+이 재앙은 보통 {0} 지속된다.
+%%%%
+#ko-verified: 0.35.0
+Sparks flare out of its mouth and nostrils.
+
+입과 콧구멍에서 불꽃이 튄다.
+%%%%
+#ko-verified: 0.35.0
+Acidic fumes swirl around it.
+
+주위에 산성 연기가 소용돌이친다.
+%%%%
+#ko-verified: 0.35.0
+Venom drips from its jaws and stinger tail.
+
+턱과 침 꼬리에서 독이 떨어진다.
+%%%%
+#ko-verified: 0.35.0
+Its outline shimmers with magical energy.
+
+윤곽이 마력으로 일렁인다.
+%%%%
+#ko-verified: 0.35.0
+Smoke pours from its nostrils.
+
+콧구멍에서 연기가 쏟아져 나온다.
+%%%%
+#ko-verified: 0.35.0
+Frost pours from its nostrils.
+
+콧구멍에서 서리가 쏟아져 나온다.
+%%%%
+#ko-verified: 0.35.0
+Its scales and tail are adapted to the water.
+
+비늘과 꼬리가 물에 맞게 발달했다.
+%%%%
+#ko-verified: 0.35.0
+It is cloaked in a pall of superheated steam.
+
+뜨거운 증기 장막에 싸여 있다.
+%%%%
+#ko-verified: 0.35.0
+It will release varied jellies when damaged or killed, with the number of jellies proportional to the amount of damage.
+
+피해를 입거나 죽으면 여러 젤리를 내놓으며, 젤리의 수는 피해의 양에 비례한다.
+%%%%
+#ko-verified: 0.35.0
+It will release all of its jellies when polymorphed.
+
+변이되면 젤리를 모두 내놓는다.
+%%%%
+#ko-verified: 0.35.0
+It looks just like you...spooky!
+
+당신과 똑같이 생겼다... 오싹하다!
+%%%%
+#ko-verified: 0.35.0
+It is quickly melting away.
+
+빠르게 녹아 없어지고 있다.
+%%%%
+#ko-verified: 0.35.0
+It is quickly crumbling away.
+
+빠르게 부서져 없어지고 있다.
+%%%%
+#ko-verified: 0.35.0
+It is quickly withering away.
+
+빠르게 시들어 없어지고 있다.
+%%%%
+#ko-verified: 0.35.0
+If struck, it will crumble away soon after.
+
+맞으면 곧 부서져 없어진다.
+%%%%
+#ko-verified: 0.35.0
+If struck, it will die soon after.
+
+맞으면 곧 죽는다.
+%%%%
+#ko-verified: 0.35.0
+Killing this monster yields no experience or items.
+
+이 괴물을 죽여도 경험치나 아이템을 얻지 못한다.
+%%%%
+#ko-verified: 0.35.0
+This cloud is opaque; one tile will not block vision, but multiple will.
+
+이 구름은 불투명하다. 한 칸은 시야를 가리지 않지만, 여러 칸이면 가린다.
+%%%%
+#ko-verified: 0.35.0
+Clouds of this kind an adventurer makes will vanish {0} once outside their sight.
+
+모험가가 만든 이런 구름은 시야를 벗어나면 {0} 사라진다.
+%%%%
+#ko-verified: 0.35.0
+Really target yourself?
+
+정말 자기 자신을 목표로 할까?
+%%%%
+#ko-verified: 0.35.0
+Are you sure you want to fizzle?
+
+정말 헛되이 쓸까?
+%%%%
+#ko-verified: 0.35.0
+Out of range.
+
+사거리 밖이다.
+%%%%
+#ko-verified: 0.35.0
+What do you want to examine?
+
+무엇을 살펴볼까?
+%%%%
+#ko-verified: 0.35.0
+What do you want to remember?
+
+무엇을 기억할까?
+%%%%
+#ko-verified: 0.35.0
+This square {0}.
+
+이 칸은 {0}.
+%%%%
+#ko-verified: 0.35.0
+Aim the phial where?
+
+약병을 어디로 겨눌까?
+%%%%
+#ko-verified: 0.35.0
+You can't see anything, release a tremorstone anyway?
+
+아무것도 보이지 않는다. 그래도 진동석을 쓸까?
+%%%%
+#ko-verified: 0.35.0
+You can't see anything. Try to condense clouds anyway?
+
+아무것도 보이지 않는다. 그래도 구름을 응결시킬까?
+%%%%
+#ko-verified: 0.35.0
+You cannot evoke magical items.
+
+마법 아이템을 발동할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Sorry, this item was removed!
+
+미안하지만, 이 아이템은 제거되었다!
+%%%%
+#ko-verified: 0.35.0
+You can't evoke that!
+
+그건 발동할 수 없다!
+%%%%
+#ko-verified: 0.35.0
+This wand has no charges.
+
+이 마법봉은 충전이 없다.
+%%%%
+#ko-verified: 0.35.0
+That item cannot be used by those who cannot gain allies!
+
+동료를 얻을 수 없는 자는 이 아이템을 쓸 수 없다!
+%%%%
+#ko-verified: 0.35.0
+The air is too still for clouds to form.
+
+공기가 너무 잔잔해서 구름이 생기지 않는다.
+%%%%
+#ko-verified: 0.35.0
+You can't produce a sound!
+
+소리를 낼 수 없다!
+%%%%
+#ko-verified: 0.35.0
+The {0} is presently inert.
+
+{0:은} 지금 아무 반응이 없다.
+%%%%
+#ko-verified: 0.35.0
+Really {0} while wielding {1}?
+
+정말 {1:을} 든 채로 {0}할까?
+%%%%
+#ko-verified: 0.35.0
+This attack would place you under penance!
+
+이 공격을 하면 속죄 상태가 된다!
+%%%%
+#ko-verified: 0.35.0
+Really {0} while {1}?
+
+정말 {1} 상태에서 {0}할까?
+%%%%
+#ko-verified: 0.35.0
+Brand which weapon?
+
+어떤 무기에 속성을 부여할까?
+%%%%
+#ko-verified: 0.35.0
+Do you wish to donate half of your money?
+
+가진 돈의 절반을 기부할까?
+%%%%
+#ko-verified: 0.35.0
+It was the word of Zin that there would not be @sin_noun@...
+
+진의 말씀에 따르면 @sin_noun@은(는) 없으리라...
+%%%%
+#ko-verified: 0.35.0
+The voice of Zin, pure and clear, did say that the @sinners@...
+
+진의 목소리가 맑고 깨끗하게 말하기를, @sinners@는...
+%%%%
+#ko-verified: 0.35.0
+Zin spoke of the doctrine of @virtue@, and...
+
+진께서 @virtue@의 교리를 말씀하시니...
+%%%%
+#ko-verified: 0.35.0
+And so Zin bade the @sinners@ to come before...
+
+그리하여 진께서 @sinners@에게 앞으로 나오라 명하시니...
+%%%%
+#ko-verified: 0.35.0
+To the devout, Zin provideth. From the rest...
+
+독실한 자에게 진께서 베푸시니. 나머지에게서는...
+%%%%
+#ko-verified: 0.35.0
+Zin saw the @sin_noun@ of the @sinners@, and...
+
+진께서 @sinners@의 @sin_noun@을(를) 보시고...
+%%%%
+#ko-verified: 0.35.0
+Zin said that @virtue@ shall be the law of the land, and...
+
+진께서 @virtue@이(가) 이 땅의 법이 되리라 말씀하시니...
+%%%%
+#ko-verified: 0.35.0
+Damned, damned be the @sinners@ and...
+
+저주받으라, @sinners@는 저주받으라...
+%%%%
+#ko-verified: 0.35.0
+And Zin said to all in attendance, 'Which of ye...
+
+그리고 진께서 모인 모두에게 말씀하시기를, '너희 가운데 누가...
+%%%%
+#ko-verified: 0.35.0
+Yea, I say unto thee, bring forth...
+
+그러하다, 내 너희에게 이르노니, 가져오라...
+%%%%
+#ko-verified: 0.35.0
+In a great set of silver scales are weighed the...
+
+거대한 은 저울에 달아 보니...
+%%%%
+#ko-verified: 0.35.0
+It is just that the @sinners@ shall be @smitten@...
+
+@sinners@가 @smitten@ 마땅하니...
+%%%%
+#ko-verified: 0.35.0
+Thus the people made the covenant of @virtue@ with...
+
+그리하여 백성이 @virtue@의 언약을 맺으니...
+%%%%
+#ko-verified: 0.35.0
+What of the @sinners@? @Smitten@ for their...
+
+@sinners@는 어떠한가? 그들의 죄로 @Smitten@...
+%%%%
+#ko-verified: 0.35.0
+And lo, the wrath of Zin did find...
+
+보라, 진의 진노가 찾아내니...
+%%%%
+#ko-verified: 0.35.0
+Zin looked out upon the remains of the @sinners@...
+
+진께서 @sinners@의 잔해를 내려다보시니...
+%%%%
+#ko-verified: 0.35.0
+The law of Zin demands thee...
+
+진의 율법이 너희에게 요구하노니...
+%%%%
+#ko-verified: 0.35.0
+It was then that Zin bade them...
+
+그때 진께서 그들에게 명하시니...
+%%%%
+#ko-verified: 0.35.0
+Only the @virtuous@ shall be judged worthy, and...
+
+오직 @virtuous@ 자만이 합당하다 판결받으리니...
+%%%%
+#ko-verified: 0.35.0
+To those who would swear an oath of @virtue@ on my altar...
+
+내 제단에서 @virtue@의 맹세를 하려는 자에게...
+%%%%
+#ko-verified: 0.35.0
+And Zin decreed that the people would be...
+
+그리하여 진께서 백성이 이러하리라 선포하시니...
+%%%%
+#ko-verified: 0.35.0
+For those who would enter Zin's holy bosom...
+
+진의 거룩한 품에 들어가려는 자에게...
+%%%%
+#ko-verified: 0.35.0
+Zin hath not damned the @sinners@, but it is they...
+
+진께서 @sinners@를 저주하신 것이 아니라, 그들이 스스로...
+%%%%
+#ko-verified: 0.35.0
+And Zin, furious at their @sin_noun@, held...
+
+그리하여 그들의 @sin_noun@에 분노하신 진께서...
+%%%%
+#ko-verified: 0.35.0
+When the law of the land faltered, Zin rose...
+
+이 땅의 법이 흔들리자 진께서 일어나시니...
+%%%%
+#ko-verified: 0.35.0
+Zin descended from on high in a silver chariot...
+
+진께서 은 전차를 타고 높은 곳에서 내려오시니...
+%%%%
+#ko-verified: 0.35.0
+The @sinners@ stood before Zin, and in that instant...
+
+@sinners@가 진 앞에 섰고, 그 순간...
+%%%%
+#ko-verified: 0.35.0
+No audience found!
+
+들을 자가 없다!
+%%%%
+#ko-verified: 0.35.0
+No sensible audience found!
+
+제대로 들을 자가 없다!
+%%%%
+#ko-verified: 0.35.0
+Your skin crawls.
+
+살갗이 오싹해진다.
+%%%%
+#ko-verified: 0.35.0
+There are no souls to scour here; only the pathetic idols of powerless gods.
+
+여기에는 정화할 영혼이 없다. 힘없는 신들의 하찮은 우상뿐이다.
+%%%%
+#ko-verified: 0.35.0
+There are no souls worth scouring here.
+
+여기에는 정화할 만한 영혼이 없다.
+%%%%
+#ko-verified: 0.35.0
+Not even a god could conquer a realm without end; waste no time trying.
+
+신이라도 끝없는 영역은 정복할 수 없다. 헛수고하지 말자.
+%%%%
+#ko-verified: 0.35.0
+You have raised the torch once already on this floor. Yredelemnul offers no second chances.
+
+이 층에서 이미 횃불을 한 번 들었다. 이레델렘눌은 두 번째 기회를 주지 않는다.
+%%%%
+#ko-verified: 0.35.0
+There's no one hasty visible. Invoke Slouch anyway?
+
+보이는 범위에 서두르는 자가 없다. 그래도 늘어지기를 쓸까?
+%%%%
+#ko-verified: 0.35.0
+Unbind and destroy which item?
+
+어떤 아이템을 풀어 파괴할까?
+%%%%
+#ko-verified: 0.35.0
+Ashenzari will withdraw the current offer of knowledge!
+
+아셴자리가 지금 제안한 지식을 거둘 것이다!
+%%%%
+#ko-verified: 0.35.0
+Are you sure you wish to flee a divine trial? This will place you under penance!
+
+정말 신의 시련에서 도망칠까? 속죄 상태가 된다!
+%%%%
+#ko-verified: 0.35.0
+Your vengeful prayer will end if you leave here. Continue?
+
+여기를 떠나면 복수의 기도가 끝난다. 계속할까?
+%%%%
+#ko-verified: 0.35.0
+Your shadow is still firmly attached to your body.
+
+그림자가 아직 몸에 단단히 붙어 있다.
+%%%%
+#ko-verified: 0.35.0
+Your shadow isn't in sight!
+
+그림자가 보이지 않는다!
+%%%%
+#ko-verified: 0.35.0
+It would be unwise to slip onto {0}.
+
+{0} 위로 미끄러져 가는 것은 현명하지 않다.
+%%%%
+#ko-verified: 0.35.0
+There isn't a suitable marionette in sight.
+
+보이는 범위에 알맞은 꼭두각시가 없다.
+%%%%
+#ko-verified: 0.35.0
+Do you want to bribe the denizens of {0}?
+
+{0}의 주민들에게 뇌물을 줄까?
+%%%%
+#ko-verified: 0.35.0
+Magma suddenly erupts from the ground!
+
+땅에서 갑자기 용암이 터져 나온다!
+%%%%
+#ko-verified: 0.35.0
+A blizzard blasts the area with ice!
+
+눈보라가 얼음으로 주위를 강타한다!
+%%%%
+#ko-verified: 0.35.0
+A storm cloud blasts the area with cutting wind!
+
+폭풍 구름이 날카로운 바람으로 주위를 강타한다!
+%%%%
+#ko-verified: 0.35.0
+The ground shakes violently, spewing rubble!
+
+땅이 거세게 흔들리며 잔해를 토해 낸다!
+%%%%
+#ko-verified: 0.35.0
+There are friendlies around; are you sure you want to hurt them?
+
+주위에 동료가 있다. 정말 그들을 다치게 할까?
+%%%%
+#ko-verified: 0.35.0
+Do you really want to make this sacrifice?
+
+정말 이 희생을 바칠까?
+%%%%
+#ko-verified: 0.35.0
+Do you really want to reject the sacrifices Ru is offering?
+
+정말 루가 제안하는 희생을 거절할까?
+%%%%
+#ko-verified: 0.35.0
+You can't repeat Power Leap.
+
+강력한 도약은 반복할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+There are no visible enemies. Unleash your apocalypse anyway?
+
+보이는 적이 없다. 그래도 종말을 풀어놓을까?
+%%%%
+#ko-verified: 0.35.0
+Stomp anyway?
+
+그래도 짓밟을까?
+%%%%
+#ko-verified: 0.35.0
+You can't repeat Line Pass.
+
+줄 통과는 반복할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+No encores!
+
+앙코르는 없다!
+%%%%
+#ko-verified: 0.35.0
+Are you sure you want to remember your ancestor as {0}?
+
+정말 조상을 {0:으로} 기억할까?
+%%%%
+#ko-verified: 0.35.0
+Remember {0} name as what?
+
+{0} 이름을 무엇으로 기억할까?
+%%%%
+#ko-verified: 0.35.0
+Please select an adjacent position to wall jump against.
+
+벽 도약에 쓸 인접한 칸을 고르자.
+%%%%
+#ko-verified: 0.35.0
+You cannot wall jump away from {0}!
+
+{0}에게서 멀어지는 방향으로는 벽 도약을 할 수 없다!
+%%%%
+#ko-verified: 0.35.0
+You cannot wall jump closer to {0}!
+
+{0}에게 더 가까워지는 방향으로는 벽 도약을 할 수 없다!
+%%%%
+#ko-verified: 0.35.0
+You have no room to wall jump there; {0} is in the way.
+
+그쪽으로 벽 도약할 공간이 없다. {0:이} 가로막고 있다.
+%%%%
+#ko-verified: 0.35.0
+You have no room to wall jump there.
+
+그쪽으로 벽 도약할 공간이 없다.
+%%%%
+#ko-verified: 0.35.0
+You can't repeat a wall jump.
+
+벽 도약은 반복할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Really brand yourself with the {0}?
+
+정말 {0:으로} 자신에게 낙인을 찍을까?
+%%%%
+#ko-verified: 0.35.0
+Beogh will allow you to induct {0} into your service.
+
+베오그가 {0:을} 부하로 받아들이게 해 줄 것이다.
+%%%%
+#ko-verified: 0.35.0
+Really dismiss {0}?
+
+정말 {0:을} 돌려보낼까?
+%%%%
+#ko-verified: 0.35.0
+Xom returns {0} to life.
+
+좀이 {0:을} 되살린다.
+%%%%
+#ko-verified: 0.35.0
+Gold was acquired, reducing gains to {0}.
+
+금화를 얻어서 이익이 {0}(으)로 줄었다.
+%%%%
+#ko-verified: 0.35.0
+You hear Kikubaaqudgha cackling.
+
+키쿠바쿠드하가 낄낄거리는 소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+Kikubaaqudgha's malice focuses upon you.
+
+키쿠바쿠드하의 악의가 당신에게 쏠린다.
+%%%%
+#ko-verified: 0.35.0
+Space warps around you!
+
+주위의 공간이 뒤틀린다!
+%%%%
+#ko-verified: 0.35.0
+Some slimes ooze up out of the ground!
+
+땅속에서 점액 몇 덩이가 스며 나온다!
+%%%%
+#ko-verified: 0.35.0
+The ground quivers slightly.
+
+땅이 살짝 떨린다.
+%%%%
+#ko-verified: 0.35.0
+No scores.
+
+점수가 없다.
+%%%%
+#ko-verified: 0.35.0
+No high scores yet...
+
+아직 최고 점수가 없다...
+%%%%
+#ko-verified: 0.35.0
+Was a {0}Plaything of Xom.
+
+{0}좀의 장난감이었다.
+%%%%
+#ko-verified: 0.35.0
+You aren't carrying any weapons.
+
+가진 무기가 없다.
+%%%%
+#ko-verified: 0.35.0
+You aren't carrying any weapons that can be blessed.
+
+축복할 수 있는 무기가 없다.
+%%%%
+#ko-verified: 0.35.0
+You aren't carrying any currently wearable armour.
+
+지금 입을 수 있는 갑옷이 없다.
+%%%%
+#ko-verified: 0.35.0
+You aren't carrying any wearable armour.
+
+입을 수 있는 갑옷이 없다.
+%%%%
+#ko-verified: 0.35.0
+You don't currently have any unidentified items.
+
+지금 미확인 아이템이 없다.
+%%%%
+#ko-verified: 0.35.0
+You aren't carrying any armour which can be enchanted further.
+
+더 강화할 수 있는 갑옷이 없다.
+%%%%
+#ko-verified: 0.35.0
+You don't have any corpses.
+
+시체가 없다.
+%%%%
+#ko-verified: 0.35.0
+You aren't carrying any potions.
+
+가진 물약이 없다.
+%%%%
+#ko-verified: 0.35.0
+You aren't carrying any scrolls.
+
+가진 두루마리가 없다.
+%%%%
+#ko-verified: 0.35.0
+You don't have any books.
+
+가진 책이 없다.
+%%%%
+#ko-verified: 0.35.0
+You aren't carrying any wands.
+
+가진 마법봉이 없다.
+%%%%
+#ko-verified: 0.35.0
+You aren't carrying any pieces of jewellery.
+
+가진 장신구가 없다.
+%%%%
+#ko-verified: 0.35.0
+You aren't carrying any amulets.
+
+가진 목걸이가 없다.
+%%%%
+#ko-verified: 0.35.0
+You aren't carrying any jewellery or talismans.
+
+가진 장신구나 부적이 없다.
+%%%%
+#ko-verified: 0.35.0
+You aren't carrying any items that might be thrown or fired.
+
+던지거나 쏠 수 있는 아이템이 없다.
+%%%%
+#ko-verified: 0.35.0
+You aren't carrying any items that you can evoke.
+
+발동할 수 있는 아이템이 없다.
+%%%%
+#ko-verified: 0.35.0
+None of your equipped items are bound to you.
+
+장착한 아이템 가운데 몸에 묶인 것이 없다.
+%%%%
+#ko-verified: 0.35.0
+You aren't wearing any pieces of armour.
+
+입고 있는 갑옷이 없다.
+%%%%
+#ko-verified: 0.35.0
+You aren't wearing any rings, amulets, or talismans.
+
+끼고 있는 반지, 목걸이, 부적이 없다.
+%%%%
+#ko-verified: 0.35.0
+You aren't wearing anything.
+
+아무것도 착용하고 있지 않다.
+%%%%
+#ko-verified: 0.35.0
+You aren't carrying anything that can be equipped.
+
+장착할 수 있는 것이 없다.
+%%%%
+#ko-verified: 0.35.0
+You aren't carrying any weapons that can be branded.
+
+속성을 부여할 수 있는 무기가 없다.
+%%%%
+#ko-verified: 0.35.0
+You aren't carrying any weapons that can be enchanted.
+
+강화할 수 있는 무기가 없다.
+%%%%
+#ko-verified: 0.35.0
+You aren't carrying any artefact melee weapons.
+
+아티팩트 근접 무기가 없다.
+%%%%
+#ko-verified: 0.35.0
+You aren't wearing any items which can be bound.
+
+묶을 수 있는 아이템을 착용하고 있지 않다.
+%%%%
+#ko-verified: 0.35.0
+You aren't wearing any uncursed rings.
+
+저주받지 않은 반지를 끼고 있지 않다.
+%%%%
+#ko-verified: 0.35.0
+You don't have any quiverable items.
+
+발사 준비에 올릴 아이템이 없다.
+%%%%
+#ko-verified: 0.35.0
+You aren't carrying any such object.
+
+그런 물건은 가지고 있지 않다.
+%%%%
+#ko-verified: 0.35.0
+You cannot see clearly; the smoke and ash is too thick!
+
+연기와 재가 너무 짙어서 똑똑히 볼 수 없다!
+%%%%
+#ko-verified: 0.35.0
+You cannot read scrolls in your current state!
+
+지금 상태로는 두루마리를 읽을 수 없다!
+%%%%
+#ko-verified: 0.35.0
+You cannot read scrolls while {0}!
+
+{0} 상태에서는 두루마리를 읽을 수 없다!
+%%%%
+#ko-verified: 0.35.0
+You refuse to depend on such disposable conveniences.
+
+그런 일회용 편의품에 기대지 않는다.
+%%%%
+#ko-verified: 0.35.0
+You don't have control over your spell memory.
+
+주문 기억을 다스릴 수 없다.
+%%%%
+#ko-verified: 0.35.0
+There's no point in enhancing weapons you can't use!
+
+쓸 수 없는 무기를 강화해 봐야 소용없다!
+%%%%
+#ko-verified: 0.35.0
+There's no point in enchanting armour you can't use!
+
+쓸 수 없는 갑옷을 강화해 봐야 소용없다!
+%%%%
+#ko-verified: 0.35.0
+There is nothing left to identify.
+
+더 감정할 것이 없다.
+%%%%
+#ko-verified: 0.35.0
+You have no need of identification.
+
+감정할 필요가 없다.
+%%%%
+#ko-verified: 0.35.0
+You cannot coerce anything to answer your summons.
+
+부름에 응하도록 무엇도 강요할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can't read that!
+
+그건 읽을 수 없다!
+%%%%
+#ko-verified: 0.35.0
+You have no spells to forget.
+
+잊을 주문이 없다.
+%%%%
+#ko-verified: 0.35.0
+This place cannot be mapped!
+
+이곳은 지도를 그릴 수 없다!
+%%%%
+#ko-verified: 0.35.0
+You can't drink.
+
+마실 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You cannot drink potions in your current state!
+
+지금 상태로는 물약을 마실 수 없다!
+%%%%
+#ko-verified: 0.35.0
+You refuse to indulge in frivolous drinking.
+
+쓸데없이 마시는 일에 빠지지 않는다.
+%%%%
+#ko-verified: 0.35.0
+It's too cold; everything's frozen solid!
+
+너무 추워서 모든 것이 꽁꽁 얼었다!
+%%%%
+#ko-verified: 0.35.0
+You can't drink that!
+
+그건 마실 수 없다!
+%%%%
+#ko-verified: 0.35.0
+Put on or remove which piece of jewellery?
+
+어떤 장신구를 착용하거나 뺄까?
+%%%%
+#ko-verified: 0.35.0
+Put on which piece of jewellery?
+
+어떤 장신구를 착용할까?
+%%%%
+#ko-verified: 0.35.0
+Take off which piece of armour?
+
+어떤 갑옷을 벗을까?
+%%%%
+#ko-verified: 0.35.0
+Remove which piece of jewellery?
+
+어떤 장신구를 뺄까?
+%%%%
+#ko-verified: 0.35.0
+Really quaff the {0}?
+
+정말 {0:을} 마실까?
+%%%%
+#ko-verified: 0.35.0
+Really quaff with monsters nearby while wearing {0}?
+
+{0:을} 착용한 채로 근처에 괴물이 있는데 정말 마실까?
+%%%%
+#ko-verified: 0.35.0
+Really abort (and waste the scroll)?
+
+정말 그만둘까 (두루마리는 버려진다)?
+%%%%
+#ko-verified: 0.35.0
+Enchant which weapon?
+
+어떤 무기를 강화할까?
+%%%%
+#ko-verified: 0.35.0
+You can't even see any enemies this would affect.
+
+이것의 영향을 받을 적이 하나도 보이지 않는다.
+%%%%
+#ko-verified: 0.35.0
+You can't see any enemies this would affect, really {0}?
+
+이것의 영향을 받을 적이 보이지 않는다. 정말 {0}할까?
+%%%%
+#ko-verified: 0.35.0
+Really read with monsters nearby while wearing {0}?
+
+{0:을} 착용한 채로 근처에 괴물이 있는데 정말 읽을까?
+%%%%
+#ko-verified: 0.35.0
+As you {0} the {1}, it {2}.
+
+{1:을} {0}하자, 그것이 {2}.
+%%%%
+#ko-verified: 0.35.0
+You hear a loud clanging noise!
+
+요란하게 쨍그랑거리는 소리가 들린다!
+%%%%
+#ko-verified: 0.35.0
+You can't see any enemy this would conceal you from. Use anyway?
+
+이것으로 몸을 숨길 적이 보이지 않는다. 그래도 쓸까?
+%%%%
+#ko-verified: 0.35.0
+Still begin transforming?
+
+그래도 변신을 시작할까?
+%%%%
+#ko-verified: 0.35.0
+Pick up how many?
+
+몇 개를 주울까?
+%%%%
+#ko-verified: 0.35.0
+Drop how many?
+
+몇 개를 내려놓을까?
+%%%%
+#ko-verified: 0.35.0
+There are many items here.
+
+여기에 아이템이 많다.
+%%%%
+#ko-verified: 0.35.0
+Pick up what?
+
+무엇을 주울까?
+%%%%
+#ko-verified: 0.35.0
+Are you sure you want to pick up this pile of gold now?
+
+정말 지금 이 금화 더미를 주울까?
+%%%%
+#ko-verified: 0.35.0
+Pick up how many of {0} (; or enter for all)?
+
+{0:을} 몇 개 주울까 (; 나 엔터를 누르면 모두)?
+%%%%
+#ko-verified: 0.35.0
+Now all you have to do is get back out of the dungeon!
+
+이제 던전에서 빠져나가기만 하면 된다!
+%%%%
+#ko-verified: 0.35.0
+Your pack is full.
+
+가방이 가득 찼다.
+%%%%
+#ko-verified: 0.35.0
+What ego type?
+
+어떤 속성 종류로?
+%%%%
+#ko-verified: 0.35.0
+A manual for which skill?
+
+어떤 기술의 교본으로?
+%%%%
+#ko-verified: 0.35.0
+What parchment spell?
+
+어떤 양피지 주문으로?
+%%%%
+#ko-verified: 0.35.0
+Loading complete, press any key to start.
+
+불러오기 완료. 아무 키나 누르면 시작한다.
+%%%%
+#ko-verified: 0.35.0
+Describe which?
+
+무엇을 설명할까?
+%%%%
+#ko-verified: 0.35.0
+This branch can only be {0}ed while carrying at least {1} rune{2} of Zot.
+
+이 분기는 조트의 룬을 {1}개 이상 가지고 있어야 {0}할 수 있다{2}.
+%%%%
+#ko-verified: 0.35.0
+This {0} is {1} levels deep.
+
+이 {0:은} {1}층 깊이다.
+%%%%
+#ko-verified: 0.35.0
+This branch contains the entrance{0} to {1}.
+
+이 분기에는 {1}(으)로 가는 입구{0}가 있다.
+%%%%
+#ko-verified: 0.35.0
+Enter a single letter to list {0} displayed by that symbol.
+
+글자 하나를 입력하면 그 기호로 표시되는 {0} 목록을 보여 준다.
+%%%%
+#ko-verified: 0.35.0
+Preface with '@' to search by school.
+
+학파로 찾으려면 앞에 '@'를 붙이자.
+%%%%
+#ko-verified: 0.35.0
+No matching {0} for search string '{1}'.
+
+검색어 '{1}'에 맞는 {0:이} 없다.
+%%%%
+#ko-verified: 0.35.0
+Description must contain at least one non-space.
+
+설명에는 공백이 아닌 글자가 하나 이상 있어야 한다.
+%%%%
+#ko-verified: 0.35.0
+Really clear all {0}s?
+
+정말 {0}을(를) 모두 지울까?
+%%%%
+#ko-verified: 0.35.0
+Raw input: [<w>esc</w>] to abort, [<w>enter</w>] to accept.
+
+직접 입력: [<w>esc</w>]로 취소, [<w>enter</w>]로 확인.
+%%%%
+#ko-verified: 0.35.0
+Webtiles require an UTF-8 locale.
+
+웹타일은 UTF-8 로캘이 필요하다.
+%%%%
+#ko-verified: 0.35.0
+You started the game in wizard mode.
+
+위저드 모드로 게임을 시작했다.
+%%%%
+#ko-verified: 0.35.0
+Really repeat movement command while danger is nearby?
+
+위험이 가까이 있는데 정말 이동 명령을 반복할까?
+%%%%
+#ko-verified: 0.35.0
+Game saved, see you later!
+
+게임을 저장했다. 다음에 또 만나자!
+%%%%
+#ko-verified: 0.35.0
+Key pressed, interrupting command repetition.
+
+키를 눌러서 명령 반복을 멈춘다.
+%%%%
+#ko-verified: 0.35.0
+Cannot control self, cancelling command repetition.
+
+스스로를 다스릴 수 없어서 명령 반복을 취소한다.
+%%%%
+#ko-verified: 0.35.0
+A rune of Zot still resides in this realm, and once you leave you can never return. Are you sure you want to leave?
+
+이 영역에는 아직 조트의 룬이 있으며, 한번 떠나면 다시는 돌아올 수 없다. 정말 떠날까?
+%%%%
+#ko-verified: 0.35.0
+Enter transporter anyway?
+
+그래도 전송 장치에 들어갈까?
+%%%%
+#ko-verified: 0.35.0
+Are you sure you want to leave this ziggurat?
+
+정말 이 지구라트를 떠날까?
+%%%%
+#ko-verified: 0.35.0
+Are you sure you want to leave this trove?
+
+정말 이 보물고를 떠날까?
+%%%%
+#ko-verified: 0.35.0
+Really leave the ziggurat figurine behind?
+
+정말 지구라트 조각상을 두고 갈까?
+%%%%
+#ko-verified: 0.35.0
+Really leave the Orb behind?
+
+정말 오브를 두고 갈까?
+%%%%
+#ko-verified: 0.35.0
+This will make you lose the game!
+
+이렇게 하면 게임에서 진다!
+%%%%
+#ko-verified: 0.35.0
+Really go through this one-way escape hatch?
+
+정말 이 일방통행 탈출구로 들어갈까?
+%%%%
+#ko-verified: 0.35.0
+Really dive through this shaft in the floor?
+
+정말 바닥의 이 수직굴로 뛰어들까?
+%%%%
+#ko-verified: 0.35.0
+You cannot leave the Vaults without holding a Rune of Zot, and the runes within are jealously guarded. Continue?
+
+조트의 룬을 가지고 있지 않으면 금고를 떠날 수 없으며, 이곳의 룬은 철저히 지켜지고 있다. 계속할까?
+%%%%
+#ko-verified: 0.35.0
+You will be unable to climb back up again until you either destroy or join the power ruling this place. Continue?
+
+이곳을 다스리는 힘을 무너뜨리거나 그 편에 서기 전까지는 다시 올라갈 수 없다. 계속할까?
+%%%%
+#ko-verified: 0.35.0
+You are forever immune to Zot's power.
+
+조트의 힘에 영원히 면역이다.
+%%%%
+#ko-verified: 0.35.0
+You have unlimited time to explore this branch.
+
+이 분기를 탐험할 시간이 무제한이다.
+%%%%
+#ko-verified: 0.35.0
+Really rest while Zot is near?
+
+조트가 가까이 있는데 정말 쉴까?
+%%%%
+#ko-verified: 0.35.0
+Use [<white>Q</white>] to select from all actions.
+
+[<white>Q</white>]를 누르면 모든 행동 가운데서 고를 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Save game and return to main menu?
+
+게임을 저장하고 주 메뉴로 돌아갈까?
+%%%%
+#ko-verified: 0.35.0
+Save game and exit?
+
+게임을 저장하고 끝낼까?
+%%%%
+#ko-verified: 0.35.0
+Are you sure you want to abandon this character{0}?
+
+정말 이 캐릭터{0}를 포기할까?
+%%%%
+#ko-verified: 0.35.0
+Press <w>%</w> or <w>%</w> to pray at altars.
+
+제단에서 기도하려면 <w>%</w>나 <w>%</w>를 누르자.
+%%%%
+#ko-verified: 0.35.0
+Can't repeat a command which takes no turns, cancelling repetitions.
+
+턴이 들지 않는 명령은 반복할 수 없어서 반복을 취소한다.
+%%%%
+#ko-verified: 0.35.0
+No previous command to re-do.
+
+다시 할 이전 명령이 없다.
+%%%%
+#ko-verified: 0.35.0
+Select what (regex)?
+
+무엇을 고를까 (정규식)?
+%%%%
+#ko-verified: 0.35.0
+A cacophony of accursed wailing tears at your sanity!
+
+저주받은 울부짖음의 불협화음이 정신을 갈가리 찢는다!
+%%%%
+#ko-verified: 0.35.0
+A deafening chorus of shrieks assaults your mind!
+
+귀청을 찢는 비명의 합창이 정신을 덮친다!
+%%%%
+#ko-verified: 0.35.0
+A chorus of shrieks assaults your mind.
+
+비명의 합창이 정신을 덮친다.
+%%%%
+#ko-verified: 0.35.0
+The starcursed mass shrieks in your mind.
+
+별의 저주를 받은 덩어리가 머릿속에서 비명을 지른다.
+%%%%
+#ko-verified: 0.35.0
+You hear a crashing sound.
+
+무언가 부서지는 소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+You hear a sizzling sound.
+
+지글거리는 소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+PLAIN:@The_monster@ returns to your side!
+
+PLAIN:@The_monster@{이} 곁으로 돌아온다!
+%%%%
+#ko-verified: 0.35.0
+PLAIN:Cornered, @the_monster@ turns to fight!
+
+PLAIN:궁지에 몰린 @the_monster@{이} 돌아서서 맞선다!
+%%%%
+#ko-verified: 0.35.0
+You fade into invisibility!
+
+투명해지며 모습이 사라진다!
+%%%%
+#ko-verified: 0.35.0
+You fade further into invisibility.
+
+더욱 투명해진다.
+%%%%
+#ko-verified: 0.35.0
+You are overwhelmed by glittering dream dust!
+
+반짝이는 꿈의 가루에 압도된다!
+%%%%
+#ko-verified: 0.35.0
+The dream sheep are wreathed in dream dust.
+
+꿈의 양들이 꿈의 가루에 휩싸인다.
+%%%%
+#ko-verified: 0.35.0
+The dream sheep shake{0} wool and sparkle{1}.
+
+꿈의 양들이 털을 흔들며 반짝인다.
+%%%%
+#ko-verified: 0.35.0
+The dream sheep ruffle{0} wool and motes of dream dust sparkle, to no effect.
+
+꿈의 양들이 털을 부풀리자 꿈의 가루가 반짝이지만, 아무 효과가 없다.
+%%%%
+#ko-verified: 0.35.0
+You feel drowsy...
+
+졸음이 몰려온다...
+%%%%
+#ko-verified: 0.35.0
+The forest starts to sway and rumble!
+
+숲이 흔들리며 우르릉거리기 시작한다!
+%%%%
+#ko-verified: 0.35.0
+The dead are swimming!
+
+죽은 자들이 헤엄친다!
+%%%%
+#ko-verified: 0.35.0
+The dead are flying!
+
+죽은 자들이 날아다닌다!
+%%%%
+#ko-verified: 0.35.0
+The dead are slithering!
+
+죽은 자들이 미끄러지듯 기어간다!
+%%%%
+#ko-verified: 0.35.0
+The dead are crawling!
+
+죽은 자들이 기어 다닌다!
+%%%%
+#ko-verified: 0.35.0
+The dead are hopping!
+
+죽은 자들이 깡충깡충 뛴다!
+%%%%
+#ko-verified: 0.35.0
+The dead are walking!
+
+죽은 자들이 걸어 다닌다!
+%%%%
+#ko-verified: 0.35.0
+Kikubaaqudgha cackles.
+
+키쿠바쿠드하가 낄낄거린다.
+%%%%
+#ko-verified: 0.35.0
+The tentacle is hauled back through the portal!
+
+촉수가 차원문 너머로 끌려 들어간다!
+%%%%
+#ko-verified: 0.35.0
+With a roar, the tentacle is hauled back through the portal!
+
+포효와 함께 촉수가 차원문 너머로 끌려 들어간다!
+%%%%
+#ko-verified: 0.35.0
+The forest abruptly stops moving.
+
+숲이 갑자기 움직임을 멈춘다.
+%%%%
+#ko-verified: 0.35.0
+No longer under Kirke's spell, the {0} {1} {2}!
+
+더 이상 키르케의 주문에 걸려 있지 않은 {0} {1:이} {2}!
+%%%%
+#ko-verified: 0.35.0
+The forest calms down.
+
+숲이 잠잠해진다.
+%%%%
+#ko-verified: 0.35.0
+You hear an otherworldly crackling!
+
+이 세상 것이 아닌 지직거림이 들린다!
+%%%%
+#ko-verified: 0.35.0
+You hear an high-pitched explosion!
+
+날카로운 폭발음이 들린다!
+%%%%
+#ko-verified: 0.35.0
+You hear an extremely violent squelch.
+
+엄청나게 격렬하게 철퍼덕거리는 소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+By Zin's power, the fiery explosion is contained.
+
+진의 힘으로 불꽃 폭발이 억제된다.
+%%%%
+#ko-verified: 0.35.0
+The Sanctuary denies your attempt to harm {0}.
+
+성역이 {0:을} 해치려는 시도를 막는다.
+%%%%
+#ko-verified: 0.35.0
+The Sanctuary protects {0} from harm.
+
+성역이 {0:을} 해로부터 지킨다.
+%%%%
+#ko-verified: 0.35.0
+It is covered in frost.
+
+서리로 덮여 있다.
+%%%%
+#ko-verified: 0.35.0
+It glows with a cold blue light!
+
+차가운 푸른빛으로 빛난다!
+%%%%
+#ko-verified: 0.35.0
+The barbs in your skin will harm you if you move.
+
+움직이면 피부에 박힌 가시에 다친다.
+%%%%
+#ko-verified: 0.35.0
+The barbed spikes snap loose.
+
+가시 돋친 바늘이 뽑혀 나간다.
+%%%%
+#ko-verified: 0.35.0
+This could place you under penance!
+
+이렇게 하면 속죄 상태가 될 수 있다!
+%%%%
+#ko-verified: 0.35.0
+If you enter this portal you might not be able to return immediately. Continue?
+
+이 차원문에 들어가면 바로 돌아오지 못할 수 있다. 계속할까?
+%%%%
+#ko-verified: 0.35.0
+If you enter this portal you could be pulled as deep as Abyss:{0} and might not be able to return immediately. Continue?
+
+이 차원문에 들어가면 어비스:{0}만큼 깊이 끌려가 바로 돌아오지 못할 수 있다. 계속할까?
+%%%%
+#ko-verified: 0.35.0
+If you enter this portal, the magical contamination on the other side will temporarily mutate you thrice. Continue?
+
+이 차원문에 들어가면 건너편의 마력 오염 때문에 일시적으로 세 번 변이한다. 계속할까?
+%%%%
+#ko-verified: 0.35.0
+This entrance appears to skip some branches and may be quite dangerous. Continue anyway?
+
+이 입구는 몇몇 분기를 건너뛰는 것 같아 꽤 위험할 수 있다. 그래도 계속할까?
+%%%%
+#ko-verified: 0.35.0
+You can breathe a blast of fire, cold, and poison.
+
+화염, 냉기, 독의 숨결을 내뿜을 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Your breath weapon is enhanced in this form.
+
+이 모습에서는 브레스 무기가 강화된다.
+%%%%
+#ko-verified: 0.35.0
+You are flying.
+
+날고 있다.
+%%%%
+#ko-verified: 0.35.0
+You are amphibious.
+
+물과 뭍 양쪽에서 산다.
+%%%%
+#ko-verified: 0.35.0
+Your maximum health is {0}increased.
+
+최대 체력이 {0}늘었다.
+%%%%
+#ko-verified: 0.35.0
+Your maximum health is decreased{0}.
+
+최대 체력이 줄었다{0}.
+%%%%
+#ko-verified: 0.35.0
+You cannot cast spells.
+
+주문을 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Your body armour is {0} at protecting you.
+
+몸통 갑옷이 {0} 몸을 지켜 준다.
+%%%%
+#ko-verified: 0.35.0
+You can walk on water.
+
+물 위를 걸을 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You can walk on water until reaching land.
+
+땅에 닿을 때까지 물 위를 걸을 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Your facial features look somewhat orcish.
+
+얼굴 생김새가 조금 오크 같다.
+%%%%
+#ko-verified: 0.35.0
+Your facial features are unmistakably orcish.
+
+얼굴 생김새가 틀림없이 오크다.
+%%%%
+#ko-verified: 0.35.0
+You can wear up to {0} rings at the same time.
+
+반지를 동시에 {0}개까지 낄 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You are too small for most types of armour.
+
+몸이 너무 작아서 대부분의 갑옷을 입을 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You are very small and have problems with some larger weapons.
+
+몸이 아주 작아서 일부 큰 무기를 다루기 어렵다.
+%%%%
+#ko-verified: 0.35.0
+You are small and have problems with some larger weapons.
+
+몸이 작아서 일부 큰 무기를 다루기 어렵다.
+%%%%
+#ko-verified: 0.35.0
+You are too large for most types of armour.
+
+몸이 너무 커서 대부분의 갑옷을 입을 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You cannot fit into any form of body armour or wear helmets.
+
+몸통 갑옷은 어떤 것도 맞지 않고 투구도 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Your fleshless body is immune to poison, disease, and asphyxiation.
+
+살이 없는 몸은 독, 질병, 질식에 면역이다.
+%%%%
+#ko-verified: 0.35.0
+Your plant body is immune to sleep, blinding, and asphyxiation.
+
+식물의 몸은 잠, 실명, 질식에 면역이다.
+%%%%
+#ko-verified: 0.35.0
+You are undead, granting you many immunities and vulnerabilities.
+
+언데드라서 여러 면역과 약점이 있다.
+%%%%
+#ko-verified: 0.35.0
+You are rather mundane.
+
+꽤 평범하다.
+%%%%
+#ko-verified: 0.35.0
+You expend health (3 HP) to strengthen your wands.
+
+체력(3 HP)을 써서 마법봉을 강화한다.
+%%%%
+#ko-verified: 0.35.0
+You have tentacles for arms and can constrict up to {0} enemies at once.
+
+팔이 촉수로 되어 있어 적을 한 번에 {0}까지 조일 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You have sharp claws.
+
+날카로운 발톱이 있다.
+%%%%
+#ko-verified: 0.35.0
+Your skill with {0}, {1}, and {2} is reduced.
+
+{0}, {1}, {2} 기술이 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+You are a{0} {1} {2}.
+
+당신은 {0}{1} {2}이다.
+%%%%
+#ko-verified: 0.35.0
+Play a game with a custom seed for version {0}.
+
+버전 {0}에서 시드를 정해 게임을 한다.
+%%%%
+#ko-verified: 0.35.0
+Choose 0 for a random seed. [Tab]/[Shift-Tab] to cycle input focus.
+
+0을 고르면 무작위 시드가 된다. [Tab]/[Shift-Tab]으로 입력칸을 옮긴다.
+%%%%
+#ko-verified: 0.35.0
+No player name specified.
+
+플레이어 이름이 정해지지 않았다.
+%%%%
+#ko-verified: 0.35.0
+No {0} maps found.
+
+{0} 맵을 찾지 못했다.
+%%%%
+#ko-verified: 0.35.0
+The bolas wraps around you and binds you in place!
+
+볼라스가 몸을 휘감아 꼼짝 못 하게 묶는다!
+%%%%
+#ko-verified: 0.35.0
+You cheat death using unusual wizardly powers.
+
+특이한 위저드의 힘으로 죽음을 속인다.
+%%%%
+#ko-verified: 0.35.0
+Another game is already in progress using this save!
+
+이 저장 파일로 이미 다른 게임이 진행 중이다!
+%%%%
+#ko-verified: 0.35.0
+You're already berserk!
+
+이미 광폭화 상태다!
+%%%%
+#ko-verified: 0.35.0
+You're still recovering from your berserk rage.
+
+아직 광폭화의 분노에서 회복하고 있다.
+%%%%
+#ko-verified: 0.35.0
+You are too mesmerised to rage.
+
+너무 매혹되어 분노할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You're too calm and focused to rage.
+
+너무 차분하고 집중되어 있어 분노할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You cannot raise a blood rage in your lifeless body.
+
+생명 없는 몸에서는 피의 분노를 일으킬 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Your stasis prevents you from going berserk.
+
+정체 상태라서 광폭화할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can't wield any weapon.
+
+어떤 무기도 들 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You need the rest of your tentacles for walking.
+
+나머지 촉수는 걷는 데 필요하다.
+%%%%
+#ko-verified: 0.35.0
+You'd need another {0} to do that!
+
+그렇게 하려면 {0}개가 더 필요하다!
+%%%%
+#ko-verified: 0.35.0
+You can't hold anything in your paws.
+
+발로는 아무것도 쥘 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can't haunt something so large.
+
+그렇게 큰 것에는 깃들 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Your wings{0} won't fit in that.
+
+날개{0} 때문에 그것을 입을 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can't wear armour!
+
+갑옷을 입을 수 없다!
+%%%%
+#ko-verified: 0.35.0
+You don't have a head.
+
+머리가 없다.
+%%%%
+#ko-verified: 0.35.0
+That is much too large for your head.
+
+머리에 비해 너무 크다.
+%%%%
+#ko-verified: 0.35.0
+You can't wear any headgear with your large horns!
+
+큰 뿔 때문에 머리 장비를 쓸 수 없다!
+%%%%
+#ko-verified: 0.35.0
+You can't wear any headgear with your large antennae!
+
+큰 더듬이 때문에 머리 장비를 쓸 수 없다!
+%%%%
+#ko-verified: 0.35.0
+You don't have hands.
+
+손이 없다.
+%%%%
+#ko-verified: 0.35.0
+Those are too big for your {0}.
+
+{0}에 비해 너무 크다.
+%%%%
+#ko-verified: 0.35.0
+Those are too small for your {0}.
+
+{0}에 비해 너무 작다.
+%%%%
+#ko-verified: 0.35.0
+Those can't fit on your {0}.
+
+{0}에 맞지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Those can't fit over your huge {0}.
+
+거대한 {0} 위로 씌울 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Your demonic touch would destroy those.
+
+악마의 손길에 그것이 망가질 것이다.
+%%%%
+#ko-verified: 0.35.0
+You don't have any feet!
+
+발이 없다!
+%%%%
+#ko-verified: 0.35.0
+You can't wear boots.
+
+장화를 신을 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Your hooves can't fit into boots.
+
+발굽이 장화에 들어가지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Your talons can't fit into boots.
+
+갈퀴발이 장화에 들어가지 않는다.
+%%%%
+#ko-verified: 0.35.0
+You have no feet!
+
+발이 없다!
+%%%%
+#ko-verified: 0.35.0
+You can't fit into that!
+
+그것은 맞지 않는다!
+%%%%
+#ko-verified: 0.35.0
+You don't have any shoulders.
+
+어깨가 없다.
+%%%%
+#ko-verified: 0.35.0
+You can't wear that.
+
+그것은 입을 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can't wear that with your sharp stinger!
+
+날카로운 침 때문에 그것을 입을 수 없다!
+%%%%
+#ko-verified: 0.35.0
+You can't wear any rings.
+
+반지를 낄 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can't wear amulets.
+
+목걸이를 걸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You lack an exoframe to install that in.
+
+그것을 설치할 외골격이 없다.
+%%%%
+#ko-verified: 0.35.0
+That isn't an equippable item.
+
+장착할 수 있는 아이템이 아니다.
+%%%%
+#ko-verified: 0.35.0
+You can't equip that in your current form.
+
+지금 모습으로는 그것을 장착할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+That is too {0} for you to equip!
+
+너무 {0} 장착할 수 없다!
+%%%%
+#ko-verified: 0.35.0
+This helmet is too small for your head.
+
+이 투구는 머리에 비해 너무 작다.
+%%%%
+#ko-verified: 0.35.0
+This helmet is too large for your head.
+
+이 투구는 머리에 비해 너무 크다.
+%%%%
+#ko-verified: 0.35.0
+You can't wear that with your reptilian head.
+
+파충류 머리라서 그것을 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Your can't wear that!
+
+그것은 입을 수 없다!
+%%%%
+#ko-verified: 0.35.0
+You can't fit that over your horns.
+
+뿔 위로 씌울 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can't fit that over your antennae.
+
+더듬이 위로 씌울 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can't fit that over your beak.
+
+부리 위로 씌울 수 없다.
+%%%%
+#ko-verified: 0.35.0
+That's too large for you to wield.
+
+너무 커서 들 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Your transformation is almost over.
+
+변신이 거의 끝나 간다.
+%%%%
+#ko-verified: 0.35.0
+Your icy armour evaporates.
+
+얼음 갑옷이 증발한다.
+%%%%
+#ko-verified: 0.35.0
+Your icy armour starts to melt.
+
+얼음 갑옷이 녹기 시작한다.
+%%%%
+#ko-verified: 0.35.0
+You start to feel a little slower.
+
+조금 느려지는 느낌이 들기 시작한다.
+%%%%
+#ko-verified: 0.35.0
+You no longer feel sluggish.
+
+더 이상 굼뜨지 않다.
+%%%%
+#ko-verified: 0.35.0
+You start to feel a little faster.
+
+조금 빨라지는 느낌이 들기 시작한다.
+%%%%
+#ko-verified: 0.35.0
+The winds around you start to calm down.
+
+주위의 바람이 잦아들기 시작한다.
+%%%%
+#ko-verified: 0.35.0
+You are starting to lose your buoyancy.
+
+떠 있는 힘을 잃기 시작한다.
+%%%%
+#ko-verified: 0.35.0
+Your trail of clouds dissipates.
+
+구름 자취가 흩어진다.
+%%%%
+#ko-verified: 0.35.0
+Your catalyst becomes inert.
+
+촉매가 반응을 멈춘다.
+%%%%
+#ko-verified: 0.35.0
+You {0} the barbed spikes from your body.
+
+몸에서 가시 돋친 바늘을 {0}.
+%%%%
+#ko-verified: 0.35.0
+Your cacophony subsides and your armour settles down once more.
+
+불협화음이 잦아들고 갑옷이 다시 가라앉는다.
+%%%%
+#ko-verified: 0.35.0
+Your experience leads to a{0} increase in your attributes!
+
+경험이 쌓여 능력치가 {0}오른다!
+%%%%
+#ko-verified: 0.35.0
+Really {0} into that {1}?
+
+정말 그 {1}에 들어갈까?
+%%%%
+#ko-verified: 0.35.0
+You might {0} into a {1}, are you sure?
+
+{1}에 들어갈 수도 있다. 괜찮을까?
+%%%%
+#ko-verified: 0.35.0
+Do you really want to {0} into the Zot trap?
+
+정말 조트 함정에 들어갈까?
+%%%%
+#ko-verified: 0.35.0
+You might {0} into a Zot trap, are you sure?
+
+조트 함정에 들어갈 수도 있다. 괜찮을까?
+%%%%
+#ko-verified: 0.35.0
+Really {0} into a trap?
+
+정말 함정에 들어갈까?
+%%%%
+#ko-verified: 0.35.0
+You might {0} into a trap, are you sure?
+
+함정에 들어갈 수도 있다. 괜찮을까?
+%%%%
+#ko-verified: 0.35.0
+Really {0} {1} that {2}?
+
+정말 그 {2}에 {1} 들어갈까?
+%%%%
+#ko-verified: 0.35.0
+You might {0} {1} that {2}, are you sure?
+
+그 {2}에 {1} 들어갈 수도 있다. 괜찮을까?
+%%%%
+#ko-verified: 0.35.0
+Are you sure you want to {0} onto a binding sigil?
+
+정말 속박의 인장 위로 갈까?
+%%%%
+#ko-verified: 0.35.0
+You might {0} onto a binding sigil, are you sure?
+
+속박의 인장 위로 갈 수도 있다. 괜찮을까?
+%%%%
+#ko-verified: 0.35.0
+Are you sure you want to {0} {1} {2} {3}?
+
+정말 {1} {2} {3} 갈까?
+%%%%
+#ko-verified: 0.35.0
+You might {0} {1} {2} {3}, are you sure?
+
+{1} {2} {3} 갈 수도 있다. 괜찮을까?
+%%%%
+#ko-verified: 0.35.0
+Are you sure you want to {0} into a toxic bog?
+
+정말 독한 늪에 들어갈까?
+%%%%
+#ko-verified: 0.35.0
+You might {0} into a toxic bog, are you sure?
+
+독한 늪에 들어갈 수도 있다. 괜찮을까?
+%%%%
+#ko-verified: 0.35.0
+Really {0} into a travel-excluded area?
+
+정말 이동 제외 구역에 들어갈까?
+%%%%
+#ko-verified: 0.35.0
+You might {0} into a travel-excluded area, are you sure?
+
+이동 제외 구역에 들어갈 수도 있다. 괜찮을까?
+%%%%
+#ko-verified: 0.35.0
+Do you really want to swap {0} into the Zot trap?
+
+정말 {0:을} 조트 함정으로 자리를 바꿀까?
+%%%%
+#ko-verified: 0.35.0
+Discovered your monstrous ancestry.
+
+괴물 같은 혈통을 알게 되었다.
+%%%%
+#ko-verified: 0.35.0
+You are lightly contaminated with residual magic.
+
+남은 마력에 살짝 오염되었다.
+%%%%
+#ko-verified: 0.35.0
+You are dangerously contaminated with residual magic.
+
+남은 마력에 위험할 만큼 오염되었다.
+%%%%
+#ko-verified: 0.35.0
+You are extremely contaminated with residual magic.
+
+남은 마력에 엄청나게 오염되었다.
+%%%%
+#ko-verified: 0.35.0
+You are completely saturated with residual magic!
+
+남은 마력에 완전히 물들었다!
+%%%%
+#ko-verified: 0.35.0
+Your body glows too brightly to become invisible.
+
+몸이 너무 밝게 빛나서 투명해질 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Your roots keep you in place.
+
+뿌리 때문에 제자리에 묶여 있다.
+%%%%
+#ko-verified: 0.35.0
+You can't fly in this form.
+
+이 모습으로는 날 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Long-range teleportation is disallowed in Dungeon Sprint.
+
+던전 스프린트에서는 먼 거리 순간 이동을 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+A magic seal in the Gauntlet prevents long-range teleports.
+
+시련장의 마법 봉인 때문에 먼 거리 순간 이동을 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You cannot {0} because you are {1}.
+
+{1} 상태라서 {0}할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You now have enough gold to {0}.
+
+이제 {0}할 만큼 금화가 충분하다.
+%%%%
+#ko-verified: 0.35.0
+You no longer have enough gold to {0}.
+
+더 이상 {0}할 만큼 금화가 충분하지 않다.
+%%%%
+#ko-verified: 0.35.0
+You have {0} tentacle{1} available for constriction.
+
+조이기에 쓸 수 있는 촉수가 {0}개 있다.
+%%%%
+#ko-verified: 0.35.0
+You are being constricted by {0}.
+
+{0}에게 조여지고 있다.
+%%%%
+#ko-verified: 0.35.0
+This {0}{1} is marked as excluded! Open it anyway?
+
+이 {0}{1}는 제외 구역으로 표시되어 있다! 그래도 열까?
+%%%%
+#ko-verified: 0.35.0
+You reach down and open the {0}{1}.
+
+몸을 숙여 {0}{1}를 연다.
+%%%%
+#ko-verified: 0.35.0
+You open the {0}{1}.
+
+{0}{1}를 연다.
+%%%%
+#ko-verified: 0.35.0
+You cannot heal while in death's door.
+
+죽음의 문턱에 있는 동안에는 회복할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You have no ailments to cure.
+
+치료할 질환이 없다.
+%%%%
+#ko-verified: 0.35.0
+You cannot be healed by potions.
+
+물약으로 회복할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You cannot currently be healed by potions.
+
+지금은 물약으로 회복할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You are protected from being hasted by Cheibriados.
+
+체이브리아도스가 가속되지 않게 지켜 준다.
+%%%%
+#ko-verified: 0.35.0
+Trog doesn't allow you to cast spells!
+
+트로그가 주문 시전을 허락하지 않는다!
+%%%%
+#ko-verified: 0.35.0
+Your robe already provides the effects of brilliance.
+
+로브가 이미 총명의 효과를 주고 있다.
+%%%%
+#ko-verified: 0.35.0
+There is nothing to cancel.
+
+취소할 것이 없다.
+%%%%
+#ko-verified: 0.35.0
+Use anyway?
+
+그래도 쓸까?
+%%%%
+#ko-verified: 0.35.0
+You have no magic to restore.
+
+회복할 마력이 없다.
+%%%%
+#ko-verified: 0.35.0
+Your magic is already full.
+
+마력이 이미 가득하다.
+%%%%
+#ko-verified: 0.35.0
+You cannot mutate{0}.
+
+변이할 수 없다{0}.
+%%%%
+#ko-verified: 0.35.0
+Really become a tree while standing in a cloud of {0}?
+
+정말 {0} 구름 속에 선 채로 나무가 될까?
+%%%%
+#ko-verified: 0.35.0
+Really drink that potion of mutation while resistant to mutation?
+
+변이에 저항하는 상태인데 정말 변이 물약을 마실까?
+%%%%
+#ko-verified: 0.35.0
+There's no one nearby to share it with.
+
+나눌 상대가 근처에 없다.
+%%%%
+#ko-verified: 0.35.0
+Now is no time to get drunk.
+
+지금은 취할 때가 아니다.
+%%%%
+#ko-verified: 0.35.0
+Quiver which action?
+
+어떤 행동을 발사 준비에 올릴까?
+%%%%
+#ko-verified: 0.35.0
+Really quiver {0}?
+
+정말 {0:을} 발사 준비에 올릴까?
+%%%%
+#ko-verified: 0.35.0
+These spells will remain available as long as you worship Vehumet.
+
+베후멧을 섬기는 동안 이 주문들을 계속 쓸 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Furious gurgling surrounds you!
+
+성난 꾸르륵거림이 주위를 감싼다!
+%%%%
+#ko-verified: 0.35.0
+You can now {0}.
+
+이제 {0}할 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You can no longer {0}.
+
+더 이상 {0}할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Your body glows slightly and disappears.
+
+몸이 살짝 빛나더니 사라진다.
+%%%%
+#ko-verified: 0.35.0
+Your body glows slightly brighter and disappears.
+
+몸이 조금 더 밝게 빛나더니 사라진다.
+%%%%
+#ko-verified: 0.35.0
+The service fee for joining is currently {0} gold; you have none.
+
+가입하는 데 드는 봉사료는 지금 금화 {0}개인데, 금화가 하나도 없다.
+%%%%
+#ko-verified: 0.35.0
+The service fee for joining is currently {0} gold; you only have {1}.
+
+가입하는 데 드는 봉사료는 지금 금화 {0}개인데, {1}개밖에 없다.
+%%%%
+#ko-verified: 0.35.0
+You have enough gold to {0}.
+
+{0}할 만큼 금화가 충분하다.
+%%%%
+#ko-verified: 0.35.0
+Which god ({0})?
+
+어떤 신 ({0})?
+%%%%
+#ko-verified: 0.35.0
+Purchasing will use your shop voucher and {0} gold piece{1}.
+
+구입하면 상점 쿠폰과 금화 {0}개를 쓴다{1}.
+%%%%
+#ko-verified: 0.35.0
+You are short {0} gold piece{1} for the purchase.
+
+구입하기에 금화 {0}개가 모자란다{1}.
+%%%%
+#ko-verified: 0.35.0
+After the purchase, you will have {0} gold piece{1}.
+
+구입하고 나면 금화 {0}개가 남는다{1}.
+%%%%
+#ko-verified: 0.35.0
+This will use your shop voucher.
+
+상점 쿠폰을 쓴다.
+%%%%
+#ko-verified: 0.35.0
+You hear a strange noise.
+
+이상한 소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+Gang up on whom?
+
+누구를 함께 공격할까?
+%%%%
+#ko-verified: 0.35.0
+Retreat in which direction?
+
+어느 방향으로 물러날까?
+%%%%
+#ko-verified: 0.35.0
+In automatic mode, skills are trained as you use them.
+
+자동 모드에서는 쓰는 기술이 저절로 오른다.
+%%%%
+#ko-verified: 0.35.0
+In manual mode, experience is spread evenly across all activated skills.
+
+수동 모드에서는 경험치가 켜 둔 모든 기술에 고르게 나뉜다.
+%%%%
+#ko-verified: 0.35.0
+Press the letter of a skill to choose whether you want to practise it. Skills marked with '<darkgrey>-</darkgrey>' will not be trained.
+
+기술의 글자를 눌러 익힐지 정하자. '<darkgrey>-</darkgrey>' 표시가 있는 기술은 익히지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Press the letter of a skill to cycle between <darkgrey>disabled</darkgrey> (<darkgrey>-</darkgrey>), enabled (+) and <white>focused</white> (<white>*</white>). Focused skills train twice as fast relative to others.
+
+기술의 글자를 누르면 <darkgrey>끔</darkgrey> (<darkgrey>-</darkgrey>), 켬 (+), <white>집중</white> (<white>*</white>) 사이를 오간다. 집중한 기술은 다른 기술보다 두 배 빨리 오른다.
+%%%%
+#ko-verified: 0.35.0
+The percentage of incoming experience used to train each skill is in <brown>brown</brown>.
+
+각 기술을 익히는 데 쓰이는 경험치 비율은 <brown>갈색</brown>으로 나온다.
+%%%%
+#ko-verified: 0.35.0
+The current training targets, if any.
+
+현재 훈련 목표가 있으면 보여 준다.
+%%%%
+#ko-verified: 0.35.0
+The percentage of the progress done before reaching next level is in <cyan>cyan</cyan>.
+
+다음 레벨까지 진행한 비율은 <cyan>청록색</cyan>으로 나온다.
+%%%%
+#ko-verified: 0.35.0
+Select the skills you want to be trained. The chosen skills will be raised to the level shown in <cyan>cyan</cyan>.
+
+익힐 기술을 고르자. 고른 기술은 <cyan>청록색</cyan>으로 나온 레벨까지 오른다.
+%%%%
+#ko-verified: 0.35.0
+The species aptitude is in <white>white</white>.
+
+종족 적성은 <white>흰색</white>으로 나온다.
+%%%%
+#ko-verified: 0.35.0
+Bonus from skill manuals is in <lightred>red</lightred>.
+
+기술 교본의 보너스는 <lightred>빨간색</lightred>으로 나온다.
+%%%%
+#ko-verified: 0.35.0
+You have gained great experience. Select the skills to train.
+
+큰 경험을 얻었다. 익힐 기술을 고르자.
+%%%%
+#ko-verified: 0.35.0
+Your teeth grow more tusk-like, and your ears lengthen.
+
+이빨이 엄니처럼 자라고, 귀가 길어진다.
+%%%%
+#ko-verified: 0.35.0
+You already know all available spells.
+
+쓸 수 있는 주문을 이미 모두 알고 있다.
+%%%%
+#ko-verified: 0.35.0
+You cannot currently memorise any of the available spells because you cannot use those schools of magic.
+
+해당 마법 학파를 쓸 수 없어서 지금 쓸 수 있는 주문을 하나도 외울 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You cannot memorise any of the available spells.
+
+쓸 수 있는 주문을 하나도 외울 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You breathe a blast of explosive embers.
+
+폭발하는 불씨의 숨결을 내뿜는다.
+%%%%
+#ko-verified: 0.35.0
+You exhale a wave of glacial cold.
+
+빙하 같은 냉기의 물결을 내뿜는다.
+%%%%
+#ko-verified: 0.35.0
+You exhale a blast of scalding steam.
+
+데일 듯한 증기의 숨결을 내뿜는다.
+%%%%
+#ko-verified: 0.35.0
+You breathe a sphere of nullifying energy.
+
+무력화의 에너지 구체를 내뿜는다.
+%%%%
+#ko-verified: 0.35.0
+You exhale a blast of noxious fumes.
+
+독한 연기의 숨결을 내뿜는다.
+%%%%
+#ko-verified: 0.35.0
+You breathe a spray of caustic vapour.
+
+부식성 증기를 뿜어낸다.
+%%%%
+#ko-verified: 0.35.0
+You spew a torrent of mud.
+
+진흙을 세차게 토해 낸다.
+%%%%
+#ko-verified: 0.35.0
+You breathe wild lightning.
+
+거친 번개를 내뿜는다.
+%%%%
+#ko-verified: 0.35.0
+Casting this now could dangerously contaminate you. Continue?
+
+지금 쓰면 위험할 만큼 오염될 수 있다. 계속할까?
+%%%%
+#ko-verified: 0.35.0
+The heat is drained from your surroundings.
+
+주위의 열기가 빠져나간다.
+%%%%
+#ko-verified: 0.35.0
+Something drains the heat from around you.
+
+무언가가 주위의 열기를 빨아들인다.
+%%%%
+#ko-verified: 0.35.0
+The ambient heat is drained!
+
+주변의 열기가 빠져나갔다!
+%%%%
+#ko-verified: 0.35.0
+You draw life from your surroundings.
+
+주위에서 생명력을 끌어온다.
+%%%%
+#ko-verified: 0.35.0
+Something draws the life force from your surroundings.
+
+무언가가 주위의 생명력을 끌어온다.
+%%%%
+#ko-verified: 0.35.0
+The surrounding life force dissipates!
+
+주위의 생명력이 흩어진다!
+%%%%
+#ko-verified: 0.35.0
+You send a blast of sound all around you.
+
+사방으로 소리의 파동을 내보낸다.
+%%%%
+#ko-verified: 0.35.0
+Something sends a blast of sound all around you.
+
+무언가가 사방으로 소리의 파동을 내보낸다.
+%%%%
+#ko-verified: 0.35.0
+Sound blasts the surrounding area!
+
+소리의 파동이 주위를 강타한다!
+%%%%
+#ko-verified: 0.35.0
+You are unable to move.
+
+움직일 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You might harm nearby allies! Ignite poison anyway?
+
+근처의 동료를 다치게 할 수 있다! 그래도 독을 점화할까?
+%%%%
+#ko-verified: 0.35.0
+Attack anyway?
+
+그래도 공격할까?
+%%%%
+#ko-verified: 0.35.0
+Cast it anyway?
+
+그래도 쓸까?
+%%%%
+#ko-verified: 0.35.0
+Breathe anyway?
+
+그래도 내뿜을까?
+%%%%
+#ko-verified: 0.35.0
+The trees move their gnarly branches around.
+
+나무들이 울퉁불퉁한 가지를 흔든다.
+%%%%
+#ko-verified: 0.35.0
+You feel roots moving beneath the ground.
+
+땅 밑에서 뿌리가 움직이는 것이 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+Branches wave dangerously above you.
+
+머리 위에서 가지가 위험하게 흔들린다.
+%%%%
+#ko-verified: 0.35.0
+Trunks creak and shift.
+
+줄기가 삐걱거리며 움직인다.
+%%%%
+#ko-verified: 0.35.0
+Tree limbs sway around you.
+
+주위에서 나뭇가지가 흔들린다.
+%%%%
+#ko-verified: 0.35.0
+You can't see anything there. Cast anyway?
+
+그곳에는 아무것도 보이지 않는다. 그래도 쓸까?
+%%%%
+#ko-verified: 0.35.0
+The unravelling is likely to hit you. Continue anyway?
+
+해체의 힘이 당신을 맞힐 가능성이 크다. 그래도 계속할까?
+%%%%
+#ko-verified: 0.35.0
+You can't see anything there.
+
+그곳에는 아무것도 보이지 않는다.
+%%%%
+#ko-verified: 0.35.0
+You cannot harm {0}.
+
+{0:을} 해칠 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can't see a target there. Cast anyway?
+
+그곳에는 목표가 보이지 않는다. 그래도 쓸까?
+%%%%
+#ko-verified: 0.35.0
+You cannot pacify mindless monsters!
+
+정신이 없는 괴물은 진정시킬 수 없다!
+%%%%
+#ko-verified: 0.35.0
+You cannot pacify nonliving monsters!
+
+생명이 없는 괴물은 진정시킬 수 없다!
+%%%%
+#ko-verified: 0.35.0
+You cannot pacify immobile monsters!
+
+움직이지 못하는 괴물은 진정시킬 수 없다!
+%%%%
+#ko-verified: 0.35.0
+You cannot pacify this monster while {0} {1} {2}!
+
+{0} {1} {2} 동안에는 이 괴물을 진정시킬 수 없다!
+%%%%
+#ko-verified: 0.35.0
+You are magically locked in place.
+
+마법으로 제자리에 묶여 있다.
+%%%%
+#ko-verified: 0.35.0
+The roots grab {0}!
+
+뿌리가 {0:을} 붙잡는다!
+%%%%
+#ko-verified: 0.35.0
+Zombie hands grab {0} from below!
+
+좀비의 손이 아래에서 {0:을} 붙잡는다!
+%%%%
+#ko-verified: 0.35.0
+Please select a wall.
+
+벽을 고르자.
+%%%%
+#ko-verified: 0.35.0
+There is no adjacent passable wall in that direction.
+
+그 방향에는 인접한 통과 가능한 벽이 없다.
+%%%%
+#ko-verified: 0.35.0
+This rock feels extremely deep.
+
+이 바위는 엄청나게 깊은 것 같다.
+%%%%
+#ko-verified: 0.35.0
+You sense an overwhelming volume of rock.
+
+압도적인 양의 바위가 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+Something is blocking your path through the rock.
+
+바위를 지나가는 길을 무언가가 막고 있다.
+%%%%
+#ko-verified: 0.35.0
+You sense a deep body of water on the other side of the rock.
+
+바위 너머에 깊은 물이 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+You sense an intense heat on the other side of the rock.
+
+바위 너머에 강렬한 열기가 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+This spell is not in your library!
+
+이 주문은 주문 서고에 없다!
+%%%%
+#ko-verified: 0.35.0
+You feel your willpower being sapped.
+
+의지력이 빨려 나가는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Insubstantial figures form in the air.
+
+공중에 실체 없는 형체들이 생겨난다.
+%%%%
+#ko-verified: 0.35.0
+You sense hostile presences.
+
+적대적인 존재가 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+An insubstantial figure forms in the air.
+
+공중에 실체 없는 형체 하나가 생겨난다.
+%%%%
+#ko-verified: 0.35.0
+You can't make a simulacrum of that!
+
+그것으로는 시뮬라크럼을 만들 수 없다!
+%%%%
+#ko-verified: 0.35.0
+That would be terribly rude!
+
+그건 정말 무례한 일이다!
+%%%%
+#ko-verified: 0.35.0
+A crocodile could not survive beneath you.
+
+악어가 당신 밑에서는 살 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can't see a valid target there.
+
+그곳에는 알맞은 목표가 보이지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Your crocodile wouldn't be able to see that.
+
+악어가 그것을 볼 수 없을 것이다.
+%%%%
+#ko-verified: 0.35.0
+There's not enough room behind you.
+
+뒤에 공간이 부족하다.
+%%%%
+#ko-verified: 0.35.0
+It isn't safe to move backwards.
+
+뒤로 움직이는 것은 안전하지 않다.
+%%%%
+#ko-verified: 0.35.0
+Blink to where?
+
+어디로 점멸할까?
+%%%%
+#ko-verified: 0.35.0
+You cannot do that while {0}.
+
+{0} 상태에서는 그렇게 할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can't see anything there to charge at.
+
+그곳에는 돌진할 대상이 보이지 않는다.
+%%%%
+#ko-verified: 0.35.0
+You can't charge at yourself.
+
+자기 자신에게 돌진할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You're already next to there.
+
+이미 그 옆에 있다.
+%%%%
+#ko-verified: 0.35.0
+You cannot charge away from {0}!
+
+{0}에게서 멀어지는 쪽으로 돌진할 수 없다!
+%%%%
+#ko-verified: 0.35.0
+You cannot charge closer to {0}!
+
+{0}에게 더 가까워지는 쪽으로는 돌진할 수 없다!
+%%%%
+#ko-verified: 0.35.0
+You can't repeat controlled blinks.
+
+조종하는 점멸은 반복할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+The Orb shrieks and becomes a dead weight against your magic!
+
+오브가 비명을 지르며 마법에 맞서는 죽은 짐덩이가 된다!
+%%%%
+#ko-verified: 0.35.0
+The Orb lets out a furious burst of light and becomes a dead weight against your magic!
+
+오브가 맹렬한 빛을 내뿜으며 마법에 맞서는 죽은 짐덩이가 된다!
+%%%%
+#ko-verified: 0.35.0
+The Orb shrieks as your magic touches it!
+
+마법이 닿자 오브가 비명을 지른다!
+%%%%
+#ko-verified: 0.35.0
+The Orb lets out a furious burst of light as your magic touches it!
+
+마법이 닿자 오브가 맹렬한 빛을 내뿜는다!
+%%%%
+#ko-verified: 0.35.0
+Now pick up the Orb and get out of here!
+
+이제 오브를 주워 여기서 빠져나가자!
+%%%%
+#ko-verified: 0.35.0
+You cannot see any enemies that you can affect. Speak a word of chaos anyway?
+
+영향을 줄 수 있는 적이 보이지 않는다. 그래도 혼돈의 말을 할까?
+%%%%
+#ko-verified: 0.35.0
+Fragment what (e.g. wall or brittle monster)?
+
+무엇을 부술까 (예: 벽이나 잘 부서지는 괴물)?
+%%%%
+#ko-verified: 0.35.0
+Aborting vortex.
+
+소용돌이를 취소한다.
+%%%%
+#ko-verified: 0.35.0
+This staircase is marked as excluded!
+
+이 계단은 제외 구역으로 표시되어 있다!
+%%%%
+#ko-verified: 0.35.0
+This staircase leads to a travel-excluded area!
+
+이 계단은 이동 제외 구역으로 이어진다!
+%%%%
+#ko-verified: 0.35.0
+You have just {0} turns in {1} to find a new floor before Zot consumes you.
+
+조트에게 삼켜지기 전에 새 층을 찾을 시간이 {1}에서 {0}턴밖에 없다.
+%%%%
+#ko-verified: 0.35.0
+Enter next level anyway?
+
+그래도 다음 층에 들어갈까?
+%%%%
+#ko-verified: 0.35.0
+Voluntarily entered the Abyss.
+
+스스로 어비스에 들어갔다.
+%%%%
+#ko-verified: 0.35.0
+Took an exit into the Abyss.
+
+출구를 통해 어비스에 들어갔다.
+%%%%
+#ko-verified: 0.35.0
+Mode with a branching, one-way path through the Dungeon.
+
+던전을 가지를 치며 한 방향으로만 나아가는 모드.
+%%%%
+#ko-verified: 0.35.0
+You have no stashes.
+
+보관해 둔 물건이 없다.
+%%%%
+#ko-verified: 0.35.0
+Search for what{0}?
+
+무엇을 찾을까{0}?
+%%%%
+#ko-verified: 0.35.0
+Can't repeat that command.
+
+그 명령은 반복할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Can't redo that command.
+
+그 명령은 다시 할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Command repetition interrupted.
+
+명령 반복이 끊겼다.
+%%%%
+#ko-verified: 0.35.0
+You have no {0}!
+
+{0:이} 없다!
+%%%%
+#ko-verified: 0.35.0
+You cannot drink potions.
+
+물약을 마실 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You are mesmerised.
+
+매혹되었다.
+%%%%
+#ko-verified: 0.35.0
+You are peeking down the stairs.
+
+계단 아래를 엿보고 있다.
+%%%%
+#ko-verified: 0.35.0
+You are glowing.
+
+빛나고 있다.
+%%%%
+#ko-verified: 0.35.0
+You are wreathed by an umbra.
+
+그림자에 휩싸여 있다.
+%%%%
+#ko-verified: 0.35.0
+You are {0}.
+
+{0} 상태다.
+%%%%
+#ko-verified: 0.35.0
+Your movement is slowed on this liquid ground.
+
+액체가 된 땅 위에서는 움직임이 느려진다.
+%%%%
+#ko-verified: 0.35.0
+You are silenced.
+
+침묵당했다.
+%%%%
+#ko-verified: 0.35.0
+You are moving at supernatural speed.
+
+초자연적인 속도로 움직이고 있다.
+%%%%
+#ko-verified: 0.35.0
+Your lungs are flooded with {0} and you cannot breathe.
+
+폐에 {0:이} 가득 차서 숨을 쉴 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Your life force is extremely drained.
+
+생명력이 엄청나게 흡수당했다.
+%%%%
+#ko-verified: 0.35.0
+Your life force is very heavily drained.
+
+생명력이 아주 심하게 흡수당했다.
+%%%%
+#ko-verified: 0.35.0
+Your life force is heavily drained.
+
+생명력이 심하게 흡수당했다.
+%%%%
+#ko-verified: 0.35.0
+Your life force is drained.
+
+생명력이 흡수당했다.
+%%%%
+#ko-verified: 0.35.0
+Your life force is lightly drained.
+
+생명력이 살짝 흡수당했다.
+%%%%
+#ko-verified: 0.35.0
+Horror overwhelms you!
+
+공포가 엄습한다!
+%%%%
+#ko-verified: 0.35.0
+You are extremely horrified!
+
+엄청난 공포에 질렸다!
+%%%%
+#ko-verified: 0.35.0
+You are horrified!
+
+공포에 질렸다!
+%%%%
+#ko-verified: 0.35.0
+You are engaged in single combat.
+
+일대일 결투 중이다.
+%%%%
+#ko-verified: 0.35.0
+Your inugami has been summoned.
+
+이누가미가 소환되었다.
+%%%%
+#ko-verified: 0.35.0
+You cannot read scrolls.
+
+두루마리를 읽을 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You cannot resist fire.
+
+화염에 저항할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Preparing a Fortress Blast.
+
+요새 폭발을 준비하고 있다.
+%%%%
+#ko-verified: 0.35.0
+You are about to teleport to other enemies.
+
+곧 다른 적에게 순간 이동한다.
+%%%%
+#ko-verified: 0.35.0
+Zot is approaching!
+
+조트가 다가오고 있다!
+%%%%
+#ko-verified: 0.35.0
+You're starting to limber up.
+
+몸이 풀리기 시작한다.
+%%%%
+#ko-verified: 0.35.0
+You're limbering up.
+
+몸이 풀리고 있다.
+%%%%
+#ko-verified: 0.35.0
+You're fully limbered up.
+
+몸이 완전히 풀렸다.
+%%%%
+#ko-verified: 0.35.0
+You are regenerating.
+
+재생하고 있다.
+%%%%
+#ko-verified: 0.35.0
+Your regeneration is inhibited by nearby monsters.
+
+근처의 괴물 때문에 재생이 억제된다.
+%%%%
+#ko-verified: 0.35.0
+You are under both slowing and hasting effects.
+
+감속과 가속 효과를 모두 받고 있다.
+%%%%
+#ko-verified: 0.35.0
+You are slowed.
+
+느려졌다.
+%%%%
+#ko-verified: 0.35.0
+Your actions are hasted.
+
+행동이 빨라졌다.
+%%%%
+#ko-verified: 0.35.0
+You cannot see that place.
+
+그곳은 보이지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Please select a direction to dig.
+
+팔 방향을 고르자.
+%%%%
+#ko-verified: 0.35.0
+Digging in that direction won't affect any walls.
+
+그 방향으로 파도 아무 벽에도 영향이 없다.
+%%%%
+#ko-verified: 0.35.0
+You can't transfer that.
+
+그것은 옮길 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can't see that clearly enough to target.
+
+목표로 할 만큼 똑똑히 보이지 않는다.
+%%%%
+#ko-verified: 0.35.0
+You can't use the mirror on yourself.
+
+자기 자신에게 거울을 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+The mirror can't reflect that.
+
+거울이 그것을 비출 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can't see that clearly enough.
+
+똑똑히 보이지 않는다.
+%%%%
+#ko-verified: 0.35.0
+You cannot affect that.
+
+그것에는 영향을 줄 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can't get through.
+
+지나갈 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can't reach that far!
+
+그렇게 멀리 닿을 수 없다!
+%%%%
+#ko-verified: 0.35.0
+There's already a cloud there.
+
+그곳에는 이미 구름이 있다.
+%%%%
+#ko-verified: 0.35.0
+You can't place harmful clouds in a sanctuary.
+
+성역에는 해로운 구름을 둘 수 없다.
+%%%%
+#ko-verified: 0.35.0
+The effect is blocked.
+
+효과가 막혔다.
+%%%%
+#ko-verified: 0.35.0
+You cannot grow anything here.
+
+여기에는 아무것도 자라게 할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+There's a thick-headed creature in the way.
+
+머리가 둔한 생물이 가로막고 있다.
+%%%%
+#ko-verified: 0.35.0
+You can only roll a boulder in a compass direction.
+
+바위는 동서남북과 대각선 방향으로만 굴릴 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You cannot conjure a boulder there.
+
+그곳에는 바위를 불러낼 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You cannot conjure a boulder in an occupied space.
+
+차 있는 칸에는 바위를 불러낼 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You cannot bind the soul of an ally.
+
+동료의 영혼은 묶을 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You are unable to grasp such an alien soul.
+
+그렇게 이질적인 영혼은 붙잡을 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You cannot bind the soul of a summoned being.
+
+소환된 존재의 영혼은 묶을 수 없다.
+%%%%
+#ko-verified: 0.35.0
+That does not possess a soul you can bind.
+
+그것에게는 묶을 수 있는 영혼이 없다.
+%%%%
+#ko-verified: 0.35.0
+Their soul is too badly injured.
+
+영혼이 너무 심하게 다쳤다.
+%%%%
+#ko-verified: 0.35.0
+Gravity is already pointing downward.
+
+중력이 이미 아래를 향하고 있다.
+%%%%
+#ko-verified: 0.35.0
+You can only reorient gravity in a cardinal direction.
+
+중력은 동서남북 방향으로만 바꿀 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Their shadow is too faded to take hold of.
+
+그림자가 너무 희미해서 붙잡을 수 없다.
+%%%%
+#ko-verified: 0.35.0
+A summoned shadow is too ephemeral to take hold of.
+
+소환된 그림자는 너무 덧없어서 붙잡을 수 없다.
+%%%%
+#ko-verified: 0.35.0
+They have no useful spells to cast right now.
+
+지금 쓸 만한 주문이 없다.
+%%%%
+#ko-verified: 0.35.0
+You cannot putrefy a friendly monster.
+
+우호적인 괴물은 부패시킬 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can only putrefy natural creatures.
+
+자연적인 생물만 부패시킬 수 있다.
+%%%%
+#ko-verified: 0.35.0
+This isn't wounded badly enough.
+
+충분히 다치지 않았다.
+%%%%
+#ko-verified: 0.35.0
+There's nothing to be tempered there.
+
+그곳에는 단련할 것이 없다.
+%%%%
+#ko-verified: 0.35.0
+You cannot target a construct which is already augmented.
+
+이미 강화된 구조물은 목표로 할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can only target your own Forgecraft constructs.
+
+자신의 주조 마법 구조물만 목표로 할 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You see nothing there you can launch.
+
+그곳에는 날려 보낼 것이 보이지 않는다.
+%%%%
+#ko-verified: 0.35.0
+That cannot be teleported.
+
+그것은 순간 이동시킬 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can see nowhere safe to land near that.
+
+그 근처에 안전하게 내려설 곳이 보이지 않는다.
+%%%%
+#ko-verified: 0.35.0
+You must target an enemy who is afraid.
+
+겁에 질린 적을 목표로 해야 한다.
+%%%%
+#ko-verified: 0.35.0
+Your paragon could not survive being deployed there.
+
+파라곤이 그곳에 배치되면 살아남지 못한다.
+%%%%
+#ko-verified: 0.35.0
+This spell must target an enemy.
+
+이 주문은 적을 목표로 해야 한다.
+%%%%
+#ko-verified: 0.35.0
+There is nowhere near that target where thorns could grow.
+
+그 목표 근처에는 가시덤불이 자랄 곳이 없다.
+%%%%
+#ko-verified: 0.35.0
+The walls {0} {1}!
+
+벽이 {1} {0}!
+%%%%
+#ko-verified: 0.35.0
+The wall {0}s {1}!
+
+벽이 {1} {0}!
+%%%%
+#ko-verified: 0.35.0
+You are confused and cannot control your aim.
+
+혼란 상태라서 조준을 다스릴 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You hear a sling whirr.
+
+투석구가 휙 하고 도는 소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+You hear a bow twang.
+
+활시위가 튕기는 소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+You hear a crossbow thunk.
+
+석궁이 텅 하고 쏘는 소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+You hear a triple crossbow go thunk-thunk-thunk.
+
+삼연발 석궁이 텅-텅-텅 하고 쏘는 소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+You hear a hand cannon's boom.
+
+핸드 캐넌이 쾅 하고 터지는 소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+Your equipment is entirely melded.
+
+장비가 모두 몸에 녹아들었다.
+%%%%
+#ko-verified: 0.35.0
+Your weapons and armour are melded.
+
+무기와 갑옷이 몸에 녹아들었다.
+%%%%
+#ko-verified: 0.35.0
+Your auxiliary armour is melded.
+
+보조 갑옷이 몸에 녹아들었다.
+%%%%
+#ko-verified: 0.35.0
+Your {0} {1} melded.
+
+{0} {1:이} 몸에 녹아들었다.
+%%%%
+#ko-verified: 0.35.0
+Your transformation has ended.
+
+변신이 끝났다.
+%%%%
+#ko-verified: 0.35.0
+You {0} overflowing with transmutational energy.
+
+변성의 에너지가 넘쳐흐른다{0}.
+%%%%
+#ko-verified: 0.35.0
+Your body destabilises.
+
+몸이 불안정해진다.
+%%%%
+#ko-verified: 0.35.0
+Your body stabilises again.
+
+몸이 다시 안정된다.
+%%%%
+#ko-verified: 0.35.0
+You {0} blades growing out of your body.
+
+몸에서 칼날이 자라난다{0}.
+%%%%
+#ko-verified: 0.35.0
+Blades grow out of your body!
+
+몸에서 칼날이 자라난다!
+%%%%
+#ko-verified: 0.35.0
+Your blades shrink back into your body and disappear.
+
+칼날이 몸속으로 줄어들어 사라진다.
+%%%%
+#ko-verified: 0.35.0
+You inwardly fear your resemblance to a lawn ornament.
+
+정원 장식품을 닮았다는 사실이 속으로 두렵다.
+%%%%
+#ko-verified: 0.35.0
+You revert to your normal fleshy form.
+
+원래의 살덩이 모습으로 돌아온다.
+%%%%
+#ko-verified: 0.35.0
+Your flesh twists and warps into a mockery of life!
+
+살이 뒤틀리고 일그러져 생명을 비웃는 모습이 된다!
+%%%%
+#ko-verified: 0.35.0
+You feel yourself come back to life.
+
+다시 살아나는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel less batty.
+
+덜 박쥐 같은 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel less porcine.
+
+덜 돼지 같은 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel less wooden.
+
+덜 나무 같은 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You condense into your normal self.
+
+응결하여 원래 모습으로 돌아온다.
+%%%%
+#ko-verified: 0.35.0
+You stop sporulating.
+
+포자 내뿜기를 멈춘다.
+%%%%
+#ko-verified: 0.35.0
+You feel less shadowy.
+
+덜 그림자 같은 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You emerge from the shadows.
+
+그림자에서 나온다.
+%%%%
+#ko-verified: 0.35.0
+Sharp quills grow all over your body.
+
+온몸에 날카로운 가시털이 돋는다.
+%%%%
+#ko-verified: 0.35.0
+Your quills recede back into your body.
+
+가시털이 몸속으로 들어간다.
+%%%%
+#ko-verified: 0.35.0
+Makhleb calls their payment due...
+
+마클렙이 대가를 치를 때가 되었다고 부른다...
+%%%%
+#ko-verified: 0.35.0
+Your body {0} made of elemental water.
+
+몸이 원소의 물로 이루어져 있다{0}.
+%%%%
+#ko-verified: 0.35.0
+Your body transforms into elemental water.
+
+몸이 원소의 물로 변한다.
+%%%%
+#ko-verified: 0.35.0
+Your body returns to its normal shape and substance.
+
+몸이 원래의 모양과 성질로 돌아온다.
+%%%%
+#ko-verified: 0.35.0
+A mane of stinging tendrils grows from your head.
+
+머리에서 따끔한 덩굴손 갈기가 자란다.
+%%%%
+#ko-verified: 0.35.0
+Your tendrils shrivel away.
+
+덩굴손이 쪼그라들어 사라진다.
+%%%%
+#ko-verified: 0.35.0
+You {0} a mane of long, stinging tendrils on your head.
+
+머리에 길고 따끔한 덩굴손 갈기가 있다{0}.
+%%%%
+#ko-verified: 0.35.0
+Your {0} turn{1} into{2} wriggling electric eel{3}!
+
+{0:이} 꿈틀거리는 전기뱀장어로 변한다{1}{2}{3}!
+%%%%
+#ko-verified: 0.35.0
+Your {0} revert{1} to {2} normal form.
+
+{0:이} 원래 모습으로 돌아온다{1}{2}.
+%%%%
+#ko-verified: 0.35.0
+Dense mycelia sprout from your {0} and {1}.
+
+{0}와 {1}에서 빽빽한 균사가 돋아난다.
+%%%%
+#ko-verified: 0.35.0
+Your mycelia shrivel away.
+
+균사가 쪼그라들어 사라진다.
+%%%%
+#ko-verified: 0.35.0
+Your {0} {1} a mass of colorful fungus.
+
+{0:이} 알록달록한 균류 덩어리가 된다{1}.
+%%%%
+#ko-verified: 0.35.0
+Your third eye {0} open.
+
+제3의 눈이 떠 있다{0}.
+%%%%
+#ko-verified: 0.35.0
+Your third eye opens!
+
+제3의 눈이 뜨인다!
+%%%%
+#ko-verified: 0.35.0
+Your third eye closes.
+
+제3의 눈이 감긴다.
+%%%%
+#ko-verified: 0.35.0
+Jade crystal {0} your upper body.
+
+비취 수정이 상반신을 덮는다{0}.
+%%%%
+#ko-verified: 0.35.0
+A mantle of jade grows out of you.
+
+몸에서 비취 망토가 자라난다.
+%%%%
+#ko-verified: 0.35.0
+Your mantle of jade crumbles away.
+
+비취 망토가 부서져 떨어진다.
+%%%%
+#ko-verified: 0.35.0
+Your head {0} a mane of billowing mist.
+
+머리가 너울거리는 안개 갈기가 된다{0}.
+%%%%
+#ko-verified: 0.35.0
+Your head dissolves into a mane of billowing mist!
+
+머리가 녹아 너울거리는 안개 갈기가 된다!
+%%%%
+#ko-verified: 0.35.0
+Your head returns to normal.
+
+머리가 원래대로 돌아온다.
+%%%%
+#ko-verified: 0.35.0
+You have sacrificed the ability to change form!
+
+변신하는 능력을 희생했다!
+%%%%
+#ko-verified: 0.35.0
+Your unliving flesh cannot be transformed in this way.
+
+생명 없는 살은 이렇게 변신할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You're already a statue.
+
+이미 조각상이다.
+%%%%
+#ko-verified: 0.35.0
+You are stuck in your current form!
+
+지금 모습에서 벗어날 수 없다!
+%%%%
+#ko-verified: 0.35.0
+This transformation would significantly lower your maximum hit points. Transform anyway?
+
+이렇게 변신하면 최대 체력이 크게 줄어든다. 그래도 변신할까?
+%%%%
+#ko-verified: 0.35.0
+Becoming undead will pull you out of death's doorway! Transform anyway?
+
+언데드가 되면 죽음의 문턱에서 끌려 나온다! 그래도 변신할까?
+%%%%
+#ko-verified: 0.35.0
+Leaving this form will destroy all of your potions of mist! Transform anyway?
+
+이 모습에서 벗어나면 안개 물약이 모두 파괴된다! 그래도 변신할까?
+%%%%
+#ko-verified: 0.35.0
+A tiny sun coalesces beside you.
+
+작은 태양이 곁에 뭉쳐 생겨난다.
+%%%%
+#ko-verified: 0.35.0
+You reconstitute your solar ember.
+
+태양 불씨를 다시 만든다.
+%%%%
+#ko-verified: 0.35.0
+You slip through the net.
+
+그물을 빠져나간다.
+%%%%
+#ko-verified: 0.35.0
+The net passes straight through you.
+
+그물이 몸을 그대로 통과한다.
+%%%%
+#ko-verified: 0.35.0
+The alarm trap emits a blaring wail!
+
+경보 함정이 요란하게 울부짖는다!
+%%%%
+#ko-verified: 0.35.0
+Have to go through {0}. Continue?
+
+{0:을} 지나가야 한다. 계속할까?
+%%%%
+#ko-verified: 0.35.0
+Could not pick up {0} here; Ignore {1}?
+
+여기서 {0:을} 주울 수 없었다. {1:을} 무시할까?
+%%%%
+#ko-verified: 0.35.0
+Really explore while Zot is near?
+
+조트가 가까이 있는데 정말 탐험할까?
+%%%%
+#ko-verified: 0.35.0
+Xom is interested.
+
+좀이 흥미를 보인다.
+%%%%
+#ko-verified: 0.35.0
+Xom is mildly amused.
+
+좀이 조금 즐거워한다.
+%%%%
+#ko-verified: 0.35.0
+Xom is amused.
+
+좀이 즐거워한다.
+%%%%
+#ko-verified: 0.35.0
+Xom is highly amused!
+
+좀이 무척 즐거워한다!
+%%%%
+#ko-verified: 0.35.0
+Xom thinks this is hilarious!
+
+좀이 이게 정말 웃기다고 생각한다!
+%%%%
+#ko-verified: 0.35.0
+Xom roars with laughter!
+
+좀이 껄껄 웃는다!
+%%%%
+#ko-verified: 0.35.0
+Xom is very interested.
+
+좀이 아주 흥미를 보인다.
+%%%%
+#ko-verified: 0.35.0
+Xom is extremely interested.
+
+좀이 엄청나게 흥미를 보인다.
+%%%%
+#ko-verified: 0.35.0
+Xom is intrigued!
+
+좀이 호기심을 보인다!
+%%%%
+#ko-verified: 0.35.0
+Xom is very intrigued!
+
+좀이 아주 호기심을 보인다!
+%%%%
+#ko-verified: 0.35.0
+Xom is fascinated!
+
+좀이 매료되었다!
+%%%%
+#ko-verified: 0.35.0
+Xom makes something happen.
+
+좀이 무언가를 일으킨다.
+%%%%
+#ko-verified: 0.35.0
+The dungeon churns and warps with monstrous intensity.
+
+던전이 괴물 같은 기세로 요동치며 뒤틀린다.
+%%%%
+#ko-verified: 0.35.0
+The dungeon churns and warps violently around you.
+
+던전이 주위에서 거세게 요동치며 뒤틀린다.
+%%%%
+#ko-verified: 0.35.0
+The dungeon churns and shimmers intensely around you.
+
+던전이 주위에서 강렬하게 요동치며 일렁인다.
+%%%%
+#ko-verified: 0.35.0
+Your stasis prevents you from being hasted, but everything else in sight speeds up!
+
+정체 상태라서 가속되지 않지만, 시야 안의 다른 모든 것이 빨라진다!
+%%%%
+#ko-verified: 0.35.0
+You and everything else in sight speed up!
+
+당신과 시야 안의 모든 것이 빨라진다!
+%%%%
+#ko-verified: 0.35.0
+Your stasis prevents you from being slowed, but everything else in sight slows down!
+
+정체 상태라서 느려지지 않지만, 시야 안의 다른 모든 것이 느려진다!
+%%%%
+#ko-verified: 0.35.0
+You and everything else in sight slow down!
+
+당신과 시야 안의 모든 것이 느려진다!
+%%%%
+#ko-verified: 0.35.0
+Your stasis prevents you from being paralysed, but everything else in sight stops moving!
+
+정체 상태라서 마비되지 않지만, 시야 안의 다른 모든 것이 움직임을 멈춘다!
+%%%%
+#ko-verified: 0.35.0
+You and everything else in sight suddenly stop moving!
+
+당신과 시야 안의 모든 것이 갑자기 움직임을 멈춘다!
+%%%%
+#ko-verified: 0.35.0
+Xom snickers.
+
+좀이 킬킬거린다.
+%%%%
+#ko-verified: 0.35.0
+Vines sprout from {0} and you feel ready to entangle everything with {1}.
+
+{0}에서 덩굴이 돋아나고, {1}(으)로 모든 것을 휘감을 준비가 된 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Your cleaving frenzy subsides.
+
+베어 가르는 광란이 잦아든다.
+%%%%
+#ko-verified: 0.35.0
+Your divinely inspired misunderstanding of {0} fades.
+
+{0}에 대해 신이 내린 오해가 희미해진다.
+%%%%
+#ko-verified: 0.35.0
+Xom sends your guardian{0} elsewhere.
+
+좀이 수호자{0}를 다른 곳으로 보낸다.
+%%%%
+#ko-verified: 0.35.0
+Xom cuts the strings.
+
+좀이 줄을 끊는다.
+%%%%
+#ko-verified: 0.35.0
+You no longer feel a connection to {0}.
+
+더 이상 {0}와(과) 이어진 느낌이 들지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Your body no longer feels quite so unstable.
+
+몸이 더 이상 그렇게 불안정하게 느껴지지 않는다.
+%%%%
+#ko-verified: 0.35.0
+You feel abruptly conspicuous.
+
+갑자기 눈에 띄는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You are under Xom's penance!
+
+좀의 속죄를 받고 있다!
+%%%%
+#ko-verified: 0.35.0
+Glimpsed the power of Zot.
+
+조트의 힘을 엿보았다.
+%%%%
+#ko-verified: 0.35.0
+If you linger in this branch for another {0} turns, the power of Zot will shatter your {1} gem.
+
+이 분기에 {0}턴 더 머물면 조트의 힘이 {1} 보석을 산산조각 낼 것이다.
+%%%%
