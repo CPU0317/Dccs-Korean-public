@@ -1,0 +1,15 @@
+# CI-only fixture for engine/tests/l10n_ko.lua. Never shipped in the APK.
+# Every key starts with ZZTEST so it can never match a real game message.
+%%%%
+ZZTEST You die...
+
+당신은 죽었다...
+%%%%
+ZZTEST You hit {0}.
+
+{0:을} 공격했다.
+%%%%
+ZZTEST {0} hits {1}.
+
+{0:이} {1:을} 공격했다.
+%%%%

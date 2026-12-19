@@ -1,0 +1,99 @@
+/**
+ * @file
+ * @brief DCSS-Korean: output-side message localisation core.
+ *
+ * Pure C++ (no crawl dependencies) so it can be unit-tested on its own.
+ *
+ * Catalog format (same container format as the dat/descript text files):
+ *
+ *     %%%%
+ *     You hit {0}.
+ *
+ *     {0:을} 공격했다.
+ *     %%%%
+ *
+ * Key   : the English message. {N} is a placeholder that captures any
+ *         non-empty text. Literal text must match exactly (case-sensitive).
+ * Value : the Korean template. {N} inserts capture N (itself translated
+ *         through the noun table when possible). {N:josa} appends the
+ *         correct Korean particle for the captured word, e.g. {0:을}
+ *         becomes "오크를" or "고블린을".
+ *
+ * Supported particles (either form may be written):
+ *     을/를  이/가  은/는  과/와  으로/로  아/야  이랑/랑  이나/나  이다/다
+ *     이여/여  이라/라  이라고/라고  이란/란
+ *
+ * Only the text the player sees is changed; nothing here is consulted by
+ * game logic.
+ */
+#pragma once
+
+#include <map>
+#include <string>
+#include <unordered_map>
+#include <vector>
+
+namespace l10n
+{
+
+// Does the last syllable of `word` have a final consonant (받침)?
+// Handles Hangul, digits, and Latin letters; ignores trailing
+// punctuation, closing parentheses/quotes and <colour> tags.
+// Sets *rieul when the final consonant is ㄹ (needed for 으로/로).
+bool has_batchim(const std::string &word, bool *rieul = nullptr);
+
+// Return `word` followed by the right form of `particle`.
+// `particle` may be either form of a pair ("을" or "를").
+std::string attach_josa(const std::string &word, const std::string &particle);
+
+// Resolve inline particle markers left in already-composed text:
+// "오크을(를)" style markers written as "{을}" right after a word:
+//   "오크{을} 공격했다" -> "오크를 공격했다"
+std::string resolve_inline_josa(const std::string &text);
+
+struct Pattern
+{
+    std::vector<std::string> literals; // n+1 literal pieces around n holes
+    std::vector<int> holes;            // placeholder index of each hole
+    std::string tmpl;                  // Korean template
+    int specificity = 0;               // total literal bytes; higher first
+};
+
+class Catalog
+{
+public:
+    // Parse one catalog file's text. Returns number of entries added.
+    // `nouns` selects the noun table (exact, case-insensitive lookups used
+    // to translate captured fragments) instead of the message table.
+    int load(const std::string &text, bool nouns = false);
+
+    // Translate a full message. Returns the input unchanged on no match.
+    std::string translate(const std::string &msg) const;
+
+    // Translate a fragment captured from a pattern (a noun phrase such as
+    // "the orc" or "a +0 dagger"). Returns the input unchanged on no match.
+    std::string translate_fragment(const std::string &frag, int depth = 0) const;
+
+    size_t size() const { return exact.size() + patterns.size(); }
+    size_t noun_count() const { return nouns_.size(); }
+    void clear();
+
+private:
+    bool match(const Pattern &p, const std::string &s,
+               std::vector<std::string> &caps) const;
+    std::string expand(const Pattern &p,
+                       const std::vector<std::string> &caps, int depth) const;
+    std::string translate_impl(const std::string &msg, int depth) const;
+
+    std::unordered_map<std::string, std::string> exact;
+    std::vector<Pattern> patterns;
+    // first literal byte -> indices into patterns (for patterns whose first
+    // literal is non-empty); patterns starting with a hole go to `leading`.
+    std::map<unsigned char, std::vector<size_t>> by_first;
+    std::vector<size_t> leading;
+    std::unordered_map<std::string, std::string> nouns_; // lowercased key
+    bool sorted = true;
+    void reindex();
+};
+
+} // namespace l10n

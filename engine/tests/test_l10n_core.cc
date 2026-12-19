@@ -1,0 +1,88 @@
+// Standalone unit tests for engine/l10n-core.cc (no crawl dependencies).
+// Build: g++ -std=c++11 -I engine engine/l10n-core.cc engine/tests/test_l10n_core.cc
+#include "l10n-core.h"
+
+#include <cstdio>
+#include <string>
+
+static int failures = 0, checks = 0;
+
+#define EXPECT_EQ(a, b) do {                                              \
+    ++checks;                                                             \
+    const std::string _a = (a), _b = (b);                                 \
+    if (_a != _b) {                                                       \
+        ++failures;                                                       \
+        std::printf("FAIL %s:%d\n  got:      %s\n  expected: %s\n",       \
+                    __FILE__, __LINE__, _a.c_str(), _b.c_str());          \
+    }                                                                     \
+} while (0)
+
+int main()
+{
+    using namespace l10n;
+
+    // --- particles -------------------------------------------------------
+    EXPECT_EQ(attach_josa("오크", "을"), "오크를");
+    EXPECT_EQ(attach_josa("고블린", "를"), "고블린을");
+    EXPECT_EQ(attach_josa("쥐", "이"), "쥐가");
+    EXPECT_EQ(attach_josa("뱀", "가"), "뱀이");
+    EXPECT_EQ(attach_josa("검", "은"), "검은");
+    EXPECT_EQ(attach_josa("도끼", "은"), "도끼는");
+    EXPECT_EQ(attach_josa("활", "으로"), "활로");          // ㄹ -> 로
+    EXPECT_EQ(attach_josa("창", "로"), "창으로");
+    EXPECT_EQ(attach_josa("단검", "와"), "단검과");
+    EXPECT_EQ(attach_josa("<red>오크</red>", "을"), "<red>오크</red>를");
+    EXPECT_EQ(attach_josa("+3 단검", "이"), "+3 단검이");
+    EXPECT_EQ(attach_josa("Sigmund", "이"), "Sigmund가");   // d: vowel reading
+    EXPECT_EQ(attach_josa("Kiku", "는"), "Kiku는");
+    EXPECT_EQ(attach_josa("Xom", "은"), "Xom은");           // m: 엠
+    EXPECT_EQ(attach_josa("레벨 7", "로"), "레벨 7로");      // 칠 (ㄹ)
+    EXPECT_EQ(attach_josa("레벨 3", "로"), "레벨 3으로");    // 삼
+    EXPECT_EQ(attach_josa("물약)", "을"), "물약)을");
+    EXPECT_EQ(attach_josa("★", "을"), "★을(를)");
+    EXPECT_EQ(resolve_inline_josa("오크{을} 죽였다. 고블린{이} 도망친다."),
+              "오크를 죽였다. 고블린이 도망친다.");
+
+    // --- catalog ---------------------------------------------------------
+    Catalog c;
+    const std::string nouns =
+        "%%%%\norc\n\n오크\n"
+        "%%%%\ngoblin\n\n고블린\n"
+        "%%%%\ndagger\n\n단검\n"
+        "%%%%\nquokka\n\n쿼카\n"
+        "%%%%\n";
+    const std::string msgs =
+        "# comment lines are ignored\n"
+        "%%%%\nYou die...\n\n당신은 죽었다...\n"
+        "%%%%\nYou hit {0}.\n\n{0:을} 공격했다.\n"
+        "%%%%\nYou hit {0} but do no damage.\n\n{0:을} 공격했지만 피해를 주지 못했다.\n"
+        "%%%%\n{0} hits you.\n\n{0:이} 당신을 공격했다.\n"
+        "%%%%\n{0} hits {1}.\n\n{0:이} {1:을} 공격했다.\n"
+        "%%%%\n{0} misses {1}.\n\n{0:이} {1:을} 빗나갔다.\n"
+        "%%%%\nYou kill {0}!\n\n{0:을} 죽였다!\n"
+        "%%%%\n{0} of {1}\n\n{1}의 {0}\n"
+        "%%%%\n";
+    EXPECT_EQ(std::to_string(c.load(nouns, true)), "4");
+    EXPECT_EQ(std::to_string(c.load(msgs)), "8");
+
+    EXPECT_EQ(c.translate("You die..."), "당신은 죽었다...");
+    EXPECT_EQ(c.translate("You hit the orc."), "오크를 공격했다.");
+    EXPECT_EQ(c.translate("you hit the goblin."), "고블린을 공격했다."); // pre-capitalisation
+    // more specific pattern wins over the generic one
+    EXPECT_EQ(c.translate("You hit the orc but do no damage."),
+              "오크를 공격했지만 피해를 주지 못했다.");
+    EXPECT_EQ(c.translate("The goblin hits you."), "고블린이 당신을 공격했다.");
+    EXPECT_EQ(c.translate("The orc hits the quokka."), "오크가 쿼카를 공격했다.");
+    EXPECT_EQ(c.translate("The orc misses the goblin."), "오크가 고블린을 빗나갔다.");
+    // unknown noun: left as-is, particle still chosen
+    EXPECT_EQ(c.translate("You kill the gnoll!"), "gnoll을 죽였다!");
+    // nested phrase in a capture
+    EXPECT_EQ(c.translate("You hit the dagger of orc."), "오크의 단검을 공격했다.");
+    // no match: unchanged
+    EXPECT_EQ(c.translate("Something completely different."),
+              "Something completely different.");
+    EXPECT_EQ(c.translate_fragment("an orc"), "오크");
+
+    std::printf("%d/%d checks passed\n", checks - failures, checks);
+    return failures ? 1 : 0;
+}
