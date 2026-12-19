@@ -1,4 +1,3 @@
-stale	Spit Poison ability
 missing	Combustion Breath ability
 missing	Glacial Breath ability
 missing	Nullifying Breath ability
@@ -7,18 +6,11 @@ missing	Galvanic Breath ability
 missing	Mud Breath ability
 missing	Caustic Breath ability
 missing	Noxious Breath ability
-stale	Breathe Fire ability
-stale	Breathe Poison Gas ability
 missing	Invent Gizmo ability
 missing	Hurl Damnation ability
 missing	Word of Chaos ability
 missing	Heal Wounds ability
-stale	Dig ability
-stale	Shaft Self ability
 missing	Evoke Blink ability
-stale	Evoke Berserk Rage ability
-stale	Evoke Invisibility ability
-stale	End Transformation ability
 missing	Begin Untransformation ability
 missing	Imbue Servitor ability
 missing	Imprint Weapon ability
@@ -27,26 +19,12 @@ missing	Bat Swarm ability
 missing	Enkindle ability
 missing	Breathe Rust ability
 missing	Golden Breath ability
-stale	Recite ability
-stale	Vitalisation ability
-stale	Imprison ability
-stale	Sanctuary ability
-stale	Cure All Mutations ability
-stale	Divine Shield ability
-stale	Cleansing Flame ability
-stale	Summon Divine Warrior ability
-stale	Brand Weapon With Holy Wrath ability
 missing	Unearth Wretches ability
 missing	Sign of Ruin ability
-stale	Brand Weapon With Pain ability
 missing	Receive Forbidden Knowledge ability
-stale	Recall Undead Harvest ability
 missing	Light the Black Torch ability
 missing	Hurl Torchlight ability
-stale	Bind Soul ability
 missing	Fathomless Shackles ability
-stale	Heroism ability
-stale	Finesse ability
 missing	Duel ability
 missing	Receive Weapon ability
 missing	Receive Armour ability
@@ -57,26 +35,12 @@ missing	Infernal Legion ability
 missing	Globe of Annihilation ability
 missing	Vessel of Slaughter ability
 missing	Channel Magic ability
-stale	Forget Spell ability
 missing	Divine Exegesis ability
-stale	Berserk ability
-stale	Trog's Hand ability
-stale	Brothers in Arms ability
-stale	Purification ability
 missing	Pacify ability
 missing	Divine Alms ability
 missing	Heal Self ability
 missing	Aura of Vigour ability
-stale	Depart the Abyss ability
-stale	Banish ability
-stale	Corrupt ability
-stale	Enter the Abyss ability
-stale	Brand Weapon With Distortion ability
 missing	Draw ability
-stale	Triple Draw ability
-stale	Deal Four ability
-stale	Stack Five ability
-stale	Smiting ability
 missing	Recall Apostles ability
 missing	Dismiss Apostle ability
 missing	Recruit Apostle ability
@@ -85,50 +49,17 @@ missing	Wall of Briars ability
 missing	Grow Ballistomycete ability
 missing	Overgrow ability
 missing	Grow Oklob ability
-stale	Bend Time ability
-stale	Temporal Distortion ability
-stale	Slouch ability
-stale	Step From Time ability
-stale	Slimify ability
 missing	Oozemancy ability
 missing	Ritual of Binding ability
 missing	Shatter The Chains ability
 missing	Shadowslip ability
 missing	Aphotic Marionette ability
 missing	Primordial Nightfall ability
-stale	Purchase Blessing ability
-stale	Call Merchant ability
-stale	Bribe Branch ability
-stale	Upheaval ability
-stale	Elemental Force ability
-stale	Disaster Area ability
-stale	Draw Out Power ability
-stale	Power Leap ability
-stale	Apocalypse ability
-stale	Sacrifice Purity ability
-stale	Sacrifice Words ability
-stale	Sacrifice Drink ability
-stale	Sacrifice Essence ability
-stale	Sacrifice Health ability
-stale	Sacrifice Stealth ability
 missing	Sacrifice Forms ability
-stale	Sacrifice Artifice ability
 missing	Sacrifice Love ability
-stale	Sacrifice Courage ability
-stale	Sacrifice Arcana ability
-stale	Sacrifice Nimbleness ability
-stale	Sacrifice Durability ability
-stale	Sacrifice Experience ability
-stale	Sacrifice Skill ability
-stale	Sacrifice an Eye ability
-stale	Sacrifice Resistance ability
-stale	Reject Sacrifices ability
 missing	Stomp ability
 missing	Line Pass ability
 missing	Grand Finale ability
-stale	Renounce Religion ability
-stale	Convert to Beogh ability
-stale	Donate Gold ability
 missing	Recall Ancestor ability
 missing	Idealise ability
 missing	Transference ability

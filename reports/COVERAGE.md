@@ -3,8 +3,8 @@
 > 자동 생성 파일 — `tools/coverage.py`가 만든다. 직접 수정하지 말 것.
 
 - 대상 항목: **10787**개 / 영문 단어 수 **209,872**
-- 완료(ok): **2685** (24.9%) — 단어 기준 15.1%
-- 재번역 필요(stale): 413 / 미번역(missing): 7685 / 영문 잔존(untranslated): 4
+- 완료(ok): **2813** (26.1%) — 단어 기준 16.6%
+- 재번역 필요(stale): 285 / 미번역(missing): 7685 / 영문 잔존(untranslated): 4
 
 | 파일 | 항목 | ok | stale | missing | 영문잔존 | 고아 | 미완료 단어 |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -30,14 +30,14 @@
 | database/randbook.txt | 72 | 0 | 0 | 72 | 0 | 0 | 2,269 |
 | database/shout.txt | 148 | 0 | 0 | 148 | 0 | 0 | 475 |
 | database/wpnnoise.txt | 69 | 0 | 0 | 69 | 0 | 0 | 5,445 |
-| descript/ability.txt | 156 | 2 | 69 | 85 | 0 | 0 | 6,036 |
+| descript/ability.txt | 156 | 71 | 0 | 85 | 0 | 0 | 3,912 |
 | descript/backgrounds.txt | 28 | 17 | 0 | 11 | 0 | 0 | 224 |
 | descript/branches.txt | 38 | 4 | 0 | 34 | 0 | 0 | 1,949 |
 | descript/cards.txt | 24 | 3 | 0 | 21 | 0 | 0 | 615 |
 | descript/clouds.txt | 42 | 0 | 0 | 42 | 0 | 0 | 1,037 |
 | descript/commands.txt | 98 | 79 | 0 | 19 | 0 | 0 | 239 |
 | descript/egos.txt | 80 | 0 | 0 | 80 | 0 | 0 | 1,483 |
-| descript/features.txt | 299 | 23 | 59 | 217 | 0 | 0 | 5,375 |
+| descript/features.txt | 299 | 82 | 0 | 217 | 0 | 0 | 4,336 |
 | descript/gods.txt | 82 | 1 | 81 | 0 | 0 | 0 | 5,113 |
 | descript/hints.txt | 217 | 21 | 0 | 196 | 0 | 0 | 7,308 |
 | descript/items.txt | 321 | 95 | 0 | 226 | 0 | 0 | 7,947 |
