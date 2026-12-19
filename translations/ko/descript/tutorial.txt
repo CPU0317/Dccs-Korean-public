@@ -1,645 +1,626 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/descript/tutorial.txt
 %%%%
+#ko-verified: 0.35.0
 tutorial intro
 
-<input>$cmd[CMD_REPLAY_MESSAGES]</input>단축키를 눌러서 지금까지 나온
-메시지들을 다시 읽을 수 있습니다. 또한, <cyan>--다음장--</cyan> 이 화면에
-표시되면 <input>스페이스</input> 키를 눌러 다음 메시지를 볼 수 있습니다.
+<input>$cmd[CMD_REPLAY_MESSAGES]</input>로 언제든 지난 메시지를 다시 읽을 수 있다. 또한
+<input>Space</input>를 눌러<localtiles>(또는 마우스 <input>왼쪽 클릭</input>으로)</localtiles>
+<cyan>--more--</cyan> 표시를 넘길 수 있다.
 %%%%
+#ko-verified: 0.35.0
 tutorial1 start
 
-이번 시간에는 어떻게 캐릭터를 조작하여 던전을 탐험하는지에 대해 알아보겠습니다.
-캐릭터를 움직이기 위해서는 <localtiles>이동하고 싶은 곳을
-<input>마우스</input>를 이용해서 클릭하거나,</localtiles> <input>화살표
-키</input>를 사용하시면 됩니다.
+이번 과정에서는 층을 돌아다니며 탐험하는 법을 배운다.
+<localtiles><input>마우스</input>로 원하는 곳을 클릭하거나 </localtiles><input>방향키</input>로
+움직일 수 있다.
 %%%%
+#ko-verified: 0.35.0
 tutorial1 go_on
 
-잘 하셨습니다! 이제, 다음 파란색 사각형이 나올 때까지 조금 더 이동해보세요.
+잘하고 있다! 이제 다음 파란 칸에 닿을 때까지 조금 탐험해 보자.
 %%%%
+#ko-verified: 0.35.0
 tutorial1 diagonal
 
 :nowrap
-<input>숫자 패드</input>, 또는 <input>hjkl 이동방식</input>을 이용해서 대각선 방향으로 이동할 수도 있습니다. (제대로 안되면 Numlock 기능이 제대로 켜져있는지 확인해보세요.)
+대각선 이동은 <input>숫자 키패드</input>(Numlock을 켜거나 꺼 보자)<localtiles>,</localtiles> <console>또는 </console><input>vi 키</input><console>로 한다.</console><localtiles>, 또는 <input>마우스</input>로 한다.</localtiles>
 
-  숫자 패드 :    <w>7 8 9</w>          hjkl 식 : <w>$cmd[CMD_MOVE_UP_LEFT] $cmd[CMD_MOVE_UP] $cmd[CMD_MOVE_UP_RIGHT]</w>
-                  \|/                      \|/
-                 <w>4</w>-<w>.</w>-<w>6</w>                    <w>$cmd[CMD_MOVE_LEFT]</w>-<w>.</w>-<w>$cmd[CMD_MOVE_RIGHT]</w>
-                  /|\                      /|\
-                 <w>1 2 3</w>                    <w>$cmd[CMD_MOVE_DOWN_LEFT] $cmd[CMD_MOVE_DOWN] $cmd[CMD_MOVE_DOWN_RIGHT]</w>
-
-<localtiles>물론, <input>마우스</input>를 이용할 수도 있습니다.</localtiles>
+  키패드:     <w>7 8 9</w>       vi 키: <w>   $cmd[CMD_MOVE_UP_LEFT] $cmd[CMD_MOVE_UP] $cmd[CMD_MOVE_UP_RIGHT]</w><localtiles>    마우스:    바닥을 <w>클릭</w></localtiles>
+               \|/                     \|/
+              <w>4</w>-<w>.</w>-<w>6</w> <w>                  $cmd[CMD_MOVE_LEFT]</w>-<w>.</w>-<w>$cmd[CMD_MOVE_RIGHT]</w>
+               /|\                     /|\
+              <w>1 2 3</w> <w>                  $cmd[CMD_MOVE_DOWN_LEFT] $cmd[CMD_MOVE_DOWN] $cmd[CMD_MOVE_DOWN_RIGHT]</w>
 %%%%
+#ko-verified: 0.35.0
 tutorial1 shiftmove
 
-한 칸 한 칸 이동하는게 귀찮다면, <input>시프트</input> 키를 누른 채로
-<input>숫자 패드</input>나 <input>hjkl 이동방식</input>을 이용하면 좀 더 편하게
-이동할 수 있습니다. 앞에 갈림길이 있거나 다른 특이사항이 있을 때까지, 캐릭터는
-해당 방향으로 계속 이동할 것입니다.
+통로를 더 빨리 "달려" 지나가려면 <input>숫자 키패드</input>(Numlock을 켜거나 꺼 보자)나
+<input>vi 키</input>와 함께 <input>Shift</input>를 누르면 된다.
 %%%%
+#ko-verified: 0.35.0
 tutorial1 downstairs
 
-내려가는 계단 위에서 <input>$cmd[CMD_GO_DOWNSTAIRS]</input> 키를 누르면 한 층
-밑으로 이동할 수 있습니다. <localtiles>혹은 캐릭터를 <input>시프트+마우스
-클릭</input> 하여 내려갈 수도 있습니다</localtiles>.
+내려가는 계단 위에 서 있을 때 <input>$cmd[CMD_GO_DOWNSTAIRS]</input>를 눌러<localtiles>(또는
+캐릭터를 <input>왼쪽 클릭</input>해)</localtiles> 다음 층으로 들어갈 수 있다.
 %%%%
+#ko-verified: 0.35.0
 tutorial1 levelmap
 
-여기는 어디지? 캐릭터가 지금 어디에 있는지 모르겠다면, <tiles>화면 오른쪽에
-있는 <w>미니맵</w>을 보면 됩니다.</tiles><localtiles> <input>오른쪽
-마우스버튼</input>을 클릭한 채로 미니맵에서 보고 싶은 곳에 커서를 가져가 대보면
-그곳의 지형을 볼 수 있으며, <input>왼쪽 마우스버튼</input>을 클릭하면 지금 보고
-있는 곳, 혹은 미니맵을 클릭했을 경우 해당 지역으로 빠르게 이동할 수
-있습니다.</localtiles><webtiles> You can </webtiles><nomouse>enter the
-overmap view with <input>$cmd[CMD_DISPLAY_MAP]</input> and then move the cursor
-around to look around the level. You also can travel wherever your cursor is
-pointing by pressing <input>.</input> or <input>Enter</input>. Press
-<input>Escape</input> to return to the normal game mode.</nomouse>
+이건 뭘까? 내가 어디 있는지 알고 싶다면 <tiles>화면 오른쪽의 <w>미니맵</w>을 보자.</tiles><localtiles>
+<input>마우스 오른쪽 클릭</input>으로 지도의 일부를 자세히 볼 수 있고, <input>왼쪽 클릭</input>으로
+그곳까지 이동할 수도 있다.</localtiles><webtiles>
+</webtiles><nomouse><input>$cmd[CMD_DISPLAY_MAP]</input>로 전체 지도 화면에 들어간 뒤 커서를 움직여
+층을 둘러볼 수 있다. <input>.</input>이나 <input>Enter</input>를 누르면 커서가 가리키는 곳으로
+이동할 수도 있다. <input>Escape</input>를 누르면 일반 게임 화면으로 돌아간다.</nomouse>
 %%%%
+#ko-verified: 0.35.0
 tutorial1 autoexplore
 
-게임 내내 이렇게 직접 이동하는 것은 따분한 일입니다.
-<input>$cmd[CMD_EXPLORE]</input> 키를 눌러, 시선을 끌만한 일이 일어나기 전까지
-자동으로 여행하는 ‘자동이동 기능’을 써보세요!
+직접 탐험하다 보면 금세 지루해질 수 있으니, 자동으로 탐험하게 하는 것도 좋다.
+<input>$cmd[CMD_EXPLORE]</input>를 눌러<localtiles>(또는 미니맵 아래 명령 막대의 첫 번째 버튼인
+'자동 탐색'을 클릭해)</localtiles> 보자.
 %%%%
+#ko-verified: 0.35.0
 tutorial1 exclusion
 
-몇몇 위험한 구름과 적들을 만나면, 자동으로 주변에 <w>이동금지구역</w>이
-설정됩니다. 자동이동 기능은 이렇게 특정 구역이 이동금지구역으로 표시되는 순간,
-이동을 멈춥니다. (<localtiles>(<input>마우스 클릭</input>을 이용하는 이동도
-포함됩니다!)</localtiles>
+위험한 곳은 <w>제외 구역</w>으로 표시되기도 한다. 자동 이동<localtiles>(<input>마우스 클릭</input>
+포함!)</localtiles>은 제외 구역 안으로 데려가지 않고, 대신 자동으로 멈춘다.
 
-물론 자동이동 기능을 다시 사용하면 이동금지구역을 제외하고 움직이기 때문에 다시
-안전한 여행을 할 수 있습니다. <input>$cmd[CMD_EXPLORE]</input> 키를 눌러 여행을
-계속하세요.
+하지만 자동 탐색은 제외 구역을 안전하게 피해 돌아가므로, <input>$cmd[CMD_EXPLORE]</input>를 눌러
+안심하고 계속 탐험할 수 있다.
 %%%%
+#ko-verified: 0.35.0
 tutorial1 autoexplore_announce
 
-자동이동 기능은 시선을 끌 만한 던전의 구성요소나 물건이 있으면 이동을 멈추고
-발견한 것에 대한 메시지를 표시합니다. 계단으로 바로 이동하는 방법에는
-<localtiles>계단을 <input>왼쪽 마우스버튼</input>으로 클릭하거나, </localtiles>
-<input>$cmd[CMD_DISPLAY_MAP] << 엔터</input> 키를 순서대로 누르는 방법이
-있습니다.
+자동 탐색은 아이템이나 이 계단 같은 던전 지형을 처음 볼 때 멈춘다. 계단으로 곧장 가려면
+<localtiles>계단을 <input>클릭</input>하거나, </localtiles><input>$cmd[CMD_DISPLAY_MAP]</input>를
+눌러 지도 화면에 들어간 뒤 <input><<</input>로 가장 가까운 올라가는 계단에 커서를 옮기고
+<input>Enter</input>를 누르면 된다.
 %%%%
+#ko-verified: 0.35.0
 tutorial1 tutorial_end
 
-축하합니다! 첫번째 연습과정을 통과하셨습니다!
+축하한다! 첫 번째 과정을 마쳤다!
 
-연습을 끝내려면, <localtiles>캐릭터에 마우스 커서를 대고 <input>시프트+마우스
-클릭</input>을 누르거나, </localtiles><input>$cmd[CMD_GO_UPSTAIRS]</input>
-키를 눌러 계단을 올라가면 됩니다. 던전을 빠져나올 것이냐는 질문이 나오면,
-<input>대문자 Y</input> 키를 눌러 답하시면 됩니다.
+튜토리얼을 끝내려면 <input>$cmd[CMD_GO_UPSTAIRS]</input>를 눌러<localtiles>(또는 캐릭터를
+<input>왼쪽 클릭</input>해)</localtiles> 이 계단을 올라가면 된다. 확인 창이 뜨면 대문자
+<input>Y</input>로 확인하자.
 %%%%
+#ko-verified: 0.35.0
 tutorial1 newlevel
 
-새로운 장소를 발견하였습니다! 본격적으로 연습을 시작하기 전에, 오른쪽으로
-이동하여 파란 사각형 위에 서보세요.
+새로운 층이다! 먼저 오른쪽의 저 문으로 가 보자.
 
-<input>$cmd[CMD_REPLAY_MESSAGES]</input> 키를 이용해서 언제든지 이전 메시지를
-볼 수 있습니다. 전에 본 메시지가 기억나지 않을 때 사용해보세요.
+그리고 기억하자. <input>$cmd[CMD_REPLAY_MESSAGES]</input>로 지난 메시지를 다시 읽을 수 있다.
 %%%%
+#ko-verified: 0.35.0
 tutorial1 door
 
-닫힌 문이 있는 방향으로 이동하면 문을 열 수 있습니다. 문을 다시 닫으려면,
-<input>$cmd[CMD_CLOSE_DOOR]</input> 키를 누르세요.
+닫힌 문은 그쪽으로 걸어가면 열린다.
 %%%%
+#ko-verified: 0.35.0
 tutorial1 close_door
 
-열려 있는 문을 닫으려면, <input>$cmd[CMD_CLOSE_DOOR]</input>을 누르시면 됩니다.
+열린 문을 닫으려면 <input>$cmd[CMD_CLOSE_DOOR]</input>를 누르자.
 %%%%
+#ko-verified: 0.35.0
 tutorial1 water
 
-얕은 물은 누구든지 지나다닐 수 있지만, 깊은 물은 그렇지 않습니다. 지금
-플레이하고 있는 하이 엘프 종족을 비롯한 종족 대부분은 깊은 물을 지나다닐 수
-없습니다.
+얕은 물은 지나갈 수 있지만 깊은 물은 지나갈 수 없다는 점을 눈여겨보자.
 %%%%
+#ko-verified: 0.35.0
 tutorial1 upstairs
 
-올라가는 계단 위에서 <input>$cmd[CMD_GO_UPSTAIRS]</input> 키를 누르면 한 층
-위로 이동할 수 있습니다. <localtiles>혹은 캐릭터를 <input>시프트+클릭</input>
-하여 올라갈 수도 있습니다</localtiles>.
+올라가는 계단 위에 서 있을 때 <input>$cmd[CMD_GO_UPSTAIRS]</input>를 눌러<localtiles>(또는
+캐릭터를 <input>왼쪽 클릭</input>해)</localtiles> 이전 층으로 들어갈 수 있다.
 %%%%
+#ko-verified: 0.35.0
 tutorial1 exit
 
 :nowrap
-<yellow>이동 명령어</yellow>
- 숫자 패드 :     <w>7 8 9</w>           hjkl 식 :   <w>$cmd[CMD_MOVE_UP_LEFT] $cmd[CMD_MOVE_UP] $cmd[CMD_MOVE_UP_RIGHT]</w>
+<white>튜토리얼 1 요약: 이동</white>
+
+<yellow>이동 명령</yellow>
+   키패드:       <w>7 8 9</w>           vi 키:      <w>$cmd[CMD_MOVE_UP_LEFT] $cmd[CMD_MOVE_UP] $cmd[CMD_MOVE_UP_RIGHT]</w>
                   \|/                         \|/
                  <w>4</w>-<w>.</w>-<w>6</w>                       <w>$cmd[CMD_MOVE_LEFT]</w>-<w>.</w>-<w>$cmd[CMD_MOVE_RIGHT]</w>
                   /|\                         /|\
                  <w>1 2 3</w>                       <w>$cmd[CMD_MOVE_DOWN_LEFT] $cmd[CMD_MOVE_DOWN] $cmd[CMD_MOVE_DOWN_RIGHT]</w>
 
-<w>시프트 + 방향키</w> 해당 방향으로 여러 칸 움직입니다.
-<localtiles>시야 내의 아무 곳, 혹은 <w>미니맵</w>에 커서를 위치시킨 후  <w>왼쪽 마우스버튼</w>을 클릭하여 이동할 수도 있습니다.</localtiles>
-
+  <input>Shift + 방향</input>으로 그 방향으로 여러 칸을 움직인다.<localtiles>
+  시야 안이나 <w>미니맵</w>의 원하는 곳을 <input>클릭</input>해서 움직일 수도 있다.</localtiles>
 
 <yellow>계단</yellow>
-  <w>$cmd[CMD_GO_UPSTAIRS]</w> 이전 층계로 돌아갑니다.
-  <w>$cmd[CMD_GO_DOWNSTAIRS]</w> 다음 층계로 이동합니다.
-  <w>$cmd[CMD_DISPLAY_MAP] <<</w>/<w>></w> 현재 캐릭터와 가장 가까운 올라가는 / 내려가는 계단으로 이동합니다.
+  <input>$cmd[CMD_GO_UPSTAIRS]</input>  이전 층으로 돌아가기
+  <input>$cmd[CMD_GO_DOWNSTAIRS]</input>  다음 층으로 들어가기
+  <input>$cmd[CMD_DISPLAY_MAP]></input>/<input>$cmd[CMD_DISPLAY_MAP]<<</input> 가장 가까운 올라가는/내려가는 계단으로 이동
 
+<yellow>문</yellow>은 그쪽으로 걸어가면 열린다
+  <input>$cmd[CMD_CLOSE_DOOR]</input>  열린 문 닫기
 
-<yellow>문</yellow>
-  문이 있는 곳으로 이동하면 자동으로 문을 열 수 있습니다.
-  <w>$cmd[CMD_CLOSE_DOOR]</w> 열린 문을 닫습니다.
-
-
-<yellow>자동이동</yellow>
-  <localtiles>  <w>미니맵</w>에서 가고 싶은 곳을 클릭합니다.
-  </localtiles><webtiles><w>$cmd[CMD_DISPLAY_MAP]</w> 레벨 맵 창을 연다.  <w>엔터</w> 키를 눌러 이동할 수 있습니다.
-  </webtiles><console><w>$cmd[CMD_DISPLAY_MAP]</w> 레벨 맵 창을 연다. <w>엔터</w> 키를 눌러 이동할 수 있습니다.
-  </console><w>$cmd[CMD_EXPLORE]</w> 자동이동 기능을 사용합니다.
-
-
-                                 <cyan><w>아무 버튼</w>이나 누르세요...</cyan>
+<yellow>이동</yellow><localtiles>
+  <w>미니맵</w>을 마우스로 클릭</localtiles><nomouse>
+  <input>$cmd[CMD_DISPLAY_MAP]</input>  층 지도를 열고 <input>Enter</input>로 이동</nomouse>
+  <input>$cmd[CMD_EXPLORE]</input>  자동 탐색
 %%%%
+#ko-verified: 0.35.0
 tutorial2 start
 
-이번 시간에는 캐릭터의 생명을 위협하는 적과 싸우는 방법을 알아보겠습니다. 적과
-싸우려면 무기가 있는 편이 좋겠죠? 캐릭터 앞에 있는 무기를 주워보세요.
+이번 과정에서는 몬스터와 전투에 대해 배운다. 우선 무기가 필요하다! 저기 놓인 무기를 가지러 가자.
 %%%%
+#ko-verified: 0.35.0
 tutorial2 pickup_weapon
 
-<input>$cmd[CMD_PICKUP]</input> 키나 <input>g</input> 키를 이용해서 무기를
-줍고, <input>$cmd[CMD_WIELD_WEAPON]</input> 키를 이용해서 무기를 손에 들 수
-있습니다. <localtiles> 키보드를 쓰는 대신, 장비에 <input>왼쪽
-마우스버튼</input>을 클릭해서 장비를 줍고 손에 들 수도 있습니다.</localtiles>
+<localtiles>소지품 창에서 이 무기를 클릭해 줍고, 한 번 더 클릭해 들자. 또는 </localtiles><input>$cmd[CMD_PICKUP]</input>나
+<input>g</input>로 이 무기를 주운 뒤 <input>$cmd[CMD_EQUIP]</input>로 들자.
 %%%%
+#ko-verified: 0.35.0
 tutorial2 melee
 
-무기를 이용해 적을 공격하려면 — 혹은 지금까지의 모든 친절한 설명을 무시한 채 두
-주먹만을 이용해 싸울 것을 결심했다면 — , 적이 있는 방향으로 이동하기만 하면
-됩니다.
+맨손이나 들고 있는 무기로 몬스터를 공격하려면 그냥 그 몬스터 쪽으로 걸어가면 된다.
 %%%%
+#ko-verified: 0.35.0
 tutorial2 resting
 
-잘하셨습니다! 전투 중에 잃어버린 체력을 보충하려면
-<input>$cmd[CMD_REST]</input> 키를 이용해서 휴식을 취하면 됩니다. 이 기능은
-100턴동안 휴식을 취하면서 주변에 숨겨진 함정이나 비밀문이 있나 탐색을
-시행합니다. 휴식을 멈춰야 할 정도의 일이 발생하면 100턴이 지나지 않았더라도
-도중에 휴식을 멈춥니다.
+아주 좋다! <input>$cmd[CMD_REST]</input>를 눌러<localtiles>(또는 미니맵 아래 명령 막대의 '휴식'
+버튼을 클릭해)</localtiles> 휴식하면 회복할 수 있다. 체력이 가득 찰 때까지 쉬지만, 중요한 일이
+생기면 중단된다.
 %%%%
+#ko-verified: 0.35.0
 tutorial2 wait
 
-적진 한가운데로 무모하게 돌진하는 것은 자살행위입니다! 여기서는 뒤로 물러나서
-적들이 올 때까지 기다리세요. (<input>$cmd[CMD_WAIT]</input> 키로
-제자리에서 대기할 수 있습니다.) 1:1 상황을 만드는 것은 근접전에서 가장 중요한
-생존전략입니다.
+방으로 뛰어들어 몬스터들에게 둘러싸이는 대신, 뒤로 물러서서 <input>$cmd[CMD_WAIT]</input>를
+눌러<localtiles>(또는 캐릭터를 <input>클릭</input>해)</localtiles> 몬스터들이 다가오기를 기다릴 수도 있다.
 %%%%
+#ko-verified: 0.35.0
 tutorial2 resting_reminder
 
-<input>$cmd[CMD_REST]</input> 키를 이용해서 휴식을 취할 수 있습니다. 정말정말
-중요한 기능이니까 절대 잊지 마세요!
+기억하자. <input>$cmd[CMD_REST]</input>로 휴식할 수 있다.
 %%%%
+#ko-verified: 0.35.0
 tutorial2 compare_monster_desc
 
-:nowrap
-<localtiles><input>마우스 커서</input></localtiles><nomouse><input>$cmd[CMD_LOOK_AROUND]$cmd[CMD_TARGET_CYCLE_FORWARD]</input></nomouse>를위치시켜서 두 괴물들을 살펴보고, <localtiles><input>오른쪽 마우스버튼</input></localtiles><nomouse><input>$cmd[CMD_LOOK_AROUND]$cmd[CMD_TARGET_DESCRIBE]]</input></nomouse>을 이용해서 두 괴물의 상세한 설명을 읽어보세요. 이렇게얻은 정보들을 토대로, 어느 쪽 문을 여는 게 더 안전할지 결정해보세요.
+이 몬스터들을 살펴보고(<localtiles><input>마우스를 올려</input></localtiles>
+<nomouse><input>$cmd[CMD_LOOK_AROUND]</input>로 살펴보기 모드에 들어간 뒤
+<input>$cmd[CMD_TARGET_CYCLE_FORWARD]</input>로 근처의 몬스터를 차례로 고르자</nomouse>)
+설명을 비교해서(<localtiles><input>마우스 오른쪽 클릭</input>으로</localtiles>
+<nomouse>살펴보기 모드에서 고른 상태로 <input>$cmd[CMD_TARGET_DESCRIBE]</input>를 누르자</nomouse>)
+어느 우리를 뚫고 싸워 나가는 편이 더 안전한지 알아내자.
 %%%%
+#ko-verified: 0.35.0
 tutorial2 downstairs
 
-잘하셨습니다! 체력이 가득 찰 때까지 휴식을 취한 다음,
-<input>$cmd[CMD_GO_DOWNSTAIRS]</input> 키를 이용해서 다음 층으로 가세요.
+잘했다! 체력을 가득 채울 때까지 쉰 뒤 <input>$cmd[CMD_GO_DOWNSTAIRS]</input>를 눌러<localtiles>(또는
+캐릭터를 <input>클릭</input>해)</localtiles> 다음 층으로 가자.
 %%%%
+#ko-verified: 0.35.0
 tutorial2 newlevel
 
-<input>$cmd[CMD_REPLAY_MESSAGES]</input> 키를 이용해서 지나간 메시지를 다시 볼
-수 있습니다. 한 번도 이 기능을 안 써봤다면, 지금이라도 한 번쯤 써보세요.
+기억하자. <input>$cmd[CMD_REPLAY_MESSAGES]</input>로 지난 메시지를 다시 읽을 수 있다.
 %%%%
+#ko-verified: 0.35.0
 tutorial2 throwing
 
-<input>$cmd[CMD_FIRE]</input> 키<localtiles>혹은 소지품 창에 들어있는 다트에
-<input>마우스 왼쪽버튼</input>를 클릭하는 방법</localtiles>을(를) 이용해서
-적에게 다트를 조준할 수 있습니다. 자동적으로 조준된 적에게 다트를 발사하려면
-<input>$cmd[CMD_TARGET_SELECT]</input> 키나 <input>엔터</input> 키를 누르세요.
+<input>$cmd[CMD_FIRE]</input>를 눌러<localtiles>(또는 소지품 창에서 부메랑을
+<input>클릭</input>해)</localtiles> 몬스터에게 부메랑을 던질 수 있다. 자동으로 겨눈 몬스터를
+확정하려면 <input>$cmd[CMD_TARGET_SELECT]</input>나 <input>Enter</input>를 누르자. 이 과정을
+건너뛰고 가장 가까운 몬스터에게 곧장 던지려면 <input>shift-tab</input>이나 <input>p</input>를 누르면 된다.
 %%%%
+#ko-verified: 0.35.0
 tutorial2 wield_bow
 
-이 활을 주운 다음 <input>$cmd[CMD_WIELD_WEAPON]</input>키<localtiles> 혹은
-<input>왼쪽 마우스버튼</input></localtiles>을(를) 이용해서 장비하세요.
+이 단궁을 주워서 <input>$cmd[CMD_EQUIP]</input>로<localtiles>(또는 <input>마우스 클릭</input>으로)</localtiles>
+들자.
 %%%%
+#ko-verified: 0.35.0
 tutorial2 firing
 
-화살을 발사하는 것도 조금 전에 다트를 던진 것처럼 하시면 됩니다 ; 즉,
-<input>$cmd[CMD_FIRE]</input> 키<localtiles>혹은 소지품 창에 들어있는 화살에
-<input>마우스 왼쪽버튼</input>를 클릭하는 방법</localtiles>을(를) 이용해서 적을
-조준하면 됩니다. 또한, <input>$cmd[CMD_TARGET_CYCLE_FORWARD]</input> 키를
-이용해서 조준대상을 바꿀 수도 있습니다. 왼쪽의 벌레는 용암 사이에 갇혀있어서
-안전하므로, 오른쪽의 돌을 던져대는 허수아비에 공격을 집중하는 게 좋습니다.
-조준된 적에게 화살을 발사하려면 <input>$cmd[CMD_TARGET_SELECT]</input> 키나
-<input>엔터</input> 키를 누르세요.
+들고 있는 단궁으로 화살을 쏘는 것은 부메랑을 던지는 것과 조금 다르다.
+<input>$cmd[CMD_PRIMARY_ATTACK]</input><localtiles>(또는 <input>마우스 클릭</input>)
+</localtiles>를 사용하자. 겨누기 모드에서 <input>$cmd[CMD_TARGET_CYCLE_FORWARD]</input>를 누르면
+겨눌 몬스터를 바꿀 수 있다. 용암 너머의 벌레는 해가 없으니, 당신을 쏠 수 있는 허수아비에 집중하자.
+이번에도 <input>$cmd[CMD_TARGET_SELECT]</input>나 <input>Enter</input>로 선택을 확정하자.
 %%%%
+#ko-verified: 0.35.0
 tutorial2 travel_reminder
 
-<input>$cmd[CMD_EXPLORE]</input> 키를 이용해서 자동이동을 할 수 있습니다. 설마
-아직도 한 칸 한 칸 움직이고 계신가요?
+기억하자. <input>$cmd[CMD_EXPLORE]</input>로 자동 탐색을 할 수 있다.
 %%%%
+#ko-verified: 0.35.0
 tutorial2 explore
 
-출구를 찾아보세요! <input>$cmd[CMD_EXPLORE]</input> 키를 이용하는 게 좋을 것
-같네요.
+출구를 찾자! <input>$cmd[CMD_EXPLORE]</input>로 자동 탐색을 할 수 있다는 걸 잊지 말자.
 %%%%
+#ko-verified: 0.35.0
 tutorial2 tutorial_end
 
-축하합니다! 괴물과의 첫번째 사투에서 승리하셨습니다! 이 계단을 내려가면
-연습과정을 끝낼 수 있습니다.
+축하한다! 첫 번째 몬스터 무리에게서 살아남았다! 튜토리얼을 끝내려면 이 계단을 내려가면 된다.
 %%%%
+#ko-verified: 0.35.0
 tutorial2 exit
 
 :nowrap
-<yellow>무기<console> <cyan>)</cyan></console></yellow>
-  <input>$cmd[CMD_PICKUP]</input>  땅에 있는 물건을 줍습니다.
-  <input>$cmd[CMD_WIELD_WEAPON]</input> 손에 무기를 듭니다.<localtiles>
-  소지품 창에서 해당 무기에<input>왼쪽 마우스버튼</input>을 클릭해서 들 수도 있습니다.</localtiles>
+<white>튜토리얼 2 요약: 전투</white>
 
-<yellow>괴물</yellow><localtiles>
-  <input>마우스 커서</input>  괴물의 간략한 상태를 봅니다.
-  <input>오른쪽 마우스버튼</input>  괴물의 자세한 설명을 봅니다.</localtiles><nomouse>
-  <input>$cmd[CMD_LOOK_AROUND]</input>  괴물의 간략한 상태를 봅니다.
-  <input>$cmd[CMD_LOOK_AROUND]$cmd[CMD_TARGET_DESCRIBE]</input> 괴물의 자세한 설명을 봅니다.</nomouse>
-  <input>$cmd[CMD_FIRE]$cmd[CMD_TARGET_SELECT]</input> 전에 조준했던 적에게 다시 탄환을 발사합니다.
-  <input>$cmd[CMD_FIRE]$cmd[CMD_TARGET_CYCLE_FORWARD]</input> 다른 적 조준<localtiles>
-  발사하고 싶은 탄환에 <input>왼쪽 마우스버튼</input> 을 클릭해서 적을 조준하고, <input>엔터</input> 키로 발사할 수 있습니다.</localtiles>
+<yellow>무기<console> <cyan>)</cyan></console></yellow>
+  <input>$cmd[CMD_PICKUP]</input>  아이템 줍기
+  <input>$cmd[CMD_EQUIP]</input>  아이템 장착하기<localtiles>
+  소지품에서 무기를 <input>클릭</input>해서 할 수도 있다.</localtiles>
+  <input>$cmd[CMD_QUIVER_ITEM]</input>  화살통 조정하기
+
+<yellow>몬스터</yellow><localtiles>
+  <input>마우스 올리기</input>  몬스터 살펴보기
+  <input>오른쪽 클릭</input> 더 자세한 설명 읽기</localtiles><nomouse>
+  <input>$cmd[CMD_LOOK_AROUND]</input>  몬스터 살펴보기
+  <input>$cmd[CMD_LOOK_AROUND]$cmd[CMD_TARGET_DESCRIBE]</input> 더 자세한 설명 읽기</nomouse>
+  <input>$cmd[CMD_PRIMARY_ATTACK]</input> 들고 있는 무기 발사하기
+  <input>$cmd[CMD_FIRE]$cmd[CMD_TARGET_SELECT]</input> 미리 겨눈 몬스터에게 화살통의 투사체 발사하기
+  <input>shift-tab</input>, <input>p</input> 가장 가까운 몬스터에게 화살통의 투사체 발사하기
+  <input>$cmd[CMD_FIRE]$cmd[CMD_TARGET_CYCLE_FORWARD]</input> 다른 몬스터 겨누기<localtiles>
+  투사체를 <input>클릭</input>한 뒤 <input>Enter</input>로 대상을 확정해 발사할 수도 있다.</localtiles>
 
 <yellow>휴식</yellow>
-  <input>$cmd[CMD_WAIT]</input>  1턴동안 휴식하면서 주변을 살핍니다.
-  <input>$cmd[CMD_REST]</input>  100턴동안 휴식하면서 주변을 살핍니다.
-
-                                 <cyan><input>아무 버튼</input>이나 누르세요...</cyan>
+  <input>$cmd[CMD_WAIT]</input>  한 턴 기다리며 쉬기
+  <input>$cmd[CMD_REST]</input>  최대 100턴 기다리며 쉬기
 %%%%
+#ko-verified: 0.35.0
 tutorial3 start
 
-이번 시간에는 아이템들과 그것들을 사용하는 법에 대해 배워보도록 하겠습니다.
+이번 과정에서는 아이템과 그 사용법에 대해 배운다.
 %%%%
+#ko-verified: 0.35.0
 tutorial3 armour
 
-이 신발을 <input>$cmd[CMD_PICKUP]</input>키로 주운 뒤
-<input>$cmd[CMD_WEAR_ARMOUR]</input>키로 입어보십시오. <localtiles> 아니면
-간단하게 인벤토리 패널에 있는 신발을
-<input>mouseclick</input>하십시오.</localtiles>
+<input>$cmd[CMD_PICKUP]</input>로 이 장화를 주운 뒤 <input>$cmd[CMD_EQUIP]</input>로 신자.<localtiles>
+아니면 소지품 창에서 <input>마우스 클릭</input>만 해도 된다.</localtiles>
 %%%%
+#ko-verified: 0.35.0
 tutorial3 autopickup
 
-<tiles>초록색으로 표시된 아이템</tiles>들은 그 위로 걸어갈 경우 자동적으로
-주워집니다.
+어떤 종류의 아이템은<tiles> 초록색 테두리로 표시되며,</tiles> 그 위를 지나가면 자동으로 줍는다.
 %%%%
+#ko-verified: 0.35.0
 tutorial3 scroll
 
-대부분의 아이템들은 그것들을 찾았을 당시에는 무엇인지 판명이 나지 않은
-상태입니다. 그것들이 무엇인지 아는 방법중 하나는 그것을 이용해 보는 것입니다.
-이 스크롤을 <input>$cmd[CMD_READ]</input><localtiles>키를 누르거나 인벤토리
-패널의 스크롤을 <input>mouseclick</input> 하여 읽어 보십시오.</localtiles>.
+많은 아이템은 처음 발견했을 때 식별되지 않은 상태다. 무슨 아이템인지 알아내는 방법 중 하나는 직접
+써 보는 것이다. <input>$cmd[CMD_READ]</input>를 눌러<localtiles>(또는 소지품 창에서
+<input>마우스 클릭</input>해)</localtiles> 이 두루마리를 읽어 보자.
 %%%%
+#ko-verified: 0.35.0
 tutorial3 scroll_noautopickup
 
-자동으로 줍는 기능은 근처에 몬스터가 있을 경우 작동하지 않습니다. 당신은
-<input>$cmd[CMD_PICKUP]</input><localtiles>키를 누르거나 당신의 캐릭터를
-<input>clicking</input> 하거나 </localtiles> 몬스터와 싸워 무찌른 뒤에 주울 수
-있습니다.
+근처에 몬스터가 있으면 자동 줍기가 작동하지 않는다. 지금 <input>$cmd[CMD_PICKUP]</input>를
+눌러<localtiles>(또는 캐릭터를 <input>클릭</input>해)</localtiles> 이 두루마리를 줍거나, 근처의 적과 싸운 뒤에
+주울 수 있다.
 %%%%
+#ko-verified: 0.35.0
 tutorial3 ego_weapon
 
-<lightblue>룬</lightblue>이나 <lightblue>빛나는</lightblue> 이라고 이름이
-붙어있는 아이템들은 인챈트되어 있거나, 특수한 성질을 가지고 있거나 혹은 둘 다일
-수도 있습니다. 이 아이템이 어떤 것인지 알기 위해서는 이 시미터를
-(<input>$cmd[CMD_WIELD_WEAPON]</input><localtiles>키를 누르거나 인벤토리
-패널의 시미터를 <input>클릭</input>함으로써) 휘둘러 봐야 합니다.
+<lightblue>룬이 새겨진</lightblue> 또는 <lightblue>빛나는</lightblue> 아이템은 언제나 강화되어
+있거나, 특수한 속성이 있거나, 둘 다다. 그런 아이템 위에 올라서면 속성이 드러난다.
 %%%%
+#ko-verified: 0.35.0
 tutorial3 inventory
 
-새로운 무기의 설명을 보려면 인벤토리에
-(<input>$cmd[CMD_DISPLAY_INVENTORY]</input>)를 찾아서 선택해야 합니다.
-<localtiles>또한 <input>마우스를 무기 아이콘 위에 올리</input>거나 인벤토리
-패널의 해당 무기를 <input>마우스 우클릭</input>하여 확인 할 수도
-있습니다</localtiles>. 아이템 설명 창에서도 아이템 명령어들을 사용할 수
-있습니다.
+새 무기의 설명을 보려면 소지품(<input>$cmd[CMD_DISPLAY_INVENTORY]</input>)에서 찾아 선택하자.
+<localtiles>소지품 창에서 <input>마우스를 올리거나</input> <input>오른쪽 클릭</input>해도 된다.
+</localtiles>아이템 명령은 모두 아이템 설명 화면에서도 쓸 수 있다는 점을 알아 두자.
 %%%%
+#ko-verified: 0.35.0
 tutorial3 downstairs
 
-잘 싸우셨습니다! 만약 필요하다면, <input>$cmd[CMD_REST]</input>키로 쉬거나,
-<input>$cmd[CMD_GO_DOWNSTAIRS]</input><localtiles>키나
-<input>Shift-Click</input>하여 당신의 캐릭터를 아래로
-움직이십시오</localtiles>.
+잘 싸웠다! 필요하면 <input>$cmd[CMD_REST]</input>로 쉰 뒤 <input>$cmd[CMD_GO_DOWNSTAIRS]</input>를
+눌러<localtiles>(또는 캐릭터를 <input>클릭</input>해)</localtiles> 계속 내려가자.
 %%%%
+#ko-verified: 0.35.0
 tutorial3 command_help
 
-명령어가 너무 많아서 혼란스럽다면, 명령어 도움말
-<input>$cmd[CMD_DISPLAY_COMMANDS]</input>를 통해 필요한 명령어를 찾을 수
-있습니다. <localtiles>자주 쓰이는 명령어들은 화면 오른쪽의 <w>명령어 패널</w>을
-클릭해서도 사용할 수 있습니다. </localtiles>
-<input>$cmd[CMD_REPLAY_MESSAGES]</input>를 써서 예전 메시지들을 보는 것 또한
-가능합니다.
+명령이 너무 많아 헷갈린다면 명령 도움말 <input>$cmd[CMD_DISPLAY_COMMANDS]</input>에서 찾아볼 수도 있다.
+<localtiles>여러 명령은 화면 오른쪽의 클릭할 수 있는 <w>명령 패널</w>에서도 쓸 수 있다.
+</localtiles>평소처럼 <input>$cmd[CMD_REPLAY_MESSAGES]</input>로 지난 메시지를 다시 읽을 수도 있다.
 %%%%
+#ko-verified: 0.35.0
 tutorial3 potion
 
-<input>$cmd[CMD_QUAFF]</input> 명령<localtiles>이나 <input>mouseclick</input>
-</localtiles>을 통해 이 포션들 중 하나를 마실 수 있습니다.
+물약은 꼭 필요한 치유나 유용한 마법 효과를 줄 수도 있지만, 별로 반갑지 않은 효과를 내는 것도 있다.
+<input>$cmd[CMD_QUAFF]</input>를 눌러<localtiles>(또는 <input>마우스 클릭</input>해)</localtiles> 이 물약을
+마시고 무슨 효과인지 알아내자.
 %%%%
+#ko-verified: 0.35.0
 tutorial3 artefact_armour
 
-<w>독특한 이름</w>이 붙어있는 아이템은 아티펙트입니다. 아티펙트는 여러가지
-특별한 능력을 가지고 있습니다. 어떤 아이템(예를 들어 이 망토같은 것)은 이미
-알고 있는 것일 수도 있고, 어떤건 무작위적이며 밝혀지지 않은 능력을 가지고
-있습니다.<input>$cmd[CMD_WEAR_ARMOUR]</input> <localtiles>나 인벤토리 패널의
-망토를 <input>마우스 왼쪽 클릭</input>하여 입어 보십시오 </localtiles>.
+<w>특이한 이름</w>이 붙은 아이템은 아티팩트다. 아티팩트에는 여러 특수한 속성이 있을 수 있다. (이 망토처럼)
+일부 고유 아티팩트는 언제나 식별된 상태이며, 다른 곳에서는 찾을 수 없는 특별한 속성이 있을 수 있다!
+나머지는 무작위로 고른 속성을 지닌 채 생성되며, 그 위에 올라서기 전까지는 식별되지 않는다.
+<input>$cmd[CMD_EQUIP]</input>를 눌러<localtiles>(또는 소지품 창에서 <input>마우스 클릭</input>해)</localtiles>
+이 망토를 장착해 보자.
 %%%%
+#ko-verified: 0.35.0
 tutorial3 wand_fire
 
-<input>$cmd[CMD_EVOKE]</input><localtiles> 키를 누르거나 인벤토리 패널을
-<input>mouseclick</input> 함으로써 마법봉을 사용할 수 있습니다.</localtiles>.
+<input>$cmd[CMD_EVOKE]</input>를 눌러<localtiles>(또는 소지품 창에서 <input>마우스 클릭</input>해)</localtiles>
+마법봉을 발동할 수 있다.
 %%%%
+#ko-verified: 0.35.0
 tutorial3 amulet
 
-장신구는 <input>$cmd[CMD_WEAR_JEWELLERY]</input><localtiles>나 인벤토리 페널의
-장신구 아이템을 <input>mouseclick</input> 함으로써 착용할 수
-있습니다</localtiles>. 어떤 종류의 장신구는 껴봐야 어떤 것인지 판별할 수
-있습니다. 아니면 다른 방법을 통해 판별해야 합니다.
+장신구는 <input>$cmd[CMD_EQUIP]</input>를 눌러<localtiles>(또는 소지품 창에서
+<input>마우스 클릭</input>해)</localtiles> 착용한다.
 %%%%
+#ko-verified: 0.35.0
 tutorial3 drop
 
-이 부적은 쓸모가 없습니다. 이것을 버리고 싶다면 <input>$cmd[CMD_DROP]</input>
-<localtiles> 하거나 인벤토리 패널의 부적을 <input>Shift-leftclicking</input>
-하여 버리십시오</localtiles>.
+이 목걸이는 캐릭터가 섬기는 신이 있다면 아주 강력하겠지만, 지금 여기서는 쓸모가 없다.
+<input>$cmd[CMD_DROP]</input>를 눌러<localtiles>(또는 소지품 창에서
+<input>Shift-왼쪽 클릭</input>해)</localtiles> 버려도 된다.
 %%%%
+#ko-verified: 0.35.0
 tutorial3 gold
 
-금화는 가게에서 사용될 수 있습니다. 금화는 무게가 없으며 버릴 수 없습니다.
+금화는 상점에서 쓸 수 있다. 소지품 칸을 차지하지 않으며 버릴 수 없다.
 %%%%
+#ko-verified: 0.35.0
 tutorial3 shop
 
-가게는 여러가지 아이탬을 제공합니다. 하지만 그들은 아이탬을 사지는 않습니다.
+상점은 다양한 아이템을 팔지만, 누구에게서도 아이템을 사지 않는다.
 %%%%
+#ko-verified: 0.35.0
 tutorial3 enter_shop
 
-가게에 들어가려면 <input>$cmd[CMD_GO_UPSTAIRS]</input><localtiles>를 누르거나
-당신의 캐릭터를 <input>Shift-leftclick</input>하십시오</localtiles>. 아이탬을
-사려면 그 아이탬의 단축키를 눌러 선택한 후 <input>Enter</input>를 누르고
-<input>y</input>es 를 눌러 확정하십시오. <input>!</input>키를 누르면 아이탬
-설명 모드로 바꿀 수 있습니다.
+이 상점에 들어가려면 <input>$cmd[CMD_GO_UPSTAIRS]</input>를 누르자<localtiles>(또는 캐릭터를
+<input>클릭</input>하자)</localtiles>. 아이템을 사려면 단축키로 고른 뒤 <input>Enter</input>를 누르고
+<input>y</input>(예)로 확인하자. <input>!</input>로 설명 모드로 바꿀 수 있다.
 %%%%
+#ko-verified: 0.35.0
 tutorial3 autoexplore_reminder
 
-기억해 두십시오. <input>$cmd[CMD_EXPLORE]</input><localtiles> 키 또는
-<w>명령어 패널</w>에 있는 자동 탐색 버튼을 <input>clicking</input>함으로써,
-당신은 언제든지 아직 가 보지 않은 던전 내의 장소를 자동으로 탐색할 수
-있습니다</localtiles>.
+기억하자. <input>$cmd[CMD_EXPLORE]</input>를 눌러<localtiles>(또는 <w>명령 패널</w>의 자동 탐색 버튼을
+<input>클릭</input>해)</localtiles> 층을 자동으로 탐험할 수 있다.
 %%%%
+#ko-verified: 0.35.0
 tutorial3 go_shopping
 
-이제, 본격적으로 아이템을 구입할 수 있을 정도의 충분한 돈이 모였습니다!
-상점으로 되돌아가는 가장 빠른 방법은 Type
-<input>$cmd[CMD_SEARCH_STASHES]</input> 키를 누른 후, “<w>shop</w>”을
-입력하여 상점의 위치를 검색하는 것입니다. 또한, 명령어 패널에 있는
-‘찾기’버튼을 <input>click</input>하는 것으로도 가능합니다. 물론 미니맵에,
-상점이 있었던 지역을 클릭하는 것으로도 이동이 가능합니다.
+이제 제대로 쇼핑할 만큼 금화가 모였다! 상점으로 돌아가는 가장 빠른 방법은 검색하는 것이다.
+<input>$cmd[CMD_SEARCH_STASHES]</input>를 누른 뒤 "<w>shop</w>"을 입력하자. 결과를 고르면 이동을
+시작한다.<localtiles>
+명령 패널의 검색 버튼을 <input>클릭</input>하거나 미니맵을 써서 상점으로 돌아갈 수도 있다.</localtiles>
 %%%%
+#ko-verified: 0.35.0
 tutorial3 optional_battle
 
-주의하세요! 이 길로 들어서면, <lightred>힘든 전투</lightred>가 기다리고 있을
-것입니다.  지금까지 배운 전투 방법을 총동원하여 싸워 보거나, 혹은 섬의 다른
-출구로 빠져 나가는 등의 선택사항이 있을 것입니다. 어느 쪽을 택하던 간에,
-상점에서 아이템을 갖추어 다음을 준비해 두는 것이 좋겠죠.
+경고: 이 길은 <lightred>어려운 전투</lightred>로 이어진다. 지금까지 배운 것을 써서 싸워도 되고, 섬에 있는
+다른 출구로 가 봐도 된다. 어느 쪽이든, 아직 쇼핑을 하지 않았다면 해 두는 게 좋을 것이다.
 %%%%
+#ko-verified: 0.35.0
 tutorial3 tutorial_end
 
-끝까지 수고 많으셨습니다! 튜토리얼을 종료하시려면, 이 계단으로 내려가세요.
+잘했다! 튜토리얼을 끝내려면 이 계단을 내려가면 된다.
 %%%%
+#ko-verified: 0.35.0
 tutorial3 exit
 
 :nowrap
-<yellow>아이템 명령어</yellow>
-  <input>$cmd[CMD_PICKUP]</input> 아이템 줍기
-  <input>$cmd[CMD_WEAR_ARMOUR]</input> 방어구 착용
-  <input>$cmd[CMD_READ]</input> 두루마리 읽기
-  <input>$cmd[CMD_WIELD_WEAPON]</input> 무기 장비
-  <input>$cmd[CMD_QUAFF]</input> 포션 마시기
-  <input>$cmd[CMD_EVOKE]</input> 마법봉 발동
-  <input>$cmd[CMD_WEAR_JEWELLERY]</input> 장신구 착용
-  <input>$cmd[CMD_REMOVE_JEWELLERY]</input> 장신구 해제
-  <input>$cmd[CMD_DROP]</input> 아이템 내려놓기
-  아이템 사용에 관한 명령어는 소지품 메뉴에서도 마찬가지로 사용 가능합니다. (<input>$cmd[CMD_DISPLAY_INVENTORY]</input> 키), 또한 아이템 설명 화면에서도 역시 가능합니다.<localtiles>
-  물론 <white>마우스 클릭</white>으로도 가능하죠.</localtiles>
+<white>튜토리얼 3 요약: 아이템</white>
 
-<yellow>또다른</yellow>
-  <input>$cmd[CMD_DISPLAY_COMMANDS]?</input> 명령어 도움말 열람
-  <input>$cmd[CMD_RESISTS_SCREEN]</input> 캐릭터 요약 정보 표시
-  <input>$cmd[CMD_USE_ABILITY]</input> 특수능력 사용
-  <input>$cmd[CMD_EXPLORE]</input> 자동 탐색
-  <input>$cmd[CMD_SEARCH_STASHES]</input>  이전에 탐색했던 아이템/지형지물 검색<localtiles>
-  이와 같은 명령어 중 일부는, <input>명령어 패널<input>의 아이콘을 클릭하는 것으로도 실행이 가능합니다.</localtiles>
+<yellow>아이템 명령</yellow>
+  <input>$cmd[CMD_PICKUP]</input>  아이템 줍기
+  <input>$cmd[CMD_DROP]</input>  아이템 버리기
+  <input>$cmd[CMD_EQUIP]</input>  방어구, 무기, 장신구 장착하기
+  <input>$cmd[CMD_UNEQUIP]</input>  방어구, 무기, 장신구 벗기
+  <input>$cmd[CMD_READ]</input>  두루마리 읽기
+  <input>$cmd[CMD_QUAFF]</input>  물약 마시기
+  <input>$cmd[CMD_EVOKE]</input>  마법봉 발동하기
 
-                                 <cyan><input>아무 키</input>나 누르면, 이 화면을 닫습니다.</cyan>
+  사용과 장착(해제) 명령은 소지품 메뉴(<input>$cmd[CMD_DISPLAY_INVENTORY]</input>)의 아이템 설명에서도 쓸 수 있다.<localtiles>
+  물론 <input>마우스 클릭</input>도 된다.</localtiles>
+
+<yellow>기타</yellow>
+  <input>$cmd[CMD_DISPLAY_COMMANDS]?</input> 명령 도움말 보기
+  <input>$cmd[CMD_EXPLORE]</input>  자동 탐색
+  <input>$cmd[CMD_SEARCH_STASHES]</input> 전에 본 아이템/지형 검색하기<localtiles>
+  이 명령 중 여럿은 <w>명령 패널</w>을 클릭해서도 실행할 수 있다.</localtiles>
 %%%%
+#ko-verified: 0.35.0
 tutorial4 start
 
-이번 시간에는 주문을 배우고, 시전하는 법에 대해 배워보도록 하겠습니다.
+이번 과정에서는 주문을 기억하고 시전하는 법을 배운다.
 %%%%
+#ko-verified: 0.35.0
 tutorial4 spellcasting
 
-<input>$cmd[CMD_CAST_SPELL]</input>키를 누르거나, 혹은 화면 우측의 마법
-아이콘을 <input>마우스 왼쪽 클릭</input>하는 것으로 주문을 외우는 것이
-가능합니다. <input>$cmd[CMD_CAST_SPELL]?</input> 키를 누르면, 당신이 현재까지
-배운 주문들의 목록을 확인할 수 있죠.
+주문을 시전하려면 먼저 <input>$cmd[CMD_MEMORISE_SPELL]</input>로 기억해야 한다.
+그다음 <input>$cmd[CMD_CAST_SPELL]</input>를 눌러<localtiles>(또는 주문 타일을
+<input>클릭</input>해)</localtiles> 시전할 수 있다.
 
-모든 주문은 그 주문의 레벨만큼의 마나를 소모하며, 마나가 바닥나면 당연히 주문을
-사용할 수 없게 됩니다. 이럴 때는 일단 후퇴해서 적으로부터 벗어난 후,
-<input>$cmd[CMD_REST]</input>키를 눌러 휴식을 취하세요. 마나는 생명력과 같이,
-시간이 지나면 자동으로 회복됩니다. <localtiles>혹은 오른쪽에서 휴식 아이콘을
-찾아 <input>마우승 왼쪽 클릭</input>하는 것으로 휴식을 취하는 것이
-가능하죠.</localtiles>
+<input>$cmd[CMD_CAST_SPELL]</input>를 누른 뒤 <input>?</input>를 누르면 주문 목록을 볼 수 있다.
 %%%%
+#ko-verified: 0.35.0
 tutorial4 ring_power
 
-<input>$cmd[CMD_WEAR_JEWELLERY]</input>키를 누르<localtiles>거나, 혹은 우측의
-반지 아이콘을<input>마우스 왼쪽 클릭</input>하</localtiles>셔서 반지를
-착용해보세요. 그리고 당신의 완벽한 잠재력을 채우기 위해, 휴식을 취해 보도록
-합시다.
+<input>$cmd[CMD_EQUIP]</input>를 눌러<localtiles>(또는 소지품 창에서 <input>클릭</input>해)</localtiles>
+이 반지를 낀 뒤, 늘어난 최대치까지 휴식하자.
 %%%%
+#ko-verified: 0.35.0
 tutorial4 undead
 
-대부분의 몬스터들과는 다르게, 언데드들은 자연적으로 그들이 입은 상처를
-치유하지는 못하지만, 언데드들이 얼마나 큰 피해를 입고 있는지, 얼마나 더 피해를
-줘야 처치할 수 있는지는 분간할 수 없습니다. 추가적으로, 몬스터에 마우스 커서를
-위치한 후, <input>Ctrl+마우스 왼쪽 클릭</input>하셔도 그 몬스터를 타겟으로
-주문을 외우는 것이 가능하죠.
+대부분의 몬스터와 달리 좀비와 해골은 체력을 재생하지 않는다.
+<localtiles> 몬스터를 <input>Ctrl+왼쪽 클릭</input>하면 마지막으로 쓴 주문을 다시 시전하려 시도할 수도 있다.</localtiles>
 %%%%
+#ko-verified: 0.35.0
 tutorial4 spell_success
 
-당신이 익힌 주문들의 세부사항을 확인하고 싶으시다면,
-<input>$cmd[CMD_DISPLAY_SPELLS]</input>키를 누르시거나, 혹은 우측 마법 아이콘에
-<input>마우스 커서를 올리는 것</input>으로, 해당 주문의 대략적인 소개와 만복도
-소모, 마법의 효율, 실패 확률 등을 알 수 있습니다. 이 ‘마법사의 지팡이’는 주문
-실패 확률을 감소시켜주는 기능을 가지고 있습니다. 지팡이를 착용해보시고, 실패
-확률이 낮아진 것을 확인해보세요.
+주문 숙련도를 확인하려면 <input>$cmd[CMD_DISPLAY_SPELLS]</input>를
+누르자<localtiles>(또는 기억한 주문에 <input>마우스를 올리자</input>)</localtiles>. 이 반지를 끼기 전과
+뒤의 주문 실패율을 비교해 보자.
 %%%%
+#ko-verified: 0.35.0
 tutorial4 mephitic_cloud
 
-악취 구름은 레벨 3의 주문이기 때문에, 당신은 아직 그 주문을 익힐 수 없습니다.
-여기 빠른 레벨 업을 위한 훈련용 모형이 더 있습니다 — 이번에는 돌을 던지지
-않아도 됩니다.
+악취 구름은 3레벨 주문이라 아직 기억할 수 없다. 레벨을 빨리 올릴 수 있도록 훈련용 허수아비를 더
+준비했다. 이번에는 던질 돌이 없다.
 
-레벨 3이 되면, 당신의 스탯 중 하나를 올릴 수 있습니다. 지능 —
-<input>I</input>ntelligence — 을 선택하면 당신의 주문 시전에 더 도움이 됩니다.
+경험 레벨 3이 되면 능력치 하나를 올릴 수 있다. <input>I</input>(지능)를 고르면 주문 시전에 더욱
+도움이 된다.
 %%%%
+#ko-verified: 0.35.0
 tutorial4 meph_reminder
 
-새로 얻을 수 있게 된 주문을 익히는 것을 잊지 마세요!
-<input>$cmd[CMD_MEMORISE_SPELL]</input>키를 누르거나, 우측 소지품창의 마법서
-아이콘을 <input>마우스 왼쪽 클릭</input>한 후, 원하는 주문을 선택하면 됩니다.
+<input>$cmd[CMD_MEMORISE_SPELL]</input>를 눌러<localtiles>(또는 기억 탭을 <input>클릭</input>하고
+주문 타일을 골라)</localtiles> 새로 배울 수 있게 된 주문을 기억하는 것을 잊지 말자!
 %%%%
+#ko-verified: 0.35.0
 tutorial4 aiming_clouds
 
-악취 구름은 영창하였을때 한 구역을 유독한 가스로 뒤덮습니다. 그리고 당신이
-지정한 곳에 영향을 미치는 것을 볼 수 있을것입니다.  당신의 마법을 좀 더
-효율적으로 사용하기 위하여 하나의 구름에 여러적이 걸려들게 해 보십시오.
+악취 구름은 시전하면 일정 범위를 해로운 연기로 뒤덮으며, 겨누는 동안 영향을 받는 범위를 볼 수 있다.
+마력을 더 효율적으로 쓰려면 구름 하나에 여러 적을 한꺼번에 가두도록 해 보자.
 %%%%
+#ko-verified: 0.35.0
 tutorial4 forget_spell
 
-캐릭터의 레벨이 오르거나, 혹은 ‘주문 시전술’ 스킬이 오를때마다, 사용 가능한
-마법의 총 레벨(슬롯)도 하나씩 증가합니다. 당신은 <w>배운 주문을 잊어버리는
-것</w>으로 다른 주문을 외울 마법 슬롯을 확보할 수 있습니다. 주문을 잊는 방법 중
-가장 보편적인 방법은 ‘망각의 마법 두루마리’를 읽는 것입니다. 간단히
-두루마리를 읽은 후 (<input>$cmd[CMD_READ]</input>키<localtiles> 혹은 해당
-두루마리 아이콘을 <input>마우스 왼쪽 클릭</input></localtiles>), 잊고자 하는
-주문을 선택하면 해당 주문이 지워지고, 그 주문만큼의 마법 슬롯이 되돌아오죠.
+경험 레벨을 올리고 주문 시전 기술을 높이면 주문에 쓸 주문 칸이 생긴다. 망각 두루마리를 읽어
+<w>기억한 주문을 잊고</w> 새 주문을 위한 자리를 만들 수도 있다. <input>$cmd[CMD_READ]</input>를
+눌러<localtiles>(또는 두루마리를 <input>클릭</input>해)</localtiles> 두루마리를 읽은 뒤 잊고 싶은 주문을 고르자.
+잊은 주문은 주문 칸이 남아 있는 한 나중에 주문 서고에서 다시 배울 수 있다.
 %%%%
+#ko-verified: 0.35.0
 tutorial4 memorise2
 
-새로운 주문을 익히는 방법을 아직도 모르지는
-않으시겠죠?<input>$cmd[CMD_MEMORISE_SPELL]</input>키나 마법서 아이콘을 클릭한
-후, 새로 얻은 마법서에 들어 있는 주문을 익혀봅시다. 그리고 당신의 해골 군단을
-일으켜 보도록 합시다!
+예전 주문 하나를 잊어 자리를 만들었다면, <input>$cmd[CMD_MEMORISE_SPELL]</input>를
+눌러<localtiles>(또는 기억 탭을 <input>클릭</input>하고 주문 타일을 골라)</localtiles> 이 새 주문을 기억하자.
+그런 다음 새 주문을 써서 악마 동료를 소환해 보자!
 %%%%
+#ko-verified: 0.35.0
 tutorial4 displace_allies
 
-당신의 소환물과 자리를 바꿀 수 있다는 것을 확인하셨나요? 우호적인 몬스터와
-자리를 바꾸는 것은 적과의 근접전을 피하거나, 혹은 적에게서 도망가는 좋은 방법이
-될 것입니다.
+동료 쪽으로 움직이면 자리를 바꿀 수 있다는 걸 눈치챘는가? 우호적인 생물과 자리를 바꾸는 것은 특히
+전투에서 빠져나갈 때 좋은 방법이 될 수 있다.
 %%%%
+#ko-verified: 0.35.0
 tutorial4 order_allies
 
-당신이 소환한 해골 군단을 지위하여 적들을 처치해봅시다! 필요에 따라, 당신은
-<input>$cmd[CMD_SHOUT]</input>키를 눌러 당신의 동료들에게 명령을 내릴 수
-있습니다. 이 관문을 열기 전에, <input>$cmd[CMD_WAIT]</input>키를 눌러
-대기한 후, 당신의 동료들이 다시 당신에게 오기를 기다리는 것이 좋을 것입니다.
+적을 죽이는 일은 동료에게 맡겨 보자! 필요하면 <input>$cmd[CMD_SHOUT]</input>로 명령을 내릴 수 있다.
+이 문을 열기 전에 <input>$cmd[CMD_WAIT]</input>로 기다려 동료가 따라오게 하는 것도 좋다. 소환수는
+잠시 동안만 머무르니 너무 오래 기다리지 말거나, 전투를 시작하기 전에 다시 시전해 소환수를 새로 불러내자.
 %%%%
+#ko-verified: 0.35.0
 tutorial4 heavy_armour
 
-무겁고 거추장스러운 갑옷들은 플레이어의 마법 사용을 크게 방해합니다. 한 번,
-여기 있는 중갑옷과 무거운 방패를 착용해보세요.
-(<input>$cmd[CMD_WEAR_ARMOUR]</input>키로 착용<localtiles> 또는 해당 아이콘을
-<input>마우스 왼쪽 클릭</input>.) 그리고
-<input>$cmd[CMD_DISPLAY_SPELLS]</input>키<localtiles> 혹은 해당 마법 아이콘에
-<input>마우스 커서를 올려</input></localtiles> 마법 실패율의 변화를
-확인해보시길 바랍니다. 그리고 <input>$cmd[CMD_REMOVE_ARMOUR]</input>키를
-누르거나, 갑옷 아이콘을 클릭하셔서 갑옷과 방패를 다시 해제합시다.
+무거운 방어구는 주문 시전을 크게 방해한다. 저 사슬 갑옷과 방패를 <input>$cmd[CMD_EQUIP]</input>로
+착용한 뒤<localtiles>(또는 <input>클릭</input>해 착용한 뒤)</localtiles>, <input>$cmd[CMD_DISPLAY_SPELLS]</input>를
+눌러<localtiles>(또는 기억한 주문에 <input>마우스를 올려</input>)</localtiles> 주문 실패율을 비교해 보자.
+방어구는 <input>$cmd[CMD_UNEQUIP]</input>로<localtiles>(또는 역시 <input>마우스 클릭</input>으로)</localtiles>
+다시 벗을 수 있다.
 %%%%
+#ko-verified: 0.35.0
 tutorial4 resting_reminder
 
-새로운 구역에 들어가기 전에는, 항상 체력(HP)과 마나(MP)를 완전히 회복한 후
-이동하도록 합시다. 필요에 따라, 휴식(<input>$cmd[CMD_REST]</input>키)를 눌러
-휴식을 취할 필요가 있겠죠. 언데드들은 숨을 쉬지 않습니다. 즉, 당신의 해골
-군단들은 당신의 악취 구름에 영향을 받지 않는다는 이야기죠.
+새로운 구역에 들어가기 전에 체력과 마력이 가득 찼는지 확인하자. 필요하면
+<input>$cmd[CMD_REST]</input>를 눌러<localtiles>(또는 명령 패널을 <input>마우스 클릭</input>해)</localtiles>
+휴식하자.
+
+한 주문으로 한 번에 소환할 수 있는 동료 수에는 한계가 있으니, 여러 주문을 폭넓게 활용하자. 예를 들어
+소환한 임프는 독에 저항하므로, 동료를 해치지 않고 악취 구름을 시전하며 함께 싸울 수 있다.
 %%%%
+#ko-verified: 0.35.0
 tutorial4 tutorial_end
 
-축하합니다, 당신은 진정한 마법사군요! 튜토리얼을 끝내시려면, 이 계단을
-내려가세요.
+축하한다, 이제 진짜 마법사다! 튜토리얼을 끝내려면 이 계단을 내려가면 된다.
 %%%%
+#ko-verified: 0.35.0
 tutorial4 exit
 
 :nowrap
-<yellow>주문 관련 명령어</yellow>
-  <input>$cmd[CMD_MEMORISE_SPELL]</input>  새 주문 외우기
-  <input>$cmd[CMD_DISPLAY_SPELLS]</input>  주문 정보 확인하기
-  <input>$cmd[CMD_CAST_SPELL]</input>  주문 외우기<localtiles>
-  <w>주문 외우기 화면</w>에서도, 새로운 주문들을 익히는 것이 가능합니다.
-  <input>leftclick</input>으로 주문을 외울 수 있으며, 그리고 마우스를 위로 올리거나 <input>rightclick</input>으로 주문의 위력이나 실패율 등을 확인하는것이 가능합니다.</localtiles>
+<white>튜토리얼 4 요약: 마법</white>
 
-  <input>$cmd[CMD_READ]</input>  마법서를 읽고, 마법서에 담긴 주문을 확인하거나 주문을 잊습니다.
-  <input>$cmd[CMD_REST]</input>  100턴동안 휴식하면서 주변을 살핍니다.
-  <input>$cmd[CMD_SHOUT]</input>  동료에게 명령을 내립니다.
-  <input>$cmd[CMD_REMOVE_ARMOUR]</input>  방어구를 해제합니다.
+<yellow>주문 시전 명령</yellow>
+  <input>$cmd[CMD_MEMORISE_SPELL]</input>  새 주문 배우기
+  <input>$cmd[CMD_DISPLAY_SPELLS]</input>  주문 숙련도 확인하기
+  <input>$cmd[CMD_CAST_SPELL]</input>  주문 시전하기<localtiles>
+  <w>기억 탭</w>에서 새 주문을 배울 수도 있다.
+  기억한 주문은 <input>왼쪽 클릭</input>으로 시전하고, <input>마우스 올리기</input>나 <input>오른쪽 클릭</input>으로 설명을 읽고 주문 숙련도를 확인할 수 있다.</localtiles>
+  <input>$cmd[CMD_QUIVER_ITEM]</input>  화살통 조정하기
 
-                                 <cyan><input>아무 버튼</input>이나 누르세요...</cyan>
+  <input>$cmd[CMD_REST]</input>  최대 100턴 쉬며 마력과 체력 회복하기
+  <input>$cmd[CMD_SHOUT]</input>  동료에게 명령하기
+  <input>$cmd[CMD_UNEQUIP]</input>  장비 벗기
 %%%%
+#ko-verified: 0.35.0
 tutorial5 start
 
-이번 시간에는 어떻게 신을 믿고 권능을 사용하는지에 대해 알아보겠습니다.
+이번 과정에서는 신과 신의 권능을 쓰는 법을 배운다.
 %%%%
+#ko-verified: 0.35.0
 tutorial5 dungeon_overview
 
-'트로그' 는 게임 내의 많은 신들 가운데 하나입니다. 실제 게임에서는
-<input>$cmd[CMD_DISPLAY_OVERMAP]</input> 키<localtiles> 또는 명령어 모음에서
-<input>던전 구조 보기</input> 버튼</localtiles>을 이용해서 모든 제단과 다른
-관심갈만한 요소들의 위치를 알 수 있습니다.
+앞쪽에 분노하는 자 트로그의 제단이 있다! 트로그는 수많은 신 가운데 하나일 뿐이다. 실제 게임에서는
+<input>$cmd[CMD_DISPLAY_OVERMAP]</input>를 눌러<localtiles>(또는 명령 패널의 <input>던전 개요 버튼을
+클릭</input>해)</localtiles> 지금까지 찾은 모든 제단과 다른 흥미로운 지형의 목록을 볼 수 있다.
 %%%%
+#ko-verified: 0.35.0
 tutorial5 altar
 
-<input>$cmd[CMD_PRAY]</input> 키<localtiles> (또는 <input>명령어
-모음</input>에서 선택하거나 캐릭터에 <input>시프트+왼쪽 마우스버튼</input>을
-클릭하는 방법)</localtiles> 을(를) 이용하여 신에게 기도를 드리고 해당 신의
-신도가 될 수 있습니다. 신을 믿을 것인지 물어보는 화면에서 <input>!</input>
-키<localtiles> 혹은<input>오른쪽 마우스버튼</input></localtiles>을(를)
-이용하면, 신에 대한 자세한 설명을 볼 수 있습니다.
+제단 위에서 <input>$cmd[CMD_GO_DOWNSTAIRS]</input>를
+누르면<localtiles>(또는 캐릭터를 <input>왼쪽 클릭</input>하면)</localtiles> 기도를 올려 신이
+무엇을 내려 주는지 알아보고 그 신앙에 들어갈 수 있다. 종교 화면에서 <input>!</input>를
+누르면<localtiles>(또는 <input>오른쪽 클릭</input>하면)</localtiles> 더 자세한 설명을 볼 수 있다.
 
-신을 믿기로 했다면, 신에게 기도를 드린 후 <input>Y</input>키를 누르세요.
+<input>J</input>나 <input>Enter</input>로 선택을 확정하자.
 %%%%
+#ko-verified: 0.35.0
 tutorial5 religion
 
-현재 믿고있는 신앙에 대한 정보를 보고싶다면
-<input>$cmd[CMD_DISPLAY_RELIGION]</input> 키<localtiles> (혹은 명령어 모음의
-<w>신앙</w> 버튼을 클릭하거나, 캐릭터에 <input>시프트+오른쪽
-마우스버튼</input>)</localtiles>을(를) 이용하면 됩니다. 그 화면에서 다시
-<input>!</input> 키<localtiles> 또는 <input>오른쪽 마우스버튼</input>
-</localtiles>을(를) 누르면 신에 대한 더 자세한 정보가 나타납니다.
+<input>$cmd[CMD_DISPLAY_RELIGION]</input>로<localtiles>(또는 명령 패널의 <w>종교 버튼</w>이나 플레이어
+타일을 <input>Shift-오른쪽 클릭</input>해서)</localtiles> 현재 신앙 상태를 확인해 보자. 이번에도
+<input>!</input>를 누르면<localtiles>(또는 <input>오른쪽 클릭</input>하면)</localtiles> 신에 대한 더 자세한 설명을
+볼 수 있다.
 %%%%
+#ko-verified: 0.35.0
 tutorial5 piety_on_kill
 
-지금 믿고 있는 트로그를 비롯한 몇몇 신들은, 캐릭터가 뭔가를 죽이면 매우
-좋아합니다. 트로그를 기쁘게 만들어보세요.
+어떤 신은 자신의 이름으로 몬스터를 죽이는 것을 아주 좋아한다. 학살을 시작하자!
 %%%%
+#ko-verified: 0.35.0
 tutorial5 berserk
 
-강해보이는 적을 만났을 때에는, <input>$cmd[CMD_USE_ABILITY]</input>
-키나<localtiles> <w>명령어 모음</w></localtiles>을(를) 이용하여 트로그의
-광폭화 권능을 사용할 수 있습니다. 앞에 있는 적은 지금 상태로는 이기기
-어려우므로, 권능을 사용해보세요.
+특히 강한 적에게는 <input>$cmd[CMD_USE_ABILITY]</input>로<localtiles>(또는 <w>명령 패널</w>에서)</localtiles>
+트로그의 광폭화 권능을 쓰는 것이 좋다.
 %%%%
+#ko-verified: 0.35.0
 tutorial5 exhaustion
 
-광폭화는 강력하지만, 그 후유증도 심합니다. 광폭화의 후유증으로 속도가 느려지는
-‘감속’ 상태, 잠시 동안 광폭화를 다시 사용할 수 없는 ‘탈진’ 상태가
-걸렸습니다. <input>$cmd[CMD_REST]</input> 키<localtiles> (혹은 <w>명령어
-모음</w>)</localtiles>을 이용해서 후유증에서 벗어나는 것이 좋습니다.
+광전사의 분노는 정말 지치는 일이다. 분노가 끝나면 잠시 동안 다시 광폭화할 수 없으며 느려진다.
+다시 기운을 차릴 때까지 <input>$cmd[CMD_REST]</input>로<localtiles>(또는 <w>명령 패널</w>에서)</localtiles>
+쉬는 것이 가장 좋다.
 %%%%
+#ko-verified: 0.35.0
 tutorial5 berserk2
 
-광폭화는 적 다수를 상대할 때에도 큰 도움이 됩니다. 광폭화 도중에 싸움판에서
-도망치지만 않는다면 말이죠.
+광폭화는 여러 적을 상대할 때도 정말 유용하다. 중간에 힘이 빠지지만 않는다면 말이다.
 %%%%
+#ko-verified: 0.35.0
 tutorial5 tutorial_end
 
-축하합니다! 마지막 연습과정을 끝내셨습니다. 이제부터는 실전입니다. 행운을
-빕니다!
+축하한다! 마지막 튜토리얼 과정을 마쳤으니 이제 실제 게임을 할 준비가 되었다. 행운을 빈다!
 
-이 계단을 내려가면 연습과정을 끝낼 수 있습니다.
+튜토리얼을 끝내려면 이 계단을 내려가면 된다.
 %%%%
+#ko-verified: 0.35.0
 tutorial5 exit
 
 :nowrap
-<yellow>신앙 관련 명령어</yellow>
-  <input>$cmd[CMD_PRAY]</input>  제단에서 사용하여 신을 믿거나, 시체를 바칠 때 사용합니다.
-  <input>$cmd[CMD_USE_ABILITY]</input>  권능을 사용할 때 사용합니다.
-  <input>$cmd[CMD_DISPLAY_RELIGION]</input>  현재 신앙도 등을 볼 때 사용합니다.<localtiles>
-  캐릭터에 <input>오른쪽 마우스버튼</input>을 클릭해서 볼 수도 있습니다.</localtiles>
+<white>튜토리얼 5 요약: 종교</white>
+
+<yellow>종교 명령</yellow>
+  <input>$cmd[CMD_GO_DOWNSTAIRS]</input>  제단에서 기도해 신 섬기기
+  <input>$cmd[CMD_USE_ABILITY]</input>  신의 권능 사용하기
+  <input>$cmd[CMD_DISPLAY_RELIGION]</input>  신앙 상태 확인하기<localtiles>
+  플레이어 타일을 <input>오른쪽 클릭</input>해도 종교 화면이 열린다.</localtiles>
 
 <yellow>휴식</yellow>
-  <input>$cmd[CMD_WAIT]</input>  1턴동안 휴식하면서 주변을 살핍니다.
-  <input>$cmd[CMD_REST]</input>  100턴동안 휴식하면서 주변을 살핍니다.
+  <input>$cmd[CMD_WAIT]</input>  한 턴 기다리며 쉬기
+  <input>$cmd[CMD_REST]</input>  최대 100턴 기다리며 쉬기
 
-<yellow>기타 명령어</yellow>
-  <input>$cmd[CMD_DISPLAY_OVERMAP]</input>  던전의 전체적인 구성을 표시합니다.
-  <input>$cmd[CMD_DISPLAY_COMMANDS]/</input>  게임 내의 모든 요소에 대한 설명을 볼 수 있습니다.
-
-                                 <cyan><input>아무 버튼</input>이나 누르세요...</cyan>
+<yellow>기타 명령</yellow>
+  <input>$cmd[CMD_DISPLAY_OVERMAP]</input> 던전 개요 보기
+  <input>$cmd[CMD_DISPLAY_COMMANDS]/</input>  설명 데이터베이스 검색하기
 %%%%

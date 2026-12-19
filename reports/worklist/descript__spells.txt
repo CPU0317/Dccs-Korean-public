@@ -1,20 +1,12 @@
-stale	Abjuration spell
 missing	Acid Ball spell
 missing	Agonising Touch spell
-stale	Agony spell
-stale	Airstrike spell
-stale	Alistair's Intoxication spell
 missing	Alistair's Walking Alembic spell
 missing	Anguish spell
-stale	Animate Dead spell
 missing	Antimagic Gaze spell
-stale	Apportation spell
 missing	Arcjolt spell
 missing	Avatar Song spell
 missing	Awaken Armour spell
 missing	Awaken Flesh spell
-stale	Awaken Forest spell
-stale	Awaken Vines spell
 missing	Banishment spell
 missing	Battlecry spell
 missing	Beckoning Gale spell
@@ -25,12 +17,7 @@ missing	Bind Souls spell
 missing	Blink Allies Away spell
 missing	Blink Allies Encircling spell
 missing	Blink Away spell
-stale	Blink Close spell
-stale	Blink Other Close spell
-stale	Blink Other spell
 missing	Blink Range spell
-stale	Blink spell
-stale	Blinkbolt spell
 missing	Bolt of Antimagic spell
 missing	Bolster spell
 missing	Bolt of Cold spell
@@ -41,38 +28,27 @@ missing	Bolt of Flesh spell
 missing	Bolt of Light spell
 missing	Bolt of Magma spell
 missing	Bombard spell
-stale	Borgnjor's Revivification spell
 missing	Borgnjor's Vile Clutch spell
 missing	Brain Bite spell
 missing	Brom's Barrelling Boulder spell
 missing	Brothers in Arms spell
 missing	Cage of Brambles spell
-stale	Call Canine Familiar spell
 missing	Call Down Damnation spell
 missing	Call Down Lightning spell
-stale	Call Imp spell
 missing	Call Lost Souls spell
 missing	Call of Chaos spell
 missing	Call Tide spell
-stale	Cantrip spell
-stale	Cause Fear spell
 missing	Caustic Breath spell
 missing	Chain of Chaos spell
-stale	Chain Lightning spell
-stale	Charm spell
 missing	Chaos Breath spell
 missing	Cigotuvi's Putrefaction spell
 missing	Cleansing Flame spell
-stale	Cold Breath spell
 missing	Concentrate Venom spell
 missing	Combustion Breath spell
-stale	Confuse spell
-stale	Confusing Touch spell
 missing	Confusion Gaze spell
 missing	Conjure Ball Lightning spell
 missing	Conjure Living Spells spell
 missing	Construct Spike Launcher spell
-stale	Corona spell
 missing	Corrosive Bolt spell
 missing	Corrupt spell
 missing	Corrupting Pulse spell
@@ -80,20 +56,12 @@ missing	Creeping Frost spell
 missing	Creeping Shadow spell
 missing	Crystallising Shot spell
 missing	Curse of Agony spell
-stale	Death Channel spell
 missing	Death Rattle spell
-stale	Death's Door spell
-stale	Debugging Ray spell
 missing	Deflect Missiles spell
 missing	Detonation Catalyst spell
 missing	Diamond Sawblades spell
-stale	Dig spell
-stale	Dimension Anchor spell
 missing	Dimensional Bullseye spell
 missing	Diminish Spells spell
-stale	Discord spell
-stale	Disjunction spell
-stale	Dispel Undead spell
 missing	Dispel Undead Range spell
 missing	Dispersal spell
 missing	Divine Armament spell
@@ -110,7 +78,6 @@ missing	Dream Dust spell
 missing	Druid's Call spell
 missing	Electrical Bolt spell
 missing	Enfeeble spell
-stale	Ensnare spell
 missing	Ensorcelled Hibernation spell
 missing	Entropic Weave spell
 missing	Eringya's Noxious Bog spell
@@ -119,14 +86,11 @@ missing	Eruption spell
 missing	Fastroot spell
 missing	Flay spell
 missing	Fire Breath spell
-stale	Fire Storm spell
-stale	Fireball spell
 missing	Flame Wave spell
 missing	Flaming Cloud spell
 missing	Flash Freeze spell
 missing	Flashing Balestra spell
 missing	Fleetfoot spell
-stale	Force Lance spell
 missing	Forceful Invitation spell
 missing	Forge Blazeheart Golem spell
 missing	Forge Lightning Spire spell
@@ -134,17 +98,13 @@ missing	Forge Monarch Bomb spell
 missing	Forge Phalanx Beetle spell
 missing	Fortress Blast spell
 missing	Foxfire spell
-stale	Freeze spell
-stale	Freezing Cloud spell
 missing	Freezing Gust spell
 missing	Frozen Ramparts spell
 missing	Fugue of the Fallen spell
-stale	Fulminant Prism spell
 missing	Fulsome Fusillade spell
 missing	Funeral Dirge spell
 missing	Galvanic Breath spell
 missing	Gell's Gavotte spell
-stale	Ghostly Fireball spell
 missing	Ghostly Sacrifice spell
 missing	Glacial Breath spell
 missing	Glaciate spell
@@ -154,37 +114,24 @@ missing	Grave Claw spell
 missing	Infernal Servant spell
 missing	Greater Ensnare spell
 missing	Hailstorm spell
-stale	Haste Other spell
 missing	Harpoon Shot spell
-stale	Haste spell
 missing	Haunt spell
 missing	Hellfire Court spell
 missing	Hellfire Mortar spell
-stale	Heal Other spell
 missing	Hunting Call spell
 missing	Hurl Damnation spell
 missing	Hurl Sludge spell
 missing	Hoarfrost Bullet spell
 missing	Hoarfrost Cannonade spell
-stale	Holy Breath spell
-stale	Holy Flames spell
 missing	Hurl Torchlight spell
 missing	Iceblast spell
 missing	Ice Thorns spell
-stale	Ignite Poison spell
 missing	Ignition spell
 missing	Ill Omen spell
 missing	Infestation spell
-stale	Injury Bond spell
 missing	Injury Mirror spell
-stale	Ink Cloud spell
-stale	Inner Flame spell
-stale	Invisibility spell
-stale	Invisibility Other spell
-stale	Iron Shot spell
 missing	Irradiate spell
 missing	Iskenderun's Battlesphere spell
-stale	Iskenderun's Mystic Blast spell
 missing	Jinxbite spell
 missing	Kinetic Grapnel spell
 missing	Volatile Blastmotes spell
@@ -192,38 +139,24 @@ missing	Landbreaker spell
 missing	Launch Bomblet spell
 missing	Launch Clockwork Bee spell
 missing	Launch Sporangium spell
-stale	Leda's Liquefaction spell
-stale	Lee's Rapid Deconstruction spell
 missing	Legendary Destruction spell
-stale	Lehudib's Crystal Spear spell
 missing	Lesser Beckoning spell
 missing	Lightning Bolt spell
-stale	Magic Dart spell
 missing	Magma Barrage spell
 missing	Magnavolt spell
 missing	Major Destruction spell
-stale	Major Healing spell
-stale	Malign Gateway spell
-stale	Malign Offering spell
-stale	Malmutate spell
 missing	Manifold Assault spell
 missing	Mara Summon spell
 missing	March of Sorrows spell
 missing	Marshlight spell
 missing	Martyr's Knell spell
-stale	Mass Confusion spell
 missing	Mass Regeneration spell
 missing	Maxwell's Capacitive Coupling spell
 missing	Maxwell's Portable Piledriver spell
 missing	Mephitic Cloud spell
-stale	Mesmerise spell
-stale	Metabolic Englaciation spell
-stale	Metal Splinters spell
 missing	Miasma Breath spell
 missing	Might Other spell
-stale	Might spell
 missing	Mindburst spell
-stale	Minor Healing spell
 missing	Monstrous Menagerie spell
 missing	Mercury Arrow spell
 missing	Mourning Wail spell
@@ -235,19 +168,10 @@ missing	Nazja's Percussive Tempering spell
 missing	Noxious Breath spell
 missing	Noxious Cloud spell
 missing	Nullifying Breath spell
-stale	Olgreb's Toxic Radiance spell
-stale	Orb of Destruction spell
 missing	Orb of Electricity spell
 missing	Ostracise spell
-stale	Ozocubu's Armour spell
-stale	Ozocubu's Refrigeration spell
-stale	Pain spell
-stale	Paralyse spell
 missing	Paralysis Gaze spell
-stale	Passage of Golubria spell
-stale	Passwall spell
 missing	Permafrost Eruption spell
-stale	Petrify spell
 missing	Petrifying Cloud spell
 missing	Phantom Blitz spell
 missing	Phantom Mirror spell
@@ -256,11 +180,8 @@ missing	Planar Overlay spell
 missing	Plane Rend spell
 missing	Plasma Beam spell
 missing	Platinum Paragon spell
-stale	Poison Arrow spell
-stale	Poisonous Cloud spell
 missing	Poisonous Vapours spell
 missing	Polar Vortex spell
-stale	Polymorph spell
 missing	Porkalator spell
 missing	Portal Projectile spell
 missing	Prayer of Brilliance spell
@@ -268,7 +189,6 @@ missing	Primal Wave spell
 missing	Pyre Arrow spell
 missing	Pyroclastic Surge spell
 missing	Pyrrhic Recollection spell
-stale	Quicksilver Bolt spell
 missing	Ravenous Swarm spell
 missing	Rebounding Blaze spell
 missing	Rebounding Chill spell
@@ -277,20 +197,16 @@ missing	Rending Blade spell
 missing	Resonance Strike spell
 missing	Rimeblight spell
 missing	Roll spell
-stale	Sandblast spell
 missing	Sap Magic spell
 missing	Scorch spell
 missing	Sculpt Simulacrum spell
 missing	Seal Doors spell
-stale	Searing Ray spell
 missing	Searing Breath spell
 missing	Seismic Stomp spell
-stale	Sentinel's Mark spell
 missing	Seracfall spell
 missing	Shadowball spell
 missing	Shadow Beam spell
 missing	Shadow Bind spell
-stale	Shadow Creatures spell
 missing	Shadow Draining spell
 missing	Shadow Prism spell
 missing	Shadow Puppet spell
@@ -299,24 +215,19 @@ missing	Shadow Shot spell
 missing	Shadow Tempest spell
 missing	Shadow Torpor spell
 missing	Shadow Turret spell
-stale	Shatter spell
 missing	Sheza's Dance spell
-stale	Shock spell
 missing	Shred spell
 missing	Sigil of Binding spell
 missing	Sign of Ruin spell
 missing	Silence spell
 missing	Siphon Essence spell
 missing	Siren Song spell
-stale	Sleep spell
 missing	Sleetstrike spell
-stale	Slow spell
 missing	Slug Dart spell
 missing	Smiting spell
 missing	Sojourning Bolt spell
 missing	Sirocco spell
 missing	Soul Splinter spell
-stale	Spawn Tentacles spell
 missing	Spectral Cloud spell
 missing	Spellspark Servitor spell
 missing	Sphinx Sisters spell
@@ -328,54 +239,35 @@ missing	Splinterspray spell
 missing	Sporulate spell
 missing	Stampede spell
 missing	Starburst spell
-stale	Static Discharge spell
-stale	Steam Ball spell
 missing	Steam Breath spell
 missing	Sticks to Snakes spell
-stale	Sticky Flame spell
 missing	Still Winds spell
-stale	Sting spell
 missing	Stoke Flames spell
-stale	Stone Arrow spell
 missing	Strip Willpower spell
 missing	Stunning Burst spell
 missing	Sublimation of Blood spell
-stale	Summon Air Elementals spell
 missing	Summon Cactus Giant spell
 missing	Summon Demon spell
 missing	Summon Dragon spell
 missing	Summon Drakes spell
-stale	Summon Earth Elementals spell
 missing	Summon Emperor Scorpions spell
 missing	Summon Executioners spell
 missing	Summon Eyeballs spell
-stale	Summon Fire Elementals spell
 missing	Summon Forest spell
 missing	Summon Greater Demon spell
-stale	Summon Sin Beast spell
 missing	Summon Hell Sentinel spell
 missing	Summon Holies spell
-stale	Summon Horrible Things spell
-stale	Summon Hydra spell
-stale	Summon Ice Beast spell
-stale	Summon Illusion spell
 missing	Summon Mana Viper spell
-stale	Summon Minor Demon spell
 missing	Summon Mortal Champion spell
 missing	Summon Mushrooms spell
 missing	Summon Scarabs spell
 missing	Summon Scorpions spell
 missing	Summon Seismosaurus Egg spell
-stale	Summon Small Mammal spell
 missing	Summon Spiders spell
 missing	Summon Tzitzimitl spell
-stale	Ufetubi Swarm spell
 missing	Summon Undead spell
 missing	Summon Vermin spell
-stale	Summon Water Elementals spell
-stale	Swiftness spell
 missing	Symbol of Torment spell
-stale	Teleport Other spell
 missing	Throw Ally spell
 missing	Throw Barbs spell
 missing	Throw Bolas spell
@@ -383,7 +275,6 @@ missing	Throw Flame spell
 missing	Throw Frost spell
 missing	Throw Icicle spell
 missing	Throw Klown Pie spell
-stale	Thunderbolt spell
 missing	Touch of Paradox spell
 missing	Trog's Hand spell
 missing	Kiss of Death spell
@@ -399,13 +290,11 @@ missing	Vhi's Electric Charge spell
 missing	Vhi's Electrolunge spell
 missing	Vitrify spell
 missing	Vitrifying Gaze spell
-stale	Volley of Thorns spell
 missing	Warning Cry spell
 missing	Warp Body spell
 missing	Warp Space spell
 missing	Waterstrike spell
 missing	Weakening Gaze spell
-stale	Wind Blast spell
 missing	Woodweal spell
 missing	Word of Recall spell
 missing	Yara's Violent Unravelling spell

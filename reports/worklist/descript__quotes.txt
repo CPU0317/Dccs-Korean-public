@@ -1,5 +1,4 @@
 missing	An opulent altar of Gozag
-stale	A broken pillar
 missing	calcifying dust cloud
 missing	A crumbling gateway
 missing	A faded altar of an unknown god
@@ -8,11 +7,9 @@ missing	A gateway back into the Dungeon
 missing	A gateway leading deeper into the Abyss.
 stale	A gateway to a ziggurat
 missing	A gateway to the decaying netherworld of Tartarus
-stale	A granite statue
 missing	A hide-covered altar of Uskayaw
 missing	A one-way gate to the infinite horrors of the Abyss
 missing	The open sea
-stale	A portal to a secret trove of treasure
 missing	A portal to somewhere
 missing	A sacrificial altar of Ru
 missing	A shaft
@@ -24,14 +21,12 @@ missing	A staircase to the Orcish Mines
 missing	A staircase to the Shoals
 missing	A staircase to the Tomb
 missing	A stormy altar of Qazlal
-stale	A tree
 missing	Abyss
 missing	Desolation
 missing	Elven Halls
 missing	Orcish Mines
 missing	Shoals
 missing	Temple
-stale	Tomb
 missing	Agony spell
 missing	Alistair's Walking Alembic spell
 missing	Animate Dead spell
@@ -79,7 +74,6 @@ missing	Swiftness spell
 missing	Temporal Distortion ability
 missing	Waterstrike spell
 missing	acid dragon scales
-stale	amulet
 missing	amulet of faith
 missing	amulet of guardian spirit
 missing	amulet of magic regeneration
@@ -97,8 +91,6 @@ missing	broad axe
 missing	buckler
 missing	chain mail
 missing	cloak
-stale	club
-stale	dagger
 missing	dark maul
 missing	demon blade
 missing	demon trident
@@ -117,7 +109,6 @@ missing	frozen axe "Frostbite"
 missing	giant club
 missing	glaive
 missing	golden dragon scales
-stale	gold piece
 missing	great mace
 missing	great sword
 missing	halberd
@@ -141,7 +132,6 @@ missing	morningstar
 missing	morningstar "Eos"
 missing	pearl dragon scales
 missing	phantom mirror
-stale	potion
 missing	potion of curing
 missing	potion of enlightenment
 missing	potion of invisibility
@@ -237,31 +227,22 @@ missing	war axe
 stale	Aizul
 missing	Asterion
 stale	Antaeus
-stale	Asmodeus
 missing	Azrael
 missing	Dispater
-stale	Dowan
 missing	Duvessa
-stale	Edmund
-stale	Frederick
 missing	Geryon
 missing	Harold
-stale	Khufu
 missing	Kirke
 missing	Lernaean hydra
 missing	Lodul
 missing	Mara
-stale	Maurice
 missing	Menkaure
 missing	Natasha
-stale	Nikola
 missing	Norris
 missing	Parghit
-stale	Polyphemus
 missing	Tiamat
 missing	Urug
 missing	Vv
-stale	Cigotuvi's Monster
 missing	Cloud Mage
 missing	ghost-faced bat
 missing	giga bat
@@ -271,10 +252,8 @@ missing	phase bat
 missing	rotten bat
 missing	skeletal bat
 missing	spriggan baker
-stale	witch
 missing	__c_suffix
 missing	__q_suffix
-stale	__r_suffix
 missing	__s_suffix
 missing	__cap-D_suffix
 missing	__cap-K_suffix
@@ -291,14 +270,10 @@ missing	battlesphere
 missing	bes kemwar
 missing	boggart
 missing	bullfrog
-stale	bush
-stale	butterfly
 missing	cacodemon
 missing	catoblepas
-stale	cherub
 missing	chonchon
 missing	clockwork bee
-stale	crimson imp
 missing	crocodile
 missing	curse skull
 missing	daeva
@@ -331,9 +306,7 @@ missing	guardian sphinx
 missing	harpy
 missing	hell hound
 stale	hell knight
-stale	hobgoblin
 stale	hog
-stale	hound
 stale	human
 missing	iguana
 missing	jackal
@@ -353,7 +326,6 @@ missing	merfolk javelineer
 missing	merfolk siren
 missing	molten gargoyle
 missing	moth of wrath
-stale	mummy
 missing	naga
 missing	naga mage
 missing	nagaraja
@@ -375,7 +347,6 @@ missing	Orb Guardian
 missing	orb of fire
 missing	pandemonium lord
 missing	phantom
-stale	pillar of salt
 missing	polar bear
 stale	profane servitor
 stale	program bug
@@ -387,10 +358,7 @@ missing	ribbon worm
 missing	royal mummy
 missing	salamander
 missing	scorpion
-stale	seraph
-stale	shadowghast
 stale	shadow demon
-stale	shadow dragon
 missing	shadow wraith
 missing	shambling mangrove
 missing	shapeshifter
@@ -412,7 +380,6 @@ missing	star jelly
 missing	starcursed mass
 missing	stone giant
 missing	sun demon
-stale	swamp drake
 missing	swamp worm
 missing	tengu
 missing	tengu warrior
@@ -436,7 +403,6 @@ stale	very ugly thing
 missing	vine stalker
 missing	wandering mushroom
 missing	war gargoyle
-stale	weeping skull
 missing	wolf
 missing	water nymph
 missing	wight
