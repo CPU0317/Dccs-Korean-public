@@ -108,7 +108,7 @@ def items():
 def features():
     d = OrderedDict()
     text = drop_tag34((SRC / "feature-data.h").read_text(encoding="utf-8"))
-    for m in re.finditer(r'DNGN_[A-Z0-9_#]+,\s*"([^"]+)"', text):
+    for m in re.finditer(r'DNGN_[A-Za-z0-9_#]+,\s*"([^"]+)"', text):
         add(d, m.group(1), "feature-data.h")
     return d
 
@@ -118,6 +118,16 @@ def spells():
     text = drop_tag34((SRC / "spl-data.h").read_text(encoding="utf-8"))
     for m in re.finditer(r'\{\s*SPELL_[A-Z0-9_]+,\s*"([^"]+)"', text):
         add(d, m.group(1), "spl-data.h")
+    return d
+
+
+def skills():
+    d = OrderedDict()
+    text = drop_tag34((SRC / "skills.cc").read_text(encoding="utf-8"))
+    body = text[text.index("skill_titles[NUM_SKILLS][7]"):]
+    body = body[:body.index("};")]
+    for m in re.finditer(r'^\s*\{"([^"]+)",', body, re.M):
+        add(d, m.group(1), "skills.cc skill_titles")
     return d
 
 
@@ -146,7 +156,7 @@ def main():
     total = 0
     for name, fn in (("nouns-monsters.txt", monsters), ("nouns-items.txt", items),
                      ("nouns-features.txt", features), ("nouns-spells.txt", spells),
-                     ("nouns-gods.txt", gods)):
+                     ("nouns-gods.txt", gods), ("nouns-skills.txt", skills)):
         d = OrderedDict((k, v) for k, v in fn().items() if k not in seen)
         seen.update(d)
         n = write(name, d)

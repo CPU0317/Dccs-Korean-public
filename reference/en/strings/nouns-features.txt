@@ -337,6 +337,16 @@ detected shop or portal
 detected shop or portal
 %%%%
 # feature-data.h
+stone staircase leading down
+
+stone staircase leading down
+%%%%
+# feature-data.h
+stone staircase leading up
+
+stone staircase leading up
+%%%%
+# feature-data.h
 escape hatch in the floor
 
 escape hatch in the floor

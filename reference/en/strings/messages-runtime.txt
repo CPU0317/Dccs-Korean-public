@@ -1,0 +1,218 @@
+# 수동 작성: 문자열 조립(<<, +)으로 만들어져 tools/extract_messages.py가 뽑지 못하는 메시지.
+# 자동 플레이 메시지 기록(dump_message_count)에서 영어로 남은 문장을 모아 키로 만든다.
+%%%%
+# src: nearby-danger.cc:283
+{0} is nearby!
+
+{0} is nearby!
+%%%%
+# src: nearby-danger.cc:277
+{0} is probably nearby!
+
+{0} is probably nearby!
+%%%%
+# src: nearby-danger.cc:281
+There are monsters nearby!
+
+There are monsters nearby!
+%%%%
+# src: nearby-danger.cc:275
+There are probably monsters nearby!
+
+There are probably monsters nearby!
+%%%%
+# src: nearby-danger.cc:327
+You cannot rest while {0} is nearby.
+
+You cannot rest while {0} is nearby.
+%%%%
+# src: nearby-danger.cc:329
+You cannot rest while monsters are nearby.
+
+You cannot rest while monsters are nearby.
+%%%%
+# src: player-notices.cc:450
+You encounter {0}.
+
+You encounter {0}.
+%%%%
+# src: player-notices.cc:446
+{0} ambushes you!
+
+{0} ambushes you!
+%%%%
+# src: player-notices.cc (_monster_headsup)
+It is wielding {0}.
+
+It is wielding {0}.
+%%%%
+# src: player-notices.cc (_monster_headsup)
+It is wielding {0} and quivering {1}.
+
+It is wielding {0} and quivering {1}.
+%%%%
+# src: player-notices.cc (_monster_headsup)
+It is quivering {0}.
+
+It is quivering {0}.
+%%%%
+# src: fight.cc (You {0} {1}! kill)
+You kill {0}!
+
+You kill {0}!
+%%%%
+# src: fight.cc (You {0} {1}! destroy)
+You destroy {0}!
+
+You destroy {0}!
+%%%%
+# src: fight.cc (You {0} {1}! blow up)
+You blow up {0}!
+
+You blow up {0}!
+%%%%
+# src: attack.cc:1656
+You block {0} attack.
+
+You block {0} attack.
+%%%%
+# src: attack.cc:1656
+{0} blocks {1} attack.
+
+{0} blocks {1} attack.
+%%%%
+# src: mon-util.cc:5417
+{0} is lightly wounded.
+
+{0} is lightly wounded.
+%%%%
+# src: mon-util.cc:5417
+{0} is moderately wounded.
+
+{0} is moderately wounded.
+%%%%
+# src: mon-util.cc:5417
+{0} is heavily wounded.
+
+{0} is heavily wounded.
+%%%%
+# src: mon-util.cc:5417
+{0} is severely wounded.
+
+{0} is severely wounded.
+%%%%
+# src: mon-util.cc:5417
+{0} is almost dead.
+
+{0} is almost dead.
+%%%%
+# src: mon-util.cc:5417
+{0} is lightly damaged.
+
+{0} is lightly damaged.
+%%%%
+# src: mon-util.cc:5417
+{0} is moderately damaged.
+
+{0} is moderately damaged.
+%%%%
+# src: mon-util.cc:5417
+{0} is heavily damaged.
+
+{0} is heavily damaged.
+%%%%
+# src: mon-util.cc:5417
+{0} is severely damaged.
+
+{0} is severely damaged.
+%%%%
+# src: mon-util.cc:5417
+{0} is almost destroyed.
+
+{0} is almost destroyed.
+%%%%
+# src: player.cc (poison)
+You feel sick.
+
+You feel sick.
+%%%%
+# src: player.cc:4825
+You are poisoned.
+
+You are poisoned.
+%%%%
+# src: player.cc:4773
+You are confused.
+
+You are confused.
+%%%%
+# src: player-stats.cc:187
+You feel stronger.
+
+You feel stronger.
+%%%%
+# src: player-stats.cc:187
+You feel smarter.
+
+You feel smarter.
+%%%%
+# src: player-stats.cc:187
+You feel agile.
+
+You feel agile.
+%%%%
+# src: player-stats.cc:210
+You feel weaker.
+
+You feel weaker.
+%%%%
+# src: player-stats.cc:210
+You feel dopey.
+
+You feel dopey.
+%%%%
+# src: player-stats.cc:210
+You feel clumsy.
+
+You feel clumsy.
+%%%%
+# src: player-stats.cc:98
+Your experience leads to an increase in your attributes!
+
+Your experience leads to an increase in your attributes!
+%%%%
+# src: player-stats.cc:98
+Increase (s)trength, (i)ntelligence, or (d)exterity?
+
+Increase (s)trength, (i)ntelligence, or (d)exterity?
+%%%%
+# src: skills.cc:336
+Your {0} skill increases to level {1}!
+
+Your {0} skill increases to level {1}!
+%%%%
+# src: skills.cc:336
+Your {0} skill decreases to level {1}!
+
+Your {0} skill decreases to level {1}!
+%%%%
+# src: skills.cc:336
+Your base {0} skill increases to level {1}!
+
+Your base {0} skill increases to level {1}!
+%%%%
+# src: target
+No target in view!
+
+No target in view!
+%%%%
+# src: describe (feature here)
+There is {0} here.
+
+There is {0} here.
+%%%%
+# src: travel.cc (interlevel prompt)
+Where to? (Tab/Enter - {0}, ? - help)
+
+Where to? (Tab/Enter - {0}, ? - help)
+%%%%

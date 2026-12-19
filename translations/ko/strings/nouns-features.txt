@@ -336,6 +336,16 @@ detected shop or portal
 감지된 상점 또는 차원문
 %%%%
 #ko-verified: 0.35.0
+stone staircase leading down
+
+내려가는 돌계단
+%%%%
+#ko-verified: 0.35.0
+stone staircase leading up
+
+올라가는 돌계단
+%%%%
+#ko-verified: 0.35.0
 escape hatch in the floor
 
 바닥의 탈출 해치

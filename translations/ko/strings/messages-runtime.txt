@@ -1,0 +1,217 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/messages-runtime.txt
+%%%%
+#ko-verified: 0.35.0
+{0} is nearby!
+
+{0:이} 근처에 있다!
+%%%%
+#ko-verified: 0.35.0
+{0} is probably nearby!
+
+{0:이} 근처에 있는 것 같다!
+%%%%
+#ko-verified: 0.35.0
+There are monsters nearby!
+
+근처에 몬스터들이 있다!
+%%%%
+#ko-verified: 0.35.0
+There are probably monsters nearby!
+
+근처에 몬스터들이 있는 것 같다!
+%%%%
+#ko-verified: 0.35.0
+You cannot rest while {0} is nearby.
+
+{0:이} 근처에 있어 쉴 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You cannot rest while monsters are nearby.
+
+근처에 몬스터들이 있어 쉴 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You encounter {0}.
+
+{0:과} 마주쳤다.
+%%%%
+#ko-verified: 0.35.0
+{0} ambushes you!
+
+{0:이} 당신을 기습했다!
+%%%%
+#ko-verified: 0.35.0
+It is wielding {0}.
+
+{0:을} 들고 있다.
+%%%%
+#ko-verified: 0.35.0
+It is wielding {0} and quivering {1}.
+
+{0:을} 들고 {1:을} 발사 준비해 두었다.
+%%%%
+#ko-verified: 0.35.0
+It is quivering {0}.
+
+{0:을} 발사 준비해 두었다.
+%%%%
+#ko-verified: 0.35.0
+You kill {0}!
+
+{0:을} 죽였다!
+%%%%
+#ko-verified: 0.35.0
+You destroy {0}!
+
+{0:을} 파괴했다!
+%%%%
+#ko-verified: 0.35.0
+You blow up {0}!
+
+{0:을} 터뜨렸다!
+%%%%
+#ko-verified: 0.35.0
+You block {0} attack.
+
+{0} 공격을 막아 냈다.
+%%%%
+#ko-verified: 0.35.0
+{0} blocks {1} attack.
+
+{0:이} {1} 공격을 막아 냈다.
+%%%%
+#ko-verified: 0.35.0
+{0} is lightly wounded.
+
+{0:이} 가볍게 다쳤다.
+%%%%
+#ko-verified: 0.35.0
+{0} is moderately wounded.
+
+{0:이} 꽤 다쳤다.
+%%%%
+#ko-verified: 0.35.0
+{0} is heavily wounded.
+
+{0:이} 크게 다쳤다.
+%%%%
+#ko-verified: 0.35.0
+{0} is severely wounded.
+
+{0:이} 심하게 다쳤다.
+%%%%
+#ko-verified: 0.35.0
+{0} is almost dead.
+
+{0:이} 거의 죽어 간다.
+%%%%
+#ko-verified: 0.35.0
+{0} is lightly damaged.
+
+{0:이} 가볍게 손상되었다.
+%%%%
+#ko-verified: 0.35.0
+{0} is moderately damaged.
+
+{0:이} 꽤 손상되었다.
+%%%%
+#ko-verified: 0.35.0
+{0} is heavily damaged.
+
+{0:이} 크게 손상되었다.
+%%%%
+#ko-verified: 0.35.0
+{0} is severely damaged.
+
+{0:이} 심하게 손상되었다.
+%%%%
+#ko-verified: 0.35.0
+{0} is almost destroyed.
+
+{0:이} 거의 부서져 간다.
+%%%%
+#ko-verified: 0.35.0
+You feel sick.
+
+몸이 아프다.
+%%%%
+#ko-verified: 0.35.0
+You are poisoned.
+
+독에 중독되었다.
+%%%%
+#ko-verified: 0.35.0
+You are confused.
+
+혼란스러워졌다.
+%%%%
+#ko-verified: 0.35.0
+You feel stronger.
+
+힘이 세진 느낌이 든다.
+%%%%
+#ko-verified: 0.35.0
+You feel smarter.
+
+똑똑해진 느낌이 든다.
+%%%%
+#ko-verified: 0.35.0
+You feel agile.
+
+민첩해진 느낌이 든다.
+%%%%
+#ko-verified: 0.35.0
+You feel weaker.
+
+힘이 약해진 느낌이 든다.
+%%%%
+#ko-verified: 0.35.0
+You feel dopey.
+
+멍청해진 느낌이 든다.
+%%%%
+#ko-verified: 0.35.0
+You feel clumsy.
+
+둔해진 느낌이 든다.
+%%%%
+#ko-verified: 0.35.0
+Your experience leads to an increase in your attributes!
+
+경험이 쌓여 능력치가 오른다!
+%%%%
+#ko-verified: 0.35.0
+Increase (s)trength, (i)ntelligence, or (d)exterity?
+
+어떤 능력치를 올리겠습니까? 힘(s), 지능(i), 민첩(d)
+%%%%
+#ko-verified: 0.35.0
+Your {0} skill increases to level {1}!
+
+{0} 기술이 {1}레벨로 올랐다!
+%%%%
+#ko-verified: 0.35.0
+Your {0} skill decreases to level {1}!
+
+{0} 기술이 {1}레벨로 내려갔다!
+%%%%
+#ko-verified: 0.35.0
+Your base {0} skill increases to level {1}!
+
+기본 {0} 기술이 {1}레벨로 올랐다!
+%%%%
+#ko-verified: 0.35.0
+No target in view!
+
+시야에 목표가 없다!
+%%%%
+#ko-verified: 0.35.0
+There is {0} here.
+
+여기에 {0:이} 있다.
+%%%%
+#ko-verified: 0.35.0
+Where to? (Tab/Enter - {0}, ? - help)
+
+어디로 가겠습니까? (Tab/Enter - {0}, ? - 도움말)
+%%%%

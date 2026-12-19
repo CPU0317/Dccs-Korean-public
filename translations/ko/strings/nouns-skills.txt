@@ -1,0 +1,132 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/nouns-skills.txt
+%%%%
+#ko-verified: 0.35.0
+fighting
+
+전투
+%%%%
+#ko-verified: 0.35.0
+short blades
+
+단검류
+%%%%
+#ko-verified: 0.35.0
+long blades
+
+장검류
+%%%%
+#ko-verified: 0.35.0
+axes
+
+도끼류
+%%%%
+#ko-verified: 0.35.0
+maces & flails
+
+둔기류
+%%%%
+#ko-verified: 0.35.0
+polearms
+
+장병기
+%%%%
+#ko-verified: 0.35.0
+staves
+
+봉술
+%%%%
+#ko-verified: 0.35.0
+ranged weapons
+
+원거리 무기
+%%%%
+#ko-verified: 0.35.0
+throwing
+
+투척
+%%%%
+#ko-verified: 0.35.0
+armour
+
+갑옷 착용
+%%%%
+#ko-verified: 0.35.0
+dodging
+
+회피술
+%%%%
+#ko-verified: 0.35.0
+stealth
+
+은신술
+%%%%
+#ko-verified: 0.35.0
+shields
+
+방패술
+%%%%
+#ko-verified: 0.35.0
+unarmed combat
+
+맨손 격투
+%%%%
+#ko-verified: 0.35.0
+spellcasting
+
+주문 시전
+%%%%
+#ko-verified: 0.35.0
+summonings
+
+소환 마법
+%%%%
+#ko-verified: 0.35.0
+translocations
+
+공간 마법
+%%%%
+#ko-verified: 0.35.0
+forgecraft
+
+주조 마법
+%%%%
+#ko-verified: 0.35.0
+fire magic
+
+화염 마법
+%%%%
+#ko-verified: 0.35.0
+ice magic
+
+냉기 마법
+%%%%
+#ko-verified: 0.35.0
+air magic
+
+대기 마법
+%%%%
+#ko-verified: 0.35.0
+earth magic
+
+대지 마법
+%%%%
+#ko-verified: 0.35.0
+alchemy
+
+연금술
+%%%%
+#ko-verified: 0.35.0
+invocations
+
+기원술
+%%%%
+#ko-verified: 0.35.0
+evocations
+
+마도구술
+%%%%
+#ko-verified: 0.35.0
+shapeshifting
+
+변신술
+%%%%

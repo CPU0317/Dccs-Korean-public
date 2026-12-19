@@ -186,6 +186,22 @@ int main()
     // a hole that is not a glued suffix still cannot be empty
     EXPECT_EQ(e.translate("Your  meld into your body."), "Your  meld into your body.");
 
+    // --- a trailing hole gives the full stop back to the sentence --------
+    Catalog f;
+    f.load("%%%%\nscroll\n\n두루마리\n%%%%\n", Catalog::table::nouns);
+    f.load("%%%%\nFound {0}\n\n{0:을} 찾았다\n%%%%\n");
+    EXPECT_EQ(resolve_inline_josa(f.translate("Found a scroll.")), "두루마리를 찾았다.");
+    EXPECT_EQ(resolve_inline_josa(f.translate("Found a scroll")), "두루마리를 찾았다");
+
+    // --- several sentences in one message --------------------------------
+    Catalog m2;
+    m2.load("%%%%\nkobold\n\n코볼트\n%%%%\ndagger\n\n단검\n%%%%\n", Catalog::table::nouns);
+    m2.load("%%%%\nYou encounter {0}.\n\n{0:과} 마주쳤다.\n"
+            "%%%%\nIt is wielding {0}.\n\n{0:을} 들고 있다.\n%%%%\n");
+    EXPECT_EQ(resolve_inline_josa(m2.translate("You encounter a kobold. It is wielding a dagger.")),
+              "코볼트와 마주쳤다. 단검을 들고 있다.");
+    EXPECT_EQ(m2.translate("Nothing here. Nothing there."), "Nothing here. Nothing there.");
+
     std::printf("%d/%d checks passed\n", checks - failures, checks);
     return failures ? 1 : 0;
 }

@@ -1,0 +1,133 @@
+# 자동 생성: tools/extract_nouns.py (DCSS 0.35.0 원본 소스)
+# 키 = 관사 없는 영문 소문자 명사. 번역은 translations/ko/strings/ 의 같은 파일에 작성.
+%%%%
+# skills.cc skill_titles
+fighting
+
+Fighting
+%%%%
+# skills.cc skill_titles
+short blades
+
+Short Blades
+%%%%
+# skills.cc skill_titles
+long blades
+
+Long Blades
+%%%%
+# skills.cc skill_titles
+axes
+
+Axes
+%%%%
+# skills.cc skill_titles
+maces & flails
+
+Maces & Flails
+%%%%
+# skills.cc skill_titles
+polearms
+
+Polearms
+%%%%
+# skills.cc skill_titles
+staves
+
+Staves
+%%%%
+# skills.cc skill_titles
+ranged weapons
+
+Ranged Weapons
+%%%%
+# skills.cc skill_titles
+throwing
+
+Throwing
+%%%%
+# skills.cc skill_titles
+armour
+
+Armour
+%%%%
+# skills.cc skill_titles
+dodging
+
+Dodging
+%%%%
+# skills.cc skill_titles
+stealth
+
+Stealth
+%%%%
+# skills.cc skill_titles
+shields
+
+Shields
+%%%%
+# skills.cc skill_titles
+unarmed combat
+
+Unarmed Combat
+%%%%
+# skills.cc skill_titles
+spellcasting
+
+Spellcasting
+%%%%
+# skills.cc skill_titles
+summonings
+
+Summonings
+%%%%
+# skills.cc skill_titles
+translocations
+
+Translocations
+%%%%
+# skills.cc skill_titles
+forgecraft
+
+Forgecraft
+%%%%
+# skills.cc skill_titles
+fire magic
+
+Fire Magic
+%%%%
+# skills.cc skill_titles
+ice magic
+
+Ice Magic
+%%%%
+# skills.cc skill_titles
+air magic
+
+Air Magic
+%%%%
+# skills.cc skill_titles
+earth magic
+
+Earth Magic
+%%%%
+# skills.cc skill_titles
+alchemy
+
+Alchemy
+%%%%
+# skills.cc skill_titles
+invocations
+
+Invocations
+%%%%
+# skills.cc skill_titles
+evocations
+
+Evocations
+%%%%
+# skills.cc skill_titles
+shapeshifting
+
+Shapeshifting
+%%%%

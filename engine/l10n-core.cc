@@ -501,11 +501,44 @@ std::string Catalog::translate_impl(const std::string &msg, int depth) const
         return it->second;
 
     std::vector<std::string> caps;
+    // DCSS-Korean: a hole never spans a sentence break ("a kobold. It is
+    // wielding a dagger"); such messages are translated sentence by sentence.
+    auto spans_sentences = [](const std::vector<std::string> &cs) {
+        for (const std::string &c : cs)
+            for (size_t k = 0; k + 2 < c.size(); ++k)
+                if ((c[k] == '.' || c[k] == '!' || c[k] == '?')
+                    && c[k + 1] == ' '
+                    && isupper(static_cast<unsigned char>(c[k + 2])))
+                {
+                    return true;
+                }
+        return false;
+    };
     auto try_list = [&](const std::vector<size_t> &list, std::string &out) {
         for (size_t i : list)
-            if (match(patterns[i], msg, caps))
+            if (match(patterns[i], msg, caps) && !spans_sentences(caps))
             {
-                out = expand(patterns[i], caps, depth);
+                // DCSS-Korean: a key that ends in a hole ("Found {0}") swallows
+                // the sentence's full stop into the noun phrase. Move it back
+                // to the end of the Korean sentence.
+                const Pattern &pt = patterns[i];
+                bool stop = false;
+                if (pt.literals.back().empty() && !pt.holes.empty())
+                {
+                    std::string &last = caps[pt.holes.back()];
+                    if (last.size() > 1 && last.back() == '.'
+                        && last[last.size() - 2] != '.')
+                    {
+                        last.pop_back();
+                        stop = true;
+                    }
+                }
+                out = expand(pt, caps, depth);
+                if (stop && !out.empty() && out.back() != '.'
+                    && out.back() != '!' && out.back() != '?')
+                {
+                    out += '.';
+                }
                 return true;
             }
         return false;
@@ -526,6 +559,14 @@ std::string Catalog::translate(const std::string &msg) const
 {
     if (msg.empty())
         return msg;
+    // DCSS-Korean: prompts often end in a space ("...dexterity? ").
+    const size_t last = msg.find_last_not_of(' ');
+    if (last != std::string::npos && last + 1 < msg.size())
+    {
+        const std::string trimmed = msg.substr(0, last + 1);
+        const std::string t = translate(trimmed);
+        return t == trimmed ? msg : t + msg.substr(last + 1);
+    }
     // "...!!!" -> try "...." first and put the original run back, so a
     // trailing punctuation hole ("{2}{3}") captures the '.' and not part of
     // the '!' run. DCSS-Korean
@@ -556,7 +597,37 @@ std::string Catalog::translate(const std::string &msg) const
         if (r != alt)
             return r;
     }
-    return msg;
+    // DCSS-Korean: messages assembled from several sentences ("You
+    // encounter a kobold. It is wielding a dagger.") have no key of their
+    // own. Translate each sentence on its own; untranslated ones stay as
+    // they were.
+    std::vector<std::string> parts;
+    size_t start = 0;
+    for (size_t k = 0; k + 2 < msg.size(); ++k)
+    {
+        if ((msg[k] == '.' || msg[k] == '!' || msg[k] == '?')
+            && msg[k + 1] == ' '
+            && isupper(static_cast<unsigned char>(msg[k + 2]))
+            && !(k > 0 && msg[k - 1] == '.'))
+        {
+            parts.push_back(msg.substr(start, k + 1 - start));
+            start = k + 2;
+        }
+    }
+    if (parts.empty())
+        return msg;
+    parts.push_back(msg.substr(start));
+    std::string joined;
+    bool changed = false;
+    for (const std::string &part : parts)
+    {
+        const std::string t = translate(part);
+        changed |= t != part;
+        if (!joined.empty())
+            joined += ' ';
+        joined += t;
+    }
+    return changed ? joined : msg;
 }
 
 std::string Catalog::translate_fragment(const std::string &frag, int depth) const
