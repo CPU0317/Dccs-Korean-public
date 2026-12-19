@@ -308,6 +308,19 @@ int main()
                   "Robin이 rock를 던졌다!");
     }
 
+    {
+        Catalog bk;
+        bk.load("%%%%\nSif Muna\n\n시프 무나\n%%%%\n", Catalog::table::nouns);
+        EXPECT_EQ(bk.translate_item("the 서 of 불꽃 and 얼음"), "불꽃과 얼음의 서");
+        EXPECT_EQ(bk.translate_item("Boris' 연감 of 타오르는 바위"),
+                  "Boris의 타오르는 바위의 연감");
+        EXPECT_EQ(bk.translate_item("Sif Muna's 논고 on 번개"),
+                  "시프 무나의 번개에 관한 논고");
+        EXPECT_EQ(bk.translate_item("Qapeq's 냉기 입문 제Four권"),
+                  "Qapeq의 냉기 입문 제4권");
+        EXPECT_EQ(bk.translate_item("a +0 long sword"), "a +0 long sword");
+    }
+
     // --- {N:noun} holes must translate -----------------------------------
     Catalog nh;
     nh.load("%%%%\ncutter\n\n절단자\n%%%%\n", Catalog::table::nouns);

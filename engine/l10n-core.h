@@ -99,6 +99,10 @@ public:
     // "3 bubbling white potions", "+0 robe (worn)"); unchanged when a part
     // is not in the noun tables.
     std::string translate_item(const std::string &frag) const;
+    // DCSS-Korean: a random spellbook title made of Korean words with the
+    // English glue of randbook.cc ("Boris' 서 of 불꽃 and 얼음" ->
+    // "Boris의 불꽃과 얼음의 서"); empty when it has no Korean.
+    std::string hangul_title(const std::string &title) const;
     // DCSS-Korean: a message that is already Korean (from the translated
     // speech database) but still holds English names substituted at run time
     // ("The orc{이} 외친다!"): each run of ASCII words is replaced by its

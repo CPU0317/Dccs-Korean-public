@@ -218,3 +218,7 @@ strings/messages-religion.txt:you {0} the altar of {1}.
 strings/messages-religion.txt:ashenzari invites you to chain yourself with knowledge{0}.
 strings/messages-travel.txt:{0} {1} the alarm!
 strings/messages.txt:{0} {1} discharges{2}, shocking {3}{4}
+# randbook: "A @book_name@ ... Spells"의 @book_name@은 "@book_noun@ of"(영어 연결어)라 한국어 어순에서는 @book_noun@을 직접 쓴다.
+database/randbook.txt:starting level book
+database/randbook.txt:moderate level book
+database/randbook.txt:_difficult level book owner_

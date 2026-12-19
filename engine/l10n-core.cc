@@ -908,6 +908,60 @@ std::string Catalog::translate_fragment(const std::string &frag, int depth) cons
 }
 
 // DCSS-Korean: see the header.
+std::string Catalog::hangul_title(const std::string &title) const
+{
+    std::string p = title;
+    // owner: "Boris' X", "Sif Muna's X", "보리스's X"
+    std::string owner;
+    for (const char *mark : { "'s ", "' " })
+    {
+        const size_t at = p.find(mark);
+        if (at != std::string::npos && at > 0
+            && p.find(" of ") > at && p.find(" on ") > at)
+        {
+            owner = p.substr(0, at);
+            p = p.substr(at + strlen(mark));
+            break;
+        }
+    }
+    // "A and B" -> "A와 B"
+    auto join = [](std::string x) {
+        for (size_t at; (at = x.find(" and ")) != std::string::npos;)
+            x = attach_josa(x.substr(0, at), "와") + " " + x.substr(at + 5);
+        if (x.compare(0, 4, "the ") == 0)
+            x = x.substr(4);
+        return x;
+    };
+    std::string core;
+    const size_t of = p.find(" of ");
+    const size_t on = p.find(" on ");
+    if (of != std::string::npos && (on == std::string::npos || of < on))
+        core = join(p.substr(of + 4)) + "의 " + p.substr(0, of);
+    else if (on != std::string::npos)
+        core = join(p.substr(on + 4)) + "에 관한 " + p.substr(0, on);
+    else
+        core = join(p);
+    // "제Four권" -> "제4권" (@level@ is filled with an English number word)
+    static const char *const nums[] = { "Zero", "One", "Two", "Three", "Four",
+                                        "Five", "Six", "Seven", "Eight",
+                                        "Nine" };
+    for (int d = 0; d < 10; ++d)
+        for (size_t at; (at = core.find(nums[d])) != std::string::npos;)
+            core.replace(at, strlen(nums[d]), std::to_string(d));
+    if (!has_hangul(core))
+        return "";
+    if (owner.empty())
+        return core;
+    if (!has_hangul(owner))
+    {
+        auto n = nouns_.find(lower(owner));
+        if (n != nouns_.end())
+            owner = n->second;
+    }
+    return owner + "의 " + core;
+}
+
+// DCSS-Korean: see the header.
 std::string Catalog::translate_item(const std::string &frag) const
 {
     auto noun = [this](const std::string &w) -> std::string {
@@ -957,6 +1011,15 @@ std::string Catalog::translate_item(const std::string &frag) const
                     if (!t.empty())
                         return t;
                 }
+        }
+        // DCSS-Korean: random spellbook titles built from Korean word
+        // lists with English glue ("Boris' 서 of 불꽃 and 얼음"); the part
+        // before " of " is Korean, unlike a randart "long sword of 영광".
+        if (has_hangul(p.substr(0, p.find(" of "))))
+        {
+            const std::string t = hangul_title(p);
+            if (!t.empty())
+                return t;
         }
         const size_t lab = p.find(" labelled ");
         if (lab != std::string::npos)
