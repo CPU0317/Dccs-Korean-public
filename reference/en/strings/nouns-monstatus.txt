@@ -1086,3 +1086,18 @@ drag
 
 drag
 %%%%
+# mon-info.cc common_name
+helpless
+
+helpless
+%%%%
+# mon-info.cc common_name
+ghostly
+
+ghostly
+%%%%
+# mon-info.cc common_name
+sensed
+
+sensed
+%%%%

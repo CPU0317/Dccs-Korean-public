@@ -1085,3 +1085,18 @@ drag
 
 끌어당기기
 %%%%
+#ko-verified: 0.35.0
+helpless
+
+무력한
+%%%%
+#ko-verified: 0.35.0
+ghostly
+
+유령 같은
+%%%%
+#ko-verified: 0.35.0
+sensed
+
+감지된
+%%%%

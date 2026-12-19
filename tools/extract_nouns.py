@@ -226,7 +226,8 @@ def item_parts():
     for w in ("bound", "chaotic", "replica", "enchanted", "embroidered", "shiny",
               "dyed", "runed", "glowing", "potion", "scroll", "wand", "ring",
               "amulet", "book", "manual", "staff", "(weapon)", "(offhand)",
-              "(worn)", "(quivered)", "(curse)", "parchment"):
+              "(worn)", "(quivered)", "(curse)", "parchment",
+              "clear"):  # potion colour kept under TAG_MAJOR_VERSION 34
         add(d, w, "item-name.cc name_aux")
     return d
 
@@ -243,6 +244,10 @@ def misc_nouns():
         add(d, w, "item-name.cc corpse")
     add(d, "unarmed", "newgame.cc weapon choice")
     add(d, "something", "mon-util.cc unseen monster")
+    # reflexive pronouns ("fails to defend itself"); english.cc
+    for w in ("itself", "himself", "herself", "yourself", "themself",
+              "themselves"):
+        add(d, w, "english.cc reflexive pronoun")
     # monster projectiles and a few names built in code
     for w in ("sling bullet", "arrow", "bolt", "needle", "stream of webbing",
               "gold piece", "open gate", "large rock"):
@@ -273,6 +278,10 @@ def mon_status():
         for lit in re.findall(r'"([^"]*)"', row):
             if lit:
                 add(d, lit, "mon-info.cc equipment")
+    # Name prefixes ("helpless goblin", "ghostly orc") from common_name().
+    body = func_body(text, "string monster_info::common_name(")
+    for lit in re.findall(r'ss << "([a-z]+) ";', body):
+        add(d, lit, "mon-info.cc common_name")
     return d
 
 
@@ -325,6 +334,19 @@ def god_titles():
     i = text.index("static const char *divine_title[][8]")
     for lit in re.findall(r'"([^"]+)"', text[i:text.index("};", i)]):
         add(d, lit, "describe-god.cc divine_title")
+    return d
+
+
+def cloud_names():
+    """Cloud names ("a cloud of blazing flames"), terse and verbose."""
+    d = OrderedDict()
+    text = (SRC / "cloud.cc").read_text(encoding="utf-8")
+    start = text.index("static const cloud_data clouds[]")
+    body = text[start:text.index("};", start)]
+    for m in re.finditer(r'\{\s*"([^"]+)",\s*(?:"([^"]+)"|nullptr)', body):
+        for lit in m.groups():
+            if lit and lit != "?":
+                add(d, lit, "cloud.cc clouds[]")
     return d
 
 
@@ -385,6 +407,7 @@ def main():
                      ("nouns-abilities.txt", abilities),
                      ("nouns-godtitles.txt", god_titles),
                      ("nouns-shops.txt", shop_types),
+                     ("nouns-clouds.txt", cloud_names),
                      ("nouns-keyhelp.txt", keyhelp)):
         d = OrderedDict((k, v) for k, v in fn().items() if k not in seen)
         seen.update(d)

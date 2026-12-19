@@ -46,6 +46,36 @@ something
 무언가
 %%%%
 #ko-verified: 0.35.0
+itself
+
+자신
+%%%%
+#ko-verified: 0.35.0
+himself
+
+자신
+%%%%
+#ko-verified: 0.35.0
+herself
+
+자신
+%%%%
+#ko-verified: 0.35.0
+yourself
+
+자신
+%%%%
+#ko-verified: 0.35.0
+themself
+
+자신
+%%%%
+#ko-verified: 0.35.0
+themselves
+
+자신들
+%%%%
+#ko-verified: 0.35.0
 sling bullet
 
 슬링 탄환

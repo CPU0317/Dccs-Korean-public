@@ -30,3 +30,11 @@ Your shopping list is now empty.
 
 쇼핑 목록이 비었다.
 %%%%
+an entrance to {0}'s {1:noun}
+
+{0}의 {1} 입구
+%%%%
+the entrance to {0}'s {1:noun}
+
+{0}의 {1} 입구
+%%%%

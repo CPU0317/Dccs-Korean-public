@@ -460,3 +460,415 @@ It is wielding {0}, and carrying {1}.
 
 {0:이} {1:을} 내려놓았다.
 %%%%
+You are in a cloud of {0}!
+
+{0} 구름 속에 있다!
+%%%%
+There is a lethal amount of poison in your body!
+
+몸에 치명적인 양의 독이 퍼져 있다!
+%%%%
+You are contaminated with a potentially lethal amount of magic!
+
+치명적일 수 있는 양의 마력에 오염되어 있다!
+%%%%
+You are on fire!
+
+몸에 불이 붙어 있다!
+%%%%
+You are being drained by your emergency flight!
+
+비상 비행으로 힘이 빠져나가고 있다!
+%%%%
+you are in a cloud of {0}
+
+{0} 구름 속에 있다
+%%%%
+there is a lethal amount of poison in your body
+
+몸에 치명적인 양의 독이 퍼져 있다
+%%%%
+you are contaminated with a potentially lethal amount of magic
+
+치명적일 수 있는 양의 마력에 오염되어 있다
+%%%%
+you are on fire
+
+몸에 불이 붙어 있다
+%%%%
+you are being drained by your emergency flight
+
+비상 비행으로 힘이 빠져나가고 있다
+%%%%
+Spend multiple turns changing equipment while {0}?
+
+지금 {0}. 그래도 여러 턴에 걸쳐 장비를 바꾸겠습니까?
+%%%%
+You throw {0}.
+
+{0:을} 던졌다.
+%%%%
+You throw {0} into the darkness.
+
+어둠 속으로 {0:을} 던졌다.
+%%%%
+You throw a salvo of {0}.
+
+{0:을} 연달아 던졌다.
+%%%%
+You throw a salvo of {0} into the darkness.
+
+어둠 속으로 {0:을} 연달아 던졌다.
+%%%%
+You shoot {0}.
+
+{0:을} 쐈다.
+%%%%
+You shoot {0} into the darkness.
+
+어둠 속으로 {0:을} 쐈다.
+%%%%
+You shoot a salvo of {0}.
+
+{0:을} 연달아 쐈다.
+%%%%
+You shoot a salvo of {0} into the darkness.
+
+어둠 속으로 {0:을} 연달아 쐈다.
+%%%%
+{0} throws {1} at you!
+
+{0:이} {1:을} 당신에게 던졌다!
+%%%%
+{0} throws {1} at {2}!
+
+{0:이} {1:을} {2}에게 던졌다!
+%%%%
+{0} throws {1} out of sight!
+
+{0:이} {1:을} 보이지 않는 곳으로 던졌다!
+%%%%
+You begin with the following items: {0}.
+
+시작 장비: {0}.
+%%%%
+You begin with the following spell memorised: {0}.
+
+시작 시 기억한 주문: {0}.
+%%%%
+You begin with the following spells memorised: {0}.
+
+시작 시 기억한 주문: {0}.
+%%%%
+You begin with the following spells available to memorise: {0}.
+
+시작 시 익힐 수 있는 주문: {0}.
+%%%%
+You begin with the following items: {0}; and the following spell memorised: {1}.
+
+시작 장비: {0}. 기억한 주문: {1}.
+%%%%
+You begin with the following items: {0}; and the following spells memorised: {1}.
+
+시작 장비: {0}. 기억한 주문: {1}.
+%%%%
+You begin with the following items: {0}; and the following spells available to memorise: {1}.
+
+시작 장비: {0}. 익힐 수 있는 주문: {1}.
+%%%%
+You begin with the following spell memorised: {0}; and the following spells available to memorise: {1}.
+
+시작 시 기억한 주문: {0}. 익힐 수 있는 주문: {1}.
+%%%%
+You begin with the following items: {0}; and the following spell memorised: {1}; and the following spells available to memorise: {2}.
+
+시작 장비: {0}. 기억한 주문: {1}. 익힐 수 있는 주문: {2}.
+%%%%
+He is wielding {0}.
+
+{0:을} 들고 있다.
+%%%%
+She is wielding {0}.
+
+{0:을} 들고 있다.
+%%%%
+They are wielding {0}.
+
+{0:을} 들고 있다.
+%%%%
+{0} is wielding {1}.
+
+{0:은} {1:을} 들고 있다.
+%%%%
+It is wearing {0}.
+
+{0:을} 착용하고 있다.
+%%%%
+He is wearing {0}.
+
+{0:을} 착용하고 있다.
+%%%%
+She is wearing {0}.
+
+{0:을} 착용하고 있다.
+%%%%
+They are wearing {0}.
+
+{0:을} 착용하고 있다.
+%%%%
+{0} is wearing {1}.
+
+{0:은} {1:을} 착용하고 있다.
+%%%%
+He is quivering {0}.
+
+{0:을} 발사할 준비를 하고 있다.
+%%%%
+She is quivering {0}.
+
+{0:을} 발사할 준비를 하고 있다.
+%%%%
+They are quivering {0}.
+
+{0:을} 발사할 준비를 하고 있다.
+%%%%
+{0} is quivering {1}.
+
+{0:은} {1:을} 발사할 준비를 하고 있다.
+%%%%
+It is carrying {0}.
+
+{0:을} 지니고 있다.
+%%%%
+He is carrying {0}.
+
+{0:을} 지니고 있다.
+%%%%
+She is carrying {0}.
+
+{0:을} 지니고 있다.
+%%%%
+They are carrying {0}.
+
+{0:을} 지니고 있다.
+%%%%
+{0} is carrying {1}.
+
+{0:은} {1:을} 지니고 있다.
+%%%%
+It is wielding {0} and wearing {1}.
+
+{0:을} 들고 {1:을} 착용하고 있다.
+%%%%
+He is wielding {0} and wearing {1}.
+
+{0:을} 들고 {1:을} 착용하고 있다.
+%%%%
+She is wielding {0} and wearing {1}.
+
+{0:을} 들고 {1:을} 착용하고 있다.
+%%%%
+They are wielding {0} and wearing {1}.
+
+{0:을} 들고 {1:을} 착용하고 있다.
+%%%%
+{0} is wielding {1} and wearing {2}.
+
+{0:은} {1:을} 들고 {2:을} 착용하고 있다.
+%%%%
+He is wielding {0} and quivering {1}.
+
+{0:을} 들고 {1:을} 발사할 준비를 하고 있다.
+%%%%
+She is wielding {0} and quivering {1}.
+
+{0:을} 들고 {1:을} 발사할 준비를 하고 있다.
+%%%%
+They are wielding {0} and quivering {1}.
+
+{0:을} 들고 {1:을} 발사할 준비를 하고 있다.
+%%%%
+{0} is wielding {1} and quivering {2}.
+
+{0:은} {1:을} 들고 {2:을} 발사할 준비를 하고 있다.
+%%%%
+He is wielding {0} and carrying {1}.
+
+{0:을} 들고 {1:을} 지니고 있다.
+%%%%
+She is wielding {0} and carrying {1}.
+
+{0:을} 들고 {1:을} 지니고 있다.
+%%%%
+They are wielding {0} and carrying {1}.
+
+{0:을} 들고 {1:을} 지니고 있다.
+%%%%
+{0} is wielding {1} and carrying {2}.
+
+{0:은} {1:을} 들고 {2:을} 지니고 있다.
+%%%%
+It is wearing {0} and quivering {1}.
+
+{0:을} 착용하고 {1:을} 발사할 준비를 하고 있다.
+%%%%
+He is wearing {0} and quivering {1}.
+
+{0:을} 착용하고 {1:을} 발사할 준비를 하고 있다.
+%%%%
+She is wearing {0} and quivering {1}.
+
+{0:을} 착용하고 {1:을} 발사할 준비를 하고 있다.
+%%%%
+They are wearing {0} and quivering {1}.
+
+{0:을} 착용하고 {1:을} 발사할 준비를 하고 있다.
+%%%%
+{0} is wearing {1} and quivering {2}.
+
+{0:은} {1:을} 착용하고 {2:을} 발사할 준비를 하고 있다.
+%%%%
+It is wearing {0} and carrying {1}.
+
+{0:을} 착용하고 {1:을} 지니고 있다.
+%%%%
+He is wearing {0} and carrying {1}.
+
+{0:을} 착용하고 {1:을} 지니고 있다.
+%%%%
+She is wearing {0} and carrying {1}.
+
+{0:을} 착용하고 {1:을} 지니고 있다.
+%%%%
+They are wearing {0} and carrying {1}.
+
+{0:을} 착용하고 {1:을} 지니고 있다.
+%%%%
+{0} is wearing {1} and carrying {2}.
+
+{0:은} {1:을} 착용하고 {2:을} 지니고 있다.
+%%%%
+It is quivering {0} and carrying {1}.
+
+{0:을} 발사할 준비를 하고 {1:을} 지니고 있다.
+%%%%
+He is quivering {0} and carrying {1}.
+
+{0:을} 발사할 준비를 하고 {1:을} 지니고 있다.
+%%%%
+She is quivering {0} and carrying {1}.
+
+{0:을} 발사할 준비를 하고 {1:을} 지니고 있다.
+%%%%
+They are quivering {0} and carrying {1}.
+
+{0:을} 발사할 준비를 하고 {1:을} 지니고 있다.
+%%%%
+{0} is quivering {1} and carrying {2}.
+
+{0:은} {1:을} 발사할 준비를 하고 {2:을} 지니고 있다.
+%%%%
+It is wielding {0}, wearing {1} and quivering {2}.
+
+{0:을} 들고 {1:을} 착용하고 {2:을} 발사할 준비를 하고 있다.
+%%%%
+He is wielding {0}, wearing {1} and quivering {2}.
+
+{0:을} 들고 {1:을} 착용하고 {2:을} 발사할 준비를 하고 있다.
+%%%%
+She is wielding {0}, wearing {1} and quivering {2}.
+
+{0:을} 들고 {1:을} 착용하고 {2:을} 발사할 준비를 하고 있다.
+%%%%
+They are wielding {0}, wearing {1} and quivering {2}.
+
+{0:을} 들고 {1:을} 착용하고 {2:을} 발사할 준비를 하고 있다.
+%%%%
+{0} is wielding {1}, wearing {2} and quivering {3}.
+
+{0:은} {1:을} 들고 {2:을} 착용하고 {3:을} 발사할 준비를 하고 있다.
+%%%%
+It is wielding {0}, wearing {1} and carrying {2}.
+
+{0:을} 들고 {1:을} 착용하고 {2:을} 지니고 있다.
+%%%%
+He is wielding {0}, wearing {1} and carrying {2}.
+
+{0:을} 들고 {1:을} 착용하고 {2:을} 지니고 있다.
+%%%%
+She is wielding {0}, wearing {1} and carrying {2}.
+
+{0:을} 들고 {1:을} 착용하고 {2:을} 지니고 있다.
+%%%%
+They are wielding {0}, wearing {1} and carrying {2}.
+
+{0:을} 들고 {1:을} 착용하고 {2:을} 지니고 있다.
+%%%%
+{0} is wielding {1}, wearing {2} and carrying {3}.
+
+{0:은} {1:을} 들고 {2:을} 착용하고 {3:을} 지니고 있다.
+%%%%
+It is wielding {0}, quivering {1} and carrying {2}.
+
+{0:을} 들고 {1:을} 발사할 준비를 하고 {2:을} 지니고 있다.
+%%%%
+He is wielding {0}, quivering {1} and carrying {2}.
+
+{0:을} 들고 {1:을} 발사할 준비를 하고 {2:을} 지니고 있다.
+%%%%
+She is wielding {0}, quivering {1} and carrying {2}.
+
+{0:을} 들고 {1:을} 발사할 준비를 하고 {2:을} 지니고 있다.
+%%%%
+They are wielding {0}, quivering {1} and carrying {2}.
+
+{0:을} 들고 {1:을} 발사할 준비를 하고 {2:을} 지니고 있다.
+%%%%
+{0} is wielding {1}, quivering {2} and carrying {3}.
+
+{0:은} {1:을} 들고 {2:을} 발사할 준비를 하고 {3:을} 지니고 있다.
+%%%%
+It is wearing {0}, quivering {1} and carrying {2}.
+
+{0:을} 착용하고 {1:을} 발사할 준비를 하고 {2:을} 지니고 있다.
+%%%%
+He is wearing {0}, quivering {1} and carrying {2}.
+
+{0:을} 착용하고 {1:을} 발사할 준비를 하고 {2:을} 지니고 있다.
+%%%%
+She is wearing {0}, quivering {1} and carrying {2}.
+
+{0:을} 착용하고 {1:을} 발사할 준비를 하고 {2:을} 지니고 있다.
+%%%%
+They are wearing {0}, quivering {1} and carrying {2}.
+
+{0:을} 착용하고 {1:을} 발사할 준비를 하고 {2:을} 지니고 있다.
+%%%%
+{0} is wearing {1}, quivering {2} and carrying {3}.
+
+{0:은} {1:을} 착용하고 {2:을} 발사할 준비를 하고 {3:을} 지니고 있다.
+%%%%
+It is wielding {0}, wearing {1}, quivering {2} and carrying {3}.
+
+{0:을} 들고 {1:을} 착용하고 {2:을} 발사할 준비를 하고 {3:을} 지니고 있다.
+%%%%
+He is wielding {0}, wearing {1}, quivering {2} and carrying {3}.
+
+{0:을} 들고 {1:을} 착용하고 {2:을} 발사할 준비를 하고 {3:을} 지니고 있다.
+%%%%
+She is wielding {0}, wearing {1}, quivering {2} and carrying {3}.
+
+{0:을} 들고 {1:을} 착용하고 {2:을} 발사할 준비를 하고 {3:을} 지니고 있다.
+%%%%
+They are wielding {0}, wearing {1}, quivering {2} and carrying {3}.
+
+{0:을} 들고 {1:을} 착용하고 {2:을} 발사할 준비를 하고 {3:을} 지니고 있다.
+%%%%
+{0} is wielding {1}, wearing {2}, quivering {3} and carrying {4}.
+
+{0:은} {1:을} 들고 {2:을} 착용하고 {3:을} 발사할 준비를 하고 {4:을} 지니고 있다.
+%%%%
+A malevolent force fills {0}...
+
+악의에 찬 힘이 {0}에 가득하다...
+%%%%

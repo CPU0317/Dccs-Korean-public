@@ -298,6 +298,16 @@ int main()
     EXPECT_EQ(it.translate("You see here an iron wand."),
               "여기에 철 마법봉이 있다.");
 
+    {
+        Catalog bang;
+        bang.load("%%%%\n{0} throws {1}.\n\n{0:이} {1:을} 던졌다.\n%%%%\n"
+                  "{0} throws {1} at you!\n\n{0:이} {1:을} 당신에게 던졌다!\n%%%%\n");
+        EXPECT_EQ(bang.translate("Robin throws a rock at you!"),
+                  "Robin이 rock를 당신에게 던졌다!");
+        EXPECT_EQ(bang.translate("Robin throws a rock!"),
+                  "Robin이 rock를 던졌다!");
+    }
+
     // --- {N:noun} holes must translate -----------------------------------
     Catalog nh;
     nh.load("%%%%\ncutter\n\n절단자\n%%%%\n", Catalog::table::nouns);

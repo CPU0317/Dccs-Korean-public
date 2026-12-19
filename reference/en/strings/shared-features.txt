@@ -1,0 +1,47 @@
+# 수동 작성: 지형 설명 뒤에 붙는 상태(directn.cc). 메시지와 화면 양쪽에 쓰인다.
+%%%%
+# src: directn.cc covering_description
+{0}, spattered with blood
+
+{0}, spattered with blood
+%%%%
+# src: directn.cc covering_description
+{0}, covered with ice
+
+{0}, covered with ice
+%%%%
+# src: directn.cc covering_description
+{0}, temporary
+
+{0}, temporary
+%%%%
+# src: directn.cc covering_description
+{0}, temporary, spattered with blood
+
+{0}, temporary, spattered with blood
+%%%%
+# src: directn.cc covering_description
+{0}, covered with ice, spattered with blood
+
+{0}, covered with ice, spattered with blood
+%%%%
+# src: directn.cc covering_description
+{0}, awoken (hostile)
+
+{0}, awoken (hostile)
+%%%%
+# src: directn.cc covering_description
+{0}, awoken (friendly)
+
+{0}, awoken (friendly)
+%%%%
+# src: directn.cc covering_description
+{0}, awoken (hostile), spattered with blood
+
+{0}, awoken (hostile), spattered with blood
+%%%%
+# src: directn.cc covering_description
+{0}, awoken (friendly), spattered with blood
+
+{0}, awoken (friendly), spattered with blood
+%%%%

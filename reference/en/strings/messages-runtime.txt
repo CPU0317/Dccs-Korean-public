@@ -461,3 +461,518 @@ It is wielding {0}, and carrying {1}.
 
 {0} unwields {1}.
 %%%%
+# src: nearby-danger.cc:244
+You are in a cloud of {0}!
+
+You are in a cloud of {0}!
+%%%%
+# src: nearby-danger.cc:248
+There is a lethal amount of poison in your body!
+
+There is a lethal amount of poison in your body!
+%%%%
+# src: nearby-danger.cc:251
+You are contaminated with a potentially lethal amount of magic!
+
+You are contaminated with a potentially lethal amount of magic!
+%%%%
+# src: nearby-danger.cc:254
+You are on fire!
+
+You are on fire!
+%%%%
+# src: nearby-danger.cc:257
+You are being drained by your emergency flight!
+
+You are being drained by your emergency flight!
+%%%%
+# src: nearby-danger.cc:244
+you are in a cloud of {0}
+
+you are in a cloud of {0}
+%%%%
+# src: nearby-danger.cc:248
+there is a lethal amount of poison in your body
+
+there is a lethal amount of poison in your body
+%%%%
+# src: nearby-danger.cc:251
+you are contaminated with a potentially lethal amount of magic
+
+you are contaminated with a potentially lethal amount of magic
+%%%%
+# src: nearby-danger.cc:254
+you are on fire
+
+you are on fire
+%%%%
+# src: nearby-danger.cc:257
+you are being drained by your emergency flight
+
+you are being drained by your emergency flight
+%%%%
+# src: item-use.cc:1338
+Spend multiple turns changing equipment while {0}?
+
+Spend multiple turns changing equipment while {0}?
+%%%%
+# src: throw.cc:864
+You throw {0}.
+
+You throw {0}.
+%%%%
+# src: throw.cc:864
+You throw {0} into the darkness.
+
+You throw {0} into the darkness.
+%%%%
+# src: throw.cc:860
+You throw a salvo of {0}.
+
+You throw a salvo of {0}.
+%%%%
+# src: throw.cc:860
+You throw a salvo of {0} into the darkness.
+
+You throw a salvo of {0} into the darkness.
+%%%%
+# src: throw.cc:864
+You shoot {0}.
+
+You shoot {0}.
+%%%%
+# src: throw.cc:864
+You shoot {0} into the darkness.
+
+You shoot {0} into the darkness.
+%%%%
+# src: throw.cc:860
+You shoot a salvo of {0}.
+
+You shoot a salvo of {0}.
+%%%%
+# src: throw.cc:860
+You shoot a salvo of {0} into the darkness.
+
+You shoot a salvo of {0} into the darkness.
+%%%%
+# src: mon-cast.cc:9507
+{0} throws {1} at you!
+
+{0} throws {1} at you!
+%%%%
+# src: mon-cast.cc:9507
+{0} throws {1} at {2}!
+
+{0} throws {1} at {2}!
+%%%%
+# src: mon-cast.cc:9507
+{0} throws {1} out of sight!
+
+{0} throws {1} out of sight!
+%%%%
+# src: main.cc:690
+You begin with the following items: {0}.
+
+You begin with the following items: {0}.
+%%%%
+# src: main.cc:690
+You begin with the following spell memorised: {0}.
+
+You begin with the following spell memorised: {0}.
+%%%%
+# src: main.cc:690
+You begin with the following spells memorised: {0}.
+
+You begin with the following spells memorised: {0}.
+%%%%
+# src: main.cc:690
+You begin with the following spells available to memorise: {0}.
+
+You begin with the following spells available to memorise: {0}.
+%%%%
+# src: main.cc:690
+You begin with the following items: {0}; and the following spell memorised: {1}.
+
+You begin with the following items: {0}; and the following spell memorised: {1}.
+%%%%
+# src: main.cc:690
+You begin with the following items: {0}; and the following spells memorised: {1}.
+
+You begin with the following items: {0}; and the following spells memorised: {1}.
+%%%%
+# src: main.cc:690
+You begin with the following items: {0}; and the following spells available to memorise: {1}.
+
+You begin with the following items: {0}; and the following spells available to memorise: {1}.
+%%%%
+# src: main.cc:690
+You begin with the following spell memorised: {0}; and the following spells available to memorise: {1}.
+
+You begin with the following spell memorised: {0}; and the following spells available to memorise: {1}.
+%%%%
+# src: main.cc:690
+You begin with the following items: {0}; and the following spell memorised: {1}; and the following spells available to memorise: {2}.
+
+You begin with the following items: {0}; and the following spell memorised: {1}; and the following spells available to memorise: {2}.
+%%%%
+# src: player-notices.cc:265
+He is wielding {0}.
+
+He is wielding {0}.
+%%%%
+# src: player-notices.cc:265
+She is wielding {0}.
+
+She is wielding {0}.
+%%%%
+# src: player-notices.cc:265
+They are wielding {0}.
+
+They are wielding {0}.
+%%%%
+# src: player-notices.cc:265
+{0} is wielding {1}.
+
+{0} is wielding {1}.
+%%%%
+# src: player-notices.cc:265
+It is wearing {0}.
+
+It is wearing {0}.
+%%%%
+# src: player-notices.cc:265
+He is wearing {0}.
+
+He is wearing {0}.
+%%%%
+# src: player-notices.cc:265
+She is wearing {0}.
+
+She is wearing {0}.
+%%%%
+# src: player-notices.cc:265
+They are wearing {0}.
+
+They are wearing {0}.
+%%%%
+# src: player-notices.cc:265
+{0} is wearing {1}.
+
+{0} is wearing {1}.
+%%%%
+# src: player-notices.cc:265
+He is quivering {0}.
+
+He is quivering {0}.
+%%%%
+# src: player-notices.cc:265
+She is quivering {0}.
+
+She is quivering {0}.
+%%%%
+# src: player-notices.cc:265
+They are quivering {0}.
+
+They are quivering {0}.
+%%%%
+# src: player-notices.cc:265
+{0} is quivering {1}.
+
+{0} is quivering {1}.
+%%%%
+# src: player-notices.cc:265
+It is carrying {0}.
+
+It is carrying {0}.
+%%%%
+# src: player-notices.cc:265
+He is carrying {0}.
+
+He is carrying {0}.
+%%%%
+# src: player-notices.cc:265
+She is carrying {0}.
+
+She is carrying {0}.
+%%%%
+# src: player-notices.cc:265
+They are carrying {0}.
+
+They are carrying {0}.
+%%%%
+# src: player-notices.cc:265
+{0} is carrying {1}.
+
+{0} is carrying {1}.
+%%%%
+# src: player-notices.cc:265
+It is wielding {0} and wearing {1}.
+
+It is wielding {0} and wearing {1}.
+%%%%
+# src: player-notices.cc:265
+He is wielding {0} and wearing {1}.
+
+He is wielding {0} and wearing {1}.
+%%%%
+# src: player-notices.cc:265
+She is wielding {0} and wearing {1}.
+
+She is wielding {0} and wearing {1}.
+%%%%
+# src: player-notices.cc:265
+They are wielding {0} and wearing {1}.
+
+They are wielding {0} and wearing {1}.
+%%%%
+# src: player-notices.cc:265
+{0} is wielding {1} and wearing {2}.
+
+{0} is wielding {1} and wearing {2}.
+%%%%
+# src: player-notices.cc:265
+He is wielding {0} and quivering {1}.
+
+He is wielding {0} and quivering {1}.
+%%%%
+# src: player-notices.cc:265
+She is wielding {0} and quivering {1}.
+
+She is wielding {0} and quivering {1}.
+%%%%
+# src: player-notices.cc:265
+They are wielding {0} and quivering {1}.
+
+They are wielding {0} and quivering {1}.
+%%%%
+# src: player-notices.cc:265
+{0} is wielding {1} and quivering {2}.
+
+{0} is wielding {1} and quivering {2}.
+%%%%
+# src: player-notices.cc:265
+He is wielding {0} and carrying {1}.
+
+He is wielding {0} and carrying {1}.
+%%%%
+# src: player-notices.cc:265
+She is wielding {0} and carrying {1}.
+
+She is wielding {0} and carrying {1}.
+%%%%
+# src: player-notices.cc:265
+They are wielding {0} and carrying {1}.
+
+They are wielding {0} and carrying {1}.
+%%%%
+# src: player-notices.cc:265
+{0} is wielding {1} and carrying {2}.
+
+{0} is wielding {1} and carrying {2}.
+%%%%
+# src: player-notices.cc:265
+It is wearing {0} and quivering {1}.
+
+It is wearing {0} and quivering {1}.
+%%%%
+# src: player-notices.cc:265
+He is wearing {0} and quivering {1}.
+
+He is wearing {0} and quivering {1}.
+%%%%
+# src: player-notices.cc:265
+She is wearing {0} and quivering {1}.
+
+She is wearing {0} and quivering {1}.
+%%%%
+# src: player-notices.cc:265
+They are wearing {0} and quivering {1}.
+
+They are wearing {0} and quivering {1}.
+%%%%
+# src: player-notices.cc:265
+{0} is wearing {1} and quivering {2}.
+
+{0} is wearing {1} and quivering {2}.
+%%%%
+# src: player-notices.cc:265
+It is wearing {0} and carrying {1}.
+
+It is wearing {0} and carrying {1}.
+%%%%
+# src: player-notices.cc:265
+He is wearing {0} and carrying {1}.
+
+He is wearing {0} and carrying {1}.
+%%%%
+# src: player-notices.cc:265
+She is wearing {0} and carrying {1}.
+
+She is wearing {0} and carrying {1}.
+%%%%
+# src: player-notices.cc:265
+They are wearing {0} and carrying {1}.
+
+They are wearing {0} and carrying {1}.
+%%%%
+# src: player-notices.cc:265
+{0} is wearing {1} and carrying {2}.
+
+{0} is wearing {1} and carrying {2}.
+%%%%
+# src: player-notices.cc:265
+It is quivering {0} and carrying {1}.
+
+It is quivering {0} and carrying {1}.
+%%%%
+# src: player-notices.cc:265
+He is quivering {0} and carrying {1}.
+
+He is quivering {0} and carrying {1}.
+%%%%
+# src: player-notices.cc:265
+She is quivering {0} and carrying {1}.
+
+She is quivering {0} and carrying {1}.
+%%%%
+# src: player-notices.cc:265
+They are quivering {0} and carrying {1}.
+
+They are quivering {0} and carrying {1}.
+%%%%
+# src: player-notices.cc:265
+{0} is quivering {1} and carrying {2}.
+
+{0} is quivering {1} and carrying {2}.
+%%%%
+# src: player-notices.cc:265
+It is wielding {0}, wearing {1} and quivering {2}.
+
+It is wielding {0}, wearing {1} and quivering {2}.
+%%%%
+# src: player-notices.cc:265
+He is wielding {0}, wearing {1} and quivering {2}.
+
+He is wielding {0}, wearing {1} and quivering {2}.
+%%%%
+# src: player-notices.cc:265
+She is wielding {0}, wearing {1} and quivering {2}.
+
+She is wielding {0}, wearing {1} and quivering {2}.
+%%%%
+# src: player-notices.cc:265
+They are wielding {0}, wearing {1} and quivering {2}.
+
+They are wielding {0}, wearing {1} and quivering {2}.
+%%%%
+# src: player-notices.cc:265
+{0} is wielding {1}, wearing {2} and quivering {3}.
+
+{0} is wielding {1}, wearing {2} and quivering {3}.
+%%%%
+# src: player-notices.cc:265
+It is wielding {0}, wearing {1} and carrying {2}.
+
+It is wielding {0}, wearing {1} and carrying {2}.
+%%%%
+# src: player-notices.cc:265
+He is wielding {0}, wearing {1} and carrying {2}.
+
+He is wielding {0}, wearing {1} and carrying {2}.
+%%%%
+# src: player-notices.cc:265
+She is wielding {0}, wearing {1} and carrying {2}.
+
+She is wielding {0}, wearing {1} and carrying {2}.
+%%%%
+# src: player-notices.cc:265
+They are wielding {0}, wearing {1} and carrying {2}.
+
+They are wielding {0}, wearing {1} and carrying {2}.
+%%%%
+# src: player-notices.cc:265
+{0} is wielding {1}, wearing {2} and carrying {3}.
+
+{0} is wielding {1}, wearing {2} and carrying {3}.
+%%%%
+# src: player-notices.cc:265
+It is wielding {0}, quivering {1} and carrying {2}.
+
+It is wielding {0}, quivering {1} and carrying {2}.
+%%%%
+# src: player-notices.cc:265
+He is wielding {0}, quivering {1} and carrying {2}.
+
+He is wielding {0}, quivering {1} and carrying {2}.
+%%%%
+# src: player-notices.cc:265
+She is wielding {0}, quivering {1} and carrying {2}.
+
+She is wielding {0}, quivering {1} and carrying {2}.
+%%%%
+# src: player-notices.cc:265
+They are wielding {0}, quivering {1} and carrying {2}.
+
+They are wielding {0}, quivering {1} and carrying {2}.
+%%%%
+# src: player-notices.cc:265
+{0} is wielding {1}, quivering {2} and carrying {3}.
+
+{0} is wielding {1}, quivering {2} and carrying {3}.
+%%%%
+# src: player-notices.cc:265
+It is wearing {0}, quivering {1} and carrying {2}.
+
+It is wearing {0}, quivering {1} and carrying {2}.
+%%%%
+# src: player-notices.cc:265
+He is wearing {0}, quivering {1} and carrying {2}.
+
+He is wearing {0}, quivering {1} and carrying {2}.
+%%%%
+# src: player-notices.cc:265
+She is wearing {0}, quivering {1} and carrying {2}.
+
+She is wearing {0}, quivering {1} and carrying {2}.
+%%%%
+# src: player-notices.cc:265
+They are wearing {0}, quivering {1} and carrying {2}.
+
+They are wearing {0}, quivering {1} and carrying {2}.
+%%%%
+# src: player-notices.cc:265
+{0} is wearing {1}, quivering {2} and carrying {3}.
+
+{0} is wearing {1}, quivering {2} and carrying {3}.
+%%%%
+# src: player-notices.cc:265
+It is wielding {0}, wearing {1}, quivering {2} and carrying {3}.
+
+It is wielding {0}, wearing {1}, quivering {2} and carrying {3}.
+%%%%
+# src: player-notices.cc:265
+He is wielding {0}, wearing {1}, quivering {2} and carrying {3}.
+
+He is wielding {0}, wearing {1}, quivering {2} and carrying {3}.
+%%%%
+# src: player-notices.cc:265
+She is wielding {0}, wearing {1}, quivering {2} and carrying {3}.
+
+She is wielding {0}, wearing {1}, quivering {2} and carrying {3}.
+%%%%
+# src: player-notices.cc:265
+They are wielding {0}, wearing {1}, quivering {2} and carrying {3}.
+
+They are wielding {0}, wearing {1}, quivering {2} and carrying {3}.
+%%%%
+# src: player-notices.cc:265
+{0} is wielding {1}, wearing {2}, quivering {3} and carrying {4}.
+
+{0} is wielding {1}, wearing {2}, quivering {3} and carrying {4}.
+%%%%
+# src: traps.cc:755
+A malevolent force fills {0}...
+
+A malevolent force fills {0}...
+%%%%

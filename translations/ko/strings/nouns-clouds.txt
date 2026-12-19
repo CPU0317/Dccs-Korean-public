@@ -1,0 +1,252 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/nouns-clouds.txt
+%%%%
+#ko-verified: 0.35.0
+flame
+
+불꽃
+%%%%
+#ko-verified: 0.35.0
+blazing flames
+
+이글거리는 불꽃
+%%%%
+#ko-verified: 0.35.0
+noxious fumes
+
+유독 가스
+%%%%
+#ko-verified: 0.35.0
+freezing vapour
+
+얼어붙는 증기
+%%%%
+#ko-verified: 0.35.0
+freezing vapours
+
+얼어붙는 증기
+%%%%
+#ko-verified: 0.35.0
+poison gas
+
+독가스
+%%%%
+#ko-verified: 0.35.0
+black smoke
+
+검은 연기
+%%%%
+#ko-verified: 0.35.0
+grey smoke
+
+회색 연기
+%%%%
+#ko-verified: 0.35.0
+blue smoke
+
+푸른 연기
+%%%%
+#ko-verified: 0.35.0
+purple smoke
+
+보라색 연기
+%%%%
+#ko-verified: 0.35.0
+translocational energy
+
+전이 에너지
+%%%%
+#ko-verified: 0.35.0
+spreading flames
+
+번지는 불꽃
+%%%%
+#ko-verified: 0.35.0
+forest fire
+
+산불
+%%%%
+#ko-verified: 0.35.0
+steam
+
+증기
+%%%%
+#ko-verified: 0.35.0
+cloud of scalding steam
+
+뜨거운 증기 구름
+%%%%
+#ko-verified: 0.35.0
+thick gloom
+
+짙은 어둠
+%%%%
+#ko-verified: 0.35.0
+ink
+
+먹물
+%%%%
+#ko-verified: 0.35.0
+calcifying dust
+
+석회화 먼지
+%%%%
+#ko-verified: 0.35.0
+blessed fire
+
+축복받은 불
+%%%%
+#ko-verified: 0.35.0
+foul pestilence
+
+지독한 역병
+%%%%
+#ko-verified: 0.35.0
+dark miasma
+
+어두운 독기
+%%%%
+#ko-verified: 0.35.0
+thin mist
+
+옅은 안개
+%%%%
+#ko-verified: 0.35.0
+seething chaos
+
+끓어오르는 혼돈
+%%%%
+#ko-verified: 0.35.0
+rain
+
+비
+%%%%
+#ko-verified: 0.35.0
+mutagenic fog
+
+변이 안개
+%%%%
+#ko-verified: 0.35.0
+magical condensation
+
+마력 응결
+%%%%
+#ko-verified: 0.35.0
+whirling frost
+
+휘몰아치는 서리
+%%%%
+#ko-verified: 0.35.0
+sparse dust
+
+옅은 먼지
+%%%%
+#ko-verified: 0.35.0
+spectral mist
+
+유령 안개
+%%%%
+#ko-verified: 0.35.0
+acidic fog
+
+산성 안개
+%%%%
+#ko-verified: 0.35.0
+thunder
+
+천둥
+%%%%
+#ko-verified: 0.35.0
+thunderstorm
+
+뇌우
+%%%%
+#ko-verified: 0.35.0
+excruciating misery
+
+극심한 고통
+%%%%
+#ko-verified: 0.35.0
+white fluffiness
+
+하얀 솜털
+%%%%
+#ko-verified: 0.35.0
+salt
+
+소금
+%%%%
+#ko-verified: 0.35.0
+golden dust
+
+황금빛 먼지
+%%%%
+#ko-verified: 0.35.0
+smouldering embers
+
+연기 나는 불씨
+%%%%
+#ko-verified: 0.35.0
+embers
+
+불씨
+%%%%
+#ko-verified: 0.35.0
+wisps of flame
+
+불꽃 자락
+%%%%
+#ko-verified: 0.35.0
+alcoholic mist
+
+술기운 안개
+%%%%
+#ko-verified: 0.35.0
+blastmotes
+
+폭발 입자
+%%%%
+#ko-verified: 0.35.0
+volatile sparks
+
+불안정한 불똥
+%%%%
+#ko-verified: 0.35.0
+sparks
+
+불똥
+%%%%
+#ko-verified: 0.35.0
+faint pestilence
+
+옅은 역병
+%%%%
+#ko-verified: 0.35.0
+magnetised fragments
+
+자화된 파편
+%%%%
+#ko-verified: 0.35.0
+bats
+
+박쥐 떼
+%%%%
+#ko-verified: 0.35.0
+rust
+
+녹
+%%%%
+#ko-verified: 0.35.0
+glimmer
+
+희미한 빛
+%%%%
+#ko-verified: 0.35.0
+faint frost
+
+옅은 서리
+%%%%
+#ko-verified: 0.35.0
+blinding haze
+
+눈부신 아지랑이
+%%%%

@@ -1,0 +1,253 @@
+# 자동 생성: tools/extract_nouns.py (DCSS 0.35.0 원본 소스)
+# 키 = 관사 없는 영문 소문자 명사. 번역은 translations/ko/strings/ 의 같은 파일에 작성.
+%%%%
+# cloud.cc clouds[]
+flame
+
+flame
+%%%%
+# cloud.cc clouds[]
+blazing flames
+
+blazing flames
+%%%%
+# cloud.cc clouds[]
+noxious fumes
+
+noxious fumes
+%%%%
+# cloud.cc clouds[]
+freezing vapour
+
+freezing vapour
+%%%%
+# cloud.cc clouds[]
+freezing vapours
+
+freezing vapours
+%%%%
+# cloud.cc clouds[]
+poison gas
+
+poison gas
+%%%%
+# cloud.cc clouds[]
+black smoke
+
+black smoke
+%%%%
+# cloud.cc clouds[]
+grey smoke
+
+grey smoke
+%%%%
+# cloud.cc clouds[]
+blue smoke
+
+blue smoke
+%%%%
+# cloud.cc clouds[]
+purple smoke
+
+purple smoke
+%%%%
+# cloud.cc clouds[]
+translocational energy
+
+translocational energy
+%%%%
+# cloud.cc clouds[]
+spreading flames
+
+spreading flames
+%%%%
+# cloud.cc clouds[]
+forest fire
+
+a forest fire
+%%%%
+# cloud.cc clouds[]
+steam
+
+steam
+%%%%
+# cloud.cc clouds[]
+cloud of scalding steam
+
+a cloud of scalding steam
+%%%%
+# cloud.cc clouds[]
+thick gloom
+
+thick gloom
+%%%%
+# cloud.cc clouds[]
+ink
+
+ink
+%%%%
+# cloud.cc clouds[]
+calcifying dust
+
+calcifying dust
+%%%%
+# cloud.cc clouds[]
+blessed fire
+
+blessed fire
+%%%%
+# cloud.cc clouds[]
+foul pestilence
+
+foul pestilence
+%%%%
+# cloud.cc clouds[]
+dark miasma
+
+dark miasma
+%%%%
+# cloud.cc clouds[]
+thin mist
+
+thin mist
+%%%%
+# cloud.cc clouds[]
+seething chaos
+
+seething chaos
+%%%%
+# cloud.cc clouds[]
+rain
+
+rain
+%%%%
+# cloud.cc clouds[]
+mutagenic fog
+
+mutagenic fog
+%%%%
+# cloud.cc clouds[]
+magical condensation
+
+magical condensation
+%%%%
+# cloud.cc clouds[]
+whirling frost
+
+whirling frost
+%%%%
+# cloud.cc clouds[]
+sparse dust
+
+sparse dust
+%%%%
+# cloud.cc clouds[]
+spectral mist
+
+spectral mist
+%%%%
+# cloud.cc clouds[]
+acidic fog
+
+acidic fog
+%%%%
+# cloud.cc clouds[]
+thunder
+
+thunder
+%%%%
+# cloud.cc clouds[]
+thunderstorm
+
+a thunderstorm
+%%%%
+# cloud.cc clouds[]
+excruciating misery
+
+excruciating misery
+%%%%
+# cloud.cc clouds[]
+white fluffiness
+
+white fluffiness
+%%%%
+# cloud.cc clouds[]
+salt
+
+salt
+%%%%
+# cloud.cc clouds[]
+golden dust
+
+golden dust
+%%%%
+# cloud.cc clouds[]
+smouldering embers
+
+smouldering embers
+%%%%
+# cloud.cc clouds[]
+embers
+
+embers
+%%%%
+# cloud.cc clouds[]
+wisps of flame
+
+wisps of flame
+%%%%
+# cloud.cc clouds[]
+alcoholic mist
+
+alcoholic mist
+%%%%
+# cloud.cc clouds[]
+blastmotes
+
+blastmotes
+%%%%
+# cloud.cc clouds[]
+volatile sparks
+
+volatile sparks
+%%%%
+# cloud.cc clouds[]
+sparks
+
+sparks
+%%%%
+# cloud.cc clouds[]
+faint pestilence
+
+faint pestilence
+%%%%
+# cloud.cc clouds[]
+magnetised fragments
+
+magnetised fragments
+%%%%
+# cloud.cc clouds[]
+bats
+
+bats
+%%%%
+# cloud.cc clouds[]
+rust
+
+rust
+%%%%
+# cloud.cc clouds[]
+glimmer
+
+glimmer
+%%%%
+# cloud.cc clouds[]
+faint frost
+
+faint frost
+%%%%
+# cloud.cc clouds[]
+blinding haze
+
+blinding haze
+%%%%

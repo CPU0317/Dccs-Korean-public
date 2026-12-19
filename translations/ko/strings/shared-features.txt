@@ -1,0 +1,38 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/shared-features.txt
+%%%%
+{0}, spattered with blood
+
+피가 튄 {0}
+%%%%
+{0}, covered with ice
+
+얼음으로 덮인 {0}
+%%%%
+{0}, temporary
+
+{0} (일시적)
+%%%%
+{0}, temporary, spattered with blood
+
+피가 튄 {0} (일시적)
+%%%%
+{0}, covered with ice, spattered with blood
+
+피가 튀고 얼음으로 덮인 {0}
+%%%%
+{0}, awoken (hostile)
+
+깨어난 {0} (적대적)
+%%%%
+{0}, awoken (friendly)
+
+깨어난 {0} (우호적)
+%%%%
+{0}, awoken (hostile), spattered with blood
+
+피가 튄 깨어난 {0} (적대적)
+%%%%
+{0}, awoken (friendly), spattered with blood
+
+피가 튄 깨어난 {0} (우호적)
+%%%%

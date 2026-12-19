@@ -119,7 +119,8 @@ private:
                     size_t hole, std::vector<std::string> &caps) const;
     std::string expand(const Pattern &p,
                        const std::vector<std::string> &caps, int depth) const;
-    std::string translate_impl(const std::string &msg, int depth) const;
+    std::string translate_impl(const std::string &msg, int depth,
+                               int *spec = nullptr) const;
 
     std::unordered_map<std::string, std::string> exact;
     std::vector<Pattern> patterns;

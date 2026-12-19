@@ -30,3 +30,13 @@ Your shopping list is now empty.
 
 Your shopping list is now empty.
 %%%%
+# src: shopping.cc shop names and greetings
+an entrance to {0}'s {1:noun}
+
+an entrance to {0}'s {1:noun}
+%%%%
+# src: shopping.cc shop names and greetings
+the entrance to {0}'s {1:noun}
+
+the entrance to {0}'s {1:noun}
+%%%%

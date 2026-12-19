@@ -641,13 +641,18 @@ bool Catalog::nouns_translate(const Pattern &p,
     return true;
 }
 
-std::string Catalog::translate_impl(const std::string &msg, int depth) const
+std::string Catalog::translate_impl(const std::string &msg, int depth,
+                                   int *spec_out) const
 {
     if (msg.empty() || depth > 4)
         return msg;
     auto it = exact.find(msg);
     if (it != exact.end())
+    {
+        if (spec_out)
+            *spec_out = static_cast<int>(msg.size());
         return it->second;
+    }
 
     std::vector<std::string> caps;
     // DCSS-Korean: a hole never spans a sentence break ("a kobold. It is
@@ -709,9 +714,17 @@ std::string Catalog::translate_impl(const std::string &msg, int depth) const
                           && try_list(bf->second, out, 0, spec);
     std::string lout;
     if (try_list(leading, lout, anchored ? spec : 0, lspec))
+    {
+        if (spec_out)
+            *spec_out = lspec;
         return lout;
+    }
     if (anchored)
+    {
+        if (spec_out)
+            *spec_out = spec;
         return out;
+    }
     return msg;
 }
 
@@ -741,6 +754,16 @@ std::string Catalog::translate(const std::string &msg) const
     {
         const std::string run = msg.substr(bang + 1);
         const std::string dotted = msg.substr(0, bang + 1) + ".";
+        // DCSS-Korean: a more specific key that keeps the '!' ("{0} throws
+        // {1} at you!") beats a shorter '.' key ("{0} throws {1}.").
+        if (run.size() == 1)
+        {
+            int sb = -1, sd = -1;
+            const std::string rb = translate_impl(msg, 0, &sb);
+            translate_impl(dotted, 0, &sd);
+            if (rb != msg && sb > sd)
+                return rb;
+        }
         const std::string t = translate(dotted);
         if (t != dotted)
         {

@@ -1040,3 +1040,8 @@ parchment
 
 양피지
 %%%%
+#ko-verified: 0.35.0
+clear
+
+투명한
+%%%%

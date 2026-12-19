@@ -46,6 +46,36 @@ something
 
 something
 %%%%
+# english.cc reflexive pronoun
+itself
+
+itself
+%%%%
+# english.cc reflexive pronoun
+himself
+
+himself
+%%%%
+# english.cc reflexive pronoun
+herself
+
+herself
+%%%%
+# english.cc reflexive pronoun
+yourself
+
+yourself
+%%%%
+# english.cc reflexive pronoun
+themself
+
+themself
+%%%%
+# english.cc reflexive pronoun
+themselves
+
+themselves
+%%%%
 # projectile / built name
 sling bullet
 
