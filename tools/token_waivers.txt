@@ -58,3 +58,15 @@ strings/messages-items.txt:you feel {0}clever all of a sudden.
 strings/messages-items.txt:you feel {0}attractive to monsters.
 strings/messages-items.txt:you feel{0} invigorated.
 strings/messages-items.txt:you become {0}transparent, but the glow from {1} {2} prevents you from becoming completely invisible.
+strings/messages-combat.txt:the bolas wraps around {0} and binds {1} in place!
+strings/messages-combat.txt:{0} seems less certain of {1} magic.
+strings/messages-combat.txt:{0} pins {1} in place with {2} attack.
+strings/messages-combat.txt:you sink your fangs into {0} and drain {1} dry!
+strings/messages-combat.txt:{0} broadcasts a psychic alarm as it {1}.
+strings/messages-combat.txt:{0} is cast back into {1} original reality.
+strings/messages-player.txt:you attempt to bind {0} soul, but {1} is merely a clone!
+strings/messages-player.txt:you grip the centipede bauble in your {0} and it winds around your {1} and fuses with it.
+strings/messages-player.txt:{0} quivers in your {1}.
+strings/messages-player.txt:{0} feels dull in your {1}.
+strings/messages-player.txt:gozag grants {0} a complimentary blessing in exchange for {1} services.
+strings/messages-player.txt:transforming right now would cause you to {0}!

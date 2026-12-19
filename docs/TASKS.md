@@ -20,7 +20,7 @@
 3. [x] #9 설명 DB: 주문·능력·신 — `spells` 411/411, `ability` 156/156, `gods` 82/82
 4. [x] 전투: `strings/verbs-combat.txt` 121/121 → `messages-combat-core.txt` 54/54
 5. [x] #10 첫 화면·이동 메시지 — `messages-ui` 219/219, `messages-travel` 254/254 (+엔진: 소유격 "X's" → "X의")
-6. [ ] #11 나머지 메시지(`messages-*`) — `messages` 210/216·`messages-items` 191/193 완료(너무 일반적인 키 8개는 의도적으로 비움), 설명 DB 나머지(status·monstatus·mutations·features·…), 대사·도움말 DB(`database/*`)
+6. [ ] #11 나머지 메시지(`messages-*`) — `messages` 210/216·`messages-items` 191/193·`messages-combat` 335/410·`messages-player` 487/549 완료(너무 일반적인 키 8개는 의도적으로 비움), 설명 DB 나머지(status·monstatus·mutations·features·…), 대사·도움말 DB(`database/*`)
 7. [ ] UI 문자열 훅: 메뉴 제목·프롬프트·상태창·캐릭터 생성 화면 (`menu.cc`, `output.cc`, `newgame.cc`)
 8. [ ] 아이템·몬스터 이름 조합 한글화 (`item-name.cc`: "+2 단검", 복수형 등)
 9. [ ] 영문 잔존 자동 탐지 (게임 메시지 덤프 기반)

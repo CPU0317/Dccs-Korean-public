@@ -1,0 +1,1677 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/messages-combat.txt
+%%%%
+#ko-verified: 0.35.0
+You catch {0} completely off-guard!
+
+{0:을} 완전히 허를 찔렀다!
+%%%%
+#ko-verified: 0.35.0
+You pounce on the unaware {0}!
+
+방심한 {0:을} 덮쳤다!
+%%%%
+#ko-verified: 0.35.0
+{0} fails to defend {1}.
+
+{0:이} {1:을} 지키지 못했다.
+%%%%
+#ko-verified: 0.35.0
+{0} draws vitality from your wounds!
+
+{0:이} 당신의 상처에서 생명력을 끌어냈다!
+%%%%
+#ko-verified: 0.35.0
+{0} is healed.
+
+{0:이} 치료되었다.
+%%%%
+#ko-verified: 0.35.0
+{0} is completely immune to your confusing touch!
+
+{0}에게는 당신의 혼란의 손길이 전혀 통하지 않는다!
+%%%%
+#ko-verified: 0.35.0
+{0} becomes entangled by vines.
+
+{0:이} 덩굴에 얽혔다.
+%%%%
+#ko-verified: 0.35.0
+You feel devious.
+
+교활해진 기분이다.
+%%%%
+#ko-verified: 0.35.0
+The winds around you quicken.
+
+주위의 바람이 빨라졌다.
+%%%%
+#ko-verified: 0.35.0
+Your autodazzler retaliates!
+
+자동 현혹기가 반격했다!
+%%%%
+#ko-verified: 0.35.0
+Your paragon deflects {0} attack away from you.
+
+모범자가 {0} 공격을 쳐 냈다.
+%%%%
+#ko-verified: 0.35.0
+{0} appears from out of thin air!
+
+{0:이} 허공에서 나타났다!
+%%%%
+#ko-verified: 0.35.0
+You hear a grinding noise.
+
+무언가 가는 소리가 들렸다.
+%%%%
+#ko-verified: 0.35.0
+The damaged grate falls apart.
+
+부서진 쇠창살이 무너져 내렸다.
+%%%%
+#ko-verified: 0.35.0
+{0} begins to grow on the wall!
+
+{0:이} 벽에서 자라기 시작했다!
+%%%%
+#ko-verified: 0.35.0
+{0} appears from out of your range of vision.
+
+{0:이} 시야 밖에서 나타났다.
+%%%%
+#ko-verified: 0.35.0
+{0} completely resists.
+
+{0:이} 완전히 저항했다.
+%%%%
+#ko-verified: 0.35.0
+{0} resists.
+
+{0:이} 저항했다.
+%%%%
+#ko-verified: 0.35.0
+{0} melts!
+
+{0:이} 녹아내렸다!
+%%%%
+#ko-verified: 0.35.0
+{0} is on fire!
+
+{0:이} 불타고 있다!
+%%%%
+#ko-verified: 0.35.0
+{0} is burned terribly!
+
+{0:이} 끔찍한 화상을 입었다!
+%%%%
+#ko-verified: 0.35.0
+{0} is scalded terribly!
+
+{0:이} 끔찍하게 데었다!
+%%%%
+#ko-verified: 0.35.0
+{0} is doused terribly!
+
+{0:이} 물을 흠뻑 뒤집어썼다!
+%%%%
+#ko-verified: 0.35.0
+{0} is chilled terribly!
+
+{0:이} 끔찍하게 얼어붙었다!
+%%%%
+#ko-verified: 0.35.0
+{0} is electrocuted!
+
+{0:이} 감전되었다!
+%%%%
+#ko-verified: 0.35.0
+{0} partially resists.
+
+{0:이} 부분적으로 저항했다.
+%%%%
+#ko-verified: 0.35.0
+The mercury splashes!
+
+수은이 튀었다!
+%%%%
+#ko-verified: 0.35.0
+{0} is drained terribly!
+
+{0:이} 생명력을 끔찍하게 흡수당했다!
+%%%%
+#ko-verified: 0.35.0
+The bolas passes through {0}!
+
+볼라스가 {0:을} 그대로 통과했다!
+%%%%
+#ko-verified: 0.35.0
+The bolas wraps around {0} and binds {1} in place!
+
+볼라스가 {0:을} 휘감아 그 자리에 묶었다!
+%%%%
+#ko-verified: 0.35.0
+{0} is unaffected.
+
+{0:은} 영향을 받지 않았다.
+%%%%
+#ko-verified: 0.35.0
+{0} becomes paralysed!
+
+{0:이} 마비되었다!
+%%%%
+#ko-verified: 0.35.0
+{0} begins to petrify.
+
+{0:이} 석화되기 시작했다.
+%%%%
+#ko-verified: 0.35.0
+{0} struggles to breathe.
+
+{0:이} 숨쉬기 힘들어한다.
+%%%%
+#ko-verified: 0.35.0
+{0} is covered in liquid fire!
+
+{0:이} 액체 불에 뒤덮였다!
+%%%%
+#ko-verified: 0.35.0
+You have difficulty breathing.
+
+숨쉬기가 힘들다.
+%%%%
+#ko-verified: 0.35.0
+{0} life force is offered up.
+
+{0} 생명력이 바쳐졌다.
+%%%%
+#ko-verified: 0.35.0
+...but it dissipates before reaching you.
+
+...하지만 당신에게 닿기 전에 흩어졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} is healed by the life force!
+
+{0:이} 생명력으로 치료되었다!
+%%%%
+#ko-verified: 0.35.0
+Your projectile teleports!
+
+투사체가 순간이동했다!
+%%%%
+#ko-verified: 0.35.0
+The wave splashes down.
+
+물결이 철썩 내려앉았다.
+%%%%
+#ko-verified: 0.35.0
+You hear a splash.
+
+철썩 하는 소리가 들렸다.
+%%%%
+#ko-verified: 0.35.0
+The mud splashes down.
+
+진흙이 철퍽 떨어졌다.
+%%%%
+#ko-verified: 0.35.0
+You hear a sizzling sound!
+
+지글거리는 소리가 들렸다!
+%%%%
+#ko-verified: 0.35.0
+The {0} is repelled.
+
+{0:이} 튕겨 나갔다.
+%%%%
+#ko-verified: 0.35.0
+The {0} misses you.
+
+{0:이} 당신을 빗나갔다.
+%%%%
+#ko-verified: 0.35.0
+Something tries to affect you, but you {0}.
+
+무언가가 당신에게 영향을 주려 했지만, {0}.
+%%%%
+#ko-verified: 0.35.0
+Strange energies course through your body.
+
+이상한 에너지가 온몸을 타고 흐른다.
+%%%%
+#ko-verified: 0.35.0
+This spell isn't strong enough to banish yourself.
+
+이 주문은 자신을 추방할 만큼 강하지 않다.
+%%%%
+#ko-verified: 0.35.0
+Pain shoots through your body!
+
+온몸에 통증이 내달린다!
+%%%%
+#ko-verified: 0.35.0
+You convulse!
+
+경련을 일으켰다!
+%%%%
+#ko-verified: 0.35.0
+Your mind is blasted!
+
+정신이 산산이 부서졌다!
+%%%%
+#ko-verified: 0.35.0
+You feel a momentary urge to oink.
+
+잠시 꿀꿀거리고 싶은 충동이 든다.
+%%%%
+#ko-verified: 0.35.0
+Your teleport is interrupted.
+
+순간이동이 중단되었다.
+%%%%
+#ko-verified: 0.35.0
+You feel yourself grow more vulnerable to poison.
+
+독에 더 취약해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel an ill-omen....
+
+불길한 예감이 든다....
+%%%%
+#ko-verified: 0.35.0
+Your body is warped painfully!
+
+몸이 고통스럽게 뒤틀렸다!
+%%%%
+#ko-verified: 0.35.0
+Software bugs nibble your toes!
+
+소프트웨어 버그가 발가락을 깨문다!
+%%%%
+#ko-verified: 0.35.0
+You feel your light-headedness will last longer.
+
+어지러움이 더 오래갈 것 같다.
+%%%%
+#ko-verified: 0.35.0
+You feel light-headed.
+
+머리가 어질어질하다.
+%%%%
+#ko-verified: 0.35.0
+You feel your inability to drink will last longer.
+
+물약을 마실 수 없는 상태가 더 오래갈 것 같다.
+%%%%
+#ko-verified: 0.35.0
+You feel unable to drink.
+
+물약을 마실 수 없을 것 같다.
+%%%%
+#ko-verified: 0.35.0
+You feel your silence will last longer.
+
+침묵이 더 오래갈 것 같다.
+%%%%
+#ko-verified: 0.35.0
+An unnatural silence engulfs you.
+
+부자연스러운 침묵이 당신을 감쌌다.
+%%%%
+#ko-verified: 0.35.0
+{0} looks more vulnerable to fire.
+
+{0:이} 화염에 더 취약해 보인다.
+%%%%
+#ko-verified: 0.35.0
+You feel your vulnerability to fire will last longer.
+
+화염 취약이 더 오래갈 것 같다.
+%%%%
+#ko-verified: 0.35.0
+Cherry-coloured flames burn away your fire resistance!
+
+체리색 불꽃이 당신의 화염 저항을 태워 버렸다!
+%%%%
+#ko-verified: 0.35.0
+You are skewered in place!
+
+그 자리에 꿰뚫려 고정되었다!
+%%%%
+#ko-verified: 0.35.0
+You are encased in ice.
+
+얼음에 갇혔다.
+%%%%
+#ko-verified: 0.35.0
+A part of your body evaporates into steam!
+
+몸의 일부가 증기로 증발했다!
+%%%%
+#ko-verified: 0.35.0
+{0} shatters and turns to gold!
+
+{0:이} 산산조각 나며 금으로 변했다!
+%%%%
+#ko-verified: 0.35.0
+{0} is frozen into a solid block of ice!
+
+{0:이} 단단한 얼음덩어리로 얼어붙었다!
+%%%%
+#ko-verified: 0.35.0
+{0} is flash-frozen.
+
+{0:이} 순식간에 얼어붙었다.
+%%%%
+#ko-verified: 0.35.0
+{0} fire resistance burns away.
+
+{0} 화염 저항이 타서 없어졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} is paralysed.
+
+{0:이} 마비되었다.
+%%%%
+#ko-verified: 0.35.0
+{0} is blinded.
+
+{0:이} 눈이 멀었다.
+%%%%
+#ko-verified: 0.35.0
+{0} is empowered.
+
+{0:이} 강해졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} is pinned in place!
+
+{0:이} 그 자리에 고정되었다!
+%%%%
+#ko-verified: 0.35.0
+{0} is distracted by the glint of gold.
+
+{0:이} 금빛에 한눈을 팔았다.
+%%%%
+#ko-verified: 0.35.0
+{0} absorbs the {1} as it strikes your slime.
+
+{1:이} 당신의 점액에 닿자 {0:이} 그것을 흡수했다.
+%%%%
+#ko-verified: 0.35.0
+The {0} passes through {1}.
+
+{0:이} {1:을} 통과했다.
+%%%%
+#ko-verified: 0.35.0
+{0} is cursed with the promise of agony.
+
+{0:이} 고뇌의 약속이 담긴 저주에 걸렸다.
+%%%%
+#ko-verified: 0.35.0
+{0} looks drowsy...
+
+{0:이} 졸려 보인다...
+%%%%
+#ko-verified: 0.35.0
+{0} seems to speed up.
+
+{0:이} 빨라진 것 같다.
+%%%%
+#ko-verified: 0.35.0
+{0} seems to grow stronger.
+
+{0:이} 강해진 것 같다.
+%%%%
+#ko-verified: 0.35.0
+{0} surges with doubled vitality!
+
+{0:이} 두 배의 활력으로 넘친다!
+%%%%
+#ko-verified: 0.35.0
+{0} wounds heal themselves!
+
+{0} 상처가 저절로 아물었다!
+%%%%
+#ko-verified: 0.35.0
+{0} is healed somewhat.
+
+{0:이} 조금 치료되었다.
+%%%%
+#ko-verified: 0.35.0
+{0} appears confused.
+
+{0:이} 혼란스러워 보인다.
+%%%%
+#ko-verified: 0.35.0
+{0} falls asleep!
+
+{0:이} 잠들었다!
+%%%%
+#ko-verified: 0.35.0
+{0} is charmed!
+
+{0:이} 매혹되었다!
+%%%%
+#ko-verified: 0.35.0
+{0} is charmed.
+
+{0:이} 매혹되었다.
+%%%%
+#ko-verified: 0.35.0
+{0} is firmly anchored in space.
+
+{0:이} 공간에 단단히 고정되었다.
+%%%%
+#ko-verified: 0.35.0
+{0} grows more vulnerable to poison.
+
+{0:이} 독에 더 취약해졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} suddenly seems more agile.
+
+{0:이} 갑자기 더 날렵해진 것 같다.
+%%%%
+#ko-verified: 0.35.0
+{0} seems less certain of {1} magic.
+
+{0:이} 자신의 마법에 확신을 잃은 것 같다.
+%%%%
+#ko-verified: 0.35.0
+{0} suddenly seems more resistant.
+
+{0:이} 갑자기 저항력이 강해진 것 같다.
+%%%%
+#ko-verified: 0.35.0
+The magic binding {0} to this plane unravels!
+
+{0:을} 이 차원에 묶어 두던 마법이 풀렸다!
+%%%%
+#ko-verified: 0.35.0
+{0} is infested!
+
+{0:이} 벌레로 들끓는다!
+%%%%
+#ko-verified: 0.35.0
+{0} venom grows more potent.
+
+{0} 독이 더 강해졌다.
+%%%%
+#ko-verified: 0.35.0
+A stygian plague fills {0} body.
+
+저승의 역병이 {0} 몸을 가득 채웠다.
+%%%%
+#ko-verified: 0.35.0
+{0} body is warped painfully!
+
+{0} 몸이 고통스럽게 뒤틀렸다!
+%%%%
+#ko-verified: 0.35.0
+By Zin's power, the {0} is contained.
+
+진의 권능으로 {0:이} 억제되었다.
+%%%%
+#ko-verified: 0.35.0
+{0} pins {1} in place with {2} attack.
+
+{0:이} 공격으로 {1:을} 그 자리에 고정했다.
+%%%%
+#ko-verified: 0.35.0
+{0} strikes at {1} from the darkness!
+
+{0:이} 어둠 속에서 {1:을} 공격했다!
+%%%%
+#ko-verified: 0.35.0
+The grapnel guides your strike.
+
+갈고리가 공격을 이끌었다.
+%%%%
+#ko-verified: 0.35.0
+{0} is struck blind by the light.
+
+{0:이} 빛에 눈이 멀었다.
+%%%%
+#ko-verified: 0.35.0
+You are blinded by the light!
+
+빛에 눈이 멀었다!
+%%%%
+#ko-verified: 0.35.0
+You furiously retaliate!
+
+맹렬하게 반격했다!
+%%%%
+#ko-verified: 0.35.0
+{0} is struck blind.
+
+{0:이} 눈이 멀었다.
+%%%%
+#ko-verified: 0.35.0
+You knock {0} out of {1} grip!
+
+{1} 손에서 {0:을} 쳐 냈다!
+%%%%
+#ko-verified: 0.35.0
+You sink your fangs into {0} and drain {1} dry!
+
+{0}에게 송곳니를 박아 피를 남김없이 빨아들였다!
+%%%%
+#ko-verified: 0.35.0
+{0} begins to glow.
+
+{0:이} 빛나기 시작했다.
+%%%%
+#ko-verified: 0.35.0
+{0} glows dangerously bright.
+
+{0:이} 위험할 만큼 밝게 빛난다.
+%%%%
+#ko-verified: 0.35.0
+The last of your unstable energy dissipates and you return to your previous form.
+
+불안정한 에너지가 다 흩어져 이전 모습으로 돌아왔다.
+%%%%
+#ko-verified: 0.35.0
+You feel the transmutational energy in your body is nearly expended.
+
+몸속 변성 에너지가 거의 다 소모된 것이 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+{0} orb emits a pulse of dizzying energy.
+
+{0} 오브가 어지러운 에너지 파동을 내뿜었다.
+%%%%
+#ko-verified: 0.35.0
+Mushrooms sprout behind {0}.
+
+{0} 뒤에서 버섯이 돋아났다.
+%%%%
+#ko-verified: 0.35.0
+A bog forms beneath {0}!
+
+{0} 아래에 늪이 생겼다!
+%%%%
+#ko-verified: 0.35.0
+{0} is engulfed in spores.
+
+{0:이} 포자에 뒤덮였다.
+%%%%
+#ko-verified: 0.35.0
+Your {0} shimmers with wild colours.
+
+당신의 {0:이} 현란한 색으로 일렁인다.
+%%%%
+#ko-verified: 0.35.0
+{0} decays.
+
+{0:이} 썩었다.
+%%%%
+#ko-verified: 0.35.0
+It tastes like {0}.
+
+{0} 맛이 난다.
+%%%%
+#ko-verified: 0.35.0
+Spicy!
+
+맵다!
+%%%%
+#ko-verified: 0.35.0
+You revel in your kill!
+
+사냥의 기쁨을 만끽했다!
+%%%%
+#ko-verified: 0.35.0
+You raise your head to howl, but no sound comes out.
+
+고개를 들어 포효하려 했지만 아무 소리도 나오지 않았다.
+%%%%
+#ko-verified: 0.35.0
+You let out a blood-chilling howl!
+
+피가 얼어붙는 포효를 내질렀다!
+%%%%
+#ko-verified: 0.35.0
+{0} freezes in fear!
+
+{0:이} 공포에 얼어붙었다!
+%%%%
+#ko-verified: 0.35.0
+{0} prevents your attack.
+
+{0:이} 당신의 공격을 막았다.
+%%%%
+#ko-verified: 0.35.0
+You attempt to attack {0}, but flinch away in fear!
+
+{0:을} 공격하려 했지만, 겁에 질려 움찔 물러섰다!
+%%%%
+#ko-verified: 0.35.0
+Your {0} misses {1}.
+
+당신의 {0:이} {1:을} 빗나갔다.
+%%%%
+#ko-verified: 0.35.0
+You sap {0} willpower!
+
+{0} 의지력을 빼앗았다!
+%%%%
+#ko-verified: 0.35.0
+You feel invigorated.
+
+기운이 솟는다.
+%%%%
+#ko-verified: 0.35.0
+Your blow resonates through {0}.
+
+당신의 일격이 {0:을} 울렸다.
+%%%%
+#ko-verified: 0.35.0
+{0} fire resistance is stripped away!
+
+{0} 화염 저항이 벗겨졌다!
+%%%%
+#ko-verified: 0.35.0
+The flame cauterises the wound!
+
+불꽃이 상처를 지졌다!
+%%%%
+#ko-verified: 0.35.0
+{0} grows two more!
+
+{0:이} 두 개 더 자라났다!
+%%%%
+#ko-verified: 0.35.0
+{0} is burned by acid!
+
+{0:이} 산에 데었다!
+%%%%
+#ko-verified: 0.35.0
+You draw in some of the released energy.
+
+방출된 에너지 일부를 빨아들였다.
+%%%%
+#ko-verified: 0.35.0
+{0} poisons {1}!
+
+{0:이} {1}에게 독을 걸었다!
+%%%%
+#ko-verified: 0.35.0
+Your divine stamina protects you from poison!
+
+신성한 체력이 독으로부터 당신을 지켰다!
+%%%%
+#ko-verified: 0.35.0
+A spider bursts forth from the wound!
+
+상처에서 거미가 튀어나왔다!
+%%%%
+#ko-verified: 0.35.0
+Faint brimstone surges around {0}!
+
+{0} 주위로 희미한 유황 기운이 솟구쳤다!
+%%%%
+#ko-verified: 0.35.0
+{0} enters a blood-rage!
+
+{0:이} 피의 분노에 빠졌다!
+%%%%
+#ko-verified: 0.35.0
+{0} tastes blood and grows stronger!
+
+{0:이} 피 맛을 보고 더 강해졌다!
+%%%%
+#ko-verified: 0.35.0
+{0} protects your body from unnatural transformation!
+
+{0:이} 부자연스러운 변신으로부터 당신의 몸을 지켰다!
+%%%%
+#ko-verified: 0.35.0
+{0} vents fumes.
+
+{0:이} 연기를 뿜었다.
+%%%%
+#ko-verified: 0.35.0
+Your doom draws closer.
+
+파멸이 다가온다.
+%%%%
+#ko-verified: 0.35.0
+{0} is burned by your cloak of flames.
+
+{0:이} 당신의 불꽃 망토에 데었다.
+%%%%
+#ko-verified: 0.35.0
+{0} is very cold.
+
+{0:이} 몹시 차갑다.
+%%%%
+#ko-verified: 0.35.0
+The eyeballs on your body gaze at {0}.
+
+몸에 붙은 눈알들이 {0:을} 응시한다.
+%%%%
+#ko-verified: 0.35.0
+{0} is struck by your spines.
+
+{0:이} 당신의 가시에 찔렸다.
+%%%%
+#ko-verified: 0.35.0
+{0} is struck by your quills.
+
+{0:이} 당신의 깃가시에 찔렸다.
+%%%%
+#ko-verified: 0.35.0
+You emit a cloud of foul miasma!
+
+더러운 독기 구름을 내뿜었다!
+%%%%
+#ko-verified: 0.35.0
+{0} drags {1} backwards!
+
+{0:이} {1:을} 뒤로 끌어당겼다!
+%%%%
+#ko-verified: 0.35.0
+Your spellmotor activates!
+
+주문 동력기가 작동했다!
+%%%%
+#ko-verified: 0.35.0
+You rip the existence from {0} to re-knit yourself!
+
+{0}에게서 존재를 찢어 내 자신을 다시 엮었다!
+%%%%
+#ko-verified: 0.35.0
+Error, exp for monster with no damage: {0}
+
+오류: 피해 없는 몬스터의 경험치: {0}
+%%%%
+#ko-verified: 0.35.0
+You feel a bit more experienced.
+
+경험이 조금 더 쌓인 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+{0} bone magically twists into {1}.
+
+{0} 뼈가 마법으로 비틀려 {1:이} 되었다.
+%%%%
+#ko-verified: 0.35.0
+{0} rises to serve you!
+
+{0:이} 당신을 섬기려 일어섰다!
+%%%%
+#ko-verified: 0.35.0
+Death convert attempt on {0}, HD: {1}, your xl: {2}
+
+{0} 사망 전향 시도, HD: {1}, 당신의 경험 레벨: {2}
+%%%%
+#ko-verified: 0.35.0
+{0} attempts to avoid another deathblow, but is too exhausted to transform.
+
+{0:이} 또 한 번 치명타를 피하려 했지만, 너무 지쳐 변신하지 못했다.
+%%%%
+#ko-verified: 0.35.0
+{0} attempts to avoid the deathblow, but fails!
+
+{0:이} 치명타를 피하려 했지만 실패했다!
+%%%%
+#ko-verified: 0.35.0
+{0} avoids the killing blow by scattering into a rainbow of bats!
+
+{0:이} 무지갯빛 박쥐 떼로 흩어져 치명타를 피했다!
+%%%%
+#ko-verified: 0.35.0
+{0} pulls their child back from the Abyss.
+
+{0:이} 자식을 어비스에서 끌어냈다.
+%%%%
+#ko-verified: 0.35.0
+With an infernal shudder, the power ruling this place vanishes!
+
+지옥 같은 떨림과 함께 이곳을 다스리던 힘이 사라졌다!
+%%%%
+#ko-verified: 0.35.0
+With an infernal noise, the power ruling this place vanishes!
+
+지옥 같은 소음과 함께 이곳을 다스리던 힘이 사라졌다!
+%%%%
+#ko-verified: 0.35.0
+{0} binds the souls of nearby monsters.
+
+{0:이} 근처 몬스터들의 영혼을 묶었다.
+%%%%
+#ko-verified: 0.35.0
+With its final breath, {0} offers up its power to the beasts of the wild!
+
+{0:이} 마지막 숨으로 야생의 짐승들에게 자신의 힘을 바쳤다!
+%%%%
+#ko-verified: 0.35.0
+{0} seems to grow more fierce.
+
+{0:이} 더 사나워진 것 같다.
+%%%%
+#ko-verified: 0.35.0
+For just a moment, {0} begins to look like {1}, then it explodes!
+
+아주 잠깐 {0:이} {1}처럼 보이더니 폭발했다!
+%%%%
+#ko-verified: 0.35.0
+{0} wails in agony as it relives its own death.
+
+{0:이} 자신의 죽음을 다시 겪으며 고통스럽게 울부짖는다.
+%%%%
+#ko-verified: 0.35.0
+You feel as though you may have cheated fate.
+
+운명을 속였는지도 모른다는 느낌이 든다.
+%%%%
+#ko-verified: 0.35.0
+You feel an ambush drawing close....
+
+매복이 다가오는 것이 느껴진다....
+%%%%
+#ko-verified: 0.35.0
+Lua death function for monster '{0}' didn't load: {1}
+
+몬스터 '{0}'의 Lua 사망 함수를 불러오지 못했다: {1}
+%%%%
+#ko-verified: 0.35.0
+You siphon power from {0}'s fading {1}.
+
+{0}의 사그라드는 {1}에서 힘을 빨아들였다.
+%%%%
+#ko-verified: 0.35.0
+You feel the power of {0} in you as your rage grows.
+
+분노가 커지며 당신 안에서 {0}의 힘이 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+The necklace of Bloodlust glows a violent red.
+
+피의 갈망 목걸이가 격렬한 붉은빛으로 빛난다.
+%%%%
+#ko-verified: 0.35.0
+You feel the ancient rage of your axe.
+
+도끼의 오래된 분노가 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+The wailing of the fallen reaches a fever pitch!
+
+전사자들의 울부짖음이 절정에 달했다!
+%%%%
+#ko-verified: 0.35.0
+{0} allies are healed!
+
+{0} 아군이 치료되었다!
+%%%%
+#ko-verified: 0.35.0
+{0} returns to where it belongs.
+
+{0:이} 제자리로 돌아갔다.
+%%%%
+#ko-verified: 0.35.0
+You feel your strength returning.
+
+힘이 돌아오는 것이 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+{0} falls apart, revealing its core!
+
+{0:이} 부서지며 핵이 드러났다!
+%%%%
+#ko-verified: 0.35.0
+{0} falls apart and the last of its fire goes out.
+
+{0:이} 부서지며 마지막 불꽃이 꺼졌다.
+%%%%
+#ko-verified: 0.35.0
+You feel your sun fade away.
+
+당신의 태양이 사그라지는 것이 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+Your magic returns to you!
+
+마력이 돌아왔다!
+%%%%
+#ko-verified: 0.35.0
+{0} broadcasts a psychic alarm as it {1}.
+
+{0:이} 쓰러지며 정신 경보를 퍼뜨렸다.
+%%%%
+#ko-verified: 0.35.0
+You feel something broadcast a psychic alarm.
+
+무언가가 정신 경보를 퍼뜨리는 것이 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+Tendrils of ice devour {0} body!
+
+얼음 덩굴이 {0} 몸을 집어삼켰다!
+%%%%
+#ko-verified: 0.35.0
+{0} detonates feebly.
+
+{0:이} 힘없이 폭발했다.
+%%%%
+#ko-verified: 0.35.0
+{0} vaporises!
+
+{0:이} 증발했다!
+%%%%
+#ko-verified: 0.35.0
+{0} is driven back to you.
+
+{0:이} 당신에게 되돌아왔다.
+%%%%
+#ko-verified: 0.35.0
+{0} returns to the armoury!
+
+{0:이} 무기고로 돌아갔다!
+%%%%
+#ko-verified: 0.35.0
+{0} turns to gold and falls from the air.
+
+{0:이} 금으로 변해 공중에서 떨어졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} briefly glints gold and then vanishes.
+
+{0:이} 잠시 금빛으로 번쩍이더니 사라졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} falls from the air.
+
+{0:이} 공중에서 떨어졌다.
+%%%%
+#ko-verified: 0.35.0
+That felt strangely unrewarding.
+
+이상하게 보람이 없는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+A nearby {0} perishes wretchedly.
+
+근처의 {0:이} 비참하게 죽었다.
+%%%%
+#ko-verified: 0.35.0
+A nearby {0} withers and dies.
+
+근처의 {0:이} 시들어 죽었다.
+%%%%
+#ko-verified: 0.35.0
+A wave of disorienting energy ripples outward as you feel the reach of Zot diminish.
+
+정신이 아득해지는 에너지 파동이 퍼져 나가며 조트의 손길이 약해지는 것이 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+{0} is cast back into {1} original reality.
+
+{0:이} 원래의 현실로 되돌아갔다.
+%%%%
+#ko-verified: 0.35.0
+The kraken's tentacles disappear.
+
+크라켄의 촉수가 사라졌다.
+%%%%
+#ko-verified: 0.35.0
+The starspawn's tentacles wither and die.
+
+별의 자손의 촉수가 시들어 죽었다.
+%%%%
+#ko-verified: 0.35.0
+Plague seeps from the dead {0}.
+
+죽은 {0}에게서 역병이 스며 나온다.
+%%%%
+#ko-verified: 0.35.0
+{0} has departed this plane of existence.
+
+{0:이} 이 존재의 차원을 떠났다.
+%%%%
+#ko-verified: 0.35.0
+The terrible wounds on {0} body vanish.
+
+{0} 몸의 끔찍한 상처가 사라졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} falls into the {1}!
+
+{0:이} {1}에 빠졌다!
+%%%%
+#ko-verified: 0.35.0
+{0} is incinerated.
+
+{0:이} 소각되었다.
+%%%%
+#ko-verified: 0.35.0
+{0} drowns.
+
+{0:이} 익사했다.
+%%%%
+#ko-verified: 0.35.0
+{0} sinks to the bottom.
+
+{0:이} 바닥으로 가라앉았다.
+%%%%
+#ko-verified: 0.35.0
+{0} falls apart.
+
+{0:이} 부서졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} seems to find hidden reserves of power!
+
+{0:이} 숨겨 둔 힘을 찾아낸 것 같다!
+%%%%
+#ko-verified: 0.35.0
+{0} likewise turns neutral.
+
+{0:도} 마찬가지로 중립이 되었다.
+%%%%
+#ko-verified: 0.35.0
+{0} gets angry again!
+
+{0:이} 다시 화를 냈다!
+%%%%
+#ko-verified: 0.35.0
+Your icy defences dissipate!
+
+얼음 방어가 흩어졌다!
+%%%%
+#ko-verified: 0.35.0
+Your condensation shield dissipates!
+
+응결 방패가 흩어졌다!
+%%%%
+#ko-verified: 0.35.0
+You shrug off the wave.
+
+물결을 떨쳐 냈다.
+%%%%
+#ko-verified: 0.35.0
+The steam scalds you terribly!
+
+증기에 끔찍하게 데었다!
+%%%%
+#ko-verified: 0.35.0
+The fire burns you terribly!
+
+불에 끔찍한 화상을 입었다!
+%%%%
+#ko-verified: 0.35.0
+The cold chills you terribly!
+
+냉기에 끔찍하게 얼어붙었다!
+%%%%
+#ko-verified: 0.35.0
+The ice freezes you terribly!
+
+얼음에 끔찍하게 얼어붙었다!
+%%%%
+#ko-verified: 0.35.0
+The lava burns you terribly!
+
+용암에 끔찍한 화상을 입었다!
+%%%%
+#ko-verified: 0.35.0
+You writhe in agony!
+
+고통에 몸부림쳤다!
+%%%%
+#ko-verified: 0.35.0
+The bolas passes through you!
+
+볼라스가 당신을 그대로 통과했다!
+%%%%
+#ko-verified: 0.35.0
+You slip free of the bolas.
+
+볼라스에서 빠져나왔다.
+%%%%
+#ko-verified: 0.35.0
+The heat overwhelms you.
+
+열기가 당신을 압도한다.
+%%%%
+#ko-verified: 0.35.0
+The cold chills your senses.
+
+냉기에 감각이 얼어붙는다.
+%%%%
+#ko-verified: 0.35.0
+The electricity makes your body seize.
+
+전기에 몸이 굳었다.
+%%%%
+#ko-verified: 0.35.0
+The flames go out!
+
+불꽃이 꺼졌다!
+%%%%
+#ko-verified: 0.35.0
+Your body starts to freeze solid!
+
+몸이 단단하게 얼어붙기 시작했다!
+%%%%
+#ko-verified: 0.35.0
+You are now level {0}!
+
+이제 {0}레벨이다!
+%%%%
+#ko-verified: 0.35.0
+{0} scurries out from under your cloak.
+
+{0:이} 당신의 망토 밑에서 허둥지둥 빠져나왔다.
+%%%%
+#ko-verified: 0.35.0
+Your atemporal blood churns to no real effect.
+
+시간을 벗어난 피가 요동쳤지만 별 효과는 없었다.
+%%%%
+#ko-verified: 0.35.0
+The spilling of your atemporal blood hastes your allies!
+
+시간을 벗어난 피가 흩뿌려져 아군이 빨라졌다!
+%%%%
+#ko-verified: 0.35.0
+A shower of butterflies erupts from you!
+
+당신에게서 나비 떼가 쏟아져 나왔다!
+%%%%
+#ko-verified: 0.35.0
+You shudder from the {0} and a {1}!
+
+{0}에 몸서리치자 {1:이} 나타났다!
+%%%%
+#ko-verified: 0.35.0
+Protean flesh bursts from your body and begins taking on the form of {0}!
+
+변화무쌍한 살덩이가 몸에서 터져 나와 {0}의 모습을 갖추기 시작했다!
+%%%%
+#ko-verified: 0.35.0
+You focus on the pain.
+
+고통에 정신을 집중했다.
+%%%%
+#ko-verified: 0.35.0
+You emit a cloud of colourful smoke!
+
+알록달록한 연기 구름을 내뿜었다!
+%%%%
+#ko-verified: 0.35.0
+You splash onto the ground.
+
+땅바닥에 철퍽 쏟아졌다.
+%%%%
+#ko-verified: 0.35.0
+Angry insects swarm out of your body to defend their hive!
+
+성난 벌레 떼가 둥지를 지키려고 당신의 몸에서 쏟아져 나왔다!
+%%%%
+#ko-verified: 0.35.0
+Your pain echoes through the poison around you!
+
+당신의 고통이 주위의 독을 타고 메아리친다!
+%%%%
+#ko-verified: 0.35.0
+Your spilled blood starts moving with violent intent!
+
+흘린 피가 사나운 의도를 품고 움직이기 시작했다!
+%%%%
+#ko-verified: 0.35.0
+You feel a bracing wind giving you strength to keep fighting!
+
+상쾌한 바람이 계속 싸울 힘을 북돋아 준다!
+%%%%
+#ko-verified: 0.35.0
+Your shape twists and changes as you die.
+
+죽어 가며 몸의 형체가 뒤틀리고 바뀐다.
+%%%%
+#ko-verified: 0.35.0
+Your body crumbles into a pile of gold.
+
+몸이 무너져 금 더미가 되었다.
+%%%%
+#ko-verified: 0.35.0
+{0} protects you from harm!
+
+{0:이} 당신을 해로움으로부터 지켰다!
+%%%%
+#ko-verified: 0.35.0
+Ouch! That really hurt!
+
+아야! 정말 아팠다!
+%%%%
+#ko-verified: 0.35.0
+Thought so.
+
+그럴 줄 알았다.
+%%%%
+#ko-verified: 0.35.0
+Your attached jelly eats the {0}!
+
+붙어 있던 젤리가 {0:을} 먹어 치웠다!
+%%%%
+#ko-verified: 0.35.0
+You become untethered in space!
+
+공간에서 떨어져 나갔다!
+%%%%
+#ko-verified: 0.35.0
+{0} becomes untethered in space!
+
+{0:이} 공간에서 떨어져 나갔다!
+%%%%
+#ko-verified: 0.35.0
+That is beyond the maximum range.
+
+최대 사정거리를 벗어났다.
+%%%%
+#ko-verified: 0.35.0
+You can't place the storm on {0}.
+
+{0} 위에는 폭풍을 놓을 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You call forth a pillar of damnation!
+
+저주의 기둥을 불러냈다!
+%%%%
+#ko-verified: 0.35.0
+The {0} grounds out.
+
+{0:이} 땅으로 흘러 사라졌다.
+%%%%
+#ko-verified: 0.35.0
+A swirling arc of seething chaos appears!
+
+들끓는 혼돈의 소용돌이치는 호가 나타났다!
+%%%%
+#ko-verified: 0.35.0
+The {0} arcs out of your line of sight!
+
+{0:이} 휘어져 시야 밖으로 날아갔다!
+%%%%
+#ko-verified: 0.35.0
+The {0} suddenly appears!
+
+{0:이} 갑자기 나타났다!
+%%%%
+#ko-verified: 0.35.0
+The momentum dissipates harmlessly.
+
+운동량이 아무 해 없이 흩어졌다.
+%%%%
+#ko-verified: 0.35.0
+You can't see anything to fire at!
+
+쏠 대상이 보이지 않는다!
+%%%%
+#ko-verified: 0.35.0
+Bitter cold erupts, blasting rock from the ceiling!
+
+혹독한 냉기가 터져 나오며 천장의 바위를 날려 보냈다!
+%%%%
+#ko-verified: 0.35.0
+You can't deconstruct that!
+
+그건 해체할 수 없다!
+%%%%
+#ko-verified: 0.35.0
+The {0} shatters!
+
+{0:이} 산산조각 났다!
+%%%%
+#ko-verified: 0.35.0
+A door shatters!
+
+문이 산산조각 났다!
+%%%%
+#ko-verified: 0.35.0
+An iron grate is ripped into pieces!
+
+쇠창살이 갈가리 찢겼다!
+%%%%
+#ko-verified: 0.35.0
+The dungeon shakes!
+
+던전이 흔들린다!
+%%%%
+#ko-verified: 0.35.0
+The dungeon rumbles!
+
+던전이 우르릉거린다!
+%%%%
+#ko-verified: 0.35.0
+Ka-crash!
+
+와장창!
+%%%%
+#ko-verified: 0.35.0
+The dungeon shakes around {0}!
+
+{0} 주위의 던전이 흔들린다!
+%%%%
+#ko-verified: 0.35.0
+The dungeon rumbles around {0}!
+
+{0} 주위의 던전이 우르릉거린다!
+%%%%
+#ko-verified: 0.35.0
+There is a shattering impact!
+
+산산조각 내는 충격이 일었다!
+%%%%
+#ko-verified: 0.35.0
+You can't see anything to scorch!
+
+그을릴 대상이 보이지 않는다!
+%%%%
+#ko-verified: 0.35.0
+Your fire resistance burns away!
+
+화염 저항이 타서 없어졌다!
+%%%%
+#ko-verified: 0.35.0
+You erupt in a fountain of uncontrolled magic!
+
+통제되지 않는 마력이 당신에게서 분수처럼 터져 나왔다!
+%%%%
+#ko-verified: 0.35.0
+{0} erupts in a fountain of uncontrolled magic!
+
+통제되지 않는 마력이 {0}에게서 분수처럼 터져 나왔다!
+%%%%
+#ko-verified: 0.35.0
+You feel like your blood is boiling!
+
+피가 끓어오르는 것 같다!
+%%%%
+#ko-verified: 0.35.0
+The poison in your system burns terribly!
+
+몸속의 독이 끔찍하게 타오른다!
+%%%%
+#ko-verified: 0.35.0
+The poison in your system burns!
+
+몸속의 독이 타오른다!
+%%%%
+#ko-verified: 0.35.0
+You are no longer poisoned.
+
+더 이상 중독 상태가 아니다.
+%%%%
+#ko-verified: 0.35.0
+The air bursts into flame!
+
+공기가 불길로 터져 올랐다!
+%%%%
+#ko-verified: 0.35.0
+The lightning grounds out.
+
+번개가 땅으로 흘러 사라졌다.
+%%%%
+#ko-verified: 0.35.0
+The air crackles with electrical energy.
+
+공기가 전기 에너지로 지직거린다.
+%%%%
+#ko-verified: 0.35.0
+Electricity surges outward!
+
+전기가 바깥으로 솟구쳤다!
+%%%%
+#ko-verified: 0.35.0
+{0} emits a burst of electricity!
+
+{0:이} 전기를 터뜨렸다!
+%%%%
+#ko-verified: 0.35.0
+Your {0} violently discharge electricity!
+
+당신의 {0}에서 전기가 격렬하게 방출되었다!
+%%%%
+#ko-verified: 0.35.0
+You reach out to the water around you and turn it against your foes!
+
+주위의 물에 손을 뻗어 적에게 돌려세웠다!
+%%%%
+#ko-verified: 0.35.0
+You exhale a blast of multi-hued devastation!
+
+온갖 빛깔의 파괴를 숨결로 내뿜었다!
+%%%%
+#ko-verified: 0.35.0
+You begin to radiate toxic energy.
+
+독성 에너지를 내뿜기 시작했다.
+%%%%
+#ko-verified: 0.35.0
+Your toxic radiance grows in intensity.
+
+독성의 광휘가 더 강해졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} begins to radiate toxic energy.
+
+{0:이} 독성 에너지를 내뿜기 시작했다.
+%%%%
+#ko-verified: 0.35.0
+Poisonous fumes billow around {0}!
+
+{0} 주위로 독성 연기가 피어올랐다!
+%%%%
+#ko-verified: 0.35.0
+Poisonous fumes billow in the air!
+
+독성 연기가 공중에 피어올랐다!
+%%%%
+#ko-verified: 0.35.0
+Your wave of flame reaches its maximum intensity and dissipates.
+
+화염의 파도가 최고 강도에 이른 뒤 흩어졌다.
+%%%%
+#ko-verified: 0.35.0
+You focus your ray upon {0}.
+
+{0}에게 광선을 집중했다.
+%%%%
+#ko-verified: 0.35.0
+{0} stops channelling.
+
+{0:이} 집중을 멈췄다.
+%%%%
+#ko-verified: 0.35.0
+You finish channelling your searing ray.
+
+작열 광선 집중을 마쳤다.
+%%%%
+#ko-verified: 0.35.0
+{0} finishes channelling their searing ray.
+
+{0:이} 작열 광선 집중을 마쳤다.
+%%%%
+#ko-verified: 0.35.0
+A giggling sprite leaps out and {0}
+
+킥킥대는 요정이 튀어나와 {0}
+%%%%
+#ko-verified: 0.35.0
+A giggling sprite leaps out and plays with {0}.
+
+킥킥대는 요정이 튀어나와 {0:과} 장난을 쳤다.
+%%%%
+#ko-verified: 0.35.0
+A cannonade of hail descends around you!
+
+우박이 포격처럼 당신 주위에 쏟아졌다!
+%%%%
+#ko-verified: 0.35.0
+You erupt in a blast of force!
+
+당신에게서 힘의 폭발이 터져 나왔다!
+%%%%
+#ko-verified: 0.35.0
+There are no walls around you to affect.
+
+주위에 영향을 줄 벽이 없다.
+%%%%
+#ko-verified: 0.35.0
+The walls around you are covered in ice.
+
+주위의 벽이 얼음으로 뒤덮였다.
+%%%%
+#ko-verified: 0.35.0
+You can't see anything to vaporise!
+
+증발시킬 대상이 보이지 않는다!
+%%%%
+#ko-verified: 0.35.0
+You begin accumulating electric charge.
+
+전하를 쌓기 시작했다.
+%%%%
+#ko-verified: 0.35.0
+Your charge dissipates without a target.
+
+대상이 없어 전하가 흩어졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} vaporises and condenses as gold!
+
+{0:이} 증발하더니 금으로 응결했다!
+%%%%
+#ko-verified: 0.35.0
+{0} vaporises in an electric haze!
+
+{0:이} 전기 아지랑이 속에 증발했다!
+%%%%
+#ko-verified: 0.35.0
+You feel charge building up...
+
+전하가 쌓이는 것이 느껴진다...
+%%%%
+#ko-verified: 0.35.0
+There are no places for you to create a bog.
+
+늪을 만들 곳이 없다.
+%%%%
+#ko-verified: 0.35.0
+You spew toxic sludge!
+
+독성 진흙을 토해 냈다!
+%%%%
+#ko-verified: 0.35.0
+Your magnetic shrapnel fails to attach to any target and your spell fizzles.
+
+자기 파편이 어떤 대상에도 붙지 않아 주문이 흐지부지 사라졌다.
+%%%%
+#ko-verified: 0.35.0
+Magnetic shrapnel attaches itself to {0}.
+
+자기 파편이 {0}에게 달라붙었다.
+%%%%
+#ko-verified: 0.35.0
+Electricity arcs towards the magnetite!
+
+전기가 자철석을 향해 뻗어 나갔다!
+%%%%
+#ko-verified: 0.35.0
+You conjure up an array of volatile reagents!
+
+불안정한 시약을 잔뜩 만들어 냈다!
+%%%%
+#ko-verified: 0.35.0
+Your magical reserves are too exhausted to conjure more reagents.
+
+마력이 바닥나 시약을 더 만들 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Flasks of reagents rain from above!
+
+시약 플라스크가 위에서 비처럼 쏟아진다!
+%%%%
+#ko-verified: 0.35.0
+Your rain of reagents ends.
+
+시약의 비가 그쳤다.
+%%%%
+#ko-verified: 0.35.0
+You unleash the spiteful dead!
+
+원한 맺힌 망자들을 풀어놓았다!
+%%%%
+#ko-verified: 0.35.0
+The last of your harvested death is exhausted.
+
+거둬들인 죽음의 마지막 조각이 다 소모되었다.
+%%%%
+#ko-verified: 0.35.0
+You have harvested as much death for Grave Claw as you can hold at once.
+
+무덤의 발톱에 쓸 죽음을 한 번에 담을 수 있는 만큼 다 거둬들였다.
+%%%%
+#ko-verified: 0.35.0
+You have harvested enough death to cast Grave Claw an additional time.
+
+무덤의 발톱을 한 번 더 시전할 만큼 죽음을 거둬들였다.
+%%%%
+#ko-verified: 0.35.0
+You anchor yourself in place and focus your resilience into a mighty blast.
+
+그 자리에 몸을 고정하고 강인함을 모아 강력한 폭발을 준비한다.
+%%%%
+#ko-verified: 0.35.0
+You unleash {0} concussive blast!
+
+{0} 충격파를 터뜨렸다!
+%%%%
+#ko-verified: 0.35.0
+You can't tap into the dragon vein in your current state.
+
+지금 상태로는 용맥의 힘을 끌어낼 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You don't have enough magical energy left to tap into this dragon vein.
+
+이 용맥의 힘을 끌어낼 마력이 부족하다.
+%%%%
+#ko-verified: 0.35.0
+You attempt to draw power from the ground, but there is nothing in range to harm.
+
+땅에서 힘을 끌어내려 했지만, 범위 안에 해칠 대상이 없다.
+%%%%
+#ko-verified: 0.35.0
+You draw {0} magic from the ground and channel it!
+
+땅에서 {0} 마법을 끌어내 쏟아 냈다!
+%%%%
+#ko-verified: 0.35.0
+{0} is staggered.
+
+{0:이} 비틀거렸다.
+%%%%
+#ko-verified: 0.35.0
+You have nothing you can fire or use right now.
+
+지금 쏘거나 쓸 수 있는 것이 없다.
+%%%%
+#ko-verified: 0.35.0
+You cannot throw/fire anything while {0}.
+
+{0} 상태에서는 아무것도 던지거나 쏠 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You cannot shoot with your {0} while {1}.
+
+{1} 상태에서는 {0:으로} 쏠 수 없다.
+%%%%

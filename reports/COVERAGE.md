@@ -3,8 +3,8 @@
 > 자동 생성 파일 — `tools/coverage.py`가 만든다. 직접 수정하지 말 것.
 
 - 대상 항목: **10787**개 / 영문 단어 수 **209,872**
-- 완료(ok): **4785** (44.4%) — 단어 기준 36.9%
-- 재번역 필요(stale): 15 / 미번역(missing): 5944 / 영문 잔존(untranslated): 43
+- 완료(ok): **5605** (52.0%) — 단어 기준 39.4%
+- 재번역 필요(stale): 15 / 미번역(missing): 5122 / 영문 잔존(untranslated): 45
 
 | 파일 | 항목 | ok | stale | missing | 영문잔존 | 고아 | 미완료 단어 |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -54,10 +54,10 @@
 | descript/unident.txt | 7 | 7 | 0 | 0 | 0 | 0 | 0 |
 | descript/unrand.txt | 154 | 154 | 0 | 0 | 0 | 0 | 0 |
 | strings/messages-combat-core.txt | 54 | 54 | 0 | 0 | 0 | 0 | 0 |
-| strings/messages-combat.txt | 410 | 0 | 0 | 410 | 0 | 0 | 2,428 |
+| strings/messages-combat.txt | 410 | 335 | 0 | 75 | 0 | 0 | 395 |
 | strings/messages-items.txt | 193 | 187 | 0 | 2 | 4 | 0 | 19 |
 | strings/messages-monsters.txt | 343 | 0 | 0 | 343 | 0 | 0 | 2,007 |
-| strings/messages-player.txt | 549 | 0 | 0 | 549 | 0 | 0 | 3,600 |
+| strings/messages-player.txt | 549 | 485 | 0 | 62 | 2 | 0 | 421 |
 | strings/messages-religion.txt | 322 | 0 | 0 | 322 | 0 | 0 | 2,258 |
 | strings/messages-spells.txt | 454 | 0 | 0 | 454 | 0 | 0 | 3,166 |
 | strings/messages-travel.txt | 254 | 248 | 0 | 5 | 1 | 0 | 26 |
