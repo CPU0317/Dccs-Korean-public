@@ -88,16 +88,36 @@ static size_t _leading_tags(const std::string &s)
     return i;
 }
 
+// Length of trailing tags ("</red>") at the end of the message body.
+static size_t _trailing_tags(const std::string &s, size_t from)
+{
+    size_t end = s.size();
+    while (end > from && s[end - 1] == '>')
+    {
+        const size_t open = s.rfind('<', end - 1);
+        if (open == std::string::npos || open < from
+            || (open > 0 && s[open - 1] == '<'))
+        {
+            break;
+        }
+        end = open;
+    }
+    return s.size() - end;
+}
+
 std::string localise_message(const std::string &msg)
 {
     const Catalog *cat = _get_catalog();
     if (!cat || cat->size() == 0)
         return msg;
-    const size_t body = _leading_tags(msg);
-    const std::string translated = cat->translate(msg.substr(body));
-    if (translated == msg.substr(body))
-        return resolve_inline_josa(msg);
-    return msg.substr(0, body) + resolve_inline_josa(translated);
+    const size_t head = _leading_tags(msg);
+    const size_t tail = _trailing_tags(msg, head);
+    const std::string body = msg.substr(head, msg.size() - head - tail);
+    const std::string translated = cat->translate(body);
+    if (translated == body)
+        return msg;
+    return msg.substr(0, head) + resolve_inline_josa(translated)
+           + msg.substr(msg.size() - tail);
 }
 
 std::string localise_fragment(const std::string &frag)
