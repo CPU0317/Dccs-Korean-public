@@ -38,7 +38,7 @@ DROPPABLE_DB_TOKENS = {
     "@to_foe@", "@at_foe@", "@possessive@", "@Possessive@", "@subjective@",
     "@Subjective@", "@objective@", "@reflexive@", "@pronoun@", "@foe,@",
     "@a_foe@", "@hands@", "@hand@", "@at_foe/around@", "@feet@", "@foot@",
-    "@head@", "@at@", "@arms@",
+    "@head@", "@at@", "@arms@", "@skin@",
 }
 
 

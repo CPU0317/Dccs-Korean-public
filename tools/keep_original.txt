@@ -163,3 +163,8 @@ descript/quotes.txt:water nymph
 descript/quotes.txt:wretched star
 descript/quotes.txt:wyrmhole
 descript/quotes.txt:zombie
+database/wpnnoise.txt:_real_song_no_tension_
+database/wpnnoise.txt:_real_song_low_tension_
+database/wpnnoise.txt:_real_song_low-high_tension_
+database/wpnnoise.txt:_real_song_high_tension_
+database/wpnnoise.txt:zonguldrok hat hat of the bear spirit

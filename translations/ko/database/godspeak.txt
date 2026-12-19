@@ -1253,11 +1253,11 @@ Xom life saving actor
 w:20
 @Xom life saving general@
 
-"이봐, 그건 내 @_xom_plaything_@{이}야!"
+"이봐, 그건 내 @_xom_plaything_@{이다}!"
 
 "오, 그렇게는 안 되지!"
 
-"그건 내 @_xom_plaything_@{이}야, 네 건 네가 구해!"
+"그건 내 @_xom_plaything_@{이다}! 네 건 네가 구해!"
 
 "내 @_xom_plaything_@{을} 내버려 둬!"
 %%%%

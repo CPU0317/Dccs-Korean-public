@@ -97,7 +97,9 @@ def analyse():
                     status = "ok"
                 else:
                     status = "stale"
-                if status == "ok" and ko and k in ko.entries and hangul_ratio(ko.entries[k].value) < 0.5:
+                if (status == "ok" and ko and k in ko.entries
+                        and f"{rel}:{k}" not in kept
+                        and hangul_ratio(ko.entries[k].value) < 0.5):
                     status = "untranslated"   # entry exists but is English
                 rows.append({"key": e.key, "status": status,
                              "words": len(e.value.split())})

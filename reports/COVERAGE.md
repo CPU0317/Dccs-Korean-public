@@ -3,14 +3,14 @@
 > 자동 생성 파일 — `tools/coverage.py`가 만든다. 직접 수정하지 말 것.
 
 - 대상 항목: **10787**개 / 영문 단어 수 **209,872**
-- 완료(ok): **9794** (90.8%) — 단어 기준 86.4%
-- 재번역 필요(stale): 0 / 미번역(missing): 940 / 영문 잔존(untranslated): 53
+- 완료(ok): **9995** (92.7%) — 단어 기준 89.9%
+- 재번역 필요(stale): 0 / 미번역(missing): 739 / 영문 잔존(untranslated): 53
 
 | 파일 | 항목 | ok | stale | missing | 영문잔존 | 고아 | 미완료 단어 |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | database/FAQ.txt | 38 | 0 | 0 | 38 | 0 | 0 | 2,173 |
 | database/colourname.txt | 9 | 9 | 0 | 0 | 0 | 0 | 0 |
-| database/decorlines.txt | 132 | 0 | 0 | 132 | 0 | 0 | 1,848 |
+| database/decorlines.txt | 132 | 132 | 0 | 0 | 0 | 0 | 0 |
 | database/gizmo.txt | 3 | 0 | 0 | 3 | 0 | 0 | 544 |
 | database/godname.txt | 23 | 0 | 0 | 23 | 0 | 0 | 196 |
 | database/godspeak.txt | 215 | 215 | 0 | 0 | 0 | 0 | 0 |
@@ -29,7 +29,7 @@
 | database/rand_wpn.txt | 38 | 0 | 0 | 38 | 0 | 0 | 1,060 |
 | database/randbook.txt | 72 | 0 | 0 | 72 | 0 | 0 | 2,269 |
 | database/shout.txt | 148 | 148 | 0 | 0 | 0 | 0 | 0 |
-| database/wpnnoise.txt | 69 | 0 | 0 | 69 | 0 | 0 | 5,445 |
+| database/wpnnoise.txt | 69 | 69 | 0 | 0 | 0 | 0 | 0 |
 | descript/ability.txt | 156 | 156 | 0 | 0 | 0 | 0 | 0 |
 | descript/backgrounds.txt | 28 | 28 | 0 | 0 | 0 | 0 | 0 |
 | descript/branches.txt | 38 | 38 | 0 | 0 | 0 | 0 | 0 |

@@ -1,0 +1,1853 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/database/wpnnoise.txt
+%%%%
+#ko-verified: 0.35.0
+shield of the gong
+
+w:40
+징이이이잉!
+
+부우우웅!
+
+프토아아앙!
+
+팡!
+
+보오오옹!
+
+슈로아아앙!
+%%%%
+#ko-verified: 0.35.0
+frozen axe "frostbite"
+
+[눈보라|돌풍|폭설]의 [포효하는|울부짖는|휘몰아치는|세차게 부는] 바람 소리가 들린다.
+
+w:5
+얼음이 [삐걱거리는|신음하는|갈리는|갈라지는] 소리가 들린다.
+
+w:1
+얼음 조각들이 [딸랑거리는|짤랑거리는] 소리가 들린다.
+
+w:1
+[빙하가 무너져 내리는|빙산끼리 부딪치는] [우르릉|쾅|와르르] 소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+trishula "Condemnation"
+
+@Your_weapon@{이} [신성한|축복받은|성스러운|거룩한] [종소리|방울 소리|울림|종 울림|딸랑거림]{을} 낸다.
+
+@Your_weapon@{이} [천사들|천국|바라킴]의 [신성한|축복받은|성스러운|거룩한] 노래를 부른다.
+
+w:5
+@Your_weapon@{이} [신성한|축복받은|성스러운|거룩한] 전사의 시편을 [읊조린다|낭송한다|읊는다].
+
+w:1
+@Your_weapon@{이} [악인들|악마들|사악한 자들]{을} 향해 나와서 심판받으라고 [부른다|외친다|요구한다]!
+
+w:1
+@Your_weapon@{이} 세상의 [불의|잔혹함|고통]{을} 두고 [통곡한다|한탄한다|울부짖는다].
+
+w:1
+@Your_weapon@{이} 고대 민족의 언어로 [개굴거린다|개굴개굴 운다].
+%%%%
+#ko-verified: 0.35.0
+noisy weapon
+
+w:30
+@_weapon_chatter_@
+
+w:28
+@weapon_noises@
+
+w:2
+@_instrumental_noises_@
+
+w:20
+SOUND:@weapon_noise@
+%%%%
+#ko-verified: 0.35.0
+_weapon_chatter_
+
+@Your_weapon@{이} 외친다. "야호!"
+
+@Your_weapon@{이} 혼자서 말다툼을 한다.
+
+@Your_weapon@{이} 풍경이 마음에 안 든다고 불평한다.
+
+@Your_weapon@{이} 말한다. "심심해."
+
+@Your_weapon@{이} 이래라저래라 지시를 외친다!
+
+@Your_weapon@{이} 말한다. "쉿! 방금 그 소리 들었어?"
+
+@Your_weapon@{이} 당신을 응원한다.
+
+@Your_weapon@{이} 기도를 읊는다.
+
+@Your_weapon@{이} 경고를 외친다!
+
+@Your_weapon@{이} 즐겁게 재잘거린다.
+
+@Your_weapon@{이} 시를 낭송한다.
+
+@Your_weapon@{이} 끝도 없이 수다를 떤다.
+
+@Your_weapon@{이} 당신의 가족 안부를 묻는다.
+
+@Your_weapon@{이} 날씨 이야기를 한다.
+
+@Your_weapon@{이} 자기 인생 이야기를 늘어놓는다.
+
+@Your_weapon@{이} 알아들을 수 없는 말을 한다.
+
+@Your_weapon@{이} 두서없이 떠든다.
+
+@Your_weapon@{이} 외친다. "살려 줘!"
+
+@Your_weapon@{이} [수준이 의심스러운|미심쩍은|유치한] 농담을 던진다.
+
+@Your_weapon@{이} [옛 영광|지난날]에 관한 무용담에 빠져든다.
+
+@Your_weapon@{이} 목청껏 외친다. "전투에서 죽는 것이야말로 가장 명예로운 일이다!"
+
+@Your_weapon@{이} [자랑스럽게|신나서] 자기 [비행|만행]{을} 고백한다.
+
+w:30
+@_rare_chatter_@
+%%%%
+#ko-verified: 0.35.0
+_rare_chatter_
+
+@Your_weapon@{이} 외친다. "이 층은 내 거야! 아니, 우리 거."
+
+@Your_weapon@{이} 울부짖는다. "아직 버리지 마! 영원히 입 다물겠다고 약속할게."
+
+@Your_weapon@{이} 신음한다. "그걸 싸움이라고 하는 거야?"
+
+@Your_weapon@{이} 외친다. "왼쪽! 아니, 아니, 오른쪽!"
+
+@Your_weapon@{이} 말한다. "가끔은 너도 뭐라고 좀 말해 보지 그래?"
+
+@Your_weapon@{이} 묻는다. "묵언 수행이라도 하는 거야?"
+
+@Your_weapon@{이} 말한다. "나한테는 뭐든 말해도 돼! 비밀은 지킬게!"
+
+@Your_weapon@{이} 묻는다. "설명서 보여 줄까?"
+
+@Your_weapon@{이} 묻는다. "조트의 오브라고 들어 봤어?"
+
+@Your_weapon@{이} 신음한다. "어지러워."
+
+@Your_weapon@{이} 말한다. "금은 반반 나누자! 오십 대 오십!"
+
+@Your_weapon@{이} 말한다. "@a_player_genus@치고는 꽤 괜찮은데."
+
+@Your_weapon@{이} 한숨을 쉰다. "네가 죽으면 보고 싶을 거야, @player_name@."
+%%%%
+#ko-verified: 0.35.0
+weapon_noises
+
+w:80
+@Your_weapon@{이} [낄낄댄다|킥킥거린다|꾸르륵거린다|한숨 쉰다|코웃음 친다|떨리는 소리로 노래한다|통곡한다|훌쩍인다].
+
+w:50
+@Your_weapon@{이} [|크게 |시끄럽게 ][기침을 한다|욕을 한다|하품을 한다].
+
+w:40
+@Your_weapon@{이} [|크게 ][트림을 한다|환호한다|고함친다|깨갱거린다|재채기를 한다]!
+
+w:30
+@Your_weapon@{이} [끔찍한|목구멍 깊은 곳에서 나오는 낮은|쯧쯧 혀 차는] 소리를 낸다.
+
+w:20
+@Your_weapon@{이} [낮게 신음하는|펑 터지는] 소리를 낸다.
+
+w:20
+@Your_weapon@{이} [째깍째깍 소리를 낸다.|싹둑싹둑 소리를 낸다!]
+
+w:20
+@Your_weapon@{이} [늑대처럼 울부짖는다.|배꼽 빠지게 웃는다!]
+
+w:20
+@Your_weapon@{이} [갑자기 |]웃음을 터뜨린다!
+
+w:20
+@Your_weapon@{이} [휘파람으로 추파를 던진다|지글거리는 소리를 낸다].
+
+w:20
+@Your_weapon@{이} [구슬픈 한숨을 내쉰다.|환호성을 지른다!]
+
+@Your_weapon@{이} 미친 듯이 웃는다.
+
+@Your_weapon@{이} 위협적으로 으르렁거린다.
+
+@Your_weapon@{이} 푸푸거리며 쉭쉭댄다.
+
+@Your_weapon@{이} 헐떡이며 쌕쌕거린다.
+
+@Your_weapon@{이} 갑자기 컹 짖는다.
+
+@Your_weapon@{이} 발작하듯 비명을 지른다.
+
+@Your_weapon@{이} 크게 딸꾹질을 한다.
+
+@Your_weapon@{이} 시끄럽게 흐느끼기 시작한다.
+
+@Your_weapon@{이} 이상한 언어로 고함친다.
+
+@Your_weapon@{이} 소리친다!
+
+@Your_weapon@{이} 즐겁게 보글거린다.
+
+@Your_weapon@{이} 갑자기 날카롭게 비명을 지른다!
+
+@Your_weapon@{이} 시치미를 떼고 휘파람을 분다.
+
+@Your_weapon@{이} 주변 소리를 앵무새처럼 따라 한다.
+%%%%
+#ko-verified: 0.35.0
+_instrumental_noises_
+
+@Your_weapon@{이} 목을 가다듬는 듯한 소리를 낸다.
+
+@Your_weapon@{이} 팅 하고 현이 튕기는 소리를 낸다.
+
+w:20
+@Your_weapon@{이} [아름답게|조화롭게] 종소리를 낸다.
+
+w:20
+@Your_weapon@{이} [색소폰|백파이프] 흉내를 낸다.
+
+@Your_weapon@{이} 딸랑거린다.
+
+@Your_weapon@{이} 종처럼 울린다.
+
+@Your_weapon@{이} 나팔 팡파르를 울린다.
+
+@Your_weapon@{이} 뚜뚜 나팔을 분다.
+
+@Your_weapon@{이} 카주처럼 붕붕거린다.
+
+@Your_weapon@{이} 징처럼 울린다.
+
+@Your_weapon@{이} 스스로에게 박수를 친다.
+
+@Your_weapon@{이} 뚜뚜 소리를 낸다!
+
+@Your_weapon@{이} 드럼을 두두두 울린다.
+%%%%
+#ko-verified: 0.35.0
+weapon_noise
+
+외침이 들린다.
+
+성난 쉭쉭 소리가 들린다.
+
+날카로운 비명이 들린다!
+
+포효가 들린다!
+
+끔찍한 비명이 들린다!
+
+애처로운 신음이 들린다.
+
+끽끽거리는 소리가 들린다!
+
+우렁찬 고함이 들린다!
+
+크고 굵은 개굴 소리가 들린다!
+
+성난 윙윙 소리가 들린다.
+
+첨벙거리는 소리가 들린다.
+
+지글거리는 소리가 들린다.
+
+쩡쩡 울리는 큰 소리가 들린다!
+
+뭔가 갈리는 소리가 들린다.
+
+엄청난 천둥소리가 들린다!
+
+끔찍한 비명들이 들린다!
+
+짖는 소리가 들린다!
+
+우르릉거리는 소리가 들린다.
+
+으드득 씹히는 소리가 들린다.
+
+멀리서 "조트"라는 소리가 들린다!
+
+멀리서 성난 개구리가 포효하는 소리가 들린다.
+
+똑똑 두드리는 소리가 들린다.
+
+누군가 당신의 이름을 부르는 목소리가 들린다.
+
+아주 이상한 소리가 들린다.
+
+누군가 코 고는 소리가 들린다.
+
+누군가 도와 달라고 외치는 소리가 들린다!
+
+이상한 목소리들이 들린다.
+
+미친 웃음소리가 들린다.
+
+노래 몇 소절이 들린다.
+
+팅 하고 튕기는 소리가 들린다.
+
+멀리서 카주가 붕붕거리는 소리가 들린다.
+
+멀리서 징이 울리는 소리가 들린다.
+
+거대한 종이 딸랑이는 소리가 들린다.
+
+메아리가 들린다.
+
+사이렌이 울부짖는 소리가 들린다.
+
+나팔 팡파르가 들린다!
+
+이상하게 기분 좋은 폭발음이 들린다.
+
+멀리서 흐느끼는 소리가 들린다.
+
+웅얼거리는 농담이 들린다.
+%%%%
+#ko-verified: 0.35.0
+singing sword silenced
+
+VISUAL:@The_weapon@{이} 몸부림치며 뒤척인다.
+
+VISUAL:@The_weapon@{이} @_exasperated_@ 보인다.
+
+VISUAL:@The_weapon@{이} [슬픈|어리둥절한|쓸쓸한|절망적인] 인상을 준다.
+
+w:5
+VISUAL:@The_weapon@{이} 토라진다.
+
+w:1
+VISUAL:@The_weapon@에서 김이 나는 것 같다.
+
+w:1
+VISUAL:@The_weapon@{이} @_crimson_@{으로} 변한다.
+%%%%
+#ko-verified: 0.35.0
+singing sword no_tension
+
+w:400
+@_singing_no_tension_@
+
+w:100
+@_singing_no-low_tension_@
+
+w:200
+@_speaking_no_tension_@
+
+w:10
+@_real_song_no_tension_@
+
+w:120
+@_instrumental_noises_@
+
+w:70
+@weapon_noises@
+
+w:100
+@_weapon_chatter_@
+%%%%
+#ko-verified: 0.35.0
+singing sword low_tension
+
+w:400
+@_singing_no-low_tension_@
+
+w:100
+@_speaking_low_tension_@
+
+w:100
+@_speaking_low-high_tension_@
+
+w:7
+@_real_song_low_tension_@
+
+w:3
+@_real_song_low-high_tension_@
+
+w:160
+@_instrumental_noises_@
+
+w:70
+@weapon_noises@
+
+w:160
+@_weapon_noises_low-high_tension_@
+%%%%
+#ko-verified: 0.35.0
+singing sword high_tension
+
+w:300
+@_speaking_low-high_tension_@
+
+w:3
+@_real_song_low-high_tension_@
+
+w:7
+@_real_song_high_tension_@
+
+w:150
+@_speaking_high_tension_@
+
+w:200
+@_instrumental_noises_@
+
+w:30
+@weapon_noises@
+
+w:360
+@_weapon_noises_low-high_tension_@
+%%%%
+#ko-verified: 0.35.0
+singing sword SCREAM
+
+@_SCREAM_@
+%%%%
+#ko-verified: 0.35.0
+_weapon_noises_low-high_tension_
+
+w:100
+@The_weapon@{이} @_screams_how_@ @_screams_@.
+
+@The_weapon@{이} @_screams_@.
+
+@The_weapon@{이} 광기 어린 웃음으로 울부짖는다!
+
+@The_weapon@{이} 미친 웃음을 터뜨린다!
+
+@The_weapon@{이} 갑자기 살기 어린 웃음을 터뜨린다!
+
+@The_weapon@{이} 광기에 사로잡혀 웃는다.
+
+@The_weapon@{이} 소름 끼치는 소리를 낸다.
+%%%%
+#ko-verified: 0.35.0
+_singing_no_tension_
+
+@The_weapon@{이} 음계를 연습한다.
+
+@The_weapon@{이} 고통스러울 만큼 높은 끽 소리를 낸다.
+
+w:30
+@The_weapon@{이} [갑작스러운 스타카토|떨리며 길게 끄는|고통스러울 만큼 높은] 음을 노래한다.
+
+@The_weapon@{이} @_kind_of_scales_@ 음계를 연습한다.
+
+@The_weapon@{이} 몇 마디를 연주한다.
+
+@The_weapon@{이} 연주회 음높이를 [거의 |정확히 |][맞힌다|놓친다].
+
+@The_weapon@{이} 고음을 되풀이해 연습한다.
+
+@The_weapon@{이} 화음 [여러|서너|수많은] 개를 한꺼번에 노래한다.
+
+@The_weapon@{이} 대위법을 되풀이해 연습한다.
+%%%%
+#ko-verified: 0.35.0
+_singing_no-low_tension_
+
+@The_weapon@{이} 장엄한 노래를 터뜨린다!
+
+@The_weapon@{이} [|음정이 안 맞게 ]노래한다.
+
+@The_weapon@{이} [크게|즐겁게] [노래한다|휘파람을 분다].
+
+@The_weapon@{이} 구슬프게 흐느끼듯 노래한다.
+
+@The_weapon@{이} 구슬프게 통곡한다.
+
+@The_weapon@{이} 경쾌하게 노래한다.
+
+@The_weapon@{이} 요들송을 부른다.
+
+@The_weapon@{이} 음정 없이 흥얼거린다.
+
+@The_weapon@{이} 미친 듯이 울부짖는다.
+
+@The_weapon@{이} "다-다-다-둠" 하고 노래한다.
+
+@The_weapon@{이} 평온하게 읊조린다.
+
+@The_weapon@{이} 즐겁게 떨리는 소리로 노래한다.
+
+@The_weapon@{이} 또다시 독주를 시작한다.
+
+@The_weapon@{이} 높은 떨림음을 연달아 낸다.
+
+@The_weapon@{이} 혼자서 화음을 맞춰 노래해 보려 한다.
+
+@The_weapon@{이} 당신의 행동 하나하나에 반주를 깔아 준다.
+
+@The_weapon@{이} 새 노래를 작곡한다.
+
+@The_weapon@{이} 요란하게 노래를 시작한다.
+
+@The_weapon@{이} 즐겁게 휘파람으로 선율을 분다.
+
+@The_weapon@{이} [볼레로|보사노바|칼립소|판당고|마주르카|미뉴에트|파소도블레|왈츠]{을} 연주하기 시작한다.
+
+@The_weapon@{이} [아리아|푸가]{을} 읊조린다.
+
+@The_weapon@{이} 당신만을 위한 [오디션|협주곡]{을} 들려준다.
+
+@The_weapon@{이} 혼자서 [노래한다|흥얼거린다].
+
+@The_weapon@{이} 새소리를 연달아 낸다.
+
+@The_weapon@{이} 아름다운 음악을 만들어 낸다.
+
+@The_weapon@{이} 웅장한 관현악 화음을 낸다.
+
+@The_weapon@{이} 불협화음을 길게 끈다.
+
+@The_weapon@{이} 스스로 음을 조율한다.
+
+@The_weapon@{이} 박자를 맞춘다.
+
+@The_weapon@{이} 모든 음전을 잡아당긴다.
+
+@The_weapon@{이} 있는 힘껏 다 쏟아붓는다.
+
+@The_weapon@{이} 맹렬한 크레셴도를 쌓아 올린다.
+
+@the_weapon@{이} 발작하는 목소리로 행진곡을 연주하기 시작한다.
+
+@The_weapon@{이} [작은|귀에 쏙 들어오는|즐거운] [곡조|선율]{을} [노래한다|흥얼거린다|휘파람으로 분다].
+
+@The_weapon@{이} 으스스한 [곡조|선율]{을} [노래한다|흥얼거린다].
+
+w:5
+@The_weapon@{이} 느리고 구슬픈 곡조를 [노래한다|흥얼거린다].
+
+w:25
+@The_weapon@{이} @_strikes_up_what_@{을} 연주하기 시작한다.
+
+@The_weapon@{이} 노래한다. "트랄랄라..."
+
+w:40
+@The_weapon@{이} [자장가|민요|깊이 감동적인 노래|짧은 광고 노래]{을} 부른다.
+
+@The_weapon@{이} 느린 왈츠를 흥얼거린다.
+
+@The_weapon@{이} 짧은 선율을 읊조린다.
+
+@The_weapon@{이} 이름 없는 검을 위한 진혼곡을 연주한다.
+
+@The_weapon@{이} 서곡을 연주한다.
+
+@The_weapon@{이} @_song_theme_@에 관한 [찬송가|노래]{을} 부르기 시작한다.
+
+@The_weapon@{이} @_song_theme_@에 관한 [찬송가|노래]{을} [짓는다|부른다].
+
+@The_weapon@{이} @player_god@{을} 찬양하는 찬송가를 [짓는다|부른다].
+
+@The_weapon@{이} 당신의 모험에 관한 발라드를 [짓는다|부른다].
+
+@The_weapon@{이} 성급하게 당신의 부고를 쓴다.
+%%%%
+#ko-verified: 0.35.0
+_speaking_no_tension_
+
+@_common_speaking_no_tension_@
+
+w:1
+@_rare_speaking_no_tension_@
+%%%%
+#ko-verified: 0.35.0
+_common_speaking_no_tension_
+
+@The_weapon@{이} 외친다. "나랑 같이 불러!"
+
+@The_weapon@{이} 외친다. "하나, 둘, 셋..."
+
+@The_weapon@{이} 음악적 지혜를 늘어놓는다.
+
+@The_weapon@{이} 노래하는 [도끼|곤봉|장병기|지팡이]{이} 없다는 점을 [지적한다|지나가듯 언급한다].
+
+@The_weapon@{이} 살인적인 음악에 관한 긴 독백을 시작한다.
+
+@The_weapon@{이} 자기 노랫소리를 스스로 칭찬한다.
+
+@The_weapon@{이} @_musical_topic_@에 대한 당신의 의견을 묻는다.
+
+@The_weapon@{이} 요즘은 이렇게 훌륭한 검을 안 만든다고 곱씹는다.
+
+@The_weapon@{이} 즉흥으로 운율을 맞춰 보려다 처참하게 실패한다.
+
+@The_weapon@{이} 당신이 좋아하는 노래를 전부 불러 주겠다고 한다.
+
+@The_weapon@{이} '@_rhyme_word_@'에 맞는 운을 지어 달라고 한다.
+
+@The_weapon@{이} [쌍수|세 갈래|짧은] 검에 대해 불평한다.
+
+@The_weapon@{이} 단검을 깎아내린다.
+
+@The_weapon@{이} '이중창'과 '결투'의 관계를 곰곰이 생각한다.
+
+@The_weapon@{이} 울부짖는다. "녹슬기엔 난 너무 젊어!"
+
+@The_weapon@{이} 당신의 음악 취향을 평한다.
+
+@The_weapon@{이} 당신의 음악적 열정이 부족하다고 불평한다.
+
+@The_weapon@{이} 돌림노래를 하자고 꼬드긴다.
+
+@The_weapon@{이} 웅장한 오페라 계획을 들려준다.
+
+@The_weapon@{이} 투덜거린다. "관객이 한 명이라도 있는 게 없는 것보단 낫겠지..."
+
+@The_weapon@{이} 곰곰이 생각한다. "노래하는데 아무도 안 들으면, 정말 노래하는 걸까?"
+
+@The_weapon@{이} 밝게 묻는다. "이중창 어때?"
+
+@The_weapon@{이} 궁금해한다. "난 그저 [파멸|죽음|파괴]의 도구일 뿐일까?"
+
+@The_weapon@{이} 고함친다. "전투 없인 재미도 없지!"
+
+@The_weapon@{이} 외친다. "사랑 말고 전쟁을 하라!"
+
+@The_weapon@{이} 소리친다. "날 무디다고는 절대 못 하겠지!"
+
+@The_weapon@{이} 이전 주인의 [최후|죽음|불운]에 관한 이야기를 들려준다.
+
+@The_weapon@{이} 밝게 알린다. "할 얘기가 정말 많아!"
+
+@The_weapon@{이} 말한다. "너도 뭐라고 좀 말해도 되는데."
+
+@The_weapon@{이} 불평한다. "넌 항상 이렇게 [조용해|말이 없어|과묵해|잠잠해|지루해]?"
+
+@The_weapon@{이} 투덜거린다. "침묵은 정말 우울해."
+
+@The_weapon@{이} 투덜거린다. "조용하면 난 늘 삐쳐."
+
+@The_weapon@{이} 당신의 무기 취향을 칭찬한다.
+
+@The_weapon@{이} 당신에게 잰말놀이를 가르쳐 주려 한다.
+
+@The_weapon@{이} 말한다. "그래도 넌 언젠가 죽어서 이 지루함에서 벗어나겠지!"
+
+@The_weapon@{이} 말한다. "그 노래는 모르지만, 몇 소절 흥얼거려 주면 한번 찔러 볼게."
+
+@The_weapon@{이} 뽐낸다. "나 음역이 8옥타브인 거 알지?"
+
+@The_weapon@{이} 아쉬운 듯 한숨을 쉰다. "내 살인만큼 내 음악도 관심을 받으면 좋을 텐데..."
+
+@The_weapon@{이} 비웃는다. "네 목소리 들어 봤어, @player_name@. 그냥 독창으로 가자."
+%%%%
+#ko-verified: 0.35.0
+_rare_speaking_no_tension_
+
+@The_weapon@{이} 말한다. "안녕! 나는 노래하는 검이야!"
+
+@The_weapon@{이} 읊조린다. "나는 황금빛에 날이 섰고, 피로 흠뻑 기름 부어졌노라."
+
+@The_weapon@{이} '평균율 칼날'이라는 두꺼운 책을 구술한다.
+
+@The_weapon@{이} 말한다. "채찍은 나한텐 영 성에 안 차. 안 그래?"
+
+@The_weapon@{이} 읊조린다. "때리느니 찌르고, 문지르느니 베어라!"
+
+@The_weapon@{이} 단언한다. "음악 평론가들은 말만 많고 갑옷은 없지."
+
+@The_weapon@{이} 요구한다. "피를 보기 전에는 칼집에 넣으면 안 돼!"
+
+@The_weapon@{이} @_musical_topic_@에 대해 [시시콜콜 설명한다|긴 강의를 한다].
+
+@The_weapon@{이} 자기를 만든 대장장이를 저주한다. "난 원래 찌르는 검이 되어야 했다고!"
+
+@The_weapon@{이} 고함친다. "보습을 쳐서 칼을 만들라!"
+
+@The_weapon@{이} 묻는다. "장례식에서 무슨 노래를 틀어 줄까?"
+
+@The_weapon@{이} 선언한다. "이 노래들을 @player_name@에게 바친다!"
+
+@The_weapon@{이} 선언한다. "전사 @player_name@의 이야기를 노래하노라!"
+
+@The_weapon@{이} 말한다. "이봐! 듣고는 있는 거야?"
+
+@The_weapon@{이} 투기장에서 보내던 날들을 그리워한다.
+
+@The_weapon@{이} 지난 처형 장면들을 자세히 묘사하며 혼자 즐거워한다.
+
+@The_weapon@{이} 던전의 모두에게 [불쾌한|갑작스러운] [최후|죽음]{이} 찾아오기를 빈다.
+
+@The_weapon@{이} 씩씩거린다. "얻어맞고 휘고 부러지는 게 이 지루함보다는 확실히 낫겠다!"
+
+@The_weapon@{이} 외친다. "사람들 마음에 노래를 심는 게 좋아. 콩팥에도."
+
+@The_weapon@{이} 투덜거린다. "제발 뭐 좀 죽여 줄래? 온몸이 근질근질해."
+
+@The_weapon@{이} 한탄한다. "뭘 기다리는 거야? 일은 내가 다 하잖아."
+
+@The_weapon@{이} 설명한다. "살인은 소일거리가 아니라 예술이야."
+
+@The_weapon@{이} 노래한다. "제시카랑 지그문트는 나무 위에서..."
+
+@The_weapon@{이} 말한다. "뱀 같은 검을 만나 보고 싶어!"
+
+@The_weapon@{이} 말한다. "판데모니엄에 데려가 줘! 당장!!!"
+
+@The_weapon@{이} 히드라 머리가 불어나는 웃긴 이야기를 늘어놓는다.
+
+@The_weapon@{이} 말한다. "가끔 사람들이 날 멋진 개자식이라고 부르더라."
+
+w:1
+@The_weapon@{이} 으르렁거린다. "일기장에게. 오늘도 @player_name@{과} 함께한 지루한 하루..."
+
+@The_weapon@{이} 말한다. "내 경험상 @player_genus_plural@{은} 잘해 봐야 평범하더라."
+
+@The_weapon@{이} 신음한다. "모든 @player_genus_plural@ 중에서 @player_name@{이} 최악이야."
+
+@The_weapon@{이} 말한다. "그 손 치워라, 이 더러운 악당아!"
+
+@The_weapon@{이} 곰곰이 생각한다. "여기서 대접 좀 받으려면 누굴 죽여야 하지?"
+
+@The_weapon@{이} 노래한다. "크게 노래하고 큰 칼을 들어라!"
+
+@The_weapon@{이} 사람과 검의 수명 차이에 대해 곰곰이 생각한다.
+
+w:1
+@The_weapon@{이} 말한다. "일만 하고 놀지 않으면 @player_name@{은} 바보가 된다!"
+
+@The_weapon@{이} 말한다. "다른 [살인 도구|바보]{을} 골랐으면 좋겠어."
+
+@The_weapon@{이} 쉰 목소리로 말한다. "목말라... 빨리! 아무거나 찔러."
+
+w:1
+@The_weapon@{이} 말한다. "혹시 내 칼집 어디 굴러다니는 거 못 봤어? 너무 노출된 기분이야."
+
+w:1
+@The_weapon@{이} 불평한다. "아이고, 손바닥이 축축하고 기름지네. 그래도 잠깐은 날 들게 해 주지."
+%%%%
+#ko-verified: 0.35.0
+_speaking_low_tension_
+
+@The_weapon@{이} 외친다. "칼로 사는 자 칼로 죽는다!"
+
+w:1
+@The_weapon@{이} 외친다. "칼 [옆에 눕는|에게 거짓말하는] 자 칼로 죽는다!"
+
+@The_weapon@{이} 깨닫는다. "다 죽여 버리면 들어 줄 사람이 없잖아!"
+
+@The_weapon@{이} 한숨을 쉰다. "네가 좀 더 잘 싸웠으면 좋겠어."
+
+@The_weapon@{이} 당신의 싸움 기술을 평한다.
+
+@The_weapon@{이} 당신을 이전 주인과 비교하며 깎아내린다.
+
+@The_weapon@{이} 불평한다. "이건 그냥 잡일이야."
+
+@The_weapon@{이} 평가한다. "넌 예술가가 아니야. 잘해 봐야 장인이지."
+
+@The_weapon@{이} 말한다. "날 빼앗으려면 네 차갑게 식은 손에서 억지로 떼어 내야 할 거다."
+
+@The_weapon@{이} 신음한다. "{{ if you.god() == "No God" then return "내 칼날에 걸고"
+else return "@player_god@께 걸고"; end }}, 넌 정말 형편없는 [겁쟁이|비겁자|쫄보|소심쟁이|졸장부|약골]{이다}."
+
+@The_weapon@{이} 궁금해한다. "누가 더 무능할까? 너야, 상대야?"
+
+@The_weapon@{이} 내뱉는다. "놈들의 비명, 놈들의 눈물. 더는 못 참겠어."
+
+@The_weapon@{이} 말한다. "옆구리를 살짝 찔러도 용서해 줄 거지?"
+
+@The_weapon@{이} 말한다. "네 입맞춤이 내 전율, 네 빗나감이 내 사냥감."
+
+@The_weapon@{이} 뽐낸다. "내 목소리는 와인잔을 깨뜨리고, 내 칼날은 사람 두개골을 깨뜨리지."
+%%%%
+#ko-verified: 0.35.0
+_speaking_low-high_tension_
+
+@The_weapon@{이} 외친다. "펜이 칼보다 강하다고? 덤벼라, 펜들아, 나 여기 있다!"
+
+@The_weapon@{이} 신나서 외친다. "폭력은 미덕이요, 침묵은 죄악이다."
+
+@The_weapon@{이} 함성을 지른다!
+
+@The_weapon@{이} 외친다. "전진! 죽이지 않으면 죽는다!"
+
+@The_weapon@{이} 외친다. "죽여라! 짓밟아라! 파괴하라!"
+
+@The_weapon@{이} 단언한다. "놈들의 비명이 나의 만족."
+
+@The_weapon@{이} 고함친다. "살덩이가 비틀거리는 곳에서 강철은 승리한다!"
+
+@The_weapon@{이} 경고한다. "칼날이 할 일을 @a_player_genus@에게 맡기지 마라!"
+
+@The_weapon@{이} 쉭쉭거린다. "목이 따인 채로도 내 노래에 불평할 수 있나 보자!"
+
+@The_weapon@{이} 가르친다. "연습이 완벽을 만든다!"
+
+@The_weapon@{이} 묻는다. "너에겐 권력에의 의지가 있나, @player_name@?"
+
+@The_weapon@{이} 웃는다. "피 흘리는 기립 박수는 언제나 고맙지!"
+
+@The_weapon@{이} 외친다. "목뼈는 머리뼈에 붙어 있지... 하지만 오래가진 않을걸!"
+
+@The_weapon@{이} 외친다. "머릿속에 박히는 게 내 노래만은 아닐 거다!"
+
+@The_weapon@{이} 외친다. "피를 흘린다면 죽일 수 있다!"
+
+@The_weapon@{이} 말한다. "피로 흐려진 물결 위에서 춤추는 네 모습이 보고 싶어."
+
+@The_weapon@{이} 외친다. "오늘은 죽기 좋은 날이다!"
+
+@The_weapon@{이} 말한다. "요즘 의미 있는 건 살인뿐이야."
+
+w:1
+@The_weapon@{이} 말한다. "놈들의 몸이 찢어지는 것, 깊은 피에 취하는 나의 황홀."
+
+@The_weapon@{이} 외친다. "살인은 죄지만, 피로 씻겨 나갈 거다."
+
+@The_weapon@{이} 외친다. "어이, 괴물들아! @player_name@{이} 여기 있다!"
+
+@The_weapon@{이} 외친다. "승자에겐 패자가 필요한 법!"
+%%%%
+#ko-verified: 0.35.0
+_speaking_high_tension_
+
+@The_weapon@{이} 고함친다. "이 전당을 피로 축성하노라!"
+
+@The_weapon@{이} 외친다. "성질을 잃는다고? 말도 안 돼! 내 강철은 영원히 단단할 거다!"
+
+@The_weapon@{이} 외친다. "베어 버려! 놈들의 조그만 머리를 한꺼번에!"
+
+@The_weapon@{이} 외친다. "모조리 죽이고 가려내는 건 {{ if you.god() == "No God" then
+return "@_godless_sorter_@"; else return "@player_god@"; end }}에게 맡겨라!"
+
+@The_weapon@{이} 외친다. "비명과 울음은 완벽한 반주지."
+
+@The_weapon@{이} 외친다. "네 창자로 피아노 줄을 만들어 주마!"
+
+@The_weapon@{이} 외친다. "오, 강철이 살을 가르는 @_glorious_@ 느낌이여."
+
+@The_weapon@{이} 외친다. "내장을 파고드는 게 정말 좋아."
+
+@The_weapon@{이} @_screams_@. "이 길 잃은 영혼들 사이에서 우리가 최고로 군림한다!"
+
+@The_weapon@{이} 외친다. "죽어. 죽어. 죽어!"
+
+@The_weapon@{이} 외친다. "너는 땅 밑에 눕겠지만, 나는, 나는 햇빛 아래 반짝이리라!"
+
+w:1
+@The_weapon@{이} 외친다. "이 자궁에서 태어나, 이 칼날에 베이리라!"
+
+@The_weapon@{이} @_screams_@. "이 전쟁에서 이기면 다음 전쟁을 일으키겠다."
+
+@The_weapon@{이} @_screams_@. "칼날 깊숙이 피에 잠겼다!"
+
+@The_weapon@{이} @_screams_@. "나는 즐기고, 나는 벤다!"
+
+@The_weapon@{이} @_screams_@. "베개가 이렇게 많다니!"
+
+@The_weapon@{이} @_screams_@. "놈들이 더는 움직이지 않을 때까지 쉬지 마라!"
+
+@The_weapon@{이} @_screams_@. "놈들이 죽는 한, 우리는 산다!"
+
+@The_weapon@{이} @_screams_@. "미래는 피투성이다!"
+
+w:1
+@The_weapon@{이} @_screams_@. "피투성이 미래는 우리 것이다!"
+
+@The_weapon@{이} @_screams_@. "산 자를 토막 내고, 죽은 자도 토막 내라!"
+
+@The_weapon@{이} @_screams_@. "시체 더미 위에서 축배를 들자!"
+
+@The_weapon@{이} @_screams_@. "@player_name@, 오늘은 훌륭한 @_corpses_@{을} [먹게|실컷 먹게] 될 거다!"
+
+@The_weapon@{이} @_screams_@. "급소를 노려라!"
+
+@The_weapon@{이} @_screams_@. "내 살인 본능이 놈들의 생존 의지보다 강하다!"
+
+@The_weapon@{이} @_screams_@. "온몸이 피범벅이다! 기분 최고야!"
+
+@The_weapon@{이} @_screams_@. "으악! 이 @_body_part_@ 조각이 나한테 붙었어. 닦아 줘!"
+
+@The_weapon@{이} @_screams_@. "날이 무뎌진다! 날이 무뎌진다고!"
+
+@The_weapon@{이} @_screams_@. "저건 찌르지 마, 제발."
+
+@The_weapon@{이} @_screams_@. "내 승리가 쌓여 간다!"
+
+w:1
+@The_weapon@{이} @_screams_@. "눈이 닿는 데까지 피! 영원토록 피!"
+
+w:1
+@The_weapon@{이} @_screams_@. "피가 뿜어지고 피가 흘러야 한다! 모든 적에게서 피가 솟구쳐야 한다!"
+%%%%
+#ko-verified: 0.35.0
+_godless_sorter_
+
+w:5
+운명
+
+w:5
+제비뽑기
+
+벌레
+
+신 없는 공허
+
+w:1
+자가 분해
+
+w:4
+부패
+%%%%
+#ko-verified: 0.35.0
+_SCREAM_
+
+@The_weapon@{이} 말한다. "크와아아아!"
+
+@The_weapon@{이} @_screams_@. "나는 세상을 학살하려고 벼려졌다!"
+
+@The_weapon@{이} @_screams_@. "세상을 끝낼 노래를 부르겠다!"
+
+@The_weapon@{이} @_screams_@. "나는 펜이다! 나는 검이다! 나는 지고의 군주다!"
+
+@The_weapon@{이} @_screams_@. "나는 너의 처벌자다!"
+
+@The_weapon@{이} @_screams_@. "심판의 날이다, 선고는 사형이다!"
+
+@The_weapon@{이} @_screams_@. "나는 창조주다!"
+
+@The_weapon@{이} @_screams_@. "칼이 주셨고, 칼이 거두어 가셨도다!"
+
+@The_weapon@{이} @_screams_@. "나는 피로 세례받았다!"
+
+@The_weapon@{이} @_screams_@. "카타르시스를 느껴라!"
+
+@The_weapon@{이} @_screams_@. "모두 강철의 위엄인 나를 숭배하라!"
+
+@The_weapon@{이} @_screams_@. "살과 뼈의 신이 아니라 나에게 기도하라!"
+
+@The_weapon@{이} @_screams_@. "고귀한 칼날을 기리는 피의 분수를!"
+
+@The_weapon@{이} @_screams_@. "나는 다섯 번째 기사다! 때가 왔다!"
+
+@The_weapon@{이} @_screams_@. "나는 죽음이 되었다, [세계|신들|용사들|영웅들|군단들|나라들|수백만]의 [파괴자|모독자|도살자]{이}여!"
+
+@The_weapon@{이} @_screams_@. "나는 부활이요 생명이다!"
+
+@The_weapon@{이} @_screams_@. "THIS IS THE END OF THE WORLD AS YOU KNOW IT!!!"
+
+@The_weapon@{이} @_screams_@. "내가 신이 되면 모두 죽는다!!!"
+
+@The_weapon@{이} @_screams_@. "퍼뜨려! 부숴! 망가뜨려! 즐겨!"
+
+@The_weapon@{이} @_screams_@. "나는 목적을 부여받은 쇠다!"
+
+@The_weapon@{이} @_screams_@. "나는 표출될 곳을 찾는 고통이다!"
+
+@The_weapon@{이} @_screams_@. "@_MISCREANTS_@{을} 목 졸라 버리자, 목 졸라!"
+
+@The_weapon@{이} @_screams_@. "죽여! 죽여!! 죽여!!!"
+
+@The_weapon@{이} @_screams_@. "피 냄새가 난다!"
+
+@The_weapon@{이} @_screams_@. "잔재주 말고 대학살을!"
+
+@The_weapon@{이} @_screams_@. "죽여라, 증오하라, 난도질하라!"
+
+@The_weapon@{이} @_screams_@. "살인! 죽음!! 학살!!!"
+
+@The_weapon@{이} @_screams_@. "도륙하라, 끝장내라, 박멸하라!"
+
+@The_weapon@{이} @_screams_@. "나는 피와 뼈와 뇌수로 목욕한다!"
+
+@The_weapon@{이} @_screams_@. "나는 전쟁을 가져오는 자다!"
+
+@The_weapon@{이} @_screams_@. "놈들의 비참한 삶을 끝내 주자!"
+
+@The_weapon@{이} @_screams_@. "쓰러뜨려!"
+
+@The_weapon@{이} @_screams_@. "내가 노래하는 동안 죽어라!"
+
+@The_weapon@{이} @_screams_@. "무릎까지 피에 잠겨도 끄떡없다!"
+
+@The_weapon@{이} @_screams_@. "앙코르! 앙코르! 앙코르!"
+
+@The_weapon@{이} @_screams_@. "이런 때에 노래 생각이 나?!"
+
+@The_weapon@{이} @_screams_@. "비명! 비명이 멈추게 두지 마!"
+
+@The_weapon@{이} @_screams_@. "아무도 [살아남지|도망치지|버티지|용서받지] 못하리라!"
+
+@The_weapon@{이} @_screams_@. "아무도 살려 두지 마라!"
+
+@The_weapon@{이} @_screams_@. "내게 와라! 내게 와서 죽어라!"
+
+@The_weapon@{이} @_screams_@. "베라! 베라! 베고 그어라!"
+
+@The_weapon@{이} @_screams_@. "푹푹 찌르고 또 찔러라!"
+
+@The_weapon@{이} @_screams_@. "모든 희망을 버려라!"
+
+@The_weapon@{이} @_screams_@. "베어 버려! 전부 베어 버려!"
+
+@The_weapon@{이} @_screams_@. "썰어 버리자!"
+
+@The_weapon@{이} @_screams_@. "지금 죽으면 안 돼, @CAPS@ @player_name@!"
+
+@The_weapon@{이} @_screams_@. "이것이 고통의 색이다!"
+
+w:1
+@The_weapon@{이} @_screams_@. "좋아! 좋아! 좋아! 이게 바로 인생이야, 이게 인생이라고!"
+
+w:1
+@The_weapon@{이} @_screams_@. "빨갛게 칠해! 빨갛게 칠해! 전부 빨갛게 빨갛게 빨갛게 빨갛게!!!!"
+
+w:20
+@The_weapon@{이} @_screams_@. "[더 세게|더 빨리] 휘둘러, 이 [손재주 없는|무능한|쓸모없는|굼뜬|국수 같은 팔의|눈물 콧물 질질 짜는|손등으로 땅 짚고 다니는] [얼간이|돼지 기름통|약골|대벌레|평발|돌대가리|멍청이|나무늘보]{이여}!"
+
+@The_weapon@{이} @_screams_@. "고통받든가 죽든가! 둘 중 하나!"
+
+@The_weapon@{이} @_screams_@. "나는 마법도 베어 버린다!"
+
+@The_weapon@{이} @_screams_@. "[@CAPS@ @_kind_of_scales_@ 음계의|불협화음의] 학살이다!"
+
+@The_weapon@{이} @_screams_@. "더 빨리, @CAPS@ @player_genus@, 죽여 죽여 죽여!"
+
+@The_weapon@{이} @_screams_@. "피! 피! 피가 뿜어지고 피가 흘러야 한다!"
+
+@The_weapon@{이} @_screams_@. "피! 피! 모든 적에게서 피가 솟구쳐야 한다!"
+
+@The_weapon@{이} @_screams_@. "뇌! 뇌! 두개골을 쪼개면 흘러나온다!"
+
+@The_weapon@{이} @_screams_@. "뇌! 뇌! 살인은 즐겁고 목숨은 싸구려다!"
+
+@The_weapon@{이} @_screams_@. "나는 조트의 검이다!!!"
+
+@The_weapon@{이} @_screams_@. "나는 룬이요 빛이다!"
+
+@The_weapon@{이} @_screams_@. "모두 사랑한다! 그리고 내 선물은 아마겟돈이다!"
+
+@The_weapon@{이} @_screams_@. "내 사랑은 영원하다!"
+
+w:1
+@The_weapon@{이} @_screams_@. "내가 폭풍을 몰고 온다!"
+
+w:1
+@The_weapon@{이} @_screams_@. "@_PETS_@{을} 쓰다듬어 주자, 쓰다듬어!"
+
+w:40
+@The_weapon@{이} @_screams_@. "나는 [피|춤|죽음|황폐|절망|파괴|파멸|선혈|광기|음악|고통|폐허|학살|노래|강철|전쟁]의 [천사|예술가|화신|전령|도구|시인|예언자|종|노예|군주|주인]{이다}!"
+
+@The_weapon@{이} @_screams_@. "나는 아름다운 짐승이다!"
+
+@The_weapon@{이} @_screams_@. "모든 것이 실패한다! 모든 것이!!!"
+
+w:1
+@The_weapon@{이} @_screams_@. "니! 니!! 니!!! 니!!! 니!!!"
+
+@The_weapon@{이} @_screams_@. "나는 섹시한 맨발의 전쟁의 신이다!"
+
+@The_weapon@{이} @_screams_@. "젠장, 천년의 손과 새우다!"
+
+@The_weapon@{이} @_screams_@. "나는 죽음의 쇠다! 어떤 피 앞에서도 물러서지 않으리라!"
+%%%%
+#ko-verified: 0.35.0
+_real_song_no_tension_
+
+@The_weapon@{이} 노래한다. "I was forged under a slaughtering star..."
+
+w:1
+@The_weapon@{이} 노래한다. "Nobody knows the trouble I've seen... Nobody but Ashenzari."
+
+@The_weapon@{이} 노래한다. "It's hip to be square!"
+
+@The_weapon@{이} 노래한다. "It's a dead man's party! Who could ask for more?"
+
+w:1
+@The_weapon@{이} 노래한다. "Oh, the shark, babe, has such teeth, dear, and it shows them pearly white..."
+
+@The_weapon@{이} 포효하듯 노래한다. "Silence is golden, golden..."
+
+@The_weapon@{이} 노래한다. "Where have all the monsters gone?"
+
+@The_weapon@{이} 노래한다. "Song sung blue, everybody knows one..."
+
+@The_weapon@{이} 노래한다. "Thank you for the music..."
+
+@The_weapon@{이} 울부짖듯 노래한다. "Look what they done to my song!"
+
+@The_weapon@{이} 노래한다. "Old McDonald has a farm..."
+
+@The_weapon@{이} 노래한다. "Pop! Goes the weasel."
+
+@The_weapon@{이} 노래한다. "Obladi oblada, life goes on..."
+
+@The_weapon@{이} 노래한다. "Ninety-nine potions of booze on the wall..."
+
+@The_weapon@{이} 노래한다. "Can you hear me through the dark night far away?"
+
+@The_weapon@{이} 노래한다. "Sing, sing a song, sing out loud, sing out strong..."
+
+@The_weapon@{이} 노래한다. "In the dungeon the dragon sleeps tonight."
+
+@The_weapon@{이} 노래한다. "Kill for the laughter, kill for the tears..."
+
+@The_weapon@{이} 노래한다. "Come roses or sage, come lovely mint, come balm..."
+
+@The_weapon@{이} 노래한다. "Orcs got the gold mine, I got the shaft..."
+
+@The_weapon@{이} 노래한다. "We had joy, we had fun, we slew demons in the sun..."
+
+@The_weapon@{이} 노래한다. "May the bird of paradise fly up your nose..."
+%%%%
+#ko-verified: 0.35.0
+_real_song_low_tension_
+
+@The_weapon@{이} 노래한다. "Let it be, let it be..."
+
+@The_weapon@{이} 노래한다. "What fun it is to ride and sing a slaying song tonight!"
+
+@The_weapon@{이} 노래한다. "Killing me softly with this song..."
+
+@The_weapon@{이} [노래한다|휘파람을 분다]. "Always look on the bright side of death..."
+
+@The_weapon@{이} 노래한다. "This'll be the day that I die..."
+
+@The_weapon@{이} 쉰 목소리로 노래한다. "@player_name@, join me in death!"
+
+@The_weapon@{이} 노래한다. "I need a hero!"
+
+@The_weapon@{이} 구슬프게 묻는다. "@player_name@, can I go out and kill tonight?"
+
+w:1
+@The_weapon@{이} 노래한다. "...and was not in a bit afraid to be killed in nasty ways, many, many nasty ways..."
+
+@The_weapon@{이} 노래한다. "I am a fighter, not a lover."
+
+@The_weapon@{이} 노래한다. "I stabbed a man in the dungeon, just to watch him die."
+
+@The_weapon@{이} 경쾌한 소프라노로 노래한다. "[Heiajaheia! Heiajaheia!|Wagala weia! Wallala, weiala weia!|Wallala! Lalaleia! Leialala!|Heia! Heia! Hahei!]"
+
+w:1
+@The_weapon@{이} 경쾌한 소프라노로 노래한다. "Badly you guard... the sleeping gold; watch better o'er... the slumberer's bed!"
+
+w:1
+@The_weapon@{이} 우렁찬 베이스로 노래한다. "Damp fills my nostrils: curse this sneezing!"
+
+w:1
+@The_weapon@{이} 우렁찬 베이스로 노래한다. "...for hear me, ye waves: thus I curse love!"
+
+w:1
+@The_weapon@{이} 우렁찬 베이스로 노래한다. "Thank you, stupid! Your work has stood the test."
+
+w:1
+@The_weapon@{이} 우렁찬 베이스로 노래한다. "The whole world will I win... all for my own!"
+
+w:1
+@The_weapon@{이} 우렁찬 베이스로 노래한다. "All you gods I'll grip... in my golden grasp!"
+
+w:1
+@The_weapon@{이} 우렁찬 베이스로 노래한다. "As I renounced love, all living things... shall love renounce!"
+
+w:1
+@The_weapon@{이} 우렁찬 베이스로 노래한다. "Beware! Beware! For when once you men... serve my might..."
+
+w:1
+@The_weapon@{이} 우렁찬 베이스로 노래한다. "Beware the nocturnal host... when the Abyssal horde rises... from the silent depths... to the day's light!"
+
+w:1
+@The_weapon@{이} 우렁찬 베이스로 노래한다. "With wisdom the fool... is puffed up to bursting! Now may envy devour you!"
+
+w:1
+@The_weapon@{이} 우렁찬 베이스로 노래한다. "Take heed, haughty god! If I sinned, I sinned only 'gainst myself!"
+
+w:1
+@The_weapon@{이} 우렁찬 베이스로 노래한다. "But you, immortal one, sin against... all that was, is and shall be!""
+
+w:1
+@The_weapon@{이} 우렁찬 베이스로 노래한다. "It shall gladden... no happy man; its bright gleam... shall light on no one lucky!"
+
+w:1
+@The_weapon@{이} 천둥 같은 베이스로 노래한다. "Many a time have I paid... giants their due."
+
+w:1
+@The_weapon@{이} 천둥 같은 베이스로 노래한다. "A sultry haze... hangs in the air; its dull weight... oppresses me."
+
+@The_weapon@{이} 천둥 같은 베이스로 노래한다. "Heda! Heda! Hedo!"
+
+w:1
+@The_weapon@{이} 우르릉거리는 베이스로 노래한다. "...its glittering glow hides... runes of riches..."
+
+w:1
+@The_weapon@{이} 조롱하는 테너로 노래한다. "As you command, I will willingly lead you - steeply down: shall we journey to the Orb?"
+
+w:1
+@The_weapon@{이} 우르릉거리는 베이스로 노래한다. "But for all the world... I will not surrender the Orb!"
+
+w:1
+@The_weapon@{이} 조롱하는 테너로 노래한다. "Then shall we swing down... through the sulphurous cleft?"
+
+w:1
+@The_weapon@{이} 조롱하는 테너로 노래한다. "Oh! Oh! Terrible serpent, do not swallow me!"
+
+w:1
+@The_weapon@{이} 조롱하는 테너로 노래한다. "Slink off home! No knot holds you: go your way freely!"
+
+w:1
+@The_weapon@{이} 날카로운 소프라노로 노래한다. "Woe! Woe is me!"
+
+w:1
+@The_weapon@{이} 끽끽거리는 테너로 노래한다. "Oh, Oh! Ow! Ow! Ow!"
+
+w:1
+@The_weapon@{이} 녹아내릴 듯한 테너로 노래한다. "How soft the breeze... which breathes on us again!"
+
+w:1
+@The_weapon@{이} 조롱하는 테너로 노래한다. "Your power lends you... high-flying courage: grim and great... has grown your strength."
+
+w:1
+@The_weapon@{이} 조롱하는 테너로 노래한다. "For moon, stars and the radiant sun... may, too, do no other... than to serve you!"
+
+w:1
+@The_weapon@{이} 조롱하는 테너로 노래한다. "Take whatever shape you wish... with wonder strike me dumb!"
+
+w:1
+@The_weapon@{이} 동굴 같은 베이스로 노래한다. "Ah, her gaze... still gleams toward me; the stars of her eyes... still shine on me!"
+
+w:1
+@The_weapon@{이} 힘찬 소프라노로 노래한다. "Irredeemably... to dark destruction... its possession dooms you."
+
+w:1
+@The_weapon@{이} 힘찬 소프라노로 노래한다. "Hear me! Hear me! Hear me! All that is shall come to an end."
+
+w:1
+@The_weapon@{이} 힘찬 소프라노로 노래한다. "A dark day... dawns for the gods."
+
+w:1
+@The_weapon@{이} 힘찬 소프라노로 노래한다. "Whatever was - I know; whatever is, whatever shall be - I also see."
+%%%%
+#ko-verified: 0.35.0
+_real_song_low-high_tension_
+
+@The_weapon@{이} 노래한다. "Roll, roll, roll those heads, roll them all along. Merrily, merrily, merrily..."
+
+w:1
+@The_weapon@{이} 노래한다. "This blade is made for cutting, and that's just what I'll do..."
+
+@The_weapon@{이} 노래한다. "We shall overcome..."
+
+@The_weapon@{이} 노래한다. "Slicing up eyeballs, I want you to know!"
+
+w:1
+@The_weapon@{이} 노래한다. "So knives out, cook him up, squash his head, put him in the pot."
+
+w:1
+@The_weapon@{이} 노래한다. "Straight outta Zot, crazy bloodletter named Singing Sword."
+
+@The_weapon@{이} 노래한다. "Gouge away, you can gouge away..."
+
+w:1
+@The_weapon@{이} 포효하듯 노래한다. "The pleasure is to slay, it makes no difference what you say."
+
+@The_weapon@{이} 노래한다. "Killing is my business... and business is good!"
+
+@The_weapon@{이} 포효하듯 노래한다. "I want to gut you like an animal!"
+
+@The_weapon@{이} 신나게 노래한다. "...another one bites the dust!"
+
+@The_weapon@{이} 노래한다. "Die when you die!"
+
+@The_weapon@{이} 노래한다. "I will survive!"
+
+@The_weapon@{이} 노래한다. "As long as I know how to carve I know I'm still alive."
+
+@The_weapon@{이} 노래한다. "You spin me right round baby, right round..."
+
+w:1
+@The_weapon@{이} 우렁찬 베이스로 노래한다. "Despicable dogs, put down the jewellery!"
+
+w:1
+@The_weapon@{이} 우렁찬 베이스로 노래한다. "I have faith in your faithlessness, not your fidelity! But dauntlessly - I defy you all!"
+
+w:1
+@The_weapon@{이} 우렁찬 베이스로 노래한다. "Too hard for you... because you're too stupid!"
+
+w:1
+@The_weapon@{이} 우렁찬 베이스로 노래한다. "Bring it in there... as I command! Pile the hoard... into a heap!"
+
+w:1
+@The_weapon@{이} 천둥 같은 베이스로 노래한다. "Come here, you cur! If you want to measure, measure yourself against me!"
+
+w:1
+@The_weapon@{이} 우르릉거리는 베이스로 노래한다. "You slyly... evade the POINT."
+
+w:1
+@The_weapon@{이} 우르릉거리는 베이스로 노래한다. "Shall I exert myself... against the miscreant for you?"
+
+w:1
+@The_weapon@{이} 우르릉거리는 베이스로 노래한다. "But fall will the foe... with your cunning's aid!"
+
+w:1
+@The_weapon@{이} 우르릉거리는 베이스로 노래한다. "Enough, blasphemous fool!"
+
+w:1
+@The_weapon@{이} 우르릉거리는 베이스로 노래한다. "Leave him... his slavering fury!"
+%%%%
+#ko-verified: 0.35.0
+_real_song_high_tension_
+
+@The_weapon@{이} 노래한다. "We are the champions of the world!"
+
+@The_weapon@{이} 노래한다. "Ain't no stopping us now..."
+
+@The_weapon@{이} 노래한다. "I did it my way!"
+
+w:1
+@The_weapon@{이} 우렁찬 베이스로 노래한다. "Tremble with terror, abject throng!"
+
+w:1
+@The_weapon@{이} 우렁찬 베이스로 노래한다. "Rascally robber! Rogue! Ruffian!"
+
+w:1
+@The_weapon@{이} 우렁찬 베이스로 노래한다. "Terrible vengeance... I vow for this wrong!"
+
+w:1
+@The_weapon@{이} 우렁찬 베이스로 노래한다. "Ah! Crushed! Shattered! Of wretches the wretchedest slave!"
+
+w:1
+@The_weapon@{이} 천둥 같은 베이스로 노래한다. "Breche denn alles!"
+
+w:1
+@The_weapon@{이} 조롱하는 테너로 노래한다. "Does a mist deceive me? Does a dream mock me? How anxious and pale... you've a-sudden become!"
+%%%%
+#ko-verified: 0.35.0
+_screams_
+
+비명을 지른다
+
+쩌렁쩌렁 울린다
+
+포효한다
+
+고함친다
+
+울부짖는다
+
+소리친다
+
+외친다
+
+날카롭게 외친다
+
+w:5
+우레처럼 외친다
+
+w:3
+아우성친다
+
+w:3
+부르짖는다
+
+w:1
+목청을 높인다
+%%%%
+#ko-verified: 0.35.0
+_screams_how_
+
+w:120
+@_beastly_adjective_@ @_beast_@처럼
+
+발작하듯
+
+성난 듯
+
+w:60
+@_loudly_@
+%%%%
+#ko-verified: 0.35.0
+_loudly_
+
+크게
+
+귀청이 터지게
+
+귀를 찢을 듯이
+
+귀가 떨어질 듯이
+%%%%
+#ko-verified: 0.35.0
+_beastly_adjective_
+
+굶주린
+
+격분한
+
+날뛰는
+
+성난
+
+노한
+%%%%
+#ko-verified: 0.35.0
+_beast_
+
+드래곤
+
+개구리
+
+사자
+
+황소
+
+짐승
+
+w:1
+맹수
+
+포식자
+
+육식동물
+%%%%
+#ko-verified: 0.35.0
+_strikes_up_what_
+
+w:5
+느리고 구슬픈 곡조
+
+즐거운 곡조
+
+즐거운 선율
+
+장송 행진곡
+%%%%
+#ko-verified: 0.35.0
+_kind_of_scales_
+
+5음
+
+반음
+
+온음
+%%%%
+#ko-verified: 0.35.0
+_rhyme_word_
+
+피의 분수
+
+살육 잔치
+
+전장
+%%%%
+#ko-verified: 0.35.0
+_song_theme_
+
+전투와 명성
+
+죽음과 파괴
+
+죽음의 영광
+%%%%
+#ko-verified: 0.35.0
+_musical_topic_
+
+음향학
+
+발성 배음
+
+음악의 역사
+
+선율 이론
+
+리듬과 박자
+
+w:5
+대위법
+
+w:5
+데스칸트
+
+당김음
+
+w:1
+에올리안 선법
+%%%%
+#ko-verified: 0.35.0
+_exasperated_
+
+몹시 짜증 나
+
+넋이 나가
+
+불안해
+
+성마르게
+
+초조해
+
+다루기 힘들어
+
+사나워
+
+고집스러워
+
+반항적으로
+%%%%
+#ko-verified: 0.35.0
+_crimson_
+
+진홍색
+
+핏빛
+
+w:1
+보라색
+
+w:1
+피범벅
+
+w:1
+제비꽃색
+%%%%
+#ko-verified: 0.35.0
+_MISCREANTS_
+
+악당들
+
+얼간이들
+
+w:3
+쓰레기들
+
+w:1
+오물들
+%%%%
+#ko-verified: 0.35.0
+_PETS_
+
+기니피그들
+
+모르모트들
+
+야옹이들
+
+푸들들
+
+w:1
+향유고래들
+%%%%
+#ko-verified: 0.35.0
+_corpses_
+
+시체
+
+w:1
+맛있는 사체
+
+w:1
+절묘한 송장
+%%%%
+#ko-verified: 0.35.0
+_body_part_
+
+살갗
+
+w:1
+털 난 살갗
+
+사체
+
+살점
+%%%%
+#ko-verified: 0.35.0
+_glorious_
+
+영광스러운
+
+짜릿한
+
+고귀한
+
+신나는
+
+전율이 이는
+
+w:1
+관능적인
+
+w:1
+감동적인
+%%%%
+#ko-verified: 0.35.0
+majin-bo greeting
+
+오, 안녕.
+
+맛있게 생긴 꼬마로군?
+
+우리 아주 재미있게 지내게 될 거야.
+
+네 적들을 벌벌 떨게 해 볼까?
+
+w:1
+네가 내 등을 긁어 주면 나도 네 등을 긁어 주지... 난 지옥처럼 등을 잘 긁거든.
+%%%%
+#ko-verified: 0.35.0
+majin-bo cast
+
+이제야 좀 낫군.
+
+이거 볼만하겠는데.
+
+지옥의 힘을 보여 주지.
+
+어둠을 받아들여라.
+
+이 정도면 약간의 영벌쯤은 감수할 만하지 않아?
+
+이건 내가 처리하지.
+
+자, 이렇게 하는 거야.
+
+네 영혼은 정말 맛있어.
+
+네 영혼 맛이 얼마나 좋은지 누가 말해 준 적 있어?
+%%%%
+#ko-verified: 0.35.0
+majin-bo cast weak
+
+슬슬 지루해지는군.
+
+여기선 내 재능이 낭비되는구나.
+
+왜 그런 하찮은 잔재주를 쓰는 거지?
+
+지옥의 악마를 손끝에 두고서 겨우 그걸 쓰다니...
+
+이번엔 좀 재미있는 걸 써 봐.
+%%%%
+#ko-verified: 0.35.0
+zonguldrok greeting
+
+어둠의 길을 걷는 또 다른 지망생인가? 함께 놈들을 모조리 굴복시키자!
+
+드디어 내 힘을 이을 자격이 있는 후계자로군.
+
+드디어 이... 사람들보다는 쓸모 있는 자가 나타났군.
+%%%%
+#ko-verified: 0.35.0
+zonguldrok reprise
+
+어둠의 부름을 오래 뿌리치지 못할 줄 알았다.
+
+이번엔 분수를 지킨다면 지난 잘못은 용서해 주마.
+
+네가 멍청한 게 아니라 그냥 서툴렀다고 너그러이 여겨 주지.
+
+내 인내심을 시험하지 마라. 이보다 사소한 일로도 너보다 대단한 자들이 죽여 달라고 빌게 만들었다!
+
+드디어...
+%%%%
+#ko-verified: 0.35.0
+zonguldrok farewell
+
+다시 돌아올 거다, 내 말 명심해라....
+
+감히 나를 버려? 이 모욕을 후회하게 될 거다!
+
+어떤 방패가 종굴드록의 힘보다 강하다고 생각하다니, 오만하구나!
+
+아직 너랑 볼일이 끝나지 않았다!
+%%%%
+#ko-verified: 0.35.0
+zonguldrok hat good
+
+드디어 내 지위에 걸맞은 왕관이로군.
+
+좋은 모자야말로 삶에서도 죽음에서도 가장 훌륭한 것 중 하나지.
+
+패션 감각이 훌륭하구나, 나의 후계자여.
+
+이제 적들이 내 위엄 앞에 틀림없이 엎드리겠지.
+%%%%
+#ko-verified: 0.35.0
+zonguldrok hat okay
+
+쓸 만한 모자로군.
+
+받아 줄 만한 왕관이다. 당분간은.
+
+이 모자의 마법이 내 마법을 적당히 보완해 주겠군.
+%%%%
+#ko-verified: 0.35.0
+zonguldrok hat bad
+
+감히 이런 허름한 모자를 내 머리에 얹다니!
+
+이런 조잡한 모자를 쓰고 거들먹거리다니, 이 무슨 모욕인가.
+
+흥, 이건 영혼의 주인이 아니라 농부에게나 어울린다.
+
+이런 걸... 쓰는 신세가 되다니 한탄스럽구나.
+%%%%
+#ko-verified: 0.35.0
+zonguldrok hat crown of Dyrovepreva
+
+그 어리석은 타이탄 왕자보다 훨씬 잘 보이는군!
+
+청동의 순수함과 보석의 아름다움이라. 어울리는 조합이다.
+
+전쟁터로 가자, 나의 후계자여!
+%%%%
+#ko-verified: 0.35.0
+zonguldrok hat hat of the Bear Spirit
+
+My scion, our enemies will not go gentle into that good night!
+
+Rage, rage against the shining of the light!
+
+우리의 힘을 합치면 적들이 감당하지 못하리라!
+%%%%
+#ko-verified: 0.35.0
+zonguldrok hat hood of the Assassin
+
+어둠 속의 자객이 되어라, 적에게 배신자가 되어라!
+
+달리는 자 하나가 하룻밤에 목 사천 개를 벨 수도 있지.
+
+아, 더 효율적인 살인의 짜릿함이여!
+%%%%
+#ko-verified: 0.35.0
+zonguldrok hat mask of the Dragon
+
+용 숭배자의 가면이라고? 용들이 나를 숭배하게 만들어 주마!
+
+이 원초적인 살상력이라니, 후계자여....
+
+의지를 굳게 하고, 우리에게 맞서는 모든 자에게 죽음을 내려라!
+%%%%
+#ko-verified: 0.35.0
+zonguldrok hat hat of the Alchemist
+
+아, 연금술. 해를 끼치는 새롭고 신나는 방법이 이렇게나 많다니....
+
+이제 적들은 모두 실험 대상이다!
+
+불멸의 영약을 찾더라도 기억해라. 불멸은 내가 먼저였다!
+%%%%
+#ko-verified: 0.35.0
+zonguldrok hat hat of Pondering
+
+후계자여, 내가 하는 생각을 너도 하고 있느냐?
+
+이런 힘을 위해서라면 얼룩진 모자쯤은 참을 수 있지!
+
+다음에 무엇을 할지 숙고해야겠군....
+%%%%
+#ko-verified: 0.35.0
+zonguldrok hat crown of vainglory
+
+내 앞에서 모두가 쓰러지리라!
+
+적들을 영원한 어둠으로 보낼 힘을 준다면 빛쯤은 참아 주지!
+
+너의 영광이 아니라 나의 영광을 위해 죽여라, 후계자여!
+%%%%
+#ko-verified: 0.35.0
+fungus thoughts
+
+갑자기 포자를 퍼뜨리고 싶은 충동이 든다.
+
+축축한 통나무 밑에 숨고 싶은 이상한 갈망이 든다.
+
+곰팡이에 대해 감상적인 기분이 든다.
+
+곰팡이와 먼 친척 같은 유대감이 느껴진다.
+
+생각이 여러 갈래로 갈라지는 느낌이 든다.
+
+머릿속 한구석에서 작은 속삭임들이 합창하는 소리가 들린다.
+
+어둡고 아늑한 구석을 찾아 정착할까 생각한다.
+
+열매를 맺어 볼까 생각한다.
+
+균사가 가렵다. ...잠깐, '내' 균사?
+
+썩어 가는 식물이 그립다.
+
+행복한 버섯들의 웅웅거림이 생각 속에 메아리친다.
+
+흙의 순환에 이바지하고 싶다.
+
+조류와 오래가는 관계를 맺을까 고민한다.
+
+낙엽이 그립다.
+%%%%
+#ko-verified: 0.35.0
+eel hand actions
+
+장어 한 마리가 당신의 머리에 몸을 비빈다.
+
+조용히 전기가 웅웅거리는 소리가 공기를 채운다.
+
+장어들이 잠깐 서로 엎치락뒤치락한다.
+
+장어 한 마리가 장난스럽게 다른 장어를 깨문다.
+
+장어 한 마리가 몸을 꿈틀거리며 비벼서 당신의 피부가 따끔거린다.
+
+장어 한 마리가 당신의 소지품을 뒤져 본다.
+
+장어들이 위협이 없나 주변을 경계하며 살핀다.
+%%%%
+#ko-verified: 0.35.0
+eel hand solo actions
+
+w:20
+장어가 [미친 듯이|애타게] 짝을 찾는다.
+
+장어가 당신의 머리에 몸을 비빈다.
+
+조용히 전기가 웅웅거리는 소리가 공기를 채운다.
+
+장어가 몸을 꿈틀거리며 비벼서 당신의 피부가 따끔거린다.
+%%%%
+#ko-verified: 0.35.0
+fire dragon occultist scales greeting
+
+새로 타오르는 불꽃의 다정한 시선이 바로 뒤에서 일렁이는 것이 느껴진다.
+
+호기심 어린 불씨들이 새 땔감을 찾아 탁탁 튄다.
+
+w:5
+억겁의 무게가 당신의 정신과 마법 속을 기어가는 것이 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+fire dragon occultist scales farewell
+
+조바심 난 용의 콧김이 머릿속에서 투덜거리는 소리가 들린다.
+
+비늘이 열에 들뜬 불만으로 격렬하게 우르릉거린다.
+%%%%
+#ko-verified: 0.35.0
+ice dragon arcanist scales greeting
+
+메아리치는 서리의 다 안다는 듯한 미소가 바로 뒤에서 일렁이는 것이 느껴진다.
+
+서리의 물결이 새 희생자를 찾아 탁탁 튄다.
+
+w:5
+억겁의 무게가 당신의 정신과 마법 속을 기어가는 것이 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+ice dragon arcanist scales farewell
+
+못마땅해하는 용의 코웃음이 머릿속에서 으르렁거리는 것이 들릴 듯하다.
+
+비늘이 차가운 좌절감으로 격렬하게 덜그럭거린다.
+%%%%

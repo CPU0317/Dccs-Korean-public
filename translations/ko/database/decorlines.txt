@@ -1,0 +1,914 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/database/decorlines.txt
+%%%%
+#ko-verified: 0.35.0
+default peaceful fountain_blue
+
+{{
+  -- Wisps can drink potions, so no need for another message here.
+  if you.transform() == "death" or you.race() == "Mummy" then
+    if crawl.one_chance_in(3) then
+      return "잠시 음수대를 바라보며 한숨을 쉰다."
+    else
+      return "__NONE"
+    end
+  elseif you.transform() == "storm" then
+    return "발밑에서 분수가 탁탁 튄다."
+  else
+    return "분수의 물을 한 모금 마신다. 상쾌하다.";
+  end
+}}
+
+{{
+  if you.transform() == "storm" then
+    return "분수에 작은 전기 충격이 흐른다."
+  elseif you.transform() == "wisp" then
+    return "물에 비친 당신의 모습이 이상하게 깜박인다."
+  elseif crawl.coinflip() or you.god() == "Okawaru" then
+    return "잠시 멈춰서 @your_hands@{을} 씻는다."
+  else
+    return "잠시 멈춰서 @your_weapon@{을} 닦는다."
+  end
+}}
+
+w:1
+분수에서 @any_graffiti@{을} 발견한다.
+%%%%
+#ko-verified: 0.35.0
+default fountain_blue
+
+당신이 다가가자 분수에 잔물결이 인다.
+
+w:1
+분수에서 @any_graffiti@{을} 발견한다.
+%%%%
+#ko-verified: 0.35.0
+default peaceful fountain_sparkling
+
+{{
+  if you.transform() == "death" or you.race() == "Mummy" then
+    if crawl.one_chance_in(3) then
+      return "잠시 반짝이는 분수를 바라보며 한숨을 쉰다."
+    else
+      return "__NONE"
+    end
+  elseif you.transform() == "storm" then
+    return "발밑에서 분수가 묘하게 탁탁 튄다."
+  elseif crawl.coinflip() or you.god == "Zin" or you.god == "Cheibriados" then
+    return "분수가 기묘한 @any_colour_pattern@{으로} 고동쳐서, 마시지 않기로 한다."
+  else
+    return "분수의 물을 한 모금 마신다. @sparkling_message@"
+  end
+}}
+
+w:1
+분수에서 @any_graffiti@{을} 발견한다.
+%%%%
+#ko-verified: 0.35.0
+sparkling_message
+
+잠깐 몸이 가벼워진 느낌이 든다.
+
+잠깐 용기가 불끈 솟는다.
+
+잠시 속이 메스껍다.
+
+감정이 불편하게 뒤틀린다.
+%%%%
+#ko-verified: 0.35.0
+default fountain_sparkling
+
+반짝이는 분수가 희미하게 @any_colour@{으로} 일렁인다.
+
+w:1
+분수에서 @any_graffiti@{을} 발견한다.
+%%%%
+#ko-verified: 0.35.0
+default fountain_blood
+
+{{
+   if you.can_smell() then
+     return "끝없이 흐르는 분수의 피에서 썩어 가는 쇠 냄새가 난다."
+   elseif you.god() == "Trog" then
+     return "몸에 피를 더 묻히지 않도록 조심한다."
+   else
+     return "몸에 피가 묻지 않도록 조심한다."
+   end
+}}
+
+피에 취한 아주 작은 모기들이 분수 표면 위로 떼 지어 날아다닌다.
+
+w:3
+피의 분수에 비친 당신의 모습이 말없이 [심판하듯|겁에 질려] 당신을 마주 본다.
+
+w:3
+피의 분수가 웅얼거리는 흐느낌처럼 고동친다.
+
+w:1
+피의 분수에서 피가 솟구친다. 피의 분수가 흔히 그렇듯이.
+%%%%
+#ko-verified: 0.35.0
+default fountain_eyes
+
+분수의 눈들이 멍하니 당신을 꿰뚫어 본다.
+
+분수의 눈들이 사방을 한가로이 바라본다.
+
+분수의 눈들이 허공을 응시한다.
+%%%%
+#ko-verified: 0.35.0
+default peaceful dry_fountain
+
+w:1
+분수에서 @any_graffiti@{을} 발견한다.
+%%%%
+#ko-verified: 0.35.0
+default dry_fountain
+
+w:1
+분수에서 @any_graffiti@{을} 발견한다.
+%%%%
+#ko-verified: 0.35.0
+Ashenzari peaceful fountain_blue
+
+분수를 통해 점을 쳐 보려 하지만, 던전의 마법이 당신을 거부한다.
+%%%%
+#ko-verified: 0.35.0
+Ashenzari fountain_blue
+
+분수에 비친 모습에서 던전의 과거가 잠깐 보인다.
+%%%%
+#ko-verified: 0.35.0
+Beogh fountain_blue
+
+분수에 비친 당신의 모습에서 자랑스러운 오크를 본다.
+%%%%
+#ko-verified: 0.35.0
+Beogh fountain_sparkling
+
+분수에 [어른거리는|반짝이는] 당신의 모습에서 자랑스러운 오크를 본다.
+%%%%
+#ko-verified: 0.35.0
+Cheibriados fountain_sparkling
+
+분수의 신비롭게 박자가 맞지 않는 흐름이 잠시 못마땅하다.
+%%%%
+#ko-verified: 0.35.0
+Cheibriados peaceful dry_fountain
+
+빈 분수의 차분한 고요함을 잠시 음미한다.
+%%%%
+#ko-verified: 0.35.0
+Dithmenos fountain_blood
+
+이 분수의 과장된 멜로드라마를 비웃는다.
+%%%%
+#ko-verified: 0.35.0
+Elyvilon peaceful fountain_blue
+
+이 음수대의 깨끗함과 실용성이 마음에 든다.
+
+@default peaceful fountain_blue@
+%%%%
+#ko-verified: 0.35.0
+Fedhas peaceful fountain_blue
+
+분수 가장자리의 조류를 잠시 살펴본다. 건강해 보인다.
+%%%%
+#ko-verified: 0.35.0
+Fedhas peaceful fountain_sparkling
+
+분수 가장자리의 조류를 잠시 살펴본다. 조류가 반짝이며 답한다.
+%%%%
+#ko-verified: 0.35.0
+Fedhas peaceful fountain_blood
+
+분수 가장자리의 곰팡이를 잠시 살펴본다. 좀... 걱정스럽다.
+%%%%
+#ko-verified: 0.35.0
+Fedhas peaceful fountain_eyes
+
+분수 가장자리의 곰팡이를 잠시 살펴본다. 곰팡이도 당신을 살펴보는 것 같다.
+%%%%
+#ko-verified: 0.35.0
+Gozag peaceful fountain_blue
+
+분수 속에서 동전을 찾아보지만, 하나같이 주울 가치도 없다.
+%%%%
+#ko-verified: 0.35.0
+Gozag peaceful fountain_sparkling
+
+@Gozag peaceful fountain_blue@
+%%%%
+#ko-verified: 0.35.0
+Gozag fountain_blood
+
+w:2
+이 분수를 유지하는 데 드는 터무니없는 비용에 움찔한다.
+
+@default fountain_blood@
+%%%%
+#ko-verified: 0.35.0
+Hepliaklqana fountain_blue
+
+분수의 잔물결이 멀고 덧없는 기억을 일깨운다.
+%%%%
+#ko-verified: 0.35.0
+Hepliaklqana dry_fountain
+
+이 분수를 지은 이들이 잊혔듯 당신의 유산은 결코 잊지 않겠다고 맹세한다.
+%%%%
+#ko-verified: 0.35.0
+Hepliaklqana peaceful fountain_blood
+
+이 분수에 흐르는 피의 주인을 위해 잠시 묵념한다.
+%%%%
+#ko-verified: 0.35.0
+Ignis fountain_blue
+
+당신이 다가가자 분수의 물이 살짝 지글거린다.
+
+w:1
+꺼져 가는 불꽃이 분수에 비쳐 두려운 듯 깜박인다.
+%%%%
+#ko-verified: 0.35.0
+Ignis fountain_sparkling
+
+당신이 다가가자 분수의 반짝이는 물이 살짝 지글거리며 일렁인다.
+
+w:1
+꺼져 가는 불꽃이 반짝이는 분수에 비쳐 두려운 듯 깜박인다.
+%%%%
+#ko-verified: 0.35.0
+Ignis fountain_blood
+
+당신이 다가가자 분수의 피가 잠시 끓어오른다.
+%%%%
+#ko-verified: 0.35.0
+Jiyva peaceful fountain_blue
+
+분수 가장자리를 천천히 뒤덮는 반짝이는 점액을 멈춰 서서 감상한다.
+%%%%
+#ko-verified: 0.35.0
+Jiyva fountain_eyes
+
+당신의 유전자가 본능적으로 분수의 눈들과 교감하려다 실패한다.
+
+분수의 눈 몇 개가 잠시 혼란스러운 금빛으로 바뀐다.
+%%%%
+#ko-verified: 0.35.0
+Kikubaaqudgha peaceful dry_fountain
+
+온 세상이 이 분수와 같은 운명을 맞을 날을 곰곰이 생각한다.
+%%%%
+#ko-verified: 0.35.0
+Lugonu peaceful fountain_eyes
+
+이 분수처럼 모든 현실을 철저히 뒤틀겠다는 루고누의 약속을 곰곰이 생각한다.
+%%%%
+#ko-verified: 0.35.0
+Makhleb peaceful fountain_blood
+
+멈춰 서서 이 분수에 흐르는 피의 양에 감탄한다.
+
+잠시 이 분수에서 목욕하고 싶다는 생각에 사로잡힌다.
+
+분수의 피를 몸에 바른다.
+
+의식을 치르듯 열렬하게 분수에 @your_weapon@{을} 잠시 씻는다.
+%%%%
+#ko-verified: 0.35.0
+Nemelex Xobeh peaceful fountain_blue
+
+행운을 조금 더 빌며 고대 동전 하나를 분수에 던진다.
+%%%%
+#ko-verified: 0.35.0
+Nemelex Xobeh peaceful fountain_sparkling
+
+화려한 행운을 조금 더 빌며 고대 동전 하나를 분수에 던진다.
+%%%%
+#ko-verified: 0.35.0
+Okawaru peaceful fountain_blue
+
+숙련된 절도로 @your_weapon@{을} 잠시 씻는다.
+%%%%
+#ko-verified: 0.35.0
+Qazlal peaceful fountain_blue
+
+w:5
+통제할 수 없는 원소를 가둬 두려는 이런 시도를 비웃는다.
+
+@Qazlal fountain_blue@
+%%%%
+#ko-verified: 0.35.0
+Qazlal fountain_blue
+
+폭풍 속에서 분수가 거품을 내며 솟구친다.
+%%%%
+#ko-verified: 0.35.0
+Qazlal fountain_sparkling
+
+폭풍 속에서 분수가 격렬하게 거품을 내며 솟구친다.
+%%%%
+#ko-verified: 0.35.0
+Qazlal fountain_blood
+
+폭풍 속에서 분수의 피가 거품을 내며 솟구친다.
+%%%%
+#ko-verified: 0.35.0
+Ru peaceful fountain_blue
+
+분수의 물이 세상을 비춘다. 그 세상 또한 하나의 그림자일 뿐이다.
+%%%%
+#ko-verified: 0.35.0
+Ru peaceful fountain_eyes
+
+w:2
+분수의 눈들도 다른 물질과 마찬가지로 진실을 볼 수 없다.
+
+@default fountain_eyes@
+%%%%
+#ko-verified: 0.35.0
+Sif Muna peaceful fountain_sparkling
+
+분수에 섞인 여러 가지 묽어진 물약을 알아내느라 애를 먹는다.
+%%%%
+#ko-verified: 0.35.0
+Sif Muna peaceful fountain_blood
+
+이 분수에 쓰인 피가 어떤 생물의 것인지 알아내느라 애를 먹는다.
+%%%%
+#ko-verified: 0.35.0
+Sif Muna peaceful fountain_eyes
+
+분수에서 자라는 눈이 적어도 [다섯|여섯] 종류는 된다는 걸 무심히 알아본다.
+%%%%
+#ko-verified: 0.35.0
+Trog peaceful fountain_blue
+
+{{
+if you.transform() == "wisp" then
+  return "분수에 비친 당신의 모습이 조용한 분노로 몸부림친다."
+elseif you.transform() == "fungus" then
+  return "잠시 멈춰 균사에 밴 피를 조금 짜낸다."
+else
+  return "잠시 멈춰 얼굴에 묻은 피를 조금 씻어 낸다."
+end
+}}
+%%%%
+#ko-verified: 0.35.0
+Uskayaw peaceful fountain_blue
+
+옛 샘의 요정처럼 물속에서 즉흥적으로 짧게 춤을 춘다.
+%%%%
+#ko-verified: 0.35.0
+Uskayaw fountain_blood
+
+피의 분수가 삶과 죽음의 즐거운 리듬으로 고동친다.
+%%%%
+#ko-verified: 0.35.0
+Vehumet fountain_blood
+
+이 분수 안에 잠든 강력한 파괴의 힘이 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+Wu Jian peaceful fountain_blue
+
+이 분수를 흐르는 물처럼 흘러야 한다는 생각에 잠시 잠긴다.
+
+w:5
+분수는 고요하다. 물이 졸졸 흐른다. 여기서 평화를 찾을 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Xom fountain_blue
+
+무해한 나비고기들이 분수 안에서 당신을 바라본다.
+
+w:1
+아주 잠깐, 좀이 이 분수에 뱀장어를 소환하는 걸 본 것 같다.
+
+w:1
+섬뜩한 한순간, 좀이 이 분수에 크라켄을 소환했다고 맹세할 수 있을 것 같다.
+%%%%
+#ko-verified: 0.35.0
+Xom fountain_sparkling
+
+반짝이는 무해한 나비고기들이 분수 안에서 당신을 노려본다.
+
+w:1
+아주 잠깐, 좀이 여기에 형체 없는 해파리를 불러냈다고 맹세할 수 있을 것 같다.
+%%%%
+#ko-verified: 0.35.0
+Xom fountain_blood
+
+무해한 흡혈 나비고기들이 분수 안에서 당신을 째려본다.
+
+w:1
+섬뜩한 한순간, 좀이 이 분수에 흡혈 크라켄을 넣었다고 맹세할 수 있을 것 같다.
+%%%%
+#ko-verified: 0.35.0
+Yredelemnul fountain_blue
+
+분수 가장자리의 아주 작은 죽은 [모기|나방]{이} 당신의 그림자 아래에서 잠깐 꿈틀거린다.
+%%%%
+#ko-verified: 0.35.0
+Yredelemnul fountain_sparkling
+
+@Yredelemnul fountain_blue@
+%%%%
+#ko-verified: 0.35.0
+Yredelemnul fountain_blood
+
+이 분수의 피는 당신의 수확에 쓸모없다며 무시한다.
+%%%%
+#ko-verified: 0.35.0
+Zin fountain_sparkling
+
+분수의 반짝임 속에 흩어진 마법에서 눈을 돌린다.
+%%%%
+#ko-verified: 0.35.0
+Zin fountain_eyes
+
+분수에 고인 부정한 눈들에서 눈을 돌린다.
+%%%%
+#ko-verified: 0.35.0
+The Shining One fountain_blood
+
+이 분수를 위해 피를 흘린 가엾은 생물들의 원수를 갚겠다고 조용히 맹세한다.
+%%%%
+#ko-verified: 0.35.0
+fruit cache
+
+손을 뻗어 맛을 본다: @_fruit_and_reaction_@
+%%%%
+#ko-verified: 0.35.0
+meat cache
+
+손을 뻗어 맛을 본다: @_meat_and_reaction_@
+%%%%
+#ko-verified: 0.35.0
+baked goods cache
+
+손을 뻗어 맛을 본다: @_baked_good_and_reaction_@
+%%%%
+#ko-verified: 0.35.0
+_fruit_and_reaction_
+
+사과 하나. 아삭하다.
+
+살구 하나. 맛있다.
+
+바나나 하나. 맛있다.
+
+차요테 하나. 밍밍하다.
+
+포도 몇 알. 맛있다.
+
+리치 몇 알. 은은하게 달다.
+
+오렌지 하나. 맛있다.
+
+람부탄 몇 개. 맛있다.
+
+딸기 몇 개. 맛있다.
+
+스노즈큐컴버 하나. 역겹다!
+
+토마토 하나. 감칠맛이 난다.
+
+체리모야 하나. 새콤하다!
+
+망고 하나. 냠냠.
+
+타마린드 하나. 즙이 많다!
+%%%%
+#ko-verified: 0.35.0
+_meat_and_reaction_
+
+훈제 장어 하나. 감칠맛이 난다!
+
+야크 소시지 하나. 맛있다.
+
+염장 햄 하나. 짜다.
+
+살무사 육포 조금. 맛있다.
+
+마법으로 보존된 페퍼로니 피자 한 조각. 맛있다.
+
+w:6
+훈제 달팽이 조금. 맛있다.
+
+w:6
+죽음의 야크 해기스 조금. 맛있다.
+
+w:6
+악어 육포 조금. 맛있다.
+
+w:6
+염장한 꿈 양고기 조금. 덧없다.
+
+w:6
+마법으로 보존된 판데모니엄 피자 한 조각. 기막히다.
+
+w:2
+사탕 입힌 전갈 하나. 바삭하다.
+
+w:2
+절인 크라켄 촉수 하나. 놀랍다!
+
+w:2
+염장한 지옥 햄 하나. 맵다!
+
+w:2
+때까치 콩피 조금. 새콤하다!
+
+w:2
+백 년 묵은 히드라 알 하나. 익숙해져야 하는 맛이다.
+%%%%
+#ko-verified: 0.35.0
+_baked_good_and_reaction_
+
+w:24
+스프리건 [빵 한 덩이|타르트 몇 개|록 번 몇 개|스콘 몇 개|비스킷 몇 개|건빵 몇 개]. 맛있다.
+
+w:14
+오크 [피로그|에그타르트|비스코초]. 맛있다.
+
+w:14
+엘프 [쇼트브레드|호밀빵] 조금. 고상한 맛이다.
+
+머포크 [바클라바|추레키] 조금. 사치스러운 맛이다.
+
+속을 채운 나가 파라타 하나. 경이롭다.
+
+드라코니언 바게트 하나. 든든하고 따뜻하다.
+
+w:6
+[드워프|코볼트|코볼트] 프레첼 몇 개. 끝내준다.
+
+w:6
+차요테 케이크 조금. 생각보다 덜 밍밍하다!
+
+w:2
+[트롤|거인|거인] [비텐베르거|그로브브뢰드] 조금. 감칠맛이 난다.
+
+w:2
+텐구 단팥빵 조금. 즐거운 맛이다.
+
+w:2
+구울의 사워도우 조금. 이상한 맛이다.
+
+w:2
+금고 경비병들의 남는 배급 식량 조금. 배부르다.
+
+w:2
+이상하게 신선한 서커스 파이 하나. 즐거운 맛이다.
+
+w:2
+별꽃 잼 비스킷 몇 개. 불안해지는 맛이다.
+%%%%
+#ko-verified: 0.35.0
+carnivore fruit cache
+
+과일 더미를 훑어보고는 어깨를 으쓱한다.
+%%%%
+#ko-verified: 0.35.0
+carnivore baked goods cache
+
+더미를 훑어보고 고기 샌드위치를 만든다. 재료: @_baked_good_and_reaction_@
+%%%%
+#ko-verified: 0.35.0
+short fruit cache
+
+여기저기 뒤져서 맛을 본다: @_fruit_and_reaction_@
+%%%%
+#ko-verified: 0.35.0
+short meat cache
+
+여기저기 뒤져서 맛을 본다: @_meat_and_reaction_@
+%%%%
+#ko-verified: 0.35.0
+short baked goods cache
+
+여기저기 뒤져서 맛을 본다: @_baked_good_and_reaction_@
+%%%%
+#ko-verified: 0.35.0
+stone fruit cache
+
+빻아서 삼킨다: @_fruit_and_reaction_@
+%%%%
+#ko-verified: 0.35.0
+stone meat cache
+
+빻아서 삼킨다: @_meat_and_reaction_@
+%%%%
+#ko-verified: 0.35.0
+stone baked goods cache
+
+갈아서 삼킨다: @_baked_good_and_reaction_@
+%%%%
+#ko-verified: 0.35.0
+inediate fruit cache
+
+잠시 과일 더미를 바라보며 한숨을 쉰다.
+%%%%
+#ko-verified: 0.35.0
+inediate meat cache
+
+잠시 고기 더미를 바라보며 한숨을 쉰다.
+%%%%
+#ko-verified: 0.35.0
+inediate baked goods cache
+
+잠시 빵 더미를 바라보며 한숨을 쉰다.
+%%%%
+#ko-verified: 0.35.0
+draconian fruit cache
+
+손을 뻗어 맛을 본다: @_fruit_and_reaction_@
+
+w:1
+손을 뻗어 용과를 맛본다. 왠지 마음이 불편하다.
+%%%%
+#ko-verified: 0.35.0
+felid fruit cache
+
+사과를 깍둑 썰어 조금씩 갉아 먹는다. 밍밍하다.
+
+바나나를 깍둑 썰어 조금씩 갉아 먹는다. 밍밍하다.
+
+베리를 몇 개 골라 조금씩 갉아 먹는다. 밍밍하다.
+%%%%
+#ko-verified: 0.35.0
+felid meat cache
+
+조금씩 갉아 먹는다: @_meat_and_reaction_@
+%%%%
+#ko-verified: 0.35.0
+felid baked goods cache
+
+조금씩 갉아 먹는다: @_baked_good_and_reaction_@
+%%%%
+#ko-verified: 0.35.0
+gargoyle fruit cache
+
+@stone fruit cache@
+%%%%
+#ko-verified: 0.35.0
+gargoyle meat cache
+
+@stone meat cache@
+%%%%
+#ko-verified: 0.35.0
+gargoyle baked goods cache
+
+@stone baked goods cache@
+%%%%
+#ko-verified: 0.35.0
+kobold fruit cache
+
+@carnivore fruit cache@
+%%%%
+#ko-verified: 0.35.0
+kobold meat cache
+
+@short meat cache@
+%%%%
+#ko-verified: 0.35.0
+kobold baked goods cache
+
+@carnivore baked goods cache@
+%%%%
+#ko-verified: 0.35.0
+mummy fruit cache
+
+@inediate fruit cache@
+%%%%
+#ko-verified: 0.35.0
+mummy meat cache
+
+@inediate meat cache@
+%%%%
+#ko-verified: 0.35.0
+mummy baked goods cache
+
+@inediate baked goods cache@
+%%%%
+#ko-verified: 0.35.0
+oni fruit cache
+
+손을 뻗어 집어 먹는다: @_fruit_and_reaction_@ 한 번 더 집어 먹는다.
+%%%%
+#ko-verified: 0.35.0
+oni baked goods cache
+
+손을 뻗어 집어 먹는다: @_baked_good_and_reaction_@ 한 번 더 집어 먹는다.
+%%%%
+#ko-verified: 0.35.0
+poltergeist fruit cache
+
+@inediate fruit cache@
+%%%%
+#ko-verified: 0.35.0
+poltergeist meat cache
+
+@inediate meat cache@
+%%%%
+#ko-verified: 0.35.0
+poltergeist baked goods cache
+
+@inediate baked goods cache@
+%%%%
+#ko-verified: 0.35.0
+revenant fruit cache
+
+@inediate fruit cache@
+%%%%
+#ko-verified: 0.35.0
+revenant meat cache
+
+@inediate meat cache@
+%%%%
+#ko-verified: 0.35.0
+revenant baked goods cache
+
+@inediate baked goods cache@
+%%%%
+#ko-verified: 0.35.0
+spriggan fruit cache
+
+@short fruit cache@
+%%%%
+#ko-verified: 0.35.0
+spriggan meat cache
+
+피자가 있나 여기저기 뒤져 보지만 하나도 찾지 못한다.
+
+w:4
+마법으로 보존된 피자 한 조각을 찾아 고기만 골라 먹는다. 맛있다!
+%%%%
+#ko-verified: 0.35.0
+spriggan baked goods cache
+
+여기저기 뒤져서 신나게 즐긴다: @_baked_good_and_reaction_@
+%%%%
+#ko-verified: 0.35.0
+tengu baked goods cache
+
+손을 뻗어 쪼아 먹는다: @_baked_good_and_reaction_@
+%%%%
+#ko-verified: 0.35.0
+troll fruit cache
+
+@oni fruit cache@
+%%%%
+#ko-verified: 0.35.0
+troll baked goods cache
+
+@oni baked goods cache@
+%%%%
+#ko-verified: 0.35.0
+amphisbaena fruit cache
+
+턱 하나를 크게 벌려 삼킨다: @_fruit_and_reaction_@
+%%%%
+#ko-verified: 0.35.0
+amphisbaena meat cache
+
+턱 하나를 크게 벌려 삼킨다: @_meat_and_reaction_@
+%%%%
+#ko-verified: 0.35.0
+amphisbaena baked goods cache
+
+턱 하나를 크게 벌려 삼킨다: @_baked_good_and_reaction_@
+%%%%
+#ko-verified: 0.35.0
+bat fruit cache
+
+후루룩 빨아 먹는다: @_fruit_and_reaction_@
+%%%%
+#ko-verified: 0.35.0
+bat baked goods cache
+
+휙 내려와 조금씩 갉아 먹는다: @_baked_good_and_reaction_@
+%%%%
+#ko-verified: 0.35.0
+blade fruit cache
+
+칼날로 과일을 집어 보려 하지만 실패한다!
+
+w:4
+양손을 젓가락처럼 써서 조심스레 먹는다: @_fruit_and_reaction_@
+%%%%
+#ko-verified: 0.35.0
+blade meat cache
+
+칼날로 고기를 집어 보려 하지만 실패한다!
+
+꼬챙이에 꿰어 맛을 본다: @_meat_and_reaction_@
+%%%%
+#ko-verified: 0.35.0
+death fruit cache
+
+@inediate fruit cache@
+%%%%
+#ko-verified: 0.35.0
+death meat cache
+
+@inediate meat cache@
+%%%%
+#ko-verified: 0.35.0
+death baked goods cache
+
+@inediate baked goods cache@
+%%%%
+#ko-verified: 0.35.0
+dragon fruit cache
+
+게걸스럽게 먹어 치운다: @_fruit_and_reaction_@
+
+w:1
+용과를 게걸스럽게 먹어 치운다. 왠지 마음이 불편하다.
+%%%%
+#ko-verified: 0.35.0
+maw fruit cache
+
+과일 더미의 절반을 먹어 치운다! 모자라다.
+%%%%
+#ko-verified: 0.35.0
+maw meat cache
+
+고기 더미의 절반을 먹어 치운다! 모자라다.
+%%%%
+#ko-verified: 0.35.0
+maw baked goods cache
+
+빵 더미의 절반을 먹어 치운다! 모자라다.
+%%%%
+#ko-verified: 0.35.0
+pig fruit cache
+
+@short fruit cache@
+%%%%
+#ko-verified: 0.35.0
+pig meat cache
+
+@short meat cache@
+%%%%
+#ko-verified: 0.35.0
+pig baked goods cache
+
+@short baked goods cache@
+%%%%
+#ko-verified: 0.35.0
+statue fruit cache
+
+@stone fruit cache@
+%%%%
+#ko-verified: 0.35.0
+statue meat cache
+
+@stone meat cache@
+%%%%
+#ko-verified: 0.35.0
+statue baked goods cache
+
+@stone baked goods cache@
+%%%%
+#ko-verified: 0.35.0
+storm fruit cache
+
+손을 뻗어 전기 분해한다: @_fruit_and_reaction_@
+%%%%
+#ko-verified: 0.35.0
+storm meat cache
+
+손을 뻗어 전기 분해한다: @_meat_and_reaction_@
+%%%%
+#ko-verified: 0.35.0
+tree fruit cache
+
+@short fruit cache@
+%%%%
+#ko-verified: 0.35.0
+tree meat cache
+
+@short meat cache@
+%%%%
+#ko-verified: 0.35.0
+tree baked goods cache
+
+@short baked goods cache@
+%%%%
+#ko-verified: 0.35.0
+vampire fruit cache
+
+블러드 오렌지가 있나 여기저기 뒤져 보지만 하나도 찾지 못한다.
+
+w:4
+손을 뻗어 블러드 오렌지를 찾는다. 맛있다.
+%%%%
+#ko-verified: 0.35.0
+vampire baked goods cache
+
+손을 뻗어 맛을 본다: @_baked_good_and_reaction_@ 아쉽게도 배는 부르지 않다.
+%%%%
