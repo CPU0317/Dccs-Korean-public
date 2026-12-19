@@ -1,0 +1,9 @@
+missing	rainbow_colour
+missing	misc_colour
+missing	mono_colour
+missing	any_colour
+missing	any_pattern
+missing	glowing_adj
+missing	any_glowing_colour
+missing	any_colour_pattern
+missing	any_glowing_colour_pattern

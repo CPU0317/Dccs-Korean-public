@@ -1,0 +1,37 @@
+missing	Dungeon
+missing	Temple
+missing	Orcish Mines
+stale	Elven Halls
+stale	Lair
+missing	Swamp
+missing	Shoals
+missing	Snake Pit
+missing	Spider Nest
+missing	Slime Pits
+missing	Vaults
+missing	Crypt
+missing	Tomb
+missing	Hell
+missing	Dis
+missing	Gehenna
+missing	Cocytus
+missing	Tartarus
+missing	Zot
+missing	Abyss
+missing	Pandemonium
+missing	Ziggurat
+missing	Gauntlet
+missing	Bazaar
+missing	Trove
+missing	Necropolis
+missing	Ossuary
+missing	Bailey
+missing	Ice Cave
+stale	Volcano
+missing	Gulch
+missing	Wizlab
+missing	Depths
+missing	Desolation
+missing	Arena
+missing	Arena?
+missing	Crucible

@@ -1,0 +1,69 @@
+missing	shield of the gong
+missing	frozen axe "frostbite"
+missing	trishula "Condemnation"
+missing	noisy weapon
+missing	_weapon_chatter_
+missing	_rare_chatter_
+missing	weapon_noises
+missing	_instrumental_noises_
+missing	weapon_noise
+missing	singing sword silenced
+missing	singing sword no_tension
+missing	singing sword low_tension
+missing	singing sword high_tension
+missing	singing sword SCREAM
+missing	_weapon_noises_low-high_tension_
+missing	_singing_no_tension_
+missing	_singing_no-low_tension_
+missing	_speaking_no_tension_
+missing	_common_speaking_no_tension_
+missing	_rare_speaking_no_tension_
+missing	_speaking_low_tension_
+missing	_speaking_low-high_tension_
+missing	_speaking_high_tension_
+missing	_godless_sorter_
+missing	_SCREAM_
+missing	_real_song_no_tension_
+missing	_real_song_low_tension_
+missing	_real_song_low-high_tension_
+missing	_real_song_high_tension_
+missing	_screams_
+missing	_screams_how_
+missing	_loudly_
+missing	_beastly_adjective_
+missing	_beast_
+missing	_strikes_up_what_
+missing	_kind_of_scales_
+missing	_rhyme_word_
+missing	_song_theme_
+missing	_musical_topic_
+missing	_exasperated_
+missing	_crimson_
+missing	_MISCREANTS_
+missing	_PETS_
+missing	_corpses_
+missing	_body_part_
+missing	_glorious_
+missing	majin-bo greeting
+missing	majin-bo cast
+missing	majin-bo cast weak
+missing	zonguldrok greeting
+missing	zonguldrok reprise
+missing	zonguldrok farewell
+missing	zonguldrok hat good
+missing	zonguldrok hat okay
+missing	zonguldrok hat bad
+missing	zonguldrok hat crown of Dyrovepreva
+missing	zonguldrok hat hat of the Bear Spirit
+missing	zonguldrok hat hood of the Assassin
+missing	zonguldrok hat mask of the Dragon
+missing	zonguldrok hat hat of the Alchemist
+missing	zonguldrok hat hat of Pondering
+missing	zonguldrok hat crown of vainglory
+missing	fungus thoughts
+missing	eel hand actions
+missing	eel hand solo actions
+missing	fire dragon occultist scales greeting
+missing	fire dragon occultist scales farewell
+missing	ice dragon arcanist scales greeting
+missing	ice dragon arcanist scales farewell

@@ -1,0 +1,448 @@
+missing	An opulent altar of Gozag
+stale	A broken pillar
+missing	calcifying dust cloud
+missing	A crumbling gateway
+missing	A faded altar of an unknown god
+missing	A flagged portal
+missing	A gateway back into the Dungeon
+missing	A gateway leading deeper into the Abyss.
+stale	A gateway to a ziggurat
+missing	A gateway to the decaying netherworld of Tartarus
+stale	A granite statue
+missing	A hide-covered altar of Uskayaw
+missing	A one-way gate to the infinite horrors of the Abyss
+missing	The open sea
+stale	A portal to a secret trove of treasure
+missing	A portal to somewhere
+missing	A sacrificial altar of Ru
+missing	A shaft
+missing	A shimmering altar of Xom
+missing	A staircase leading out of the dungeon
+missing	A staircase to the Ecumenical Temple
+missing	A staircase to the Elven Halls
+missing	A staircase to the Orcish Mines
+missing	A staircase to the Shoals
+missing	A staircase to the Tomb
+missing	A stormy altar of Qazlal
+stale	A tree
+missing	Abyss
+missing	Desolation
+missing	Elven Halls
+missing	Orcish Mines
+missing	Shoals
+missing	Temple
+stale	Tomb
+missing	Agony spell
+missing	Alistair's Walking Alembic spell
+missing	Animate Dead spell
+missing	Awaken Armour spell
+missing	Awaken Forest spell
+missing	Bat Form ability
+missing	Bend Time ability
+missing	Brain Bite spell
+missing	Call Canine Familiar spell
+missing	Cause Fear spell
+missing	Chain Lightning spell
+missing	Charm spell
+missing	Corrupt ability
+missing	Curse of Agony spell
+missing	Dragon's Call spell
+missing	Duel ability
+missing	Ensorcelled Hibernation spell
+missing	Eringya's Surprising Crocodile spell
+stale	Fire Storm spell
+missing	Frozen Ramparts spell
+missing	Irradiate spell
+missing	Iskenderun's Battlesphere spell
+missing	Launch Clockwork Bee spell
+missing	Lee's Rapid Deconstruction spell
+missing	Magic Dart spell
+missing	Mass Confusion spell
+missing	Maxwell's Portable Piledriver spell
+missing	Mephitic Cloud spell
+missing	Mercury Arrow spell
+missing	Nazja's Percussive Tempering spell
+missing	Passwall spell
+missing	Petrify spell
+missing	Poison Arrow spell
+missing	Sacrifice Love ability
+missing	Shatter spell
+missing	Slimify ability
+missing	Slouch ability
+missing	Spellspark Servitor spell
+stale	Sticky Flame spell
+missing	Step From Time ability
+missing	Summon Demon spell
+missing	Summon Illusion spell
+missing	Summon Seismosaurus Egg spell
+missing	Swiftness spell
+missing	Temporal Distortion ability
+missing	Waterstrike spell
+missing	acid dragon scales
+stale	amulet
+missing	amulet of faith
+missing	amulet of guardian spirit
+missing	amulet of magic regeneration
+missing	amulet of reflection
+missing	amulet of regeneration
+missing	amulet of the acrobat
+missing	amulet of nothing
+missing	animal skin
+missing	arbalest
+missing	bardiche
+missing	battleaxe
+missing	book
+missing	boomerang
+missing	broad axe
+missing	buckler
+missing	chain mail
+missing	cloak
+stale	club
+stale	dagger
+missing	dark maul
+missing	demon blade
+missing	demon trident
+missing	demon whip
+missing	dire flail
+missing	dreamdust necklace
+missing	dreamshard necklace
+missing	eudemon blade
+missing	eveningstar
+missing	eveningstar "Brilliance"
+missing	executioner's axe
+missing	falchion
+missing	fire dragon scales
+missing	flail
+missing	frozen axe "Frostbite"
+missing	giant club
+missing	glaive
+missing	golden dragon scales
+stale	gold piece
+missing	great mace
+missing	great sword
+missing	halberd
+missing	hammer
+missing	hand axe
+missing	hand cannon
+missing	horn of Geryon
+missing	ice dragon scales
+missing	iron giant
+missing	javelin
+missing	kite shield
+missing	lajatang
+missing	large rock
+missing	tower shield
+missing	leather armour
+missing	long sword
+missing	longbow
+missing	mace
+missing	manual
+missing	morningstar
+missing	morningstar "Eos"
+missing	pearl dragon scales
+missing	phantom mirror
+stale	potion
+missing	potion of curing
+missing	potion of enlightenment
+missing	potion of invisibility
+missing	potion of lignification
+missing	potion of moonshine
+missing	potion of resistance
+missing	quarterstaff
+missing	quick blade
+missing	rapier
+missing	ring of the Octopus King
+missing	ring mail
+missing	ring of dexterity
+missing	ring of evasion
+missing	ring of fire
+missing	ring of flight
+missing	ring of ice
+missing	ring of intelligence
+missing	ring of magical power
+missing	ring of poison resistance
+missing	ring of positive energy
+missing	ring of protection
+missing	ring of protection from cold
+missing	ring of protection from fire
+missing	ring of resist corrosion
+missing	ring of see invisible
+missing	ring of slaying
+missing	ring of stealth
+missing	ring of strength
+missing	ring of willpower
+missing	ring of wizardry
+missing	robe
+missing	scale mail
+missing	scimitar
+missing	scroll
+missing	scroll of acquirement
+missing	scroll of amnesia
+missing	scroll of blinking
+missing	scroll of brand weapon
+missing	scroll of butterflies
+missing	scroll of enchant armour
+missing	scroll of enchant weapon
+missing	scroll of fear
+missing	scroll of fog
+missing	scroll of identify
+missing	scroll of immolation
+missing	scroll of revelation
+missing	scroll of noise
+missing	scroll of silence
+missing	scroll of summoning
+missing	scroll of teleportation
+missing	scroll of torment
+missing	scroll of vulnerability
+missing	scythe
+missing	shillelagh "Devastator"
+missing	shortbow
+missing	short sword
+missing	sling
+missing	greatsling "Punk"
+missing	giant club "Skullcrusher"
+missing	spear
+stale	staff
+missing	staff of air
+missing	staff of alchemy
+missing	staff of cold
+missing	staff of conjuration
+missing	staff of necromancy
+missing	staff of earth
+missing	staff of fire
+missing	steam dragon scales
+missing	storm dragon scales
+missing	storm talisman
+missing	swamp dragon scales
+missing	talisman of death
+missing	tower shield of Ignorance
+missing	trident
+missing	triple crossbow
+missing	triple sword
+missing	troll leather armour
+missing	wand
+missing	wand of acid
+missing	wand of charming
+missing	wand of digging
+missing	wand of flame
+missing	wand of iceblast
+missing	wand of light
+missing	wand of mindburst
+missing	wand of paralysis
+missing	wand of polymorph
+missing	wand of quicksilver
+missing	wand of roots
+missing	wand of warping
+missing	war axe
+stale	Aizul
+missing	Asterion
+stale	Antaeus
+stale	Asmodeus
+missing	Azrael
+missing	Dispater
+stale	Dowan
+missing	Duvessa
+stale	Edmund
+stale	Frederick
+missing	Geryon
+missing	Harold
+stale	Khufu
+missing	Kirke
+missing	Lernaean hydra
+missing	Lodul
+missing	Mara
+stale	Maurice
+missing	Menkaure
+missing	Natasha
+stale	Nikola
+missing	Norris
+missing	Parghit
+stale	Polyphemus
+missing	Tiamat
+missing	Urug
+missing	Vv
+stale	Cigotuvi's Monster
+missing	Cloud Mage
+missing	ghost-faced bat
+missing	giga bat
+missing	ice bat
+missing	microbat
+missing	phase bat
+missing	rotten bat
+missing	skeletal bat
+missing	spriggan baker
+stale	witch
+missing	__c_suffix
+missing	__q_suffix
+stale	__r_suffix
+missing	__s_suffix
+missing	__cap-D_suffix
+missing	__cap-K_suffix
+missing	__cap-S_suffix
+missing	__cap-T_suffix
+missing	adder
+missing	alderking
+missing	alligator
+missing	apocalypse crab
+missing	arcanist
+missing	basilisk
+missing	bat
+missing	battlesphere
+missing	bes kemwar
+missing	boggart
+missing	bullfrog
+stale	bush
+stale	butterfly
+missing	cacodemon
+missing	catoblepas
+stale	cherub
+missing	chonchon
+missing	clockwork bee
+stale	crimson imp
+missing	crocodile
+missing	curse skull
+missing	daeva
+missing	demonspawn soul scholar
+missing	diamond obelisk
+missing	dormant clockwork bee
+missing	oblivion hound
+missing	dream sheep
+missing	dryad
+missing	efreet
+missing	eidolon
+missing	elephant
+missing	emperor scorpion
+missing	endoplasm
+missing	entropy weaver
+missing	ettin
+missing	Executioner
+missing	fenstrider witch
+missing	fire crab
+missing	flayed ghost
+missing	formless jellyfish
+stale	ghost moth
+missing	glass eye
+missing	gnoll
+missing	goblin
+missing	golden dragon
+missing	golden eye
+missing	guardian golem
+missing	guardian sphinx
+missing	harpy
+missing	hell hound
+stale	hell knight
+stale	hobgoblin
+stale	hog
+stale	hound
+stale	human
+missing	iguana
+missing	jackal
+missing	jelly
+missing	komodo dragon
+missing	kraken
+missing	large abomination
+missing	lindwurm
+missing	lost soul
+missing	manticore
+missing	meliai
+missing	merfolk
+missing	merfolk aquamancer
+missing	merfolk avatar
+missing	merfolk impaler
+missing	merfolk javelineer
+missing	merfolk siren
+missing	molten gargoyle
+missing	moth of wrath
+stale	mummy
+missing	naga
+missing	naga mage
+missing	nagaraja
+missing	naga warrior
+missing	nameless horror
+missing	necromancer
+missing	nekomata
+missing	neqoxec
+missing	occultist
+missing	octopode
+missing	ogre
+missing	ogre mage
+missing	oklob plant
+missing	oklob sapling
+missing	oni incarcerator
+missing	ophan
+missing	orange demon
+missing	Orb Guardian
+missing	orb of fire
+missing	pandemonium lord
+missing	phantom
+stale	pillar of salt
+missing	polar bear
+stale	profane servitor
+stale	program bug
+missing	protean progenitor
+missing	rakshasa
+missing	raven
+missing	reaper
+missing	ribbon worm
+missing	royal mummy
+missing	salamander
+missing	scorpion
+stale	seraph
+stale	shadowghast
+stale	shadow demon
+stale	shadow dragon
+missing	shadow wraith
+missing	shambling mangrove
+missing	shapeshifter
+missing	silent spectre
+missing	simulacrum
+missing	sixfirhy
+missing	skeletal warrior
+missing	slime creature
+missing	small abomination
+missing	smoke demon
+missing	snapping turtle
+missing	soul eater
+missing	spatial vortex
+missing	spatial maelstrom
+missing	spectral thing
+missing	spellspark servitor
+missing	sphinx marauder
+missing	star jelly
+missing	starcursed mass
+missing	stone giant
+missing	sun demon
+stale	swamp drake
+missing	swamp worm
+missing	tengu
+missing	tengu warrior
+missing	tentacled monstrosity
+missing	titan
+missing	toadstool
+missing	toenail golem
+missing	tormentor
+missing	torpor snail
+missing	training dummy
+missing	two-headed ogre
+missing	tyrant leech
+missing	ufetubus
+missing	ugly thing
+missing	unseen horror
+missing	ushabti
+missing	vampire
+missing	vampire bat
+missing	vampire mosquito
+stale	very ugly thing
+missing	vine stalker
+missing	wandering mushroom
+missing	war gargoyle
+stale	weeping skull
+missing	wolf
+missing	water nymph
+missing	wight
+missing	worm
+missing	wraith
+missing	wretched star
+missing	wyrmhole
+missing	ynoxinul
+stale	zombie

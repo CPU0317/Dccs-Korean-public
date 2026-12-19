@@ -1,0 +1,20 @@
+missing	no teleportation passive
+missing	no spellcasting passive
+missing	random rage passive
+missing	corrode self passive
+missing	slow self passive
+missing	harm passive
+missing	mayhem passive
+missing	repel missiles passive
+missing	reflection passive
+missing	acrobat passive
+missing	clarity passive
+missing	resist mutation passive
+missing	guardian spirit passive
+missing	rampage passive
+missing	roll passive
+missing	faith passive
+missing	wizardry passive
+missing	archmagi passive
+missing	channel magic passive
+missing	infuse magic passive

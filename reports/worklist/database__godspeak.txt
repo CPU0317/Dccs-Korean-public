@@ -1,0 +1,215 @@
+missing	Xom general effect
+missing	Xom general gift
+missing	Xom orb gift
+missing	_xom_guardian_summon_generic_
+missing	Xom guardian summon
+missing	Xom guardian summon plural
+missing	Xom single summon
+missing	Xom multiple summons
+missing	Xom animate monster weapon
+missing	Xom flora ring
+missing	Xom scenery generic
+missing	Xom scenery open_door
+missing	Xom scenery closed_door
+missing	Xom scenery altar_xom
+missing	Xom scenery cache_of_fruit
+missing	Xom scenery cache_of_meat
+missing	Xom scenery cache_of_baked_goods
+missing	Xom scenery enter_abyss
+missing	Xom scenery trap_teleport
+missing	Xom kind door ring
+missing	Xom mean door ring
+missing	Xom bazaar trip
+missing	Xom zero miscast effect
+missing	_xom_number_
+missing	Xom feature lava
+missing	Xom feature shallow water
+missing	Xom feature deep water
+missing	Xom feature blood
+missing	Xom feature eyes
+missing	Xom feature dry
+missing	Xom feature statuelike
+missing	Xom feature tree
+missing	Xom feature translucent wall
+missing	Xom feature metal wall
+missing	Xom feature stone arch
+missing	Xom underfoot general
+missing	Xom underfoot water
+missing	Xom underfoot airborne general
+missing	Xom underfoot airborne water
+missing	Xom inventory singular
+missing	Xom inventory plural
+missing	Xom floor inventory singular
+missing	Xom floor inventory plural
+missing	Xom bandages
+missing	Xom floor bandages
+missing	Xom one eye
+missing	Xom eyes
+missing	Xom ears
+missing	Xom mouth
+missing	Xom hair
+missing	Xom impromptu dance
+missing	dance_name
+missing	acrobatic_move_name
+missing	Xom tail
+missing	Xom random body part singular
+missing	Xom random body part plural
+missing	Xom unarmed one hand
+missing	Xom unarmed two hands
+missing	Xom cloak slot
+missing	Xom helmet slot
+missing	Xom offhand slot
+missing	Xom gloves slot
+missing	Xom boots slot
+missing	Xom amulet slot
+missing	Xom gizmo slot
+missing	Xom ring slot
+missing	Xom dragon armour
+missing	Xom animal skin
+missing	Xom leather armour
+missing	Xom robe
+missing	Xom metal armour
+missing	Xom rearrange the pieces
+missing	Xom teleportation journey
+missing	Xom confusion
+missing	Xom drinkless confusion
+missing	Xom suffering
+missing	Xom torment all
+missing	Xom hostile monster
+missing	Xom send in the clones
+missing	Xom brain drain
+missing	Xom drained brain
+missing	Xom banishment
+missing	Xom revert own banishment
+missing	Xom revert other banishment
+missing	Xom chaos upgrade
+missing	Xom noise
+missing	Xom fake shatter
+missing	Xom blink monsters
+missing	Xom fast forward
+missing	Xom slow motion
+missing	Xom pause
+missing	Xom grant word of recall
+missing	Xom grant voiceless word of recall
+missing	Xom potion effect
+missing	Xom cleaving
+missing	Xom reaching
+missing	Xom divination
+missing	Xom spell effect
+missing	Xom cloud trail
+missing	Xom good monster polymorph
+missing	Xom bad monster polymorph
+missing	Xom wave of despair
+missing	Xom shifts sight and space
+missing	Xom chaos vex
+missing	Xom good mutations
+missing	Xom random mutations
+missing	Xom divine lightning
+missing	Xom snakes to sticks
+missing	Xom lights up webs
+missing	Xom destruction
+missing	Xom fake destruction
+missing	Xom force lance fleet
+missing	Xom accidental homicide
+missing	Xom weird death
+missing	Xom resurrection
+missing	Xom repel stairs
+missing	Xom good enchant monster
+missing	Xom bad enchant monster
+missing	Xom good hyper enchant monster
+missing	Xom mass charm
+missing	Xom stealth player
+missing	Xom cloud
+missing	Xom life saving general
+missing	Xom life saving actor
+missing	Xom boring death
+missing	Xom laughter
+missing	_xom_plaything_
+missing	Xom duel
+missing	Xom arena win
+missing	Xom floor lock
+missing	Xom congratulations
+missing	Xom sneaky congratulations
+missing	Xom floor lock rescue
+missing	Xom knowledge
+missing	Xom eisegesis
+missing	Xom guardian revive
+missing	Xom spellstride
+missing	Xom mannequin
+missing	Xom mannequin gift
+missing	Xom battleshape
+missing	Xom protean
+missing	Xom sneaky
+missing	Xom mirrors
+missing	Xom make traps
+missing	recite_closure
+missing	Ignis elemental wrath
+missing	Makhleb executioner chatter
+missing	Ashenzari welcome
+missing	Beogh penance
+missing	Beogh welcome
+missing	Beogh apostle challenge
+missing	Cheibriados penance
+missing	Cheibriados welcome
+missing	Cheibriados death
+missing	Dithmenos welcome
+missing	Elyvilon penance
+missing	Elyvilon welcome
+missing	Fedhas penance
+missing	Fedhas welcome
+missing	Fedhas death
+missing	Gozag welcome
+missing	Hepliaklqana welcome
+missing	Hepliaklqana death
+missing	Ignis welcome
+missing	Ignis death
+missing	Jiyva welcome
+missing	Jiyva death corpse
+missing	Jiyva death corpse undead
+missing	Jiyva death corpse nonliving
+missing	Kikubaaqudgha welcome
+missing	Kikubaaqudgha death
+missing	Kikubaaqudgha death corpse undead
+missing	Kikubaaqudgha death corpse nonliving
+missing	Kikubaaqudgha death undead
+missing	Kikubaaqudgha death nonliving
+missing	Lugonu welcome
+missing	Lugonu newgame
+missing	Makhleb welcome
+missing	Nemelex Xobeh welcome
+missing	Okawaru penance
+missing	Okawaru welcome
+missing	Pakellas penance
+missing	Pakellas welcome
+missing	Pakellas death
+missing	Qazlal penance
+missing	Qazlal welcome
+missing	Ru welcome
+missing	Ru death
+missing	Sif Muna penance
+missing	Sif Muna welcome
+missing	the Shining One penance
+missing	the Shining One welcome
+missing	Trog penance
+missing	Trog welcome
+missing	Uskayaw welcome
+missing	Uskayaw death corpse
+missing	Uskayaw death corpse undead
+missing	Uskayaw death corpse nonliving
+missing	Vehumet welcome
+missing	Wu Jian welcome
+missing	Xom newgame
+missing	Xom welcome
+missing	_xom_welcome_rare_
+missing	_xom_child_
+missing	_trout_species_
+missing	_trout_species_rare_
+missing	Yredelemnul penance
+missing	Yredelemnul welcome
+missing	Yredelemnul death corpse
+missing	Yredelemnul death corpse undead
+missing	Yredelemnul death corpse nonliving
+missing	Yredelemnul death undead
+missing	Zin penance
+missing	Zin welcome
+missing	Zot death

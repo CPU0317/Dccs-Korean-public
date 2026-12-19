@@ -1,0 +1,254 @@
+missing	Your memory of the abyssal rune fades away.
+missing	The abyss shimmers again as the detected abyssal rune vanishes from your memory{0}.
+missing	The abyssal matter surrounding you shimmers strangely.
+missing	You detect the abyssal rune!
+missing	You are banished to a different region of the Abyss.
+missing	You are cast into the Abyss!
+missing	You are cast deeper into the Abyss!
+missing	The Abyss bends around you!
+missing	{0} is pulled into the Abyss.
+missing	You are suddenly pulled into a different region of the Abyss!
+missing	This place is already infused with evil and corruption.
+missing	{0} Hand of Corruption reaches out!
+missing	The substance of the Abyss twists violently, and a gateway leading {0} appears!
+missing	Builder paused after veto; use &ctrl-r to resume.
+missing	Failed to load map, reloading all maps ({0}).
+missing	Aborting &P builder on fatal lua error
+missing	Builder <white>VETO</white> on fatal lua error: {0}
+missing	Unable to generate level for '{0}'!
+missing	branch epilogue for {0} failed: {1}
+missing	Multiple locations with transporter destination name {0}.
+missing	Transporter with name {0} has no corresponding destination marker.
+missing	Unused transporter destination with name {0}.
+missing	Item {0} buggily placed in feature {1} at ({2}, {3}).
+missing	Item buggily placed out of bounds at ({0}, {1}).
+missing	Multiple branch exits on {0}
+missing	Couldn't find overflow temple map '{0}'!
+missing	Already placed specialized single-altar temple for {0}
+missing	Couldn't find overflow temple for combination of tags {0}
+missing	Couldn't find overflow temple tag '{0}'!
+missing	Couldn't place overflow temple '{0}', vetoing level.
+missing	Placed overflow temple {0}
+missing	Overriding seed-determined temple map.
+missing	Unable to find Temple vault '{0}'
+missing	Whoops, nicked a vault in slime connectivity fixup
+missing	Unable to find exit from {0}
+missing	Failed to load map {0} in dgn_safe_place_map, reloading all maps
+missing	{0}{1} tried to place a shaft at a branch end.
+missing	ERROR: {0} already generated somewhere else; please file a bug report.
+missing	Ran out of altars for temple!
+missing	Marking area around {0} as unsafe for travelling.
+missing	exclusion not up-to-date: e ({0},{1}) p ({2},{3})
+missing	Clearing travel trail.
+missing	Clearing monster memory.
+missing	You feel aware of your surroundings.
+missing	Marking recently encountered invisible creatures as non-dangerous.
+missing	You push {0} out of the way.
+missing	{0} dissipates!
+missing	You swap places with {0}.
+missing	The barbed spikes dig painfully into your body as you move.
+missing	Your icy armour cracks and falls away as you move.
+missing	The frozen ramparts melt away as you move.
+missing	There's nothing to open nearby.
+missing	The door is shut tight!
+missing	It's already open!
+missing	That door is sealed shut!
+missing	There isn't anything that you can open there!
+missing	You can't close doors while {0}.
+missing	It's broken and can't be closed.
+missing	There's nothing to close nearby.
+missing	It's already closed!
+missing	It's broken and can't be closed!
+missing	There isn't anything that you can close there!
+missing	The ferocious winds and tides of the open sea thwart your progress.
+missing	The endless sea of lava is not a nice place.
+missing	You cannot dig through the dense trees.
+missing	You cannot walk through the dense trees.
+missing	The malign portal rejects you as you step towards it.
+missing	This wall is too hard to dig through.
+missing	Trying to dig through that would dissolve your mandibles.
+missing	You can't dig through that.
+missing	You feel something solid in that direction.
+missing	You cannot move. (Use ctrl+direction or * direction to attack while stationary and confused.)
+missing	You're too confused to move!
+missing	You bump into {0}.
+missing	You nearly stumble into {0}!
+missing	A bitter wind exposes {0}.
+missing	You trail magic in your wake.
+missing	{0} refuses to make way for you. (Use ctrl+direction or * direction to attack.)
+missing	You're too terrified to move while being watched!
+missing	You dig through {0}.
+missing	You {0} slowly and carefully through the {1}.
+missing	You weave more energy into your solar ember.
+missing	You {0} towards {1}{2}!
+missing	{0} moves away as you attempt to {1} it!
+missing	The world spins around you as you enter the gateway.
+missing	A mysterious force pulls you upwards.
+missing	You {0} downwards.
+missing	The hatch slams shut behind you.
+missing	You {0} {1} through the gate.
+missing	You ooze up the stairs.
+missing	You slide down the stairs, becoming coated in regenerative ooze.
+missing	You {0} {1}wards.
+missing	You have passed through the Ziggurat. Zot will hunt you nevermore.
+missing	There is nothing on the other side of the stone arch.
+missing	This shop has been abandoned, nothing of value remains.
+missing	You can't go up here!
+missing	You can't go down here!
+missing	In your confused state, you trip and fall {0}{1}.
+missing	You insert the {0} rune into the lock.
+missing	The lock glows eerily!
+missing	Heavy smoke blows from the lock!
+missing	The gate opens wide!
+missing	With a soft hiss the gate opens wide!
+missing	The nature of this place prevents you from teleporting.
+missing	You feel stable on this floor.
+missing	{0} power protects you from the chaos of Hell!
+missing	You announce your regal presence to all who would look upon you.
+missing	The shaft disappears in a puff of logic!
+missing	Strange, the shaft seems to lead back to this level.
+missing	The strain on the space-time continuum destroys the shaft!
+missing	You {0} into a shaft and drop {1} floor{2}!
+missing	With a burst of heat and light, you rocket upward!
+missing	In a burst of heat and light, you rocket briefly upward... but you can't rise from here.
+missing	Your cacophony subsides as you depart the area.
+missing	You have escaped!
+missing	Thank you for visiting Hell. Please come again soon.
+missing	You exit {0}.
+missing	You pass through the gate.
+missing	You plunge deeper into the Abyss.
+missing	The abyssal rune of Zot can be found at this depth.
+missing	You enter the Abyss!
+missing	To return, you must find a gate leading back.
+missing	Killing monsters will force the Abyss to allow you passage.
+missing	You feel {0} slowing down the madness of this place.
+missing	You pass into a different region of Pandemonium.
+missing	Welcome back to {0}!
+missing	Welcome to {0}!
+missing	Zot already knows this place too well. Descend or flee this branch!
+missing	Zot's attention fixes on you again. Descend or flee this branch!
+missing	Zot has no power in the Abyss.
+missing	You feel Zot lose track of you.
+missing	The door slams shut behind you.
+missing	Mutagenic energy floods into you!
+missing	Beware, you cannot shaft yourself on this level.
+missing	Error: no Hell exit level, how in the Vestibule did you get here? Let's go to D:1.
+missing	Error: no return path. You did create the exit manually, didn't you? Let's go to D:1.
+missing	{0} seems more stable.
+missing	{0} looks slightly unstable.
+missing	{0} flickers for a moment.
+missing	{0} disappears!
+missing	{0} reappears nearby!
+missing	You hear a sizzling splash.
+missing	swap_features(): No boring squares on level?
+missing	You fall into the {0}!
+missing	Your passage of Golubria closes with a snap!
+missing	You hear a snapping sound.
+missing	The wall freezes {0}{1}{2}
+missing	The frigid air chills {0}{1}{2}
+missing	{0} icy thorns crumble before {1}.
+missing	The exit collapses.
+missing	You sense a hostile presence.
+missing	A huge vortex of air appears!
+missing	The power of Zot is invoked against you!
+missing	You enter the passage of Golubria.
+missing	{0} enters the passage of Golubria.
+missing	This passage {0}!
+missing	You enter a dispersal trap!
+missing	{0} enters a dispersal trap!
+missing	You enter a teleport trap!
+missing	The teleport trap disappears.
+missing	You enter a tyrant's trap.
+missing	Your strength is siphoned away, and you feel your attacks grow feeble!
+missing	Your strength is siphoned away as {0} grow{1} stronger!
+missing	You enter an archmage's trap.
+missing	Your power is siphoned away!
+missing	The spells of {0} are empowered!
+missing	Your power is siphoned away as the spells of {0} are empowered!
+missing	You enter a harlequin's trap.
+missing	{0} the attacks of {1} are laced with chaos!
+missing	You feel a twinge of divine disapproval.
+missing	{0} enters a harlequin's trap.
+missing	You enter a devourer's trap.
+missing	{0} enters a devourer's trap.
+missing	You set off the alarm!
+missing	{0} {1} the alarm!
+missing	The alarm trap vibrates slightly, failing to make a sound.
+missing	{0} fails to trigger a net trap.
+missing	{0} drops a net on you.
+missing	Something launches a net on you.
+missing	You trigger a net trap.
+missing	You avoid being caught in a net.
+missing	{0} passes through a web.
+missing	{0} oozes through a web.
+missing	You pick your way through the web.
+missing	{0} evades a web.
+missing	A web moves frantically as something is caught in it!
+missing	You enter the Zot trap.
+missing	You hear a loud "Zot"!
+missing	{0} shaft crumbles and collapses.
+missing	{0} reveals a hidden shaft just before you would have fallen in.
+missing	{0} reveals an alarm trap just before you would have tripped it.
+missing	With a horrendous wail, an alarm goes off!
+missing	{0} warns you in time for you to avoid it.
+missing	You are caught in a web!
+missing	{0} is caught in a web!
+missing	You become entangled in the net!
+missing	The net passes right through {0}!
+missing	{0} effortlessly oozes through the net!
+missing	Something gets caught in the net!
+missing	{0} is caught in the net!
+missing	You struggle to detach yourself from the web.
+missing	You disentangle yourself.
+missing	You {0} the net and break free!
+missing	You tear a large gash into the net.
+missing	You struggle against the net.
+missing	Done exploring.
+missing	Partly explored, {0}.
+missing	youpos: ({0}, {1}), dest: ({2}, {3}), unseen: ({4}, {5}), new_dest: ({6}, {7})
+missing	Key pressed, stopping {0}.
+missing	You're in a travel-excluded area, stopping {0}.
+missing	You appear to be waiting for the end of something which may never occur. Examine your explore_auto_rest_status option.
+missing	Stopping explore at target {0},{1}
+missing	Stopping explore; everything in los of {0},{1} is mapped
+missing	What level of {0}? (default {1}, ? - help)
+missing	You're already at the bottom of this branch!
+missing	Sorry, you can't auto-travel out of here.
+missing	Sorry, I don't know how to get there.
+missing	Level memory is imperfect, aborting.
+missing	Sorry, I don't know how to traverse that place.
+missing	Calm down first, please.
+missing	Existing waypoints:
+missing	Delete which waypoint? (* - delete all, Esc - exit)
+missing	All waypoints deleted. Have a nice day!
+missing	Waypoints on this level may disappear at any time.
+missing	Waypoints will disappear once you leave this level.
+missing	Assign waypoint to what number? (0-9{0})
+missing	Waypoint {0} re-assigned to {1}.
+missing	Waypoint {0} re-assigned from {1} to {2}.
+missing	Waypoint {0} assigned to {1}.
+missing	Stopped running for exclusion.
+missing	Found {0} {1}.
+missing	Found {0}
+missing	Press 'a' to toggle all layers. Press any other key to exit.
+missing	Restoring view layers.
+missing	Press: ? - help, v - describe, . - travel
+missing	Location ({0}, {1})
+missing	<cyan>Here:</cyan> {0}
+missing	There is a cloud of {0} here.
+missing	Level map wiped.
+missing	Level map cleared.
+missing	Remembered map restored.
+missing	No remembered map.
+missing	You can't annotate this level.
+missing	As you die, Zot loses track of you.
+missing	As you enter the new level, Zot loses track of you.
+missing	Zot's power touches on you...
+missing	You have lingered too long. Zot senses you. Dive deeper or flee this branch before you suffer!
+missing	Zot draws nearer. Dive deeper or flee this branch before you suffer!
+missing	Zot has nearly found you. Suffering is imminent. Descend or flee this branch!
+missing	The power of Zot manifests... and reveals the {0} gem was a mimic! It cackles and vanishes.
+missing	With a frightful flash, the power of Zot shatters the {0} gem into ten thousand fragments!
+missing	If you linger in this branch much longer, the power of Zot will shatter your {0} gem.
+missing	Zot senses the otherworldly energies of your {0} gem, and will surely shatter it if you linger in this branch any longer!
+missing	With a frightful flash, the power of Zot shatters your {0} gem into ten thousand fragments!
