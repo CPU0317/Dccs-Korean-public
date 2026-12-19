@@ -3,7 +3,7 @@
 #ko-verified: 0.35.0
 Hello, welcome to Dungeon Crawl Stone Soup {0}!
 
-던전 크롤 스톤 수프 {0}에 오신 것을 환영합니다!
+안녕하세요, 던전 크롤 스톤 수프 {0}에 오신 것을 환영합니다!
 %%%%
 #ko-verified: 0.35.0
 Enter your name:
@@ -598,7 +598,7 @@ Dungeon Overview and Level Annotations
 #ko-verified: 0.35.0
 Branches:
 
-갈림길:
+지역:
 %%%%
 #ko-verified: 0.35.0
 Altars:
@@ -1684,4 +1684,124 @@ New Game
 {0} the {1:noun} ({2:noun} {3:noun})
 
 {1} {0} ({2} {3})
+%%%%
+#ko-verified: 0.35.0
+{0} {1} the {2:noun} (level {3}, {4}/{5} HPs)
+
+{0} {2} {1} (레벨 {3}, 체력 {4}/{5})
+%%%%
+#ko-verified: 0.35.0
+Began as a {0:noun} {1:noun} on {2}.
+
+{2}에 {0} {1:로} 시작했다.
+%%%%
+#ko-verified: 0.35.0
+Began as an {0:noun} {1:noun} on {2}.
+
+{2}에 {0} {1:로} 시작했다.
+%%%%
+#ko-verified: 0.35.0
+Slain by {0:noun} ({1} damage)
+
+{0}에게 살해됨 (피해 {1})
+%%%%
+#ko-verified: 0.35.0
+Slain by {0:noun}
+
+{0}에게 살해됨
+%%%%
+#ko-verified: 0.35.0
+Killed by {0:noun} ({1} damage)
+
+{0}에게 죽음 (피해 {1})
+%%%%
+#ko-verified: 0.35.0
+Killed by {0:noun}
+
+{0}에게 죽음
+%%%%
+#ko-verified: 0.35.0
+... on level {0} of the {1:noun}.
+
+... {1} {0}층에서.
+%%%%
+#ko-verified: 0.35.0
+... on level {0} of {1:noun}.
+
+... {1} {0}층에서.
+%%%%
+#ko-verified: 0.35.0
+The game lasted {0} ({1} turns).
+
+게임 시간 {0} ({1}턴).
+%%%%
+#ko-verified: 0.35.0
+Goodbye, {0}.
+
+잘 가세요, {0}.
+%%%%
+#ko-verified: 0.35.0
+Best Crawlers -
+
+최고 기록 -
+%%%%
+#ko-verified: 0.35.0
+You can find your morgue file in the '{0}' directory.
+
+캐릭터 기록 파일은 '{0}' 폴더에 있다.
+%%%%
+#ko-verified: 0.35.0
+{0} slain by {1:noun} ({2})
+
+{0} {2}에서 {1}에게 살해됨
+%%%%
+#ko-verified: 0.35.0
+{0} killed by {1:noun} ({2})
+
+{0} {2}에서 {1}에게 죽음
+%%%%
+#ko-verified: 0.35.0
+Welcome, {0} the {1:noun} {2:noun}.
+
+환영합니다, {1} {2} {0}.
+%%%%
+#ko-verified: 0.35.0
+Options read from "{0}".
+
+설정 파일 "{0}"을 읽었다.
+%%%%
+#ko-verified: 0.35.0
+constricted
+
+조여짐
+%%%%
+#ko-verified: 0.35.0
+explore regen
+
+탐험 재생
+%%%%
+#ko-verified: 0.35.0
+--more--
+
+--계속--
+%%%%
+#ko-verified: 0.35.0
+Succumbed to {0:noun}'s poison
+
+{0}의 독에 쓰러짐
+%%%%
+#ko-verified: 0.35.0
+{0} succumbed to {1:noun}'s poison ({2})
+
+{0} {2}에서 {1}의 독에 쓰러짐
+%%%%
+#ko-verified: 0.35.0
+Succumbed to poison
+
+독에 쓰러짐
+%%%%
+#ko-verified: 0.35.0
+{0} succumbed to poison ({1})
+
+{0} {1}에서 독에 쓰러짐
 %%%%

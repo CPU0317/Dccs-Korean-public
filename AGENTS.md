@@ -129,6 +129,7 @@ claude/<주제>   작업 브랜치
 - 번역된 빈칸 바로 뒤의 공백만 있는 빈칸(`{0:noun}{1}(...`)은 글자 폭 차이만큼 늘리거나 줄여 다음 열 위치를 지킨다.
 - 화면 글자 중 공백 두 칸 이상으로 나뉜 표 줄(주문 목록 등)은 칸마다 따로 번역하고 원래 열 위치에 맞춘다.
   `a - ` 단축키와 `Conjuration/Air` 같은 `/` 목록도 칸 안에서 처리한다.
+- 색 태그가 섞인 화면 글자(`<w>a</w> - <lightgreen>+0 dagger</lightgreen>`)는 통째 번역이 안 되면 태그 사이 글자를 조각마다 번역한다.
 - `shared-*.txt`는 메시지와 화면 글자 양쪽 카탈로그에 모두 읽힌다(신의 권능 문장처럼 메시지로도, 신 화면에도 나오는 글자).
 - 신의 권능 문구(`nouns-godpowers`)는 "~할" 관형형으로 번역하고 `You can {0:noun}.` → `{0} 수 있다.`로 조립한다.
 - 아이템 이름(`a +1 dagger of flaming`, `3 bubbling white potions`, `+0 robe (worn)`, `a; b` 목록)은 엔진이 `nouns-items`·`nouns-itemparts`로 조립한다:

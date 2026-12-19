@@ -2,8 +2,8 @@
 
 > 자동 생성 파일 — `tools/coverage.py`가 만든다. 직접 수정하지 말 것.
 
-- 대상 항목: **12489**개 / 영문 단어 수 **214,646**
-- 완료(ok): **12198** (97.7%) — 단어 기준 97.1%
+- 대상 항목: **12513**개 / 영문 단어 수 **214,759**
+- 완료(ok): **12222** (97.7%) — 단어 기준 97.1%
 - 재번역 필요(stale): 0 / 미번역(missing): 234 / 영문 잔존(untranslated): 57
 
 | 파일 | 항목 | ok | stale | missing | 영문잔존 | 고아 | 미완료 단어 |
@@ -81,5 +81,5 @@
 | strings/nouns-spells.txt | 413 | 413 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-titles.txt | 127 | 127 | 0 | 0 | 0 | 0 | 0 |
 | strings/shared-godpowers.txt | 121 | 121 | 0 | 0 | 0 | 0 | 0 |
-| strings/ui-screens.txt | 337 | 333 | 0 | 0 | 4 | 0 | 15 |
+| strings/ui-screens.txt | 361 | 357 | 0 | 0 | 4 | 0 | 15 |
 | strings/verbs-combat.txt | 121 | 121 | 0 | 0 | 0 | 0 | 0 |

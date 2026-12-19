@@ -1701,3 +1701,158 @@ New Game
 
 {0} the {1:noun} ({2:noun} {3:noun})
 %%%%
+# src: hiscores.cc / end.cc / main.cc death and start screens
+{0} {1} the {2:noun} (level {3}, {4}/{5} HPs)
+
+{0} {1} the {2:noun} (level {3}, {4}/{5} HPs)
+%%%%
+# src: hiscores.cc / end.cc / main.cc death and start screens
+Began as a {0:noun} {1:noun} on {2}.
+
+Began as a {0:noun} {1:noun} on {2}.
+%%%%
+# src: hiscores.cc / end.cc / main.cc death and start screens
+Began as an {0:noun} {1:noun} on {2}.
+
+Began as an {0:noun} {1:noun} on {2}.
+%%%%
+# src: hiscores.cc / end.cc / main.cc death and start screens
+Slain by {0:noun} ({1} damage)
+
+Slain by {0:noun} ({1} damage)
+%%%%
+# src: hiscores.cc / end.cc / main.cc death and start screens
+Slain by {0:noun}
+
+Slain by {0:noun}
+%%%%
+# src: hiscores.cc / end.cc / main.cc death and start screens
+Killed by {0:noun} ({1} damage)
+
+Killed by {0:noun} ({1} damage)
+%%%%
+# src: hiscores.cc / end.cc / main.cc death and start screens
+Killed by {0:noun}
+
+Killed by {0:noun}
+%%%%
+# src: hiscores.cc / end.cc / main.cc death and start screens
+... on level {0} of the {1:noun}.
+
+... on level {0} of the {1:noun}.
+%%%%
+# src: hiscores.cc / end.cc / main.cc death and start screens
+... on level {0} of {1:noun}.
+
+... on level {0} of {1:noun}.
+%%%%
+# src: hiscores.cc / end.cc / main.cc death and start screens
+The game lasted {0} ({1} turns).
+
+The game lasted {0} ({1} turns).
+%%%%
+# src: hiscores.cc / end.cc / main.cc death and start screens
+Goodbye, {0}.
+
+Goodbye, {0}.
+%%%%
+# src: hiscores.cc / end.cc / main.cc death and start screens
+Best Crawlers -
+
+Best Crawlers -
+%%%%
+# src: hiscores.cc / end.cc / main.cc death and start screens
+You can find your morgue file in the '{0}' directory.
+
+You can find your morgue file in the '{0}' directory.
+%%%%
+# src: hiscores.cc / end.cc / main.cc death and start screens
+{0} slain by {1:noun} ({2})
+
+{0} slain by {1:noun} ({2})
+%%%%
+# src: hiscores.cc / end.cc / main.cc death and start screens
+{0} killed by {1:noun} ({2})
+
+{0} killed by {1:noun} ({2})
+%%%%
+# src: hiscores.cc / end.cc / main.cc death and start screens
+Welcome, {0} the {1:noun} {2:noun}.
+
+Welcome, {0} the {1:noun} {2:noun}.
+%%%%
+# src: hiscores.cc / end.cc / main.cc death and start screens
+Hello, welcome to Dungeon Crawl Stone Soup {0}!
+
+Hello, welcome to Dungeon Crawl Stone Soup {0}!
+%%%%
+# src: hiscores.cc / end.cc / main.cc death and start screens
+Loading databases...
+
+Loading databases...
+%%%%
+# src: hiscores.cc / end.cc / main.cc death and start screens
+Loading maps...
+
+Loading maps...
+%%%%
+# src: hiscores.cc / end.cc / main.cc death and start screens
+Loading spells and features...
+
+Loading spells and features...
+%%%%
+# src: hiscores.cc / end.cc / main.cc death and start screens
+Options read from "{0}".
+
+Options read from "{0}".
+%%%%
+# src: hiscores.cc / end.cc / main.cc death and start screens
+Dungeon Overview and Level Annotations
+
+Dungeon Overview and Level Annotations
+%%%%
+# src: hiscores.cc / end.cc / main.cc death and start screens
+Altars:
+
+Altars:
+%%%%
+# src: hiscores.cc / end.cc / main.cc death and start screens
+Branches:
+
+Branches:
+%%%%
+# src: hiscores.cc / end.cc / main.cc death and start screens
+constricted
+
+constricted
+%%%%
+# src: hiscores.cc / end.cc / main.cc death and start screens
+explore regen
+
+explore regen
+%%%%
+# src: hiscores.cc / end.cc / main.cc death and start screens
+--more--
+
+--more--
+%%%%
+# src: hiscores.cc death causes
+Succumbed to {0:noun}'s poison
+
+Succumbed to {0:noun}'s poison
+%%%%
+# src: hiscores.cc death causes
+{0} succumbed to {1:noun}'s poison ({2})
+
+{0} succumbed to {1:noun}'s poison ({2})
+%%%%
+# src: hiscores.cc death causes
+Succumbed to poison
+
+Succumbed to poison
+%%%%
+# src: hiscores.cc death causes
+{0} succumbed to poison ({1})
+
+{0} succumbed to poison ({1})
+%%%%

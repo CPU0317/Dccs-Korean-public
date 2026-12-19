@@ -257,7 +257,7 @@ static std::string _localise_cell(const std::string &cell)
         return cell;
     auto one = [](const std::string &w) {
         std::string t = _ui_catalog->translate(w);
-        if (t == w)
+        if (t == w && w.size() > 2)
             t = _ui_catalog->translate_fragment(w);
         return has_hangul(t) ? resolve_inline_josa(t) : w;
     };
@@ -286,6 +286,55 @@ static std::string _localise_cell(const std::string &cell)
         t = out;
     }
     return t == text ? cell : lead + t;
+}
+
+
+std::string localise_ui(const std::string &text);
+
+// DCSS-Korean: text with colour tags inside ("<w>a</w> - <lightgreen>+0
+// dagger</lightgreen>", "<darkgrey>(no amulet)</darkgrey>"): translate the
+// text between the tags piece by piece, keeping the tags.
+static std::string _localise_runs(const std::string &core)
+{
+    std::vector<std::string> parts;   // alternating text, tag, text, ...
+    std::string run;
+    bool tagged = false;
+    for (size_t i = 0; i < core.size(); ++i)
+    {
+        if (core[i] == '<' && i + 1 < core.size() && core[i + 1] != '<')
+        {
+            const size_t e = core.find('>', i);
+            if (e != std::string::npos)
+            {
+                parts.push_back(run);
+                parts.push_back(core.substr(i, e - i + 1));
+                run.clear();
+                tagged = true;
+                i = e;
+                continue;
+            }
+        }
+        run += core[i];
+        if (core[i] == '<' && i + 1 < core.size() && core[i + 1] == '<')
+            run += core[++i];
+    }
+    parts.push_back(run);
+    if (!tagged)
+        return core;
+    std::string out;
+    bool changed = false;
+    for (size_t i = 0; i < parts.size(); ++i)
+    {
+        if (i % 2 == 0 && _has_letter(parts[i]))
+        {
+            const std::string t = localise_ui(parts[i]);
+            changed = changed || t != parts[i];
+            out += t;
+        }
+        else
+            out += parts[i];
+    }
+    return changed ? out : core;
 }
 
 // DCSS-Korean: a table row whose columns are padded with spaces
@@ -342,7 +391,9 @@ std::string localise_ui(const std::string &text)
     std::string t = _ui_catalog->size() ? _ui_catalog->translate(core)
                                         : core;
     // A bare name (god, species, monster, spell) on its own.
-    if (t == core)
+    // A one- or two-letter piece is a hotkey or a branch letter ("D"),
+    // never a name to translate.
+    if (t == core && core.size() > 2)
     {
         // Only take a real translation: translate_fragment() also drops a
         // leading article ("a - " would become "-").
@@ -350,6 +401,8 @@ std::string localise_ui(const std::string &text)
         if (has_hangul(f))
             t = f;
     }
+    if (t == core)
+        t = _localise_runs(core);
     if (t == core)
         t = _localise_columns(core);
     if (t == core)
