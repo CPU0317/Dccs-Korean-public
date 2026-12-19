@@ -52,11 +52,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Assemble source tree (upstream 0.35.0 + patches + Korean data)
-        run: SUBMODULES=console scripts/prepare.sh "$PWD/build/crawl"
-      - name: Install build dependencies (upstream script)
-        run: ./deps.py --compiler gcc
-        working-directory: build/crawl/.github/workflows
+      - name: Assemble source tree (original 0.35.0 + patches + Korean data)
+        run: scripts/prepare.sh "$PWD/build/crawl"
+      - name: Install build dependencies (upstream 0.35.0 CI script)
+        run: python3 scripts/ci-deps.py --compiler gcc
       - uses: hendrikmuhs/ccache-action@v1.2
         with:
           key: console-debug

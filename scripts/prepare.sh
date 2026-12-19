@@ -3,7 +3,9 @@
 #
 #   scripts/prepare.sh [BUILD_DIR]      (default: build/crawl)
 #
-# 1. clone upstream crawl at the tag in upstream.lock (with submodules)
+# 1. copy the registered original source upstream/stone_soup-0.35.0
+#    (official release package, all contrib libraries included)
+#    to BUILD_DIR/crawl-ref
 # 2. apply patches/*.patch
 # 3. copy engine/*.{h,cc} into crawl-ref/source
 # 4. REPLACE upstream Korean data with ours:
@@ -12,52 +14,32 @@
 #      translations/ko/strings   -> dat/strings/ko
 # 5. install the Korean font into contrib/fonts
 #
-# Re-running is safe: an existing checkout is reset to the pinned commit.
+# The original under upstream/ is never modified. Re-running rebuilds the
+# copy from scratch (build outputs inside BUILD_DIR are discarded).
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 BUILD="${1:-$ROOT/build/crawl}"
 # shellcheck disable=SC1091
 source "$ROOT/upstream.lock"
-: "${UPSTREAM_URL:?}" "${UPSTREAM_TAG:?}" "${UPSTREAM_COMMIT:?}"
-SUBMODULES="${SUBMODULES:-all}"   # "all" | "console" (lua+sqlite only)
+: "${UPSTREAM_DIR:?}" "${UPSTREAM_VERSION:?}"
+ORIG="$ROOT/$UPSTREAM_DIR"
 
-if [ ! -d "$BUILD/.git" ]; then
-    mkdir -p "$(dirname "$BUILD")"
-    # Prefer the pinned submodule upstream/crawl (original 0.35.0 source)
-    # when it is checked out; otherwise clone the tag from GitHub.
-    if [ "$(git -C "$ROOT/upstream/crawl" rev-parse HEAD 2>/dev/null)" = "$UPSTREAM_COMMIT" ]; then
-        git clone --quiet --no-local "$ROOT/upstream/crawl" "$BUILD"
-        git -C "$BUILD" remote set-url origin "$UPSTREAM_URL"
-    else
-        git clone --quiet --depth 1 --branch "$UPSTREAM_TAG" "$UPSTREAM_URL" "$BUILD"
-    fi
-fi
-cd "$BUILD"
-actual="$(git rev-parse HEAD)"
-if [ "$actual" != "$UPSTREAM_COMMIT" ]; then
-    git fetch --quiet --depth 1 origin "refs/tags/$UPSTREAM_TAG:refs/tags/$UPSTREAM_TAG"
-    actual="$(git rev-parse "$UPSTREAM_TAG^{commit}")"
-    [ "$actual" = "$UPSTREAM_COMMIT" ] || {
-        echo "upstream tag $UPSTREAM_TAG is $actual, expected $UPSTREAM_COMMIT" >&2; exit 1; }
-fi
-git reset --quiet --hard "$UPSTREAM_COMMIT"
-git clean --quiet -fdx crawl-ref/source/dat crawl-ref/source/l10n* 2>/dev/null || true
+ver="$(cat "$ORIG/source/util/release_ver")"
+[ "$ver" = "$UPSTREAM_VERSION" ] || {
+    echo "$ORIG is version $ver, expected $UPSTREAM_VERSION" >&2; exit 1; }
 
-if [ "$SUBMODULES" = "console" ]; then
-    git submodule update --quiet --init --depth 1 \
-        crawl-ref/source/contrib/lua crawl-ref/source/contrib/sqlite
-else
-    git submodule update --quiet --init --depth 1
-fi
-
+# --- 1. copy original -------------------------------------------------------
+rm -rf "$BUILD/crawl-ref"
+mkdir -p "$BUILD/crawl-ref"
+cp -a "$ORIG/." "$BUILD/crawl-ref/"
 SRC="$BUILD/crawl-ref/source"
 
-# --- 2. patches -------------------------------------------------------------
+# --- 2. patches (paths are crawl-ref/source/..., i.e. -p1 from $BUILD) -------
 for p in "$ROOT"/patches/*.patch; do
     [ -e "$p" ] || continue
     echo "applying $(basename "$p")"
-    git apply --whitespace=nowarn "$p"
+    patch --quiet --forward --batch -p1 -d "$BUILD" < "$p"
 done
 
 # --- 3. engine sources -------------------------------------------------------

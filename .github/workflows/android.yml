@@ -18,6 +18,7 @@ on:
       - "fonts/**"
       - "scripts/**"
       - "upstream.lock"
+      - "upstream/**"
       - ".github/workflows/android.yml"
   workflow_dispatch:
     inputs:
@@ -43,16 +44,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Assemble source tree (upstream 0.35.0 + patches + Korean data + font)
+      - name: Assemble source tree (original 0.35.0 + patches + Korean data + font)
         run: scripts/prepare.sh "$PWD/build/crawl"
 
       - name: Restrict ABIs
         run: sed -i "s/^APP_ABI := .*/APP_ABI := $ABIS/" android-project/jni/Application.mk
         working-directory: build/crawl/crawl-ref/source
 
-      - name: Install build dependencies (upstream script)
-        run: ./deps.py --build-opts "ANDROID=1"
-        working-directory: build/crawl/.github/workflows
+      - name: Install build dependencies (upstream 0.35.0 CI script)
+        run: python3 scripts/ci-deps.py --build-opts "ANDROID=1"
 
       - uses: actions/setup-java@v4
         with:
@@ -95,7 +95,7 @@ jobs:
         run: |
           mkdir -p dist
           for f in build/crawl/crawl-ref/source/android-project/app/build/outputs/apk/debug/*.apk; do
-            cp "$f" "dist/DCSS-0.35.0-ko-$(git rev-parse --short HEAD)-$(basename "$f")"
+            cp "$f" "dist/DCSS-0.35.0-ko-${GITHUB_SHA::7}-$(basename "$f")"
           done
           ls -la dist
 

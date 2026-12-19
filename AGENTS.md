@@ -32,6 +32,7 @@ Dungeon Crawl Stone Soup **0.35.0** 안드로이드판 100% 한글화 프로젝�
 | `patches/**` | **Claude** | 업스트림 0.35.0 대비 엔진 패치 |
 | `tools/**`, `scripts/**` | **Claude** | 추출·검증·병합·빌드 도구 |
 | `.github/**` | **Claude** | CI, APK 빌드, 자동 병합 |
+| `upstream/**` | 사용자 (읽기 전용) | 원본 0.35.0 소스. 누구도 수정 금지 |
 | `fonts/**` | **Claude** | 한글 폰트 (OFL) |
 | `reference/**`, `reports/**` | Claude (도구 생성) | 직접 수정 금지, 도구로 재생성 |
 | `docs/ROADMAP.md` | Claude | 단계·마일스톤 |
@@ -100,9 +101,9 @@ claude/<주제>    Claude 작업 브랜치
 
 ## 5. 엔진·빌드 작업 방법 (Claude)
 
-- 업스트림 기준: `upstream.lock` (태그 `0.35.0`) + 원본 소스 서브모듈 `upstream/crawl` (같은 커밋 고정). 원본은 직접 수정하지 않는다. 기준 변경은 사용자 승인 필요.
+- 원본 소스: `upstream/stone_soup-0.35.0/` (공식 0.35.0 릴리스 패키지, 사용자 제공, 무수정 등록, `upstream.lock`에 SHA-256 기록). **원본은 절대 직접 수정하지 않는다.** 기준 변경은 사용자 승인 필요.
 - 엔진 수정은 `patches/*.patch` + `engine/` 신규 파일로만 한다. 패치는 최소 침습, 모든 변경 지점에 `DCSS-Korean` 주석.
-- 빌드 트리 조립: `scripts/prepare.sh` → 업스트림 클론, 패치 적용, 번역·폰트 복사(기존 `dat/descript/ko` 교체).
+- 빌드 트리 조립: `scripts/prepare.sh` → 원본 복사, 패치 적용, 번역·폰트 복사(기존 `dat/descript/ko` 교체). 네트워크 불필요.
 - 테스트: `engine/tests/`(단위), 콘솔 빌드 스모크 테스트, 안드로이드 APK 빌드(GitHub Actions).
 
 ## 6. 커밋 메시지
