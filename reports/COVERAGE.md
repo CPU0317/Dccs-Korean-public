@@ -3,19 +3,19 @@
 > 자동 생성 파일 — `tools/coverage.py`가 만든다. 직접 수정하지 말 것.
 
 - 대상 항목: **10787**개 / 영문 단어 수 **209,872**
-- 완료(ok): **10294** (95.4%) — 단어 기준 93.3%
-- 재번역 필요(stale): 0 / 미번역(missing): 440 / 영문 잔존(untranslated): 53
+- 완료(ok): **10345** (95.9%) — 단어 기준 96.6%
+- 재번역 필요(stale): 0 / 미번역(missing): 389 / 영문 잔존(untranslated): 53
 
 | 파일 | 항목 | ok | stale | missing | 영문잔존 | 고아 | 미완료 단어 |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| database/FAQ.txt | 38 | 0 | 0 | 38 | 0 | 0 | 2,173 |
+| database/FAQ.txt | 38 | 38 | 0 | 0 | 0 | 0 | 0 |
 | database/colourname.txt | 9 | 9 | 0 | 0 | 0 | 0 | 0 |
 | database/decorlines.txt | 132 | 132 | 0 | 0 | 0 | 0 | 0 |
 | database/gizmo.txt | 3 | 0 | 0 | 3 | 0 | 0 | 544 |
 | database/godname.txt | 23 | 23 | 0 | 0 | 0 | 0 | 0 |
 | database/godspeak.txt | 215 | 215 | 0 | 0 | 0 | 0 | 0 |
 | database/graffiti.txt | 58 | 58 | 0 | 0 | 0 | 0 | 0 |
-| database/help.txt | 13 | 0 | 0 | 13 | 0 | 0 | 4,669 |
+| database/help.txt | 13 | 13 | 0 | 0 | 0 | 0 | 0 |
 | database/insult.txt | 33 | 33 | 0 | 0 | 0 | 0 | 0 |
 | database/miscast.txt | 33 | 33 | 0 | 0 | 0 | 0 | 0 |
 | database/miscname.txt | 12 | 12 | 0 | 0 | 0 | 0 | 0 |

@@ -168,3 +168,4 @@ database/wpnnoise.txt:_real_song_low_tension_
 database/wpnnoise.txt:_real_song_low-high_tension_
 database/wpnnoise.txt:_real_song_high_tension_
 database/wpnnoise.txt:zonguldrok hat hat of the bear spirit
+database/help.txt:wiz-monster
