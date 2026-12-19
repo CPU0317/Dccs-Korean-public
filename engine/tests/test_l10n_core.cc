@@ -83,6 +83,41 @@ int main()
               "Something completely different.");
     EXPECT_EQ(c.translate_fragment("an orc"), "오크");
 
+    // --- combat: verb holes, verb-carried particles, '!' intensity -------
+    Catalog k;
+    k.load("%%%%\norc\n\n오크\n%%%%\ngoblin\n\n고블린\n%%%%\n"
+           "orc wizard\n\n오크 마법사\n%%%%\n", Catalog::table::nouns);
+    EXPECT_EQ(std::to_string(k.load(
+           "%%%%\nhit\n\n{을} 공격했다\n"
+           "%%%%\nhits\n\n{을} 공격했다\n"
+           "%%%%\nbites\n\n{을} 물었다\n"
+           "%%%%\nclumsily bash\n\n{을} 어설프게 후려쳤다\n"
+           "%%%%\nreleases spores at\n\n에게 포자를 뿜었다\n%%%%\n",
+           Catalog::table::verbs)), "5");
+    k.load("%%%%\nYou {0:verb} {1}.\n\n{1}{0}.\n"
+           "%%%%\n{0} {1:verb} you.\n\n{0:이} 당신{1}.\n"
+           "%%%%\n{0} {1:verb} {2}.\n\n{0:이} {2}{1}.\n"
+           "%%%%\nYou dice {0} like an onion.\n\n{0:을} 양파처럼 다졌다.\n%%%%\n");
+    EXPECT_EQ(std::to_string(k.verb_count()), "5");
+    EXPECT_EQ(resolve_inline_josa(k.translate("You hit the orc.")), "오크를 공격했다.");
+    EXPECT_EQ(resolve_inline_josa(k.translate("You hit the goblin!!")), "고블린을 공격했다!!");
+    EXPECT_EQ(resolve_inline_josa(k.translate("You clumsily bash the orc!")),
+              "오크를 어설프게 후려쳤다!");
+    // monster name that is also a noun must not be taken as the verb
+    EXPECT_EQ(resolve_inline_josa(k.translate("The orc bites the goblin!!!")),
+              "오크가 고블린을 물었다!!!");
+    EXPECT_EQ(resolve_inline_josa(k.translate("The orc wizard hits you.")),
+              "오크 마법사가 당신을 공격했다.");
+    EXPECT_EQ(resolve_inline_josa(k.translate("The goblin releases spores at the orc!")),
+              "고블린이 오크에게 포자를 뿜었다!");
+    // specific key beats the generic verb pattern
+    EXPECT_EQ(resolve_inline_josa(k.translate("You dice the orc like an onion!!")),
+              "오크를 양파처럼 다졌다!!");
+    // unknown verb: no match, unchanged
+    EXPECT_EQ(k.translate("You tickle the orc."), "You tickle the orc.");
+    // '!' message that has no '.' form stays unchanged
+    EXPECT_EQ(k.translate("Nothing here!"), "Nothing here!");
+
     std::printf("%d/%d checks passed\n", checks - failures, checks);
     return failures ? 1 : 0;
 }

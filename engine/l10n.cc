@@ -53,8 +53,9 @@ static const Catalog *_get_catalog()
 
     _catalog.reset(new Catalog());
     _loaded_lang = lang;
-    // Every nouns*.txt and messages*.txt in dat/strings/<lang>/ is loaded,
-    // in file-name order, so translators can split work across files.
+    // Every nouns*.txt, verbs*.txt and messages*.txt in dat/strings/<lang>/
+    // is loaded, in file-name order, so translators can split work across
+    // files.
     const std::string dir = datafile_path(std::string("strings/") + lang,
                                           false, false, dir_exists);
     if (dir.empty())
@@ -62,14 +63,19 @@ static const Catalog *_get_catalog()
     std::string text;
     for (const std::string &file : get_dir_files_sorted(dir))
     {
-        const bool nouns = _starts_with(file, "nouns");
-        if (!_ends_with(file, ".txt")
-            || (!nouns && !_starts_with(file, "messages")))
-        {
+        if (!_ends_with(file, ".txt"))
             continue;
-        }
+        Catalog::table t;
+        if (_starts_with(file, "nouns"))
+            t = Catalog::table::nouns;
+        else if (_starts_with(file, "verbs"))
+            t = Catalog::table::verbs;
+        else if (_starts_with(file, "messages"))
+            t = Catalog::table::messages;
+        else
+            continue;
         if (_read_file(dir + "/" + file, text))
-            _catalog->load(text, nouns);
+            _catalog->load(text, t);
     }
     return _catalog.get();
 }

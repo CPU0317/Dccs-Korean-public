@@ -1,0 +1,609 @@
+# 자동 생성: tools/extract_combat.py (DCSS 0.35.0 원본 소스)
+# 값 = 목적어 조사를 포함한 한국어 서술어. 예) bites -> {을} 물었다 / releases spores at -> 에게 포자를 뿜었다
+# 플레이어 형(slice)과 몬스터 형(slices)을 모두 번역한다.
+%%%%
+# melee-attack.cc attack_verb (player)
+hit
+
+hit
+%%%%
+# melee-attack.cc attack_verb (player)
+clumsily bash
+
+clumsily bash
+%%%%
+# melee-attack.cc attack_verb (player)
+puncture
+
+puncture
+%%%%
+# melee-attack.cc attack_verb (player)
+impale
+
+impale
+%%%%
+# melee-attack.cc attack_verb (player)
+spit
+
+spit
+%%%%
+# melee-attack.cc attack_verb (player)
+attack
+
+attack
+%%%%
+# melee-attack.cc attack_verb (player)
+slash
+
+slash
+%%%%
+# melee-attack.cc attack_verb (player)
+slice
+
+slice
+%%%%
+# melee-attack.cc attack_verb (player)
+dice
+
+dice
+%%%%
+# melee-attack.cc attack_verb (player)
+fracture
+
+fracture
+%%%%
+# melee-attack.cc attack_verb (player)
+carve
+
+carve
+%%%%
+# melee-attack.cc attack_verb (player)
+shave
+
+shave
+%%%%
+# melee-attack.cc attack_verb (player)
+thump
+
+thump
+%%%%
+# melee-attack.cc attack_verb (player)
+sock
+
+sock
+%%%%
+# melee-attack.cc attack_verb (player)
+bludgeon
+
+bludgeon
+%%%%
+# melee-attack.cc attack_verb (player)
+shatter
+
+shatter
+%%%%
+# melee-attack.cc attack_verb (player)
+splatter
+
+splatter
+%%%%
+# melee-attack.cc attack_verb (player)
+flog
+
+flog
+%%%%
+# melee-attack.cc attack_verb (player)
+flagellate
+
+flagellate
+%%%%
+# melee-attack.cc attack_verb (player)
+thrash
+
+thrash
+%%%%
+# melee-attack.cc attack_verb (player)
+scratch
+
+scratch
+%%%%
+# melee-attack.cc attack_verb (player)
+claw
+
+claw
+%%%%
+# melee-attack.cc attack_verb (player)
+mangle
+
+mangle
+%%%%
+# melee-attack.cc attack_verb (player)
+eviscerate
+
+eviscerate
+%%%%
+# melee-attack.cc attack_verb (player)
+tentacle-slap
+
+tentacle-slap
+%%%%
+# melee-attack.cc attack_verb (player)
+batter
+
+batter
+%%%%
+# melee-attack.cc attack_verb (player)
+punch
+
+punch
+%%%%
+# melee-attack.cc attack_verb (player)
+pummel
+
+pummel
+%%%%
+# melee-attack.cc attack_verb (player)
+squash
+
+squash
+%%%%
+# melee-attack.cc attack_verb (player)
+beat
+
+beat
+%%%%
+# melee-attack.cc *_desc (player)
+skewer
+
+skewer
+%%%%
+# melee-attack.cc *_desc (player)
+stick
+
+stick
+%%%%
+# melee-attack.cc *_desc (player)
+perforate
+
+perforate
+%%%%
+# melee-attack.cc *_desc (player)
+open
+
+open
+%%%%
+# melee-attack.cc *_desc (player)
+cut
+
+cut
+%%%%
+# melee-attack.cc *_desc (player)
+chop
+
+chop
+%%%%
+# melee-attack.cc *_desc (player)
+crush
+
+crush
+%%%%
+# melee-attack.cc *_desc (player)
+hammer
+
+hammer
+%%%%
+# melee-attack.cc *_desc (player)
+pound
+
+pound
+%%%%
+# melee-attack.cc *_desc (player)
+flatten
+
+flatten
+%%%%
+# melee-attack.cc *_desc (player)
+pulverise
+
+pulverise
+%%%%
+# aux attack (player)
+grab
+
+grab
+%%%%
+# aux attack (player)
+kick
+
+kick
+%%%%
+# aux attack (player)
+headbutt
+
+headbutt
+%%%%
+# aux attack (player)
+peck
+
+peck
+%%%%
+# aux attack (player)
+tail-slap
+
+tail-slap
+%%%%
+# aux attack (player)
+bite
+
+bite
+%%%%
+# aux attack (player)
+pseudopods
+
+pseudopods
+%%%%
+# aux attack (player)
+squeeze
+
+squeeze
+%%%%
+# aux attack (player)
+touch
+
+touch
+%%%%
+# aux attack (player)
+chomp
+
+chomp
+%%%%
+# aux attack (player)
+whirl of blades
+
+whirl of blades
+%%%%
+# aux attack (player)
+shroompunch
+
+shroompunch
+%%%%
+# aux attack (player)
+sting
+
+sting
+%%%%
+# aux attack get_verb (player)
+pierce
+
+pierce
+%%%%
+# aux attack get_verb (player)
+eel-slap
+
+eel-slap
+%%%%
+# aux attack get_verb (player)
+shred
+
+shred
+%%%%
+# dat/forms/deprecated-hydra.yaml (player)
+nip at
+
+nip at
+%%%%
+# dat/forms/deprecated-hydra.yaml (player)
+gouge
+
+gouge
+%%%%
+# dat/forms/dragon.yaml (player)
+maul
+
+maul
+%%%%
+# dat/forms/fortress-crab.yaml (player)
+nip
+
+nip
+%%%%
+# dat/forms/fortress-crab.yaml (player)
+snap
+
+snap
+%%%%
+# dat/forms/fungus.yaml (player)
+release spores at
+
+release spores at
+%%%%
+# dat/forms/jelly.yaml (player)
+slap
+
+slap
+%%%%
+# dat/forms/jelly.yaml (player)
+smack
+
+smack
+%%%%
+# dat/forms/jelly.yaml (player)
+body-slam
+
+body-slam
+%%%%
+# dat/forms/jelly.yaml (player)
+engulf
+
+engulf
+%%%%
+# dat/forms/rime-yak.yaml (player)
+gore
+
+gore
+%%%%
+# dat/forms/serpent.yaml (player)
+lash
+
+lash
+%%%%
+# dat/forms/sphinx.yaml (player)
+swat
+
+swat
+%%%%
+# dat/forms/sphinx.yaml (player)
+pounce on
+
+pounce on
+%%%%
+# dat/forms/storm.yaml (player)
+buffet
+
+buffet
+%%%%
+# dat/forms/storm.yaml (player)
+blast
+
+blast
+%%%%
+# dat/forms/walking-scroll.yaml (player)
+flutter at
+
+flutter at
+%%%%
+# dat/forms/walking-scroll.yaml (player)
+unfurl around
+
+unfurl around
+%%%%
+# dat/forms/walking-scroll.yaml (player)
+read the riot act to
+
+read the riot act to
+%%%%
+# mon-util.cc attack_types (monster)
+hits
+
+hits
+%%%%
+# mon-util.cc attack_types (monster)
+bites
+
+bites
+%%%%
+# mon-util.cc attack_types (monster)
+stings
+
+stings
+%%%%
+# mon-util.cc attack_types (monster)
+releases spores at
+
+releases spores at
+%%%%
+# mon-util.cc attack_types (monster)
+touches
+
+touches
+%%%%
+# mon-util.cc attack_types (monster)
+engulfs
+
+engulfs
+%%%%
+# mon-util.cc attack_types (monster)
+claws
+
+claws
+%%%%
+# mon-util.cc attack_types (monster)
+pecks
+
+pecks
+%%%%
+# mon-util.cc attack_types (monster)
+headbutts
+
+headbutts
+%%%%
+# mon-util.cc attack_types (monster)
+punches
+
+punches
+%%%%
+# mon-util.cc attack_types (monster)
+kicks
+
+kicks
+%%%%
+# mon-util.cc attack_types (monster)
+tentacle-slaps
+
+tentacle-slaps
+%%%%
+# mon-util.cc attack_types (monster)
+tail-slaps
+
+tail-slaps
+%%%%
+# mon-util.cc attack_types (monster)
+gores
+
+gores
+%%%%
+# mon-util.cc attack_types (monster)
+constricts
+
+constricts
+%%%%
+# mon-util.cc attack_types (monster)
+tramples
+
+tramples
+%%%%
+# mon-util.cc attack_types (monster)
+trunk-slaps
+
+trunk-slaps
+%%%%
+# mon-util.cc attack_types (monster)
+pounces on
+
+pounces on
+%%%%
+# melee-attack.cc mons_attack_verb (monster)
+pokes
+
+pokes
+%%%%
+# melee-attack.cc mons_attack_verb (monster)
+prods
+
+prods
+%%%%
+# melee-attack.cc mons_attack_verb (monster)
+flogs
+
+flogs
+%%%%
+# melee-attack.cc mons_attack_verb (monster)
+pounds
+
+pounds
+%%%%
+# melee-attack.cc mons_attack_verb (monster)
+slaps
+
+slaps
+%%%%
+# melee-attack.cc mons_attack_verb (monster)
+tickles
+
+tickles
+%%%%
+# melee-attack.cc mons_attack_verb (monster)
+defenestrates
+
+defenestrates
+%%%%
+# melee-attack.cc mons_attack_verb (monster)
+sucker-punches
+
+sucker-punches
+%%%%
+# melee-attack.cc mons_attack_verb (monster)
+elbows
+
+elbows
+%%%%
+# melee-attack.cc mons_attack_verb (monster)
+pinches
+
+pinches
+%%%%
+# melee-attack.cc mons_attack_verb (monster)
+strangle-hugs
+
+strangle-hugs
+%%%%
+# melee-attack.cc mons_attack_verb (monster)
+squeezes
+
+squeezes
+%%%%
+# melee-attack.cc mons_attack_verb (monster)
+teases
+
+teases
+%%%%
+# melee-attack.cc mons_attack_verb (monster)
+eye-gouges
+
+eye-gouges
+%%%%
+# melee-attack.cc mons_attack_verb (monster)
+karate-kicks
+
+karate-kicks
+%%%%
+# melee-attack.cc mons_attack_verb (monster)
+headlocks
+
+headlocks
+%%%%
+# melee-attack.cc mons_attack_verb (monster)
+wrestles
+
+wrestles
+%%%%
+# melee-attack.cc mons_attack_verb (monster)
+trip-wires
+
+trip-wires
+%%%%
+# melee-attack.cc mons_attack_verb (monster)
+kneecaps
+
+kneecaps
+%%%%
+# melee-attack.cc mons_attack_verb (monster)
+eviscerates
+
+eviscerates
+%%%%
+# melee-attack.cc mons_attack_verb (monster)
+bonks
+
+bonks
+%%%%
+# melee-attack.cc mons_attack_verb (monster)
+clobbers
+
+clobbers
+%%%%
+# melee-attack.cc mons_attack_verb (monster)
+punts
+
+punts
+%%%%
+# melee-attack.cc mons_attack_verb (monster)
+thumps
+
+thumps
+%%%%
+# melee-attack.cc mons_attack_verb (monster)
+buffets
+
+buffets
+%%%%
+# melee-attack.cc mons_attack_verb (monster)
+strangles
+
+strangles
+%%%%
+# melee-attack.cc mons_attack_verb (monster)
+smacks
+
+smacks
+%%%%

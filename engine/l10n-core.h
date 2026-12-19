@@ -14,6 +14,10 @@
  *
  * Key   : the English message. {N} is a placeholder that captures any
  *         non-empty text. Literal text must match exactly (case-sensitive).
+ *         {N:verb} only matches an entry of the verb table (verbs*.txt);
+ *         this lets "{0} {1:verb} {2}." split "The orc hits the goblin."
+ *         correctly. Verb values carry the object particle themselves,
+ *         e.g. "bites" -> "{을} 물었다", so templates read "{0:이} {2}{1}.".
  * Value : the Korean template. {N} inserts capture N (itself translated
  *         through the noun table when possible). {N:josa} appends the
  *         correct Korean particle for the captured word, e.g. {0:을}
@@ -22,6 +26,10 @@
  * Supported particles (either form may be written):
  *     을/를  이/가  은/는  과/와  으로/로  아/야  이랑/랑  이나/나  이다/다
  *     이여/여  이라/라  이라고/라고  이란/란
+ *
+ * Punctuation: a message ending in a run of '!' (damage intensity) that
+ * has no entry of its own is retried with the run replaced by '.', and the
+ * original run is put back on the result. One key covers every intensity.
  *
  * Only the text the player sees is changed; nothing here is consulted by
  * game logic.
@@ -55,6 +63,7 @@ struct Pattern
 {
     std::vector<std::string> literals; // n+1 literal pieces around n holes
     std::vector<int> holes;            // placeholder index of each hole
+    std::vector<bool> verb_hole;       // hole must be a verb-table entry
     std::string tmpl;                  // Korean template
     int specificity = 0;               // total literal bytes; higher first
 };
@@ -65,7 +74,11 @@ public:
     // Parse one catalog file's text. Returns number of entries added.
     // `nouns` selects the noun table (exact, case-insensitive lookups used
     // to translate captured fragments) instead of the message table.
-    int load(const std::string &text, bool nouns = false);
+    enum class table { messages, nouns, verbs };
+    int load(const std::string &text, table t = table::messages);
+    // Back-compat: nouns=true loads the noun table.
+    int load(const std::string &text, bool nouns)
+    { return load(text, nouns ? table::nouns : table::messages); }
 
     // Translate a full message. Returns the input unchanged on no match.
     std::string translate(const std::string &msg) const;
@@ -76,11 +89,15 @@ public:
 
     size_t size() const { return exact.size() + patterns.size(); }
     size_t noun_count() const { return nouns_.size(); }
+    size_t verb_count() const { return verbs_.size(); }
+    bool is_verb(const std::string &s) const;
     void clear();
 
 private:
     bool match(const Pattern &p, const std::string &s,
                std::vector<std::string> &caps) const;
+    bool match_from(const Pattern &p, const std::string &s, size_t pos,
+                    size_t hole, std::vector<std::string> &caps) const;
     std::string expand(const Pattern &p,
                        const std::vector<std::string> &caps, int depth) const;
     std::string translate_impl(const std::string &msg, int depth) const;
@@ -92,6 +109,7 @@ private:
     std::map<unsigned char, std::vector<size_t>> by_first;
     std::vector<size_t> leading;
     std::unordered_map<std::string, std::string> nouns_; // lowercased key
+    std::unordered_map<std::string, std::string> verbs_; // exact key
     bool sorted = true;
     void reindex();
 };

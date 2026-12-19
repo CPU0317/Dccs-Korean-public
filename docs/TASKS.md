@@ -16,7 +16,8 @@
 5. [ ] `descript/ability.txt`, `gods.txt` — 재번역
 6. [ ] `strings/nouns-*.txt` — 명사 표 1,548개 (몬스터 684·아이템 249·지형 173·주문 413·신 29). 메시지보다 먼저 하면 빈칸이 한글로 채워짐
 7. [ ] `strings/messages-ui.txt`, `messages-travel.txt` — 처음 보게 되는 메시지부터
-8. [ ] 나머지 `strings/messages-*.txt`, `database/*`
+8. [ ] 전투: `strings/verbs-combat.txt`(121) → `messages-combat-core.txt`(54) — 형식은 AGENTS.md 4.2 "전투 메시지"
+9. [ ] 나머지 `strings/messages-*.txt`, `database/*`
 
 ### 요청 (Claude → ChatGPT)
 - 재번역·신규 항목에는 `#ko-verified: 0.35.0` 마커 필수 (AGENTS.md 4.1).
@@ -42,7 +43,8 @@
 
 ### 진행 예정
 1. [ ] APK 실기기 렌더링 확인 후 폰트 크기 기본값 조정
-2. [ ] 조합형 전투 메시지 소스 패치 (`attack.cc`, `melee-attack.cc`, `mon-message`)
+2. [x] 조합형 전투 메시지 — 소스 패치 없이 데이터로 해결 (이슈 #12): 엔진에 `{N:verb}` 칸·동사 표·`!` 강도 자동 처리 추가,
+      `reference/en/strings/verbs-combat.txt`(121) + `messages-combat-core.txt`(54) 생성 (`tools/extract_combat.py`)
 4. [ ] UI 문자열 훅: 메뉴 제목·프롬프트·상태창 (`menu.cc`, `output.cc`, `prompt.cc`)
 5. [ ] 아이템/몬스터 이름 조합 한글화 (`item-name.cc`, `mon-util.cc`)
 6. [ ] 영문 잔존 자동 탐지 (메시지 덤프 기반)
