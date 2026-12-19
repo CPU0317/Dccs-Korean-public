@@ -1,0 +1,272 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/messages-combat-core.txt
+%%%%
+#ko-verified: 0.35.0
+You {0:verb} {1}.
+
+{1}{0}.
+%%%%
+#ko-verified: 0.35.0
+You {0:verb} {1} with {2}.
+
+{2:으로} {1}{0}.
+%%%%
+#ko-verified: 0.35.0
+Your tendrils {0:verb} {1}.
+
+당신의 촉수가 {1}{0}.
+%%%%
+#ko-verified: 0.35.0
+{0} {1:verb} you.
+
+{0:이} 당신{1}.
+%%%%
+#ko-verified: 0.35.0
+{0} {1:verb} {2}.
+
+{0:이} {2}{1}.
+%%%%
+#ko-verified: 0.35.0
+{0} {1:verb} you with {2}.
+
+{0:이} {2:으로} 당신{1}.
+%%%%
+#ko-verified: 0.35.0
+{0} {1:verb} {2} with {3}.
+
+{0:이} {3:으로} {2}{1}.
+%%%%
+#ko-verified: 0.35.0
+{0} {1:verb} you from afar.
+
+{0:이} 멀리서 당신{1}.
+%%%%
+#ko-verified: 0.35.0
+{0} {1:verb} {2} from afar.
+
+{0:이} 멀리서 {2}{1}.
+%%%%
+#ko-verified: 0.35.0
+{0} {1:verb} you from afar with {2}.
+
+{0:이} 멀리서 {2:으로} 당신{1}.
+%%%%
+#ko-verified: 0.35.0
+{0} {1:verb} {2} from afar with {3}.
+
+{0:이} 멀리서 {3:으로} {2}{1}.
+%%%%
+#ko-verified: 0.35.0
+{0} stealthily {1:verb} you.
+
+{0:이} 몰래 당신{1}.
+%%%%
+#ko-verified: 0.35.0
+{0} stealthily {1:verb} {2}.
+
+{0:이} 몰래 {2}{1}.
+%%%%
+#ko-verified: 0.35.0
+You miss {0}.
+
+{0:을} 빗맞혔다.
+%%%%
+#ko-verified: 0.35.0
+You completely miss {0}.
+
+{0:을} 완전히 빗맞혔다.
+%%%%
+#ko-verified: 0.35.0
+You closely miss {0}.
+
+{0:을} 아슬아슬하게 빗맞혔다.
+%%%%
+#ko-verified: 0.35.0
+You barely miss {0}.
+
+{0:을} 간발의 차로 빗맞혔다.
+%%%%
+#ko-verified: 0.35.0
+You miss {0} with {1}.
+
+{1:으로} {0:을} 빗맞혔다.
+%%%%
+#ko-verified: 0.35.0
+{0} misses you.
+
+{0:이} 당신을 빗맞혔다.
+%%%%
+#ko-verified: 0.35.0
+{0} completely misses you.
+
+{0:이} 당신을 완전히 빗맞혔다.
+%%%%
+#ko-verified: 0.35.0
+{0} closely misses you.
+
+{0:이} 당신을 아슬아슬하게 빗맞혔다.
+%%%%
+#ko-verified: 0.35.0
+{0} barely misses you.
+
+{0:이} 당신을 간발의 차로 빗맞혔다.
+%%%%
+#ko-verified: 0.35.0
+{0} misses {1}.
+
+{0:이} {1:을} 빗맞혔다.
+%%%%
+#ko-verified: 0.35.0
+{0} completely misses {1}.
+
+{0:이} {1:을} 완전히 빗맞혔다.
+%%%%
+#ko-verified: 0.35.0
+{0} closely misses {1}.
+
+{0:이} {1:을} 아슬아슬하게 빗맞혔다.
+%%%%
+#ko-verified: 0.35.0
+{0} barely misses {1}.
+
+{0:이} {1:을} 간발의 차로 빗맞혔다.
+%%%%
+#ko-verified: 0.35.0
+You spit {0} like a pig.
+
+{0:을} 돼지처럼 꼬챙이에 꿰었다.
+%%%%
+#ko-verified: 0.35.0
+You skewer {0} like a kebab.
+
+{0:을} 꼬치구이처럼 꿰뚫었다.
+%%%%
+#ko-verified: 0.35.0
+You stick {0} like a pincushion.
+
+{0:을} 바늘방석처럼 찔렀다.
+%%%%
+#ko-verified: 0.35.0
+You perforate {0} like a sieve.
+
+{0:을} 체처럼 구멍투성이로 만들었다.
+%%%%
+#ko-verified: 0.35.0
+You open {0} like a pillowcase.
+
+{0:을} 베갯잇처럼 갈라 젖혔다.
+%%%%
+#ko-verified: 0.35.0
+You slice {0} like a ripe choko.
+
+{0:을} 잘 익은 차요테처럼 저몄다.
+%%%%
+#ko-verified: 0.35.0
+You cut {0} into ribbons.
+
+{0:을} 리본처럼 갈가리 그었다.
+%%%%
+#ko-verified: 0.35.0
+You carve {0} like a ham.
+
+{0:을} 햄처럼 도려냈다.
+%%%%
+#ko-verified: 0.35.0
+You chop {0} into pieces.
+
+{0:을} 토막 내 버렸다.
+%%%%
+#ko-verified: 0.35.0
+You crush {0} like a grape.
+
+{0:을} 포도알처럼 으깼다.
+%%%%
+#ko-verified: 0.35.0
+You beat {0} like a drum.
+
+{0:을} 북처럼 두들겼다.
+%%%%
+#ko-verified: 0.35.0
+You hammer {0} like a gong.
+
+{0:을} 징처럼 내리쳤다.
+%%%%
+#ko-verified: 0.35.0
+You pound {0} like an anvil.
+
+{0:을} 모루처럼 두드렸다.
+%%%%
+#ko-verified: 0.35.0
+You flatten {0} like a pancake.
+
+{0:을} 팬케이크처럼 납작하게 만들었다.
+%%%%
+#ko-verified: 0.35.0
+You pound {0} into fine dust.
+
+{0:을} 두드려 고운 가루로 만들었다.
+%%%%
+#ko-verified: 0.35.0
+You pummel {0} like a punching bag.
+
+{0:을} 샌드백처럼 마구 두들겼다.
+%%%%
+#ko-verified: 0.35.0
+You squash {0} like an ant.
+
+{0:을} 개미처럼 짓눌렀다.
+%%%%
+#ko-verified: 0.35.0
+You spit {0} like the proverbial pig.
+
+{0:을} 속담 속 돼지처럼 꼬챙이에 꿰었다.
+%%%%
+#ko-verified: 0.35.0
+You attack {0}'s weak point.
+
+{0}의 약점을 공격했다.
+%%%%
+#ko-verified: 0.35.0
+You dice {0} like an onion.
+
+{0:을} 양파처럼 잘게 썰었다.
+%%%%
+#ko-verified: 0.35.0
+You fracture {0} into splinters.
+
+{0:을} 산산조각으로 으스러뜨렸다.
+%%%%
+#ko-verified: 0.35.0
+You carve {0} like the proverbial ham.
+
+{0:을} 속담 속 햄처럼 도려냈다.
+%%%%
+#ko-verified: 0.35.0
+You carve {0} like a turkey.
+
+{0:을} 칠면조처럼 도려냈다.
+%%%%
+#ko-verified: 0.35.0
+You shatter {0} into splinters.
+
+{0:을} 산산조각으로 박살 냈다.
+%%%%
+#ko-verified: 0.35.0
+You splatter {0} into a gooey mess.
+
+{0:을} 끈적한 곤죽으로 짓뭉갰다.
+%%%%
+#ko-verified: 0.35.0
+You thrash {0} mercilessly.
+
+{0:을} 무자비하게 마구 때렸다.
+%%%%
+#ko-verified: 0.35.0
+You squash {0} like the proverbial ant.
+
+{0:을} 속담 속 개미처럼 짓눌렀다.
+%%%%
+#ko-verified: 0.35.0
+You beat {0} into a bloody pulp.
+
+{0:을} 두들겨 피떡으로 만들었다.
+%%%%

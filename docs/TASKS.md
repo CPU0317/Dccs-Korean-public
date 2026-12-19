@@ -18,7 +18,7 @@
 1. [x] #7 설명 DB: 몬스터 `descript/monsters.txt` — 743/743 완료 (구 번역 172개 재검수 포함)
 2. [x] #8 설명 DB: 아이템·고유 아티팩트 — `items` 321/321, `unrand` 154/154, `unident` 7/7
 3. [x] #9 설명 DB: 주문·능력·신 — `spells` 411/411, `ability` 156/156, `gods` 82/82
-4. [ ] 전투: `strings/verbs-combat.txt`(121) → `messages-combat-core.txt`(54)
+4. [x] 전투: `strings/verbs-combat.txt` 121/121 → `messages-combat-core.txt` 54/54
 5. [ ] #10 첫 화면·이동 메시지 (`messages-ui`, `messages-travel`)
 6. [ ] #11 나머지 메시지(`messages-*`), 설명 DB 나머지(status·monstatus·mutations·features·…), 대사·도움말 DB(`database/*`)
 7. [ ] UI 문자열 훅: 메뉴 제목·프롬프트·상태창·캐릭터 생성 화면 (`menu.cc`, `output.cc`, `newgame.cc`)

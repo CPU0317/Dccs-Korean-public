@@ -1,0 +1,607 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/verbs-combat.txt
+%%%%
+#ko-verified: 0.35.0
+hit
+
+{을} 공격했다
+%%%%
+#ko-verified: 0.35.0
+clumsily bash
+
+{을} 어설프게 후려쳤다
+%%%%
+#ko-verified: 0.35.0
+puncture
+
+{을} 찔러 구멍을 냈다
+%%%%
+#ko-verified: 0.35.0
+impale
+
+{을} 꿰찔렀다
+%%%%
+#ko-verified: 0.35.0
+spit
+
+{을} 꼬챙이에 꿰었다
+%%%%
+#ko-verified: 0.35.0
+attack
+
+{을} 공격했다
+%%%%
+#ko-verified: 0.35.0
+slash
+
+{을} 베었다
+%%%%
+#ko-verified: 0.35.0
+slice
+
+{을} 저몄다
+%%%%
+#ko-verified: 0.35.0
+dice
+
+{을} 잘게 썰었다
+%%%%
+#ko-verified: 0.35.0
+fracture
+
+{을} 으스러뜨렸다
+%%%%
+#ko-verified: 0.35.0
+carve
+
+{을} 도려냈다
+%%%%
+#ko-verified: 0.35.0
+shave
+
+{을} 깎아 냈다
+%%%%
+#ko-verified: 0.35.0
+thump
+
+{을} 쿵 쳤다
+%%%%
+#ko-verified: 0.35.0
+sock
+
+{을} 갈겼다
+%%%%
+#ko-verified: 0.35.0
+bludgeon
+
+{을} 두들겨 팼다
+%%%%
+#ko-verified: 0.35.0
+shatter
+
+{을} 박살 냈다
+%%%%
+#ko-verified: 0.35.0
+splatter
+
+{을} 짓뭉갰다
+%%%%
+#ko-verified: 0.35.0
+flog
+
+{을} 채찍질했다
+%%%%
+#ko-verified: 0.35.0
+flagellate
+
+{을} 매질했다
+%%%%
+#ko-verified: 0.35.0
+thrash
+
+{을} 마구 때렸다
+%%%%
+#ko-verified: 0.35.0
+scratch
+
+{을} 할퀴었다
+%%%%
+#ko-verified: 0.35.0
+claw
+
+{을} 발톱으로 긁었다
+%%%%
+#ko-verified: 0.35.0
+mangle
+
+{을} 난도질했다
+%%%%
+#ko-verified: 0.35.0
+eviscerate
+
+{을} 무참히 갈랐다
+%%%%
+#ko-verified: 0.35.0
+tentacle-slap
+
+{을} 촉수로 후려쳤다
+%%%%
+#ko-verified: 0.35.0
+batter
+
+{을} 연타했다
+%%%%
+#ko-verified: 0.35.0
+punch
+
+{을} 주먹으로 쳤다
+%%%%
+#ko-verified: 0.35.0
+pummel
+
+{을} 마구 두들겼다
+%%%%
+#ko-verified: 0.35.0
+squash
+
+{을} 짓눌렀다
+%%%%
+#ko-verified: 0.35.0
+beat
+
+{을} 때렸다
+%%%%
+#ko-verified: 0.35.0
+skewer
+
+{을} 꿰뚫었다
+%%%%
+#ko-verified: 0.35.0
+stick
+
+{을} 찔렀다
+%%%%
+#ko-verified: 0.35.0
+perforate
+
+{을} 구멍투성이로 만들었다
+%%%%
+#ko-verified: 0.35.0
+open
+
+{을} 갈라 젖혔다
+%%%%
+#ko-verified: 0.35.0
+cut
+
+{을} 그었다
+%%%%
+#ko-verified: 0.35.0
+chop
+
+{을} 내리찍었다
+%%%%
+#ko-verified: 0.35.0
+crush
+
+{을} 으깼다
+%%%%
+#ko-verified: 0.35.0
+hammer
+
+{을} 내리쳤다
+%%%%
+#ko-verified: 0.35.0
+pound
+
+{을} 두드렸다
+%%%%
+#ko-verified: 0.35.0
+flatten
+
+{을} 납작하게 만들었다
+%%%%
+#ko-verified: 0.35.0
+pulverise
+
+{을} 가루로 만들었다
+%%%%
+#ko-verified: 0.35.0
+grab
+
+{을} 움켜잡았다
+%%%%
+#ko-verified: 0.35.0
+kick
+
+{을} 걷어찼다
+%%%%
+#ko-verified: 0.35.0
+headbutt
+
+{을} 머리로 들이받았다
+%%%%
+#ko-verified: 0.35.0
+peck
+
+{을} 쪼았다
+%%%%
+#ko-verified: 0.35.0
+tail-slap
+
+{을} 꼬리로 후려쳤다
+%%%%
+#ko-verified: 0.35.0
+bite
+
+{을} 물었다
+%%%%
+#ko-verified: 0.35.0
+pseudopods
+
+{을} 위족으로 쳤다
+%%%%
+#ko-verified: 0.35.0
+squeeze
+
+{을} 조였다
+%%%%
+#ko-verified: 0.35.0
+touch
+
+{을} 건드렸다
+%%%%
+#ko-verified: 0.35.0
+chomp
+
+{을} 덥석 물었다
+%%%%
+#ko-verified: 0.35.0
+whirl of blades
+
+{을} 칼날 회오리로 베었다
+%%%%
+#ko-verified: 0.35.0
+shroompunch
+
+{을} 버섯 주먹으로 쳤다
+%%%%
+#ko-verified: 0.35.0
+sting
+
+{을} 쏘았다
+%%%%
+#ko-verified: 0.35.0
+pierce
+
+{을} 꿰뚫었다
+%%%%
+#ko-verified: 0.35.0
+eel-slap
+
+{을} 장어로 후려쳤다
+%%%%
+#ko-verified: 0.35.0
+shred
+
+{을} 갈가리 찢었다
+%%%%
+#ko-verified: 0.35.0
+nip at
+
+{을} 깨물었다
+%%%%
+#ko-verified: 0.35.0
+gouge
+
+{을} 후벼 팠다
+%%%%
+#ko-verified: 0.35.0
+maul
+
+{을} 물어뜯었다
+%%%%
+#ko-verified: 0.35.0
+nip
+
+{을} 살짝 물었다
+%%%%
+#ko-verified: 0.35.0
+snap
+
+{을} 딱 물었다
+%%%%
+#ko-verified: 0.35.0
+release spores at
+
+에게 포자를 뿜었다
+%%%%
+#ko-verified: 0.35.0
+slap
+
+{을} 철썩 때렸다
+%%%%
+#ko-verified: 0.35.0
+smack
+
+{을} 후려갈겼다
+%%%%
+#ko-verified: 0.35.0
+body-slam
+
+{을} 몸으로 들이받았다
+%%%%
+#ko-verified: 0.35.0
+engulf
+
+{을} 집어삼켰다
+%%%%
+#ko-verified: 0.35.0
+gore
+
+{을} 뿔로 들이받았다
+%%%%
+#ko-verified: 0.35.0
+lash
+
+{을} 후려쳤다
+%%%%
+#ko-verified: 0.35.0
+swat
+
+{을} 철썩 쳤다
+%%%%
+#ko-verified: 0.35.0
+pounce on
+
+{을} 덮쳤다
+%%%%
+#ko-verified: 0.35.0
+buffet
+
+{을} 몰아쳤다
+%%%%
+#ko-verified: 0.35.0
+blast
+
+{을} 강타했다
+%%%%
+#ko-verified: 0.35.0
+flutter at
+
+에게 날개를 파닥거렸다
+%%%%
+#ko-verified: 0.35.0
+unfurl around
+
+{을} 휘감았다
+%%%%
+#ko-verified: 0.35.0
+read the riot act to
+
+에게 호통을 쳤다
+%%%%
+#ko-verified: 0.35.0
+hits
+
+{을} 공격했다
+%%%%
+#ko-verified: 0.35.0
+bites
+
+{을} 물었다
+%%%%
+#ko-verified: 0.35.0
+stings
+
+{을} 쏘았다
+%%%%
+#ko-verified: 0.35.0
+releases spores at
+
+에게 포자를 뿜었다
+%%%%
+#ko-verified: 0.35.0
+touches
+
+{을} 건드렸다
+%%%%
+#ko-verified: 0.35.0
+engulfs
+
+{을} 집어삼켰다
+%%%%
+#ko-verified: 0.35.0
+claws
+
+{을} 발톱으로 긁었다
+%%%%
+#ko-verified: 0.35.0
+pecks
+
+{을} 쪼았다
+%%%%
+#ko-verified: 0.35.0
+headbutts
+
+{을} 머리로 들이받았다
+%%%%
+#ko-verified: 0.35.0
+punches
+
+{을} 주먹으로 쳤다
+%%%%
+#ko-verified: 0.35.0
+kicks
+
+{을} 걷어찼다
+%%%%
+#ko-verified: 0.35.0
+tentacle-slaps
+
+{을} 촉수로 후려쳤다
+%%%%
+#ko-verified: 0.35.0
+tail-slaps
+
+{을} 꼬리로 후려쳤다
+%%%%
+#ko-verified: 0.35.0
+gores
+
+{을} 뿔로 들이받았다
+%%%%
+#ko-verified: 0.35.0
+constricts
+
+{을} 조였다
+%%%%
+#ko-verified: 0.35.0
+tramples
+
+{을} 짓밟았다
+%%%%
+#ko-verified: 0.35.0
+trunk-slaps
+
+{을} 코로 후려쳤다
+%%%%
+#ko-verified: 0.35.0
+pounces on
+
+{을} 덮쳤다
+%%%%
+#ko-verified: 0.35.0
+pokes
+
+{을} 쿡 찔렀다
+%%%%
+#ko-verified: 0.35.0
+prods
+
+{을} 쿡쿡 찔렀다
+%%%%
+#ko-verified: 0.35.0
+flogs
+
+{을} 채찍질했다
+%%%%
+#ko-verified: 0.35.0
+pounds
+
+{을} 두드렸다
+%%%%
+#ko-verified: 0.35.0
+slaps
+
+{을} 철썩 때렸다
+%%%%
+#ko-verified: 0.35.0
+tickles
+
+{을} 간지럽혔다
+%%%%
+#ko-verified: 0.35.0
+defenestrates
+
+{을} 창밖으로 내던졌다
+%%%%
+#ko-verified: 0.35.0
+sucker-punches
+
+{을} 기습적으로 주먹질했다
+%%%%
+#ko-verified: 0.35.0
+elbows
+
+{을} 팔꿈치로 쳤다
+%%%%
+#ko-verified: 0.35.0
+pinches
+
+{을} 꼬집었다
+%%%%
+#ko-verified: 0.35.0
+strangle-hugs
+
+{을} 숨 막히게 끌어안았다
+%%%%
+#ko-verified: 0.35.0
+squeezes
+
+{을} 조였다
+%%%%
+#ko-verified: 0.35.0
+teases
+
+{을} 놀렸다
+%%%%
+#ko-verified: 0.35.0
+eye-gouges
+
+에게 눈 찌르기를 했다
+%%%%
+#ko-verified: 0.35.0
+karate-kicks
+
+에게 가라테 발차기를 했다
+%%%%
+#ko-verified: 0.35.0
+headlocks
+
+에게 헤드록을 걸었다
+%%%%
+#ko-verified: 0.35.0
+wrestles
+
+{을} 메쳤다
+%%%%
+#ko-verified: 0.35.0
+trip-wires
+
+{을} 걸어 넘어뜨렸다
+%%%%
+#ko-verified: 0.35.0
+kneecaps
+
+에게 무릎치기를 했다
+%%%%
+#ko-verified: 0.35.0
+eviscerates
+
+{을} 무참히 갈랐다
+%%%%
+#ko-verified: 0.35.0
+bonks
+
+{을} 콩 쥐어박았다
+%%%%
+#ko-verified: 0.35.0
+clobbers
+
+{을} 흠씬 두들겼다
+%%%%
+#ko-verified: 0.35.0
+punts
+
+{을} 뻥 걷어찼다
+%%%%
+#ko-verified: 0.35.0
+thumps
+
+{을} 쿵 쳤다
+%%%%
+#ko-verified: 0.35.0
+buffets
+
+{을} 몰아쳤다
+%%%%
+#ko-verified: 0.35.0
+strangles
+
+{을} 목 졸랐다
+%%%%
+#ko-verified: 0.35.0
+smacks
+
+{을} 후려갈겼다
+%%%%
