@@ -3,8 +3,8 @@
 > 자동 생성 파일 — `tools/coverage.py`가 만든다. 직접 수정하지 말 것.
 
 - 대상 항목: **10787**개 / 영문 단어 수 **209,872**
-- 완료(ok): **9511** (88.2%) — 단어 기준 85.2%
-- 재번역 필요(stale): 0 / 미번역(missing): 1223 / 영문 잔존(untranslated): 53
+- 완료(ok): **9794** (90.8%) — 단어 기준 86.4%
+- 재번역 필요(stale): 0 / 미번역(missing): 940 / 영문 잔존(untranslated): 53
 
 | 파일 | 항목 | ok | stale | missing | 영문잔존 | 고아 | 미완료 단어 |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -22,7 +22,7 @@
 | database/monflee.txt | 1 | 0 | 0 | 1 | 0 | 0 | 24 |
 | database/monname.txt | 52 | 0 | 0 | 52 | 0 | 0 | 921 |
 | database/monspeak.txt | 735 | 734 | 0 | 0 | 1 | 0 | 6 |
-| database/monspell.txt | 283 | 0 | 0 | 283 | 0 | 0 | 2,439 |
+| database/monspell.txt | 283 | 283 | 0 | 0 | 0 | 0 | 0 |
 | database/montitle.txt | 88 | 0 | 0 | 88 | 0 | 0 | 343 |
 | database/rand_all.txt | 18 | 0 | 0 | 18 | 0 | 0 | 757 |
 | database/rand_arm.txt | 19 | 0 | 0 | 19 | 0 | 0 | 789 |

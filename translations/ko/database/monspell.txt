@@ -1,0 +1,1651 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/database/monspell.txt
+%%%%
+#ko-verified: 0.35.0
+Airstrike cast
+
+@The_monster@{이} 팔을 크게 원을 그리며 휘두른다.
+%%%%
+#ko-verified: 0.35.0
+unseen Airstrike cast
+
+바람 부는 소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+Blinkbolt cast
+
+@The_monster@{이} 살아 있는 번개가 되어 터져 나온다!
+%%%%
+#ko-verified: 0.35.0
+unseen Blinkbolt cast
+
+살아 있는 번개가 터져 나오며 모습을 드러낸다!
+%%%%
+#ko-verified: 0.35.0
+branch summon cast prefix
+
+@The_monster@{이} 다음 장소의 생물들을 불러낸다:
+%%%%
+#ko-verified: 0.35.0
+Call Lost Souls cast
+
+@The_monster@{이} 안식하지 못한 영혼들을 손짓해 부른다!
+%%%%
+#ko-verified: 0.35.0
+Call of Chaos cast
+
+@The_monster@{이} 혼돈의 힘을 부른다!
+%%%%
+#ko-verified: 0.35.0
+unseen Call of Chaos cast
+
+@The_something@{이} 혼돈의 힘을 부른다!
+%%%%
+#ko-verified: 0.35.0
+Call Down Lightning cast
+
+@the_monster_possessive@ 장치에서 전기가 탁탁 튄다.
+%%%%
+#ko-verified: 0.35.0
+Cantrip cast
+
+@The_monster@{이} 간단한 주문을 외지만 아무 일도 일어나지 않는다.
+
+@The_monster@{이} 간단한 주문을 외기 시작하다가 주문을 까먹는다!
+
+@The_monster@{이} 간단한 주문을 잘못 외운다.
+
+@The_monster@{이} 잠시 더 용감해 보인다.
+
+@The_monster@{이} 잠시 힘을 얻은 것 같다.
+
+@The_monster@{이} 잠시 흡족해 보인다.
+%%%%
+#ko-verified: 0.35.0
+Conjure Living Spells cast
+
+@The_monster@{이} 살아 있는 주문들을 한바탕 터뜨린다!
+%%%%
+#ko-verified: 0.35.0
+Creeping Frost cast
+
+@The_monster@{이} 벽에서 얼어붙는 냉기를 불러낸다.
+%%%%
+#ko-verified: 0.35.0
+Cleansing Flame cast
+
+@The_monster@{이} 정화의 불꽃을 터뜨린다!
+%%%%
+#ko-verified: 0.35.0
+Divine Armament cast
+
+@The_monster@{이} @My_God@께 무기를 내려 달라고 간청한다.
+%%%%
+#ko-verified: 0.35.0
+Druid's Call cast
+
+@The_monster@{이} 야생의 짐승들을 부른다!
+%%%%
+#ko-verified: 0.35.0
+Eruption cast
+
+@The_monster@{이} @target@ 아래의 땅을 찢어발긴다!
+%%%%
+#ko-verified: 0.35.0
+Grasping Roots cast
+
+@The_monster@{이} 땅속의 뿌리들에게 손을 뻗는다.
+%%%%
+#ko-verified: 0.35.0
+Grasping Roots natural cast
+
+@The_monster@{이} @target@ 아래로 뿌리를 뻗는다!
+%%%%
+#ko-verified: 0.35.0
+Harpoon Shot cast
+
+@The_monster@{이} @target@{을} 향해 작살을 쏜다.
+%%%%
+#ko-verified: 0.35.0
+Hellfire Court cast
+
+@The_monster@{이} 수하들을 불러낸다.
+%%%%
+#ko-verified: 0.35.0
+Hellfire Mortar cast
+
+@The_monster@{이} @target@{을} 향해 마그마 급류를 쏘아 보낸다.
+%%%%
+#ko-verified: 0.35.0
+Hoarfrost Bullet cast
+
+@The_monster@{이} 얼음 파편을 일제히 발사한다.
+%%%%
+#ko-verified: 0.35.0
+Hoarfrost Bullet cast finale
+
+@The_monster@{이} 날카로운 굉음과 함께 남은 몸뚱이를 @target@{을} 향해 쏘아 보낸다.
+%%%%
+#ko-verified: 0.35.0
+Holy Flames cast
+
+@The_monster@{이} 축복받은 불꽃을 불러낸다!
+%%%%
+#ko-verified: 0.35.0
+unseen Holy Flames cast
+
+축복받은 불꽃이 솟아난다!
+%%%%
+#ko-verified: 0.35.0
+Launch Bomblet cast
+
+@The_monster@{이} 소형 폭탄을 쏘아 올린다.
+%%%%
+#ko-verified: 0.35.0
+Legendary Destruction cast
+
+@Major Destruction cast@
+%%%%
+#ko-verified: 0.35.0
+Major Destruction cast
+
+@The_monster@{이} @possessive_God@의 이름으로 파괴의 힘을 불러낸다!
+%%%%
+#ko-verified: 0.35.0
+Orb of Destruction orb spider cast
+
+@The_monster@{이} 빛나는 에너지 구체를 엮어 낸다.
+%%%%
+#ko-verified: 0.35.0
+Orb of Destruction cast
+
+@The_monster@{이} 빛나는 구체를 만들어 낸다.
+
+@The_monster@{이} 순수한 마법의 구체를 만들어 낸다.
+
+@The_monster@{이} 파괴 마법 구체를 쏘아 보낸다.
+%%%%
+#ko-verified: 0.35.0
+unseen Orb of Destruction cast
+
+@The_something@{이} 빛나는 구체를 만들어 낸다.
+%%%%
+#ko-verified: 0.35.0
+Phantom Blitz cast
+
+@The_monster@{이} 환영을 엮어 @target@{을} 향해 쏘아 보낸다.
+%%%%
+#ko-verified: 0.35.0
+unseen Phantom Blitz cast
+
+@The_something@{이} 환영을 엮어 쏘아 보낸다!
+%%%%
+#ko-verified: 0.35.0
+Phantom Mirror cast
+
+@The_monster@{이} 환영을 엮어 낸다.
+%%%%
+#ko-verified: 0.35.0
+Pyroclastic Surge cast
+
+@The_monster@{이} 용암에서 불길을 뿜어 올린다!
+%%%%
+#ko-verified: 0.35.0
+Shadow Shot cast
+
+@The_monster@{이} @target@{을} 향해 쏜다.
+%%%%
+#ko-verified: 0.35.0
+Siphon Essence cast
+
+@The_monster@{이} 주변의 영혼들을 자기 안으로 빨아들인다!
+%%%%
+#ko-verified: 0.35.0
+Symbol of Torment cast
+
+@The_monster@{이} 어둠의 힘을 부른다!
+%%%%
+#ko-verified: 0.35.0
+unseen Symbol of Torment cast
+
+@The_something@{이} 어둠의 힘을 부른다!
+%%%%
+#ko-verified: 0.35.0
+Sheza's Dance cast
+
+@The_monster@{이} 무기들을 전장으로 날려 보낸다!
+
+@The_monster@{이} 손짓하자 무기들이 공중으로 떠오른다!
+%%%%
+#ko-verified: 0.35.0
+Sojourning Bolt cast
+
+@The_monster@{이} @target@{을} 향해 시공간의 균열을 내뿜는다.
+%%%%
+#ko-verified: 0.35.0
+Sticks to Snakes cast
+
+@The_monster@{이} 나뭇가지 두 개를 떨어뜨리자 둘 다 꿈틀거리며 살아난다!
+%%%%
+#ko-verified: 0.35.0
+Sticky Flame cast
+
+@The_monster@{이} @target@에게 액체 불을 뿌린다.
+%%%%
+#ko-verified: 0.35.0
+Stunning Burst cast
+
+@The_monster@{이} @target@{을} 향해 전기를 터뜨린다.
+%%%%
+#ko-verified: 0.35.0
+Summon Illusion cast
+
+@The_monster@{이} 환영을 엮어 낸다.
+
+@The_monster@{이} 아른거린다.
+%%%%
+#ko-verified: 0.35.0
+unseen Summon Illusion cast
+
+무언가가 환영을 엮어 낸다!
+%%%%
+#ko-verified: 0.35.0
+Throw Bolas cast
+
+@The_monster@{이} @target@{을} 향해 볼라스를 던진다.
+%%%%
+#ko-verified: 0.35.0
+Throw Klown Pie cast
+
+@The_monster@{이} @target@에게 사정없이 파이를 던진다!
+%%%%
+#ko-verified: 0.35.0
+Vhi's Electrolunge cast
+
+@The_monster@{이} 전기가 탁탁 튀는 소리와 함께 돌진한다.
+%%%%
+#ko-verified: 0.35.0
+Wind Blast cast
+
+@The_monster@{이} 거센 돌풍을 일으킨다!
+%%%%
+#ko-verified: 0.35.0
+Word of Recall cast
+
+@The_monster@{이} 소환의 말을 읊기 시작한다!
+%%%%
+#ko-verified: 0.35.0
+Siren Song cast
+
+__NONE
+%%%%
+#ko-verified: 0.35.0
+Avatar Song cast
+
+__NONE
+%%%%
+#ko-verified: 0.35.0
+Seal Doors cast
+
+__NONE
+%%%%
+#ko-verified: 0.35.0
+_unseen_breath_cast_
+
+포효 소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+_unseen_spit_cast_
+
+침 뱉는 소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+Spit Acid cast
+
+@The_monster@{이} @target@{을} 향해 산을 뱉는다.
+%%%%
+#ko-verified: 0.35.0
+unseen Spit Acid cast
+
+@_unseen_spit_cast_@
+%%%%
+#ko-verified: 0.35.0
+Acid Splash cast
+
+@The_monster@{이} @target@{을} 향해 산을 뱉는다.
+%%%%
+#ko-verified: 0.35.0
+unseen Acid Splash cast
+
+@_unseen_spit_cast_@
+%%%%
+#ko-verified: 0.35.0
+Battlecry cast
+
+@The_monster@{이} 전투의 함성을 내지른다!
+%%%%
+#ko-verified: 0.35.0
+Bolt of Draining natural cast
+
+@The_monster@{이} @target@{을} 향해 @beam@{을} 내뿜는다.
+%%%%
+#ko-verified: 0.35.0
+Cold Breath cast
+
+@The_monster@{이} @target@{을} 향해 @beam@{을} 내뿜는다.
+%%%%
+#ko-verified: 0.35.0
+unseen Cold Breath cast
+
+@_unseen_breath_cast_@
+%%%%
+#ko-verified: 0.35.0
+Chilling Breath cast
+
+@The_monster@{이} @target@{을} 향해 @beam@{을} 내뿜는다.
+%%%%
+#ko-verified: 0.35.0
+unseen Chilling Breath cast
+
+@_unseen_breath_cast_@
+%%%%
+#ko-verified: 0.35.0
+Electrical Bolt cast
+
+@The_monster@{이} @target@{을} 향해 @beam@ 줄기를 쏜다!
+%%%%
+#ko-verified: 0.35.0
+Ensnare natural cast
+
+@The_monster@{이} 끈적한 거미줄을 한 가닥 뿜어낸다.
+%%%%
+#ko-verified: 0.35.0
+unseen Ensnare natural cast
+
+허공에서 끈적한 거미줄 한 가닥이 뿜어져 나온다.
+%%%%
+#ko-verified: 0.35.0
+Fire Breath cast
+
+@The_monster@{이} @target@{을} 향해 @beam@{을} 내뿜는다.
+%%%%
+#ko-verified: 0.35.0
+unseen Fire Breath cast
+
+@_unseen_breath_cast_@
+%%%%
+#ko-verified: 0.35.0
+Freeze cast
+
+@The_monster@{이} @target@{을} 얼린다.
+%%%%
+#ko-verified: 0.35.0
+Lightning Bolt natural cast
+
+@The_monster@{이} @target@{을} 향해 @beam@{을} 내뿜는다.
+%%%%
+#ko-verified: 0.35.0
+Petrifying Cloud cast
+
+@The_monster@{이} @target@{을} 향해 석화시키는 먼지를 내뿜는다.
+%%%%
+#ko-verified: 0.35.0
+Poisonous Cloud natural cast
+
+@The_monster@{이} @target@{을} 향해 @beam@{을} 내뿜는다.
+%%%%
+#ko-verified: 0.35.0
+Quicksilver Bolt natural cast
+
+@The_monster@{이} @target@{을} 향해 @beam@{을} 내뿜는다.
+%%%%
+#ko-verified: 0.35.0
+Searing Breath cast
+
+@The_monster@{이} @target@{을} 향해 @beam@{을} 내뿜는다.
+%%%%
+#ko-verified: 0.35.0
+unseen Searing Breath cast
+
+@_unseen_breath_cast_@
+%%%%
+#ko-verified: 0.35.0
+Slug Dart cast
+
+@The_monster@{이} @target@{을} 향해 침을 쏜다.
+%%%%
+#ko-verified: 0.35.0
+Spit Lava cast
+
+@The_monster@{이} @target@{을} 향해 용암을 뱉는다.
+%%%%
+#ko-verified: 0.35.0
+Spit Poison cast
+
+@The_monster@{이} @target@{을} 향해 독을 뱉는다.
+%%%%
+#ko-verified: 0.35.0
+unseen Spit Poison cast
+
+@_unseen_spit_cast_@
+%%%%
+#ko-verified: 0.35.0
+Splinterspray cast
+
+@The_monster@{이} @target@{을} 향해 @beam@{을} 흩뿌린다.
+%%%%
+#ko-verified: 0.35.0
+Steam Ball natural cast
+
+@The_monster@{이} @target@{을} 향해 @beam@{을} 내뿜는다.
+%%%%
+#ko-verified: 0.35.0
+Paralysis Gaze cast
+
+@The_monster@{이} @target@{을} 꿰뚫듯이 응시한다!
+%%%%
+#ko-verified: 0.35.0
+Volley of Thorns cast
+
+@The_monster@{이} @target@{을} 향해 가시를 일제히 쏜다.
+%%%%
+#ko-verified: 0.35.0
+Warning Cry cast
+
+@The_monster@{이} 경고의 울음을 울부짖는다!
+%%%%
+#ko-verified: 0.35.0
+unseen Warning Cry cast
+
+커다란 경고의 울음소리가 들린다!
+%%%%
+#ko-verified: 0.35.0
+Weakening Gaze cast
+
+@The_monster@{이} @target@{을} 매섭게 꿰뚫어 본다!
+%%%%
+#ko-verified: 0.35.0
+Woodweal cast
+
+@The_monster@{이} 나무를 만져 그 생명력을 끌어온다.
+%%%%
+#ko-verified: 0.35.0
+Seismic Stomp cast
+
+@The_monster@{이} 무거운 발을 쿵쿵 구른다.
+%%%%
+#ko-verified: 0.35.0
+Hurl Torchlight cast
+
+@The_monster@{이} 검은 횃불을 치켜든다.
+%%%%
+#ko-verified: 0.35.0
+Landbreaker natural cast
+
+@The_monster@{이} 발걸음으로 땅을 부순다.
+%%%%
+#ko-verified: 0.35.0
+Ensnare Arachne cast
+
+@The_monster@{이} @target@{을} 향해 지팡이를 겨누고 거미줄 줄기를 쏜다.
+
+@The_monster_possessive@ 지팡이에서 거미줄 줄기가 뿜어져 나온다.
+%%%%
+#ko-verified: 0.35.0
+unseen Ensnare Arachne cast
+
+허공에서 거미줄 줄기가 뿜어져 나온다.
+%%%%
+#ko-verified: 0.35.0
+March of Sorrows Boris cast
+
+@The_monster@{이} 희생자들의 슬픔을 [내던진다|쏟아 낸다].
+
+w:5
+@The_monster@{이} 희생자들의 [비탄|고통]{을} 펼쳐 놓는다.
+%%%%
+#ko-verified: 0.35.0
+Doomsaying Cassandra cast
+
+@The_monster@{이} 말한다. "당신의 미래를 봤어요, @player_name@! 직접 보게 되기 전에 돌아가요!"
+%%%%
+#ko-verified: 0.35.0
+Cantrip Dissolution cast
+
+@The_monster@{이} 곁에 없는 신에게 꾸르륵거린다.
+
+@The_monster@{이} 슬프게 흔들흔들한다.
+
+@The_monster@{이} 정처 없이 출렁거린다.
+
+@The_monster@{이} 말한다. "내 슬픔과 하나가 되어라!"
+
+w:1
+@The_monster@{이} 묻는다. "@My_God@이시여, 어찌하여 저를 버리셨나이까?"
+%%%%
+#ko-verified: 0.35.0
+Summon Eyeballs Dissolution cast
+
+@The_monster@{이} 동료 슬라임들을 부르며 깊게 꾸르륵거린다.
+
+@The_monster@{이} 말한다. "@My_God@께서는 모든 것을 보신다!"
+%%%%
+#ko-verified: 0.35.0
+Dissolution cast
+
+@The_monster@{이} 깊게 꾸르륵거린다.
+%%%%
+#ko-verified: 0.35.0
+Frances cast
+
+@The_monster@{이} 끔찍한 언어로 중얼거린다.
+
+@The_monster@{이} 알아들을 수 없는 말을 속삭인다.
+
+@The_monster@{이} 악마의 입에서 나온 구절을 읊조린다.
+
+@The_monster@{이} 힘의 말을 외친다!
+%%%%
+#ko-verified: 0.35.0
+Cantrip Gastronok cast
+
+@The_monster@{이} 즐겁게 보글거린다.
+
+VISUAL:@The_monster@{이} 눈부신 체리 분홍빛으로 빛난다.
+
+VISUAL:@The_monster@{이} 미친 듯이 흔들거린다.
+
+VISUAL:@The_monster_possessive@ 눈자루가 길게 늘어났다가 원래 크기로 돌아온다.
+
+몸이 흔들거린다.
+
+몸에 살짝 초록빛이 돈다.
+
+잠깐 몸이 굼떠진 느낌이 든다.
+
+갑자기, 잠깐이지만 소금이 싫어진다.
+
+w:5
+있지도 않은 눈자루를 빙빙 돌리고 싶은 충동이 갑자기 든다.
+%%%%
+#ko-verified: 0.35.0
+Gastronok cast targeted
+
+@The_monster@{이} @target@{을} 바라보며 주문을 읊조린다.
+
+@The_monster@{이} @target@{을} 바라보며 이상한 말을 웅얼거린다.
+
+@The_monster@{이} @target@에게 주문을 건다.
+%%%%
+#ko-verified: 0.35.0
+Gastronok cast
+
+@The_monster_possessive@ 눈자루가 떨리며 이상한 말을 웅얼거린다.
+
+@The_monster@{이} 계속 흔들거리며 주문을 읊조린다.
+
+@The_monster@{이} 이상한 말을 웅얼거린다.
+
+@The_monster@{이} 주문을 건다.
+%%%%
+#ko-verified: 0.35.0
+Geryon cast
+
+@The_monster@{이} 거대한 은 뿔나팔을 분다.
+%%%%
+#ko-verified: 0.35.0
+unseen Geryon cast
+
+기묘하고 구슬픈 소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+Antimagic Gaze Goji cast
+
+{{
+if you.see_invisible() then
+    return "@The_monster@의 탈것이 당신을 응시한다."
+else
+    return "@The_monster@{이} 탈것에 박차를 가한다."
+end
+}}
+%%%%
+#ko-verified: 0.35.0
+Smiting Jeremiah cast
+
+@The_monster@{이} 뒤틀린 울음을 내지른다.
+
+@The_monster@{이} 혀 꼬인 기도를 웅얼거린다.
+
+VISUAL:@The_monster@{이} 애원하듯 두 팔을 치켜든다.
+
+@The_monster@{이} 외친다. "두려운 주인이시여, 저를 지켜 주소서!"
+
+@The_monster@{이} 외친다. "오 무시무시한 분이여, 제 적을 멸하소서!"
+%%%%
+#ko-verified: 0.35.0
+Mennas cast
+
+VISUAL:@The_monster@{이} 다급하게 손짓한다.
+%%%%
+#ko-verified: 0.35.0
+Vanquished Vanguard Nergalle cast
+
+@The_monster@{이} 외친다. "@orc name@, @orc name@, @orc name@, 내게로!"
+
+@The_monster@{이} 외친다. "망령들이여! 너희가 일군 고향을 위해 싸워라!"
+%%%%
+#ko-verified: 0.35.0
+Primal Wave Norris cast
+
+@The_monster@{이} 삶 너머의 무언가에게 @target@{을} 상대할 도움을 청한다.
+
+@The_monster@{이} 죽음 저편의 무언가의 분노를 @target@에게 차분히 불러온다.
+
+@The_monster@{이} @target@에게 평화가 닿기를 우주에 기도한다.
+%%%%
+#ko-verified: 0.35.0
+Antimagic Gaze Norris cast
+
+@the_monster_possessive@ 파도 아래의 신비로운 무언가가 갑자기 @target@{을} 응시한다.
+
+@The_monster_possessive@ 눈이 일렁이며 저편의 환영으로 @target@{을} 압도한다.
+%%%%
+#ko-verified: 0.35.0
+Roxanne cast
+
+@sphinx cast@
+%%%%
+#ko-verified: 0.35.0
+silent Berserker Rage Rupert cast
+
+@The_monster@{이} 분노에 휩싸인다!
+%%%%
+#ko-verified: 0.35.0
+Berserker Rage Rupert cast
+
+@The_monster@{이} 미친 듯이 포효하며 분노에 휩싸인다!
+%%%%
+#ko-verified: 0.35.0
+Rupert cast targeted
+
+@The_monster@{이} @target@{을} 향해 사납게 포효한다.
+
+@The_monster@{이} @target@{을} 향해 큰 소리로 고함친다.
+%%%%
+#ko-verified: 0.35.0
+Vv cast
+
+VISUAL:@The_monster@{이} 날카롭게 손짓한다.
+
+VISUAL:@The_monster@{이} 발을 쿵 구른다.
+
+VISUAL:@The_monster@{이} 두 손바닥을 쾅 맞부딪친다.
+
+w:3
+VISUAL:@The_monster@{이} 정교하게 호를 그리는 동작을 한다.
+%%%%
+#ko-verified: 0.35.0
+unseen Vv cast
+
+바위가 바위를 치는 소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+Hellfire Mortar Wiglaf cast
+
+VISUAL:@The_monster@{이} 무기로 땅을 내리친다.
+
+@The_monster@{이} @foe@에게 외친다. "산의 피맛 좀 봐라!"
+
+@The_monster@{이} @foe@에게 포효한다. "진짜 대포가 어떤 건지 보여 주꾸마!"
+%%%%
+#ko-verified: 0.35.0
+Paralyse Xtahua cast
+
+@The_monster@{이} @target@{을} 향해 압도적으로 포효한다!
+
+@The_monster@{이} @target@{을} 향해 사납게 우레처럼 울부짖는다!
+%%%%
+#ko-verified: 0.35.0
+Touch of Paradox abyssal acolyte cast
+
+@The_monster@{이} @possessive_God@의 축복을 내려 달라고 빈다.
+
+@The_monster@{이} @possessive_God@의 이름으로 자비로운 찢김을 불러온다.
+%%%%
+#ko-verified: 0.35.0
+unseen Touch of Paradox abyssal acolyte cast
+
+@possessive_God@에게 바치는 기묘한 기도 소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+Phase Shift abyssal acolyte cast
+
+@The_monster@{이} 알 수 없는 찬송을 읊으며 격렬하게 일렁인다.
+
+@The_monster@{이} 기도 몇 마디를 웅얼거리더니 차원 사이로 더 깊이 미끄러져 들어간다.
+%%%%
+#ko-verified: 0.35.0
+basilisk cast targeted
+
+@floating eye cast targeted@
+%%%%
+#ko-verified: 0.35.0
+basilisk cast
+
+@floating eye cast@
+%%%%
+#ko-verified: 0.35.0
+bes kemwar cast
+
+@The_monster@{이} 몸을 비틀자 @target@ 안에서 무언가가 꿈틀거린다.
+%%%%
+#ko-verified: 0.35.0
+Airstrike blizzard demon cast
+
+@The_monster@{이} 얼음 같은 격렬함으로 후려친다.
+
+@The_monster@{이} 얼어붙은 번개로 손짓한다.
+
+@The_monster@{이} 팔을 꿈틀거리는 원을 그리며 휘두른다.
+%%%%
+#ko-verified: 0.35.0
+silent blizzard demon cast
+
+@The_monster@{이} 얼음 같은 격렬함으로 후려친다.
+
+@The_monster@{이} 얼어붙은 번개로 손짓한다.
+%%%%
+#ko-verified: 0.35.0
+blizzard demon cast
+
+@The_monster@{이} 우울한 악의로 탁탁 튄다.
+
+@The_monster@{이} 슬픔 어린 앙심으로 포효한다.
+%%%%
+#ko-verified: 0.35.0
+bombardier beetle cast
+
+@The_monster@{이} @target@{을} 향해 불붙는 액체를 뿌린다.
+%%%%
+#ko-verified: 0.35.0
+March of Sorrows bone dragon cast
+
+@The_monster@{이} @target@{을} 향해 [집단의 절망|끝없는 슬픔]{을} 내뿜는다.
+%%%%
+#ko-verified: 0.35.0
+brain worm cast
+
+@The_monster_possessive@ 불룩한 머리가 지끈거린다.
+
+@The_monster_possessive@ 지끈거리는 머리가 고동친다.
+%%%%
+#ko-verified: 0.35.0
+burial acolyte cast
+
+@The_monster@{이} 장송가를 [웅웅 읊조린다|낭송한다].
+%%%%
+#ko-verified: 0.35.0
+Battlecry cherub cast
+
+@The_monster@{이} 힘찬 찬송가를 부른다!
+%%%%
+#ko-verified: 0.35.0
+Beckoning Gale chonchon cast
+
+@The_monster@{이} @target@{을} 향해 날개를 퍼덕이며 주문을 읊조린다.
+
+w:5
+@The_monster@{이} 빙글빙글 돌며 @target@{을} 향해 끽끽 소리친다.
+%%%%
+#ko-verified: 0.35.0
+cognitogaunt cast
+
+@The_monster@{이} 격렬하게 깜박인다.
+%%%%
+#ko-verified: 0.35.0
+clockroach cast
+
+@The_monster@{이} 모래시계에서 @target@{을} 향해 모래를 뿌린다.
+%%%%
+#ko-verified: 0.35.0
+crystal echidna cast targeted
+
+@The_monster@{이} @target@{을} 향해 가시를 튕긴다.
+%%%%
+#ko-verified: 0.35.0
+Crystallising Shot crystal guardian cast
+
+@The_monster@{이} @target@{을} 향해 자기 몸의 파편을 쏜다.
+%%%%
+#ko-verified: 0.35.0
+culicivora cast targeted
+
+@The_monster@{이} @target@{을} 향해 찍찍거린다.
+%%%%
+#ko-verified: 0.35.0
+curse skull cast
+
+@The_monster@{이} 턱을 덜그럭거린다.
+%%%%
+#ko-verified: 0.35.0
+silent curse skull cast
+
+@The_monster@{이} 소리 없이 턱을 덜그럭거린다.
+%%%%
+#ko-verified: 0.35.0
+unseen curse skull cast
+
+이빨이 덜그럭거리는 소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+Minor Healing dryad cast
+
+@The_monster@{이} 자연의 생명력을 끌어온다.
+%%%%
+#ko-verified: 0.35.0
+dryad cast
+
+@The_monster@{이} 숲을 부른다.
+%%%%
+#ko-verified: 0.35.0
+eidolon cast targeted
+
+@The_monster@{이} @target@{을} 꿰뚫듯이 노려본다.
+%%%%
+#ko-verified: 0.35.0
+Lightning Bolt electric golem cast
+
+@The_monster@{이} @target@{을} 향해 @beam@{을} 던진다.
+%%%%
+#ko-verified: 0.35.0
+Primal Wave elemental wellspring cast
+
+@the_monster@{을} 뚫고 물줄기가 솟구친다!
+%%%%
+#ko-verified: 0.35.0
+Summon Water Elementals elemental wellspring cast
+
+@the_monster@에게서 물의 정령들이 쏟아져 나온다!
+%%%%
+#ko-verified: 0.35.0
+eye of draining cast
+
+@The_monster@{이} 히죽거리며 @target@{을} 응시한다.
+%%%%
+#ko-verified: 0.35.0
+flayed ghost cast
+
+@The_monster@{이} 고통에 찬 악의로 @foe@{을} 노려본다.
+
+@The_monster@{이} 울부짖는다. "내가 고통받은 만큼 고통받아라!"
+
+@The_monster@{이} 울부짖는다. "내가 느낀 걸 느껴 봐라!"
+%%%%
+#ko-verified: 0.35.0
+silent flayed ghost cast
+
+@The_monster@{이} 소리 없는 괴로움에 신음한다.
+
+@The_monster@{이} 고통에 찬 악의로 @foe@{을} 노려본다.
+%%%%
+#ko-verified: 0.35.0
+formless jellyfish cast
+
+@The_monster@{이} 섬뜩하게 아른거린다.
+%%%%
+#ko-verified: 0.35.0
+Summon Mortal Champion fravashi cast
+
+@The_monster@{이} 자신의 용사를 손짓해 부른다.
+%%%%
+#ko-verified: 0.35.0
+Stone Arrow gargoyle cast
+
+@The_monster@{이} @target@{을} 향해 @beam@{을} 던진다.
+%%%%
+#ko-verified: 0.35.0
+ghost moth cast
+
+@The_monster@{이} 주위를 둘러본다.
+%%%%
+#ko-verified: 0.35.0
+ghost moth cast targeted
+
+@The_monster@{이} @target@{을} 응시한다.
+%%%%
+#ko-verified: 0.35.0
+unseen ghost moth cast targeted
+
+무언가가 당신을 지켜보고 있는 느낌이 든다. @player_only@
+%%%%
+#ko-verified: 0.35.0
+glowing orange brain cast
+
+@The_monster@{이} 고동친다.
+%%%%
+#ko-verified: 0.35.0
+golden eye cast targeted
+
+@The_monster@{이} @target@{을} 향해 눈을 깜박인다.
+%%%%
+#ko-verified: 0.35.0
+guardian serpent cast targeted
+
+@The_monster@{이} 몸을 사리고 @target@{을} 향해 상체를 흔든다.
+
+@The_monster@{이} 꼬리로 @target@{을} 가리키며 손짓한다.
+
+w:3
+@The_monster@{이} 혀끝으로 복잡한 무늬를 그린다.
+%%%%
+#ko-verified: 0.35.0
+guardian serpent cast
+
+@The_monster@{이} 주문을 건다.
+%%%%
+#ko-verified: 0.35.0
+Fireball hell hog cast
+
+@The_monster@{이} @target@{을} 향해 @beam@{을} 내뿜는다.
+%%%%
+#ko-verified: 0.35.0
+Warp Space herald of the abyss cast
+
+@The_monster@{이} 엄숙하게 @target@에게 @possessive_God@의 진노를 불러온다!
+
+@The_monster@{이} @target@{을} 겨냥해 @possessive_God@에게 끔찍한 기도를 꾸르륵거린다!
+%%%%
+#ko-verified: 0.35.0
+Malign Gateway herald of the abyss cast
+
+@The_monster@{이} @possessive_God@의 이름으로 이계의 공포를 손짓해 부른다.
+
+@The_monster@{이} 무심하게 머나먼 차원들을 뒤얽는다.
+%%%%
+#ko-verified: 0.35.0
+Beckoning Gale hippogriff cast
+
+@The_monster@{이} @target@{을} 향해 날개를 퍼덕인다.
+%%%%
+#ko-verified: 0.35.0
+Warning Cry hippogriff cast
+
+@The_monster@{이} 날카롭게 경고의 울음을 운다!
+%%%%
+#ko-verified: 0.35.0
+unseen Warning Cry howler monkey cast
+
+엄청나게 우우거리고 울부짖는 소리가 들린다!
+%%%%
+#ko-verified: 0.35.0
+Warning Cry howler monkey cast
+
+@The_monster@{이} 믿을 수 없을 만큼 힘차게 우우거리며 울부짖는다!
+%%%%
+#ko-verified: 0.35.0
+Blink Range ironbound thunderhulk cast
+
+@the_monster_possessive@ 장치에서 기묘한 에너지가 탁탁 튄다.
+%%%%
+#ko-verified: 0.35.0
+kobold blastminer cast targeted
+
+@The_monster@{이} @target@{을} 향해 대포를 쏜다.
+%%%%
+#ko-verified: 0.35.0
+Awaken Flesh kobold fleshcrafter cast
+
+@The_monster@{이} 낄낄거리며 손짓한다.
+
+@The_monster@{이} 주문을 읊으며 몸을 비튼다.
+%%%%
+#ko-verified: 0.35.0
+Bolt of Flesh kobold fleshcrafter cast
+
+@The_monster@{이} @target@{을} 향해 살덩이의 물결을 엮어 보낸다.
+%%%%
+#ko-verified: 0.35.0
+laughing skull cast
+
+@The_monster@{이} 악의적으로 낄낄댄다.
+
+@The_monster@{이} 경멸하듯 지껄인다.
+
+@The_monster@{이} 사나운 웃음을 터뜨린다.
+%%%%
+#ko-verified: 0.35.0
+silent laughing skull cast
+
+@The_monster@{이} 소리 없이 비웃듯 낄낄댄다.
+
+@The_monster@{이} 신이 나서 격렬하게 덜그럭거린다.
+%%%%
+#ko-verified: 0.35.0
+unseen laughing skull cast
+
+악의적인 낄낄거림이 들린다.
+
+경멸 어린 지껄임이 들린다.
+%%%%
+#ko-verified: 0.35.0
+manticore cast
+
+@The_monster@{이} 꼬리를 휙 튕긴다.
+%%%%
+#ko-verified: 0.35.0
+Bolt of Magma molten gargoyle cast
+
+@The_monster@{이} @target@{을} 향해 마그마를 쏘아 보낸다!
+%%%%
+#ko-verified: 0.35.0
+Harpoon Shot mongrel wurm cast
+
+@The_monster@{이} @foe@{을} 겨냥해 작살을 토해 낸다.
+
+@The_monster@{이} 반쯤 무너지며 @foe@{을} 향해 작살을 콜록 토해 낸다.
+%%%%
+#ko-verified: 0.35.0
+Scorch mongrel wurm cast
+
+@The_monster@{이} 불길을 앞으로 내던지다 숨이 막힐 뻔한다.
+
+@The_monster@{이} 쉭쉭거리는 불길을 토해 낸다.
+%%%%
+#ko-verified: 0.35.0
+orange crystal statue cast
+
+@The_monster@{이} 반짝인다.
+%%%%
+#ko-verified: 0.35.0
+orange crystal statue cast targeted
+
+@The_monster@{이} @target@{을} 꿰뚫는 시선으로 응시한다.
+%%%%
+#ko-verified: 0.35.0
+orb of fire cast
+
+@The_monster@{이} 노랗게 빛난다.
+
+@The_monster@{이} 밝은 자홍색으로 빛난다.
+
+@The_monster@{이} 짙은 보라색으로 빛난다.
+
+@The_monster@{이} 붉게 빛난다.
+
+@The_monster@{이} 요란한 붉은빛을 내뿜는다.
+%%%%
+#ko-verified: 0.35.0
+orb of entropy cast
+
+w:20
+@The_monster@{이} [고동친다|진동한다].
+
+@The_monster@{이} 세상을 갉아먹는다.
+
+@The_monster@{이} 현실을 좀먹는다.
+
+@the_monster@ 주위의 존재가 썩어 간다.
+%%%%
+#ko-verified: 0.35.0
+orb of winter cast
+
+@The_monster@{이} 서리로 반짝인다.
+
+@The_monster@{이} 눈보라처럼 소용돌이친다.
+
+w:30
+@The_monster@{이} [얼음 같은 푸른빛으로|창백한 빛으로|사파이어색으로] 빛난다.
+%%%%
+#ko-verified: 0.35.0
+obsidian statue cast
+
+@The_monster_possessive@ 눈이 잠깐 빛난다.
+%%%%
+#ko-verified: 0.35.0
+Bolt of Fire ophan cast
+
+@The_monster@{이} 불의 정화하는 힘을 다스린다!
+%%%%
+#ko-verified: 0.35.0
+unseen Bolt of Fire ophan cast
+
+무언가가 불의 정화하는 힘을 다스린다!
+%%%%
+#ko-verified: 0.35.0
+Force Lance polterguardian cast
+
+@The_monster@{이} @target@{을} 향해 의지를 집중한다.
+%%%%
+#ko-verified: 0.35.0
+Ghostly Fireball revenant cast
+
+@The_monster@{이} 유령의 불꽃으로 후려친다.
+%%%%
+#ko-verified: 0.35.0
+Spectral Cloud revenant cast
+
+@The_monster@{이} @target@ 주위에 유령 안개를 불러낸다.
+%%%%
+#ko-verified: 0.35.0
+Dispel Undead revenant cast
+
+@The_monster@{이} @target@{을} 향해 격렬하게 손짓한다.
+%%%%
+#ko-verified: 0.35.0
+Blink Away revenant cast
+
+__NONE
+%%%%
+#ko-verified: 0.35.0
+Hurl Sludge roaming sludgefish cast
+
+@The_monster@{이} 콜록거리며 @target@{을} 향해 남는 진흙을 토해 낸다.
+
+@The_monster@{이} 정신을 집중해 @target@{을} 향해 독성 오물을 날린다.
+%%%%
+#ko-verified: 0.35.0
+Bolt of Antimagic roaming sludgefish cast
+
+@The_monster@{이} 신이 나서 몸을 꿈틀거리며 @target@{을} 향해 의지를 집중한다.
+
+@The_monster@{이} 굶주린 듯 보글거리며 @target@{을} 향해 순수한 반마법을 실체화한다.
+%%%%
+#ko-verified: 0.35.0
+silent Bolt of Antimagic roaming sludgefish cast
+
+@The_monster@{이} 굶주림에 몸을 꿈틀거리며 @target@{을} 향해 의지를 집중한다.
+%%%%
+#ko-verified: 0.35.0
+rusted inspector cast
+
+@The_monster@{이} @target@{을} 응시하며 열심히 딸깍거리고 윙윙거린다.
+
+@The_monster@{이} 악의 어린 일렁이는 호기심으로 @target@{을} 살핀다.
+
+@The_monster@{이} @target@{을} 노려보며 덜 자란 마법으로 [우르릉거린다|부르르 떤다].
+%%%%
+#ko-verified: 0.35.0
+silent rusted inspector cast
+
+@The_monster@{이} @target@{을} 응시하며 격렬하게 꿈틀거린다.
+
+@The_monster@{이} 악의 어린 일렁이는 호기심으로 @target@{을} 살핀다.
+
+@The_monster@{이} @target@{을} 노려보며 덜 자란 마법으로 부르르 떤다.
+%%%%
+#ko-verified: 0.35.0
+Battlecry satyr cast
+
+@The_monster@{이} 피리로 흥을 돋우는 선율을 연주한다!
+%%%%
+#ko-verified: 0.35.0
+Cause Fear satyr cast
+
+@The_monster@{이} 피리로 섬뜩한 선율을 연주한다!
+%%%%
+#ko-verified: 0.35.0
+Sleep satyr cast
+
+@The_monster@{이} 피리로 나른한 선율을 연주한다!
+%%%%
+#ko-verified: 0.35.0
+Murky Legion scrapshell chimera cast
+
+@The_monster@{이} 몸부림치며 더럽혀진 환영들을 풀어놓는다!
+
+@The_monster@의 부품들이 경련하며 더러운 영혼들이 실체화한다!
+
+@The_monster@{이} 세 겹으로 끽끽거리며 희생자들의 영혼을 불러낸다!
+%%%%
+#ko-verified: 0.35.0
+silent Murky Legion scrapshell chimera cast
+
+@The_monster@{이} 소리 없이 몸부림치며 더럽혀진 환영들을 풀어놓는다!
+
+@The_monster@의 부품들이 경련하며 더러운 영혼들이 실체화한다!
+%%%%
+#ko-verified: 0.35.0
+Injury Mirror screaming refraction cast
+
+@The_monster@{이} 비통한 괴로움으로 빛난다.
+
+@The_monster@{이} 찬란한 고통 속에 척추뼈를 덜그럭거린다.
+%%%%
+#ko-verified: 0.35.0
+Lee's Rapid Deconstruction screaming refraction cast
+
+@the_monster@의 메아리가 깜박이며 @target@{을} 향해 절망적으로 울부짖는다.
+%%%%
+#ko-verified: 0.35.0
+scrub nettle cast targeted
+
+@The_monster@{이} @target@{을} 향해 독가시를 쏜다.
+%%%%
+#ko-verified: 0.35.0
+Warning Cry seraph cast
+
+@The_monster@{이} 아군에게 경고를 외친다!
+%%%%
+#ko-verified: 0.35.0
+unseen Warning Cry seraph cast
+
+커다란 경고의 외침이 들린다!
+%%%%
+#ko-verified: 0.35.0
+Invisibility shadowghast cast
+
+@The_monster@{이} 어둠 속으로 스며든다.
+%%%%
+#ko-verified: 0.35.0
+Throw Icicle shard shrike cast
+
+@The_monster@{이} @target@{을} 향해 얼음 파편을 뱉는다.
+%%%%
+#ko-verified: 0.35.0
+Confuse sphinx marauder cast
+
+@The_monster@{이} 기묘한 언어로 [알쏭달쏭한|난해한] 수수께끼를 포효한다.
+%%%%
+#ko-verified: 0.35.0
+Vex sphinx marauder cast
+
+@The_monster@{이} 신비한 언어로 [풀 수 없는|말도 안 되는|진부한] 수수께끼를 날카롭게 외친다.
+%%%%
+#ko-verified: 0.35.0
+Smiting guardian sphinx cast
+
+@The_monster@{이} @target@{을} 향해 고대의 저주를 중얼거린다.
+%%%%
+#ko-verified: 0.35.0
+Paralysis guardian sphinx cast
+
+@The_monster@{이} [넋을 빼놓는|어리둥절하게 하는] 신비로운 수수께끼를 속삭인다.
+%%%%
+#ko-verified: 0.35.0
+sphinx cast
+
+@The_monster@{이} 이상한 말을 웅얼거린다.
+
+@The_monster@{이} 주문을 건다.
+%%%%
+#ko-verified: 0.35.0
+Electrical Bolt shock serpent cast
+
+@The_monster@{이} 전기 덩굴손을 방출한다.
+%%%%
+#ko-verified: 0.35.0
+Shadow Creatures strange machine cast
+
+VISUAL:그림자들이 @the_monster@의 표면 위를 스치더니 살아 움직이는 것 같다.
+%%%%
+#ko-verified: 0.35.0
+Summon Illusion strange machine cast
+
+VISUAL:@the_monster@ 위에서 춤추던 그림자들이 잔인하게 낯익은 모습으로 뭉친다.
+%%%%
+#ko-verified: 0.35.0
+sun moth cast
+
+@The_monster_possessive@ 날개가 사납게 퍼덕인다.
+%%%%
+#ko-verified: 0.35.0
+Brain Bite telencephalon cast
+
+@The_monster@{이} 불안정한 패턴으로 고동친다.
+
+@The_monster@{이} 어지럽게 고리를 그리며 돌고 일렁인다.
+%%%%
+#ko-verified: 0.35.0
+Call Down Lightning telencephalon cast
+
+@the_monster_possessive@ 마디들 위로 전기가 춤춘다.
+
+@The_monster@{이} 변덕스러운 신비의 에너지에 몸을 담근다.
+%%%%
+#ko-verified: 0.35.0
+Rebounding Blaze thermic dynamo cast
+
+@the_monster@에게서 거친 불의 소용돌이가 @target@{을} 향해 뿜어져 나온다.
+
+@The_monster@{이} 과충전되어 @target@{을} 향해 남는 열기를 방출한다.
+%%%%
+#ko-verified: 0.35.0
+Rebounding Chill thermic dynamo cast
+
+@the_monster@에게서 거친 얼음 소용돌이가 @target@{을} 향해 뿜어져 나온다.
+
+@The_monster@{이} 얼음이 넘쳐흘러 @target@{을} 향해 남는 냉기를 내뿜는다.
+%%%%
+#ko-verified: 0.35.0
+unseen thermic dynamo cast
+
+격렬하게 휘도는 소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+thorn hunter cast
+
+@The_monster@{이} 뿌리를 뻗는다.
+%%%%
+#ko-verified: 0.35.0
+thrashing horror cast
+
+@The_monster@{이} 격렬하게 요동친다!
+%%%%
+#ko-verified: 0.35.0
+undertaker cast targeted
+
+@The_monster@{이} @target@에게 손을 뻗는다.
+%%%%
+#ko-verified: 0.35.0
+Flashing Balestra undying armoury cast
+
+@the_monster@에게서 무기 하나가 튀어나와 @target@{을} 향해 찌른다!
+%%%%
+#ko-verified: 0.35.0
+Death Rattle ushabti cast
+
+@The_monster@{이} 흔들리며 덜그럭거린다.
+%%%%
+#ko-verified: 0.35.0
+Warning Cry ushabti cast
+
+@The_monster@{이} 귀청이 터질 듯 흔들리며 덜그럭거린다!
+%%%%
+#ko-verified: 0.35.0
+unseen Warning Cry ushabti cast
+
+귀청이 터질 듯한 덜그럭 소리가 들린다!
+%%%%
+#ko-verified: 0.35.0
+ushabti cast targeted
+
+@The_monster@{이} @target@{을} 향해 뻣뻣하게 손짓한다.
+%%%%
+#ko-verified: 0.35.0
+unseen Warning Cry vault sentinel cast
+
+뿔나팔을 크게 부는 소리가 들린다!
+%%%%
+#ko-verified: 0.35.0
+Warning Cry vault sentinel cast
+
+@The_monster@{이} 신호용 뿔나팔을 크게 분다!
+%%%%
+#ko-verified: 0.35.0
+Metal Splinters war gargoyle cast
+
+@The_monster@{이} @target@{을} 향해 @beam@{을} 날린다.
+%%%%
+#ko-verified: 0.35.0
+weeping skull cast
+
+@The_monster@{이} 울음을 [쏟아 낸다|터뜨린다].
+
+@The_monster_possessive@ 비참함이 [부글부글 넘친다|흘러넘친다].
+%%%%
+#ko-verified: 0.35.0
+silent weeping skull cast
+
+@The_monster_possessive@ 비참함이 [부글부글 넘친다|흘러넘친다].
+%%%%
+#ko-verified: 0.35.0
+unseen weeping skull cast
+
+울음을 쏟아 내는 소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+Airstrike wind drake cast
+
+@The_monster@{이} @target@{을} 향해 날개를 퍼덕인다.
+%%%%
+#ko-verified: 0.35.0
+Wind Blast wind drake cast
+
+@The_monster@{이} 거센 돌풍을 내뿜는다!
+%%%%
+#ko-verified: 0.35.0
+Corrupting Pulse wretched star cast
+
+@The_monster@{이} 이계의 빛으로 고동친다!
+%%%%
+#ko-verified: 0.35.0
+wretched star cast
+
+@The_monster@{이} 요동치며 빛난다.
+%%%%
+#ko-verified: 0.35.0
+Grave Claw vampire bloodprince cast
+
+@The_monster@{이} 손을 뻗는다.
+
+@The_monster@{이} 손가락을 딱 튕긴다.
+%%%%
+#ko-verified: 0.35.0
+Ravenous Swarm vampire bloodprince cast
+
+@The_monster@{이} 날개를 펼친다.
+
+@The_monster@{이} 두 팔을 활짝 벌린다.
+%%%%
+#ko-verified: 0.35.0
+Dominate Undead vampire bloodprince cast
+
+@The_monster@{이} 자신의 권위를 온전히 내리누른다.
+
+@The_monster@{이} 망자들에게 복종을 강요한다.
+
+@The_monster@{이} 속삭인다. "무릎 꿇어라."
+%%%%
+#ko-verified: 0.35.0
+Manifold Assault natural cast
+
+@The_monster@{이} 한꺼번에 여러 곳에 있는 것 같다.
+%%%%
+#ko-verified: 0.35.0
+Acid Ball nascent plasmodium cast
+
+@The_monster@{이} @target@{을} 향해 산을 찍 뿜는다.
+%%%%
+#ko-verified: 0.35.0
+angel cast targeted
+
+@The_monster@{이} @target@에게 @possessive_God@의 진노를 내린다.
+%%%%
+#ko-verified: 0.35.0
+crab cast targeted
+
+@The_monster@{이} @target@{을} 향해 @beam@{을} 내뿜는다.
+%%%%
+#ko-verified: 0.35.0
+dragon cast targeted
+
+@The_monster@{이} @target@{을} 향해 @beam@{을} 내뿜는다.
+%%%%
+#ko-verified: 0.35.0
+dragon cast
+
+@The_monster@{이} 포효한다!
+%%%%
+#ko-verified: 0.35.0
+unseen dragon cast
+
+포효 소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+drake cast targeted
+
+@dragon cast targeted@
+%%%%
+#ko-verified: 0.35.0
+floating eye cast targeted
+
+@The_monster@{이} @target@{을} 응시한다.
+%%%%
+#ko-verified: 0.35.0
+floating eye cast
+
+@The_monster@{이} 주위를 둘러본다.
+%%%%
+#ko-verified: 0.35.0
+unseen floating eye cast targeted
+
+무언가가 당신을 응시하는 느낌이 든다. @player_only@
+%%%%
+#ko-verified: 0.35.0
+living spell cast
+
+@The_monster@{이} 자기 자신을 @target@{을} 향해 시전한다.
+%%%%
+#ko-verified: 0.35.0
+raven cast
+
+@The_monster@{이} @foe_possessive@ 영혼을 들여다본다.
+%%%%
+#ko-verified: 0.35.0
+malmutate zykzyl cast
+
+@The_monster@{이} @foe_possessive@ 모습을 시기하며 부글부글 끓는다.
+%%%%
+#ko-verified: 0.35.0
+enfeeble zykzyl cast
+
+@The_monster@{이} 원한으로 흘러넘친다.
+%%%%
+#ko-verified: 0.35.0
+bolt of flesh zykzyl cast
+
+@The_monster@{이} 자기 몸 한 조각을 @target@{을} 향해 내던진다.
+%%%%
+#ko-verified: 0.35.0
+ostracise cast
+
+@The_monster@{이} 당신의 영혼을 얼어붙게 한다.
+%%%%
+#ko-verified: 0.35.0
+polymorphed wizard cast targeted
+
+@The_monster@{이} @target@에게 주문을 건다.
+%%%%
+#ko-verified: 0.35.0
+polymorphed wizard cast
+
+@The_monster@{이} 주문을 건다.
+%%%%
+#ko-verified: 0.35.0
+polymorphed unseen wizard cast
+
+이상하게 웅얼거리는 말소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+Haste Other priest cast
+
+@The_monster@{이} @possessive_God@께 @target@{을} 빠르게 해 달라고 간청한다.
+%%%%
+#ko-verified: 0.35.0
+Heal Other priest cast
+
+@The_monster@{이} @possessive_God@께 @target@{을} 치유해 달라고 간청한다.
+%%%%
+#ko-verified: 0.35.0
+Might Other priest cast
+
+@The_monster@{이} @possessive_God@께 @target@{을} 강하게 해 달라고 간청한다.
+%%%%
+#ko-verified: 0.35.0
+Malign Offering priest cast
+
+@The_monster@{이} 어두운 기도를 읊으며 @target@{을} 가리킨다.
+%%%%
+#ko-verified: 0.35.0
+Blink magical cast
+
+__NONE
+%%%%
+#ko-verified: 0.35.0
+priest cast targeted
+
+@The_monster@{이} @target@에게 @possessive_God@의 진노를 내린다.
+
+@The_monster@{이} @target@{을} 겨냥해 @possessive_God@께 이상한 기도를 웅얼거린다.
+
+@The_monster@{이} @target@{을} 상대하려 @possessive_God@의 도움을 청한다.
+%%%%
+#ko-verified: 0.35.0
+priest cast
+
+@The_monster@{이} @possessive_God@께 기도한다.
+
+@The_monster@{이} @possessive_God@께 이상한 기도를 웅얼거린다.
+
+@The_monster@{이} @possessive_God@께 기원을 읊는다.
+%%%%
+#ko-verified: 0.35.0
+unseen priest cast targeted
+
+@something@{이} @target@에게 @a_God@의 진노를 내리는 소리가 들린다.
+
+@something@{이} @target@{을} 겨냥해 @a_God@에게 이상한 기도를 웅얼거리는 소리가 들린다.
+
+@something@{이} @target@{을} 상대하려 @a_God@의 도움을 청하는 소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+unseen priest cast
+
+@a_God@에게 바치는 이상하게 웅얼거리는 기도 소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+non-humanoid wizard cast targeted
+
+@The_monster@{이} @target@{을} 노려보며 이상한 말을 웅얼거린다.
+
+@The_monster@{이} @target@에게 주문을 건다.
+%%%%
+#ko-verified: 0.35.0
+non-humanoid wizard cast
+
+@The_monster@{이} 이상한 말을 웅얼거린다.
+
+@The_monster@{이} 주문을 건다.
+%%%%
+#ko-verified: 0.35.0
+unseen non-humanoid wizard cast
+
+이상하게 웅얼거리는 말소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+wizard cast targeted
+
+@The_monster@{이} 주문을 읊으며 @target@{을} 향해 손짓한다.
+
+@The_monster@{이} @target@{을} 가리키며 이상한 말을 웅얼거린다.
+
+@The_monster@{이} @target@에게 주문을 건다.
+%%%%
+#ko-verified: 0.35.0
+wizard cast
+
+@The_monster@{이} 주문을 읊으며 마구 손짓한다.
+
+@The_monster@{이} 이상한 말을 웅얼거린다.
+
+@The_monster@{이} 주문을 건다.
+%%%%
+#ko-verified: 0.35.0
+unseen wizard cast
+
+이상하게 웅얼거리는 말소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+magical cast targeted
+
+@The_monster@{이} @target@{을} 향해 손짓한다.
+%%%%
+#ko-verified: 0.35.0
+magical cast
+
+@The_monster@{이} 손짓한다.
+%%%%
+#ko-verified: 0.35.0
+beam catchall cast
+
+@The_monster@{이} @target@{을} 향해 @beam@{을} 던진다.
+%%%%
