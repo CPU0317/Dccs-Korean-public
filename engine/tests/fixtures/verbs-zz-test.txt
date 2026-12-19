@@ -1,0 +1,6 @@
+# CI-only fixture for engine/tests/l10n_ko.lua. Never shipped in the APK.
+%%%%
+ZZbites
+
+{을} 물었다
+%%%%

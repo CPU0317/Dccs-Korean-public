@@ -29,3 +29,5 @@ expect("ZZTEST nothing matches this line", "ZZTEST nothing matches this line")
 -- colour tags survive
 crawl.mpr("<red>ZZTEST You hit the orc.</red>")
 assert(string.find(last(), "\236\152\164\237\129\172\235\165\188 \234\179\181\234\178\169\237\150\136\235\139\164" --[[ 오크를 공격했다 ]], 1, true), "colour-tagged: " .. last())
+-- verb slot + particle carried by the verb + "!!" intensity
+expect("ZZTEST The orc ZZbites the goblin!!", "\236\152\164\237\129\172\234\176\128 \234\179\160\235\184\148\235\166\176\236\157\132 \235\172\188\236\151\136\235\139\164!!" --[[ 오크가 고블린을 물었다!! ]])

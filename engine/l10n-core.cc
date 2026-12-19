@@ -290,15 +290,26 @@ void Catalog::clear()
     by_first.clear();
     leading.clear();
     nouns_.clear();
+    verbs_.clear();
 }
 
-int Catalog::load(const std::string &text, bool nouns)
+bool Catalog::is_verb(const std::string &s) const
+{
+    return verbs_.count(s) > 0;
+}
+
+int Catalog::load(const std::string &text, table t)
 {
     const int n = parse_catalog(text, [&](const std::string &k,
                                           const std::string &v) {
-        if (nouns)
+        if (t == table::nouns)
         {
             nouns_[lower(k)] = v;
+            return;
+        }
+        if (t == table::verbs)
+        {
+            verbs_[k] = v;
             return;
         }
         if (k.find('{') == std::string::npos)
@@ -318,6 +329,7 @@ int Catalog::load(const std::string &text, bool nouns)
             {
                 p.literals.push_back(lit);
                 p.holes.push_back(idx);
+                p.verb_hole.push_back(part == "verb");
                 p.specificity += static_cast<int>(lit.size());
                 lit.clear();
                 i = after;
@@ -360,8 +372,8 @@ void Catalog::reindex()
 }
 
 // Backtracking match of literal/hole sequence; holes are non-empty.
-static bool match_from(const Pattern &p, const std::string &s, size_t pos,
-                       size_t hole, std::vector<std::string> &caps)
+bool Catalog::match_from(const Pattern &p, const std::string &s, size_t pos,
+                         size_t hole, std::vector<std::string> &caps) const
 {
     if (hole == p.holes.size())
         return pos == s.size();
@@ -375,14 +387,17 @@ static bool match_from(const Pattern &p, const std::string &s, size_t pos,
         if (s.compare(s.size() - next.size(), next.size(), next) != 0)
             return false;
         caps[p.holes[hole]] = s.substr(pos, s.size() - next.size() - pos);
-        return true;
+        return !p.verb_hole[hole] || is_verb(caps[p.holes[hole]]);
     }
     size_t at = pos + 1;
     while ((at = s.find(next, at)) != std::string::npos)
     {
         caps[p.holes[hole]] = s.substr(pos, at - pos);
-        if (match_from(p, s, at + next.size(), hole + 1, caps))
+        if ((!p.verb_hole[hole] || is_verb(caps[p.holes[hole]]))
+            && match_from(p, s, at + next.size(), hole + 1, caps))
+        {
             return true;
+        }
         ++at;
     }
     return false;
@@ -418,8 +433,13 @@ std::string Catalog::expand(const Pattern &p,
             out += t[i++];
             continue;
         }
-        std::string val = idx < static_cast<int>(caps.size())
-                          ? translate_fragment(caps[idx], depth + 1) : "";
+        std::string val;
+        if (idx < static_cast<int>(caps.size()))
+        {
+            auto v = verbs_.find(caps[idx]);
+            val = v != verbs_.end() ? v->second
+                                    : translate_fragment(caps[idx], depth + 1);
+        }
         out += particle.empty() ? val : attach_josa(val, particle);
         i = after;
     }
@@ -461,6 +481,20 @@ std::string Catalog::translate(const std::string &msg) const
     std::string r = translate_impl(msg, 0);
     if (r != msg || msg.empty())
         return r;
+    // "...!!!" -> try "...." and put the original run back.
+    const size_t bang = msg.find_last_not_of('!');
+    if (bang != std::string::npos && bang + 1 < msg.size())
+    {
+        const std::string run = msg.substr(bang + 1);
+        const std::string dotted = msg.substr(0, bang + 1) + ".";
+        const std::string t = translate(dotted);
+        if (t != dotted)
+        {
+            if (!t.empty() && t.back() == '.')
+                return t.substr(0, t.size() - 1) + run;
+            return t;
+        }
+    }
     // The engine capitalises messages after our hook; accept either case
     // of the first letter.
     if (isalpha(static_cast<unsigned char>(msg[0])))

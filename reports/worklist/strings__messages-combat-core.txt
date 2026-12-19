@@ -1,0 +1,54 @@
+missing	You {0:verb} {1}.
+missing	You {0:verb} {1} with {2}.
+missing	Your tendrils {0:verb} {1}.
+missing	{0} {1:verb} you.
+missing	{0} {1:verb} {2}.
+missing	{0} {1:verb} you with {2}.
+missing	{0} {1:verb} {2} with {3}.
+missing	{0} {1:verb} you from afar.
+missing	{0} {1:verb} {2} from afar.
+missing	{0} {1:verb} you from afar with {2}.
+missing	{0} {1:verb} {2} from afar with {3}.
+missing	{0} stealthily {1:verb} you.
+missing	{0} stealthily {1:verb} {2}.
+missing	You miss {0}.
+missing	You completely miss {0}.
+missing	You closely miss {0}.
+missing	You barely miss {0}.
+missing	You miss {0} with {1}.
+missing	{0} misses you.
+missing	{0} completely misses you.
+missing	{0} closely misses you.
+missing	{0} barely misses you.
+missing	{0} misses {1}.
+missing	{0} completely misses {1}.
+missing	{0} closely misses {1}.
+missing	{0} barely misses {1}.
+missing	You spit {0} like a pig.
+missing	You skewer {0} like a kebab.
+missing	You stick {0} like a pincushion.
+missing	You perforate {0} like a sieve.
+missing	You open {0} like a pillowcase.
+missing	You slice {0} like a ripe choko.
+missing	You cut {0} into ribbons.
+missing	You carve {0} like a ham.
+missing	You chop {0} into pieces.
+missing	You crush {0} like a grape.
+missing	You beat {0} like a drum.
+missing	You hammer {0} like a gong.
+missing	You pound {0} like an anvil.
+missing	You flatten {0} like a pancake.
+missing	You pound {0} into fine dust.
+missing	You pummel {0} like a punching bag.
+missing	You squash {0} like an ant.
+missing	You spit {0} like the proverbial pig.
+missing	You attack {0}'s weak point.
+missing	You dice {0} like an onion.
+missing	You fracture {0} into splinters.
+missing	You carve {0} like the proverbial ham.
+missing	You carve {0} like a turkey.
+missing	You shatter {0} into splinters.
+missing	You splatter {0} into a gooey mess.
+missing	You thrash {0} mercilessly.
+missing	You squash {0} like the proverbial ant.
+missing	You beat {0} into a bloody pulp.

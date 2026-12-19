@@ -1,0 +1,275 @@
+# 자동 생성: tools/extract_combat.py
+# {N:verb} 칸은 verbs-combat.txt 의 동사만 맞는다. 동사 번역에 조사가 들어 있으므로
+# 템플릿은 '{1}{0}.'처럼 목적어 바로 뒤에 동사를 붙인다. 예) You {0:verb} {1}. -> {1}{0}.
+# 끝의 ! / !! / !!! 는 엔진이 자동 처리하므로 '.' 형태만 번역하면 된다.
+%%%%
+# melee-attack.cc announce_hit (player)
+You {0:verb} {1}.
+
+You {0:verb} {1}.
+%%%%
+# player, off-hand weapon
+You {0:verb} {1} with {2}.
+
+You {0:verb} {1} with {2}.
+%%%%
+# player_announce_aux_hit (medusa stinger)
+Your tendrils {0:verb} {1}.
+
+Your tendrils {0:verb} {1}.
+%%%%
+# announce_hit (monster)
+{0} {1:verb} you.
+
+{0} {1:verb} you.
+%%%%
+# announce_hit (monster vs monster)
+{0} {1:verb} {2}.
+
+{0} {1:verb} {2}.
+%%%%
+# monster with weapon
+{0} {1:verb} you with {2}.
+
+{0} {1:verb} you with {2}.
+%%%%
+# monster with weapon
+{0} {1:verb} {2} with {3}.
+
+{0} {1:verb} {2} with {3}.
+%%%%
+# reaching attack
+{0} {1:verb} you from afar.
+
+{0} {1:verb} you from afar.
+%%%%
+# reaching attack
+{0} {1:verb} {2} from afar.
+
+{0} {1:verb} {2} from afar.
+%%%%
+# reaching attack with weapon
+{0} {1:verb} you from afar with {2}.
+
+{0} {1:verb} you from afar with {2}.
+%%%%
+# reaching attack with weapon
+{0} {1:verb} {2} from afar with {3}.
+
+{0} {1:verb} {2} from afar with {3}.
+%%%%
+# vampire thrall stab
+{0} stealthily {1:verb} you.
+
+{0} stealthily {1:verb} you.
+%%%%
+# vampire thrall stab
+{0} stealthily {1:verb} {2}.
+
+{0} stealthily {1:verb} {2}.
+%%%%
+# player_warn_miss
+You miss {0}.
+
+You miss {0}.
+%%%%
+# player_warn_miss
+You completely miss {0}.
+
+You completely miss {0}.
+%%%%
+# player_warn_miss
+You closely miss {0}.
+
+You closely miss {0}.
+%%%%
+# player_warn_miss
+You barely miss {0}.
+
+You barely miss {0}.
+%%%%
+# player_warn_miss, off-hand
+You miss {0} with {1}.
+
+You miss {0} with {1}.
+%%%%
+# monster miss
+{0} misses you.
+
+{0} misses you.
+%%%%
+# monster miss
+{0} completely misses you.
+
+{0} completely misses you.
+%%%%
+# monster miss
+{0} closely misses you.
+
+{0} closely misses you.
+%%%%
+# monster miss
+{0} barely misses you.
+
+{0} barely misses you.
+%%%%
+# monster miss
+{0} misses {1}.
+
+{0} misses {1}.
+%%%%
+# monster miss
+{0} completely misses {1}.
+
+{0} completely misses {1}.
+%%%%
+# monster miss
+{0} closely misses {1}.
+
+{0} closely misses {1}.
+%%%%
+# monster miss
+{0} barely misses {1}.
+
+{0} barely misses {1}.
+%%%%
+# melee-attack.cc *_desc (verb + degree)
+You spit {0} like a pig.
+
+You spit {0} like a pig.
+%%%%
+# melee-attack.cc *_desc (verb + degree)
+You skewer {0} like a kebab.
+
+You skewer {0} like a kebab.
+%%%%
+# melee-attack.cc *_desc (verb + degree)
+You stick {0} like a pincushion.
+
+You stick {0} like a pincushion.
+%%%%
+# melee-attack.cc *_desc (verb + degree)
+You perforate {0} like a sieve.
+
+You perforate {0} like a sieve.
+%%%%
+# melee-attack.cc *_desc (verb + degree)
+You open {0} like a pillowcase.
+
+You open {0} like a pillowcase.
+%%%%
+# melee-attack.cc *_desc (verb + degree)
+You slice {0} like a ripe choko.
+
+You slice {0} like a ripe choko.
+%%%%
+# melee-attack.cc *_desc (verb + degree)
+You cut {0} into ribbons.
+
+You cut {0} into ribbons.
+%%%%
+# melee-attack.cc *_desc (verb + degree)
+You carve {0} like a ham.
+
+You carve {0} like a ham.
+%%%%
+# melee-attack.cc *_desc (verb + degree)
+You chop {0} into pieces.
+
+You chop {0} into pieces.
+%%%%
+# melee-attack.cc *_desc (verb + degree)
+You crush {0} like a grape.
+
+You crush {0} like a grape.
+%%%%
+# melee-attack.cc *_desc (verb + degree)
+You beat {0} like a drum.
+
+You beat {0} like a drum.
+%%%%
+# melee-attack.cc *_desc (verb + degree)
+You hammer {0} like a gong.
+
+You hammer {0} like a gong.
+%%%%
+# melee-attack.cc *_desc (verb + degree)
+You pound {0} like an anvil.
+
+You pound {0} like an anvil.
+%%%%
+# melee-attack.cc *_desc (verb + degree)
+You flatten {0} like a pancake.
+
+You flatten {0} like a pancake.
+%%%%
+# melee-attack.cc *_desc (verb + degree)
+You pound {0} into fine dust.
+
+You pound {0} into fine dust.
+%%%%
+# melee-attack.cc *_desc (verb + degree)
+You pummel {0} like a punching bag.
+
+You pummel {0} like a punching bag.
+%%%%
+# melee-attack.cc *_desc (verb + degree)
+You squash {0} like an ant.
+
+You squash {0} like an ant.
+%%%%
+# melee-attack.cc (verb + degree)
+You spit {0} like the proverbial pig.
+
+You spit {0} like the proverbial pig.
+%%%%
+# melee-attack.cc (verb + degree)
+You attack {0}'s weak point.
+
+You attack {0}'s weak point.
+%%%%
+# melee-attack.cc (verb + degree)
+You dice {0} like an onion.
+
+You dice {0} like an onion.
+%%%%
+# melee-attack.cc (verb + degree)
+You fracture {0} into splinters.
+
+You fracture {0} into splinters.
+%%%%
+# melee-attack.cc (verb + degree)
+You carve {0} like the proverbial ham.
+
+You carve {0} like the proverbial ham.
+%%%%
+# melee-attack.cc (verb + degree)
+You carve {0} like a turkey.
+
+You carve {0} like a turkey.
+%%%%
+# melee-attack.cc (verb + degree)
+You shatter {0} into splinters.
+
+You shatter {0} into splinters.
+%%%%
+# melee-attack.cc (verb + degree)
+You splatter {0} into a gooey mess.
+
+You splatter {0} into a gooey mess.
+%%%%
+# melee-attack.cc (verb + degree)
+You thrash {0} mercilessly.
+
+You thrash {0} mercilessly.
+%%%%
+# melee-attack.cc (verb + degree)
+You squash {0} like the proverbial ant.
+
+You squash {0} like the proverbial ant.
+%%%%
+# melee-attack.cc (verb + degree)
+You beat {0} into a bloody pulp.
+
+You beat {0} into a bloody pulp.
+%%%%

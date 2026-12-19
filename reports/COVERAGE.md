@@ -2,9 +2,9 @@
 
 > 자동 생성 파일 — `tools/coverage.py`가 만든다. 직접 수정하지 말 것.
 
-- 대상 항목: **10612**개 / 영문 단어 수 **209,457**
-- 완료(ok): **347** (3.3%) — 단어 기준 3.3%
-- 재번역 필요(stale): 837 / 미번역(missing): 9427 / 영문 잔존(untranslated): 1
+- 대상 항목: **10787**개 / 영문 단어 수 **209,872**
+- 완료(ok): **347** (3.2%) — 단어 기준 3.3%
+- 재번역 필요(stale): 837 / 미번역(missing): 9602 / 영문 잔존(untranslated): 1
 
 | 파일 | 항목 | ok | stale | missing | 영문잔존 | 고아 | 미완료 단어 |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -53,6 +53,7 @@
 | descript/tutorial.txt | 88 | 36 | 44 | 7 | 1 | 0 | 2,244 |
 | descript/unident.txt | 7 | 4 | 3 | 0 | 0 | 0 | 40 |
 | descript/unrand.txt | 154 | 11 | 56 | 87 | 0 | 0 | 5,036 |
+| strings/messages-combat-core.txt | 54 | 0 | 0 | 54 | 0 | 0 | 278 |
 | strings/messages-combat.txt | 410 | 0 | 0 | 410 | 0 | 0 | 2,428 |
 | strings/messages-items.txt | 193 | 0 | 0 | 193 | 0 | 0 | 1,244 |
 | strings/messages-monsters.txt | 343 | 0 | 0 | 343 | 0 | 0 | 2,007 |
@@ -67,3 +68,4 @@
 | strings/nouns-items.txt | 249 | 0 | 0 | 249 | 0 | 0 | 545 |
 | strings/nouns-monsters.txt | 684 | 0 | 0 | 684 | 0 | 0 | 1,158 |
 | strings/nouns-spells.txt | 413 | 0 | 0 | 413 | 0 | 0 | 832 |
+| strings/verbs-combat.txt | 121 | 0 | 0 | 121 | 0 | 0 | 137 |
