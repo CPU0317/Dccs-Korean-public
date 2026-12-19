@@ -3,8 +3,8 @@
 > 자동 생성 파일 — `tools/coverage.py`가 만든다. 직접 수정하지 말 것.
 
 - 대상 항목: **10787**개 / 영문 단어 수 **209,872**
-- 완료(ok): **3308** (30.7%) — 단어 기준 26.0%
-- 재번역 필요(stale): 15 / 미번역(missing): 7459 / 영문 잔존(untranslated): 5
+- 완료(ok): **3395** (31.5%) — 단어 기준 27.6%
+- 재번역 필요(stale): 15 / 미번역(missing): 7372 / 영문 잔존(untranslated): 5
 
 | 파일 | 항목 | ok | stale | missing | 영문잔존 | 고아 | 미완료 단어 |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -52,7 +52,7 @@
 | descript/status.txt | 269 | 0 | 0 | 269 | 0 | 0 | 6,164 |
 | descript/tutorial.txt | 88 | 79 | 0 | 7 | 2 | 0 | 429 |
 | descript/unident.txt | 7 | 7 | 0 | 0 | 0 | 0 | 0 |
-| descript/unrand.txt | 154 | 67 | 0 | 87 | 0 | 0 | 3,262 |
+| descript/unrand.txt | 154 | 154 | 0 | 0 | 0 | 0 | 0 |
 | strings/messages-combat-core.txt | 54 | 0 | 0 | 54 | 0 | 0 | 278 |
 | strings/messages-combat.txt | 410 | 0 | 0 | 410 | 0 | 0 | 2,428 |
 | strings/messages-items.txt | 193 | 0 | 0 | 193 | 0 | 0 | 1,244 |

@@ -16,7 +16,7 @@
 
 ## 진행 순서 (남은 작업)
 1. [x] #7 설명 DB: 몬스터 `descript/monsters.txt` — 743/743 완료 (구 번역 172개 재검수 포함)
-2. [ ] #8 설명 DB: 아이템·고유 아티팩트 — `items` 321/321 완료, `unident` 완료, `unrand` 진행 중
+2. [x] #8 설명 DB: 아이템·고유 아티팩트 — `items` 321/321, `unrand` 154/154, `unident` 7/7
 3. [ ] #9 설명 DB: 주문·능력·신 (`spells`, `ability`, `gods`)
 4. [ ] 전투: `strings/verbs-combat.txt`(121) → `messages-combat-core.txt`(54)
 5. [ ] #10 첫 화면·이동 메시지 (`messages-ui`, `messages-travel`)
