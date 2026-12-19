@@ -221,6 +221,70 @@ int main()
     EXPECT_EQ(resolve_inline_josa(lc.translate("you headbutt the slug but do no damage.")),
               "민달팽이를 들이받았다. 하지만 피해를 주지 못했다.");
 
+    // --- item names --------------------------------------------------------
+    Catalog it;
+    it.load("%%%%\ndagger\n\n단검\n%%%%\nelectrocution\n\n전격\n%%%%\n"
+            "potion\n\n물약\n%%%%\nbubbling\n\n거품이 이는\n%%%%\n"
+            "white\n\n하얀\n%%%%\npotion of curing\n\n치료 물약\n%%%%\n"
+            "robe\n\n로브\n%%%%\n(worn)\n\n(착용)\n%%%%\n"
+            "archmagi\n\n대마법사\n%%%%\ngloves\n\n장갑\n%%%%\n"
+            "wand\n\n마법봉\n%%%%\niron\n\n철\n%%%%\n"
+            "scroll\n\n두루마리\n%%%%\nwand of digging\n\n굴착 마법봉\n%%%%\n",
+            Catalog::table::nouns);
+    it.load("%%%%\nYou see here {0}.\n\n여기에 {0:이} 있다.\n%%%%\n");
+    EXPECT_EQ(it.translate("You see here a +1 dagger of electrocution."),
+              "여기에 +1 전격의 단검이 있다.");
+    EXPECT_EQ(it.translate("You see here 3 bubbling white potions."),
+              "여기에 거품이 이는 하얀 물약 3개가 있다.");
+    EXPECT_EQ(it.translate("You see here 2 potions of curing."),
+              "여기에 치료 물약 2개가 있다.");
+    EXPECT_EQ(it.translate("You see here a +2 robe of the Archmagi (worn)."),
+              "여기에 +2 대마법사의 로브 (착용)가 있다.");
+    EXPECT_EQ(it.translate("You see here a pair of gloves."),
+              "여기에 장갑이 있다.");
+    EXPECT_EQ(it.translate("You see here a scroll labelled XUGLE ZIH."),
+              "여기에 'XUGLE ZIH' 두루마리가 있다.");
+    EXPECT_EQ(it.translate("You see here a wand of digging (5)."),
+              "여기에 굴착 마법봉 (5)이 있다.");
+    it.load("%%%%\nstone\n\n돌\n%%%%\nshort sword\n\n숏소드\n%%%%\n"
+            "rat\n\n쥐\n%%%%\ncorpse\n\n시체\n%%%%\n", Catalog::table::nouns);
+    EXPECT_EQ(it.translate("You see here a +0 short sword; 4 stones."),
+              "여기에 +0 숏소드; 돌 4개가 있다.");
+    EXPECT_EQ(it.translate("You see here stones."), "여기에 돌이 있다.");
+    EXPECT_EQ(it.translate("You see here a rat corpse."),
+              "여기에 쥐 시체가 있다.");
+    it.load("%%%%\nbat\n\n박쥐\n%%%%\ngoblin\n\n고블린\n%%%%\n"
+            "ring\n\n반지\n%%%%\nsee invisible\n\n투명 감지\n%%%%\n",
+            Catalog::table::nouns);
+    it.load("%%%%\nYou encounter {0}.\n\n{0:와} 마주쳤다.\n%%%%\n");
+    EXPECT_EQ(it.translate("You encounter a bat and a rat."),
+              "박쥐와 쥐와 마주쳤다.");
+    EXPECT_EQ(it.translate("You encounter a bat, a goblin and a rat."),
+              "박쥐, 고블린과 쥐와 마주쳤다.");
+    EXPECT_EQ(it.translate("You encounter a bat and a frobnitz."),
+              "bat and a frobnitz와 마주쳤다.");   // unknown: left as-is
+    EXPECT_EQ(it.translate_fragment("a ring of see invisible; ", 0),
+              "투명 감지의 반지; ");
+    Catalog hud;
+    hud.load("%%%%\njackal\n\n자칼\n%%%%\n", Catalog::table::creatures);
+    hud.load("%%%%\nwandering\n\n배회 중\n%%%%\nconstriction\n\n조이기\n%%%%\n"
+             "ball python\n\n볼파이톤\n%%%%\n", Catalog::table::nouns);
+    hud.load("%%%%\n{0:noun} ({1:noun})\n\n{0} ({1})\n%%%%\n");
+    EXPECT_EQ(hud.translate("ball python (constriction, wandering)"),
+              "볼파이톤 (조이기, 배회 중)");
+    EXPECT_EQ(hud.translate("3 jackals (wandering)"), "자칼 3마리 (배회 중)");
+    EXPECT_EQ(hud.translate("jackal (fizzbuzz)"), "jackal (fizzbuzz)");
+    EXPECT_EQ(it.translate("You see here an iron wand."),
+              "여기에 철 마법봉이 있다.");
+
+    // --- {N:noun} holes must translate -----------------------------------
+    Catalog nh;
+    nh.load("%%%%\ncutter\n\n절단자\n%%%%\n", Catalog::table::nouns);
+    nh.load("%%%%\n{0} the {1:noun}\n\n{1} {0}\n%%%%\n");
+    EXPECT_EQ(nh.translate("Lee the Cutter"), "절단자 Lee");
+    EXPECT_EQ(nh.translate("Press one of the following keys to"),
+              "Press one of the following keys to");
+
     std::printf("%d/%d checks passed\n", checks - failures, checks);
     return failures ? 1 : 0;
 }

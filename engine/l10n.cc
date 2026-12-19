@@ -72,7 +72,9 @@ static const Catalog *_get_catalog()
             continue;
         Catalog::table t;
         bool ui = false;
-        if (_starts_with(file, "nouns"))
+        if (_starts_with(file, "nouns-monsters"))
+            t = Catalog::table::creatures;
+        else if (_starts_with(file, "nouns"))
             t = Catalog::table::nouns;
         else if (_starts_with(file, "verbs"))
             t = Catalog::table::verbs;
@@ -91,7 +93,8 @@ static const Catalog *_get_catalog()
         // the UI one.
         if (!ui)
             _catalog->load(text, t);
-        if (ui || t == Catalog::table::nouns)
+        if (ui || t == Catalog::table::nouns
+            || t == Catalog::table::creatures)
             _ui_catalog->load(text, t);
     }
     return _catalog.get();

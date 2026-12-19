@@ -245,3 +245,153 @@ You grab {0}.
 
 {0:을} 붙잡았다.
 %%%%
+#ko-verified: 0.35.0
+You open the door.
+
+문을 열었다.
+%%%%
+#ko-verified: 0.35.0
+You reach down and open the door.
+
+몸을 숙여 문을 열었다.
+%%%%
+#ko-verified: 0.35.0
+You close the door.
+
+문을 닫았다.
+%%%%
+#ko-verified: 0.35.0
+You reach down and close the door.
+
+몸을 숙여 문을 닫았다.
+%%%%
+#ko-verified: 0.35.0
+The door flies open!
+
+문이 벌컥 열렸다!
+%%%%
+#ko-verified: 0.35.0
+The door flies open with a bang!
+
+문이 쾅 하고 열렸다!
+%%%%
+#ko-verified: 0.35.0
+You open the large door.
+
+큰 문을 열었다.
+%%%%
+#ko-verified: 0.35.0
+You reach down and open the large door.
+
+몸을 숙여 큰 문을 열었다.
+%%%%
+#ko-verified: 0.35.0
+You close the large door.
+
+큰 문을 닫았다.
+%%%%
+#ko-verified: 0.35.0
+You reach down and close the large door.
+
+몸을 숙여 큰 문을 닫았다.
+%%%%
+#ko-verified: 0.35.0
+The large door flies open!
+
+큰 문이 벌컥 열렸다!
+%%%%
+#ko-verified: 0.35.0
+The large door flies open with a bang!
+
+큰 문이 쾅 하고 열렸다!
+%%%%
+#ko-verified: 0.35.0
+You open the gate.
+
+관문을 열었다.
+%%%%
+#ko-verified: 0.35.0
+You reach down and open the gate.
+
+몸을 숙여 관문을 열었다.
+%%%%
+#ko-verified: 0.35.0
+You close the gate.
+
+관문을 닫았다.
+%%%%
+#ko-verified: 0.35.0
+You reach down and close the gate.
+
+몸을 숙여 관문을 닫았다.
+%%%%
+#ko-verified: 0.35.0
+The gate flies open!
+
+관문이 벌컥 열렸다!
+%%%%
+#ko-verified: 0.35.0
+The gate flies open with a bang!
+
+관문이 쾅 하고 열렸다!
+%%%%
+#ko-verified: 0.35.0
+You open the huge gate.
+
+거대한 관문을 열었다.
+%%%%
+#ko-verified: 0.35.0
+You reach down and open the huge gate.
+
+몸을 숙여 거대한 관문을 열었다.
+%%%%
+#ko-verified: 0.35.0
+You close the huge gate.
+
+거대한 관문을 닫았다.
+%%%%
+#ko-verified: 0.35.0
+You reach down and close the huge gate.
+
+몸을 숙여 거대한 관문을 닫았다.
+%%%%
+#ko-verified: 0.35.0
+The huge gate flies open!
+
+거대한 관문이 벌컥 열렸다!
+%%%%
+#ko-verified: 0.35.0
+The huge gate flies open with a bang!
+
+거대한 관문이 쾅 하고 열렸다!
+%%%%
+#ko-verified: 0.35.0
+{0} throws {1}.
+
+{0:이} {1:을} 던졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} shoots {1}.
+
+{0:이} {1:을} 쏘았다.
+%%%%
+#ko-verified: 0.35.0
+{0} magically throws {1}.
+
+{0:이} 마법으로 {1:을} 던졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} magically shoots {1}.
+
+{0:이} 마법으로 {1:을} 쏘았다.
+%%%%
+#ko-verified: 0.35.0
+Where to? (? - help)
+
+어디로? (? - 도움말)
+%%%%
+#ko-verified: 0.35.0
+({0}) {1:noun}
+
+({0}) {1}
+%%%%

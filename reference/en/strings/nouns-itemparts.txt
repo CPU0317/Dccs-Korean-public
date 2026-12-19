@@ -1,0 +1,1038 @@
+# 자동 생성: tools/extract_nouns.py (DCSS 0.35.0 원본 소스)
+# 키 = 관사 없는 영문 소문자 명사. 번역은 translations/ko/strings/ 의 같은 파일에 작성.
+%%%%
+# item-name.cc weapon_brands_verbose
+flaming
+
+flaming
+%%%%
+# item-name.cc weapon_brands_verbose
+freezing
+
+freezing
+%%%%
+# item-name.cc weapon_brands_verbose
+holy wrath
+
+holy wrath
+%%%%
+# item-name.cc weapon_brands_verbose
+electrocution
+
+electrocution
+%%%%
+# item-name.cc weapon_brands_verbose
+venom
+
+venom
+%%%%
+# item-name.cc weapon_brands_verbose
+protection
+
+protection
+%%%%
+# item-name.cc weapon_brands_verbose
+draining
+
+draining
+%%%%
+# item-name.cc weapon_brands_verbose
+speed
+
+speed
+%%%%
+# item-name.cc weapon_brands_verbose
+heavy
+
+heavy
+%%%%
+# item-name.cc weapon_brands_verbose
+vampirism
+
+vampirism
+%%%%
+# item-name.cc weapon_brands_verbose
+antimagic
+
+antimagic
+%%%%
+# item-name.cc weapon_brands_verbose
+distortion
+
+distortion
+%%%%
+# item-name.cc weapon_brands_verbose
+penetration
+
+penetration
+%%%%
+# item-name.cc weapon_brands_verbose
+reaping
+
+reaping
+%%%%
+# item-name.cc weapon_brands_verbose
+spectralising
+
+spectralising
+%%%%
+# item-name.cc weapon_brands_verbose
+rebuke
+
+rebuke
+%%%%
+# item-name.cc weapon_brands_verbose
+valour
+
+valour
+%%%%
+# item-name.cc weapon_brands_verbose
+entangling
+
+entangling
+%%%%
+# item-name.cc weapon_brands_verbose
+sundering
+
+sundering
+%%%%
+# item-name.cc weapon_brands_verbose
+concussion
+
+concussion
+%%%%
+# item-name.cc weapon_brands_verbose
+devious
+
+devious
+%%%%
+# item-name.cc weapon_brands_verbose
+acid
+
+acid
+%%%%
+# item-name.cc weapon_brands_verbose
+confusion
+
+confusion
+%%%%
+# item-name.cc weapon_brands_verbose
+weakness
+
+weakness
+%%%%
+# item-name.cc weapon_brands_verbose
+vulnerability
+
+vulnerability
+%%%%
+# item-name.cc weapon_brands_verbose
+foul flame
+
+foul flame
+%%%%
+# item-name.cc weapon_brands_adj
+holy
+
+holy
+%%%%
+# item-name.cc weapon_brands_adj
+electric
+
+electric
+%%%%
+# item-name.cc weapon_brands_adj
+venomous
+
+venomous
+%%%%
+# item-name.cc weapon_brands_adj
+protective
+
+protective
+%%%%
+# item-name.cc weapon_brands_adj
+fast
+
+fast
+%%%%
+# item-name.cc weapon_brands_adj
+vampiric
+
+vampiric
+%%%%
+# item-name.cc weapon_brands_adj
+painful
+
+painful
+%%%%
+# item-name.cc weapon_brands_adj
+distorting
+
+distorting
+%%%%
+# item-name.cc weapon_brands_adj
+chaotic
+
+chaotic
+%%%%
+# item-name.cc weapon_brands_adj
+penetrating
+
+penetrating
+%%%%
+# item-name.cc weapon_brands_adj
+spectral
+
+spectral
+%%%%
+# item-name.cc weapon_brands_adj
+rebuking
+
+rebuking
+%%%%
+# item-name.cc weapon_brands_adj
+valourous
+
+valourous
+%%%%
+# item-name.cc weapon_brands_adj
+concussing
+
+concussing
+%%%%
+# item-name.cc weapon_brands_adj
+acidic
+
+acidic
+%%%%
+# item-name.cc weapon_brands_adj
+confusing
+
+confusing
+%%%%
+# item-name.cc weapon_brands_adj
+weakening
+
+weakening
+%%%%
+# item-name.cc weapon_brands_adj
+will-reducing
+
+will-reducing
+%%%%
+# item-name.cc secondary_strings
+jewelled
+
+jewelled
+%%%%
+# item-name.cc secondary_strings
+curved
+
+curved
+%%%%
+# item-name.cc secondary_strings
+long
+
+long
+%%%%
+# item-name.cc secondary_strings
+short
+
+short
+%%%%
+# item-name.cc secondary_strings
+twisted
+
+twisted
+%%%%
+# item-name.cc secondary_strings
+crooked
+
+crooked
+%%%%
+# item-name.cc secondary_strings
+forked
+
+forked
+%%%%
+# item-name.cc secondary_strings
+shiny
+
+shiny
+%%%%
+# item-name.cc secondary_strings
+blackened
+
+blackened
+%%%%
+# item-name.cc secondary_strings
+tapered
+
+tapered
+%%%%
+# item-name.cc secondary_strings
+glowing
+
+glowing
+%%%%
+# item-name.cc secondary_strings
+worn
+
+worn
+%%%%
+# item-name.cc secondary_strings
+encrusted
+
+encrusted
+%%%%
+# item-name.cc secondary_strings
+runed
+
+runed
+%%%%
+# item-name.cc secondary_strings
+sharpened
+
+sharpened
+%%%%
+# item-name.cc primary_strings
+brass
+
+brass
+%%%%
+# item-name.cc primary_strings
+bone
+
+bone
+%%%%
+# item-name.cc primary_strings
+wooden
+
+wooden
+%%%%
+# item-name.cc primary_strings
+copper
+
+copper
+%%%%
+# item-name.cc primary_strings
+gold
+
+gold
+%%%%
+# item-name.cc primary_strings
+silver
+
+silver
+%%%%
+# item-name.cc primary_strings
+bronze
+
+bronze
+%%%%
+# item-name.cc primary_strings
+ivory
+
+ivory
+%%%%
+# item-name.cc primary_strings
+glass
+
+glass
+%%%%
+# item-name.cc primary_strings
+lead
+
+lead
+%%%%
+# item-name.cc primary_strings
+fluorescent
+
+fluorescent
+%%%%
+# item-name.cc secondary_strings
+tubular
+
+tubular
+%%%%
+# item-name.cc secondary_strings
+scratched
+
+scratched
+%%%%
+# item-name.cc secondary_strings
+small
+
+small
+%%%%
+# item-name.cc secondary_strings
+large
+
+large
+%%%%
+# item-name.cc secondary_strings
+notched
+
+notched
+%%%%
+# item-name.cc secondary_strings
+knobbly
+
+knobbly
+%%%%
+# item-name.cc primary_strings
+golden
+
+golden
+%%%%
+# item-name.cc primary_strings
+steel
+
+steel
+%%%%
+# item-name.cc primary_strings
+tourmaline
+
+tourmaline
+%%%%
+# item-name.cc primary_strings
+granite
+
+granite
+%%%%
+# item-name.cc primary_strings
+ruby
+
+ruby
+%%%%
+# item-name.cc primary_strings
+marble
+
+marble
+%%%%
+# item-name.cc primary_strings
+jade
+
+jade
+%%%%
+# item-name.cc primary_strings
+agate
+
+agate
+%%%%
+# item-name.cc primary_strings
+diamond
+
+diamond
+%%%%
+# item-name.cc primary_strings
+emerald
+
+emerald
+%%%%
+# item-name.cc primary_strings
+peridot
+
+peridot
+%%%%
+# item-name.cc primary_strings
+garnet
+
+garnet
+%%%%
+# item-name.cc primary_strings
+opal
+
+opal
+%%%%
+# item-name.cc primary_strings
+pearl
+
+pearl
+%%%%
+# item-name.cc primary_strings
+coral
+
+coral
+%%%%
+# item-name.cc primary_strings
+sapphire
+
+sapphire
+%%%%
+# item-name.cc primary_strings
+cabochon
+
+cabochon
+%%%%
+# item-name.cc primary_strings
+gilded
+
+gilded
+%%%%
+# item-name.cc primary_strings
+onyx
+
+onyx
+%%%%
+# item-name.cc primary_strings
+moonstone
+
+moonstone
+%%%%
+# item-name.cc secondary_strings
+dented
+
+dented
+%%%%
+# item-name.cc secondary_strings
+square
+
+square
+%%%%
+# item-name.cc secondary_strings
+thick
+
+thick
+%%%%
+# item-name.cc secondary_strings
+thin
+
+thin
+%%%%
+# item-name.cc secondary_strings
+tiny
+
+tiny
+%%%%
+# item-name.cc secondary_strings
+triangular
+
+triangular
+%%%%
+# item-name.cc secondary_strings
+lumpy
+
+lumpy
+%%%%
+# item-name.cc primary_strings
+zirconium
+
+zirconium
+%%%%
+# item-name.cc primary_strings
+citrine
+
+citrine
+%%%%
+# item-name.cc primary_strings
+platinum
+
+platinum
+%%%%
+# item-name.cc primary_strings
+amethyst
+
+amethyst
+%%%%
+# item-name.cc primary_strings
+cameo
+
+cameo
+%%%%
+# item-name.cc primary_strings
+blue
+
+blue
+%%%%
+# item-name.cc primary_strings
+jasper
+
+jasper
+%%%%
+# item-name.cc primary_strings
+malachite
+
+malachite
+%%%%
+# item-name.cc primary_strings
+soapstone
+
+soapstone
+%%%%
+# item-name.cc primary_strings
+lapis lazuli
+
+lapis lazuli
+%%%%
+# item-name.cc primary_strings
+filigree
+
+filigree
+%%%%
+# item-name.cc primary_strings
+beryl
+
+beryl
+%%%%
+# item-name.cc secondary_strings
+weird
+
+weird
+%%%%
+# item-name.cc secondary_strings
+gnarled
+
+gnarled
+%%%%
+# item-name.cc primary_strings
+smoking
+
+smoking
+%%%%
+# item-name.cc potion_qualifiers
+bubbling
+
+bubbling
+%%%%
+# item-name.cc potion_qualifiers
+fuming
+
+fuming
+%%%%
+# item-name.cc potion_qualifiers
+fizzy
+
+fizzy
+%%%%
+# item-name.cc potion_qualifiers
+viscous
+
+viscous
+%%%%
+# item-name.cc potion_qualifiers
+smoky
+
+smoky
+%%%%
+# item-name.cc potion_qualifiers
+sedimented
+
+sedimented
+%%%%
+# item-name.cc potion_qualifiers
+metallic
+
+metallic
+%%%%
+# item-name.cc potion_qualifiers
+murky
+
+murky
+%%%%
+# item-name.cc potion_qualifiers
+gluggy
+
+gluggy
+%%%%
+# item-name.cc potion_qualifiers
+oily
+
+oily
+%%%%
+# item-name.cc potion_qualifiers
+slimy
+
+slimy
+%%%%
+# item-name.cc potion_qualifiers
+emulsified
+
+emulsified
+%%%%
+# item-name.cc potion_colours
+black
+
+black
+%%%%
+# item-name.cc potion_colours
+silvery
+
+silvery
+%%%%
+# item-name.cc potion_colours
+cyan
+
+cyan
+%%%%
+# item-name.cc potion_colours
+purple
+
+purple
+%%%%
+# item-name.cc potion_colours
+orange
+
+orange
+%%%%
+# item-name.cc potion_colours
+inky
+
+inky
+%%%%
+# item-name.cc potion_colours
+red
+
+red
+%%%%
+# item-name.cc potion_colours
+yellow
+
+yellow
+%%%%
+# item-name.cc potion_colours
+green
+
+green
+%%%%
+# item-name.cc potion_colours
+brown
+
+brown
+%%%%
+# item-name.cc potion_colours
+white
+
+white
+%%%%
+# item-name.cc potion_colours
+grey
+
+grey
+%%%%
+# item-name.cc potion_colours
+pink
+
+pink
+%%%%
+# item-name.cc potion_colours
+coppery
+
+coppery
+%%%%
+# item-name.cc potion_colours
+dark
+
+dark
+%%%%
+# item-name.cc potion_colours
+puce
+
+puce
+%%%%
+# item-name.cc ego
+fire resistance
+
+fire resistance
+%%%%
+# item-name.cc ego
+cold resistance
+
+cold resistance
+%%%%
+# item-name.cc ego
+poison resistance
+
+poison resistance
+%%%%
+# item-name.cc ego
+see invisible
+
+see invisible
+%%%%
+# item-name.cc ego
+strength
+
+strength
+%%%%
+# item-name.cc ego
+dexterity
+
+dexterity
+%%%%
+# item-name.cc ego
+intelligence
+
+intelligence
+%%%%
+# item-name.cc ego
+ponderousness
+
+ponderousness
+%%%%
+# item-name.cc ego
+flying
+
+flying
+%%%%
+# item-name.cc ego
+willpower
+
+willpower
+%%%%
+# item-name.cc ego
+resistance
+
+resistance
+%%%%
+# item-name.cc ego
+positive energy
+
+positive energy
+%%%%
+# item-name.cc ego
+archmagi
+
+the Archmagi
+%%%%
+# item-name.cc ego
+corrosion resistance
+
+corrosion resistance
+%%%%
+# item-name.cc ego
+reflection
+
+reflection
+%%%%
+# item-name.cc ego
+spirit shield
+
+spirit shield
+%%%%
+# item-name.cc ego
+hurling
+
+hurling
+%%%%
+# item-name.cc ego
+repulsion
+
+repulsion
+%%%%
+# item-name.cc ego
+harm
+
+harm
+%%%%
+# item-name.cc ego
+shadows
+
+shadows
+%%%%
+# item-name.cc ego
+rampaging
+
+rampaging
+%%%%
+# item-name.cc ego
+infusion
+
+infusion
+%%%%
+# item-name.cc ego
+light
+
+light
+%%%%
+# item-name.cc ego
+wrath
+
+wrath
+%%%%
+# item-name.cc ego
+mayhem
+
+mayhem
+%%%%
+# item-name.cc ego
+guile
+
+guile
+%%%%
+# item-name.cc ego
+energy
+
+energy
+%%%%
+# item-name.cc ego
+sniping
+
+sniping
+%%%%
+# item-name.cc ego
+archery
+
+archery
+%%%%
+# item-name.cc ego
+command
+
+command
+%%%%
+# item-name.cc ego
+resonance
+
+resonance
+%%%%
+# item-name.cc ego
+parrying
+
+parrying
+%%%%
+# item-name.cc ego
+pyromania
+
+pyromania
+%%%%
+# item-name.cc ego
+stardust
+
+stardust
+%%%%
+# item-name.cc ego
+mesmerism
+
+mesmerism
+%%%%
+# item-name.cc ego
+attunement
+
+attunement
+%%%%
+# item-name.cc ego
+poisoned
+
+poisoned
+%%%%
+# item-name.cc ego
+poison
+
+poison
+%%%%
+# item-name.cc ego
+curare-tipped
+
+curare-tipped
+%%%%
+# item-name.cc ego
+curare
+
+curare
+%%%%
+# item-name.cc ego
+datura-tipped
+
+datura-tipped
+%%%%
+# item-name.cc ego
+datura
+
+datura
+%%%%
+# item-name.cc ego
+atropa-tipped
+
+atropa-tipped
+%%%%
+# item-name.cc ego
+atropa
+
+atropa
+%%%%
+# item-name.cc name_aux
+bound
+
+bound
+%%%%
+# item-name.cc name_aux
+replica
+
+replica
+%%%%
+# item-name.cc name_aux
+enchanted
+
+enchanted
+%%%%
+# item-name.cc name_aux
+embroidered
+
+embroidered
+%%%%
+# item-name.cc name_aux
+dyed
+
+dyed
+%%%%
+# item-name.cc name_aux
+potion
+
+potion
+%%%%
+# item-name.cc name_aux
+scroll
+
+scroll
+%%%%
+# item-name.cc name_aux
+wand
+
+wand
+%%%%
+# item-name.cc name_aux
+ring
+
+ring
+%%%%
+# item-name.cc name_aux
+amulet
+
+amulet
+%%%%
+# item-name.cc name_aux
+book
+
+book
+%%%%
+# item-name.cc name_aux
+manual
+
+manual
+%%%%
+# item-name.cc name_aux
+(weapon)
+
+(weapon)
+%%%%
+# item-name.cc name_aux
+(offhand)
+
+(offhand)
+%%%%
+# item-name.cc name_aux
+(worn)
+
+(worn)
+%%%%
+# item-name.cc name_aux
+(quivered)
+
+(quivered)
+%%%%
+# item-name.cc name_aux
+(curse)
+
+(curse)
+%%%%

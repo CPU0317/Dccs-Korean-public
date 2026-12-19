@@ -771,3 +771,468 @@ Down
 
 Down
 %%%%
+# src: output.cc
+of {0}
+
+of {0}
+%%%%
+# src: output.cc
+(no offhand)
+
+(no offhand)
+%%%%
+# src: output.cc
+(no helmet)
+
+(no helmet)
+%%%%
+# src: output.cc
+(no cloak)
+
+(no cloak)
+%%%%
+# src: output.cc
+(no gloves)
+
+(no gloves)
+%%%%
+# src: output.cc
+(no boots)
+
+(no boots)
+%%%%
+# src: output.cc
+(no amulet)
+
+(no amulet)
+%%%%
+# src: output.cc
+(no ring)
+
+(no ring)
+%%%%
+# src: output.cc
+(no body armour)
+
+(no body armour)
+%%%%
+# src: output.cc
+(no weapon)
+
+(no weapon)
+%%%%
+# src: output.cc
+no passive effects
+
+no passive effects
+%%%%
+# src: output.cc
+no status effects
+
+no status effects
+%%%%
+# src: describe-god.cc
+Title  -
+
+Title  -
+%%%%
+# src: describe-god.cc
+Favour -
+
+Favour -
+%%%%
+# src: describe-god.cc
+Granted powers:{0}(Cost)
+
+Granted powers:{0}(Cost)
+%%%%
+# src: describe-god.cc
+Overview
+
+Overview
+%%%%
+# src: describe-god.cc
+Powers
+
+Powers
+%%%%
+# src: describe-god.cc
+Wrath
+
+Wrath
+%%%%
+# src: describe-god.cc
+|Powers|Wrath
+
+|Powers|Wrath
+%%%%
+# src: describe-god.cc
+]: Overview|
+
+]: Overview|
+%%%%
+# src: describe-god.cc
+]: Overview|Powers|
+
+]: Overview|Powers|
+%%%%
+# src: describe-god.cc
+{0} is aware of your devotion.
+
+{0} is aware of your devotion.
+%%%%
+# src: describe-god.cc
+{0}'s powers are not affected by the Invocations skill.
+
+{0}'s powers are not affected by the Invocations skill.
+%%%%
+# src: describe-god.cc
+{0}'s wrath lasts for a relatively long duration.
+
+{0}'s wrath lasts for a relatively long duration.
+%%%%
+# src: describe-god.cc
+{0}'s wrath lasts for a relatively short duration.
+
+{0}'s wrath lasts for a relatively short duration.
+%%%%
+# src: ability.cc
+Ability - do what?{0}Cost{1}Failure
+
+Ability - do what?{0}Cost{1}Failure
+%%%%
+# src: ability.cc
+toggle between ability selection and description.
+
+toggle between ability selection and description.
+%%%%
+# src: ability.cc
+] toggle between ability selection and description.
+
+] toggle between ability selection and description.
+%%%%
+# src: ability.cc
+Invocations -
+
+Invocations -
+%%%%
+# src: help.cc
+Dungeon Crawl Help
+
+Dungeon Crawl Help
+%%%%
+# src: help.cc
+Press one of the following keys to
+
+Press one of the following keys to
+%%%%
+# src: help.cc
+obtain more information on a certain
+
+obtain more information on a certain
+%%%%
+# src: help.cc
+aspect of Dungeon Crawl.
+
+aspect of Dungeon Crawl.
+%%%%
+# src: help.cc
+: List of commands
+
+: List of commands
+%%%%
+# src: help.cc
+: Quickstart Guide
+
+: Quickstart Guide
+%%%%
+# src: help.cc
+: Browse character notes
+
+: Browse character notes
+%%%%
+# src: help.cc
+: Browse character dump
+
+: Browse character dump
+%%%%
+# src: help.cc
+: Macros help
+
+: Macros help
+%%%%
+# src: help.cc
+: Options help
+
+: Options help
+%%%%
+# src: help.cc
+: Table of aptitudes
+
+: Table of aptitudes
+%%%%
+# src: help.cc
+: Lookup description
+
+: Lookup description
+%%%%
+# src: help.cc
+: FAQ
+
+: FAQ
+%%%%
+# src: help.cc
+: Version information
+
+: Version information
+%%%%
+# src: help.cc
+: Display diagnostics
+
+: Display diagnostics
+%%%%
+# src: help.cc
+: This screen
+
+: This screen
+%%%%
+# src: help.cc
+Manual Contents
+
+Manual Contents
+%%%%
+# src: help.cc
+Table of contents
+
+Table of contents
+%%%%
+# src: help.cc
+.      Overview
+
+.      Overview
+%%%%
+# src: help.cc
+.      Starting Screen
+
+.      Starting Screen
+%%%%
+# src: help.cc
+.      Attributes and Stats
+
+.      Attributes and Stats
+%%%%
+# src: help.cc
+.      Exploring the Dungeon
+
+.      Exploring the Dungeon
+%%%%
+# src: help.cc
+.      Experience and Skills
+
+.      Experience and Skills
+%%%%
+# src: help.cc
+.      Monsters
+
+.      Monsters
+%%%%
+# src: help.cc
+.      Items
+
+.      Items
+%%%%
+# src: help.cc
+.      Spellcasting
+
+.      Spellcasting
+%%%%
+# src: help.cc
+.      Targeting
+
+.      Targeting
+%%%%
+# src: help.cc
+.      Religion
+
+.      Religion
+%%%%
+# src: help.cc
+.      Mutations
+
+.      Mutations
+%%%%
+# src: help.cc
+.      Licence, Contact, History
+
+.      Licence, Contact, History
+%%%%
+# src: help.cc
+.      Macros, Options, Performance
+
+.      Macros, Options, Performance
+%%%%
+# src: help.cc
+.      Philosophy
+
+.      Philosophy
+%%%%
+# src: help.cc
+.      List of Character Species
+
+.      List of Character Species
+%%%%
+# src: help.cc
+.      List of Character Backgrounds
+
+.      List of Character Backgrounds
+%%%%
+# src: help.cc
+.      List of Skills
+
+.      List of Skills
+%%%%
+# src: help.cc
+.      List of Keys and Commands
+
+.      List of Keys and Commands
+%%%%
+# src: help.cc
+.      Inscriptions
+
+.      Inscriptions
+%%%%
+# src: help.cc
+.      Dungeon sprint modes
+
+.      Dungeon sprint modes
+%%%%
+# src: output.cc
+Offhand   :
+
+Offhand   :
+%%%%
+# src: output.cc
+(nothing)
+
+(nothing)
+%%%%
+# src: output.cc
+Armour    :
+
+Armour    :
+%%%%
+# src: output.cc
+Helmet    :
+
+Helmet    :
+%%%%
+# src: output.cc
+Gloves    :
+
+Gloves    :
+%%%%
+# src: output.cc
+Boots     :
+
+Boots     :
+%%%%
+# src: output.cc
+Cloak     :
+
+Cloak     :
+%%%%
+# src: output.cc
+Ring #{0}   :
+
+Ring #{0}   :
+%%%%
+# src: output.cc
+Amulet    :
+
+Amulet    :
+%%%%
+# src: output.cc
+Weapon    :
+
+Weapon    :
+%%%%
+# src: output.cc
+Play time: {0} ({1} turns).
+
+Play time: {0} ({1} turns).
+%%%%
+# src: output.cc
+Zot will find you in {0} turns if you stay in this branch and explore no new floors.
+
+Zot will find you in {0} turns if you stay in this branch and explore no new floors.
+%%%%
+# src: overview.cc
+Dungeon
+
+Dungeon
+%%%%
+# src: output.cc
+{0} the {1:noun}
+
+{0} the {1:noun}
+%%%%
+# src: output.cc
+{0:noun}:{1}
+
+{0:noun}:{1}
+%%%%
+# src: output.cc monster list
+{0:noun} ({1:noun})
+
+{0:noun} ({1:noun})
+%%%%
+# src: describe.cc
+no status effects
+
+no status effects
+%%%%
+# src: describe.cc
+no special abilities
+
+no special abilities
+%%%%
+# src: describe.cc
+no passive effects
+
+no passive effects
+%%%%
+# src: invent.cc
+You aren't carrying any {0:noun}.
+
+You aren't carrying any {0:noun}.
+%%%%
+# src: menu.cc
+[<w>?</w>] describe selected
+
+[<w>?</w>] describe selected
+%%%%
+# src: menu.cc
+] describe selected
+
+] describe selected
+%%%%
+# src: menu.cc
+] select  [
+
+] select  [
+%%%%
+# src: menu.cc
+] page up  [
+
+] page up  [
+%%%%
+# src: menu.cc
+] page down  [
+
+] page down  [
+%%%%
+# src: menu.cc
+] exit
+
+] exit
+%%%%

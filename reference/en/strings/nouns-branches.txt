@@ -1,0 +1,258 @@
+# 자동 생성: tools/extract_nouns.py (DCSS 0.35.0 원본 소스)
+# 키 = 관사 없는 영문 소문자 명사. 번역은 translations/ko/strings/ 의 같은 파일에 작성.
+%%%%
+# branch-data.h
+dungeon
+
+Dungeon
+%%%%
+# branch-data.h
+temple
+
+Temple
+%%%%
+# branch-data.h
+ecumenical temple
+
+Ecumenical Temple
+%%%%
+# branch-data.h
+orcish mines
+
+Orcish Mines
+%%%%
+# branch-data.h
+elven halls
+
+Elven Halls
+%%%%
+# branch-data.h
+lair
+
+Lair
+%%%%
+# branch-data.h
+lair of beasts
+
+Lair of Beasts
+%%%%
+# branch-data.h
+swamp
+
+Swamp
+%%%%
+# branch-data.h
+shoals
+
+Shoals
+%%%%
+# branch-data.h
+snake pit
+
+Snake Pit
+%%%%
+# branch-data.h
+spider nest
+
+Spider Nest
+%%%%
+# branch-data.h
+slime pits
+
+Slime Pits
+%%%%
+# branch-data.h
+pits of slime
+
+Pits of Slime
+%%%%
+# branch-data.h
+vaults
+
+Vaults
+%%%%
+# branch-data.h
+crypt
+
+Crypt
+%%%%
+# branch-data.h
+tomb
+
+Tomb
+%%%%
+# branch-data.h
+tomb of the ancients
+
+Tomb of the Ancients
+%%%%
+# branch-data.h
+depths
+
+Depths
+%%%%
+# branch-data.h
+hell
+
+Hell
+%%%%
+# branch-data.h
+vestibule of hell
+
+Vestibule of Hell
+%%%%
+# branch-data.h
+dis
+
+Dis
+%%%%
+# branch-data.h
+iron city of dis
+
+Iron City of Dis
+%%%%
+# branch-data.h
+gehenna
+
+Gehenna
+%%%%
+# branch-data.h
+cocytus
+
+Cocytus
+%%%%
+# branch-data.h
+tartarus
+
+Tartarus
+%%%%
+# branch-data.h
+zot
+
+Zot
+%%%%
+# branch-data.h
+realm of zot
+
+Realm of Zot
+%%%%
+# branch-data.h
+abyss
+
+Abyss
+%%%%
+# branch-data.h
+pandemonium
+
+Pandemonium
+%%%%
+# branch-data.h
+ziggurat
+
+Ziggurat
+%%%%
+# branch-data.h
+bazaar
+
+Bazaar
+%%%%
+# branch-data.h
+trove
+
+Trove
+%%%%
+# branch-data.h
+treasure trove
+
+treasure trove
+%%%%
+# branch-data.h
+sewer
+
+Sewer
+%%%%
+# branch-data.h
+ossuary
+
+Ossuary
+%%%%
+# branch-data.h
+bailey
+
+Bailey
+%%%%
+# branch-data.h
+gauntlet
+
+Gauntlet
+%%%%
+# branch-data.h
+ice cave
+
+Ice Cave
+%%%%
+# branch-data.h
+volcano
+
+Volcano
+%%%%
+# branch-data.h
+wizlab
+
+Wizlab
+%%%%
+# branch-data.h
+wizard's laboratory
+
+wizard's laboratory
+%%%%
+# branch-data.h
+desolation
+
+Desolation
+%%%%
+# branch-data.h
+desolation of salt
+
+Desolation of Salt
+%%%%
+# branch-data.h
+arena
+
+Arena
+%%%%
+# branch-data.h
+crucible
+
+Crucible
+%%%%
+# branch-data.h
+crucible of flesh
+
+Crucible of Flesh
+%%%%
+# branch-data.h
+necropolis
+
+Necropolis
+%%%%
+# branch-data.h
+gulch
+
+Gulch
+%%%%
+# branch-data.h
+gutter gulch
+
+gutter gulch
+%%%%
+# branch-data.h
+arena?
+
+Arena?
+%%%%
+# branch-data.h
+xom's arena of wonders
+
+Xom's Arena of Wonders
+%%%%

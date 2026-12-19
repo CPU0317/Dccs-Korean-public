@@ -2,8 +2,8 @@
 
 > 자동 생성 파일 — `tools/coverage.py`가 만든다. 직접 수정하지 말 것.
 
-- 대상 항목: **11047**개 / 영문 단어 수 **210,664**
-- 완료(ok): **10757** (97.4%) — 단어 기준 97.1%
+- 대상 항목: **11781**개 / 영문 단어 수 **212,010**
+- 완료(ok): **11491** (97.5%) — 단어 기준 97.1%
 - 재번역 필요(stale): 0 / 미번역(missing): 234 / 영문 잔존(untranslated): 56
 
 | 파일 | 항목 | ok | stale | missing | 영문잔존 | 고아 | 미완료 단어 |
@@ -59,18 +59,23 @@
 | strings/messages-monsters.txt | 343 | 322 | 0 | 13 | 8 | 0 | 112 |
 | strings/messages-player.txt | 549 | 523 | 0 | 24 | 2 | 0 | 156 |
 | strings/messages-religion.txt | 322 | 314 | 0 | 8 | 0 | 0 | 44 |
-| strings/messages-runtime.txt | 49 | 49 | 0 | 0 | 0 | 0 | 0 |
+| strings/messages-runtime.txt | 79 | 79 | 0 | 0 | 0 | 0 | 0 |
 | strings/messages-spells.txt | 454 | 445 | 0 | 9 | 0 | 0 | 43 |
 | strings/messages-travel.txt | 254 | 249 | 0 | 4 | 1 | 0 | 22 |
 | strings/messages-ui.txt | 219 | 208 | 0 | 1 | 10 | 0 | 58 |
 | strings/messages.txt | 216 | 189 | 0 | 5 | 22 | 0 | 133 |
 | strings/nouns-backgrounds.txt | 25 | 25 | 0 | 0 | 0 | 0 | 0 |
+| strings/nouns-branches.txt | 51 | 51 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-features.txt | 175 | 175 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-gods.txt | 29 | 29 | 0 | 0 | 0 | 0 | 0 |
+| strings/nouns-itemparts.txt | 207 | 207 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-items.txt | 249 | 246 | 0 | 0 | 3 | 0 | 9 |
+| strings/nouns-misc.txt | 9 | 9 | 0 | 0 | 0 | 0 | 0 |
+| strings/nouns-monstatus.txt | 219 | 219 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-monsters.txt | 684 | 684 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-skills.txt | 26 | 26 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-species.txt | 4 | 4 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-spells.txt | 413 | 413 | 0 | 0 | 0 | 0 | 0 |
-| strings/ui-screens.txt | 154 | 151 | 0 | 0 | 3 | 0 | 7 |
+| strings/nouns-titles.txt | 127 | 127 | 0 | 0 | 0 | 0 | 0 |
+| strings/ui-screens.txt | 245 | 242 | 0 | 0 | 3 | 0 | 7 |
 | strings/verbs-combat.txt | 121 | 121 | 0 | 0 | 0 | 0 | 0 |

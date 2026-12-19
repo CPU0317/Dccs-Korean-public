@@ -1028,7 +1028,7 @@ youpos: ({0}, {1}), dest: ({2}, {3}), unseen: ({4}, {5}), new_dest: ({6}, {7})
 #ko-verified: 0.35.0
 Key pressed, stopping {0}.
 
-키를 눌러 {0}을 멈춘다.
+키 입력으로 {0:을} 멈춘다.
 %%%%
 #ko-verified: 0.35.0
 You're in a travel-excluded area, stopping {0}.

@@ -770,3 +770,458 @@ Down
 
 아래
 %%%%
+#ko-verified: 0.35.0
+of {0}
+
+{0}의 신도
+%%%%
+#ko-verified: 0.35.0
+(no offhand)
+
+(보조 손 없음)
+%%%%
+#ko-verified: 0.35.0
+(no helmet)
+
+(투구 없음)
+%%%%
+#ko-verified: 0.35.0
+(no cloak)
+
+(망토 없음)
+%%%%
+#ko-verified: 0.35.0
+(no gloves)
+
+(장갑 없음)
+%%%%
+#ko-verified: 0.35.0
+(no boots)
+
+(장화 없음)
+%%%%
+#ko-verified: 0.35.0
+(no amulet)
+
+(목걸이 없음)
+%%%%
+#ko-verified: 0.35.0
+(no ring)
+
+(반지 없음)
+%%%%
+#ko-verified: 0.35.0
+(no body armour)
+
+(갑옷 없음)
+%%%%
+#ko-verified: 0.35.0
+(no weapon)
+
+(무기 없음)
+%%%%
+#ko-verified: 0.35.0
+no passive effects
+
+지속 효과 없음
+%%%%
+#ko-verified: 0.35.0
+no status effects
+
+상태 효과 없음
+%%%%
+#ko-verified: 0.35.0
+Title  -
+
+칭호  -
+%%%%
+#ko-verified: 0.35.0
+Favour -
+
+호의 -
+%%%%
+#ko-verified: 0.35.0
+Granted powers:{0}(Cost)
+
+받은 권능:{0}(비용)
+%%%%
+#ko-verified: 0.35.0
+Overview
+
+개요
+%%%%
+#ko-verified: 0.35.0
+Powers
+
+권능
+%%%%
+#ko-verified: 0.35.0
+Wrath
+
+분노
+%%%%
+#ko-verified: 0.35.0
+|Powers|Wrath
+
+|권능|분노
+%%%%
+#ko-verified: 0.35.0
+]: Overview|
+
+]: 개요|
+%%%%
+#ko-verified: 0.35.0
+]: Overview|Powers|
+
+]: 개요|권능|
+%%%%
+#ko-verified: 0.35.0
+{0} is aware of your devotion.
+
+{0:이} 당신의 신앙을 알고 있다.
+%%%%
+#ko-verified: 0.35.0
+{0}'s powers are not affected by the Invocations skill.
+
+{0}의 권능은 기원술 기술의 영향을 받지 않는다.
+%%%%
+#ko-verified: 0.35.0
+{0}'s wrath lasts for a relatively long duration.
+
+{0}의 분노는 비교적 오래간다.
+%%%%
+#ko-verified: 0.35.0
+{0}'s wrath lasts for a relatively short duration.
+
+{0}의 분노는 비교적 짧게 끝난다.
+%%%%
+#ko-verified: 0.35.0
+Ability - do what?{0}Cost{1}Failure
+
+능력 - 무엇을 할까?{0}비용{1}실패율
+%%%%
+#ko-verified: 0.35.0
+toggle between ability selection and description.
+
+능력 선택과 설명 보기를 전환한다.
+%%%%
+#ko-verified: 0.35.0
+] toggle between ability selection and description.
+
+] 능력 선택과 설명 보기를 전환한다.
+%%%%
+#ko-verified: 0.35.0
+Invocations -
+
+기원술 -
+%%%%
+#ko-verified: 0.35.0
+Dungeon Crawl Help
+
+던전 크롤 도움말
+%%%%
+#ko-verified: 0.35.0
+Press one of the following keys to
+
+다음 키를 누르면 던전 크롤의
+%%%%
+#ko-verified: 0.35.0
+obtain more information on a certain
+
+각 부분에 대한 자세한 정보를
+%%%%
+#ko-verified: 0.35.0
+aspect of Dungeon Crawl.
+
+볼 수 있다.
+%%%%
+#ko-verified: 0.35.0
+: List of commands
+
+: 명령어 목록
+%%%%
+#ko-verified: 0.35.0
+: Quickstart Guide
+
+: 빠른 시작 안내
+%%%%
+#ko-verified: 0.35.0
+: Browse character notes
+
+: 캐릭터 기록 보기
+%%%%
+#ko-verified: 0.35.0
+: Browse character dump
+
+: 캐릭터 덤프 보기
+%%%%
+#ko-verified: 0.35.0
+: Macros help
+
+: 매크로 도움말
+%%%%
+#ko-verified: 0.35.0
+: Options help
+
+: 옵션 도움말
+%%%%
+#ko-verified: 0.35.0
+: Table of aptitudes
+
+: 적성 표
+%%%%
+#ko-verified: 0.35.0
+: Lookup description
+
+: 설명 찾아보기
+%%%%
+#ko-verified: 0.35.0
+: FAQ
+
+: 자주 묻는 질문
+%%%%
+#ko-verified: 0.35.0
+: Version information
+
+: 버전 정보
+%%%%
+#ko-verified: 0.35.0
+: Display diagnostics
+
+: 진단 정보 보기
+%%%%
+#ko-verified: 0.35.0
+: This screen
+
+: 이 화면
+%%%%
+#ko-verified: 0.35.0
+Manual Contents
+
+설명서 목차
+%%%%
+#ko-verified: 0.35.0
+Table of contents
+
+목차
+%%%%
+#ko-verified: 0.35.0
+.      Overview
+
+.      개요
+%%%%
+#ko-verified: 0.35.0
+.      Starting Screen
+
+.      시작 화면
+%%%%
+#ko-verified: 0.35.0
+.      Attributes and Stats
+
+.      속성과 능력치
+%%%%
+#ko-verified: 0.35.0
+.      Exploring the Dungeon
+
+.      던전 탐험
+%%%%
+#ko-verified: 0.35.0
+.      Experience and Skills
+
+.      경험치와 기술
+%%%%
+#ko-verified: 0.35.0
+.      Monsters
+
+.      몬스터
+%%%%
+#ko-verified: 0.35.0
+.      Items
+
+.      아이템
+%%%%
+#ko-verified: 0.35.0
+.      Spellcasting
+
+.      주문 시전
+%%%%
+#ko-verified: 0.35.0
+.      Targeting
+
+.      조준
+%%%%
+#ko-verified: 0.35.0
+.      Religion
+
+.      신앙
+%%%%
+#ko-verified: 0.35.0
+.      Mutations
+
+.      돌연변이
+%%%%
+#ko-verified: 0.35.0
+.      Licence, Contact, History
+
+.      라이선스, 연락처, 역사
+%%%%
+#ko-verified: 0.35.0
+.      Macros, Options, Performance
+
+.      매크로, 옵션, 성능
+%%%%
+#ko-verified: 0.35.0
+.      Philosophy
+
+.      철학
+%%%%
+#ko-verified: 0.35.0
+.      List of Character Species
+
+.      캐릭터 종족 목록
+%%%%
+#ko-verified: 0.35.0
+.      List of Character Backgrounds
+
+.      캐릭터 배경 목록
+%%%%
+#ko-verified: 0.35.0
+.      List of Skills
+
+.      기술 목록
+%%%%
+#ko-verified: 0.35.0
+.      List of Keys and Commands
+
+.      키와 명령어 목록
+%%%%
+#ko-verified: 0.35.0
+.      Inscriptions
+
+.      새김글
+%%%%
+#ko-verified: 0.35.0
+.      Dungeon sprint modes
+
+.      던전 스프린트 모드
+%%%%
+#ko-verified: 0.35.0
+Offhand   :
+
+보조 손   :
+%%%%
+#ko-verified: 0.35.0
+(nothing)
+
+(없음)
+%%%%
+#ko-verified: 0.35.0
+Armour    :
+
+갑옷      :
+%%%%
+#ko-verified: 0.35.0
+Helmet    :
+
+투구      :
+%%%%
+#ko-verified: 0.35.0
+Gloves    :
+
+장갑      :
+%%%%
+#ko-verified: 0.35.0
+Boots     :
+
+장화      :
+%%%%
+#ko-verified: 0.35.0
+Cloak     :
+
+망토      :
+%%%%
+#ko-verified: 0.35.0
+Ring #{0}   :
+
+반지 {0}   :
+%%%%
+#ko-verified: 0.35.0
+Amulet    :
+
+목걸이    :
+%%%%
+#ko-verified: 0.35.0
+Weapon    :
+
+무기      :
+%%%%
+#ko-verified: 0.35.0
+Play time: {0} ({1} turns).
+
+플레이 시간: {0} ({1}턴).
+%%%%
+#ko-verified: 0.35.0
+Zot will find you in {0} turns if you stay in this branch and explore no new floors.
+
+이 갈림길에 머물며 새 층을 탐험하지 않으면 {0}턴 뒤 조트가 당신을 찾아낸다.
+%%%%
+#ko-verified: 0.35.0
+Dungeon
+
+던전
+%%%%
+#ko-verified: 0.35.0
+{0} the {1:noun}
+
+{1} {0}
+%%%%
+#ko-verified: 0.35.0
+{0:noun}:{1}
+
+{0}:{1}
+%%%%
+#ko-verified: 0.35.0
+{0:noun} ({1:noun})
+
+{0} ({1})
+%%%%
+#ko-verified: 0.35.0
+no special abilities
+
+특수 능력 없음
+%%%%
+#ko-verified: 0.35.0
+You aren't carrying any {0:noun}.
+
+{0:을} 가지고 있지 않다.
+%%%%
+#ko-verified: 0.35.0
+[<w>?</w>] describe selected
+
+[<w>?</w>] 선택 항목 설명
+%%%%
+#ko-verified: 0.35.0
+] describe selected
+
+] 선택 항목 설명
+%%%%
+#ko-verified: 0.35.0
+] select  [
+
+] 선택  [
+%%%%
+#ko-verified: 0.35.0
+] page up  [
+
+] 이전 쪽  [
+%%%%
+#ko-verified: 0.35.0
+] page down  [
+
+] 다음 쪽  [
+%%%%
+#ko-verified: 0.35.0
+] exit
+
+] 나가기
+%%%%

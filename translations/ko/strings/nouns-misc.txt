@@ -1,0 +1,47 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/nouns-misc.txt
+%%%%
+#ko-verified: 0.35.0
+travel
+
+이동
+%%%%
+#ko-verified: 0.35.0
+intertravel
+
+층간 이동
+%%%%
+#ko-verified: 0.35.0
+explore
+
+탐색
+%%%%
+#ko-verified: 0.35.0
+explore_greedy
+
+탐색
+%%%%
+#ko-verified: 0.35.0
+run
+
+달리기
+%%%%
+#ko-verified: 0.35.0
+corpse
+
+시체
+%%%%
+#ko-verified: 0.35.0
+skeleton
+
+해골
+%%%%
+#ko-verified: 0.35.0
+unarmed
+
+맨손
+%%%%
+#ko-verified: 0.35.0
+something
+
+무언가
+%%%%

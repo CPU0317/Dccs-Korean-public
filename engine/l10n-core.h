@@ -37,6 +37,7 @@
 #pragma once
 
 #include <map>
+#include <set>
 #include <string>
 #include <unordered_map>
 #include <vector>
@@ -67,6 +68,7 @@ struct Pattern
     std::vector<std::string> literals; // n+1 literal pieces around n holes
     std::vector<int> holes;            // placeholder index of each hole
     std::vector<bool> verb_hole;       // hole must be a verb-table entry
+    std::vector<bool> noun_hole;       // hole must translate ({N:noun})
     std::string tmpl;                  // Korean template
     int specificity = 0;               // total literal bytes; higher first
 };
@@ -77,7 +79,8 @@ public:
     // Parse one catalog file's text. Returns number of entries added.
     // `nouns` selects the noun table (exact, case-insensitive lookups used
     // to translate captured fragments) instead of the message table.
-    enum class table { messages, nouns, verbs };
+    // creatures: nouns counted with 마리 instead of 개
+    enum class table { messages, nouns, verbs, creatures };
     int load(const std::string &text, table t = table::messages);
     // Back-compat: nouns=true loads the noun table.
     int load(const std::string &text, bool nouns)
@@ -89,6 +92,12 @@ public:
     // Translate a fragment captured from a pattern (a noun phrase such as
     // "the orc" or "a +0 dagger"). Returns the input unchanged on no match.
     std::string translate_fragment(const std::string &frag, int depth = 0) const;
+    bool nouns_translate(const Pattern &p, const std::vector<std::string> &caps,
+                         int depth) const;
+    // Item names built by item-name.cc ("a +1 dagger of electrocution",
+    // "3 bubbling white potions", "+0 robe (worn)"); unchanged when a part
+    // is not in the noun tables.
+    std::string translate_item(const std::string &frag) const;
     // DCSS-Korean: a message that is already Korean (from the translated
     // speech database) but still holds English names substituted at run time
     // ("The orc{이} 외친다!"): each run of ASCII words is replaced by its
@@ -118,6 +127,7 @@ private:
     std::map<unsigned char, std::vector<size_t>> by_first;
     std::vector<size_t> leading;
     std::unordered_map<std::string, std::string> nouns_; // lowercased key
+    std::set<std::string> creatures_;                    // lowercased key
     std::unordered_map<std::string, std::string> verbs_; // exact key
     bool sorted = true;
     void reindex();

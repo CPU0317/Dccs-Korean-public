@@ -1,0 +1,257 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/nouns-branches.txt
+%%%%
+#ko-verified: 0.35.0
+dungeon
+
+던전
+%%%%
+#ko-verified: 0.35.0
+temple
+
+신전
+%%%%
+#ko-verified: 0.35.0
+ecumenical temple
+
+만신전
+%%%%
+#ko-verified: 0.35.0
+orcish mines
+
+오크 광산
+%%%%
+#ko-verified: 0.35.0
+elven halls
+
+엘프 전당
+%%%%
+#ko-verified: 0.35.0
+lair
+
+소굴
+%%%%
+#ko-verified: 0.35.0
+lair of beasts
+
+짐승 소굴
+%%%%
+#ko-verified: 0.35.0
+swamp
+
+늪
+%%%%
+#ko-verified: 0.35.0
+shoals
+
+여울
+%%%%
+#ko-verified: 0.35.0
+snake pit
+
+뱀 구덩이
+%%%%
+#ko-verified: 0.35.0
+spider nest
+
+거미 둥지
+%%%%
+#ko-verified: 0.35.0
+slime pits
+
+점액 구덩이
+%%%%
+#ko-verified: 0.35.0
+pits of slime
+
+점액 구덩이
+%%%%
+#ko-verified: 0.35.0
+vaults
+
+금고
+%%%%
+#ko-verified: 0.35.0
+crypt
+
+지하 묘지
+%%%%
+#ko-verified: 0.35.0
+tomb
+
+무덤
+%%%%
+#ko-verified: 0.35.0
+tomb of the ancients
+
+고대인의 무덤
+%%%%
+#ko-verified: 0.35.0
+depths
+
+심층부
+%%%%
+#ko-verified: 0.35.0
+hell
+
+지옥
+%%%%
+#ko-verified: 0.35.0
+vestibule of hell
+
+지옥 현관
+%%%%
+#ko-verified: 0.35.0
+dis
+
+디스
+%%%%
+#ko-verified: 0.35.0
+iron city of dis
+
+강철 도시 디스
+%%%%
+#ko-verified: 0.35.0
+gehenna
+
+게헨나
+%%%%
+#ko-verified: 0.35.0
+cocytus
+
+코키투스
+%%%%
+#ko-verified: 0.35.0
+tartarus
+
+타르타로스
+%%%%
+#ko-verified: 0.35.0
+zot
+
+조트
+%%%%
+#ko-verified: 0.35.0
+realm of zot
+
+조트의 영역
+%%%%
+#ko-verified: 0.35.0
+abyss
+
+어비스
+%%%%
+#ko-verified: 0.35.0
+pandemonium
+
+판데모니움
+%%%%
+#ko-verified: 0.35.0
+ziggurat
+
+지구라트
+%%%%
+#ko-verified: 0.35.0
+bazaar
+
+시장
+%%%%
+#ko-verified: 0.35.0
+trove
+
+보물고
+%%%%
+#ko-verified: 0.35.0
+treasure trove
+
+보물고
+%%%%
+#ko-verified: 0.35.0
+sewer
+
+하수도
+%%%%
+#ko-verified: 0.35.0
+ossuary
+
+납골당
+%%%%
+#ko-verified: 0.35.0
+bailey
+
+성채 안뜰
+%%%%
+#ko-verified: 0.35.0
+gauntlet
+
+시련장
+%%%%
+#ko-verified: 0.35.0
+ice cave
+
+얼음 동굴
+%%%%
+#ko-verified: 0.35.0
+volcano
+
+화산
+%%%%
+#ko-verified: 0.35.0
+wizlab
+
+연구실
+%%%%
+#ko-verified: 0.35.0
+wizard's laboratory
+
+마법사의 연구실
+%%%%
+#ko-verified: 0.35.0
+desolation
+
+황무지
+%%%%
+#ko-verified: 0.35.0
+desolation of salt
+
+소금 황무지
+%%%%
+#ko-verified: 0.35.0
+arena
+
+투기장
+%%%%
+#ko-verified: 0.35.0
+crucible
+
+도가니
+%%%%
+#ko-verified: 0.35.0
+crucible of flesh
+
+살덩이 도가니
+%%%%
+#ko-verified: 0.35.0
+necropolis
+
+망자의 도시
+%%%%
+#ko-verified: 0.35.0
+gulch
+
+협곡
+%%%%
+#ko-verified: 0.35.0
+gutter gulch
+
+하수 협곡
+%%%%
+#ko-verified: 0.35.0
+arena?
+
+투기장?
+%%%%
+#ko-verified: 0.35.0
+xom's arena of wonders
+
+좀의 경이로운 투기장
+%%%%

@@ -98,6 +98,9 @@ DCSS 0.35.0 한글화의 표기 기준. 번역·검수는 이 표를 따른다. 
 | unrandart | 고유 아티팩트 | | |
 | brand (weapon) | 속성 | 브랜드 | |
 | ego (armour) | 속성 | 에고 | |
+| "X of Y" (brand/ego) | "Y의 X" | | "dagger of flaming" → "화염의 단검", 개수는 뒤에: "물약 3개" |
+| scroll labelled X | 'X' 두루마리 | | 미감정 두루마리 이름은 원문 그대로 |
+| corpse | 시체 | | "rat corpse" → "쥐 시체" |
 | enchantment (+3) | 강화 수치 | | |
 | ammunition / missile | 탄환 | | 화살·돌 등 투사체 총칭 |
 | gizmo | 기즈모 | | 주조술사 전용 장치 |

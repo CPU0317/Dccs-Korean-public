@@ -4,6 +4,9 @@
  */
 #include "l10n-core.h"
 
+#include <cstring>
+#include <functional>
+
 #include <algorithm>
 #include <cctype>
 
@@ -322,6 +325,7 @@ void Catalog::clear()
     by_first.clear();
     leading.clear();
     nouns_.clear();
+    creatures_.clear();
     verbs_.clear();
 }
 
@@ -334,9 +338,11 @@ int Catalog::load(const std::string &text, table t)
 {
     const int n = parse_catalog(text, [&](const std::string &k,
                                           const std::string &v) {
-        if (t == table::nouns)
+        if (t == table::nouns || t == table::creatures)
         {
             nouns_[lower(k)] = v;
+            if (t == table::creatures)
+                creatures_.insert(lower(k));
             return;
         }
         if (t == table::verbs)
@@ -362,6 +368,7 @@ int Catalog::load(const std::string &text, table t)
                 p.literals.push_back(lit);
                 p.holes.push_back(idx);
                 p.verb_hole.push_back(part == "verb");
+                p.noun_hole.push_back(part == "noun");
                 p.specificity += static_cast<int>(lit.size());
                 lit.clear();
                 i = after;
@@ -532,6 +539,23 @@ std::string Catalog::expand(const Pattern &p,
     return out;
 }
 
+// DCSS-Korean: a {N:noun} hole only matches text the catalog can translate,
+// so a reordering key ("{0} the {1:noun}") never scrambles plain English.
+bool Catalog::nouns_translate(const Pattern &p,
+                              const std::vector<std::string> &caps,
+                              int depth) const
+{
+    for (size_t h = 0; h < p.holes.size(); ++h)
+    {
+        if (!p.noun_hole[h])
+            continue;
+        const std::string &c = caps[p.holes[h]];
+        if (!has_hangul(translate_fragment(c, depth + 1)))
+            return false;
+    }
+    return true;
+}
+
 std::string Catalog::translate_impl(const std::string &msg, int depth) const
 {
     if (msg.empty() || depth > 4)
@@ -554,9 +578,15 @@ std::string Catalog::translate_impl(const std::string &msg, int depth) const
                 }
         return false;
     };
-    auto try_list = [&](const std::vector<size_t> &list, std::string &out) {
+    // DCSS-Korean: min_spec lets a more specific leading-hole key
+    // ("{0} barely misses you.") beat an anchored one ("The {0} misses you.").
+    auto try_list = [&](const std::vector<size_t> &list, std::string &out,
+                        int min_spec, int &got_spec) {
         for (size_t i : list)
-            if (match(patterns[i], msg, caps) && !spans_sentences(caps))
+            if (patterns[i].specificity <= min_spec && min_spec)
+                break;
+            else if (match(patterns[i], msg, caps) && !spans_sentences(caps)
+                && nouns_translate(patterns[i], caps, depth))
             {
                 // DCSS-Korean: a key that ends in a hole ("Found {0}") swallows
                 // the sentence's full stop into the noun phrase. Move it back
@@ -573,6 +603,7 @@ std::string Catalog::translate_impl(const std::string &msg, int depth) const
                         stop = true;
                     }
                 }
+                got_spec = pt.specificity;
                 out = expand(pt, caps, depth);
                 if (stop && !out.empty() && out.back() != '.'
                     && out.back() != '!' && out.back() != '?')
@@ -588,9 +619,13 @@ std::string Catalog::translate_impl(const std::string &msg, int depth) const
         static_cast<unsigned char>(tolower(static_cast<unsigned char>(msg[0]))));
     // Both buckets are specificity-sorted; check the literal-prefixed one
     // first since its patterns are anchored.
-    if (bf != by_first.end() && try_list(bf->second, out))
-        return out;
-    if (try_list(leading, out))
+    int spec = 0, lspec = 0;
+    const bool anchored = bf != by_first.end()
+                          && try_list(bf->second, out, 0, spec);
+    std::string lout;
+    if (try_list(leading, lout, anchored ? spec : 0, lspec))
+        return lout;
+    if (anchored)
         return out;
     return msg;
 }
@@ -687,6 +722,50 @@ std::string Catalog::translate_fragment(const std::string &frag, int depth) cons
     std::string r = translate_impl(frag, depth);
     if (r != frag)
         return r;
+    {
+        const std::string it = translate_item(frag);
+        if (it != frag)
+            return it;
+    }
+    // DCSS-Korean: "a bat and a rat", "a bat, a rat and a goblin"
+    // or a plain comma list ("constriction, wandering")
+    const size_t and_at = frag.rfind(" and ");
+    const bool has_and = and_at != std::string::npos;
+    if (has_and || frag.find(", ") != std::string::npos)
+    {
+        std::vector<std::string> parts;
+        const std::string left = has_and ? frag.substr(0, and_at) : frag;
+        size_t at = 0;
+        while (true)
+        {
+            const size_t c = left.find(", ", at);
+            parts.push_back(left.substr(at, c == std::string::npos
+                                            ? std::string::npos : c - at));
+            if (c == std::string::npos)
+                break;
+            at = c + 2;
+        }
+        if (has_and)
+            parts.push_back(frag.substr(and_at + 5));
+        std::vector<std::string> ko;
+        for (const std::string &part : parts)
+        {
+            const std::string t = translate_fragment(part, depth + 1);
+            if (t == part || !has_hangul(t))
+                break;
+            ko.push_back(t);
+        }
+        if (ko.size() == parts.size())
+        {
+            std::string out;
+            for (size_t i = 0; i + 1 < ko.size(); ++i)
+            {
+                out += has_and && i + 2 == ko.size()
+                       ? attach_josa(ko[i], "와") + " " : ko[i] + ", ";
+            }
+            return out + ko.back();
+        }
+    }
     static const char *const articles[] = { "the ", "a ", "an ", "The ",
                                             "A ", "An " };
     for (const char *a : articles)
@@ -713,6 +792,215 @@ std::string Catalog::translate_fragment(const std::string &frag, int depth) cons
 }
 
 // DCSS-Korean: see the header.
+std::string Catalog::translate_item(const std::string &frag) const
+{
+    auto noun = [this](const std::string &w) -> std::string {
+        auto n = nouns_.find(lower(w));
+        return n == nouns_.end() ? std::string() : n->second;
+    };
+    // singular forms to try for an English plural word
+    auto singulars = [](const std::string &w) {
+        std::vector<std::string> v;
+        if (w.size() > 3 && w.compare(w.size() - 3, 3, "ves") == 0)
+            v.push_back(w.substr(0, w.size() - 3) + "f");
+        if (w.size() > 2 && w.compare(w.size() - 2, 2, "es") == 0)
+            v.push_back(w.substr(0, w.size() - 2));
+        if (w.size() > 1 && w.back() == 's')
+            v.push_back(w.substr(0, w.size() - 1));
+        return v;
+    };
+    // a phrase: whole lookup, "X of Y", "Y-ed X labelled Z", or
+    // adjective words + a final noun ("bubbling white potion")
+    std::function<std::string(const std::string &, bool)> phrase;
+    phrase = [&](const std::string &p, bool plural) -> std::string {
+        std::string t = noun(p);
+        if (!t.empty())
+            return t;
+        if (plural)
+        {
+            // "potions of curing" / "scrolls labelled X": first word
+            const size_t sp = p.find(' ');
+            const std::string first = p.substr(0, sp);
+            for (const std::string &s1 : singulars(first))
+            {
+                const std::string q = s1 + (sp == std::string::npos
+                                            ? "" : p.substr(sp));
+                t = phrase(q, false);
+                if (!t.empty())
+                    return t;
+            }
+            // "large rocks": last word
+            const size_t lsp = p.rfind(' ');
+            if (lsp != std::string::npos)
+                for (const std::string &s1 : singulars(p.substr(lsp + 1)))
+                {
+                    t = phrase(p.substr(0, lsp + 1) + s1, false);
+                    if (!t.empty())
+                        return t;
+                }
+        }
+        const size_t lab = p.find(" labelled ");
+        if (lab != std::string::npos)
+        {
+            const std::string base = noun(p.substr(0, lab));
+            if (!base.empty())
+                return "'" + p.substr(lab + 10) + "' " + base;
+            return "";
+        }
+        const size_t of = p.rfind(" of ");
+        if (of != std::string::npos)
+        {
+            const std::string base = phrase(p.substr(0, of), false);
+            std::string egs = p.substr(of + 4);
+            if (egs.compare(0, 4, "the ") == 0)
+                egs = egs.substr(4);
+            const std::string ego = noun(egs);
+            if (!base.empty() && !ego.empty())
+                return ego + "의 " + base;
+        }
+        // adjectives + noun
+        const size_t lsp = p.rfind(' ');
+        if (lsp == std::string::npos)
+            return "";
+        const std::string head = noun(p.substr(lsp + 1));
+        if (head.empty())
+            return "";
+        std::string out;
+        size_t i = 0;
+        while (i < lsp)
+        {
+            size_t j = p.find(' ', i);
+            if (j == std::string::npos || j > lsp)
+                j = lsp;
+            const std::string w = noun(p.substr(i, j - i));
+            if (w.empty())
+                return "";
+            out += w + " ";
+            i = j + 1;
+        }
+        return out + head;
+    };
+
+    // "a +0 short sword; 4 stones" (items here)
+    if (frag.find("; ") != std::string::npos)
+    {
+        std::string out;
+        size_t at = 0;
+        while (true)
+        {
+            const size_t semi = frag.find("; ", at);
+            const std::string part = frag.substr(at, semi == std::string::npos
+                                                     ? std::string::npos
+                                                     : semi - at);
+            const std::string t = part.find_first_not_of(' ')
+                                  == std::string::npos
+                                  ? part : translate_item(part);
+            if (t == part && !t.empty() && t.find_first_not_of(' ')
+                                           != std::string::npos)
+            {
+                return frag;
+            }
+            out += t;
+            if (semi == std::string::npos)
+                break;
+            out += "; ";
+            at = semi + 2;
+        }
+        return out;
+    }
+    std::string s = frag;
+    // trailing status: " (worn)", " (weapon)"
+    std::string status;
+    if (s.size() > 3 && s.back() == ')')
+    {
+        const size_t lp = s.rfind(" (");
+        if (lp != std::string::npos)
+        {
+            const std::string inner = s.substr(lp + 2, s.size() - lp - 3);
+            std::string st = noun(s.substr(lp + 1));
+            // wand charges "(5)" stay as they are
+            if (st.empty() && !inner.empty()
+                && inner.find_first_not_of("0123456789") == std::string::npos)
+            {
+                st = s.substr(lp + 1);
+            }
+            if (!st.empty())
+            {
+                status = " " + st;
+                s = s.substr(0, lp);
+            }
+        }
+    }
+    // article or count
+    long count = 1;
+    static const char *const arts[] = { "a ", "an ", "the ", "A ", "An ",
+                                        "The " };
+    bool stripped = false;
+    for (const char *a : arts)
+    {
+        const size_t n = strlen(a);
+        if (s.compare(0, n, a) == 0 && s.size() > n)
+        {
+            s = s.substr(n);
+            stripped = true;
+            break;
+        }
+    }
+    if (!stripped && !s.empty() && isdigit(static_cast<unsigned char>(s[0])))
+    {
+        size_t k = 0;
+        while (k < s.size() && isdigit(static_cast<unsigned char>(s[k])))
+            ++k;
+        if (k < s.size() && s[k] == ' ')
+        {
+            count = strtol(s.substr(0, k).c_str(), nullptr, 10);
+            s = s.substr(k + 1);
+        }
+    }
+    // enchantment
+    std::string ench;
+    if (s.size() > 2 && (s[0] == '+' || s[0] == '-')
+        && isdigit(static_cast<unsigned char>(s[1])))
+    {
+        const size_t sp = s.find(' ');
+        if (sp != std::string::npos)
+        {
+            ench = s.substr(0, sp + 1);
+            s = s.substr(sp + 1);
+        }
+    }
+    // "pair of gloves": the Korean noun is already the pair
+    if (s.compare(0, 8, "pair of ") == 0 || s.compare(0, 9, "pairs of ") == 0)
+        s = s.substr(s.find(" of ") + 4);
+    if (s.empty())
+        return frag;
+    std::string core = phrase(s, count != 1);
+    // bare plural without a count ("quivering stones")
+    if (core.empty() && count == 1 && !stripped)
+        core = phrase(s, true);
+    if (core.empty() || (ench.empty() && status.empty() && count == 1
+                         && !stripped && core == noun(s)))
+    {
+        // nothing gained over the plain noun lookup done by the caller
+        return core.empty() ? frag : core;
+    }
+    std::string out = ench + core;
+    if (count != 1)
+    {
+        // creatures are counted with 마리 ("자칼 3마리")
+        bool creature = creatures_.count(lower(s)) > 0;
+        const size_t lsp = s.rfind(' ');
+        const std::string head = s.substr(0, lsp == std::string::npos
+                                             ? 0 : lsp + 1);
+        const std::string last = s.substr(lsp == std::string::npos
+                                          ? 0 : lsp + 1);
+        for (const std::string &w : singulars(last))
+            creature = creature || creatures_.count(lower(head + w)) > 0;
+        out += " " + std::to_string(count) + (creature ? "마리" : "개");
+    }
+    return out + status;
+}
+
 std::string Catalog::localise_mixed(const std::string &msg) const
 {
     auto is_word = [](char c) {

@@ -1,0 +1,1098 @@
+# 자동 생성: tools/extract_nouns.py (DCSS 0.35.0 원본 소스)
+# 키 = 관사 없는 영문 소문자 명사. 번역은 translations/ko/strings/ 의 같은 파일에 작성.
+%%%%
+# mon-info-flag-name.h
+charmed
+
+charmed
+%%%%
+# mon-info-flag-name.h
+hexed
+
+hexed
+%%%%
+# mon-info-flag-name.h
+control wrested from you
+
+control wrested from you
+%%%%
+# mon-info-flag-name.h
+summoned
+
+summoned
+%%%%
+# mon-info-flag-name.h
+minion
+
+minion
+%%%%
+# mon-info-flag-name.h
+unrewarding
+
+unrewarding
+%%%%
+# mon-info-flag-name.h
+wandering
+
+wandering
+%%%%
+# mon-info-flag-name.h
+mesmerising
+
+mesmerising
+%%%%
+# mon-info-flag-name.h
+berserk
+
+berserk
+%%%%
+# mon-info-flag-name.h
+rolling
+
+rolling
+%%%%
+# mon-info-flag-name.h
+reflects damage
+
+reflects damage
+%%%%
+# mon-info-flag-name.h
+reflecting injuries
+
+reflecting injuries
+%%%%
+# mon-info-flag-name.h
+reflect damage
+
+reflect damage
+%%%%
+# mon-info-flag-name.h
+soul bound
+
+soul bound
+%%%%
+# mon-info-flag-name.h
+souls bound
+
+souls bound
+%%%%
+# mon-info-flag-name.h
+strong
+
+strong
+%%%%
+# mon-info-flag-name.h
+empowered
+
+empowered
+%%%%
+# mon-info-flag-name.h
+spells empowered
+
+spells empowered
+%%%%
+# mon-info-flag-name.h
+charged
+
+charged
+%%%%
+# mon-info-flag-name.h
+fully charged
+
+fully charged
+%%%%
+# mon-info-flag-name.h
+charging
+
+charging
+%%%%
+# mon-info-flag-name.h
+partially charged
+
+partially charged
+%%%%
+# mon-info-flag-name.h
+agile
+
+agile
+%%%%
+# mon-info-flag-name.h
+unusually agile
+
+unusually agile
+%%%%
+# mon-info-flag-name.h
+swift
+
+swift
+%%%%
+# mon-info-flag-name.h
+covering ground quickly
+
+covering ground quickly
+%%%%
+# mon-info-flag-name.h
+stilling wind
+
+stilling wind
+%%%%
+# mon-info-flag-name.h
+stilling the winds
+
+stilling the winds
+%%%%
+# mon-info-flag-name.h
+silencing
+
+silencing
+%%%%
+# mon-info-flag-name.h
+radiating silence
+
+radiating silence
+%%%%
+# mon-info-flag-name.h
+can howl
+
+can howl
+%%%%
+# mon-info-flag-name.h
+ready to howl
+
+ready to howl
+%%%%
+# mon-info-flag-name.h
+vortex
+
+vortex
+%%%%
+# mon-info-flag-name.h
+surrounded by a freezing vortex
+
+surrounded by a freezing vortex
+%%%%
+# mon-info-flag-name.h
+vortices
+
+vortices
+%%%%
+# mon-info-flag-name.h
+surrounded by restless winds
+
+surrounded by restless winds
+%%%%
+# mon-info-flag-name.h
+frenzied
+
+frenzied
+%%%%
+# mon-info-flag-name.h
+frenzied and wild
+
+frenzied and wild
+%%%%
+# mon-info-flag-name.h
+scary
+
+scary
+%%%%
+# mon-info-flag-name.h
+inspiring fear
+
+inspiring fear
+%%%%
+# mon-info-flag-name.h
+chanting recall
+
+chanting recall
+%%%%
+# mon-info-flag-name.h
+deflects missiles
+
+deflects missiles
+%%%%
+# mon-info-flag-name.h
+deflecting missiles
+
+deflecting missiles
+%%%%
+# mon-info-flag-name.h
+toxic aura
+
+toxic aura
+%%%%
+# mon-info-flag-name.h
+radiating toxic energy
+
+radiating toxic energy
+%%%%
+# mon-info-flag-name.h
+toxic auras
+
+toxic auras
+%%%%
+# mon-info-flag-name.h
+concentrated venom
+
+concentrated venom
+%%%%
+# mon-info-flag-name.h
+marked with the sign of ruin
+
+marked with the sign of ruin
+%%%%
+# mon-info-flag-name.h
+signs of ruin
+
+signs of ruin
+%%%%
+# mon-info-flag-name.h
+resistant
+
+resistant
+%%%%
+# mon-info-flag-name.h
+unusually resistant
+
+unusually resistant
+%%%%
+# mon-info-flag-name.h
+invisible
+
+invisible
+%%%%
+# mon-info-flag-name.h
+slightly transparent
+
+slightly transparent
+%%%%
+# mon-info-flag-name.h
+regenerating
+
+regenerating
+%%%%
+# mon-info-flag-name.h
+strong-willed
+
+strong-willed
+%%%%
+# mon-info-flag-name.h
+sheltered
+
+sheltered
+%%%%
+# mon-info-flag-name.h
+sheltered from injuries
+
+sheltered from injuries
+%%%%
+# mon-info-flag-name.h
+incited
+
+incited
+%%%%
+# mon-info-flag-name.h
+incited by gozag
+
+incited by Gozag
+%%%%
+# mon-info-flag-name.h
+clouds
+
+clouds
+%%%%
+# mon-info-flag-name.h
+surrounded by thunder
+
+surrounded by thunder
+%%%%
+# mon-info-flag-name.h
+surrounded by flames
+
+surrounded by flames
+%%%%
+# mon-info-flag-name.h
+surrounded by chaotic energy
+
+surrounded by chaotic energy
+%%%%
+# mon-info-flag-name.h
+surrounded by mutagenic energy
+
+surrounded by mutagenic energy
+%%%%
+# mon-info-flag-name.h
+surrounded by fog
+
+surrounded by fog
+%%%%
+# mon-info-flag-name.h
+surrounded by freezing clouds
+
+surrounded by freezing clouds
+%%%%
+# mon-info-flag-name.h
+surrounded by negative energy
+
+surrounded by negative energy
+%%%%
+# mon-info-flag-name.h
+surrounded by acidic fog
+
+surrounded by acidic fog
+%%%%
+# mon-info-flag-name.h
+surrounded by foul miasma
+
+surrounded by foul miasma
+%%%%
+# mon-info-flag-name.h
+flame-wreathed
+
+flame-wreathed
+%%%%
+# mon-info-flag-name.h
+unsilenced
+
+unsilenced
+%%%%
+# mon-info-flag-name.h
+unaffected by silence
+
+unaffected by silence
+%%%%
+# mon-info-flag-name.h
+doubled vigour
+
+doubled vigour
+%%%%
+# mon-info-flag-name.h
+doubled in vigour
+
+doubled in vigour
+%%%%
+# mon-info-flag-name.h
+soul-gripped
+
+soul-gripped
+%%%%
+# mon-info-flag-name.h
+caught
+
+caught
+%%%%
+# mon-info-flag-name.h
+entangled in a net
+
+entangled in a net
+%%%%
+# mon-info-flag-name.h
+webbed
+
+webbed
+%%%%
+# mon-info-flag-name.h
+entangled in a web
+
+entangled in a web
+%%%%
+# mon-info-flag-name.h
+paralysed
+
+paralysed
+%%%%
+# mon-info-flag-name.h
+petrified
+
+petrified
+%%%%
+# mon-info-flag-name.h
+confused
+
+confused
+%%%%
+# mon-info-flag-name.h
+dormant
+
+dormant
+%%%%
+# mon-info-flag-name.h
+asleep
+
+asleep
+%%%%
+# mon-info-flag-name.h
+unaware
+
+unaware
+%%%%
+# mon-info-flag-name.h
+blind
+
+blind
+%%%%
+# mon-info-flag-name.h
+distracted
+
+distracted
+%%%%
+# mon-info-flag-name.h
+not watching you
+
+not watching you
+%%%%
+# mon-info-flag-name.h
+unable to see you
+
+unable to see you
+%%%%
+# mon-info-flag-name.h
+infested
+
+infested
+%%%%
+# mon-info-flag-name.h
+stupefied
+
+stupefied
+%%%%
+# mon-info-flag-name.h
+withering
+
+withering
+%%%%
+# mon-info-flag-name.h
+withering away
+
+withering away
+%%%%
+# mon-info-flag-name.h
+crumbling
+
+crumbling
+%%%%
+# mon-info-flag-name.h
+crumbling away
+
+crumbling away
+%%%%
+# mon-info-flag-name.h
+petrifying
+
+petrifying
+%%%%
+# mon-info-flag-name.h
+petrifying slowly
+
+petrifying slowly
+%%%%
+# mon-info-flag-name.h
+mad
+
+mad
+%%%%
+# mon-info-flag-name.h
+lost in madness
+
+lost in madness
+%%%%
+# mon-info-flag-name.h
+fleeing
+
+fleeing
+%%%%
+# mon-info-flag-name.h
+dazed
+
+dazed
+%%%%
+# mon-info-flag-name.h
+mute
+
+mute
+%%%%
+# mon-info-flag-name.h
+frozen
+
+frozen
+%%%%
+# mon-info-flag-name.h
+encased in ice
+
+encased in ice
+%%%%
+# mon-info-flag-name.h
+burning
+
+burning
+%%%%
+# mon-info-flag-name.h
+covered in liquid flames
+
+covered in liquid flames
+%%%%
+# mon-info-flag-name.h
+very poisoned
+
+very poisoned
+%%%%
+# mon-info-flag-name.h
+extremely poisoned
+
+extremely poisoned
+%%%%
+# mon-info-flag-name.h
+contam
+
+contam
+%%%%
+# mon-info-flag-name.h
+contaminated
+
+contaminated
+%%%%
+# mon-info-flag-name.h
+heavy contam
+
+heavy contam
+%%%%
+# mon-info-flag-name.h
+heavily contaminated
+
+heavily contaminated
+%%%%
+# mon-info-flag-name.h
+catching breath
+
+catching breath
+%%%%
+# mon-info-flag-name.h
+catching @possessive@ breath
+
+catching @possessive@ breath
+%%%%
+# mon-info-flag-name.h
+weak-willed
+
+weak-willed
+%%%%
+# mon-info-flag-name.h
+combustible
+
+combustible
+%%%%
+# mon-info-flag-name.h
+more vulnerable to fire
+
+more vulnerable to fire
+%%%%
+# mon-info-flag-name.h
+easily poisoned
+
+easily poisoned
+%%%%
+# mon-info-flag-name.h
+more vulnerable to poison
+
+more vulnerable to poison
+%%%%
+# mon-info-flag-name.h
+misshapen
+
+misshapen
+%%%%
+# mon-info-flag-name.h
+misshapen and mutated
+
+misshapen and mutated
+%%%%
+# mon-info-flag-name.h
+corroded
+
+corroded
+%%%%
+# mon-info-flag-name.h
+flayed
+
+flayed
+%%%%
+# mon-info-flag-name.h
+covered in terrible wounds
+
+covered in terrible wounds
+%%%%
+# mon-info-flag-name.h
+rooted
+
+rooted
+%%%%
+# mon-info-flag-name.h
+constricted by roots
+
+constricted by roots
+%%%%
+# mon-info-flag-name.h
+clutched
+
+clutched
+%%%%
+# mon-info-flag-name.h
+constricted by zombie hands
+
+constricted by zombie hands
+%%%%
+# mon-info-flag-name.h
+skewered
+
+skewered
+%%%%
+# mon-info-flag-name.h
+skewered by barbs
+
+skewered by barbs
+%%%%
+# mon-info-flag-name.h
+sick
+
+sick
+%%%%
+# mon-info-flag-name.h
+weak
+
+weak
+%%%%
+# mon-info-flag-name.h
+drained
+
+drained
+%%%%
+# mon-info-flag-name.h
+lightly drained
+
+lightly drained
+%%%%
+# mon-info-flag-name.h
+very drained
+
+very drained
+%%%%
+# mon-info-flag-name.h
+heavily drained
+
+heavily drained
+%%%%
+# mon-info-flag-name.h
+magic-sapped
+
+magic-sapped
+%%%%
+# mon-info-flag-name.h
+softly glowing
+
+softly glowing
+%%%%
+# mon-info-flag-name.h
+coronas
+
+coronas
+%%%%
+# mon-info-flag-name.h
+flooded
+
+flooded
+%%%%
+# mon-info-flag-name.h
+unable to breathe
+
+unable to breathe
+%%%%
+# mon-info-flag-name.h
+anchored
+
+anchored
+%%%%
+# mon-info-flag-name.h
+unable to translocate
+
+unable to translocate
+%%%%
+# mon-info-flag-name.h
+struggling
+
+struggling
+%%%%
+# mon-info-flag-name.h
+covering ground slowly
+
+covering ground slowly
+%%%%
+# mon-info-flag-name.h
+pain bonded
+
+pain bonded
+%%%%
+# mon-info-flag-name.h
+sharing @possessive@ pain
+
+sharing @possessive@ pain
+%%%%
+# mon-info-flag-name.h
+idealised
+
+idealised
+%%%%
+# mon-info-flag-name.h
+ally target
+
+ally target
+%%%%
+# mon-info-flag-name.h
+magic disrupted
+
+magic disrupted
+%%%%
+# mon-info-flag-name.h
+anguished
+
+anguished
+%%%%
+# mon-info-flag-name.h
+reflecting
+
+reflecting
+%%%%
+# mon-info-flag-name.h
+reflecting blocked projectiles
+
+reflecting blocked projectiles
+%%%%
+# mon-info-flag-name.h
+teleporting
+
+teleporting
+%%%%
+# mon-info-flag-name.h
+about to teleport
+
+about to teleport
+%%%%
+# mon-info-flag-name.h
+bound in place
+
+bound in place
+%%%%
+# mon-info-flag-name.h
+bullseye target
+
+bullseye target
+%%%%
+# mon-info-flag-name.h
+targeted by your dimensional bullseye
+
+targeted by your dimensional bullseye
+%%%%
+# mon-info-flag-name.h
+vitrified
+
+vitrified
+%%%%
+# mon-info-flag-name.h
+fragile as glass
+
+fragile as glass
+%%%%
+# mon-info-flag-name.h
+agonized
+
+agonized
+%%%%
+# mon-info-flag-name.h
+cursed with the promise of agony
+
+cursed with the promise of agony
+%%%%
+# mon-info-flag-name.h
+cursed with agony
+
+cursed with agony
+%%%%
+# mon-info-flag-name.h
+retreating
+
+retreating
+%%%%
+# mon-info-flag-name.h
+divinely empowered
+
+divinely empowered
+%%%%
+# mon-info-flag-name.h
+empowered by the touch of beogh
+
+empowered by the touch of Beogh
+%%%%
+# mon-info-flag-name.h
+anointable
+
+anointable
+%%%%
+# mon-info-flag-name.h
+ready to become your apostle
+
+ready to become your apostle
+%%%%
+# mon-info-flag-name.h
+target of vengeance
+
+target of vengeance
+%%%%
+# mon-info-flag-name.h
+target of orcish vengeance
+
+target of orcish vengeance
+%%%%
+# mon-info-flag-name.h
+targets of vengeance
+
+targets of vengeance
+%%%%
+# mon-info-flag-name.h
+magnetised
+
+magnetised
+%%%%
+# mon-info-flag-name.h
+covered in magnetic dust
+
+covered in magnetic dust
+%%%%
+# mon-info-flag-name.h
+afflicted by rimeblight
+
+afflicted by rimeblight
+%%%%
+# mon-info-flag-name.h
+shadowless
+
+shadowless
+%%%%
+# mon-info-flag-name.h
+missing a shadow
+
+missing a shadow
+%%%%
+# mon-info-flag-name.h
+paralysed with fear
+
+paralysed with fear
+%%%%
+# mon-info-flag-name.h
+soul-splintered
+
+soul-splintered
+%%%%
+# mon-info-flag-name.h
+grapneled
+
+grapneled
+%%%%
+# mon-info-flag-name.h
+tempered
+
+tempered
+%%%%
+# mon-info-flag-name.h
+untethered
+
+untethered
+%%%%
+# mon-info-flag-name.h
+untethered in space
+
+untethered in space
+%%%%
+# mon-info-flag-name.h
+chaos-laced
+
+chaos-laced
+%%%%
+# mon-info-flag-name.h
+interlaced with chaos
+
+interlaced with chaos
+%%%%
+# mon-info-flag-name.h
+vexed
+
+vexed
+%%%%
+# mon-info-flag-name.h
+lashing out in frustration
+
+lashing out in frustration
+%%%%
+# mon-info-flag-name.h
+ablaze
+
+ablaze
+%%%%
+# mon-info-flag-name.h
+ablaze with memories
+
+ablaze with memories
+%%%%
+# mon-info-flag-name.h
+bee
+
+bee
+%%%%
+# mon-info-flag-name.h
+winding a clockwork bee
+
+winding a clockwork bee
+%%%%
+# mon-info-flag-name.h
+figment
+
+figment
+%%%%
+# mon-info-flag-name.h
+feeble figment
+
+feeble figment
+%%%%
+# mon-info-flag-name.h
+paradox
+
+paradox
+%%%%
+# mon-info-flag-name.h
+touched by paradox
+
+touched by paradox
+%%%%
+# mon-info-flag-name.h
+warded
+
+warded
+%%%%
+# mon-info-flag-name.h
+damage-immune at range
+
+damage-immune at range
+%%%%
+# mon-info-flag-name.h
+dim
+
+dim
+%%%%
+# mon-info-flag-name.h
+diminished spells
+
+diminished spells
+%%%%
+# mon-info-flag-name.h
+called by a tesseract
+
+called by a tesseract
+%%%%
+# mon-info-flag-name.h
+ready to sunder
+
+ready to sunder
+%%%%
+# mon-info-flag-name.h
+exposed
+
+exposed
+%%%%
+# mon-info-flag-name.h
+remembered
+
+remembered
+%%%%
+# mon-info-flag-name.h
+phased
+
+phased
+%%%%
+# mon-info-flag-name.h
+out of phase
+
+out of phase
+%%%%
+# mon-info-flag-name.h
+divine shielded
+
+divine shielded
+%%%%
+# mon-info-flag-name.h
+divinely shielded
+
+divinely shielded
+%%%%
+# mon-info-flag-name.h
+guardian
+
+guardian
+%%%%
+# mon-info-flag-name.h
+your guardian
+
+your guardian
+%%%%
+# mon-info-flag-name.h
+maybe fake
+
+maybe fake
+%%%%
+# mon-info.cc equipment
+wands
+
+wands
+%%%%
+# mon-info.cc equipment
+polearm
+
+polearm
+%%%%
+# mon-info.cc equipment
+launcher
+
+launcher
+%%%%
+# mon-info.cc equipment
+launchers
+
+launchers
+%%%%
+# mon-info.cc equipment
+missile
+
+missile
+%%%%
+# mon-info.cc equipment
+missiles
+
+missiles
+%%%%
+# mon-info.cc equipment
+reaching
+
+reaching
+%%%%
+# mon-info.cc equipment
+constriction
+
+constriction
+%%%%
+# mon-info.cc equipment
+trample
+
+trample
+%%%%
+# mon-info.cc equipment
+drag
+
+drag
+%%%%

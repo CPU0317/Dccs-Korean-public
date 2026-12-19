@@ -1,0 +1,637 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/nouns-titles.txt
+%%%%
+#ko-verified: 0.35.0
+trooper
+
+병졸
+%%%%
+#ko-verified: 0.35.0
+warrior
+
+용사
+%%%%
+#ko-verified: 0.35.0
+slayer
+
+학살자
+%%%%
+#ko-verified: 0.35.0
+conqueror
+
+정복자
+%%%%
+#ko-verified: 0.35.0
+cutter
+
+칼잡이
+%%%%
+#ko-verified: 0.35.0
+slicer
+
+썰개
+%%%%
+#ko-verified: 0.35.0
+swashbuckler
+
+칼부림꾼
+%%%%
+#ko-verified: 0.35.0
+cutthroat
+
+목따개
+%%%%
+#ko-verified: 0.35.0
+politician
+
+정치가
+%%%%
+#ko-verified: 0.35.0
+slasher
+
+베는 자
+%%%%
+#ko-verified: 0.35.0
+carver
+
+새기는 자
+%%%%
+#ko-verified: 0.35.0
+fencer
+
+검객
+%%%%
+#ko-verified: 0.35.0
+swordmaster
+
+검의 달인
+%%%%
+#ko-verified: 0.35.0
+chopper
+
+찍는 자
+%%%%
+#ko-verified: 0.35.0
+cleaver
+
+가르는 자
+%%%%
+#ko-verified: 0.35.0
+severer
+
+절단자
+%%%%
+#ko-verified: 0.35.0
+axe maniac
+
+도끼광
+%%%%
+#ko-verified: 0.35.0
+cudgeller
+
+몽둥이꾼
+%%%%
+#ko-verified: 0.35.0
+basher
+
+후려치는 자
+%%%%
+#ko-verified: 0.35.0
+bludgeoner
+
+두들기는 자
+%%%%
+#ko-verified: 0.35.0
+shatterer
+
+박살꾼
+%%%%
+#ko-verified: 0.35.0
+skullcrusher
+
+두개골 분쇄자
+%%%%
+#ko-verified: 0.35.0
+poker
+
+찌르는 자
+%%%%
+#ko-verified: 0.35.0
+spear-bearer
+
+창잡이
+%%%%
+#ko-verified: 0.35.0
+impaler
+
+꿰뚫는 자
+%%%%
+#ko-verified: 0.35.0
+phalangite
+
+밀집 창병
+%%%%
+#ko-verified: 0.35.0
+twirler
+
+돌리는 자
+%%%%
+#ko-verified: 0.35.0
+cruncher
+
+으스러뜨리는 자
+%%%%
+#ko-verified: 0.35.0
+stickfighter
+
+봉술가
+%%%%
+#ko-verified: 0.35.0
+pulveriser
+
+분쇄자
+%%%%
+#ko-verified: 0.35.0
+chief of staff
+
+봉술의 대가
+%%%%
+#ko-verified: 0.35.0
+shooter
+
+사수
+%%%%
+#ko-verified: 0.35.0
+skirmisher
+
+척후병
+%%%%
+#ko-verified: 0.35.0
+crack shot
+
+명사수
+%%%%
+#ko-verified: 0.35.0
+chucker
+
+던지는 자
+%%%%
+#ko-verified: 0.35.0
+thrower
+
+투척수
+%%%%
+#ko-verified: 0.35.0
+deadly accurate
+
+백발백중
+%%%%
+#ko-verified: 0.35.0
+hawkeye
+
+매의 눈
+%%%%
+#ko-verified: 0.35.0
+covered
+
+가린 자
+%%%%
+#ko-verified: 0.35.0
+protected
+
+보호받는 자
+%%%%
+#ko-verified: 0.35.0
+tortoise
+
+거북
+%%%%
+#ko-verified: 0.35.0
+impregnable
+
+난공불락
+%%%%
+#ko-verified: 0.35.0
+invulnerable
+
+불사신
+%%%%
+#ko-verified: 0.35.0
+ducker
+
+피하는 자
+%%%%
+#ko-verified: 0.35.0
+nimble
+
+날랜 자
+%%%%
+#ko-verified: 0.35.0
+spry
+
+재빠른 자
+%%%%
+#ko-verified: 0.35.0
+acrobat
+
+곡예사
+%%%%
+#ko-verified: 0.35.0
+intangible
+
+잡히지 않는 자
+%%%%
+#ko-verified: 0.35.0
+sneak
+
+살금이
+%%%%
+#ko-verified: 0.35.0
+covert
+
+숨은 자
+%%%%
+#ko-verified: 0.35.0
+unseen
+
+보이지 않는 자
+%%%%
+#ko-verified: 0.35.0
+imperceptible
+
+감지 불가
+%%%%
+#ko-verified: 0.35.0
+ninja
+
+닌자
+%%%%
+#ko-verified: 0.35.0
+shield-bearer
+
+방패잡이
+%%%%
+#ko-verified: 0.35.0
+blocker
+
+막는 자
+%%%%
+#ko-verified: 0.35.0
+peltast
+
+경방패병
+%%%%
+#ko-verified: 0.35.0
+hoplite
+
+중장보병
+%%%%
+#ko-verified: 0.35.0
+ruffian
+
+불량배
+%%%%
+#ko-verified: 0.35.0
+grappler
+
+잡기꾼
+%%%%
+#ko-verified: 0.35.0
+brawler
+
+싸움꾼
+%%%%
+#ko-verified: 0.35.0
+wrestler
+
+레슬러
+%%%%
+#ko-verified: 0.35.0
+magician
+
+마술사
+%%%%
+#ko-verified: 0.35.0
+thaumaturge
+
+기적술사
+%%%%
+#ko-verified: 0.35.0
+eclecticist
+
+절충주의자
+%%%%
+#ko-verified: 0.35.0
+sorcerer
+
+마도사
+%%%%
+#ko-verified: 0.35.0
+archmage
+
+대마법사
+%%%%
+#ko-verified: 0.35.0
+destroyer
+
+파괴자
+%%%%
+#ko-verified: 0.35.0
+devastator
+
+초토화자
+%%%%
+#ko-verified: 0.35.0
+ruinous
+
+파멸자
+%%%%
+#ko-verified: 0.35.0
+annihilator
+
+섬멸자
+%%%%
+#ko-verified: 0.35.0
+vexing
+
+성가신 자
+%%%%
+#ko-verified: 0.35.0
+jinx
+
+재수 옴
+%%%%
+#ko-verified: 0.35.0
+bewitcher
+
+홀리는 자
+%%%%
+#ko-verified: 0.35.0
+maledictor
+
+저주꾼
+%%%%
+#ko-verified: 0.35.0
+spellbinder
+
+마법 속박자
+%%%%
+#ko-verified: 0.35.0
+caller
+
+부르는 자
+%%%%
+#ko-verified: 0.35.0
+convoker
+
+소집자
+%%%%
+#ko-verified: 0.35.0
+planerender
+
+차원 분쇄자
+%%%%
+#ko-verified: 0.35.0
+grave robber
+
+도굴꾼
+%%%%
+#ko-verified: 0.35.0
+reanimator
+
+되살리는 자
+%%%%
+#ko-verified: 0.35.0
+thanatomancer
+
+죽음술사
+%%%%
+#ko-verified: 0.35.0
+grasshopper
+
+메뚜기
+%%%%
+#ko-verified: 0.35.0
+blinker
+
+깜빡이
+%%%%
+#ko-verified: 0.35.0
+portalist
+
+차원문술사
+%%%%
+#ko-verified: 0.35.0
+tinkerer
+
+땜장이
+%%%%
+#ko-verified: 0.35.0
+fabricator
+
+제작자
+%%%%
+#ko-verified: 0.35.0
+mechanist
+
+기계공
+%%%%
+#ko-verified: 0.35.0
+siegecrafter
+
+공성 기술자
+%%%%
+#ko-verified: 0.35.0
+architect of ages
+
+시대의 설계자
+%%%%
+#ko-verified: 0.35.0
+firebug
+
+불장난꾼
+%%%%
+#ko-verified: 0.35.0
+arsonist
+
+방화범
+%%%%
+#ko-verified: 0.35.0
+scorcher
+
+태우는 자
+%%%%
+#ko-verified: 0.35.0
+pyromancer
+
+화염술사
+%%%%
+#ko-verified: 0.35.0
+infernalist
+
+지옥불술사
+%%%%
+#ko-verified: 0.35.0
+chiller
+
+냉기꾼
+%%%%
+#ko-verified: 0.35.0
+frost mage
+
+서리 마법사
+%%%%
+#ko-verified: 0.35.0
+gelid
+
+얼음장
+%%%%
+#ko-verified: 0.35.0
+cryomancer
+
+빙결술사
+%%%%
+#ko-verified: 0.35.0
+englaciator
+
+빙하술사
+%%%%
+#ko-verified: 0.35.0
+gusty
+
+돌풍
+%%%%
+#ko-verified: 0.35.0
+zephyrmancer
+
+미풍술사
+%%%%
+#ko-verified: 0.35.0
+stormcaller
+
+폭풍을 부르는 자
+%%%%
+#ko-verified: 0.35.0
+meteorologist
+
+기상학자
+%%%%
+#ko-verified: 0.35.0
+digger
+
+땅꾼
+%%%%
+#ko-verified: 0.35.0
+geomancer
+
+대지술사
+%%%%
+#ko-verified: 0.35.0
+earth mage
+
+대지 마법사
+%%%%
+#ko-verified: 0.35.0
+metallomancer
+
+금속술사
+%%%%
+#ko-verified: 0.35.0
+petrodigitator
+
+석화술사
+%%%%
+#ko-verified: 0.35.0
+apothecary
+
+약제사
+%%%%
+#ko-verified: 0.35.0
+toxicologist
+
+독물학자
+%%%%
+#ko-verified: 0.35.0
+hermetic
+
+연금 수행자
+%%%%
+#ko-verified: 0.35.0
+philosopher
+
+철학자
+%%%%
+#ko-verified: 0.35.0
+quintessent
+
+정수의 경지
+%%%%
+#ko-verified: 0.35.0
+unbeliever
+
+불신자
+%%%%
+#ko-verified: 0.35.0
+agnostic
+
+불가지론자
+%%%%
+#ko-verified: 0.35.0
+dissident
+
+반골
+%%%%
+#ko-verified: 0.35.0
+heretic
+
+이단자
+%%%%
+#ko-verified: 0.35.0
+apostate
+
+배교자
+%%%%
+#ko-verified: 0.35.0
+charlatan
+
+사기꾼
+%%%%
+#ko-verified: 0.35.0
+prestidigitator
+
+요술사
+%%%%
+#ko-verified: 0.35.0
+fetichist
+
+물신 숭배자
+%%%%
+#ko-verified: 0.35.0
+evocator
+
+마도구술사
+%%%%
+#ko-verified: 0.35.0
+ex machina
+
+기계 장치의 신
+%%%%
+#ko-verified: 0.35.0
+changeling
+
+바꿔친 아이
+%%%%
+#ko-verified: 0.35.0
+metamorph
+
+변신체
+%%%%
+#ko-verified: 0.35.0
+talismancer
+
+부적술사
+%%%%
+#ko-verified: 0.35.0
+protean
+
+변화무쌍
+%%%%

@@ -1,0 +1,1097 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/nouns-monstatus.txt
+%%%%
+#ko-verified: 0.35.0
+charmed
+
+매혹됨
+%%%%
+#ko-verified: 0.35.0
+hexed
+
+조종 빼앗김
+%%%%
+#ko-verified: 0.35.0
+control wrested from you
+
+당신의 조종에서 벗어남
+%%%%
+#ko-verified: 0.35.0
+summoned
+
+소환됨
+%%%%
+#ko-verified: 0.35.0
+minion
+
+하수인
+%%%%
+#ko-verified: 0.35.0
+unrewarding
+
+보상 없음
+%%%%
+#ko-verified: 0.35.0
+wandering
+
+배회 중
+%%%%
+#ko-verified: 0.35.0
+mesmerising
+
+매혹하는 중
+%%%%
+#ko-verified: 0.35.0
+berserk
+
+광폭화
+%%%%
+#ko-verified: 0.35.0
+rolling
+
+구르는 중
+%%%%
+#ko-verified: 0.35.0
+reflects damage
+
+피해 반사
+%%%%
+#ko-verified: 0.35.0
+reflecting injuries
+
+부상을 되돌려 줌
+%%%%
+#ko-verified: 0.35.0
+reflect damage
+
+피해 반사
+%%%%
+#ko-verified: 0.35.0
+soul bound
+
+영혼 결속
+%%%%
+#ko-verified: 0.35.0
+souls bound
+
+영혼 결속
+%%%%
+#ko-verified: 0.35.0
+strong
+
+강화됨
+%%%%
+#ko-verified: 0.35.0
+empowered
+
+강화됨
+%%%%
+#ko-verified: 0.35.0
+spells empowered
+
+주문 강화됨
+%%%%
+#ko-verified: 0.35.0
+charged
+
+충전됨
+%%%%
+#ko-verified: 0.35.0
+fully charged
+
+완전히 충전됨
+%%%%
+#ko-verified: 0.35.0
+charging
+
+충전 중
+%%%%
+#ko-verified: 0.35.0
+partially charged
+
+일부 충전됨
+%%%%
+#ko-verified: 0.35.0
+agile
+
+민첩함
+%%%%
+#ko-verified: 0.35.0
+unusually agile
+
+유난히 민첩함
+%%%%
+#ko-verified: 0.35.0
+swift
+
+신속함
+%%%%
+#ko-verified: 0.35.0
+covering ground quickly
+
+빠르게 이동 중
+%%%%
+#ko-verified: 0.35.0
+stilling wind
+
+고요한 바람
+%%%%
+#ko-verified: 0.35.0
+stilling the winds
+
+바람을 잠재우는 중
+%%%%
+#ko-verified: 0.35.0
+silencing
+
+침묵
+%%%%
+#ko-verified: 0.35.0
+radiating silence
+
+침묵을 퍼뜨리는 중
+%%%%
+#ko-verified: 0.35.0
+can howl
+
+울부짖기 가능
+%%%%
+#ko-verified: 0.35.0
+ready to howl
+
+울부짖을 준비가 됨
+%%%%
+#ko-verified: 0.35.0
+vortex
+
+소용돌이
+%%%%
+#ko-verified: 0.35.0
+surrounded by a freezing vortex
+
+얼어붙는 소용돌이에 둘러싸임
+%%%%
+#ko-verified: 0.35.0
+vortices
+
+소용돌이
+%%%%
+#ko-verified: 0.35.0
+surrounded by restless winds
+
+거센 바람에 둘러싸임
+%%%%
+#ko-verified: 0.35.0
+frenzied
+
+광란
+%%%%
+#ko-verified: 0.35.0
+frenzied and wild
+
+광란에 빠짐
+%%%%
+#ko-verified: 0.35.0
+scary
+
+공포
+%%%%
+#ko-verified: 0.35.0
+inspiring fear
+
+공포를 불러일으킴
+%%%%
+#ko-verified: 0.35.0
+chanting recall
+
+소환 영창 중
+%%%%
+#ko-verified: 0.35.0
+deflects missiles
+
+투사체 튕겨 냄
+%%%%
+#ko-verified: 0.35.0
+deflecting missiles
+
+투사체를 튕겨 내는 중
+%%%%
+#ko-verified: 0.35.0
+toxic aura
+
+독기
+%%%%
+#ko-verified: 0.35.0
+radiating toxic energy
+
+독기를 내뿜는 중
+%%%%
+#ko-verified: 0.35.0
+toxic auras
+
+독기
+%%%%
+#ko-verified: 0.35.0
+concentrated venom
+
+농축된 독
+%%%%
+#ko-verified: 0.35.0
+marked with the sign of ruin
+
+파멸의 표식이 새겨짐
+%%%%
+#ko-verified: 0.35.0
+signs of ruin
+
+파멸의 표식
+%%%%
+#ko-verified: 0.35.0
+resistant
+
+저항력
+%%%%
+#ko-verified: 0.35.0
+unusually resistant
+
+유난히 저항력이 강함
+%%%%
+#ko-verified: 0.35.0
+invisible
+
+투명
+%%%%
+#ko-verified: 0.35.0
+slightly transparent
+
+약간 투명함
+%%%%
+#ko-verified: 0.35.0
+regenerating
+
+재생 중
+%%%%
+#ko-verified: 0.35.0
+strong-willed
+
+의지가 강함
+%%%%
+#ko-verified: 0.35.0
+sheltered
+
+보호받음
+%%%%
+#ko-verified: 0.35.0
+sheltered from injuries
+
+부상에서 보호받음
+%%%%
+#ko-verified: 0.35.0
+incited
+
+선동됨
+%%%%
+#ko-verified: 0.35.0
+incited by gozag
+
+고자그에게 선동됨
+%%%%
+#ko-verified: 0.35.0
+clouds
+
+구름
+%%%%
+#ko-verified: 0.35.0
+surrounded by thunder
+
+천둥에 둘러싸임
+%%%%
+#ko-verified: 0.35.0
+surrounded by flames
+
+불길에 둘러싸임
+%%%%
+#ko-verified: 0.35.0
+surrounded by chaotic energy
+
+혼돈 에너지에 둘러싸임
+%%%%
+#ko-verified: 0.35.0
+surrounded by mutagenic energy
+
+변이 에너지에 둘러싸임
+%%%%
+#ko-verified: 0.35.0
+surrounded by fog
+
+안개에 둘러싸임
+%%%%
+#ko-verified: 0.35.0
+surrounded by freezing clouds
+
+얼어붙는 구름에 둘러싸임
+%%%%
+#ko-verified: 0.35.0
+surrounded by negative energy
+
+음에너지에 둘러싸임
+%%%%
+#ko-verified: 0.35.0
+surrounded by acidic fog
+
+산성 안개에 둘러싸임
+%%%%
+#ko-verified: 0.35.0
+surrounded by foul miasma
+
+악취 나는 독기에 둘러싸임
+%%%%
+#ko-verified: 0.35.0
+flame-wreathed
+
+불꽃에 휘감김
+%%%%
+#ko-verified: 0.35.0
+unsilenced
+
+침묵 무시
+%%%%
+#ko-verified: 0.35.0
+unaffected by silence
+
+침묵의 영향을 받지 않음
+%%%%
+#ko-verified: 0.35.0
+doubled vigour
+
+활력 두 배
+%%%%
+#ko-verified: 0.35.0
+doubled in vigour
+
+활력이 두 배가 됨
+%%%%
+#ko-verified: 0.35.0
+soul-gripped
+
+영혼이 붙잡힘
+%%%%
+#ko-verified: 0.35.0
+caught
+
+걸림
+%%%%
+#ko-verified: 0.35.0
+entangled in a net
+
+그물에 얽힘
+%%%%
+#ko-verified: 0.35.0
+webbed
+
+거미줄
+%%%%
+#ko-verified: 0.35.0
+entangled in a web
+
+거미줄에 얽힘
+%%%%
+#ko-verified: 0.35.0
+paralysed
+
+마비
+%%%%
+#ko-verified: 0.35.0
+petrified
+
+석화
+%%%%
+#ko-verified: 0.35.0
+confused
+
+혼란
+%%%%
+#ko-verified: 0.35.0
+dormant
+
+휴면
+%%%%
+#ko-verified: 0.35.0
+asleep
+
+잠듦
+%%%%
+#ko-verified: 0.35.0
+unaware
+
+눈치 못 챔
+%%%%
+#ko-verified: 0.35.0
+blind
+
+실명
+%%%%
+#ko-verified: 0.35.0
+distracted
+
+주의 산만
+%%%%
+#ko-verified: 0.35.0
+not watching you
+
+당신을 보고 있지 않음
+%%%%
+#ko-verified: 0.35.0
+unable to see you
+
+당신을 보지 못함
+%%%%
+#ko-verified: 0.35.0
+infested
+
+기생당함
+%%%%
+#ko-verified: 0.35.0
+stupefied
+
+멍해짐
+%%%%
+#ko-verified: 0.35.0
+withering
+
+시들어 감
+%%%%
+#ko-verified: 0.35.0
+withering away
+
+시들어 가는 중
+%%%%
+#ko-verified: 0.35.0
+crumbling
+
+부서져 감
+%%%%
+#ko-verified: 0.35.0
+crumbling away
+
+부서져 가는 중
+%%%%
+#ko-verified: 0.35.0
+petrifying
+
+석화 중
+%%%%
+#ko-verified: 0.35.0
+petrifying slowly
+
+서서히 석화되는 중
+%%%%
+#ko-verified: 0.35.0
+mad
+
+광기
+%%%%
+#ko-verified: 0.35.0
+lost in madness
+
+광기에 사로잡힘
+%%%%
+#ko-verified: 0.35.0
+fleeing
+
+도망 중
+%%%%
+#ko-verified: 0.35.0
+dazed
+
+어리둥절
+%%%%
+#ko-verified: 0.35.0
+mute
+
+침묵
+%%%%
+#ko-verified: 0.35.0
+frozen
+
+얼어붙음
+%%%%
+#ko-verified: 0.35.0
+encased in ice
+
+얼음에 갇힘
+%%%%
+#ko-verified: 0.35.0
+burning
+
+불탐
+%%%%
+#ko-verified: 0.35.0
+covered in liquid flames
+
+액체 불길에 뒤덮임
+%%%%
+#ko-verified: 0.35.0
+very poisoned
+
+심한 중독
+%%%%
+#ko-verified: 0.35.0
+extremely poisoned
+
+극심한 중독
+%%%%
+#ko-verified: 0.35.0
+contam
+
+오염
+%%%%
+#ko-verified: 0.35.0
+contaminated
+
+오염됨
+%%%%
+#ko-verified: 0.35.0
+heavy contam
+
+심한 오염
+%%%%
+#ko-verified: 0.35.0
+heavily contaminated
+
+심하게 오염됨
+%%%%
+#ko-verified: 0.35.0
+catching breath
+
+숨 고르는 중
+%%%%
+#ko-verified: 0.35.0
+catching @possessive@ breath
+
+@possessive@ 숨을 고르는 중
+%%%%
+#ko-verified: 0.35.0
+weak-willed
+
+의지가 약함
+%%%%
+#ko-verified: 0.35.0
+combustible
+
+가연성
+%%%%
+#ko-verified: 0.35.0
+more vulnerable to fire
+
+불에 더 약함
+%%%%
+#ko-verified: 0.35.0
+easily poisoned
+
+쉽게 중독됨
+%%%%
+#ko-verified: 0.35.0
+more vulnerable to poison
+
+독에 더 약함
+%%%%
+#ko-verified: 0.35.0
+misshapen
+
+기형
+%%%%
+#ko-verified: 0.35.0
+misshapen and mutated
+
+기형으로 변이됨
+%%%%
+#ko-verified: 0.35.0
+corroded
+
+부식됨
+%%%%
+#ko-verified: 0.35.0
+flayed
+
+가죽 벗겨짐
+%%%%
+#ko-verified: 0.35.0
+covered in terrible wounds
+
+끔찍한 상처로 뒤덮임
+%%%%
+#ko-verified: 0.35.0
+rooted
+
+뿌리에 묶임
+%%%%
+#ko-verified: 0.35.0
+constricted by roots
+
+뿌리에 조여짐
+%%%%
+#ko-verified: 0.35.0
+clutched
+
+붙잡힘
+%%%%
+#ko-verified: 0.35.0
+constricted by zombie hands
+
+좀비 손에 조여짐
+%%%%
+#ko-verified: 0.35.0
+skewered
+
+꿰뚫림
+%%%%
+#ko-verified: 0.35.0
+skewered by barbs
+
+가시에 꿰뚫림
+%%%%
+#ko-verified: 0.35.0
+sick
+
+병듦
+%%%%
+#ko-verified: 0.35.0
+weak
+
+약화
+%%%%
+#ko-verified: 0.35.0
+drained
+
+흡수당함
+%%%%
+#ko-verified: 0.35.0
+lightly drained
+
+약간 흡수당함
+%%%%
+#ko-verified: 0.35.0
+very drained
+
+많이 흡수당함
+%%%%
+#ko-verified: 0.35.0
+heavily drained
+
+심하게 흡수당함
+%%%%
+#ko-verified: 0.35.0
+magic-sapped
+
+마력 고갈
+%%%%
+#ko-verified: 0.35.0
+softly glowing
+
+은은히 빛남
+%%%%
+#ko-verified: 0.35.0
+coronas
+
+빛무리
+%%%%
+#ko-verified: 0.35.0
+flooded
+
+물에 잠김
+%%%%
+#ko-verified: 0.35.0
+unable to breathe
+
+숨을 쉴 수 없음
+%%%%
+#ko-verified: 0.35.0
+anchored
+
+고정됨
+%%%%
+#ko-verified: 0.35.0
+unable to translocate
+
+전이 불가
+%%%%
+#ko-verified: 0.35.0
+struggling
+
+버둥거림
+%%%%
+#ko-verified: 0.35.0
+covering ground slowly
+
+느리게 이동 중
+%%%%
+#ko-verified: 0.35.0
+pain bonded
+
+고통 결속
+%%%%
+#ko-verified: 0.35.0
+sharing @possessive@ pain
+
+@possessive@ 고통을 나누는 중
+%%%%
+#ko-verified: 0.35.0
+idealised
+
+이상화됨
+%%%%
+#ko-verified: 0.35.0
+ally target
+
+아군 목표
+%%%%
+#ko-verified: 0.35.0
+magic disrupted
+
+마법 교란됨
+%%%%
+#ko-verified: 0.35.0
+anguished
+
+고뇌
+%%%%
+#ko-verified: 0.35.0
+reflecting
+
+반사 중
+%%%%
+#ko-verified: 0.35.0
+reflecting blocked projectiles
+
+막은 투사체를 반사함
+%%%%
+#ko-verified: 0.35.0
+teleporting
+
+순간이동 중
+%%%%
+#ko-verified: 0.35.0
+about to teleport
+
+곧 순간이동함
+%%%%
+#ko-verified: 0.35.0
+bound in place
+
+제자리에 묶임
+%%%%
+#ko-verified: 0.35.0
+bullseye target
+
+과녁
+%%%%
+#ko-verified: 0.35.0
+targeted by your dimensional bullseye
+
+당신의 차원 과녁에 조준됨
+%%%%
+#ko-verified: 0.35.0
+vitrified
+
+유리화
+%%%%
+#ko-verified: 0.35.0
+fragile as glass
+
+유리처럼 연약함
+%%%%
+#ko-verified: 0.35.0
+agonized
+
+고통
+%%%%
+#ko-verified: 0.35.0
+cursed with the promise of agony
+
+고통의 약속에 저주받음
+%%%%
+#ko-verified: 0.35.0
+cursed with agony
+
+고통의 저주
+%%%%
+#ko-verified: 0.35.0
+retreating
+
+후퇴 중
+%%%%
+#ko-verified: 0.35.0
+divinely empowered
+
+신성 강화
+%%%%
+#ko-verified: 0.35.0
+empowered by the touch of beogh
+
+베오그의 손길로 강화됨
+%%%%
+#ko-verified: 0.35.0
+anointable
+
+성유 가능
+%%%%
+#ko-verified: 0.35.0
+ready to become your apostle
+
+당신의 사도가 될 준비가 됨
+%%%%
+#ko-verified: 0.35.0
+target of vengeance
+
+복수 대상
+%%%%
+#ko-verified: 0.35.0
+target of orcish vengeance
+
+오크의 복수 대상
+%%%%
+#ko-verified: 0.35.0
+targets of vengeance
+
+복수 대상
+%%%%
+#ko-verified: 0.35.0
+magnetised
+
+자화됨
+%%%%
+#ko-verified: 0.35.0
+covered in magnetic dust
+
+자성 가루에 뒤덮임
+%%%%
+#ko-verified: 0.35.0
+afflicted by rimeblight
+
+서리마름병에 걸림
+%%%%
+#ko-verified: 0.35.0
+shadowless
+
+그림자 없음
+%%%%
+#ko-verified: 0.35.0
+missing a shadow
+
+그림자가 없음
+%%%%
+#ko-verified: 0.35.0
+paralysed with fear
+
+공포로 마비됨
+%%%%
+#ko-verified: 0.35.0
+soul-splintered
+
+영혼이 쪼개짐
+%%%%
+#ko-verified: 0.35.0
+grapneled
+
+갈고리에 걸림
+%%%%
+#ko-verified: 0.35.0
+tempered
+
+단련됨
+%%%%
+#ko-verified: 0.35.0
+untethered
+
+속박 풀림
+%%%%
+#ko-verified: 0.35.0
+untethered in space
+
+공간에서 떨어져 나옴
+%%%%
+#ko-verified: 0.35.0
+chaos-laced
+
+혼돈이 깃듦
+%%%%
+#ko-verified: 0.35.0
+interlaced with chaos
+
+혼돈이 얽혀 있음
+%%%%
+#ko-verified: 0.35.0
+vexed
+
+짜증남
+%%%%
+#ko-verified: 0.35.0
+lashing out in frustration
+
+분풀이 중
+%%%%
+#ko-verified: 0.35.0
+ablaze
+
+불붙음
+%%%%
+#ko-verified: 0.35.0
+ablaze with memories
+
+기억으로 불타오름
+%%%%
+#ko-verified: 0.35.0
+bee
+
+벌
+%%%%
+#ko-verified: 0.35.0
+winding a clockwork bee
+
+태엽 벌을 감는 중
+%%%%
+#ko-verified: 0.35.0
+figment
+
+환영
+%%%%
+#ko-verified: 0.35.0
+feeble figment
+
+허약한 환영
+%%%%
+#ko-verified: 0.35.0
+paradox
+
+역설
+%%%%
+#ko-verified: 0.35.0
+touched by paradox
+
+역설에 닿음
+%%%%
+#ko-verified: 0.35.0
+warded
+
+보호막
+%%%%
+#ko-verified: 0.35.0
+damage-immune at range
+
+원거리 피해 면역
+%%%%
+#ko-verified: 0.35.0
+dim
+
+희미함
+%%%%
+#ko-verified: 0.35.0
+diminished spells
+
+주문 약화됨
+%%%%
+#ko-verified: 0.35.0
+called by a tesseract
+
+테서랙트에 불려 옴
+%%%%
+#ko-verified: 0.35.0
+ready to sunder
+
+분쇄 준비됨
+%%%%
+#ko-verified: 0.35.0
+exposed
+
+노출됨
+%%%%
+#ko-verified: 0.35.0
+remembered
+
+기억됨
+%%%%
+#ko-verified: 0.35.0
+phased
+
+위상 이탈
+%%%%
+#ko-verified: 0.35.0
+out of phase
+
+위상에서 벗어남
+%%%%
+#ko-verified: 0.35.0
+divine shielded
+
+신성 방패
+%%%%
+#ko-verified: 0.35.0
+divinely shielded
+
+신성하게 보호받음
+%%%%
+#ko-verified: 0.35.0
+guardian
+
+수호자
+%%%%
+#ko-verified: 0.35.0
+your guardian
+
+당신의 수호자
+%%%%
+#ko-verified: 0.35.0
+maybe fake
+
+가짜일 수도 있음
+%%%%
+#ko-verified: 0.35.0
+wands
+
+마법봉
+%%%%
+#ko-verified: 0.35.0
+polearm
+
+장병기
+%%%%
+#ko-verified: 0.35.0
+launcher
+
+발사기
+%%%%
+#ko-verified: 0.35.0
+launchers
+
+발사기
+%%%%
+#ko-verified: 0.35.0
+missile
+
+투사체
+%%%%
+#ko-verified: 0.35.0
+missiles
+
+투사체
+%%%%
+#ko-verified: 0.35.0
+reaching
+
+원거리 공격
+%%%%
+#ko-verified: 0.35.0
+constriction
+
+조이기
+%%%%
+#ko-verified: 0.35.0
+trample
+
+짓밟기
+%%%%
+#ko-verified: 0.35.0
+drag
+
+끌어당기기
+%%%%

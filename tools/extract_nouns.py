@@ -131,6 +131,33 @@ def skills():
     return d
 
 
+def branches():
+    """Branch short names ("Lair", status line "Lair:3") and long names
+    without the article ("Lair of Beasts", "Welcome back to the Lair of
+    Beasts!")."""
+    d = OrderedDict()
+    text = drop_tag34((SRC / "branch-data.h").read_text(encoding="utf-8"))
+    for m in re.finditer(r'\{ BRANCH_\w+,.*?"([^"]*)",\s*"([^"]*)",\s*"[^"]*"', text, re.S):
+        short, long_ = m.group(1), re.sub(r"^(the|a|an) ", "", m.group(2), flags=re.I)
+        add(d, short, "branch-data.h")
+        add(d, long_, "branch-data.h")
+    return d
+
+
+def titles():
+    """Skill titles shown after the player's name ("Lee the Cutter").
+    Titles with @placeholders@ are filled in at run time and skipped."""
+    d = OrderedDict()
+    text = drop_tag34((SRC / "skills.cc").read_text(encoding="utf-8"))
+    body = text[text.index("skill_titles[NUM_SKILLS][7]"):]
+    body = body[:body.index("};")]
+    for m in re.finditer(r'^\s*\{("[^"]*"(?:,\s*"[^"]*")*)\}', body, re.M):
+        for t in re.findall(r'"([^"]*)"', m.group(1))[1:6]:
+            if t and "@" not in t:
+                add(d, t, "skills.cc skill_titles")
+    return d
+
+
 def _yaml_names(sub):
     d = OrderedDict()
     for f in sorted((SRC / "dat" / sub).glob("*.yaml")):
@@ -159,6 +186,76 @@ def gods():
     return d
 
 
+ARRAY_RE = re.compile(r'(\w+)\[\]\s*=\s*\{(.*?)\};', re.S)
+SKIP_PARTS = {"", "obsolescence", "obsolete", "bugginess", "buggy", "debug",
+              "num_special", "bogus", "bug-filled"}
+
+
+def item_parts():
+    """Words item-name.cc puts around item base names: brands and egos
+    ("dagger of flaming"), unidentified appearances ("bubbling white
+    potion", "jewelled iron wand"), prefixes ("bound", "runed") and the
+    inventory status suffixes ("(worn)")."""
+    d = OrderedDict()
+    text = drop_tag34((SRC / "item-name.cc").read_text(encoding="utf-8"))
+    for name, body in ARRAY_RE.findall(text):
+        if not re.search(r"brands_verbose|brands_adj|potion_qualifiers|potion_colours"
+                         r"|primary_strings|secondary_strings", name):
+            continue
+        for lit in re.findall(r'"([^"]*)"', body):
+            lit = lit.strip()
+            if lit not in SKIP_PARTS:
+                add(d, lit, f"item-name.cc {name}")
+    armour = func_body(text, "const char* special_armour_type_name("
+                       "special_armour_type ego, bool terse)")
+    missile = func_body(text, "const char* special_missile_type_name("
+                        "special_missile_type ego, mbn_type t)")
+    # armour: only the non-terse names; missile: the long forms
+    for body in (armour.split("    else")[0], missile):
+        for lit in re.findall(r'"([^"]*)"', body):
+            if lit not in SKIP_PARTS and lit not in ("disperse", "disjunct"):
+                add(d, lit, "item-name.cc ego")
+    for w in ("bound", "chaotic", "replica", "enchanted", "embroidered", "shiny",
+              "dyed", "runed", "glowing", "potion", "scroll", "wand", "ring",
+              "amulet", "book", "manual", "staff", "(weapon)", "(offhand)",
+              "(worn)", "(quivered)", "(curse)"):
+        add(d, w, "item-name.cc name_aux")
+    return d
+
+
+def misc_nouns():
+    """Run modes ("Key pressed, stopping explore.") and corpse words
+    ("a rat corpse")."""
+    d = OrderedDict()
+    text = drop_tag34((SRC / "travel.cc").read_text(encoding="utf-8"))
+    body = func_body(text, "static const char *_run_mode_name(int runmode)")
+    for lit in re.findall(r'"([^"]+)"', body):
+        add(d, lit, "travel.cc _run_mode_name")
+    for w in ("corpse", "skeleton"):
+        add(d, w, "item-name.cc corpse")
+    add(d, "unarmed", "newgame.cc weapon choice")
+    add(d, "something", "mon-util.cc unseen monster")
+    return d
+
+
+def mon_status():
+    """Monster status words shown after names ("goblin (wandering)") and in
+    the targeter ("control wrested from you")."""
+    d = OrderedDict()
+    text = drop_tag34((SRC / "mon-info-flag-name.h").read_text(encoding="utf-8"))
+    for row in re.findall(r'\{\s*MB_\w+\s*,(.*?)\}', text):
+        for lit in re.findall(r'"([^"]*)"', row):
+            if lit:
+                add(d, lit, "mon-info-flag-name.h")
+    text = (SRC / "mon-info.cc").read_text(encoding="utf-8")
+    body = func_body(text, "void mons_conditions_string(")
+    for row in re.findall(r'\{MB_UNSAFE,(.*?)\}', body, re.S):
+        for lit in re.findall(r'"([^"]*)"', row):
+            if lit:
+                add(d, lit, "mon-info.cc equipment")
+    return d
+
+
 def write(name, d):
     lines = ["# 자동 생성: tools/extract_nouns.py (DCSS 0.35.0 원본 소스)",
              "# 키 = 관사 없는 영문 소문자 명사. 번역은 translations/ko/strings/ 의 같은 파일에 작성."]
@@ -176,7 +273,11 @@ def main():
     for name, fn in (("nouns-monsters.txt", monsters), ("nouns-items.txt", items),
                      ("nouns-features.txt", features), ("nouns-spells.txt", spells),
                      ("nouns-gods.txt", gods), ("nouns-skills.txt", skills),
-                     ("nouns-species.txt", species), ("nouns-backgrounds.txt", backgrounds)):
+                     ("nouns-species.txt", species), ("nouns-backgrounds.txt", backgrounds),
+                     ("nouns-titles.txt", titles), ("nouns-branches.txt", branches),
+                     ("nouns-itemparts.txt", item_parts),
+                     ("nouns-misc.txt", misc_nouns),
+                     ("nouns-monstatus.txt", mon_status)):
         d = OrderedDict((k, v) for k, v in fn().items() if k not in seen)
         seen.update(d)
         n = write(name, d)

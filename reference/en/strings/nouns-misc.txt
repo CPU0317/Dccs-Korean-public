@@ -1,0 +1,48 @@
+# 자동 생성: tools/extract_nouns.py (DCSS 0.35.0 원본 소스)
+# 키 = 관사 없는 영문 소문자 명사. 번역은 translations/ko/strings/ 의 같은 파일에 작성.
+%%%%
+# travel.cc _run_mode_name
+travel
+
+travel
+%%%%
+# travel.cc _run_mode_name
+intertravel
+
+intertravel
+%%%%
+# travel.cc _run_mode_name
+explore
+
+explore
+%%%%
+# travel.cc _run_mode_name
+explore_greedy
+
+explore_greedy
+%%%%
+# travel.cc _run_mode_name
+run
+
+run
+%%%%
+# item-name.cc corpse
+corpse
+
+corpse
+%%%%
+# item-name.cc corpse
+skeleton
+
+skeleton
+%%%%
+# newgame.cc weapon choice
+unarmed
+
+unarmed
+%%%%
+# mon-util.cc unseen monster
+something
+
+something
+%%%%

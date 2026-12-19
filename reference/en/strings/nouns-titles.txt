@@ -1,0 +1,638 @@
+# 자동 생성: tools/extract_nouns.py (DCSS 0.35.0 원본 소스)
+# 키 = 관사 없는 영문 소문자 명사. 번역은 translations/ko/strings/ 의 같은 파일에 작성.
+%%%%
+# skills.cc skill_titles
+trooper
+
+Trooper
+%%%%
+# skills.cc skill_titles
+warrior
+
+Warrior
+%%%%
+# skills.cc skill_titles
+slayer
+
+Slayer
+%%%%
+# skills.cc skill_titles
+conqueror
+
+Conqueror
+%%%%
+# skills.cc skill_titles
+cutter
+
+Cutter
+%%%%
+# skills.cc skill_titles
+slicer
+
+Slicer
+%%%%
+# skills.cc skill_titles
+swashbuckler
+
+Swashbuckler
+%%%%
+# skills.cc skill_titles
+cutthroat
+
+Cutthroat
+%%%%
+# skills.cc skill_titles
+politician
+
+Politician
+%%%%
+# skills.cc skill_titles
+slasher
+
+Slasher
+%%%%
+# skills.cc skill_titles
+carver
+
+Carver
+%%%%
+# skills.cc skill_titles
+fencer
+
+Fencer
+%%%%
+# skills.cc skill_titles
+swordmaster
+
+Swordmaster
+%%%%
+# skills.cc skill_titles
+chopper
+
+Chopper
+%%%%
+# skills.cc skill_titles
+cleaver
+
+Cleaver
+%%%%
+# skills.cc skill_titles
+severer
+
+Severer
+%%%%
+# skills.cc skill_titles
+axe maniac
+
+Axe Maniac
+%%%%
+# skills.cc skill_titles
+cudgeller
+
+Cudgeller
+%%%%
+# skills.cc skill_titles
+basher
+
+Basher
+%%%%
+# skills.cc skill_titles
+bludgeoner
+
+Bludgeoner
+%%%%
+# skills.cc skill_titles
+shatterer
+
+Shatterer
+%%%%
+# skills.cc skill_titles
+skullcrusher
+
+Skullcrusher
+%%%%
+# skills.cc skill_titles
+poker
+
+Poker
+%%%%
+# skills.cc skill_titles
+spear-bearer
+
+Spear-Bearer
+%%%%
+# skills.cc skill_titles
+impaler
+
+Impaler
+%%%%
+# skills.cc skill_titles
+phalangite
+
+Phalangite
+%%%%
+# skills.cc skill_titles
+twirler
+
+Twirler
+%%%%
+# skills.cc skill_titles
+cruncher
+
+Cruncher
+%%%%
+# skills.cc skill_titles
+stickfighter
+
+Stickfighter
+%%%%
+# skills.cc skill_titles
+pulveriser
+
+Pulveriser
+%%%%
+# skills.cc skill_titles
+chief of staff
+
+Chief of Staff
+%%%%
+# skills.cc skill_titles
+shooter
+
+Shooter
+%%%%
+# skills.cc skill_titles
+skirmisher
+
+Skirmisher
+%%%%
+# skills.cc skill_titles
+crack shot
+
+Crack Shot
+%%%%
+# skills.cc skill_titles
+chucker
+
+Chucker
+%%%%
+# skills.cc skill_titles
+thrower
+
+Thrower
+%%%%
+# skills.cc skill_titles
+deadly accurate
+
+Deadly Accurate
+%%%%
+# skills.cc skill_titles
+hawkeye
+
+Hawkeye
+%%%%
+# skills.cc skill_titles
+covered
+
+Covered
+%%%%
+# skills.cc skill_titles
+protected
+
+Protected
+%%%%
+# skills.cc skill_titles
+tortoise
+
+Tortoise
+%%%%
+# skills.cc skill_titles
+impregnable
+
+Impregnable
+%%%%
+# skills.cc skill_titles
+invulnerable
+
+Invulnerable
+%%%%
+# skills.cc skill_titles
+ducker
+
+Ducker
+%%%%
+# skills.cc skill_titles
+nimble
+
+Nimble
+%%%%
+# skills.cc skill_titles
+spry
+
+Spry
+%%%%
+# skills.cc skill_titles
+acrobat
+
+Acrobat
+%%%%
+# skills.cc skill_titles
+intangible
+
+Intangible
+%%%%
+# skills.cc skill_titles
+sneak
+
+Sneak
+%%%%
+# skills.cc skill_titles
+covert
+
+Covert
+%%%%
+# skills.cc skill_titles
+unseen
+
+Unseen
+%%%%
+# skills.cc skill_titles
+imperceptible
+
+Imperceptible
+%%%%
+# skills.cc skill_titles
+ninja
+
+Ninja
+%%%%
+# skills.cc skill_titles
+shield-bearer
+
+Shield-Bearer
+%%%%
+# skills.cc skill_titles
+blocker
+
+Blocker
+%%%%
+# skills.cc skill_titles
+peltast
+
+Peltast
+%%%%
+# skills.cc skill_titles
+hoplite
+
+Hoplite
+%%%%
+# skills.cc skill_titles
+ruffian
+
+Ruffian
+%%%%
+# skills.cc skill_titles
+grappler
+
+Grappler
+%%%%
+# skills.cc skill_titles
+brawler
+
+Brawler
+%%%%
+# skills.cc skill_titles
+wrestler
+
+Wrestler
+%%%%
+# skills.cc skill_titles
+magician
+
+Magician
+%%%%
+# skills.cc skill_titles
+thaumaturge
+
+Thaumaturge
+%%%%
+# skills.cc skill_titles
+eclecticist
+
+Eclecticist
+%%%%
+# skills.cc skill_titles
+sorcerer
+
+Sorcerer
+%%%%
+# skills.cc skill_titles
+archmage
+
+Archmage
+%%%%
+# skills.cc skill_titles
+destroyer
+
+Destroyer
+%%%%
+# skills.cc skill_titles
+devastator
+
+Devastator
+%%%%
+# skills.cc skill_titles
+ruinous
+
+Ruinous
+%%%%
+# skills.cc skill_titles
+annihilator
+
+Annihilator
+%%%%
+# skills.cc skill_titles
+vexing
+
+Vexing
+%%%%
+# skills.cc skill_titles
+jinx
+
+Jinx
+%%%%
+# skills.cc skill_titles
+bewitcher
+
+Bewitcher
+%%%%
+# skills.cc skill_titles
+maledictor
+
+Maledictor
+%%%%
+# skills.cc skill_titles
+spellbinder
+
+Spellbinder
+%%%%
+# skills.cc skill_titles
+caller
+
+Caller
+%%%%
+# skills.cc skill_titles
+convoker
+
+Convoker
+%%%%
+# skills.cc skill_titles
+planerender
+
+Planerender
+%%%%
+# skills.cc skill_titles
+grave robber
+
+Grave Robber
+%%%%
+# skills.cc skill_titles
+reanimator
+
+Reanimator
+%%%%
+# skills.cc skill_titles
+thanatomancer
+
+Thanatomancer
+%%%%
+# skills.cc skill_titles
+grasshopper
+
+Grasshopper
+%%%%
+# skills.cc skill_titles
+blinker
+
+Blinker
+%%%%
+# skills.cc skill_titles
+portalist
+
+Portalist
+%%%%
+# skills.cc skill_titles
+tinkerer
+
+Tinkerer
+%%%%
+# skills.cc skill_titles
+fabricator
+
+Fabricator
+%%%%
+# skills.cc skill_titles
+mechanist
+
+Mechanist
+%%%%
+# skills.cc skill_titles
+siegecrafter
+
+Siegecrafter
+%%%%
+# skills.cc skill_titles
+architect of ages
+
+Architect of Ages
+%%%%
+# skills.cc skill_titles
+firebug
+
+Firebug
+%%%%
+# skills.cc skill_titles
+arsonist
+
+Arsonist
+%%%%
+# skills.cc skill_titles
+scorcher
+
+Scorcher
+%%%%
+# skills.cc skill_titles
+pyromancer
+
+Pyromancer
+%%%%
+# skills.cc skill_titles
+infernalist
+
+Infernalist
+%%%%
+# skills.cc skill_titles
+chiller
+
+Chiller
+%%%%
+# skills.cc skill_titles
+frost mage
+
+Frost Mage
+%%%%
+# skills.cc skill_titles
+gelid
+
+Gelid
+%%%%
+# skills.cc skill_titles
+cryomancer
+
+Cryomancer
+%%%%
+# skills.cc skill_titles
+englaciator
+
+Englaciator
+%%%%
+# skills.cc skill_titles
+gusty
+
+Gusty
+%%%%
+# skills.cc skill_titles
+zephyrmancer
+
+Zephyrmancer
+%%%%
+# skills.cc skill_titles
+stormcaller
+
+Stormcaller
+%%%%
+# skills.cc skill_titles
+meteorologist
+
+Meteorologist
+%%%%
+# skills.cc skill_titles
+digger
+
+Digger
+%%%%
+# skills.cc skill_titles
+geomancer
+
+Geomancer
+%%%%
+# skills.cc skill_titles
+earth mage
+
+Earth Mage
+%%%%
+# skills.cc skill_titles
+metallomancer
+
+Metallomancer
+%%%%
+# skills.cc skill_titles
+petrodigitator
+
+Petrodigitator
+%%%%
+# skills.cc skill_titles
+apothecary
+
+Apothecary
+%%%%
+# skills.cc skill_titles
+toxicologist
+
+Toxicologist
+%%%%
+# skills.cc skill_titles
+hermetic
+
+Hermetic
+%%%%
+# skills.cc skill_titles
+philosopher
+
+Philosopher
+%%%%
+# skills.cc skill_titles
+quintessent
+
+Quintessent
+%%%%
+# skills.cc skill_titles
+unbeliever
+
+Unbeliever
+%%%%
+# skills.cc skill_titles
+agnostic
+
+Agnostic
+%%%%
+# skills.cc skill_titles
+dissident
+
+Dissident
+%%%%
+# skills.cc skill_titles
+heretic
+
+Heretic
+%%%%
+# skills.cc skill_titles
+apostate
+
+Apostate
+%%%%
+# skills.cc skill_titles
+charlatan
+
+Charlatan
+%%%%
+# skills.cc skill_titles
+prestidigitator
+
+Prestidigitator
+%%%%
+# skills.cc skill_titles
+fetichist
+
+Fetichist
+%%%%
+# skills.cc skill_titles
+evocator
+
+Evocator
+%%%%
+# skills.cc skill_titles
+ex machina
+
+Ex Machina
+%%%%
+# skills.cc skill_titles
+changeling
+
+Changeling
+%%%%
+# skills.cc skill_titles
+metamorph
+
+Metamorph
+%%%%
+# skills.cc skill_titles
+talismancer
+
+Talismancer
+%%%%
+# skills.cc skill_titles
+protean
+
+Protean
+%%%%

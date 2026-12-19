@@ -246,3 +246,153 @@ You grab {0}.
 
 You grab {0}.
 %%%%
+# src: player.cc:9304
+You open the door.
+
+You open the door.
+%%%%
+# src: player.cc:9297
+You reach down and open the door.
+
+You reach down and open the door.
+%%%%
+# src: player.cc:9478
+You close the door.
+
+You close the door.
+%%%%
+# src: player.cc:9471
+You reach down and close the door.
+
+You reach down and close the door.
+%%%%
+# src: player.cc:9261
+The door flies open!
+
+The door flies open!
+%%%%
+# src: player.cc:9274
+The door flies open with a bang!
+
+The door flies open with a bang!
+%%%%
+# src: player.cc:9304
+You open the large door.
+
+You open the large door.
+%%%%
+# src: player.cc:9297
+You reach down and open the large door.
+
+You reach down and open the large door.
+%%%%
+# src: player.cc:9478
+You close the large door.
+
+You close the large door.
+%%%%
+# src: player.cc:9471
+You reach down and close the large door.
+
+You reach down and close the large door.
+%%%%
+# src: player.cc:9261
+The large door flies open!
+
+The large door flies open!
+%%%%
+# src: player.cc:9274
+The large door flies open with a bang!
+
+The large door flies open with a bang!
+%%%%
+# src: player.cc:9304
+You open the gate.
+
+You open the gate.
+%%%%
+# src: player.cc:9297
+You reach down and open the gate.
+
+You reach down and open the gate.
+%%%%
+# src: player.cc:9478
+You close the gate.
+
+You close the gate.
+%%%%
+# src: player.cc:9471
+You reach down and close the gate.
+
+You reach down and close the gate.
+%%%%
+# src: player.cc:9261
+The gate flies open!
+
+The gate flies open!
+%%%%
+# src: player.cc:9274
+The gate flies open with a bang!
+
+The gate flies open with a bang!
+%%%%
+# src: player.cc:9304
+You open the huge gate.
+
+You open the huge gate.
+%%%%
+# src: player.cc:9297
+You reach down and open the huge gate.
+
+You reach down and open the huge gate.
+%%%%
+# src: player.cc:9478
+You close the huge gate.
+
+You close the huge gate.
+%%%%
+# src: player.cc:9471
+You reach down and close the huge gate.
+
+You reach down and close the huge gate.
+%%%%
+# src: player.cc:9261
+The huge gate flies open!
+
+The huge gate flies open!
+%%%%
+# src: player.cc:9274
+The huge gate flies open with a bang!
+
+The huge gate flies open with a bang!
+%%%%
+# src: throw.cc:959
+{0} throws {1}.
+
+{0} throws {1}.
+%%%%
+# src: throw.cc:959
+{0} shoots {1}.
+
+{0} shoots {1}.
+%%%%
+# src: throw.cc:959
+{0} magically throws {1}.
+
+{0} magically throws {1}.
+%%%%
+# src: throw.cc:959
+{0} magically shoots {1}.
+
+{0} magically shoots {1}.
+%%%%
+# src: travel.cc travel prompt
+Where to? (? - help)
+
+Where to? (? - help)
+%%%%
+# src: travel.cc branch list
+({0}) {1:noun}
+
+({0}) {1:noun}
+%%%%

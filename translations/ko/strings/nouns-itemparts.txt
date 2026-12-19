@@ -1,0 +1,1037 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/nouns-itemparts.txt
+%%%%
+#ko-verified: 0.35.0
+flaming
+
+화염
+%%%%
+#ko-verified: 0.35.0
+freezing
+
+냉기
+%%%%
+#ko-verified: 0.35.0
+holy wrath
+
+신성한 분노
+%%%%
+#ko-verified: 0.35.0
+electrocution
+
+전격
+%%%%
+#ko-verified: 0.35.0
+venom
+
+맹독
+%%%%
+#ko-verified: 0.35.0
+protection
+
+보호
+%%%%
+#ko-verified: 0.35.0
+draining
+
+흡수
+%%%%
+#ko-verified: 0.35.0
+speed
+
+신속
+%%%%
+#ko-verified: 0.35.0
+heavy
+
+묵직함
+%%%%
+#ko-verified: 0.35.0
+vampirism
+
+흡혈
+%%%%
+#ko-verified: 0.35.0
+antimagic
+
+반마법
+%%%%
+#ko-verified: 0.35.0
+distortion
+
+왜곡
+%%%%
+#ko-verified: 0.35.0
+penetration
+
+관통
+%%%%
+#ko-verified: 0.35.0
+reaping
+
+수확
+%%%%
+#ko-verified: 0.35.0
+spectralising
+
+유령화
+%%%%
+#ko-verified: 0.35.0
+rebuke
+
+질책
+%%%%
+#ko-verified: 0.35.0
+valour
+
+용맹
+%%%%
+#ko-verified: 0.35.0
+entangling
+
+얽힘
+%%%%
+#ko-verified: 0.35.0
+sundering
+
+분쇄
+%%%%
+#ko-verified: 0.35.0
+concussion
+
+진탕
+%%%%
+#ko-verified: 0.35.0
+devious
+
+교활함
+%%%%
+#ko-verified: 0.35.0
+acid
+
+산성
+%%%%
+#ko-verified: 0.35.0
+confusion
+
+혼란
+%%%%
+#ko-verified: 0.35.0
+weakness
+
+약화
+%%%%
+#ko-verified: 0.35.0
+vulnerability
+
+취약
+%%%%
+#ko-verified: 0.35.0
+foul flame
+
+사악한 불꽃
+%%%%
+#ko-verified: 0.35.0
+holy
+
+신성한
+%%%%
+#ko-verified: 0.35.0
+electric
+
+전기
+%%%%
+#ko-verified: 0.35.0
+venomous
+
+맹독의
+%%%%
+#ko-verified: 0.35.0
+protective
+
+보호의
+%%%%
+#ko-verified: 0.35.0
+fast
+
+신속한
+%%%%
+#ko-verified: 0.35.0
+vampiric
+
+흡혈의
+%%%%
+#ko-verified: 0.35.0
+painful
+
+고통의
+%%%%
+#ko-verified: 0.35.0
+distorting
+
+왜곡의
+%%%%
+#ko-verified: 0.35.0
+chaotic
+
+혼돈의
+%%%%
+#ko-verified: 0.35.0
+penetrating
+
+관통의
+%%%%
+#ko-verified: 0.35.0
+spectral
+
+유령의
+%%%%
+#ko-verified: 0.35.0
+rebuking
+
+질책의
+%%%%
+#ko-verified: 0.35.0
+valourous
+
+용맹한
+%%%%
+#ko-verified: 0.35.0
+concussing
+
+진탕의
+%%%%
+#ko-verified: 0.35.0
+acidic
+
+산성의
+%%%%
+#ko-verified: 0.35.0
+confusing
+
+혼란의
+%%%%
+#ko-verified: 0.35.0
+weakening
+
+약화의
+%%%%
+#ko-verified: 0.35.0
+will-reducing
+
+의지 약화의
+%%%%
+#ko-verified: 0.35.0
+jewelled
+
+보석 박힌
+%%%%
+#ko-verified: 0.35.0
+curved
+
+굽은
+%%%%
+#ko-verified: 0.35.0
+long
+
+긴
+%%%%
+#ko-verified: 0.35.0
+short
+
+짧은
+%%%%
+#ko-verified: 0.35.0
+twisted
+
+비틀린
+%%%%
+#ko-verified: 0.35.0
+crooked
+
+구부러진
+%%%%
+#ko-verified: 0.35.0
+forked
+
+갈라진
+%%%%
+#ko-verified: 0.35.0
+shiny
+
+반짝이는
+%%%%
+#ko-verified: 0.35.0
+blackened
+
+검게 그을린
+%%%%
+#ko-verified: 0.35.0
+tapered
+
+가늘어지는
+%%%%
+#ko-verified: 0.35.0
+glowing
+
+빛나는
+%%%%
+#ko-verified: 0.35.0
+worn
+
+닳은
+%%%%
+#ko-verified: 0.35.0
+encrusted
+
+장식된
+%%%%
+#ko-verified: 0.35.0
+runed
+
+룬이 새겨진
+%%%%
+#ko-verified: 0.35.0
+sharpened
+
+날카로운
+%%%%
+#ko-verified: 0.35.0
+brass
+
+황동
+%%%%
+#ko-verified: 0.35.0
+bone
+
+뼈
+%%%%
+#ko-verified: 0.35.0
+wooden
+
+나무
+%%%%
+#ko-verified: 0.35.0
+copper
+
+구리
+%%%%
+#ko-verified: 0.35.0
+gold
+
+금
+%%%%
+#ko-verified: 0.35.0
+silver
+
+은
+%%%%
+#ko-verified: 0.35.0
+bronze
+
+청동
+%%%%
+#ko-verified: 0.35.0
+ivory
+
+상아
+%%%%
+#ko-verified: 0.35.0
+glass
+
+유리
+%%%%
+#ko-verified: 0.35.0
+lead
+
+납
+%%%%
+#ko-verified: 0.35.0
+fluorescent
+
+형광
+%%%%
+#ko-verified: 0.35.0
+tubular
+
+관 모양
+%%%%
+#ko-verified: 0.35.0
+scratched
+
+긁힌
+%%%%
+#ko-verified: 0.35.0
+small
+
+작은
+%%%%
+#ko-verified: 0.35.0
+large
+
+큰
+%%%%
+#ko-verified: 0.35.0
+notched
+
+홈이 팬
+%%%%
+#ko-verified: 0.35.0
+knobbly
+
+울퉁불퉁한
+%%%%
+#ko-verified: 0.35.0
+golden
+
+황금
+%%%%
+#ko-verified: 0.35.0
+steel
+
+강철
+%%%%
+#ko-verified: 0.35.0
+tourmaline
+
+전기석
+%%%%
+#ko-verified: 0.35.0
+granite
+
+화강암
+%%%%
+#ko-verified: 0.35.0
+ruby
+
+루비
+%%%%
+#ko-verified: 0.35.0
+marble
+
+대리석
+%%%%
+#ko-verified: 0.35.0
+jade
+
+비취
+%%%%
+#ko-verified: 0.35.0
+agate
+
+마노
+%%%%
+#ko-verified: 0.35.0
+diamond
+
+다이아몬드
+%%%%
+#ko-verified: 0.35.0
+emerald
+
+에메랄드
+%%%%
+#ko-verified: 0.35.0
+peridot
+
+감람석
+%%%%
+#ko-verified: 0.35.0
+garnet
+
+석류석
+%%%%
+#ko-verified: 0.35.0
+opal
+
+오팔
+%%%%
+#ko-verified: 0.35.0
+pearl
+
+진주
+%%%%
+#ko-verified: 0.35.0
+coral
+
+산호
+%%%%
+#ko-verified: 0.35.0
+sapphire
+
+사파이어
+%%%%
+#ko-verified: 0.35.0
+cabochon
+
+카보숑
+%%%%
+#ko-verified: 0.35.0
+gilded
+
+금박
+%%%%
+#ko-verified: 0.35.0
+onyx
+
+오닉스
+%%%%
+#ko-verified: 0.35.0
+moonstone
+
+월장석
+%%%%
+#ko-verified: 0.35.0
+dented
+
+찌그러진
+%%%%
+#ko-verified: 0.35.0
+square
+
+네모난
+%%%%
+#ko-verified: 0.35.0
+thick
+
+두꺼운
+%%%%
+#ko-verified: 0.35.0
+thin
+
+얇은
+%%%%
+#ko-verified: 0.35.0
+tiny
+
+아주 작은
+%%%%
+#ko-verified: 0.35.0
+triangular
+
+세모난
+%%%%
+#ko-verified: 0.35.0
+lumpy
+
+덩어리진
+%%%%
+#ko-verified: 0.35.0
+zirconium
+
+지르코늄
+%%%%
+#ko-verified: 0.35.0
+citrine
+
+황수정
+%%%%
+#ko-verified: 0.35.0
+platinum
+
+백금
+%%%%
+#ko-verified: 0.35.0
+amethyst
+
+자수정
+%%%%
+#ko-verified: 0.35.0
+cameo
+
+카메오
+%%%%
+#ko-verified: 0.35.0
+blue
+
+파란
+%%%%
+#ko-verified: 0.35.0
+jasper
+
+벽옥
+%%%%
+#ko-verified: 0.35.0
+malachite
+
+공작석
+%%%%
+#ko-verified: 0.35.0
+soapstone
+
+동석
+%%%%
+#ko-verified: 0.35.0
+lapis lazuli
+
+청금석
+%%%%
+#ko-verified: 0.35.0
+filigree
+
+세공
+%%%%
+#ko-verified: 0.35.0
+beryl
+
+녹주석
+%%%%
+#ko-verified: 0.35.0
+weird
+
+기묘한
+%%%%
+#ko-verified: 0.35.0
+gnarled
+
+옹이 진
+%%%%
+#ko-verified: 0.35.0
+smoking
+
+연기 나는
+%%%%
+#ko-verified: 0.35.0
+bubbling
+
+거품이 이는
+%%%%
+#ko-verified: 0.35.0
+fuming
+
+김이 나는
+%%%%
+#ko-verified: 0.35.0
+fizzy
+
+탄산이 든
+%%%%
+#ko-verified: 0.35.0
+viscous
+
+끈적한
+%%%%
+#ko-verified: 0.35.0
+smoky
+
+뿌연
+%%%%
+#ko-verified: 0.35.0
+sedimented
+
+침전물이 있는
+%%%%
+#ko-verified: 0.35.0
+metallic
+
+금속성
+%%%%
+#ko-verified: 0.35.0
+murky
+
+탁한
+%%%%
+#ko-verified: 0.35.0
+gluggy
+
+걸쭉한
+%%%%
+#ko-verified: 0.35.0
+oily
+
+기름진
+%%%%
+#ko-verified: 0.35.0
+slimy
+
+미끈한
+%%%%
+#ko-verified: 0.35.0
+emulsified
+
+유화된
+%%%%
+#ko-verified: 0.35.0
+black
+
+검은
+%%%%
+#ko-verified: 0.35.0
+silvery
+
+은빛
+%%%%
+#ko-verified: 0.35.0
+cyan
+
+청록색
+%%%%
+#ko-verified: 0.35.0
+purple
+
+보라색
+%%%%
+#ko-verified: 0.35.0
+orange
+
+주황색
+%%%%
+#ko-verified: 0.35.0
+inky
+
+먹빛
+%%%%
+#ko-verified: 0.35.0
+red
+
+빨간
+%%%%
+#ko-verified: 0.35.0
+yellow
+
+노란
+%%%%
+#ko-verified: 0.35.0
+green
+
+초록색
+%%%%
+#ko-verified: 0.35.0
+brown
+
+갈색
+%%%%
+#ko-verified: 0.35.0
+white
+
+하얀
+%%%%
+#ko-verified: 0.35.0
+grey
+
+회색
+%%%%
+#ko-verified: 0.35.0
+pink
+
+분홍색
+%%%%
+#ko-verified: 0.35.0
+coppery
+
+구릿빛
+%%%%
+#ko-verified: 0.35.0
+dark
+
+어두운
+%%%%
+#ko-verified: 0.35.0
+puce
+
+적갈색
+%%%%
+#ko-verified: 0.35.0
+fire resistance
+
+화염 저항
+%%%%
+#ko-verified: 0.35.0
+cold resistance
+
+냉기 저항
+%%%%
+#ko-verified: 0.35.0
+poison resistance
+
+독 저항
+%%%%
+#ko-verified: 0.35.0
+see invisible
+
+투명 감지
+%%%%
+#ko-verified: 0.35.0
+strength
+
+힘
+%%%%
+#ko-verified: 0.35.0
+dexterity
+
+민첩
+%%%%
+#ko-verified: 0.35.0
+intelligence
+
+지능
+%%%%
+#ko-verified: 0.35.0
+ponderousness
+
+둔중함
+%%%%
+#ko-verified: 0.35.0
+flying
+
+비행
+%%%%
+#ko-verified: 0.35.0
+willpower
+
+의지력
+%%%%
+#ko-verified: 0.35.0
+resistance
+
+저항
+%%%%
+#ko-verified: 0.35.0
+positive energy
+
+양에너지
+%%%%
+#ko-verified: 0.35.0
+archmagi
+
+대마법사
+%%%%
+#ko-verified: 0.35.0
+corrosion resistance
+
+부식 저항
+%%%%
+#ko-verified: 0.35.0
+reflection
+
+반사
+%%%%
+#ko-verified: 0.35.0
+spirit shield
+
+영혼 방패
+%%%%
+#ko-verified: 0.35.0
+hurling
+
+투척
+%%%%
+#ko-verified: 0.35.0
+repulsion
+
+반발
+%%%%
+#ko-verified: 0.35.0
+harm
+
+해악
+%%%%
+#ko-verified: 0.35.0
+shadows
+
+그림자
+%%%%
+#ko-verified: 0.35.0
+rampaging
+
+돌진
+%%%%
+#ko-verified: 0.35.0
+infusion
+
+주입
+%%%%
+#ko-verified: 0.35.0
+light
+
+빛
+%%%%
+#ko-verified: 0.35.0
+wrath
+
+분노
+%%%%
+#ko-verified: 0.35.0
+mayhem
+
+대혼란
+%%%%
+#ko-verified: 0.35.0
+guile
+
+계략
+%%%%
+#ko-verified: 0.35.0
+energy
+
+에너지
+%%%%
+#ko-verified: 0.35.0
+sniping
+
+저격
+%%%%
+#ko-verified: 0.35.0
+archery
+
+궁술
+%%%%
+#ko-verified: 0.35.0
+command
+
+지휘
+%%%%
+#ko-verified: 0.35.0
+resonance
+
+공명
+%%%%
+#ko-verified: 0.35.0
+parrying
+
+받아넘기기
+%%%%
+#ko-verified: 0.35.0
+pyromania
+
+방화광
+%%%%
+#ko-verified: 0.35.0
+stardust
+
+별가루
+%%%%
+#ko-verified: 0.35.0
+mesmerism
+
+최면
+%%%%
+#ko-verified: 0.35.0
+attunement
+
+조율
+%%%%
+#ko-verified: 0.35.0
+poisoned
+
+독 묻은
+%%%%
+#ko-verified: 0.35.0
+poison
+
+독
+%%%%
+#ko-verified: 0.35.0
+curare-tipped
+
+쿠라레 묻은
+%%%%
+#ko-verified: 0.35.0
+curare
+
+쿠라레
+%%%%
+#ko-verified: 0.35.0
+datura-tipped
+
+독말풀 묻은
+%%%%
+#ko-verified: 0.35.0
+datura
+
+독말풀
+%%%%
+#ko-verified: 0.35.0
+atropa-tipped
+
+벨라도나 묻은
+%%%%
+#ko-verified: 0.35.0
+atropa
+
+벨라도나
+%%%%
+#ko-verified: 0.35.0
+bound
+
+속박된
+%%%%
+#ko-verified: 0.35.0
+replica
+
+복제
+%%%%
+#ko-verified: 0.35.0
+enchanted
+
+마법이 걸린
+%%%%
+#ko-verified: 0.35.0
+embroidered
+
+수놓인
+%%%%
+#ko-verified: 0.35.0
+dyed
+
+염색된
+%%%%
+#ko-verified: 0.35.0
+potion
+
+물약
+%%%%
+#ko-verified: 0.35.0
+scroll
+
+두루마리
+%%%%
+#ko-verified: 0.35.0
+wand
+
+마법봉
+%%%%
+#ko-verified: 0.35.0
+ring
+
+반지
+%%%%
+#ko-verified: 0.35.0
+amulet
+
+목걸이
+%%%%
+#ko-verified: 0.35.0
+book
+
+주문서
+%%%%
+#ko-verified: 0.35.0
+manual
+
+교본
+%%%%
+#ko-verified: 0.35.0
+(weapon)
+
+(무기)
+%%%%
+#ko-verified: 0.35.0
+(offhand)
+
+(보조손)
+%%%%
+#ko-verified: 0.35.0
+(worn)
+
+(착용)
+%%%%
+#ko-verified: 0.35.0
+(quivered)
+
+(발사 준비)
+%%%%
+#ko-verified: 0.35.0
+(curse)
+
+(저주)
+%%%%
