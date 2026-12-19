@@ -1,0 +1,7733 @@
+# 자동 생성: tools/extract_data.py (DCSS 0.35.0 데이터 헤더)
+# 값(value)은 영문 원문. 번역은 translations/ko/strings/ 의 같은 파일에 작성.
+%%%%
+# src: mutation-data.h:34
+Your scales are fused with iron. (AC + 5)
+
+Your scales are fused with iron. (AC + 5)
+%%%%
+# src: mutation-data.h:35
+Iron fuses itself to your scales.
+
+Iron fuses itself to your scales.
+%%%%
+# src: mutation-data.h:36
+The iron flakes away from your scales.
+
+The iron flakes away from your scales.
+%%%%
+# src: mutation-data.h:37
+Iron will fuse itself to your scales. (AC + 5)
+
+Iron will fuse itself to your scales. (AC + 5)
+%%%%
+# src: mutation-data.h:43
+Your magical power and effects resist disruption.
+
+Your magical power and effects resist disruption.
+%%%%
+# src: mutation-data.h:44
+Your magical power grows resistant to disruption.
+
+Your magical power grows resistant to disruption.
+%%%%
+# src: mutation-data.h:45
+Your magical power loses its resistance to disruption.
+
+Your magical power loses its resistance to disruption.
+%%%%
+# src: mutation-data.h:47
+Your magical power will grow resistant to disruption.
+
+Your magical power will grow resistant to disruption.
+%%%%
+# src: mutation-data.h:53
+You have tough skin. (AC +1)
+
+You have tough skin. (AC +1)
+%%%%
+# src: mutation-data.h:54
+You have very tough skin. (AC +2)
+
+You have very tough skin. (AC +2)
+%%%%
+# src: mutation-data.h:55
+You have extremely tough skin. (AC +3)
+
+You have extremely tough skin. (AC +3)
+%%%%
+# src: mutation-data.h:57, mutation-data.h:58, mutation-data.h:59
+Your skin toughens.
+
+Your skin toughens.
+%%%%
+# src: mutation-data.h:61, mutation-data.h:62, mutation-data.h:63
+Your skin feels delicate.
+
+Your skin feels delicate.
+%%%%
+# src: mutation-data.h:69
+You are strong. (Str +4, Int/Dex -1)
+
+You are strong. (Str +4, Int/Dex -1)
+%%%%
+# src: mutation-data.h:70
+You are very strong. (Str +8, Int/Dex -2)
+
+You are very strong. (Str +8, Int/Dex -2)
+%%%%
+# src: mutation-data.h:79
+Your mind is acute. (Int +4, Str/Dex -1)
+
+Your mind is acute. (Int +4, Str/Dex -1)
+%%%%
+# src: mutation-data.h:80
+Your mind is very acute. (Int +8, Str/Dex -2)
+
+Your mind is very acute. (Int +8, Str/Dex -2)
+%%%%
+# src: mutation-data.h:89
+You are agile. (Dex +4, Str/Int -1)
+
+You are agile. (Dex +4, Str/Int -1)
+%%%%
+# src: mutation-data.h:90
+You are very agile. (Dex +8, Str/Int -2)
+
+You are very agile. (Dex +8, Str/Int -2)
+%%%%
+# src: mutation-data.h:99
+You are resistant to poisons. (rPois)
+
+You are resistant to poisons. (rPois)
+%%%%
+# src: mutation-data.h:100
+You feel resistant to poisons.
+
+You feel resistant to poisons.
+%%%%
+# src: mutation-data.h:101
+You feel less resistant to poisons.
+
+You feel less resistant to poisons.
+%%%%
+# src: mutation-data.h:108
+You are heat resistant. (rF+)
+
+You are heat resistant. (rF+)
+%%%%
+# src: mutation-data.h:109
+You are very heat resistant. (rF++)
+
+You are very heat resistant. (rF++)
+%%%%
+# src: mutation-data.h:110
+You are almost immune to the effects of heat. (rF+++)
+
+You are almost immune to the effects of heat. (rF+++)
+%%%%
+# src: mutation-data.h:112
+You feel resistant to heat.
+
+You feel resistant to heat.
+%%%%
+# src: mutation-data.h:113, mutation-data.h:114
+You feel more resistant to heat.
+
+You feel more resistant to heat.
+%%%%
+# src: mutation-data.h:116
+You no longer feel heat resistant.
+
+You no longer feel heat resistant.
+%%%%
+# src: mutation-data.h:117, mutation-data.h:118
+You feel less heat resistant.
+
+You feel less heat resistant.
+%%%%
+# src: mutation-data.h:125
+You are cold resistant. (rC+)
+
+You are cold resistant. (rC+)
+%%%%
+# src: mutation-data.h:126
+You are very cold resistant. (rC++)
+
+You are very cold resistant. (rC++)
+%%%%
+# src: mutation-data.h:127
+You are almost immune to the effects of cold. (rC+++)
+
+You are almost immune to the effects of cold. (rC+++)
+%%%%
+# src: mutation-data.h:130, mutation-data.h:131
+You feel more resistant to cold.
+
+You feel more resistant to cold.
+%%%%
+# src: mutation-data.h:133
+You no longer feel cold resistant.
+
+You no longer feel cold resistant.
+%%%%
+# src: mutation-data.h:134, mutation-data.h:135
+You feel less cold resistant.
+
+You feel less cold resistant.
+%%%%
+# src: mutation-data.h:142
+You are vulnerable to heat. (rF-)
+
+You are vulnerable to heat. (rF-)
+%%%%
+# src: mutation-data.h:143
+You are very vulnerable to heat. (rF--)
+
+You are very vulnerable to heat. (rF--)
+%%%%
+# src: mutation-data.h:144
+You are extremely vulnerable to heat. (rF---)
+
+You are extremely vulnerable to heat. (rF---)
+%%%%
+# src: mutation-data.h:146, mutation-data.h:147, mutation-data.h:148
+You feel vulnerable to heat.
+
+You feel vulnerable to heat.
+%%%%
+# src: mutation-data.h:150
+You no longer feel vulnerable to heat.
+
+You no longer feel vulnerable to heat.
+%%%%
+# src: mutation-data.h:151, mutation-data.h:152
+You feel less vulnerable to heat.
+
+You feel less vulnerable to heat.
+%%%%
+# src: mutation-data.h:160
+You are vulnerable to cold. (rC-)
+
+You are vulnerable to cold. (rC-)
+%%%%
+# src: mutation-data.h:161
+You are very vulnerable to cold. (rC--)
+
+You are very vulnerable to cold. (rC--)
+%%%%
+# src: mutation-data.h:162
+You are extremely vulnerable to cold. (rC---)
+
+You are extremely vulnerable to cold. (rC---)
+%%%%
+# src: mutation-data.h:164, mutation-data.h:165, mutation-data.h:166
+You feel vulnerable to cold.
+
+You feel vulnerable to cold.
+%%%%
+# src: mutation-data.h:168
+You no longer feel vulnerable to cold.
+
+You no longer feel vulnerable to cold.
+%%%%
+# src: mutation-data.h:169, mutation-data.h:170
+You feel less vulnerable to cold.
+
+You feel less vulnerable to cold.
+%%%%
+# src: mutation-data.h:177
+A weak demonic guardian rushes to your aid.
+
+A weak demonic guardian rushes to your aid.
+%%%%
+# src: mutation-data.h:178
+A demonic guardian rushes to your aid.
+
+A demonic guardian rushes to your aid.
+%%%%
+# src: mutation-data.h:179
+A powerful demonic guardian rushes to your aid.
+
+A powerful demonic guardian rushes to your aid.
+%%%%
+# src: mutation-data.h:181
+You feel the presence of a demonic guardian.
+
+You feel the presence of a demonic guardian.
+%%%%
+# src: mutation-data.h:182, mutation-data.h:183
+Your guardian grows in power.
+
+Your guardian grows in power.
+%%%%
+# src: mutation-data.h:185
+Your demonic guardian is gone.
+
+Your demonic guardian is gone.
+%%%%
+# src: mutation-data.h:186, mutation-data.h:187
+Your demonic guardian is weakened.
+
+Your demonic guardian is weakened.
+%%%%
+# src: mutation-data.h:195
+You are resistant to electric shocks. (rElec)
+
+You are resistant to electric shocks. (rElec)
+%%%%
+# src: mutation-data.h:196
+You feel insulated.
+
+You feel insulated.
+%%%%
+# src: mutation-data.h:197
+You feel conductive.
+
+You feel conductive.
+%%%%
+# src: mutation-data.h:204
+You are vulnerable to electric shocks. (rElec-)
+
+You are vulnerable to electric shocks. (rElec-)
+%%%%
+# src: mutation-data.h:205
+You feel vulnerable to electricity.
+
+You feel vulnerable to electricity.
+%%%%
+# src: mutation-data.h:206
+You feel less vulnerable to electricity.
+
+You feel less vulnerable to electricity.
+%%%%
+# src: mutation-data.h:213
+Your natural rate of healing is unusually fast.
+
+Your natural rate of healing is unusually fast.
+%%%%
+# src: mutation-data.h:214
+You heal very quickly.
+
+You heal very quickly.
+%%%%
+# src: mutation-data.h:215
+You regenerate.
+
+You regenerate.
+%%%%
+# src: mutation-data.h:217, mutation-data.h:218
+You begin to heal more quickly.
+
+You begin to heal more quickly.
+%%%%
+# src: mutation-data.h:219
+You begin to regenerate.
+
+You begin to regenerate.
+%%%%
+# src: mutation-data.h:221, mutation-data.h:222, mutation-data.h:223
+Your rate of healing slows.
+
+Your rate of healing slows.
+%%%%
+# src: mutation-data.h:231
+You do not regenerate when monsters are visible.
+
+You do not regenerate when monsters are visible.
+%%%%
+# src: mutation-data.h:233
+Your regeneration stops near monsters.
+
+Your regeneration stops near monsters.
+%%%%
+# src: mutation-data.h:235
+You begin to regenerate regardless of the presence of monsters.
+
+You begin to regenerate regardless of the presence of monsters.
+%%%%
+# src: mutation-data.h:243
+You can sometimes gain power from killing poisoned or drained foes.
+
+You can sometimes gain power from killing poisoned or drained foes.
+%%%%
+# src: mutation-data.h:244
+You can regularly gain power from killing poisoned or drained foes.
+
+You can regularly gain power from killing poisoned or drained foes.
+%%%%
+# src: mutation-data.h:245
+Vile energies swirl pleasantly through your soul.
+
+Vile energies swirl pleasantly through your soul.
+%%%%
+# src: mutation-data.h:246
+The vile energy whirls more vigorously through your soul.
+
+The vile energy whirls more vigorously through your soul.
+%%%%
+# src: mutation-data.h:247
+The vile energy swirling through your soul dissipates.
+
+The vile energy swirling through your soul dissipates.
+%%%%
+# src: mutation-data.h:248
+The vile energy whirling through your soul weakens.
+
+The vile energy whirling through your soul weakens.
+%%%%
+# src: mutation-data.h:255
+Foes you shock or burn may be outlined in light.
+
+Foes you shock or burn may be outlined in light.
+%%%%
+# src: mutation-data.h:256
+Foes you shock or burn are regularly outlined in light.
+
+Foes you shock or burn are regularly outlined in light.
+%%%%
+# src: mutation-data.h:257
+A subtle swarm of sparks and cinders bursts forth and dances around you.
+
+A subtle swarm of sparks and cinders bursts forth and dances around you.
+%%%%
+# src: mutation-data.h:258
+Your quiet swarm of sparks and cinders mildly raises in intensity.
+
+Your quiet swarm of sparks and cinders mildly raises in intensity.
+%%%%
+# src: mutation-data.h:259
+Your faint swarm of sparks and cinders peters out.
+
+Your faint swarm of sparks and cinders peters out.
+%%%%
+# src: mutation-data.h:260
+Your quiet swarm of sparks and cinders starts to taper off.
+
+Your quiet swarm of sparks and cinders starts to taper off.
+%%%%
+# src: mutation-data.h:268
+You discover slightly more artefacts.
+
+You discover slightly more artefacts.
+%%%%
+# src: mutation-data.h:268
+You discover more artefacts.
+
+You discover more artefacts.
+%%%%
+# src: mutation-data.h:269
+You feel fortune smile upon you.
+
+You feel fortune smile upon you.
+%%%%
+# src: mutation-data.h:269
+You feel fortune smile more brightly upon you.
+
+You feel fortune smile more brightly upon you.
+%%%%
+# src: mutation-data.h:270
+You feel like your luck has run out.
+
+You feel like your luck has run out.
+%%%%
+# src: mutation-data.h:270
+You feel a little less lucky.
+
+You feel a little less lucky.
+%%%%
+# src: mutation-data.h:277
+You are weak. (Str -3)
+
+You are weak. (Str -3)
+%%%%
+# src: mutation-data.h:278
+You are very weak. (Str -6)
+
+You are very weak. (Str -6)
+%%%%
+# src: mutation-data.h:287
+You are dopey. (Int -3)
+
+You are dopey. (Int -3)
+%%%%
+# src: mutation-data.h:288
+You are very dopey. (Int -6)
+
+You are very dopey. (Int -6)
+%%%%
+# src: mutation-data.h:297
+You are clumsy. (Dex -3)
+
+You are clumsy. (Dex -3)
+%%%%
+# src: mutation-data.h:298
+You are very clumsy. (Dex -6)
+
+You are very clumsy. (Dex -6)
+%%%%
+# src: mutation-data.h:307
+Your attacks are a little less effective. (Slay -3)
+
+Your attacks are a little less effective. (Slay -3)
+%%%%
+# src: mutation-data.h:308
+Your attacks are less effective. (Slay -5)
+
+Your attacks are less effective. (Slay -5)
+%%%%
+# src: mutation-data.h:309
+Your attacks are much less effective. (Slay -7)
+
+Your attacks are much less effective. (Slay -7)
+%%%%
+# src: mutation-data.h:310
+You feel meek.
+
+You feel meek.
+%%%%
+# src: mutation-data.h:311
+You feel even more meek.
+
+You feel even more meek.
+%%%%
+# src: mutation-data.h:312
+You feel meek as a lamb.
+
+You feel meek as a lamb.
+%%%%
+# src: mutation-data.h:313
+You feel aggression return to you.
+
+You feel aggression return to you.
+%%%%
+# src: mutation-data.h:314, mutation-data.h:315
+You feel a little less meek.
+
+You feel a little less meek.
+%%%%
+# src: mutation-data.h:322
+You are occasionally teleported next to monsters.
+
+You are occasionally teleported next to monsters.
+%%%%
+# src: mutation-data.h:323
+You are often teleported next to monsters.
+
+You are often teleported next to monsters.
+%%%%
+# src: mutation-data.h:326
+You feel weirdly uncertain.
+
+You feel weirdly uncertain.
+%%%%
+# src: mutation-data.h:327
+You feel even more weirdly uncertain.
+
+You feel even more weirdly uncertain.
+%%%%
+# src: mutation-data.h:330, mutation-data.h:331
+You feel stable.
+
+You feel stable.
+%%%%
+# src: mutation-data.h:339
+Your health recovers twice as slowly from being drained.
+
+Your health recovers twice as slowly from being drained.
+%%%%
+# src: mutation-data.h:341
+You begin to recover more slowly from draining effects.
+
+You begin to recover more slowly from draining effects.
+%%%%
+# src: mutation-data.h:343
+You recover from draining at a normal speed again.
+
+You recover from draining at a normal speed again.
+%%%%
+# src: mutation-data.h:350
+You absorb twice as much mutagenic energy from being contaminated.
+
+You absorb twice as much mutagenic energy from being contaminated.
+%%%%
+# src: mutation-data.h:351
+You feel more susceptible to contamination.
+
+You feel more susceptible to contamination.
+%%%%
+# src: mutation-data.h:352
+You feel less susceptible to contamination.
+
+You feel less susceptible to contamination.
+%%%%
+# src: mutation-data.h:359
+You are strong-willed. (Will+)
+
+You are strong-willed. (Will+)
+%%%%
+# src: mutation-data.h:360
+You are highly strong-willed. (Will++)
+
+You are highly strong-willed. (Will++)
+%%%%
+# src: mutation-data.h:361
+You are extremely strong-willed. (Will+++)
+
+You are extremely strong-willed. (Will+++)
+%%%%
+# src: mutation-data.h:364
+You feel more strong-willed.
+
+You feel more strong-willed.
+%%%%
+# src: mutation-data.h:365
+You feel your will become almost unbreakable.
+
+You feel your will become almost unbreakable.
+%%%%
+# src: mutation-data.h:367
+You no longer feel strong-willed.
+
+You no longer feel strong-willed.
+%%%%
+# src: mutation-data.h:376
+You move with supernatural speed. (Speed+)
+
+You move with supernatural speed. (Speed+)
+%%%%
+# src: mutation-data.h:377
+You move with supernatural speed. (Speed++)
+
+You move with supernatural speed. (Speed++)
+%%%%
+# src: mutation-data.h:378
+You move with supernatural speed. (Speed+++)
+
+You move with supernatural speed. (Speed+++)
+%%%%
+# src: mutation-data.h:380, mutation-data.h:381, mutation-data.h:382 ...
+You feel quick.
+
+You feel quick.
+%%%%
+# src: mutation-data.h:384, mutation-data.h:385, mutation-data.h:386 ...
+You feel sluggish.
+
+You feel sluggish.
+%%%%
+# src: mutation-data.h:392, bane-data.h:21
+You cover ground slowly.
+
+You cover ground slowly.
+%%%%
+# src: mutation-data.h:393
+You cover ground very slowly.
+
+You cover ground very slowly.
+%%%%
+# src: mutation-data.h:394
+You cover ground extremely slowly.
+
+You cover ground extremely slowly.
+%%%%
+# src: mutation-data.h:408
+You have supernaturally acute vision. (SInv)
+
+You have supernaturally acute vision. (SInv)
+%%%%
+# src: mutation-data.h:409
+Your vision sharpens.
+
+Your vision sharpens.
+%%%%
+# src: mutation-data.h:410
+Your vision seems duller.
+
+Your vision seems duller.
+%%%%
+# src: mutation-data.h:418
+Armour fits poorly on your strangely shaped body.
+
+Armour fits poorly on your strangely shaped body.
+%%%%
+# src: mutation-data.h:419
+Your body twists and deforms.
+
+Your body twists and deforms.
+%%%%
+# src: mutation-data.h:420
+Your body's shape seems more normal.
+
+Your body's shape seems more normal.
+%%%%
+# src: mutation-data.h:428
+You can spit poison.
+
+You can spit poison.
+%%%%
+# src: mutation-data.h:429
+You can exhale a cloud of poison.
+
+You can exhale a cloud of poison.
+%%%%
+# src: mutation-data.h:432, mutation-data.h:433
+There is a nasty taste in your mouth for a moment.
+
+There is a nasty taste in your mouth for a moment.
+%%%%
+# src: mutation-data.h:436, mutation-data.h:437
+You feel an ache in your throat.
+
+You feel an ache in your throat.
+%%%%
+# src: mutation-data.h:445
+You occasionally shout uncontrollably at those who injure you.
+
+You occasionally shout uncontrollably at those who injure you.
+%%%%
+# src: mutation-data.h:446
+You frequently scream uncontrollably at those who injure you.
+
+You frequently scream uncontrollably at those who injure you.
+%%%%
+# src: mutation-data.h:449
+You feel the urge to shout.
+
+You feel the urge to shout.
+%%%%
+# src: mutation-data.h:450
+You feel a strong urge to scream.
+
+You feel a strong urge to scream.
+%%%%
+# src: mutation-data.h:453
+Your urge to shout disappears.
+
+Your urge to shout disappears.
+%%%%
+# src: mutation-data.h:454
+Your urge to scream lessens.
+
+Your urge to scream lessens.
+%%%%
+# src: mutation-data.h:462
+You possess an exceptional clarity of mind.
+
+You possess an exceptional clarity of mind.
+%%%%
+# src: mutation-data.h:463
+Your thoughts seem clearer.
+
+Your thoughts seem clearer.
+%%%%
+# src: mutation-data.h:464
+Your thinking seems confused.
+
+Your thinking seems confused.
+%%%%
+# src: mutation-data.h:471
+Your body sometimes grows weak upon taking damage.
+
+Your body sometimes grows weak upon taking damage.
+%%%%
+# src: mutation-data.h:472
+Your body sometimes grows weak and slow upon taking damage.
+
+Your body sometimes grows weak and slow upon taking damage.
+%%%%
+# src: mutation-data.h:475
+You feel your constitution weaken.
+
+You feel your constitution weaken.
+%%%%
+# src: mutation-data.h:476
+You feel your constitution grow even weaker.
+
+You feel your constitution grow even weaker.
+%%%%
+# src: mutation-data.h:479
+You feel your constitution return to normal.
+
+You feel your constitution return to normal.
+%%%%
+# src: mutation-data.h:480
+You feel your constitution improve a little.
+
+You feel your constitution improve a little.
+%%%%
+# src: mutation-data.h:488
+You are somewhat resistant to further mutation.
+
+You are somewhat resistant to further mutation.
+%%%%
+# src: mutation-data.h:489
+You are somewhat resistant to both further mutation and mutation removal.
+
+You are somewhat resistant to both further mutation and mutation removal.
+%%%%
+# src: mutation-data.h:490
+You are almost entirely resistant to further mutation and mutation removal.
+
+You are almost entirely resistant to further mutation and mutation removal.
+%%%%
+# src: mutation-data.h:492, mutation-data.h:493
+You feel genetically stable.
+
+You feel genetically stable.
+%%%%
+# src: mutation-data.h:494
+You feel genetically immutable.
+
+You feel genetically immutable.
+%%%%
+# src: mutation-data.h:496, mutation-data.h:497, mutation-data.h:498
+You feel genetically unstable.
+
+You feel genetically unstable.
+%%%%
+# src: mutation-data.h:505
+You have hidden genetic potential.
+
+You have hidden genetic potential.
+%%%%
+# src: mutation-data.h:506
+You have great hidden genetic potential.
+
+You have great hidden genetic potential.
+%%%%
+# src: mutation-data.h:509
+You feel a hidden potential growing inside you.
+
+You feel a hidden potential growing inside you.
+%%%%
+# src: mutation-data.h:510
+Your hidden genetic potential grows.
+
+Your hidden genetic potential grows.
+%%%%
+# src: mutation-data.h:513
+You no longer feel a hidden potential within.
+
+You no longer feel a hidden potential within.
+%%%%
+# src: mutation-data.h:514
+Your hidden genetic potential wanes.
+
+Your hidden genetic potential wanes.
+%%%%
+# src: mutation-data.h:522
+You have hidden genetic defects.
+
+You have hidden genetic defects.
+%%%%
+# src: mutation-data.h:523
+You have terrible hidden genetic defects.
+
+You have terrible hidden genetic defects.
+%%%%
+# src: mutation-data.h:526
+You feel a hidden malignance growing inside you.
+
+You feel a hidden malignance growing inside you.
+%%%%
+# src: mutation-data.h:527
+The malignance inside you grows.
+
+The malignance inside you grows.
+%%%%
+# src: mutation-data.h:530
+You no longer feel a malignance within.
+
+You no longer feel a malignance within.
+%%%%
+# src: mutation-data.h:531
+Your genetic malignance weakens.
+
+Your genetic malignance weakens.
+%%%%
+# src: mutation-data.h:539
+You are empowered by your non-innate mutations. (+
+
+You are empowered by your non-innate mutations. (+
+%%%%
+# src: mutation-data.h:540
+Mutagenic power surges through your limbs.
+
+Mutagenic power surges through your limbs.
+%%%%
+# src: mutation-data.h:541
+The mutagenic power surging through your limbs dissipates.
+
+The mutagenic power surging through your limbs dissipates.
+%%%%
+# src: mutation-data.h:548
+You are frail. (-10% HP)
+
+You are frail. (-10% HP)
+%%%%
+# src: mutation-data.h:549
+You are very frail. (-20% HP)
+
+You are very frail. (-20% HP)
+%%%%
+# src: mutation-data.h:550
+You are extremely frail. (-30% HP)
+
+You are extremely frail. (-30% HP)
+%%%%
+# src: mutation-data.h:552, mutation-data.h:553, mutation-data.h:554 ...
+You feel frail.
+
+You feel frail.
+%%%%
+# src: mutation-data.h:556, mutation-data.h:557, mutation-data.h:558 ...
+You feel robust.
+
+You feel robust.
+%%%%
+# src: mutation-data.h:565
+You are robust. (+10% HP)
+
+You are robust. (+10% HP)
+%%%%
+# src: mutation-data.h:566
+You are very robust. (+20% HP)
+
+You are very robust. (+20% HP)
+%%%%
+# src: mutation-data.h:567
+You are extremely robust. (+30% HP)
+
+You are extremely robust. (+30% HP)
+%%%%
+# src: mutation-data.h:583
+You are resistant to unholy torment.
+
+You are resistant to unholy torment.
+%%%%
+# src: mutation-data.h:584
+You are immune to unholy pain and torment.
+
+You are immune to unholy pain and torment.
+%%%%
+# src: mutation-data.h:585
+You feel a strange anaesthesia.
+
+You feel a strange anaesthesia.
+%%%%
+# src: mutation-data.h:586
+You feel a very strange anaesthesia.
+
+You feel a very strange anaesthesia.
+%%%%
+# src: mutation-data.h:594
+You resist negative energy. (rN+)
+
+You resist negative energy. (rN+)
+%%%%
+# src: mutation-data.h:595
+You are quite resistant to negative energy. (rN++)
+
+You are quite resistant to negative energy. (rN++)
+%%%%
+# src: mutation-data.h:596
+You are immune to negative energy. (rN+++)
+
+You are immune to negative energy. (rN+++)
+%%%%
+# src: mutation-data.h:598
+You feel resistant to negative energy.
+
+You feel resistant to negative energy.
+%%%%
+# src: mutation-data.h:599, mutation-data.h:600
+You feel more resistant to negative energy.
+
+You feel more resistant to negative energy.
+%%%%
+# src: mutation-data.h:609
+You are in touch with the powers of death.
+
+You are in touch with the powers of death.
+%%%%
+# src: mutation-data.h:610
+You are strongly in touch with the powers of death.
+
+You are strongly in touch with the powers of death.
+%%%%
+# src: mutation-data.h:613, mutation-data.h:614
+You feel more in touch with the powers of death.
+
+You feel more in touch with the powers of death.
+%%%%
+# src: mutation-data.h:624
+Your magical flight helps you evade attacks. (EV +4)
+
+Your magical flight helps you evade attacks. (EV +4)
+%%%%
+# src: mutation-data.h:626
+Your magical nature develops, letting you fly evasively.
+
+Your magical nature develops, letting you fly evasively.
+%%%%
+# src: mutation-data.h:630
+Your magical flight will help you evade attacks. (EV + 4)
+
+Your magical flight will help you evade attacks. (EV + 4)
+%%%%
+# src: mutation-data.h:636
+You can magically evade attacks while moving or waiting.
+
+You can magically evade attacks while moving or waiting.
+%%%%
+# src: mutation-data.h:646
+You can wield a second weapon in your off-hand.
+
+You can wield a second weapon in your off-hand.
+%%%%
+# src: mutation-data.h:656
+It takes a long time for you to wield or remove held weapons.
+
+It takes a long time for you to wield or remove held weapons.
+%%%%
+# src: mutation-data.h:666
+You sometimes pull newly seen creatures towards you.
+
+You sometimes pull newly seen creatures towards you.
+%%%%
+# src: mutation-data.h:667
+You frequently pull newly seen creatures towards you.
+
+You frequently pull newly seen creatures towards you.
+%%%%
+# src: mutation-data.h:669
+You feel strangely attractive.
+
+You feel strangely attractive.
+%%%%
+# src: mutation-data.h:670
+You feel even more attractive.
+
+You feel even more attractive.
+%%%%
+# src: mutation-data.h:672
+You feel less attractive.
+
+You feel less attractive.
+%%%%
+# src: mutation-data.h:673
+You feel a little less attractive.
+
+You feel a little less attractive.
+%%%%
+# src: mutation-data.h:681
+Your first few attacks do less damage.
+
+Your first few attacks do less damage.
+%%%%
+# src: mutation-data.h:691
+You cannot equip rings or amulets.
+
+You cannot equip rings or amulets.
+%%%%
+# src: mutation-data.h:701
+You can hurl damnation.
+
+You can hurl damnation.
+%%%%
+# src: mutation-data.h:702
+You smell a hint of brimstone.
+
+You smell a hint of brimstone.
+%%%%
+# src: mutation-data.h:711
+You have a pair of small horns on your head.
+
+You have a pair of small horns on your head.
+%%%%
+# src: mutation-data.h:712
+You have a pair of horns on your head.
+
+You have a pair of horns on your head.
+%%%%
+# src: mutation-data.h:713
+You have a pair of large horns on your head.
+
+You have a pair of large horns on your head.
+%%%%
+# src: mutation-data.h:715
+A pair of horns grows on your head!
+
+A pair of horns grows on your head!
+%%%%
+# src: mutation-data.h:716, mutation-data.h:717
+The horns on your head grow some more.
+
+The horns on your head grow some more.
+%%%%
+# src: mutation-data.h:719
+The horns on your head shrink away.
+
+The horns on your head shrink away.
+%%%%
+# src: mutation-data.h:720, mutation-data.h:721
+The horns on your head shrink a bit.
+
+The horns on your head shrink a bit.
+%%%%
+# src: mutation-data.h:728
+You have a beak for a mouth.
+
+You have a beak for a mouth.
+%%%%
+# src: mutation-data.h:729
+Your mouth lengthens and hardens into a beak!
+
+Your mouth lengthens and hardens into a beak!
+%%%%
+# src: mutation-data.h:730
+Your beak shortens and softens into a mouth.
+
+Your beak shortens and softens into a mouth.
+%%%%
+# src: mutation-data.h:737
+You have sharp fingernails.
+
+You have sharp fingernails.
+%%%%
+# src: mutation-data.h:738
+You have very sharp fingernails.
+
+You have very sharp fingernails.
+%%%%
+# src: mutation-data.h:739
+You have claws for hands.
+
+You have claws for hands.
+%%%%
+# src: mutation-data.h:741
+Your fingernails lengthen.
+
+Your fingernails lengthen.
+%%%%
+# src: mutation-data.h:742
+Your fingernails sharpen.
+
+Your fingernails sharpen.
+%%%%
+# src: mutation-data.h:743
+Your hands twist into claws.
+
+Your hands twist into claws.
+%%%%
+# src: mutation-data.h:745
+Your fingernails shrink to normal size.
+
+Your fingernails shrink to normal size.
+%%%%
+# src: mutation-data.h:746
+Your fingernails look duller.
+
+Your fingernails look duller.
+%%%%
+# src: mutation-data.h:747
+Your hands feel fleshier.
+
+Your hands feel fleshier.
+%%%%
+# src: mutation-data.h:754
+You have very sharp teeth.
+
+You have very sharp teeth.
+%%%%
+# src: mutation-data.h:755
+You have extremely sharp teeth.
+
+You have extremely sharp teeth.
+%%%%
+# src: mutation-data.h:756
+You have razor-sharp teeth.
+
+You have razor-sharp teeth.
+%%%%
+# src: mutation-data.h:758
+Your teeth lengthen and sharpen.
+
+Your teeth lengthen and sharpen.
+%%%%
+# src: mutation-data.h:759
+Your teeth lengthen and sharpen some more.
+
+Your teeth lengthen and sharpen some more.
+%%%%
+# src: mutation-data.h:760
+Your teeth grow very long and razor-sharp.
+
+Your teeth grow very long and razor-sharp.
+%%%%
+# src: mutation-data.h:762
+Your teeth shrink to normal size.
+
+Your teeth shrink to normal size.
+%%%%
+# src: mutation-data.h:763, mutation-data.h:764
+Your teeth shrink and become duller.
+
+Your teeth shrink and become duller.
+%%%%
+# src: mutation-data.h:771
+You have large cloven feet.
+
+You have large cloven feet.
+%%%%
+# src: mutation-data.h:772
+You have hoof-like feet.
+
+You have hoof-like feet.
+%%%%
+# src: mutation-data.h:773
+You have hooves in place of feet.
+
+You have hooves in place of feet.
+%%%%
+# src: mutation-data.h:775, mutation-data.h:776
+Your feet thicken and deform.
+
+Your feet thicken and deform.
+%%%%
+# src: mutation-data.h:777
+Your feet have mutated into hooves.
+
+Your feet have mutated into hooves.
+%%%%
+# src: mutation-data.h:779
+Your hooves expand and flesh out into feet!
+
+Your hooves expand and flesh out into feet!
+%%%%
+# src: mutation-data.h:780, mutation-data.h:781
+Your hooves look more like feet.
+
+Your hooves look more like feet.
+%%%%
+# src: mutation-data.h:788
+You have a pair of small antennae on your head.
+
+You have a pair of small antennae on your head.
+%%%%
+# src: mutation-data.h:789
+You have a pair of antennae on your head.
+
+You have a pair of antennae on your head.
+%%%%
+# src: mutation-data.h:790
+You have a pair of large antennae on your head. (SInv)
+
+You have a pair of large antennae on your head. (SInv)
+%%%%
+# src: mutation-data.h:792
+A pair of antennae grows on your head!
+
+A pair of antennae grows on your head!
+%%%%
+# src: mutation-data.h:793, mutation-data.h:794
+The antennae on your head grow some more.
+
+The antennae on your head grow some more.
+%%%%
+# src: mutation-data.h:796
+The antennae on your head shrink away.
+
+The antennae on your head shrink away.
+%%%%
+# src: mutation-data.h:797, mutation-data.h:798
+The antennae on your head shrink a bit.
+
+The antennae on your head shrink a bit.
+%%%%
+# src: mutation-data.h:806
+You have sharp toenails.
+
+You have sharp toenails.
+%%%%
+# src: mutation-data.h:807
+You have razor-sharp toenails.
+
+You have razor-sharp toenails.
+%%%%
+# src: mutation-data.h:808
+You have claws for feet.
+
+You have claws for feet.
+%%%%
+# src: mutation-data.h:810, mutation-data.h:811
+Your toenails lengthen and sharpen.
+
+Your toenails lengthen and sharpen.
+%%%%
+# src: mutation-data.h:812
+Your feet stretch into talons.
+
+Your feet stretch into talons.
+%%%%
+# src: mutation-data.h:814
+Your talons dull and shrink into feet.
+
+Your talons dull and shrink into feet.
+%%%%
+# src: mutation-data.h:815, mutation-data.h:816
+Your talons look more like feet.
+
+Your talons look more like feet.
+%%%%
+# src: mutation-data.h:824
+One of your tentacles bears a spike.
+
+One of your tentacles bears a spike.
+%%%%
+# src: mutation-data.h:825
+One of your tentacles bears a nasty spike.
+
+One of your tentacles bears a nasty spike.
+%%%%
+# src: mutation-data.h:826
+One of your tentacles bears a large vicious spike.
+
+One of your tentacles bears a large vicious spike.
+%%%%
+# src: mutation-data.h:828
+One of your lower tentacles grows a sharp spike.
+
+One of your lower tentacles grows a sharp spike.
+%%%%
+# src: mutation-data.h:829
+Your tentacle spike grows bigger.
+
+Your tentacle spike grows bigger.
+%%%%
+# src: mutation-data.h:830
+Your tentacle spike grows even bigger.
+
+Your tentacle spike grows even bigger.
+%%%%
+# src: mutation-data.h:832
+Your tentacle spike disappears.
+
+Your tentacle spike disappears.
+%%%%
+# src: mutation-data.h:833
+Your tentacle spike becomes smaller.
+
+Your tentacle spike becomes smaller.
+%%%%
+# src: mutation-data.h:834
+Your tentacle spike recedes somewhat.
+
+Your tentacle spike recedes somewhat.
+%%%%
+# src: mutation-data.h:841
+Your snake-like lower body moves slowly.
+
+Your snake-like lower body moves slowly.
+%%%%
+# src: mutation-data.h:842
+Your snake-like lower body moves slowly, but can constrict enemies.
+
+Your snake-like lower body moves slowly, but can constrict enemies.
+%%%%
+# src: mutation-data.h:843
+Your lower body turns into a snake tail.
+
+Your lower body turns into a snake tail.
+%%%%
+# src: mutation-data.h:844
+Your tail grows strong enough to constrict your enemies.
+
+Your tail grows strong enough to constrict your enemies.
+%%%%
+# src: mutation-data.h:845
+Your lower body returns to normal.
+
+Your lower body returns to normal.
+%%%%
+# src: mutation-data.h:846
+Your snake tail weakens and can no longer constrict your enemies.
+
+Your snake tail weakens and can no longer constrict your enemies.
+%%%%
+# src: mutation-data.h:848
+Your tail will grow strong enough to constrict your foes.
+
+Your tail will grow strong enough to constrict your foes.
+%%%%
+# src: mutation-data.h:854
+Your tail ends in a venomous barb.
+
+Your tail ends in a venomous barb.
+%%%%
+# src: mutation-data.h:855
+Your tail ends in a sharp venomous barb.
+
+Your tail ends in a sharp venomous barb.
+%%%%
+# src: mutation-data.h:856
+Your tail ends in a wickedly sharp and venomous barb.
+
+Your tail ends in a wickedly sharp and venomous barb.
+%%%%
+# src: mutation-data.h:858
+A venomous barb forms on the end of your tail.
+
+A venomous barb forms on the end of your tail.
+%%%%
+# src: mutation-data.h:859
+The barb on your tail looks sharper.
+
+The barb on your tail looks sharper.
+%%%%
+# src: mutation-data.h:860
+The barb on your tail looks very sharp.
+
+The barb on your tail looks very sharp.
+%%%%
+# src: mutation-data.h:862
+The barb on your tail disappears.
+
+The barb on your tail disappears.
+%%%%
+# src: mutation-data.h:863, mutation-data.h:864
+The barb on your tail seems less sharp.
+
+The barb on your tail seems less sharp.
+%%%%
+# src: mutation-data.h:872
+Your large and strong wings let you fly.
+
+Your large and strong wings let you fly.
+%%%%
+# src: mutation-data.h:873
+Your wings grow larger and stronger.
+
+Your wings grow larger and stronger.
+%%%%
+# src: mutation-data.h:874
+Your wings shrivel and weaken.
+
+Your wings shrivel and weaken.
+%%%%
+# src: mutation-data.h:881
+You can hop short distances, but move slowly.
+
+You can hop short distances, but move slowly.
+%%%%
+# src: mutation-data.h:882
+You can hop long distances, but move slowly.
+
+You can hop long distances, but move slowly.
+%%%%
+# src: mutation-data.h:885
+Your legs feel stronger.
+
+Your legs feel stronger.
+%%%%
+# src: mutation-data.h:895
+You have an armoured tail.
+
+You have an armoured tail.
+%%%%
+# src: mutation-data.h:895
+You have a heavy armoured tail.
+
+You have a heavy armoured tail.
+%%%%
+# src: mutation-data.h:903, mutation-data.h:904
+You stampede swiftly towards enemies and can push them backward.
+
+You stampede swiftly towards enemies and can push them backward.
+%%%%
+# src: mutation-data.h:905
+You become able to stampede towards enemies.
+
+You become able to stampede towards enemies.
+%%%%
+# src: mutation-data.h:906
+Your stampede becomes supported by the winds.
+
+Your stampede becomes supported by the winds.
+%%%%
+# src: mutation-data.h:907
+You can no longer stampede toward enemies.
+
+You can no longer stampede toward enemies.
+%%%%
+# src: mutation-data.h:911
+One of the Four Winds will empower you as you Stampede.
+
+One of the Four Winds will empower you as you Stampede.
+%%%%
+# src: mutation-data.h:917
+You are covered in fur. (AC +1)
+
+You are covered in fur. (AC +1)
+%%%%
+# src: mutation-data.h:918
+You are covered in thick fur. (AC +2)
+
+You are covered in thick fur. (AC +2)
+%%%%
+# src: mutation-data.h:919
+Your thick and shaggy fur keeps you warm. (AC +3, rC+)
+
+Your thick and shaggy fur keeps you warm. (AC +3, rC+)
+%%%%
+# src: mutation-data.h:921
+Fur sprouts all over your body.
+
+Fur sprouts all over your body.
+%%%%
+# src: mutation-data.h:922
+Your fur grows into a thick mane.
+
+Your fur grows into a thick mane.
+%%%%
+# src: mutation-data.h:923
+Your thick fur grows shaggy and warm.
+
+Your thick fur grows shaggy and warm.
+%%%%
+# src: mutation-data.h:925
+You shed all your fur.
+
+You shed all your fur.
+%%%%
+# src: mutation-data.h:926
+Your thick fur recedes somewhat.
+
+Your thick fur recedes somewhat.
+%%%%
+# src: mutation-data.h:927
+Your shaggy fur recedes somewhat.
+
+Your shaggy fur recedes somewhat.
+%%%%
+# src: mutation-data.h:930
+Your shaggy fur will keep you warm. (AC + 3, rC+)
+
+Your shaggy fur will keep you warm. (AC + 3, rC+)
+%%%%
+# src: mutation-data.h:934
+high MP
+
+high MP
+%%%%
+# src: mutation-data.h:936
+You have an increased reservoir of magic. (+10% MP)
+
+You have an increased reservoir of magic. (+10% MP)
+%%%%
+# src: mutation-data.h:937
+You have a considerably increased reservoir of magic. (+20% MP)
+
+You have a considerably increased reservoir of magic. (+20% MP)
+%%%%
+# src: mutation-data.h:938
+You have a greatly increased reservoir of magic. (+30% MP)
+
+You have a greatly increased reservoir of magic. (+30% MP)
+%%%%
+# src: mutation-data.h:940, mutation-data.h:941, mutation-data.h:942 ...
+You feel more energetic.
+
+You feel more energetic.
+%%%%
+# src: mutation-data.h:944, mutation-data.h:945, mutation-data.h:946 ...
+You feel less energetic.
+
+You feel less energetic.
+%%%%
+# src: mutation-data.h:951
+low MP
+
+low MP
+%%%%
+# src: mutation-data.h:953
+Your magical capacity is low. (-10% MP)
+
+Your magical capacity is low. (-10% MP)
+%%%%
+# src: mutation-data.h:954
+Your magical capacity is very low. (-20% MP)
+
+Your magical capacity is very low. (-20% MP)
+%%%%
+# src: mutation-data.h:955
+Your magical capacity is extremely low. (-30% MP)
+
+Your magical capacity is extremely low. (-30% MP)
+%%%%
+# src: mutation-data.h:970
+Your spells are a little harder to cast, but a little more powerful.
+
+Your spells are a little harder to cast, but a little more powerful.
+%%%%
+# src: mutation-data.h:971
+Your spells are harder to cast, but more powerful.
+
+Your spells are harder to cast, but more powerful.
+%%%%
+# src: mutation-data.h:972
+Your spells are much harder to cast, but much more powerful.
+
+Your spells are much harder to cast, but much more powerful.
+%%%%
+# src: mutation-data.h:974, mutation-data.h:975
+You feel less in control of your magic.
+
+You feel less in control of your magic.
+%%%%
+# src: mutation-data.h:976
+You feel your magical power running wild!
+
+You feel your magical power running wild!
+%%%%
+# src: mutation-data.h:978
+You regain control of your magic.
+
+You regain control of your magic.
+%%%%
+# src: mutation-data.h:979, mutation-data.h:980
+You feel more in control of your magic.
+
+You feel more in control of your magic.
+%%%%
+# src: mutation-data.h:987
+Your spells are a little easier to cast, but a little less powerful.
+
+Your spells are a little easier to cast, but a little less powerful.
+%%%%
+# src: mutation-data.h:988
+Your spells are easier to cast, but less powerful.
+
+Your spells are easier to cast, but less powerful.
+%%%%
+# src: mutation-data.h:989
+Your spells are much easier to cast, but much less powerful.
+
+Your spells are much easier to cast, but much less powerful.
+%%%%
+# src: mutation-data.h:991
+Your connection to magic feels subdued.
+
+Your connection to magic feels subdued.
+%%%%
+# src: mutation-data.h:992
+Your connection to magic feels more subdued.
+
+Your connection to magic feels more subdued.
+%%%%
+# src: mutation-data.h:993
+Your connection to magic feels nearly dormant.
+
+Your connection to magic feels nearly dormant.
+%%%%
+# src: mutation-data.h:995
+Your magic regains its normal vibrancy.
+
+Your magic regains its normal vibrancy.
+%%%%
+# src: mutation-data.h:996, mutation-data.h:997
+Your connection to magic feels less subdued.
+
+Your connection to magic feels less subdued.
+%%%%
+# src: mutation-data.h:1004
+Spells you cast cost 1 less MP (to a minimum of 1).
+
+Spells you cast cost 1 less MP (to a minimum of 1).
+%%%%
+# src: mutation-data.h:1005
+Spells you cast cost 2 less MP (to a minimum of 1).
+
+Spells you cast cost 2 less MP (to a minimum of 1).
+%%%%
+# src: mutation-data.h:1007
+You gain a new grip on the flow of your magic.
+
+You gain a new grip on the flow of your magic.
+%%%%
+# src: mutation-data.h:1008
+Your grip strengthens on the flow of your magic.
+
+Your grip strengthens on the flow of your magic.
+%%%%
+# src: mutation-data.h:1010
+The flow of your magic slips from your grasp.
+
+The flow of your magic slips from your grasp.
+%%%%
+# src: mutation-data.h:1011
+The flow of your magic starts slipping from your grasp.
+
+The flow of your magic starts slipping from your grasp.
+%%%%
+# src: mutation-data.h:1019
+A shield forms around you when casting spells or using Invocations. (SH +7)
+
+A shield forms around you when casting spells or using Invocations. (SH +7)
+%%%%
+# src: mutation-data.h:1021
+Ambient excess energy starts collecting around you.
+
+Ambient excess energy starts collecting around you.
+%%%%
+# src: mutation-data.h:1022
+The ambient excess energy around you dissipates.
+
+The ambient excess energy around you dissipates.
+%%%%
+# src: mutation-data.h:1029
+Your blood hastes a few of your allies when you are sufficiently damaged.
+
+Your blood hastes a few of your allies when you are sufficiently damaged.
+%%%%
+# src: mutation-data.h:1030
+Your blood hastes several of your allies when you are sufficiently damaged.
+
+Your blood hastes several of your allies when you are sufficiently damaged.
+%%%%
+# src: mutation-data.h:1032
+The flow of your blood desyncs from the flow of time itself.
+
+The flow of your blood desyncs from the flow of time itself.
+%%%%
+# src: mutation-data.h:1033
+The flow of your blood has become unstuck from time.
+
+The flow of your blood has become unstuck from time.
+%%%%
+# src: mutation-data.h:1035
+Your blood flow once more matches the normal passage of time.
+
+Your blood flow once more matches the normal passage of time.
+%%%%
+# src: mutation-data.h:1036
+Your blood flow starts aligning itself with the normal passage of time.
+
+Your blood flow starts aligning itself with the normal passage of time.
+%%%%
+# src: mutation-data.h:1044
+Spells you cast may paralyse adjacent enemies.
+
+Spells you cast may paralyse adjacent enemies.
+%%%%
+# src: mutation-data.h:1045
+Spells you cast may paralyse nearby enemies.
+
+Spells you cast may paralyse nearby enemies.
+%%%%
+# src: mutation-data.h:1046
+Spells you cast and wands you use may paralyse nearby enemies.
+
+Spells you cast and wands you use may paralyse nearby enemies.
+%%%%
+# src: mutation-data.h:1048
+A menacing aura infuses your magic.
+
+A menacing aura infuses your magic.
+%%%%
+# src: mutation-data.h:1049
+Your magic grows more menacing.
+
+Your magic grows more menacing.
+%%%%
+# src: mutation-data.h:1050
+Your wands become infused with your menacing aura.
+
+Your wands become infused with your menacing aura.
+%%%%
+# src: mutation-data.h:1059
+You shall have no god before yourself.
+
+You shall have no god before yourself.
+%%%%
+# src: mutation-data.h:1060
+You feel forlorn.
+
+You feel forlorn.
+%%%%
+# src: mutation-data.h:1061
+You feel more spiritual.
+
+You feel more spiritual.
+%%%%
+# src: mutation-data.h:1068
+You passively map the area around you.
+
+You passively map the area around you.
+%%%%
+# src: mutation-data.h:1069
+You passively map a large area around you.
+
+You passively map a large area around you.
+%%%%
+# src: mutation-data.h:1071
+You feel a strange attunement to the structure of the dungeons.
+
+You feel a strange attunement to the structure of the dungeons.
+%%%%
+# src: mutation-data.h:1072
+Your attunement to dungeon structure grows further.
+
+Your attunement to dungeon structure grows further.
+%%%%
+# src: mutation-data.h:1074, mutation-data.h:1075
+You feel slightly disoriented.
+
+You feel slightly disoriented.
+%%%%
+# src: mutation-data.h:1083
+A meltable icy envelope protects you from harm. (AC +
+
+A meltable icy envelope protects you from harm. (AC +
+%%%%
+# src: mutation-data.h:1084
+A thick, meltable icy envelope protects you from harm. (AC +
+
+A thick, meltable icy envelope protects you from harm. (AC +
+%%%%
+# src: mutation-data.h:1085
+An icy envelope takes form around you.
+
+An icy envelope takes form around you.
+%%%%
+# src: mutation-data.h:1086
+Your icy envelope grows thicker.
+
+Your icy envelope grows thicker.
+%%%%
+# src: mutation-data.h:1095
+A meltable shield of frost defends you. (SH +
+
+A meltable shield of frost defends you. (SH +
+%%%%
+# src: mutation-data.h:1096
+Frost condenses into a shield before you.
+
+Frost condenses into a shield before you.
+%%%%
+# src: mutation-data.h:1105
+A frigid envelope surrounds you and freezes all who hurt you.
+
+A frigid envelope surrounds you and freezes all who hurt you.
+%%%%
+# src: mutation-data.h:1106
+Your skin feels very cold.
+
+Your skin feels very cold.
+%%%%
+# src: mutation-data.h:1107
+Your skin warms up.
+
+Your skin warms up.
+%%%%
+# src: mutation-data.h:1115
+You are slightly more attuned to the shadows.
+
+You are slightly more attuned to the shadows.
+%%%%
+# src: mutation-data.h:1116
+You are significantly more attuned to the shadows.
+
+You are significantly more attuned to the shadows.
+%%%%
+# src: mutation-data.h:1117
+You are completely attuned to the shadows.
+
+You are completely attuned to the shadows.
+%%%%
+# src: mutation-data.h:1119
+You slip into the darkness of the dungeon.
+
+You slip into the darkness of the dungeon.
+%%%%
+# src: mutation-data.h:1120
+You slip further into the darkness.
+
+You slip further into the darkness.
+%%%%
+# src: mutation-data.h:1121
+You are surrounded by darkness.
+
+You are surrounded by darkness.
+%%%%
+# src: mutation-data.h:1123
+Your affinity for the darkness vanishes.
+
+Your affinity for the darkness vanishes.
+%%%%
+# src: mutation-data.h:1124, mutation-data.h:1125
+Your affinity for the darkness weakens.
+
+Your affinity for the darkness weakens.
+%%%%
+# src: mutation-data.h:1133
+You are partially covered in sharp spines.
+
+You are partially covered in sharp spines.
+%%%%
+# src: mutation-data.h:1134
+You are mostly covered in sharp spines.
+
+You are mostly covered in sharp spines.
+%%%%
+# src: mutation-data.h:1135
+You are completely covered in sharp spines.
+
+You are completely covered in sharp spines.
+%%%%
+# src: mutation-data.h:1137
+Sharp spines emerge from parts of your body.
+
+Sharp spines emerge from parts of your body.
+%%%%
+# src: mutation-data.h:1138
+Sharp spines emerge from more of your body.
+
+Sharp spines emerge from more of your body.
+%%%%
+# src: mutation-data.h:1139
+Sharp spines emerge from your entire body.
+
+Sharp spines emerge from your entire body.
+%%%%
+# src: mutation-data.h:1141
+Your sharp spines disappear entirely.
+
+Your sharp spines disappear entirely.
+%%%%
+# src: mutation-data.h:1142, mutation-data.h:1143
+Your sharp spines retract somewhat.
+
+Your sharp spines retract somewhat.
+%%%%
+# src: mutation-data.h:1150
+You regenerate a little health from kills.
+
+You regenerate a little health from kills.
+%%%%
+# src: mutation-data.h:1151
+You regenerate health from kills.
+
+You regenerate health from kills.
+%%%%
+# src: mutation-data.h:1152
+You regenerate a lot of health from kills.
+
+You regenerate a lot of health from kills.
+%%%%
+# src: mutation-data.h:1154
+A wave of death washes over you.
+
+A wave of death washes over you.
+%%%%
+# src: mutation-data.h:1155, mutation-data.h:1156
+The wave of death grows in power.
+
+The wave of death grows in power.
+%%%%
+# src: mutation-data.h:1158
+Your control of surrounding life forces is gone.
+
+Your control of surrounding life forces is gone.
+%%%%
+# src: mutation-data.h:1159, mutation-data.h:1160
+Your control of surrounding life forces weakens.
+
+Your control of surrounding life forces weakens.
+%%%%
+# src: mutation-data.h:1168
+You sometimes gain a little power by taking damage.
+
+You sometimes gain a little power by taking damage.
+%%%%
+# src: mutation-data.h:1169
+You sometimes gain power by taking damage.
+
+You sometimes gain power by taking damage.
+%%%%
+# src: mutation-data.h:1170
+You are powered by pain.
+
+You are powered by pain.
+%%%%
+# src: mutation-data.h:1172
+You feel energised by your suffering.
+
+You feel energised by your suffering.
+%%%%
+# src: mutation-data.h:1173
+You feel even more energised by your suffering.
+
+You feel even more energised by your suffering.
+%%%%
+# src: mutation-data.h:1174
+You feel completely energised by your suffering.
+
+You feel completely energised by your suffering.
+%%%%
+# src: mutation-data.h:1184
+Your magical and physical power is slightly enhanced at high health.
+
+Your magical and physical power is slightly enhanced at high health.
+%%%%
+# src: mutation-data.h:1185
+Your magical and physical power is enhanced at high health.
+
+Your magical and physical power is enhanced at high health.
+%%%%
+# src: mutation-data.h:1186
+Your magical and physical power is greatly enhanced at high health.
+
+Your magical and physical power is greatly enhanced at high health.
+%%%%
+# src: mutation-data.h:1188
+You feel power flowing into your body.
+
+You feel power flowing into your body.
+%%%%
+# src: mutation-data.h:1189
+You feel power rushing into your body.
+
+You feel power rushing into your body.
+%%%%
+# src: mutation-data.h:1190
+You feel saturated with power.
+
+You feel saturated with power.
+%%%%
+# src: mutation-data.h:1199
+When hurt, damage is shared between your health and your magic reserves.
+
+When hurt, damage is shared between your health and your magic reserves.
+%%%%
+# src: mutation-data.h:1200
+You feel your magical essence form a protective shroud around your flesh.
+
+You feel your magical essence form a protective shroud around your flesh.
+%%%%
+# src: mutation-data.h:1210
+Your magic begins to regenerate rapidly.
+
+Your magic begins to regenerate rapidly.
+%%%%
+# src: mutation-data.h:1219
+When low on magic, you restore magic in place of health.
+
+When low on magic, you restore magic in place of health.
+%%%%
+# src: mutation-data.h:1220
+You feel your life force and your magical essence meld.
+
+You feel your life force and your magical essence meld.
+%%%%
+# src: mutation-data.h:1230
+Your rubbery body absorbs attacks. (AC +1, EV +1)
+
+Your rubbery body absorbs attacks. (AC +1, EV +1)
+%%%%
+# src: mutation-data.h:1231
+Your pliable body absorbs attacks. (AC +2, EV +2)
+
+Your pliable body absorbs attacks. (AC +2, EV +2)
+%%%%
+# src: mutation-data.h:1232
+Your gelatinous body deflects attacks. (AC +3, EV +3)
+
+Your gelatinous body deflects attacks. (AC +3, EV +3)
+%%%%
+# src: mutation-data.h:1234
+Your body becomes stretchy.
+
+Your body becomes stretchy.
+%%%%
+# src: mutation-data.h:1235
+Your body becomes more malleable.
+
+Your body becomes more malleable.
+%%%%
+# src: mutation-data.h:1236
+Your body becomes viscous.
+
+Your body becomes viscous.
+%%%%
+# src: mutation-data.h:1238
+Your body returns to its normal consistency.
+
+Your body returns to its normal consistency.
+%%%%
+# src: mutation-data.h:1239
+Your body becomes less malleable.
+
+Your body becomes less malleable.
+%%%%
+# src: mutation-data.h:1240
+Your body becomes less viscous.
+
+Your body becomes less viscous.
+%%%%
+# src: mutation-data.h:1247
+Your body has grown eyes which may confuse attackers. (Acc +3)
+
+Your body has grown eyes which may confuse attackers. (Acc +3)
+%%%%
+# src: mutation-data.h:1248
+Your body has grown many eyes which may confuse attackers. (Acc +5)
+
+Your body has grown many eyes which may confuse attackers. (Acc +5)
+%%%%
+# src: mutation-data.h:1249
+Your body is covered in eyes which may confuse attackers. (Acc +7, SInv)
+
+Your body is covered in eyes which may confuse attackers. (Acc +7, SInv)
+%%%%
+# src: mutation-data.h:1251
+Eyeballs grow over part of your body.
+
+Eyeballs grow over part of your body.
+%%%%
+# src: mutation-data.h:1252
+Eyeballs cover a large portion of your body.
+
+Eyeballs cover a large portion of your body.
+%%%%
+# src: mutation-data.h:1253
+Eyeballs cover you completely.
+
+Eyeballs cover you completely.
+%%%%
+# src: mutation-data.h:1255
+The eyeballs on your body disappear.
+
+The eyeballs on your body disappear.
+%%%%
+# src: mutation-data.h:1256, mutation-data.h:1257
+The eyeballs on your body recede somewhat.
+
+The eyeballs on your body recede somewhat.
+%%%%
+# src: mutation-data.h:1264
+Your translucent skin slightly reduces your foes' accuracy. (Stealth+)
+
+Your translucent skin slightly reduces your foes' accuracy. (Stealth+)
+%%%%
+# src: mutation-data.h:1265
+Your translucent skin reduces your foes' accuracy. (Stealth+)
+
+Your translucent skin reduces your foes' accuracy. (Stealth+)
+%%%%
+# src: mutation-data.h:1266
+Your transparent skin significantly reduces your foes' accuracy. (Stealth+)
+
+Your transparent skin significantly reduces your foes' accuracy. (Stealth+)
+%%%%
+# src: mutation-data.h:1268
+Your skin becomes partially translucent.
+
+Your skin becomes partially translucent.
+%%%%
+# src: mutation-data.h:1269
+Your skin becomes more translucent.
+
+Your skin becomes more translucent.
+%%%%
+# src: mutation-data.h:1270
+Your skin becomes completely transparent.
+
+Your skin becomes completely transparent.
+%%%%
+# src: mutation-data.h:1272
+Your skin returns to its normal opacity.
+
+Your skin returns to its normal opacity.
+%%%%
+# src: mutation-data.h:1273
+Your skin's translucency fades.
+
+Your skin's translucency fades.
+%%%%
+# src: mutation-data.h:1274
+Your skin's transparency fades.
+
+Your skin's transparency fades.
+%%%%
+# src: mutation-data.h:1281
+Armour fits poorly on your pseudopods.
+
+Armour fits poorly on your pseudopods.
+%%%%
+# src: mutation-data.h:1282
+Armour fits poorly on your large pseudopods.
+
+Armour fits poorly on your large pseudopods.
+%%%%
+# src: mutation-data.h:1283
+Armour fits poorly on your massive pseudopods.
+
+Armour fits poorly on your massive pseudopods.
+%%%%
+# src: mutation-data.h:1285
+Pseudopods emerge from your body.
+
+Pseudopods emerge from your body.
+%%%%
+# src: mutation-data.h:1286, mutation-data.h:1287
+Your pseudopods grow in size.
+
+Your pseudopods grow in size.
+%%%%
+# src: mutation-data.h:1289
+Your pseudopods retract into your body.
+
+Your pseudopods retract into your body.
+%%%%
+# src: mutation-data.h:1290, mutation-data.h:1291
+Your pseudopods become smaller.
+
+Your pseudopods become smaller.
+%%%%
+# src: mutation-data.h:1298
+You have acidic saliva.
+
+You have acidic saliva.
+%%%%
+# src: mutation-data.h:1299
+Acid begins to drip from your mouth.
+
+Acid begins to drip from your mouth.
+%%%%
+# src: mutation-data.h:1300
+Your mouth feels dry.
+
+Your mouth feels dry.
+%%%%
+# src: mutation-data.h:1307
+A fragile, slimy shroud covers you, deflecting attacks.
+
+A fragile, slimy shroud covers you, deflecting attacks.
+%%%%
+# src: mutation-data.h:1308
+A thin film of slime covers your body.
+
+A thin film of slime covers your body.
+%%%%
+# src: mutation-data.h:1309
+Your film of slime dries up.
+
+Your film of slime dries up.
+%%%%
+# src: mutation-data.h:1316
+Your bite disrupts and absorbs the magic of your enemies.
+
+Your bite disrupts and absorbs the magic of your enemies.
+%%%%
+# src: mutation-data.h:1317
+You feel a sudden thirst for magic.
+
+You feel a sudden thirst for magic.
+%%%%
+# src: mutation-data.h:1318
+Your magical appetite wanes.
+
+Your magical appetite wanes.
+%%%%
+# src: mutation-data.h:1325
+Your metabolism doubles the duration of potion status effects.
+
+Your metabolism doubles the duration of potion status effects.
+%%%%
+# src: mutation-data.h:1326
+Your body churns, leaving you strangely parched.
+
+Your body churns, leaving you strangely parched.
+%%%%
+# src: mutation-data.h:1327
+Your body churns, leaving you strangely quenched.
+
+Your body churns, leaving you strangely quenched.
+%%%%
+# src: mutation-data.h:1334
+Potions are less effective at restoring your health.
+
+Potions are less effective at restoring your health.
+%%%%
+# src: mutation-data.h:1335
+Potions cannot restore your health.
+
+Potions cannot restore your health.
+%%%%
+# src: mutation-data.h:1338
+Your system partially rejects the healing effects of potions.
+
+Your system partially rejects the healing effects of potions.
+%%%%
+# src: mutation-data.h:1339
+Your system completely rejects the healing effects of potions.
+
+Your system completely rejects the healing effects of potions.
+%%%%
+# src: mutation-data.h:1342
+Your system completely accepts the healing effects of potions.
+
+Your system completely accepts the healing effects of potions.
+%%%%
+# src: mutation-data.h:1343
+Your system partly accepts the healing effects of potions.
+
+Your system partly accepts the healing effects of potions.
+%%%%
+# src: mutation-data.h:1352
+Your SH is halved, but you deal more damage with two-handed weapons.
+
+Your SH is halved, but you deal more damage with two-handed weapons.
+%%%%
+# src: mutation-data.h:1353
+You feel a sudden disregard for your own safety.
+
+You feel a sudden disregard for your own safety.
+%%%%
+# src: mutation-data.h:1354
+You feel a little less reckless.
+
+You feel a little less reckless.
+%%%%
+# src: mutation-data.h:1361
+When you translocate, a monster is sometimes pulled along with you.
+
+When you translocate, a monster is sometimes pulled along with you.
+%%%%
+# src: mutation-data.h:1362
+You feel space start to knot itself around you.
+
+You feel space start to knot itself around you.
+%%%%
+# src: mutation-data.h:1363
+You feel space untangle itself from you.
+
+You feel space untangle itself from you.
+%%%%
+# src: mutation-data.h:1371
+You are surrounded by a mild repulsion field. (EV +2)
+
+You are surrounded by a mild repulsion field. (EV +2)
+%%%%
+# src: mutation-data.h:1372
+You are surrounded by a moderate repulsion field. (EV +3)
+
+You are surrounded by a moderate repulsion field. (EV +3)
+%%%%
+# src: mutation-data.h:1373
+You are surrounded by a strong repulsion field. (EV +4, RMsl)
+
+You are surrounded by a strong repulsion field. (EV +4, RMsl)
+%%%%
+# src: mutation-data.h:1375
+You begin to radiate repulsive energy.
+
+You begin to radiate repulsive energy.
+%%%%
+# src: mutation-data.h:1376, mutation-data.h:1377
+Your repulsive radiation grows stronger.
+
+Your repulsive radiation grows stronger.
+%%%%
+# src: mutation-data.h:1379, mutation-data.h:1380, mutation-data.h:1381
+You feel less repulsive.
+
+You feel less repulsive.
+%%%%
+# src: mutation-data.h:1388
+You are partially covered in icy blue scales. (AC +2)
+
+You are partially covered in icy blue scales. (AC +2)
+%%%%
+# src: mutation-data.h:1389
+You are mostly covered in icy blue scales. (AC +3)
+
+You are mostly covered in icy blue scales. (AC +3)
+%%%%
+# src: mutation-data.h:1390
+You are completely covered in icy blue scales. (AC +4, rC+)
+
+You are completely covered in icy blue scales. (AC +4, rC+)
+%%%%
+# src: mutation-data.h:1392
+Icy blue scales grow over part of your body.
+
+Icy blue scales grow over part of your body.
+%%%%
+# src: mutation-data.h:1393
+Icy blue scales spread over more of your body.
+
+Icy blue scales spread over more of your body.
+%%%%
+# src: mutation-data.h:1394
+Icy blue scales cover your body completely.
+
+Icy blue scales cover your body completely.
+%%%%
+# src: mutation-data.h:1396
+Your icy blue scales disappear.
+
+Your icy blue scales disappear.
+%%%%
+# src: mutation-data.h:1397, mutation-data.h:1398
+Your icy blue scales recede somewhat.
+
+Your icy blue scales recede somewhat.
+%%%%
+# src: mutation-data.h:1406
+You are partially covered in iridescent scales. (AC +2)
+
+You are partially covered in iridescent scales. (AC +2)
+%%%%
+# src: mutation-data.h:1407
+You are mostly covered in iridescent scales. (AC +4)
+
+You are mostly covered in iridescent scales. (AC +4)
+%%%%
+# src: mutation-data.h:1408
+You are completely covered in iridescent scales. (AC +6)
+
+You are completely covered in iridescent scales. (AC +6)
+%%%%
+# src: mutation-data.h:1410
+Iridescent scales grow over part of your body.
+
+Iridescent scales grow over part of your body.
+%%%%
+# src: mutation-data.h:1411
+Iridescent scales spread over more of your body.
+
+Iridescent scales spread over more of your body.
+%%%%
+# src: mutation-data.h:1412
+Iridescent scales cover your body completely.
+
+Iridescent scales cover your body completely.
+%%%%
+# src: mutation-data.h:1414
+Your iridescent scales disappear.
+
+Your iridescent scales disappear.
+%%%%
+# src: mutation-data.h:1415, mutation-data.h:1416
+Your iridescent scales recede somewhat.
+
+Your iridescent scales recede somewhat.
+%%%%
+# src: mutation-data.h:1424
+You are partially covered in large bone plates. (SH +4)
+
+You are partially covered in large bone plates. (SH +4)
+%%%%
+# src: mutation-data.h:1425
+You are mostly covered in large bone plates. (SH +6)
+
+You are mostly covered in large bone plates. (SH +6)
+%%%%
+# src: mutation-data.h:1426
+You are completely covered in large bone plates. (SH +8)
+
+You are completely covered in large bone plates. (SH +8)
+%%%%
+# src: mutation-data.h:1428
+Large bone plates grow over parts of your arms.
+
+Large bone plates grow over parts of your arms.
+%%%%
+# src: mutation-data.h:1429
+Large bone plates spread over more of your arms.
+
+Large bone plates spread over more of your arms.
+%%%%
+# src: mutation-data.h:1430
+Large bone plates cover your arms completely.
+
+Large bone plates cover your arms completely.
+%%%%
+# src: mutation-data.h:1432
+Your large bone plates disappear.
+
+Your large bone plates disappear.
+%%%%
+# src: mutation-data.h:1433, mutation-data.h:1434
+Your large bone plates recede somewhat.
+
+Your large bone plates recede somewhat.
+%%%%
+# src: mutation-data.h:1442
+You are partially covered in molten scales. (AC +2)
+
+You are partially covered in molten scales. (AC +2)
+%%%%
+# src: mutation-data.h:1443
+You are mostly covered in molten scales. (AC +3)
+
+You are mostly covered in molten scales. (AC +3)
+%%%%
+# src: mutation-data.h:1444
+You are completely covered in molten scales. (AC +4, rF+)
+
+You are completely covered in molten scales. (AC +4, rF+)
+%%%%
+# src: mutation-data.h:1446
+Molten scales grow over part of your body.
+
+Molten scales grow over part of your body.
+%%%%
+# src: mutation-data.h:1447
+Molten scales spread over more of your body.
+
+Molten scales spread over more of your body.
+%%%%
+# src: mutation-data.h:1448
+Molten scales cover your body completely.
+
+Molten scales cover your body completely.
+%%%%
+# src: mutation-data.h:1450
+Your molten scales disappear.
+
+Your molten scales disappear.
+%%%%
+# src: mutation-data.h:1451, mutation-data.h:1452
+Your molten scales recede somewhat.
+
+Your molten scales recede somewhat.
+%%%%
+# src: mutation-data.h:1460
+You are partially covered in rugged brown scales. (AC +1, +3% HP)
+
+You are partially covered in rugged brown scales. (AC +1, +3% HP)
+%%%%
+# src: mutation-data.h:1461
+You are mostly covered in rugged brown scales. (AC +2, +5% HP)
+
+You are mostly covered in rugged brown scales. (AC +2, +5% HP)
+%%%%
+# src: mutation-data.h:1462
+You are completely covered in rugged brown scales. (AC +3, +7% HP)
+
+You are completely covered in rugged brown scales. (AC +3, +7% HP)
+%%%%
+# src: mutation-data.h:1464
+Rugged brown scales grow over part of your body.
+
+Rugged brown scales grow over part of your body.
+%%%%
+# src: mutation-data.h:1465
+Rugged brown scales spread over more of your body.
+
+Rugged brown scales spread over more of your body.
+%%%%
+# src: mutation-data.h:1466
+Rugged brown scales cover your body completely.
+
+Rugged brown scales cover your body completely.
+%%%%
+# src: mutation-data.h:1468
+Your rugged brown scales disappear.
+
+Your rugged brown scales disappear.
+%%%%
+# src: mutation-data.h:1469, mutation-data.h:1470
+Your rugged brown scales recede somewhat.
+
+Your rugged brown scales recede somewhat.
+%%%%
+# src: mutation-data.h:1478
+You are partially covered in slimy green scales. (AC +2)
+
+You are partially covered in slimy green scales. (AC +2)
+%%%%
+# src: mutation-data.h:1479
+You are mostly covered in slimy green scales. (AC +3)
+
+You are mostly covered in slimy green scales. (AC +3)
+%%%%
+# src: mutation-data.h:1480
+You are completely covered in slimy green scales. (AC +4, rPois)
+
+You are completely covered in slimy green scales. (AC +4, rPois)
+%%%%
+# src: mutation-data.h:1482
+Slimy green scales grow over part of your body.
+
+Slimy green scales grow over part of your body.
+%%%%
+# src: mutation-data.h:1483
+Slimy green scales spread over more of your body.
+
+Slimy green scales spread over more of your body.
+%%%%
+# src: mutation-data.h:1484
+Slimy green scales cover your body completely.
+
+Slimy green scales cover your body completely.
+%%%%
+# src: mutation-data.h:1486
+Your slimy green scales disappear.
+
+Your slimy green scales disappear.
+%%%%
+# src: mutation-data.h:1487, mutation-data.h:1488
+Your slimy green scales recede somewhat.
+
+Your slimy green scales recede somewhat.
+%%%%
+# src: mutation-data.h:1496
+You are partially covered in thin metallic scales. (AC +2)
+
+You are partially covered in thin metallic scales. (AC +2)
+%%%%
+# src: mutation-data.h:1497
+You are mostly covered in thin metallic scales. (AC +3)
+
+You are mostly covered in thin metallic scales. (AC +3)
+%%%%
+# src: mutation-data.h:1498
+You are completely covered in thin metallic scales. (AC +4, rElec)
+
+You are completely covered in thin metallic scales. (AC +4, rElec)
+%%%%
+# src: mutation-data.h:1500
+Thin metallic scales grow over part of your body.
+
+Thin metallic scales grow over part of your body.
+%%%%
+# src: mutation-data.h:1501
+Thin metallic scales spread over more of your body.
+
+Thin metallic scales spread over more of your body.
+%%%%
+# src: mutation-data.h:1502
+Thin metallic scales cover your body completely.
+
+Thin metallic scales cover your body completely.
+%%%%
+# src: mutation-data.h:1504
+Your thin metallic scales disappear.
+
+Your thin metallic scales disappear.
+%%%%
+# src: mutation-data.h:1505, mutation-data.h:1506
+Your thin metallic scales recede somewhat.
+
+Your thin metallic scales recede somewhat.
+%%%%
+# src: mutation-data.h:1514
+You have a somewhat thin skeletal structure. (Dex +2, Stealth+)
+
+You have a somewhat thin skeletal structure. (Dex +2, Stealth+)
+%%%%
+# src: mutation-data.h:1515
+You have a moderately thin skeletal structure. (Dex +4, Stealth++)
+
+You have a moderately thin skeletal structure. (Dex +4, Stealth++)
+%%%%
+# src: mutation-data.h:1516
+You have an unnaturally thin skeletal structure. (Dex +6, Stealth+++)
+
+You have an unnaturally thin skeletal structure. (Dex +6, Stealth+++)
+%%%%
+# src: mutation-data.h:1518
+Your bones become slightly less dense.
+
+Your bones become slightly less dense.
+%%%%
+# src: mutation-data.h:1519
+Your bones become somewhat less dense.
+
+Your bones become somewhat less dense.
+%%%%
+# src: mutation-data.h:1520
+Your bones become less dense.
+
+Your bones become less dense.
+%%%%
+# src: mutation-data.h:1522
+Your skeletal structure returns to normal.
+
+Your skeletal structure returns to normal.
+%%%%
+# src: mutation-data.h:1523, mutation-data.h:1524
+Your skeletal structure densifies.
+
+Your skeletal structure densifies.
+%%%%
+# src: mutation-data.h:1532
+You are partially covered in yellow scales. (AC +2)
+
+You are partially covered in yellow scales. (AC +2)
+%%%%
+# src: mutation-data.h:1533
+You are mostly covered in yellow scales. (AC +3)
+
+You are mostly covered in yellow scales. (AC +3)
+%%%%
+# src: mutation-data.h:1534
+You are completely covered in yellow scales. (AC +4, rCorr)
+
+You are completely covered in yellow scales. (AC +4, rCorr)
+%%%%
+# src: mutation-data.h:1536
+Yellow scales grow over part of your body.
+
+Yellow scales grow over part of your body.
+%%%%
+# src: mutation-data.h:1537
+Yellow scales spread over more of your body.
+
+Yellow scales spread over more of your body.
+%%%%
+# src: mutation-data.h:1538
+Yellow scales cover your body completely.
+
+Yellow scales cover your body completely.
+%%%%
+# src: mutation-data.h:1540
+Your yellow scales disappear.
+
+Your yellow scales disappear.
+%%%%
+# src: mutation-data.h:1541, mutation-data.h:1542
+Your yellow scales recede somewhat.
+
+Your yellow scales recede somewhat.
+%%%%
+# src: mutation-data.h:1550
+You are partially covered in razor-sharp scales. (AC +1, Slay +1)
+
+You are partially covered in razor-sharp scales. (AC +1, Slay +1)
+%%%%
+# src: mutation-data.h:1551
+You are mostly covered in razor-sharp scales. (AC +2, Slay +2)
+
+You are mostly covered in razor-sharp scales. (AC +2, Slay +2)
+%%%%
+# src: mutation-data.h:1552
+You are completely covered in razor-sharp scales. (AC +3, Slay +3)
+
+You are completely covered in razor-sharp scales. (AC +3, Slay +3)
+%%%%
+# src: mutation-data.h:1554
+Sharp scales grow over part of your body.
+
+Sharp scales grow over part of your body.
+%%%%
+# src: mutation-data.h:1555
+Sharp scales spread over more of your body.
+
+Sharp scales spread over more of your body.
+%%%%
+# src: mutation-data.h:1556
+Sharp scales cover your body completely.
+
+Sharp scales cover your body completely.
+%%%%
+# src: mutation-data.h:1558
+Your sharp scales disappear.
+
+Your sharp scales disappear.
+%%%%
+# src: mutation-data.h:1559, mutation-data.h:1560
+Your sharp scales recede somewhat.
+
+Your sharp scales recede somewhat.
+%%%%
+# src: mutation-data.h:1568
+Your movements are slightly less encumbered by armour. (ER -2)
+
+Your movements are slightly less encumbered by armour. (ER -2)
+%%%%
+# src: mutation-data.h:1569
+Your movements are less encumbered by armour. (ER -4)
+
+Your movements are less encumbered by armour. (ER -4)
+%%%%
+# src: mutation-data.h:1570
+Your movements are significantly less encumbered by armour. (ER -6)
+
+Your movements are significantly less encumbered by armour. (ER -6)
+%%%%
+# src: mutation-data.h:1572, mutation-data.h:1573, mutation-data.h:1574
+You feel less encumbered by your armour.
+
+You feel less encumbered by your armour.
+%%%%
+# src: mutation-data.h:1576, mutation-data.h:1577, mutation-data.h:1578
+You feel more encumbered by your armour.
+
+You feel more encumbered by your armour.
+%%%%
+# src: mutation-data.h:1586
+When seriously injured, your blood forms armour. (AC +
+
+When seriously injured, your blood forms armour. (AC +
+%%%%
+# src: mutation-data.h:1587
+When seriously injured, your blood forms thick armour. (AC +
+
+When seriously injured, your blood forms thick armour. (AC +
+%%%%
+# src: mutation-data.h:1588
+When seriously injured, your blood forms very thick armour. (AC +
+
+When seriously injured, your blood forms very thick armour. (AC +
+%%%%
+# src: mutation-data.h:1590
+You feel your blood ready itself to protect you.
+
+You feel your blood ready itself to protect you.
+%%%%
+# src: mutation-data.h:1591, mutation-data.h:1592
+You feel your blood thicken.
+
+You feel your blood thicken.
+%%%%
+# src: mutation-data.h:1594
+You feel your blood become entirely quiescent.
+
+You feel your blood become entirely quiescent.
+%%%%
+# src: mutation-data.h:1595, mutation-data.h:1596
+You feel your blood thin.
+
+You feel your blood thin.
+%%%%
+# src: mutation-data.h:1604
+You have an unusually large brain. (Int +2)
+
+You have an unusually large brain. (Int +2)
+%%%%
+# src: mutation-data.h:1605
+You have an extremely huge brain. (Int +4)
+
+You have an extremely huge brain. (Int +4)
+%%%%
+# src: mutation-data.h:1606
+You have an absolutely massive brain. (Int +6, Wiz)
+
+You have an absolutely massive brain. (Int +6, Wiz)
+%%%%
+# src: mutation-data.h:1608, mutation-data.h:1609
+Your brain expands.
+
+Your brain expands.
+%%%%
+# src: mutation-data.h:1610
+Your brain expands to incredible size.
+
+Your brain expands to incredible size.
+%%%%
+# src: mutation-data.h:1612
+Your brain returns to normal size.
+
+Your brain returns to normal size.
+%%%%
+# src: mutation-data.h:1613, mutation-data.h:1614
+Your brain shrinks.
+
+Your brain shrinks.
+%%%%
+# src: mutation-data.h:1622
+Your skin changes colour to match your surroundings (Stealth+).
+
+Your skin changes colour to match your surroundings (Stealth+).
+%%%%
+# src: mutation-data.h:1623
+Your skin blends seamlessly with your surroundings (Stealth++).
+
+Your skin blends seamlessly with your surroundings (Stealth++).
+%%%%
+# src: mutation-data.h:1624
+Your skin perfectly mimics your surroundings (Stealth+++).
+
+Your skin perfectly mimics your surroundings (Stealth+++).
+%%%%
+# src: mutation-data.h:1626
+Your skin functions as natural camouflage.
+
+Your skin functions as natural camouflage.
+%%%%
+# src: mutation-data.h:1627, mutation-data.h:1628
+Your natural camouflage becomes more effective.
+
+Your natural camouflage becomes more effective.
+%%%%
+# src: mutation-data.h:1630
+Your skin no longer functions as natural camouflage.
+
+Your skin no longer functions as natural camouflage.
+%%%%
+# src: mutation-data.h:1631, mutation-data.h:1632
+Your natural camouflage becomes less effective.
+
+Your natural camouflage becomes less effective.
+%%%%
+# src: mutation-data.h:1640
+Your demonic aura sometimes causes spilled blood to erupt in flames.
+
+Your demonic aura sometimes causes spilled blood to erupt in flames.
+%%%%
+# src: mutation-data.h:1641
+Your demonic aura often causes spilled blood to erupt in flames.
+
+Your demonic aura often causes spilled blood to erupt in flames.
+%%%%
+# src: mutation-data.h:1642
+Your demonic aura causes all spilled blood to erupt in flames.
+
+Your demonic aura causes all spilled blood to erupt in flames.
+%%%%
+# src: mutation-data.h:1643
+Your blood heats up.
+
+Your blood heats up.
+%%%%
+# src: mutation-data.h:1644
+Your blood runs red-hot!
+
+Your blood runs red-hot!
+%%%%
+# src: mutation-data.h:1645
+Your blood burns even hotter!
+
+Your blood burns even hotter!
+%%%%
+# src: mutation-data.h:1653
+You may rarely emit foul miasma when damaged in melee.
+
+You may rarely emit foul miasma when damaged in melee.
+%%%%
+# src: mutation-data.h:1654
+You sometimes emit foul miasma when damaged in melee.
+
+You sometimes emit foul miasma when damaged in melee.
+%%%%
+# src: mutation-data.h:1655
+You frequently emit foul miasma when damaged in melee.
+
+You frequently emit foul miasma when damaged in melee.
+%%%%
+# src: mutation-data.h:1657
+You begin to emit a foul stench of rot and decay.
+
+You begin to emit a foul stench of rot and decay.
+%%%%
+# src: mutation-data.h:1658
+Your foul stench grows more powerful.
+
+Your foul stench grows more powerful.
+%%%%
+# src: mutation-data.h:1659
+You begin to radiate miasma.
+
+You begin to radiate miasma.
+%%%%
+# src: mutation-data.h:1669
+You are covered in slimy tendrils that may disarm your opponents.
+
+You are covered in slimy tendrils that may disarm your opponents.
+%%%%
+# src: mutation-data.h:1670
+Thin, slimy tendrils emerge from your body.
+
+Thin, slimy tendrils emerge from your body.
+%%%%
+# src: mutation-data.h:1671
+Your tendrils retract into your body.
+
+Your tendrils retract into your body.
+%%%%
+# src: mutation-data.h:1678
+You have a small jelly attached to you that senses nearby items.
+
+You have a small jelly attached to you that senses nearby items.
+%%%%
+# src: mutation-data.h:1679, mutation-data.h:1688
+Your body partially splits into a small jelly.
+
+Your body partially splits into a small jelly.
+%%%%
+# src: mutation-data.h:1680, mutation-data.h:1689
+The jelly growth is reabsorbed into your body.
+
+The jelly growth is reabsorbed into your body.
+%%%%
+# src: mutation-data.h:1687
+You have a small jelly attached to you that may absorb projectiles.
+
+You have a small jelly attached to you that may absorb projectiles.
+%%%%
+# src: mutation-data.h:1696
+Your stone body is resiliant and immune to petrification. (AC +
+
+Your stone body is resiliant and immune to petrification. (AC +
+%%%%
+# src: mutation-data.h:1697
+Your body vibrates.
+
+Your body vibrates.
+%%%%
+# src: mutation-data.h:1698
+You briefly stop moving.
+
+You briefly stop moving.
+%%%%
+# src: mutation-data.h:1705
+Your melee attacks may debilitate your foes.
+
+Your melee attacks may debilitate your foes.
+%%%%
+# src: mutation-data.h:1706
+An ominous black mark forms on your body.
+
+An ominous black mark forms on your body.
+%%%%
+# src: mutation-data.h:1714
+You are surrounded by an aura of silence.
+
+You are surrounded by an aura of silence.
+%%%%
+# src: mutation-data.h:1715
+An unnatural silence shrouds you.
+
+An unnatural silence shrouds you.
+%%%%
+# src: mutation-data.h:1723
+Your hexes are more powerful.
+
+Your hexes are more powerful.
+%%%%
+# src: mutation-data.h:1724
+You feel devilish.
+
+You feel devilish.
+%%%%
+# src: mutation-data.h:1732
+Your presence sometimes corrodes those you injure.
+
+Your presence sometimes corrodes those you injure.
+%%%%
+# src: mutation-data.h:1733
+Your presence sometimes corrodes or deforms those you injure.
+
+Your presence sometimes corrodes or deforms those you injure.
+%%%%
+# src: mutation-data.h:1734
+You feel corrupt.
+
+You feel corrupt.
+%%%%
+# src: mutation-data.h:1734
+Your corrupting presence intensifies.
+
+Your corrupting presence intensifies.
+%%%%
+# src: mutation-data.h:1742
+You can speak a Word of Chaos.
+
+You can speak a Word of Chaos.
+%%%%
+# src: mutation-data.h:1743
+Your tongue twists.
+
+Your tongue twists.
+%%%%
+# src: mutation-data.h:1751
+You punish those that try to bend your will. (Will+)
+
+You punish those that try to bend your will. (Will+)
+%%%%
+# src: mutation-data.h:1752
+You feel wilful.
+
+You feel wilful.
+%%%%
+# src: mutation-data.h:1760
+You have a small tail.
+
+You have a small tail.
+%%%%
+# src: mutation-data.h:1761
+You have a tail ending in a sharp stinger.
+
+You have a tail ending in a sharp stinger.
+%%%%
+# src: mutation-data.h:1762
+You have a sharp stinger which inflicts weakening toxins.
+
+You have a sharp stinger which inflicts weakening toxins.
+%%%%
+# src: mutation-data.h:1764
+You grow a small tail.
+
+You grow a small tail.
+%%%%
+# src: mutation-data.h:1765
+Your tail grows a sharp stinger.
+
+Your tail grows a sharp stinger.
+%%%%
+# src: mutation-data.h:1766
+Your stinger grows larger and begins to produce weakening toxins.
+
+Your stinger grows larger and begins to produce weakening toxins.
+%%%%
+# src: mutation-data.h:1775
+Your touch may inflict minor irresistible damage on your foes.
+
+Your touch may inflict minor irresistible damage on your foes.
+%%%%
+# src: mutation-data.h:1776
+Your touch may inflict irresistible damage on your foes.
+
+Your touch may inflict irresistible damage on your foes.
+%%%%
+# src: mutation-data.h:1777
+Your touch may irresistibly damage your foes and sap their willpower.
+
+Your touch may irresistibly damage your foes and sap their willpower.
+%%%%
+# src: mutation-data.h:1779
+Your hands begin to faintly glow with unholy energy.
+
+Your hands begin to faintly glow with unholy energy.
+%%%%
+# src: mutation-data.h:1780
+Your hands glow brighter with unholy energy.
+
+Your hands glow brighter with unholy energy.
+%%%%
+# src: mutation-data.h:1781
+Your hands twist and begin to emit a powerful aura of unholy energy.
+
+Your hands twist and begin to emit a powerful aura of unholy energy.
+%%%%
+# src: mutation-data.h:1790
+You are cold-blooded and may be slowed by cold attacks.
+
+You are cold-blooded and may be slowed by cold attacks.
+%%%%
+# src: mutation-data.h:1791
+You feel cold-blooded.
+
+You feel cold-blooded.
+%%%%
+# src: mutation-data.h:1792
+You feel warm-blooded.
+
+You feel warm-blooded.
+%%%%
+# src: mutation-data.h:1798
+flame cloud immunity
+
+flame cloud immunity
+%%%%
+# src: mutation-data.h:1800
+You are immune to clouds of flame.
+
+You are immune to clouds of flame.
+%%%%
+# src: mutation-data.h:1801
+You feel less concerned about heat.
+
+You feel less concerned about heat.
+%%%%
+# src: mutation-data.h:1806
+freezing cloud immunity
+
+freezing cloud immunity
+%%%%
+# src: mutation-data.h:1808
+You are immune to freezing clouds.
+
+You are immune to freezing clouds.
+%%%%
+# src: mutation-data.h:1809
+You feel less concerned about cold.
+
+You feel less concerned about cold.
+%%%%
+# src: mutation-data.h:1817
+You refuse to drink potions in combat unless seriously injured.
+
+You refuse to drink potions in combat unless seriously injured.
+%%%%
+# src: mutation-data.h:1818
+You renounce the hedonism of uninhibited drinking.
+
+You renounce the hedonism of uninhibited drinking.
+%%%%
+# src: mutation-data.h:1819
+You feel willing to use your potions freely once again.
+
+You feel willing to use your potions freely once again.
+%%%%
+# src: mutation-data.h:1826
+You refuse to read scrolls in combat unless seriously injured.
+
+You refuse to read scrolls in combat unless seriously injured.
+%%%%
+# src: mutation-data.h:1827
+You renounce the frivolity of worldly writings.
+
+You renounce the frivolity of worldly writings.
+%%%%
+# src: mutation-data.h:1828
+You feel willing to use your scrolls freely once again.
+
+You feel willing to use your scrolls freely once again.
+%%%%
+# src: mutation-data.h:1835
+You are missing a hand.
+
+You are missing a hand.
+%%%%
+# src: mutation-data.h:1836
+One of your hands has vanished, leaving only a stump!
+
+One of your hands has vanished, leaving only a stump!
+%%%%
+# src: mutation-data.h:1837
+Your stump has regrown into a hand!
+
+Your stump has regrown into a hand!
+%%%%
+# src: mutation-data.h:1844
+You read scrolls incredibly loudly when enemies are in sight.
+
+You read scrolls incredibly loudly when enemies are in sight.
+%%%%
+# src: mutation-data.h:1845
+You feel your voice swell to a thunderous volume.
+
+You feel your voice swell to a thunderous volume.
+%%%%
+# src: mutation-data.h:1846
+You voice quiets to a reasonable volume.
+
+You voice quiets to a reasonable volume.
+%%%%
+# src: mutation-data.h:1853
+You may spread the effect of potions you drink to nearby monsters.
+
+You may spread the effect of potions you drink to nearby monsters.
+%%%%
+# src: mutation-data.h:1854
+A symbiotic fungus spreads across your body.
+
+A symbiotic fungus spreads across your body.
+%%%%
+# src: mutation-data.h:1855
+The fungus across your body shrivels and falls away.
+
+The fungus across your body shrivels and falls away.
+%%%%
+# src: mutation-data.h:1862
+You cannot be stealthy.
+
+You cannot be stealthy.
+%%%%
+# src: mutation-data.h:1863
+You can no longer be stealthy.
+
+You can no longer be stealthy.
+%%%%
+# src: mutation-data.h:1864
+You can once more be stealthy.
+
+You can once more be stealthy.
+%%%%
+# src: mutation-data.h:1871
+You cannot study or use magical devices.
+
+You cannot study or use magical devices.
+%%%%
+# src: mutation-data.h:1872
+You can no longer study or use magical devices.
+
+You can no longer study or use magical devices.
+%%%%
+# src: mutation-data.h:1873
+You can once more study and use magical devices.
+
+You can once more study and use magical devices.
+%%%%
+# src: mutation-data.h:1879
+You are hated by all.
+
+You are hated by all.
+%%%%
+# src: mutation-data.h:1880
+You are now hated by all.
+
+You are now hated by all.
+%%%%
+# src: mutation-data.h:1881
+You are no longer hated by all.
+
+You are no longer hated by all.
+%%%%
+# src: mutation-data.h:1887
+Your cowardice makes you less effective in combat with threatening foes.
+
+Your cowardice makes you less effective in combat with threatening foes.
+%%%%
+# src: mutation-data.h:1888
+You have lost your courage.
+
+You have lost your courage.
+%%%%
+# src: mutation-data.h:1889
+You have regained your courage.
+
+You have regained your courage.
+%%%%
+# src: mutation-data.h:1895
+You cannot train Dodging skill.
+
+You cannot train Dodging skill.
+%%%%
+# src: mutation-data.h:1896
+You can no longer train Dodging skill.
+
+You can no longer train Dodging skill.
+%%%%
+# src: mutation-data.h:1897
+You can once more train Dodging skill.
+
+You can once more train Dodging skill.
+%%%%
+# src: mutation-data.h:1904
+You cannot train Armour skill.
+
+You cannot train Armour skill.
+%%%%
+# src: mutation-data.h:1905
+You can no longer train Armour skill.
+
+You can no longer train Armour skill.
+%%%%
+# src: mutation-data.h:1906
+You can once more train Armour skill.
+
+You can once more train Armour skill.
+%%%%
+# src: mutation-data.h:1913
+You cannot study or cast Air magic.
+
+You cannot study or cast Air magic.
+%%%%
+# src: mutation-data.h:1914
+You can no longer study or cast Air magic.
+
+You can no longer study or cast Air magic.
+%%%%
+# src: mutation-data.h:1915
+You can once more study and cast Air magic.
+
+You can once more study and cast Air magic.
+%%%%
+# src: mutation-data.h:1922
+You cannot study or cast Conjurations magic.
+
+You cannot study or cast Conjurations magic.
+%%%%
+# src: mutation-data.h:1923
+You can no longer study or cast Conjurations magic.
+
+You can no longer study or cast Conjurations magic.
+%%%%
+# src: mutation-data.h:1924
+You can once more study and cast Conjurations magic.
+
+You can once more study and cast Conjurations magic.
+%%%%
+# src: mutation-data.h:1930
+You cannot study or cast Earth magic.
+
+You cannot study or cast Earth magic.
+%%%%
+# src: mutation-data.h:1931
+You can no longer study or cast Earth magic.
+
+You can no longer study or cast Earth magic.
+%%%%
+# src: mutation-data.h:1932
+You can once more study and cast Earth magic.
+
+You can once more study and cast Earth magic.
+%%%%
+# src: mutation-data.h:1939
+You cannot study or cast Fire magic.
+
+You cannot study or cast Fire magic.
+%%%%
+# src: mutation-data.h:1940
+You can no longer study or cast Fire magic.
+
+You can no longer study or cast Fire magic.
+%%%%
+# src: mutation-data.h:1941
+You can once more study and cast Fire magic.
+
+You can once more study and cast Fire magic.
+%%%%
+# src: mutation-data.h:1947
+You cannot study or cast Hexes magic.
+
+You cannot study or cast Hexes magic.
+%%%%
+# src: mutation-data.h:1948
+You can no longer study or cast Hexes magic.
+
+You can no longer study or cast Hexes magic.
+%%%%
+# src: mutation-data.h:1949
+You can once more study and cast Hexes magic.
+
+You can once more study and cast Hexes magic.
+%%%%
+# src: mutation-data.h:1956
+You cannot study or cast Ice magic.
+
+You cannot study or cast Ice magic.
+%%%%
+# src: mutation-data.h:1957
+You can no longer study or cast Ice magic.
+
+You can no longer study or cast Ice magic.
+%%%%
+# src: mutation-data.h:1958
+You can once more study and cast Ice magic.
+
+You can once more study and cast Ice magic.
+%%%%
+# src: mutation-data.h:1965
+You cannot study or cast Necromancy magic.
+
+You cannot study or cast Necromancy magic.
+%%%%
+# src: mutation-data.h:1966
+You can no longer study or cast Necromancy magic.
+
+You can no longer study or cast Necromancy magic.
+%%%%
+# src: mutation-data.h:1967
+You can once more study and cast Necromancy magic.
+
+You can once more study and cast Necromancy magic.
+%%%%
+# src: mutation-data.h:1974
+You cannot study or cast Alchemy magic.
+
+You cannot study or cast Alchemy magic.
+%%%%
+# src: mutation-data.h:1975
+You can no longer study or cast Alchemy magic.
+
+You can no longer study or cast Alchemy magic.
+%%%%
+# src: mutation-data.h:1976
+You can once more study and cast Alchemy magic.
+
+You can once more study and cast Alchemy magic.
+%%%%
+# src: mutation-data.h:1983
+You cannot study or cast Forgecraft magic.
+
+You cannot study or cast Forgecraft magic.
+%%%%
+# src: mutation-data.h:1984
+You can no longer study or cast Forgecraft magic.
+
+You can no longer study or cast Forgecraft magic.
+%%%%
+# src: mutation-data.h:1985
+You can once more study and cast Forgecraft magic.
+
+You can once more study and cast Forgecraft magic.
+%%%%
+# src: mutation-data.h:1992
+You cannot study or cast Summoning magic.
+
+You cannot study or cast Summoning magic.
+%%%%
+# src: mutation-data.h:1993
+You can no longer study or cast Summoning magic.
+
+You can no longer study or cast Summoning magic.
+%%%%
+# src: mutation-data.h:1994
+You can once more study and cast Summoning magic.
+
+You can once more study and cast Summoning magic.
+%%%%
+# src: mutation-data.h:2001
+You cannot study or cast Translocations magic.
+
+You cannot study or cast Translocations magic.
+%%%%
+# src: mutation-data.h:2002
+You can no longer study or cast Translocations magic.
+
+You can no longer study or cast Translocations magic.
+%%%%
+# src: mutation-data.h:2003
+You can once more study and cast Translocations magic.
+
+You can once more study and cast Translocations magic.
+%%%%
+# src: mutation-data.h:2008
+reduced AC
+
+reduced AC
+%%%%
+# src: mutation-data.h:2010
+You take slightly more damage. (AC -5)
+
+You take slightly more damage. (AC -5)
+%%%%
+# src: mutation-data.h:2011
+You take more damage. (AC -10)
+
+You take more damage. (AC -10)
+%%%%
+# src: mutation-data.h:2012
+You take considerably more damage. (AC -15)
+
+You take considerably more damage. (AC -15)
+%%%%
+# src: mutation-data.h:2013, mutation-data.h:2014, mutation-data.h:2015
+You feel more vulnerable to harm.
+
+You feel more vulnerable to harm.
+%%%%
+# src: mutation-data.h:2016
+You no longer feel extra vulnerable to harm.
+
+You no longer feel extra vulnerable to harm.
+%%%%
+# src: mutation-data.h:2017, mutation-data.h:2018
+You feel less vulnerable to harm.
+
+You feel less vulnerable to harm.
+%%%%
+# src: mutation-data.h:2022
+reduced EV
+
+reduced EV
+%%%%
+# src: mutation-data.h:2024
+You have somewhat slow reflexes. (EV -5)
+
+You have somewhat slow reflexes. (EV -5)
+%%%%
+# src: mutation-data.h:2025
+You have slow reflexes. (EV -10)
+
+You have slow reflexes. (EV -10)
+%%%%
+# src: mutation-data.h:2026
+You have very slow reflexes. (EV -15)
+
+You have very slow reflexes. (EV -15)
+%%%%
+# src: mutation-data.h:2027
+Your reflexes slow.
+
+Your reflexes slow.
+%%%%
+# src: mutation-data.h:2028, mutation-data.h:2029
+Your reflexes slow further.
+
+Your reflexes slow further.
+%%%%
+# src: mutation-data.h:2030
+You reflexes return to normal.
+
+You reflexes return to normal.
+%%%%
+# src: mutation-data.h:2031, mutation-data.h:2032
+You reflexes speed back up.
+
+You reflexes speed back up.
+%%%%
+# src: mutation-data.h:2038
+You are slightly weak-willed. (Will-)
+
+You are slightly weak-willed. (Will-)
+%%%%
+# src: mutation-data.h:2039
+You are weak-willed. (Will--)
+
+You are weak-willed. (Will--)
+%%%%
+# src: mutation-data.h:2040
+You are extremely weak-willed. (Will---)
+
+You are extremely weak-willed. (Will---)
+%%%%
+# src: mutation-data.h:2041
+You feel weak-willed.
+
+You feel weak-willed.
+%%%%
+# src: mutation-data.h:2042, mutation-data.h:2043
+You feel more weak-willed.
+
+You feel more weak-willed.
+%%%%
+# src: mutation-data.h:2044
+You no longer feel weak-willed.
+
+You no longer feel weak-willed.
+%%%%
+# src: mutation-data.h:2045, mutation-data.h:2046
+You feel less weak-willed.
+
+You feel less weak-willed.
+%%%%
+# src: mutation-data.h:2053
+Your casting is slightly disrupted.
+
+Your casting is slightly disrupted.
+%%%%
+# src: mutation-data.h:2054
+Your casting is disrupted.
+
+Your casting is disrupted.
+%%%%
+# src: mutation-data.h:2055
+Your casting is seriously disrupted.
+
+Your casting is seriously disrupted.
+%%%%
+# src: mutation-data.h:2056
+Your ability to control magic is disrupted.
+
+Your ability to control magic is disrupted.
+%%%%
+# src: mutation-data.h:2057, mutation-data.h:2058
+Your ability to control magic is more disrupted.
+
+Your ability to control magic is more disrupted.
+%%%%
+# src: mutation-data.h:2059
+Your ability to control magic is no longer disrupted.
+
+Your ability to control magic is no longer disrupted.
+%%%%
+# src: mutation-data.h:2060, mutation-data.h:2061
+Your ability to control magic is less disrupted.
+
+Your ability to control magic is less disrupted.
+%%%%
+# src: mutation-data.h:2065
+MP-powered wands
+
+MP-powered wands
+%%%%
+# src: mutation-data.h:2067
+You expend magic power (3 MP) to strengthen your wands.
+
+You expend magic power (3 MP) to strengthen your wands.
+%%%%
+# src: mutation-data.h:2068
+You feel your magical essence link to the dungeon's wands.
+
+You feel your magical essence link to the dungeon's wands.
+%%%%
+# src: mutation-data.h:2069
+Your magical essence no longer links to wands of the dungeon.
+
+Your magical essence no longer links to wands of the dungeon.
+%%%%
+# src: mutation-data.h:2076
+You are somewhat unskilled. (-1 Apt)
+
+You are somewhat unskilled. (-1 Apt)
+%%%%
+# src: mutation-data.h:2077
+You are unskilled. (-2 Apt)
+
+You are unskilled. (-2 Apt)
+%%%%
+# src: mutation-data.h:2078
+You are extremely unskilled. (-3 Apt)
+
+You are extremely unskilled. (-3 Apt)
+%%%%
+# src: mutation-data.h:2079, mutation-data.h:2080, mutation-data.h:2081
+You feel less skilled.
+
+You feel less skilled.
+%%%%
+# src: mutation-data.h:2082
+You regain all your skill.
+
+You regain all your skill.
+%%%%
+# src: mutation-data.h:2083, mutation-data.h:2084
+You regain some skill.
+
+You regain some skill.
+%%%%
+# src: mutation-data.h:2090
+You are somewhat inexperienced. (-1 XL)
+
+You are somewhat inexperienced. (-1 XL)
+%%%%
+# src: mutation-data.h:2091
+You are inexperienced. (-2 XL)
+
+You are inexperienced. (-2 XL)
+%%%%
+# src: mutation-data.h:2092
+You are extremely inexperienced. (-3 XL)
+
+You are extremely inexperienced. (-3 XL)
+%%%%
+# src: mutation-data.h:2093, mutation-data.h:2094, mutation-data.h:2095
+You feel less experienced.
+
+You feel less experienced.
+%%%%
+# src: mutation-data.h:2096
+You regain all your potential.
+
+You regain all your potential.
+%%%%
+# src: mutation-data.h:2097, mutation-data.h:2098
+You regain some potential.
+
+You regain some potential.
+%%%%
+# src: mutation-data.h:2104
+Your paws help you pounce on unaware monsters.
+
+Your paws help you pounce on unaware monsters.
+%%%%
+# src: mutation-data.h:2113
+You are missing an eye, making it more difficult to aim.
+
+You are missing an eye, making it more difficult to aim.
+%%%%
+# src: mutation-data.h:2114
+Your right eye vanishes! The world loses its depth.
+
+Your right eye vanishes! The world loses its depth.
+%%%%
+# src: mutation-data.h:2115
+Your right eye suddenly reappears! The world regains its depth.
+
+Your right eye suddenly reappears! The world regains its depth.
+%%%%
+# src: mutation-data.h:2122
+You are sensitive to extremes of temperature. (rF-, rC-)
+
+You are sensitive to extremes of temperature. (rF-, rC-)
+%%%%
+# src: mutation-data.h:2123
+You feel sensitive to extremes of temperature.
+
+You feel sensitive to extremes of temperature.
+%%%%
+# src: mutation-data.h:2124
+You no longer feel sensitive to extremes of temperature
+
+You no longer feel sensitive to extremes of temperature
+%%%%
+# src: mutation-data.h:2132
+You cannot voluntarily change form.
+
+You cannot voluntarily change form.
+%%%%
+# src: mutation-data.h:2133
+You can no longer voluntarily change form.
+
+You can no longer voluntarily change form.
+%%%%
+# src: mutation-data.h:2134
+You can once more change form.
+
+You can once more change form.
+%%%%
+# src: mutation-data.h:2140
+no regeneration
+
+no regeneration
+%%%%
+# src: mutation-data.h:2142
+You do not regenerate.
+
+You do not regenerate.
+%%%%
+# src: mutation-data.h:2143
+You stop regenerating.
+
+You stop regenerating.
+%%%%
+# src: mutation-data.h:2144
+You start regenerating.
+
+You start regenerating.
+%%%%
+# src: mutation-data.h:2151
+You have an uncanny knack for detecting items.
+
+You have an uncanny knack for detecting items.
+%%%%
+# src: mutation-data.h:2152
+You suddenly feel aware of treasure.
+
+You suddenly feel aware of treasure.
+%%%%
+# src: mutation-data.h:2153
+You no longer feel aware of treasure.
+
+You no longer feel aware of treasure.
+%%%%
+# src: mutation-data.h:2160
+You are resistant to acid. (rCorr)
+
+You are resistant to acid. (rCorr)
+%%%%
+# src: mutation-data.h:2161
+You feel resistant to acid.
+
+You feel resistant to acid.
+%%%%
+# src: mutation-data.h:2162
+You feel less resistant to acid.
+
+You feel less resistant to acid.
+%%%%
+# src: mutation-data.h:2169
+Your four strong arms can wield two-handed weapons with a shield.
+
+Your four strong arms can wield two-handed weapons with a shield.
+%%%%
+# src: mutation-data.h:2170
+Two of your arms shrink away.
+
+Two of your arms shrink away.
+%%%%
+# src: mutation-data.h:2171
+You grow two extra arms.
+
+You grow two extra arms.
+%%%%
+# src: mutation-data.h:2178
+You cannot drink.
+
+You cannot drink.
+%%%%
+# src: mutation-data.h:2179
+Your mouth dries to ashes.
+
+Your mouth dries to ashes.
+%%%%
+# src: mutation-data.h:2180
+You gain the ability to drink.
+
+You gain the ability to drink.
+%%%%
+# src: mutation-data.h:2187
+You have a special connection with the divine. (Faith)
+
+You have a special connection with the divine. (Faith)
+%%%%
+# src: mutation-data.h:2188
+You feel connected to something greater than you.
+
+You feel connected to something greater than you.
+%%%%
+# src: mutation-data.h:2189
+You feel rebellious.
+
+You feel rebellious.
+%%%%
+# src: mutation-data.h:2196
+You reflexively headbutt those who attack you in melee.
+
+You reflexively headbutt those who attack you in melee.
+%%%%
+# src: mutation-data.h:2197
+Your retaliatory reflexes feel sharp.
+
+Your retaliatory reflexes feel sharp.
+%%%%
+# src: mutation-data.h:2198
+Your retaliatory reflexes feel dull.
+
+Your retaliatory reflexes feel dull.
+%%%%
+# src: mutation-data.h:2205
+You are immune to the effects of steam.
+
+You are immune to the effects of steam.
+%%%%
+# src: mutation-data.h:2206
+You are now immune to the effects of steam.
+
+You are now immune to the effects of steam.
+%%%%
+# src: mutation-data.h:2207
+You are no longer immune to the effects of steam.
+
+You are no longer immune to the effects of steam.
+%%%%
+# src: mutation-data.h:2214
+You are incapable of wielding weapons or throwing items.
+
+You are incapable of wielding weapons or throwing items.
+%%%%
+# src: mutation-data.h:2215
+You can no longer grasp objects.
+
+You can no longer grasp objects.
+%%%%
+# src: mutation-data.h:2216
+You can now grasp objects.
+
+You can now grasp objects.
+%%%%
+# src: mutation-data.h:2223
+You cannot wear armour.
+
+You cannot wear armour.
+%%%%
+# src: mutation-data.h:2224
+You can no longer wear armour.
+
+You can no longer wear armour.
+%%%%
+# src: mutation-data.h:2225
+You can now wear armour.
+
+You can now wear armour.
+%%%%
+# src: mutation-data.h:2232
+You gain extra lives every three experience levels.
+
+You gain extra lives every three experience levels.
+%%%%
+# src: mutation-data.h:2233
+You are no longer multi-lived.
+
+You are no longer multi-lived.
+%%%%
+# src: mutation-data.h:2234
+You can now gain extra lives.
+
+You can now gain extra lives.
+%%%%
+# src: mutation-data.h:2241
+Your experience applies equally to all skills.
+
+Your experience applies equally to all skills.
+%%%%
+# src: mutation-data.h:2242
+Your experience now applies equally to all skills.
+
+Your experience now applies equally to all skills.
+%%%%
+# src: mutation-data.h:2243
+Your experience no longer applies equally to all skills.
+
+Your experience no longer applies equally to all skills.
+%%%%
+# src: mutation-data.h:2250
+You are camouflaged when in or above water. (Stealth+)
+
+You are camouflaged when in or above water. (Stealth+)
+%%%%
+# src: mutation-data.h:2251
+You are very nimble when in or above water. (Stealth+, EV+, Speed+++)
+
+You are very nimble when in or above water. (Stealth+, EV+, Speed+++)
+%%%%
+# src: mutation-data.h:2252
+You feel comfortable near water.
+
+You feel comfortable near water.
+%%%%
+# src: mutation-data.h:2253
+You feel very comfortable near water.
+
+You feel very comfortable near water.
+%%%%
+# src: mutation-data.h:2254, mutation-data.h:2255
+You feel less comfortable near water.
+
+You feel less comfortable near water.
+%%%%
+# src: mutation-data.h:2262
+You have tentacles for arms and can constrict enemies.
+
+You have tentacles for arms and can constrict enemies.
+%%%%
+# src: mutation-data.h:2263
+Your arms feel tentacular.
+
+Your arms feel tentacular.
+%%%%
+# src: mutation-data.h:2264
+Your arms no longer feel tentacular.
+
+Your arms no longer feel tentacular.
+%%%%
+# src: mutation-data.h:2271
+Your lower body shifts to a powerful aquatic tail in water.
+
+Your lower body shifts to a powerful aquatic tail in water.
+%%%%
+# src: mutation-data.h:2272
+Your legs feel aquatic.
+
+Your legs feel aquatic.
+%%%%
+# src: mutation-data.h:2273
+Your legs no longer feel aquatic.
+
+Your legs no longer feel aquatic.
+%%%%
+# src: mutation-data.h:2281
+You float through the air rather than walking.
+
+You float through the air rather than walking.
+%%%%
+# src: mutation-data.h:2282
+You feel both weightless and legless.
+
+You feel both weightless and legless.
+%%%%
+# src: mutation-data.h:2283
+You feel dragged down by the weight of the world.
+
+You feel dragged down by the weight of the world.
+%%%%
+# src: mutation-data.h:2290
+You learn spells naturally, not from books.
+
+You learn spells naturally, not from books.
+%%%%
+# src: mutation-data.h:2291
+You feel mystic power welling inside you.
+
+You feel mystic power welling inside you.
+%%%%
+# src: mutation-data.h:2292
+You feel a greater respect for book-learning.
+
+You feel a greater respect for book-learning.
+%%%%
+# src: mutation-data.h:2296
+HP casting
+
+HP casting
+%%%%
+# src: mutation-data.h:2298
+Your magical power is your life essence.
+
+Your magical power is your life essence.
+%%%%
+# src: mutation-data.h:2299
+Your magical power and health merge together.
+
+Your magical power and health merge together.
+%%%%
+# src: mutation-data.h:2300
+Your life and magic unlink.
+
+Your life and magic unlink.
+%%%%
+# src: mutation-data.h:2308
+You have superior vitality. (+4 MHP)
+
+You have superior vitality. (+4 MHP)
+%%%%
+# src: mutation-data.h:2309
+You have much superior vitality. (+8 MHP)
+
+You have much superior vitality. (+8 MHP)
+%%%%
+# src: mutation-data.h:2310
+You have exceptionally superior vitality. (+12 MHP)
+
+You have exceptionally superior vitality. (+12 MHP)
+%%%%
+# src: mutation-data.h:2311, mutation-data.h:2312, mutation-data.h:2313
+You feel more vital.
+
+You feel more vital.
+%%%%
+# src: mutation-data.h:2314, mutation-data.h:2315, mutation-data.h:2316
+You feel less vital.
+
+You feel less vital.
+%%%%
+# src: mutation-data.h:2324
+Your melee attacks may flood your foes with ooze.
+
+Your melee attacks may flood your foes with ooze.
+%%%%
+# src: mutation-data.h:2325
+You begin exuding ooze.
+
+You begin exuding ooze.
+%%%%
+# src: mutation-data.h:2326
+You stop exuding ooze.
+
+You stop exuding ooze.
+%%%%
+# src: mutation-data.h:2334
+You have an extended range of vision and can be seen from far away.
+
+You have an extended range of vision and can be seen from far away.
+%%%%
+# src: mutation-data.h:2336
+The darkness flees at your approach.
+
+The darkness flees at your approach.
+%%%%
+# src: mutation-data.h:2337
+The shadows grow bolder once more.
+
+The shadows grow bolder once more.
+%%%%
+# src: mutation-data.h:2343
+Your divine heritage dramatically boosts your attributes as you level up.
+
+Your divine heritage dramatically boosts your attributes as you level up.
+%%%%
+# src: mutation-data.h:2344
+You feel more divine.
+
+You feel more divine.
+%%%%
+# src: mutation-data.h:2345
+You feel more mortal.
+
+You feel more mortal.
+%%%%
+# src: mutation-data.h:2351
+devour on kill
+
+devour on kill
+%%%%
+# src: mutation-data.h:2352
+You thrive by killing the living.
+
+You thrive by killing the living.
+%%%%
+# src: mutation-data.h:2353
+You feel hungry for flesh.
+
+You feel hungry for flesh.
+%%%%
+# src: mutation-data.h:2354
+You feel less hungry for flesh.
+
+You feel less hungry for flesh.
+%%%%
+# src: mutation-data.h:2360
+You are easily found by Zot.
+
+You are easily found by Zot.
+%%%%
+# src: mutation-data.h:2361
+You feel your time running out.
+
+You feel your time running out.
+%%%%
+# src: mutation-data.h:2362
+You feel long-lived.
+
+You feel long-lived.
+%%%%
+# src: mutation-data.h:2367
+You are faintly shadowed, rarely releasing foul flame when damaged in melee.
+
+You are faintly shadowed, rarely releasing foul flame when damaged in melee.
+%%%%
+# src: mutation-data.h:2368
+You are shadowed, sometimes releasing foul flame when damaged in melee.
+
+You are shadowed, sometimes releasing foul flame when damaged in melee.
+%%%%
+# src: mutation-data.h:2369
+You are darkly shadowed, often releasing foul flame when damaged in melee.
+
+You are darkly shadowed, often releasing foul flame when damaged in melee.
+%%%%
+# src: mutation-data.h:2370
+Your body darkens with foul flame.
+
+Your body darkens with foul flame.
+%%%%
+# src: mutation-data.h:2371, mutation-data.h:2372
+Your body becomes darker with foul flame.
+
+Your body becomes darker with foul flame.
+%%%%
+# src: mutation-data.h:2373
+Your body's darkness fades completely.
+
+Your body's darkness fades completely.
+%%%%
+# src: mutation-data.h:2374, mutation-data.h:2375
+Your body's darkness fades.
+
+Your body's darkness fades.
+%%%%
+# src: mutation-data.h:2382
+You regain HP and MP as you explore.
+
+You regain HP and MP as you explore.
+%%%%
+# src: mutation-data.h:2383
+You feel a fierce wanderlust.
+
+You feel a fierce wanderlust.
+%%%%
+# src: mutation-data.h:2384
+You feel like a homebody.
+
+You feel like a homebody.
+%%%%
+# src: mutation-data.h:2390
+You gain doubled healing and magic from potions.
+
+You gain doubled healing and magic from potions.
+%%%%
+# src: mutation-data.h:2391
+You heal twice as much from potions.
+
+You heal twice as much from potions.
+%%%%
+# src: mutation-data.h:2392
+You no longer heal twice as much from potions.
+
+You no longer heal twice as much from potions.
+%%%%
+# src: mutation-data.h:2398
+Whenever you drink a potion, you attack all enemies around you.
+
+Whenever you drink a potion, you attack all enemies around you.
+%%%%
+# src: mutation-data.h:2399
+You brawl whenever you drink a potion.
+
+You brawl whenever you drink a potion.
+%%%%
+# src: mutation-data.h:2400
+You no longer brawl whenever you drink a potion.
+
+You no longer brawl whenever you drink a potion.
+%%%%
+# src: mutation-data.h:2405
+You can use scrolls of enchantment on lesser artefacts.
+
+You can use scrolls of enchantment on lesser artefacts.
+%%%%
+# src: mutation-data.h:2406
+You can now use scrolls of enchantment on lesser artefacts.
+
+You can now use scrolls of enchantment on lesser artefacts.
+%%%%
+# src: mutation-data.h:2407
+You can no longer use scrolls of enchantment on lesser artefacts.
+
+You can no longer use scrolls of enchantment on lesser artefacts.
+%%%%
+# src: mutation-data.h:2413
+Your spellcasting is much less encumbered by armour.
+
+Your spellcasting is much less encumbered by armour.
+%%%%
+# src: mutation-data.h:2414
+Your spellcasting becomes less encumbered by armour.
+
+Your spellcasting becomes less encumbered by armour.
+%%%%
+# src: mutation-data.h:2415
+Your spellcasting no longer less encumbered by armour.
+
+Your spellcasting no longer less encumbered by armour.
+%%%%
+# src: mutation-data.h:2422
+You can equip up to 6 pieces of aux armour in any combination.
+
+You can equip up to 6 pieces of aux armour in any combination.
+%%%%
+# src: mutation-data.h:2423
+You can equip up to 6 pieces of aux armour in any combination and unleash them.
+
+You can equip up to 6 pieces of aux armour in any combination and unleash them.
+%%%%
+# src: mutation-data.h:2425
+You feel ready to unleash a true cacophony.
+
+You feel ready to unleash a true cacophony.
+%%%%
+# src: mutation-data.h:2428
+You will be able to unleash your equipped armour.
+
+You will be able to unleash your equipped armour.
+%%%%
+# src: mutation-data.h:2434
+You gain AC when you inflict magical misfortune on nearby enemies.
+
+You gain AC when you inflict magical misfortune on nearby enemies.
+%%%%
+# src: mutation-data.h:2442
+You can enhance your damage-dealing spells by burning harvested memories.
+
+You can enhance your damage-dealing spells by burning harvested memories.
+%%%%
+# src: mutation-data.h:2443
+Your flames flicker hungrily.
+
+Your flames flicker hungrily.
+%%%%
+# src: mutation-data.h:2444
+Your flames grow less ravenous.
+
+Your flames grow less ravenous.
+%%%%
+# src: mutation-data.h:2446
+You will be able to burn memories to enhance your damage-dealing spells.
+
+You will be able to burn memories to enhance your damage-dealing spells.
+%%%%
+# src: mutation-data.h:2451
+You perform a melee attack whenever you cast damage-dealing spells.
+
+You perform a melee attack whenever you cast damage-dealing spells.
+%%%%
+# src: mutation-data.h:2452
+You feel destructive magic coursing through your claws.
+
+You feel destructive magic coursing through your claws.
+%%%%
+# src: mutation-data.h:2453
+You no longer feel destructive magic coursing through your claws.
+
+You no longer feel destructive magic coursing through your claws.
+%%%%
+# src: mutation-data.h:2460
+You recover more slowly from Doom and Banes.
+
+You recover more slowly from Doom and Banes.
+%%%%
+# src: mutation-data.h:2461
+You feel accursed.
+
+You feel accursed.
+%%%%
+# src: mutation-data.h:2462
+You feel less accursed.
+
+You feel less accursed.
+%%%%
+# src: mutation-data.h:2469
+Your shed blood may rise up to attack you.
+
+Your shed blood may rise up to attack you.
+%%%%
+# src: mutation-data.h:2470
+Your shed blood may rise up to attack you as a group.
+
+Your shed blood may rise up to attack you as a group.
+%%%%
+# src: mutation-data.h:2471
+You feel a willful anger gathering in your blood.
+
+You feel a willful anger gathering in your blood.
+%%%%
+# src: mutation-data.h:2472
+You feel your blood grow even more spiteful.
+
+You feel your blood grow even more spiteful.
+%%%%
+# src: mutation-data.h:2473
+Your blood calms down again.
+
+Your blood calms down again.
+%%%%
+# src: mutation-data.h:2474
+Your blood feels a little less spiteful.
+
+Your blood feels a little less spiteful.
+%%%%
+# src: mutation-data.h:2479
+North Wind's embodiment
+
+North Wind's embodiment
+%%%%
+# src: mutation-data.h:2481
+The North Wind lets you shrug off injuries taken while stampeding.
+
+The North Wind lets you shrug off injuries taken while stampeding.
+%%%%
+# src: mutation-data.h:2482
+You feel the indomitable North Wind bolstering your fortitude.
+
+You feel the indomitable North Wind bolstering your fortitude.
+%%%%
+# src: mutation-data.h:2483, mutation-data.h:2492, mutation-data.h:2501 ...
+The winds are changing....
+
+The winds are changing....
+%%%%
+# src: mutation-data.h:2488
+South Wind's embodiment
+
+South Wind's embodiment
+%%%%
+# src: mutation-data.h:2490
+The South Wind quickens your rampage movements after stabbing.
+
+The South Wind quickens your rampage movements after stabbing.
+%%%%
+# src: mutation-data.h:2491
+You feel the capricious South Wind quickening your steps.
+
+You feel the capricious South Wind quickening your steps.
+%%%%
+# src: mutation-data.h:2497
+West Wind's embodiment
+
+West Wind's embodiment
+%%%%
+# src: mutation-data.h:2499
+The West Wind empowers your ranged attacks as you Rampage.
+
+The West Wind empowers your ranged attacks as you Rampage.
+%%%%
+# src: mutation-data.h:2500
+You feel the generous West Wind guiding your aim.
+
+You feel the generous West Wind guiding your aim.
+%%%%
+# src: mutation-data.h:2506
+East Wind's embodiment
+
+East Wind's embodiment
+%%%%
+# src: mutation-data.h:2508
+The East Wind leaves your foes to susceptible to magic after you Rampage.
+
+The East Wind leaves your foes to susceptible to magic after you Rampage.
+%%%%
+# src: mutation-data.h:2509
+You feel the spiteful East Wind laying your enemies bare.
+
+You feel the spiteful East Wind laying your enemies bare.
+%%%%
+# src: mutation-data.h:2517
+Gehenna destruction
+
+Gehenna destruction
+%%%%
+# src: mutation-data.h:2519
+You draw destruction from the endless fires of Gehenna.
+
+You draw destruction from the endless fires of Gehenna.
+%%%%
+# src: mutation-data.h:2520
+You feel your soul grow hot with the fiery destruction of Gehenna.
+
+You feel your soul grow hot with the fiery destruction of Gehenna.
+%%%%
+# src: mutation-data.h:2527
+Cocytus destruction
+
+Cocytus destruction
+%%%%
+# src: mutation-data.h:2529
+You draw destruction from the frigid wastes of Cocytus.
+
+You draw destruction from the frigid wastes of Cocytus.
+%%%%
+# src: mutation-data.h:2530
+You feel your soul grow cold with the frigid destruction of Cocytus.
+
+You feel your soul grow cold with the frigid destruction of Cocytus.
+%%%%
+# src: mutation-data.h:2537
+Tartarus destruction
+
+Tartarus destruction
+%%%%
+# src: mutation-data.h:2539
+You draw destruction from the wailing grief of Tartarus.
+
+You draw destruction from the wailing grief of Tartarus.
+%%%%
+# src: mutation-data.h:2540
+You feel your soul grow tainted with the deathly destruction of Tartarus.
+
+You feel your soul grow tainted with the deathly destruction of Tartarus.
+%%%%
+# src: mutation-data.h:2547
+Dis destruction
+
+Dis destruction
+%%%%
+# src: mutation-data.h:2549
+You draw destruction from the ruthless spite of Dis.
+
+You draw destruction from the ruthless spite of Dis.
+%%%%
+# src: mutation-data.h:2550
+You feel your soul grow bitter with the corrosive destruction of Dis.
+
+You feel your soul grow bitter with the corrosive destruction of Dis.
+%%%%
+# src: mutation-data.h:2557
+Mark of Haemoclasm
+
+Mark of Haemoclasm
+%%%%
+# src: mutation-data.h:2559
+You bear the Mark of Haemoclasm.
+
+You bear the Mark of Haemoclasm.
+%%%%
+# src: mutation-data.h:2560
+Gore shall rain upon your enemies.
+
+Gore shall rain upon your enemies.
+%%%%
+# src: mutation-data.h:2567
+Mark of the Legion
+
+Mark of the Legion
+%%%%
+# src: mutation-data.h:2569
+You bear the Mark of the Legion.
+
+You bear the Mark of the Legion.
+%%%%
+# src: mutation-data.h:2570
+The armies of chaos are now yours to lead.
+
+The armies of chaos are now yours to lead.
+%%%%
+# src: mutation-data.h:2577
+Mark of Carnage
+
+Mark of Carnage
+%%%%
+# src: mutation-data.h:2579
+You bear the Mark of Carnage.
+
+You bear the Mark of Carnage.
+%%%%
+# src: mutation-data.h:2580
+Your servants grow eager to unleash destruction.
+
+Your servants grow eager to unleash destruction.
+%%%%
+# src: mutation-data.h:2587
+Mark of Annihilation
+
+Mark of Annihilation
+%%%%
+# src: mutation-data.h:2589
+You bear the Mark of Annihilation.
+
+You bear the Mark of Annihilation.
+%%%%
+# src: mutation-data.h:2590
+You feel the destructive energies within you surge violently.
+
+You feel the destructive energies within you surge violently.
+%%%%
+# src: mutation-data.h:2597
+Mark of the Tyrant
+
+Mark of the Tyrant
+%%%%
+# src: mutation-data.h:2599
+You bear the Mark of the Tyrant.
+
+You bear the Mark of the Tyrant.
+%%%%
+# src: mutation-data.h:2600
+Even fiends shall kneel before you now.
+
+Even fiends shall kneel before you now.
+%%%%
+# src: mutation-data.h:2607
+Mark of the Celebrant
+
+Mark of the Celebrant
+%%%%
+# src: mutation-data.h:2609
+You bear the Mark of the Celebrant.
+
+You bear the Mark of the Celebrant.
+%%%%
+# src: mutation-data.h:2610
+Your suffering will be repaid in blood.
+
+Your suffering will be repaid in blood.
+%%%%
+# src: mutation-data.h:2617
+Mark of Execution
+
+Mark of Execution
+%%%%
+# src: mutation-data.h:2619
+You bear the Mark of Execution.
+
+You bear the Mark of Execution.
+%%%%
+# src: mutation-data.h:2620
+Murder takes root in your soul.
+
+Murder takes root in your soul.
+%%%%
+# src: mutation-data.h:2627
+Mark of Atrocity
+
+Mark of Atrocity
+%%%%
+# src: mutation-data.h:2629
+You bear the Mark of Atrocity.
+
+You bear the Mark of Atrocity.
+%%%%
+# src: mutation-data.h:2630
+You will scour this world clean.
+
+You will scour this world clean.
+%%%%
+# src: mutation-data.h:2637
+Mark of the Fanatic
+
+Mark of the Fanatic
+%%%%
+# src: mutation-data.h:2639
+You bear the Mark of the Fanatic.
+
+You bear the Mark of the Fanatic.
+%%%%
+# src: mutation-data.h:2640
+You will become an instrument of Makhleb's will.
+
+You will become an instrument of Makhleb's will.
+%%%%
+# src: mutation-data.h:2648
+Removed Mutation
+
+Removed Mutation
+%%%%
+# src: mutation-data.h:2649, mutation-data.h:2649, mutation-data.h:2649
+Removed mutation
+
+Removed mutation
+%%%%
+# src: duration-data.h:34
+You feel more conspicuous.
+
+You feel more conspicuous.
+%%%%
+# src: duration-data.h:36
+You flicker back into view.
+
+You flicker back into view.
+%%%%
+# src: duration-data.h:77
+The sprites lose interest in your situation.
+
+The sprites lose interest in your situation.
+%%%%
+# src: duration-data.h:84
+You lose your grip on the chains of life and death.
+
+You lose your grip on the chains of life and death.
+%%%%
+# src: duration-data.h:100
+Your divinely inspired understanding of {0} fades.
+
+Your divinely inspired understanding of {0} fades.
+%%%%
+# src: duration-data.h:107
+Your vapourised {0} dissipates without effect.
+
+Your vapourised {0} dissipates without effect.
+%%%%
+# src: duration-data.h:227
+You are agile.
+
+You are agile.
+%%%%
+# src: duration-data.h:228
+You feel a little less agile now.
+
+You feel a little less agile now.
+%%%%
+# src: duration-data.h:234
+You are possessed by a berserker rage.
+
+You are possessed by a berserker rage.
+%%%%
+# src: duration-data.h:235
+You are no longer berserk.
+
+You are no longer berserk.
+%%%%
+# src: duration-data.h:239
+You are unable to berserk.
+
+You are unable to berserk.
+%%%%
+# src: duration-data.h:243
+You are short of breath.
+
+You are short of breath.
+%%%%
+# src: duration-data.h:244
+You have got your breath back.
+
+You have got your breath back.
+%%%%
+# src: duration-data.h:248
+You are brilliant.
+
+You are brilliant.
+%%%%
+# src: duration-data.h:249
+You feel a little less clever now.
+
+You feel a little less clever now.
+%%%%
+# src: duration-data.h:253
+Your spell have diminished power.
+
+Your spell have diminished power.
+%%%%
+# src: duration-data.h:254
+Your spells return to their normal power.
+
+Your spells return to their normal power.
+%%%%
+# src: duration-data.h:259
+You feel less confused.
+
+You feel less confused.
+%%%%
+# src: duration-data.h:274
+You are no longer glowing.
+
+You are no longer glowing.
+%%%%
+# src: duration-data.h:279
+You are channelling the dead.
+
+You are channelling the dead.
+%%%%
+# src: duration-data.h:280
+Your unholy channel expires.
+
+Your unholy channel expires.
+%%%%
+# src: duration-data.h:281
+Your unholy channel is weakening.
+
+Your unholy channel is weakening.
+%%%%
+# src: duration-data.h:285
+You are divinely vitalised.
+
+You are divinely vitalised.
+%%%%
+# src: duration-data.h:290
+You are imbued with divine vigour.
+
+You are imbued with divine vigour.
+%%%%
+# src: duration-data.h:296
+You feel less exhausted.
+
+You feel less exhausted.
+%%%%
+# src: duration-data.h:300
+You are protected by a layer of icy armour.
+
+You are protected by a layer of icy armour.
+%%%%
+# src: duration-data.h:305
+You are armoured with a cloak of flame.
+
+You are armoured with a cloak of flame.
+%%%%
+# src: duration-data.h:306
+Your fiery armour burns out.
+
+Your fiery armour burns out.
+%%%%
+# src: duration-data.h:312
+You are covered in liquid fire.
+
+You are covered in liquid fire.
+%%%%
+# src: duration-data.h:316
+You are weak-willed.
+
+You are weak-willed.
+%%%%
+# src: duration-data.h:317
+You feel your willpower return.
+
+You feel your willpower return.
+%%%%
+# src: duration-data.h:321
+You are mighty.
+
+You are mighty.
+%%%%
+# src: duration-data.h:322
+You feel a little less mighty now.
+
+You feel a little less mighty now.
+%%%%
+# src: duration-data.h:326
+You are paralysed.
+
+You are paralysed.
+%%%%
+# src: duration-data.h:330
+You are petrified.
+
+You are petrified.
+%%%%
+# src: duration-data.h:334
+You are vexed.
+
+You are vexed.
+%%%%
+# src: duration-data.h:336
+You feel more in control of yourself again.
+
+You feel more in control of yourself again.
+%%%%
+# src: duration-data.h:342
+You are turning to stone.
+
+You are turning to stone.
+%%%%
+# src: duration-data.h:347
+You are fragile as glass.
+
+You are fragile as glass.
+%%%%
+# src: duration-data.h:348
+You feel less fragile.
+
+You feel less fragile.
+%%%%
+# src: duration-data.h:352
+You are resistant to the elements.
+
+You are resistant to the elements.
+%%%%
+# src: duration-data.h:353
+Your resistance to elements expires.
+
+Your resistance to elements expires.
+%%%%
+# src: duration-data.h:354
+You start to feel less resistant.
+
+You start to feel less resistant.
+%%%%
+# src: duration-data.h:359
+You feel less slimy.
+
+You feel less slimy.
+%%%%
+# src: duration-data.h:360
+Your slime is starting to congeal.
+
+Your slime is starting to congeal.
+%%%%
+# src: duration-data.h:364
+You are calling forth ooze from nearby walls.
+
+You are calling forth ooze from nearby walls.
+%%%%
+# src: duration-data.h:365
+You stop calling forth ooze.
+
+You stop calling forth ooze.
+%%%%
+# src: duration-data.h:369
+You are sleeping.
+
+You are sleeping.
+%%%%
+# src: duration-data.h:373
+You can move swiftly.
+
+You can move swiftly.
+%%%%
+# src: duration-data.h:377
+You are covering ground slowly.
+
+You are covering ground slowly.
+%%%%
+# src: duration-data.h:381
+You are about to teleport.
+
+You are about to teleport.
+%%%%
+# src: duration-data.h:389
+You are standing in death's doorway.
+
+You are standing in death's doorway.
+%%%%
+# src: duration-data.h:391
+Your life is in your own {0} again!
+
+Your life is in your own {0} again!
+%%%%
+# src: duration-data.h:394
+Your time is quickly running out!
+
+Your time is quickly running out!
+%%%%
+# src: duration-data.h:398
+You are unable to enter death's door.
+
+You are unable to enter death's door.
+%%%%
+# src: duration-data.h:399
+You step away from death's doorway.
+
+You step away from death's doorway.
+%%%%
+# src: duration-data.h:405
+Quad Damage is wearing off.
+
+Quad Damage is wearing off.
+%%%%
+# src: duration-data.h:409
+You radiate silence.
+
+You radiate silence.
+%%%%
+# src: duration-data.h:410
+Your hearing returns.
+
+Your hearing returns.
+%%%%
+# src: duration-data.h:414
+You are terrified.
+
+You are terrified.
+%%%%
+# src: duration-data.h:419
+Your fear fades away.
+
+Your fear fades away.
+%%%%
+# src: duration-data.h:424
+You are in the eye of a polar vortex.
+
+You are in the eye of a polar vortex.
+%%%%
+# src: duration-data.h:428
+You are unleashing a barrage of alchemical reagents.
+
+You are unleashing a barrage of alchemical reagents.
+%%%%
+# src: duration-data.h:432
+You are chanting a vengeful prayer.
+
+You are chanting a vengeful prayer.
+%%%%
+# src: duration-data.h:433
+Your prayer is nearing its end.
+
+Your prayer is nearing its end.
+%%%%
+# src: duration-data.h:437
+You are channelling the inexorable grasp of Yredelemnul.
+
+You are channelling the inexorable grasp of Yredelemnul.
+%%%%
+# src: duration-data.h:442
+You are liquefying the ground beneath you.
+
+You are liquefying the ground beneath you.
+%%%%
+# src: duration-data.h:443
+The ground is no longer liquid beneath you.
+
+The ground is no longer liquid beneath you.
+%%%%
+# src: duration-data.h:449
+You possess the skills of a mighty hero.
+
+You possess the skills of a mighty hero.
+%%%%
+# src: duration-data.h:454
+Your blows are lightning fast.
+
+Your blows are lightning fast.
+%%%%
+# src: duration-data.h:459
+You are unable to create a polar vortex.
+
+You are unable to create a polar vortex.
+%%%%
+# src: duration-data.h:460
+The winds around you calm down.
+
+The winds around you calm down.
+%%%%
+# src: duration-data.h:466
+You are disjoining your surroundings.
+
+You are disjoining your surroundings.
+%%%%
+# src: duration-data.h:467
+The translocation energy dissipates.
+
+The translocation energy dissipates.
+%%%%
+# src: duration-data.h:473
+A sentinel's mark is revealing your location to enemies.
+
+A sentinel's mark is revealing your location to enemies.
+%%%%
+# src: duration-data.h:474
+The sentinel's mark upon you fades away.
+
+The sentinel's mark upon you fades away.
+%%%%
+# src: duration-data.h:478
+Your melee and ranged attacks are strengthened by the souls of the fallen.
+
+Your melee and ranged attacks are strengthened by the souls of the fallen.
+%%%%
+# src: duration-data.h:479
+Your fugue has ended.
+
+Your fugue has ended.
+%%%%
+# src: duration-data.h:480
+You are losing your grip on the fallen.
+
+You are losing your grip on the fallen.
+%%%%
+# src: duration-data.h:484
+You are covered in terrible wounds.
+
+You are covered in terrible wounds.
+%%%%
+# src: duration-data.h:488
+Your attacks are enfeebled.
+
+Your attacks are enfeebled.
+%%%%
+# src: duration-data.h:489
+Your attacks no longer feel as feeble.
+
+Your attacks no longer feel as feeble.
+%%%%
+# src: duration-data.h:493
+You are firmly anchored to this plane.
+
+You are firmly anchored to this plane.
+%%%%
+# src: duration-data.h:494
+You are no longer firmly anchored in space.
+
+You are no longer firmly anchored in space.
+%%%%
+# src: duration-data.h:498
+You are unable to move around.
+
+You are unable to move around.
+%%%%
+# src: duration-data.h:499
+You are able to move again.
+
+You are able to move again.
+%%%%
+# src: duration-data.h:503
+You refuse to leave the level so soon after announcing yourself.
+
+You refuse to leave the level so soon after announcing yourself.
+%%%%
+# src: duration-data.h:504
+You feel willing to depart the floor again.
+
+You feel willing to depart the floor again.
+%%%%
+# src: duration-data.h:508
+You are enlightened. (Will+)
+
+You are enlightened. (Will+)
+%%%%
+# src: duration-data.h:509
+Your enlightenment fades.
+
+Your enlightenment fades.
+%%%%
+# src: duration-data.h:513
+You are radiating toxic energy.
+
+You are radiating toxic energy.
+%%%%
+# src: duration-data.h:514
+Your toxic aura wanes.
+
+Your toxic aura wanes.
+%%%%
+# src: duration-data.h:518
+You are reciting Zin's Axioms of Law.
+
+You are reciting Zin's Axioms of Law.
+%%%%
+# src: duration-data.h:522
+You are unable to recite.
+
+You are unable to recite.
+%%%%
+# src: duration-data.h:523
+You are ready to recite again.
+
+You are ready to recite again.
+%%%%
+# src: duration-data.h:527
+You are more vulnerable to fire.
+
+You are more vulnerable to fire.
+%%%%
+# src: duration-data.h:528
+You feel less vulnerable to fire.
+
+You feel less vulnerable to fire.
+%%%%
+# src: duration-data.h:532
+Barbed spikes are embedded in your body.
+
+Barbed spikes are embedded in your body.
+%%%%
+# src: duration-data.h:536
+You are more vulnerable to poison.
+
+You are more vulnerable to poison.
+%%%%
+# src: duration-data.h:537
+You feel less vulnerable to poison.
+
+You feel less vulnerable to poison.
+%%%%
+# src: duration-data.h:541
+You are partly encased in ice.
+
+You are partly encased in ice.
+%%%%
+# src: duration-data.h:542
+The ice encasing you melts away.
+
+The ice encasing you melts away.
+%%%%
+# src: duration-data.h:546
+You are teleporting projectiles at a target.
+
+You are teleporting projectiles at a target.
+%%%%
+# src: duration-data.h:547
+Your dimensional bullseye dissipates.
+
+Your dimensional bullseye dissipates.
+%%%%
+# src: duration-data.h:551
+You are summoning a forest.
+
+You are summoning a forest.
+%%%%
+# src: duration-data.h:552
+Space becomes stable.
+
+Space becomes stable.
+%%%%
+# src: duration-data.h:556
+You are beckoning forth a horde of dragons.
+
+You are beckoning forth a horde of dragons.
+%%%%
+# src: duration-data.h:557
+The roar of the dragon horde subsides.
+
+The roar of the dragon horde subsides.
+%%%%
+# src: duration-data.h:563
+You are unable to call dragons.
+
+You are unable to call dragons.
+%%%%
+# src: duration-data.h:564
+You can once more reach out to the dragon horde.
+
+You can once more reach out to the dragon horde.
+%%%%
+# src: duration-data.h:568
+Qazlal is protecting you from fire.
+
+Qazlal is protecting you from fire.
+%%%%
+# src: duration-data.h:569
+You feel less protected from fire.
+
+You feel less protected from fire.
+%%%%
+# src: duration-data.h:570
+Your protection from fire is fading.
+
+Your protection from fire is fading.
+%%%%
+# src: duration-data.h:574
+Qazlal is protecting you from cold.
+
+Qazlal is protecting you from cold.
+%%%%
+# src: duration-data.h:575
+You feel less protected from cold.
+
+You feel less protected from cold.
+%%%%
+# src: duration-data.h:576
+Your protection from cold is fading.
+
+Your protection from cold is fading.
+%%%%
+# src: duration-data.h:580
+Qazlal is protecting you from electricity.
+
+Qazlal is protecting you from electricity.
+%%%%
+# src: duration-data.h:581
+You feel less protected from electricity.
+
+You feel less protected from electricity.
+%%%%
+# src: duration-data.h:582
+Your protection from electricity is fading.
+
+Your protection from electricity is fading.
+%%%%
+# src: duration-data.h:586
+Qazlal is protecting you from physical damage.
+
+Qazlal is protecting you from physical damage.
+%%%%
+# src: duration-data.h:587
+You feel less protected from physical attacks.
+
+You feel less protected from physical attacks.
+%%%%
+# src: duration-data.h:588
+Your protection from physical attacks is fading.
+
+Your protection from physical attacks is fading.
+%%%%
+# src: duration-data.h:592
+You are corroded.
+
+You are corroded.
+%%%%
+# src: duration-data.h:593
+You are no longer corroded.
+
+You are no longer corroded.
+%%%%
+# src: duration-data.h:597
+You are horrified, weakening your attacks and spells.
+
+You are horrified, weakening your attacks and spells.
+%%%%
+# src: duration-data.h:601
+You are shielded by the power of the Shining One.
+
+You are shielded by the power of the Shining One.
+%%%%
+# src: duration-data.h:605
+You are briefly shielded after casting or invoking.
+
+You are briefly shielded after casting or invoking.
+%%%%
+# src: duration-data.h:611
+You are regenerating under the effects of ambrosia.
+
+You are regenerating under the effects of ambrosia.
+%%%%
+# src: duration-data.h:613
+You are rapidly regenerating magical energy.
+
+You are rapidly regenerating magical energy.
+%%%%
+# src: duration-data.h:617
+A terrible howling echoes in your mind.
+
+A terrible howling echoes in your mind.
+%%%%
+# src: duration-data.h:618
+The infernal howling subsides.
+
+The infernal howling subsides.
+%%%%
+# src: duration-data.h:623
+Vertigo is making it harder to attack, cast, and dodge.
+
+Vertigo is making it harder to attack, cast, and dodge.
+%%%%
+# src: duration-data.h:624
+The world stops spinning.
+
+The world stops spinning.
+%%%%
+# src: duration-data.h:629
+Your shed blood clings to and protects you.
+
+Your shed blood clings to and protects you.
+%%%%
+# src: duration-data.h:630
+Your blood armour dries and flakes away.
+
+Your blood armour dries and flakes away.
+%%%%
+# src: duration-data.h:633
+Your weapon is exuding a protective aura.
+
+Your weapon is exuding a protective aura.
+%%%%
+# src: duration-data.h:637
+You are unable to hop.
+
+You are unable to hop.
+%%%%
+# src: duration-data.h:638
+You are ready to hop once more.
+
+You are ready to hop once more.
+%%%%
+# src: duration-data.h:642
+You feel energetic enough to blinkbolt again.
+
+You feel energetic enough to blinkbolt again.
+%%%%
+# src: duration-data.h:645
+You are acrobatic and have increased evasion.
+
+You are acrobatic and have increased evasion.
+%%%%
+# src: duration-data.h:652
+You attract monsters toward you.
+
+You attract monsters toward you.
+%%%%
+# src: duration-data.h:655
+You are rapidly regenerating health and magic.
+
+You are rapidly regenerating health and magic.
+%%%%
+# src: duration-data.h:659
+You are unable to speak a word of chaos.
+
+You are unable to speak a word of chaos.
+%%%%
+# src: duration-data.h:660
+You are ready to speak a word of chaos again.
+
+You are ready to speak a word of chaos again.
+%%%%
+# src: duration-data.h:663
+Casting spells may cause you to lose access to your magic.
+
+Casting spells may cause you to lose access to your magic.
+%%%%
+# src: duration-data.h:665
+Your magic seems less tainted.
+
+Your magic seems less tainted.
+%%%%
+# src: duration-data.h:668
+You are unable to cast spells.
+
+You are unable to cast spells.
+%%%%
+# src: duration-data.h:669
+You regain access to your magic.
+
+You regain access to your magic.
+%%%%
+# src: duration-data.h:673
+You are rising toward the ceiling.
+
+You are rising toward the ceiling.
+%%%%
+# src: duration-data.h:678
+Your sickness prevents you from regenerating health.
+
+Your sickness prevents you from regenerating health.
+%%%%
+# src: duration-data.h:679
+You feel your health improve.
+
+You feel your health improve.
+%%%%
+# src: duration-data.h:683
+You are unable to blink.
+
+You are unable to blink.
+%%%%
+# src: duration-data.h:684
+You feel ready to blink again.
+
+You feel ready to blink again.
+%%%%
+# src: duration-data.h:688
+You are unable to cast Gavotte.
+
+You are unable to cast Gavotte.
+%%%%
+# src: duration-data.h:689
+Gravity stabilises in your vicinity.
+
+Gravity stabilises in your vicinity.
+%%%%
+# src: duration-data.h:693
+You are unable to cast Hellfire Mortar.
+
+You are unable to cast Hellfire Mortar.
+%%%%
+# src: duration-data.h:694
+You feel ready to split the earth once more.
+
+You feel ready to split the earth once more.
+%%%%
+# src: duration-data.h:698
+You are reanimating the dead.
+
+You are reanimating the dead.
+%%%%
+# src: duration-data.h:699
+Your reaping aura expires.
+
+Your reaping aura expires.
+%%%%
+# src: duration-data.h:700
+Your reaping aura is weakening.
+
+Your reaping aura is weakening.
+%%%%
+# src: duration-data.h:704
+You are unable to siphon essence.
+
+You are unable to siphon essence.
+%%%%
+# src: duration-data.h:705
+You are ready to siphon essence again.
+
+You are ready to siphon essence again.
+%%%%
+# src: duration-data.h:709
+You are unable to performed a blood rite.
+
+You are unable to performed a blood rite.
+%%%%
+# src: duration-data.h:713
+Your swarm has recently come to your defence.
+
+Your swarm has recently come to your defence.
+%%%%
+# src: duration-data.h:717
+Your orb of stardust has temporarily expended its magic.
+
+Your orb of stardust has temporarily expended its magic.
+%%%%
+# src: duration-data.h:721
+Your orb of mesmerism has temporarily expended its magic.
+
+Your orb of mesmerism has temporarily expended its magic.
+%%%%
+# src: duration-data.h:722
+Your orb has recharged its mesmeric power.
+
+Your orb has recharged its mesmeric power.
+%%%%
+# src: duration-data.h:726
+Your lithotoxin has recently activated.
+
+Your lithotoxin has recently activated.
+%%%%
+# src: duration-data.h:730
+Your hands have recently discharged their full voltage.
+
+Your hands have recently discharged their full voltage.
+%%%%
+# src: duration-data.h:733
+You are surrounded by jinxing sprites.
+
+You are surrounded by jinxing sprites.
+%%%%
+# src: duration-data.h:734
+The jinxing sprites lose interest in you.
+
+The jinxing sprites lose interest in you.
+%%%%
+# src: duration-data.h:736
+You are unable to call your canine familiar.
+
+You are unable to call your canine familiar.
+%%%%
+# src: duration-data.h:738
+Your familiar recovers from its injuries.
+
+Your familiar recovers from its injuries.
+%%%%
+# src: duration-data.h:740
+You may recruit a defeated apostle into your service
+
+You may recruit a defeated apostle into your service
+%%%%
+# src: duration-data.h:744
+You are enveloped in primordial darkness.
+
+You are enveloped in primordial darkness.
+%%%%
+# src: duration-data.h:745
+Night gives way to day once more.
+
+Night gives way to day once more.
+%%%%
+# src: duration-data.h:747
+The further away your target is the more your accuracy is reduced.
+
+The further away your target is the more your accuracy is reduced.
+%%%%
+# src: duration-data.h:749
+Your vision returns to normal.
+
+Your vision returns to normal.
+%%%%
+# src: duration-data.h:752
+The sign of ruin enfeebles you when you suffer attacks.
+
+The sign of ruin enfeebles you when you suffer attacks.
+%%%%
+# src: duration-data.h:753
+The sign of ruin upon you fades.
+
+The sign of ruin upon you fades.
+%%%%
+# src: duration-data.h:757
+You are beckoning forth the legions of chaos.
+
+You are beckoning forth the legions of chaos.
+%%%%
+# src: duration-data.h:758
+Your infernal gateway subsides.
+
+Your infernal gateway subsides.
+%%%%
+# src: duration-data.h:762
+You are surrounded by a whirlwind of blades.
+
+You are surrounded by a whirlwind of blades.
+%%%%
+# src: duration-data.h:763
+You feel a little less murderous for the moment.
+
+You feel a little less murderous for the moment.
+%%%%
+# src: duration-data.h:767
+Your Destruction is growing increasingly wild.
+
+Your Destruction is growing increasingly wild.
+%%%%
+# src: duration-data.h:771
+You are untethered in space.
+
+You are untethered in space.
+%%%%
+# src: duration-data.h:771
+You feel more stable.
+
+You feel more stable.
+%%%%
+# src: duration-data.h:775
+You are making an unholy racket with your haunted armour.
+
+You are making an unholy racket with your haunted armour.
+%%%%
+# src: duration-data.h:778
+Your flames burn bright with remembrance.
+
+Your flames burn bright with remembrance.
+%%%%
+# src: duration-data.h:779
+Your flames start to waver.
+
+Your flames start to waver.
+%%%%
+# src: duration-data.h:782
+Your strikes ignite an explosive catalyst.
+
+Your strikes ignite an explosive catalyst.
+%%%%
+# src: duration-data.h:786
+Your shroud of slime is broken and needs time to repair.
+
+Your shroud of slime is broken and needs time to repair.
+%%%%
+# src: duration-data.h:787
+Your slime shroud regrows.
+
+Your slime shroud regrows.
+%%%%
+# src: duration-data.h:791
+Your melee attacks are strengthened by primal bloodlust.
+
+Your melee attacks are strengthened by primal bloodlust.
+%%%%
+# src: duration-data.h:792
+Your bloodlust subsides.
+
+Your bloodlust subsides.
+%%%%
+# src: duration-data.h:793
+You feel your bloodlust ebbing.
+
+You feel your bloodlust ebbing.
+%%%%
+# src: duration-data.h:796
+You are parrying attacks and have increased SH.
+
+You are parrying attacks and have increased SH.
+%%%%
+# src: duration-data.h:803
+You feel very devious.
+
+You feel very devious.
+%%%%
+# src: duration-data.h:804
+You feel less devious.
+
+You feel less devious.
+%%%%
+# src: duration-data.h:810
+Your maw is digesting a delicious meal.
+
+Your maw is digesting a delicious meal.
+%%%%
+# src: duration-data.h:811
+You finish digesting your meal.
+
+You finish digesting your meal.
+%%%%
+# src: duration-data.h:812
+You stop stampeding.
+
+You stop stampeding.
+%%%%
+# src: duration-data.h:814
+Your tailwind grows less brisk.
+
+Your tailwind grows less brisk.
+%%%%
+# src: duration-data.h:818
+You are unable to cast Sirocco.
+
+You are unable to cast Sirocco.
+%%%%
+# src: duration-data.h:818
+You feel hot winds gather around you again.
+
+You feel hot winds gather around you again.
+%%%%
+# src: duration-data.h:822
+You are insubstantial.
+
+You are insubstantial.
+%%%%
+# src: duration-data.h:825
+You feel more solid again.
+
+You feel more solid again.
+%%%%
+# src: duration-data.h:831
+Your limbs are incredibly long.
+
+Your limbs are incredibly long.
+%%%%
+# src: duration-data.h:832
+Your limbs return to their normal size.
+
+Your limbs return to their normal size.
+%%%%
+# src: duration-data.h:836
+You are quickly growing irritated.
+
+You are quickly growing irritated.
+%%%%
+# src: duration-data.h:841
+You rampage instantly towards enemies.
+
+You rampage instantly towards enemies.
+%%%%
+# src: duration-data.h:842
+Your burst of speed ends.
+
+Your burst of speed ends.
+%%%%
+# src: duration-data.h:846
+You are rapidly tossing pebbles at your foes.
+
+You are rapidly tossing pebbles at your foes.
+%%%%
+# src: duration-data.h:856
+You are stumbling and have reduced evasion.
+
+You are stumbling and have reduced evasion.
+%%%%
+# src: duration-data.h:860
+You have recently used your second wind
+
+You have recently used your second wind
+%%%%
+# src: duration-data.h:861
+You feel your endurance being bolstered by the wind.
+
+You feel your endurance being bolstered by the wind.
+%%%%
+# src: duration-data.h:867
+You flicker for a moment.
+
+You flicker for a moment.
+%%%%
+# src: duration-data.h:874
+You break out of your daze.
+
+You break out of your daze.
+%%%%
+# src: duration-data.h:889
+Your icy envelope is restored.
+
+Your icy envelope is restored.
+%%%%
+# src: duration-data.h:897
+Your willpower is greatly increased.
+
+Your willpower is greatly increased.
+%%%%
+# src: duration-data.h:899
+You feel the effects of Trog's Hand fading.
+
+You feel the effects of Trog's Hand fading.
+%%%%
+# src: duration-data.h:906
+You are spewing a noxious bog.
+
+You are spewing a noxious bog.
+%%%%
+# src: duration-data.h:907
+Your noxious spew wanes.
+
+Your noxious spew wanes.
+%%%%
+# src: duration-data.h:909
+You have covered nearby walls with an icy ambush.
+
+You have covered nearby walls with an icy ambush.
+%%%%
+# src: duration-data.h:912
+Heavenly clouds are increasing your accuracy and damage.
+
+Heavenly clouds are increasing your accuracy and damage.
+%%%%
+# src: duration-data.h:917
+You can drink potions again.
+
+You can drink potions again.
+%%%%
+# src: duration-data.h:922
+You can read scrolls again.
+
+You can read scrolls again.
+%%%%
+# src: duration-data.h:929
+A servant of Beogh has come to challenge you.
+
+A servant of Beogh has come to challenge you.
+%%%%
+# src: duration-data.h:931
+You are seeking vengeance for the death of your brethren.
+
+You are seeking vengeance for the death of your brethren.
+%%%%
+# src: duration-data.h:939
+You feel less drowsy.
+
+You feel less drowsy.
+%%%%
+# src: duration-data.h:946
+Your slimification abates.
+
+Your slimification abates.
+%%%%
+# src: duration-data.h:948
+The regenerative ooze finishes dripping off of you.
+
+The regenerative ooze finishes dripping off of you.
+%%%%
+# src: duration-data.h:955
+Your body feels full of potential once again.
+
+Your body feels full of potential once again.
+%%%%
+# src: duration-data.h:956
+Xom fake banish
+
+Xom fake banish
+%%%%
+# src: bane-data.h:28
+You often become slowed when damaged by fire.
+
+You often become slowed when damaged by fire.
+%%%%
+# src: bane-data.h:35
+You often become weak and blind when damaged by cold.
+
+You often become weak and blind when damaged by cold.
+%%%%
+# src: bane-data.h:42
+You often become unable to move when damaged by electricity.
+
+You often become unable to move when damaged by electricity.
+%%%%
+# src: bane-data.h:49
+Your slaying and spellpower are decreased in confined spaces.
+
+Your slaying and spellpower are decreased in confined spaces.
+%%%%
+# src: bane-data.h:56
+Your evasion is greatly reduced while moving.
+
+Your evasion is greatly reduced while moving.
+%%%%
+# src: bane-data.h:63
+the Removed
+
+the Removed
+%%%%
+# src: bane-data.h:64
+You feel a strange sense of nostalgia.
+
+You feel a strange sense of nostalgia.
+%%%%
+# src: bane-data.h:72
+You heal other nearby enemies whenever you kill a monster.
+
+You heal other nearby enemies whenever you kill a monster.
+%%%%
+# src: bane-data.h:79
+Enemies in your sight sometimes split into clones of themselves.
+
+Enemies in your sight sometimes split into clones of themselves.
+%%%%
+# src: bane-data.h:85
+the Dilettante
+
+the Dilettante
+%%%%
+# src: bane-data.h:86
+You are less proficient with several skills.
+
+You are less proficient with several skills.
+%%%%
+# src: bane-data.h:93
+Enemies you spot sometimes become touched by paradox.
+
+Enemies you spot sometimes become touched by paradox.
+%%%%
+# src: bane-data.h:100
+Enemies you encounter may be immune to damage from range.
+
+Enemies you encounter may be immune to damage from range.
+%%%%
+# src: bane-data.h:106
+the Hunted
+
+the Hunted
+%%%%
+# src: bane-data.h:107
+When enemies are summoned, they will appear beside you instead.
+
+When enemies are summoned, they will appear beside you instead.
+%%%%
+# src: bane-data.h:114
+When alone and injured, reapers sometimes come to claim you.
+
+When alone and injured, reapers sometimes come to claim you.
+%%%%
+# src: sacrifice-data.h:31, sacrifice-data.h:61, sacrifice-data.h:71
+corrupt yourself such that
+
+corrupt yourself such that
+%%%%
+# src: sacrifice-data.h:32
+sacrificed purity
+
+sacrificed purity
+%%%%
+# src: sacrifice-data.h:41
+sacrifice your ability to read unless badly injured
+
+sacrifice your ability to read unless badly injured
+%%%%
+# src: sacrifice-data.h:42
+sacrificed words
+
+sacrificed words
+%%%%
+# src: sacrifice-data.h:51
+sacrifice your ability to drink unless badly injured
+
+sacrifice your ability to drink unless badly injured
+%%%%
+# src: sacrifice-data.h:52
+sacrificed drink
+
+sacrificed drink
+%%%%
+# src: sacrifice-data.h:62
+sacrificed essence
+
+sacrificed essence
+%%%%
+# src: sacrifice-data.h:72
+sacrificed health
+
+sacrificed health
+%%%%
+# src: sacrifice-data.h:81
+sacrifice your ability to go unnoticed
+
+sacrifice your ability to go unnoticed
+%%%%
+# src: sacrifice-data.h:82
+sacrificed stealth
+
+sacrificed stealth
+%%%%
+# src: sacrifice-data.h:91
+sacrifice all use of magical tools
+
+sacrifice all use of magical tools
+%%%%
+# src: sacrifice-data.h:92
+sacrificed evocations
+
+sacrificed evocations
+%%%%
+# src: sacrifice-data.h:101
+sacrifice your ability to be loved
+
+sacrifice your ability to be loved
+%%%%
+# src: sacrifice-data.h:102
+sacrificed love
+
+sacrificed love
+%%%%
+# src: sacrifice-data.h:111
+sacrifice your courage
+
+sacrifice your courage
+%%%%
+# src: sacrifice-data.h:112
+sacrificed courage
+
+sacrificed courage
+%%%%
+# src: sacrifice-data.h:121
+sacrifice all use of
+
+sacrifice all use of
+%%%%
+# src: sacrifice-data.h:122
+sacrificed arcana
+
+sacrificed arcana
+%%%%
+# src: sacrifice-data.h:131
+sacrifice your Dodging skill
+
+sacrifice your Dodging skill
+%%%%
+# src: sacrifice-data.h:132
+sacrificed dodging
+
+sacrificed dodging
+%%%%
+# src: sacrifice-data.h:141
+sacrifice your Armour skill
+
+sacrifice your Armour skill
+%%%%
+# src: sacrifice-data.h:142
+sacrificed armour
+
+sacrificed armour
+%%%%
+# src: sacrifice-data.h:151
+sacrifice one of your
+
+sacrifice one of your
+%%%%
+# src: sacrifice-data.h:152
+sacrificed a hand
+
+sacrificed a hand
+%%%%
+# src: sacrifice-data.h:161
+sacrifice your experiences
+
+sacrifice your experiences
+%%%%
+# src: sacrifice-data.h:162
+sacrificed experience
+
+sacrificed experience
+%%%%
+# src: sacrifice-data.h:171
+sacrifice your skill
+
+sacrifice your skill
+%%%%
+# src: sacrifice-data.h:172
+sacrificed skill
+
+sacrificed skill
+%%%%
+# src: sacrifice-data.h:182
+sacrificed an eye
+
+sacrificed an eye
+%%%%
+# src: sacrifice-data.h:191
+sacrifice your resistance to extreme temperatures
+
+sacrifice your resistance to extreme temperatures
+%%%%
+# src: sacrifice-data.h:192
+sacrificed resistance
+
+sacrificed resistance
+%%%%
+# src: sacrifice-data.h:201
+sacrifice your ability to change forms
+
+sacrifice your ability to change forms
+%%%%
+# src: sacrifice-data.h:202
+sacrificed forms
+
+sacrificed forms
+%%%%
+# src: branch-data.h:22
+the Dungeon
+
+the Dungeon
+%%%%
+# src: branch-data.h:31
+the Ecumenical Temple
+
+the Ecumenical Temple
+%%%%
+# src: branch-data.h:40
+Orcish Mines
+
+Orcish Mines
+%%%%
+# src: branch-data.h:40
+the Orcish Mines
+
+the Orcish Mines
+%%%%
+# src: branch-data.h:49
+Elven Halls
+
+Elven Halls
+%%%%
+# src: branch-data.h:49
+the Elven Halls
+
+the Elven Halls
+%%%%
+# src: branch-data.h:59
+Dwarven Hall
+
+Dwarven Hall
+%%%%
+# src: branch-data.h:59
+the Dwarven Hall
+
+the Dwarven Hall
+%%%%
+# src: branch-data.h:69
+the Lair of Beasts
+
+the Lair of Beasts
+%%%%
+# src: branch-data.h:78
+the Swamp
+
+the Swamp
+%%%%
+# src: branch-data.h:87
+the Shoals
+
+the Shoals
+%%%%
+# src: branch-data.h:96
+Snake Pit
+
+Snake Pit
+%%%%
+# src: branch-data.h:96
+the Snake Pit
+
+the Snake Pit
+%%%%
+# src: branch-data.h:105
+Spider Nest
+
+Spider Nest
+%%%%
+# src: branch-data.h:105
+the Spider Nest
+
+the Spider Nest
+%%%%
+# src: branch-data.h:114
+Slime Pits
+
+Slime Pits
+%%%%
+# src: branch-data.h:114
+the Pits of Slime
+
+the Pits of Slime
+%%%%
+# src: branch-data.h:123
+the Vaults
+
+the Vaults
+%%%%
+# src: branch-data.h:133
+Hall of Blades
+
+Hall of Blades
+%%%%
+# src: branch-data.h:133
+the Hall of Blades
+
+the Hall of Blades
+%%%%
+# src: branch-data.h:143
+the Crypt
+
+the Crypt
+%%%%
+# src: branch-data.h:152
+the Tomb of the Ancients
+
+the Tomb of the Ancients
+%%%%
+# src: branch-data.h:162, branch-data.h:380
+the Depths
+
+the Depths
+%%%%
+# src: branch-data.h:172
+the Vestibule of Hell
+
+the Vestibule of Hell
+%%%%
+# src: branch-data.h:181
+the Iron City of Dis
+
+the Iron City of Dis
+%%%%
+# src: branch-data.h:182
+An ancient malice corrodes your equipment.
+
+An ancient malice corrodes your equipment.
+%%%%
+# src: branch-data.h:191
+Your scrolls appear blurry in the acrid smoke.
+
+Your scrolls appear blurry in the acrid smoke.
+%%%%
+# src: branch-data.h:200
+Your potions freeze solid in the terrible cold.
+
+Your potions freeze solid in the terrible cold.
+%%%%
+# src: branch-data.h:209
+This decaying realm drains your will.
+
+This decaying realm drains your will.
+%%%%
+# src: branch-data.h:217
+the Realm of Zot
+
+the Realm of Zot
+%%%%
+# src: branch-data.h:228
+the Enchanted Forest
+
+the Enchanted Forest
+%%%%
+# src: branch-data.h:238
+the Abyss
+
+the Abyss
+%%%%
+# src: branch-data.h:259
+You land on top of a ziggurat so tall you cannot make out the ground.
+
+You land on top of a ziggurat so tall you cannot make out the ground.
+%%%%
+# src: branch-data.h:269
+You enter a labyrinth!
+
+You enter a labyrinth!
+%%%%
+# src: branch-data.h:279
+You enter an inter-dimensional bazaar!
+
+You enter an inter-dimensional bazaar!
+%%%%
+# src: branch-data.h:287
+a treasure trove
+
+a treasure trove
+%%%%
+# src: branch-data.h:288
+You enter a treasure trove!
+
+You enter a treasure trove!
+%%%%
+# src: branch-data.h:297
+You enter a sewer!
+
+You enter a sewer!
+%%%%
+# src: branch-data.h:305
+an ossuary
+
+an ossuary
+%%%%
+# src: branch-data.h:306
+You enter an ossuary!
+
+You enter an ossuary!
+%%%%
+# src: branch-data.h:315
+You enter a bailey!
+
+You enter a bailey!
+%%%%
+# src: branch-data.h:325, branch-data.h:407
+You enter a gauntlet!
+
+You enter a gauntlet!
+%%%%
+# src: branch-data.h:334
+Ice Cave
+
+Ice Cave
+%%%%
+# src: branch-data.h:334
+an ice cave
+
+an ice cave
+%%%%
+# src: branch-data.h:335
+You enter an ice cave!
+
+You enter an ice cave!
+%%%%
+# src: branch-data.h:350
+You enter a volcano!
+
+You enter a volcano!
+%%%%
+# src: branch-data.h:364
+a wizard's laboratory
+
+a wizard's laboratory
+%%%%
+# src: branch-data.h:365
+You enter a wizard's laboratory!
+
+You enter a wizard's laboratory!
+%%%%
+# src: branch-data.h:390
+the Desolation of Salt
+
+the Desolation of Salt
+%%%%
+# src: branch-data.h:391
+You enter a great desolation of salt!
+
+You enter a great desolation of salt!
+%%%%
+# src: branch-data.h:416
+the Arena
+
+the Arena
+%%%%
+# src: branch-data.h:417
+You enter Okawaru's Arena!
+
+You enter Okawaru's Arena!
+%%%%
+# src: branch-data.h:430
+the Crucible of Flesh
+
+the Crucible of Flesh
+%%%%
+# src: branch-data.h:431
+You are dragged down into the Crucible of Flesh!
+
+You are dragged down into the Crucible of Flesh!
+%%%%
+# src: branch-data.h:440
+the Necropolis
+
+the Necropolis
+%%%%
+# src: branch-data.h:441
+You enter an ornate necropolis!
+
+You enter an ornate necropolis!
+%%%%
+# src: branch-data.h:450
+a gutter gulch
+
+a gutter gulch
+%%%%
+# src: branch-data.h:451
+You enter the Vaults' gutter gulch!
+
+You enter the Vaults' gutter gulch!
+%%%%
+# src: branch-data.h:460
+Xom's Arena of Wonders
+
+Xom's Arena of Wonders
+%%%%
+# src: branch-data.h:461
+You are whisked away to a strange place.
+
+You are whisked away to a strange place.
+%%%%
+# src: xp-evoker-data.h:29
+You hear a faint sloshing from {0} as it returns to readiness.
+
+You hear a faint sloshing from {0} as it returns to readiness.
+%%%%
+# src: xp-evoker-data.h:30
+Water glimmers in {0}, now refilled and ready to use.
+
+Water glimmers in {0}, now refilled and ready to use.
+%%%%
+# src: xp-evoker-data.h:38
+You hear chittering from {0}. It's ready.
+
+You hear chittering from {0}. It's ready.
+%%%%
+# src: xp-evoker-data.h:39
+{0} twitches, refilled and ready to use.
+
+{0} twitches, refilled and ready to use.
+%%%%
+# src: xp-evoker-data.h:43
+{0} jingles faintly as it regains its power.
+
+{0} jingles faintly as it regains its power.
+%%%%
+# src: xp-evoker-data.h:44
+{0} shakes itself petulantly as it silently regains its power.
+
+{0} shakes itself petulantly as it silently regains its power.
+%%%%
+# src: art-func.h:102
+The sword of Cerebov burns away your fire resistance.
+
+The sword of Cerebov burns away your fire resistance.
+%%%%
+# src: art-func.h:111
+The sword of Cerebov burns away {0} fire resistance.
+
+The sword of Cerebov burns away {0} fire resistance.
+%%%%
+# src: art-func.h:126
+You feel a strange sense of familiarity.
+
+You feel a strange sense of familiarity.
+%%%%
+# src: art-func.h:132
+You feel oddly sad, like being parted from an old friend.
+
+You feel oddly sad, like being parted from an old friend.
+%%%%
+# src: art-func.h:146
+is haunted by guilt!
+
+is haunted by guilt!
+%%%%
+# src: art-func.h:153
+A shiver runs down your spine.
+
+A shiver runs down your spine.
+%%%%
+# src: art-func.h:155, art-func.h:162
+the scythe of Curses
+
+the scythe of Curses
+%%%%
+# src: art-func.h:211
+{0} put{1} {2} out of {3} misery!
+
+{0} put{1} {2} out of {3} misery!
+%%%%
+# src: art-func.h:218
+{0} behead{1} {2}{3}!
+
+{0} behead{1} {2}{3}!
+%%%%
+# src: art-func.h:236
+You smell chlorine.
+
+You smell chlorine.
+%%%%
+# src: art-func.h:238
+The staff glows a sickly green.
+
+The staff glows a sickly green.
+%%%%
+# src: art-func.h:244
+The smell of chlorine vanishes.
+
+The smell of chlorine vanishes.
+%%%%
+# src: art-func.h:246
+The staff's sickly green glow vanishes.
+
+The staff's sickly green glow vanishes.
+%%%%
+# src: art-func.h:308
+The sword says, "Hi! I'm the Singing Sword!"
+
+The sword says, "Hi! I'm the Singing Sword!"
+%%%%
+# src: art-func.h:312
+The Singing Sword hums in delight!
+
+The Singing Sword hums in delight!
+%%%%
+# src: art-func.h:319, art-func.h:334
+Singing Sword
+
+Singing Sword
+%%%%
+# src: art-func.h:320
+The Singing Sword sighs.
+
+The Singing Sword sighs.
+%%%%
+# src: art-func.h:332
+Sulking Sword
+
+Sulking Sword
+%%%%
+# src: art-func.h:336
+Screaming Sword
+
+Screaming Sword
+%%%%
+# src: art-func.h:359
+Singing sword tension: {0}, tier: {1}
+
+Singing sword tension: {0}, tier: {1}
+%%%%
+# src: art-func.h:388
+You struggle to resist the curse of the Prune...
+
+You struggle to resist the curse of the Prune...
+%%%%
+# src: art-func.h:390
+The curse of the Prune has no hold on the dead.
+
+The curse of the Prune has no hold on the dead.
+%%%%
+# src: art-func.h:396
+The curse of the Prune lifts from you.
+
+The curse of the Prune lifts from you.
+%%%%
+# src: art-func.h:403
+You feel lightning quick.
+
+You feel lightning quick.
+%%%%
+# src: art-func.h:408
+You feel rather sluggish.
+
+You feel rather sluggish.
+%%%%
+# src: art-func.h:415
+A terrible, searing pain shoots up your arm!
+
+A terrible, searing pain shoots up your arm!
+%%%%
+# src: art-func.h:429
+You feel the exhaustion of battles past.
+
+You feel the exhaustion of battles past.
+%%%%
+# src: art-func.h:435
+You feel less violent.
+
+You feel less violent.
+%%%%
+# src: art-func.h:448
+The mace of Variability scintillates.
+
+The mace of Variability scintillates.
+%%%%
+# src: art-func.h:458
+You sense an extremely unholy aura.
+
+You sense an extremely unholy aura.
+%%%%
+# src: art-func.h:471
+You hear a strange loud sound.
+
+You hear a strange loud sound.
+%%%%
+# src: art-func.h:519
+A gate to Pandemonium opens briefly!
+
+A gate to Pandemonium opens briefly!
+%%%%
+# src: art-func.h:554
+Visions of slaying {0} flood into your mind.
+
+Visions of slaying {0} flood into your mind.
+%%%%
+# src: art-func.h:566
+Your confusion fades away as the thirst for blood takes over your mind.
+
+Your confusion fades away as the thirst for blood takes over your mind.
+%%%%
+# src: art-func.h:582
+Your thirst for blood fades away.
+
+Your thirst for blood fades away.
+%%%%
+# src: art-func.h:593
+You feel an uncomfortable desire to slay dragons.
+
+You feel an uncomfortable desire to slay dragons.
+%%%%
+# src: art-func.h:594
+You feel an overwhelming desire to slay dragons!
+
+You feel an overwhelming desire to slay dragons!
+%%%%
+# src: art-func.h:629
+Killed a drac with hd {0}.
+
+Killed a drac with hd {0}.
+%%%%
+# src: art-func.h:638
+<white>The lance glows brightly as it skewers {0}. You feel that it has reached its full power.</white>
+
+<white>The lance glows brightly as it skewers {0}. You feel that it has reached its full power.</white>
+%%%%
+# src: art-func.h:644
+<green>The lance glows as it skewers {0}.</green>
+
+<green>The lance glows as it skewers {0}.</green>
+%%%%
+# src: art-func.h:661
+{0} {1} blasted by disruptive energy{2}
+
+{0} {1} blasted by disruptive energy{2}
+%%%%
+# src: art-func.h:673
+Time to lay down the shillelagh law.
+
+Time to lay down the shillelagh law.
+%%%%
+# src: art-func.h:686
+You feel oddly protected from the elements.
+
+You feel oddly protected from the elements.
+%%%%
+# src: art-func.h:691
+You no longer feel protected from the elements.
+
+You no longer feel protected from the elements.
+%%%%
+# src: art-func.h:698
+The light fades from your surroundings.
+
+The light fades from your surroundings.
+%%%%
+# src: art-func.h:704
+The light returns to your surroundings.
+
+The light returns to your surroundings.
+%%%%
+# src: art-func.h:720
+Mutagenic energy flows through {0}!
+
+Mutagenic energy flows through {0}!
+%%%%
+# src: art-func.h:731
+the plutonium sword
+
+the plutonium sword
+%%%%
+# src: art-func.h:734
+Your body deforms painfully.
+
+Your body deforms painfully.
+%%%%
+# src: art-func.h:735
+Your limbs ache and wobble like jelly.
+
+Your limbs ache and wobble like jelly.
+%%%%
+# src: art-func.h:736
+Your body is flooded with magical radiation.
+
+Your body is flooded with magical radiation.
+%%%%
+# src: art-func.h:760
+in twain
+
+in twain
+%%%%
+# src: art-func.h:761
+into a thin bloody mist
+
+into a thin bloody mist
+%%%%
+# src: art-func.h:763
+fatally mangle
+
+fatally mangle
+%%%%
+# src: art-func.h:764
+like a pig carcass
+
+like a pig carcass
+%%%%
+# src: art-func.h:765
+into pieces
+
+into pieces
+%%%%
+# src: art-func.h:794
+damnation bolt
+
+damnation bolt
+%%%%
+# src: art-func.h:813
+You feel the wind guiding your aim.
+
+You feel the wind guiding your aim.
+%%%%
+# src: art-func.h:818
+The winds around you sigh wistfully and grow still.
+
+The winds around you sigh wistfully and grow still.
+%%%%
+# src: art-func.h:868
+Bad damage type for elemental staff; defaulting to earth
+
+Bad damage type for elemental staff; defaulting to earth
+%%%%
+# src: art-func.h:907
+The arc blade crackles to life.
+
+The arc blade crackles to life.
+%%%%
+# src: art-func.h:912
+The arc blade stops crackling.
+
+The arc blade stops crackling.
+%%%%
+# src: art-func.h:923
+The arc blade crackles.
+
+The arc blade crackles.
+%%%%
+# src: art-func.h:944
+the demon whip "Spellbinder"
+
+the demon whip "Spellbinder"
+%%%%
+# src: art-func.h:973
+You are filled with an inner flame.
+
+You are filled with an inner flame.
+%%%%
+# src: art-func.h:978
+Your inner flame fades away.
+
+Your inner flame fades away.
+%%%%
+# src: art-func.h:990
+{0} is filled with an inner flame.
+
+{0} is filled with an inner flame.
+%%%%
+# src: art-func.h:1017
+The dagger glows with an icy blue light!
+
+The dagger glows with an icy blue light!
+%%%%
+# src: art-func.h:1022
+The dagger stops glowing.
+
+The dagger stops glowing.
+%%%%
+# src: art-func.h:1056
+The scimitar bursts into red hot flame!
+
+The scimitar bursts into red hot flame!
+%%%%
+# src: art-func.h:1061
+The scimitar stops flaming.
+
+The scimitar stops flaming.
+%%%%
+# src: art-func.h:1090
+You feel a darkness envelop your magic.
+
+You feel a darkness envelop your magic.
+%%%%
+# src: art-func.h:1094, art-func.h:1734, art-func.h:1745
+A voice whispers, "
+
+A voice whispers, "
+%%%%
+# src: art-func.h:1095
+majin-bo greeting
+
+majin-bo greeting
+%%%%
+# src: art-func.h:1106
+The darkness slowly releases its grasp on your magic.
+
+The darkness slowly releases its grasp on your magic.
+%%%%
+# src: art-func.h:1130
+You feel like a king!
+
+You feel like a king!
+%%%%
+# src: art-func.h:1132
+You feel regal.
+
+You feel regal.
+%%%%
+# src: art-func.h:1158
+The captain's cutlass flashes! You lacerate {0}!!
+
+The captain's cutlass flashes! You lacerate {0}!!
+%%%%
+# src: art-func.h:1160
+{0} {1} falls to the floor!
+
+{0} {1} falls to the floor!
+%%%%
+# src: art-func.h:1172
+En garde!
+
+En garde!
+%%%%
+# src: art-func.h:1181
+You sense a greater flux of ambient magical fields.
+
+You sense a greater flux of ambient magical fields.
+%%%%
+# src: art-func.h:1213
+The vines latch onto your body!
+
+The vines latch onto your body!
+%%%%
+# src: art-func.h:1218
+The vines fall away from your body!
+
+The vines fall away from your body!
+%%%%
+# src: art-func.h:1225
+Your attunement to healing potions increases.
+
+Your attunement to healing potions increases.
+%%%%
+# src: art-func.h:1230
+Your attunement to healing potions decreases.
+
+Your attunement to healing potions decreases.
+%%%%
+# src: art-func.h:1255
+liquefies into a cloud of blood!
+
+liquefies into a cloud of blood!
+%%%%
+# src: art-func.h:1265
+The engine hums to life!
+
+The engine hums to life!
+%%%%
+# src: art-func.h:1271
+The engine shudders to a halt.
+
+The engine shudders to a halt.
+%%%%
+# src: art-func.h:1360, art-func.h:1434
+Your corpse armour falls away.
+
+Your corpse armour falls away.
+%%%%
+# src: art-func.h:1440
+A chunk of your corpse armour falls away.
+
+A chunk of your corpse armour falls away.
+%%%%
+# src: art-func.h:1442
+The bodies of the dead rush to embrace you!
+
+The bodies of the dead rush to embrace you!
+%%%%
+# src: art-func.h:1444
+Your shell of carrion and bone grows thicker.
+
+Your shell of carrion and bone grows thicker.
+%%%%
+# src: art-func.h:1464
+The air around you leaps into flame!
+
+The air around you leaps into flame!
+%%%%
+# src: art-func.h:1470
+Your ring of flames gutters out.
+
+Your ring of flames gutters out.
+%%%%
+# src: art-func.h:1485
+Your spectral weapon disappears.
+
+Your spectral weapon disappears.
+%%%%
+# src: art-func.h:1497
+The crystal ball is unable to connect with your magical essence.
+
+The crystal ball is unable to connect with your magical essence.
+%%%%
+# src: art-func.h:1507
+You feel ready to stride towards your foes.
+
+You feel ready to stride towards your foes.
+%%%%
+# src: art-func.h:1512
+You no longer feel ready to stride towards your foes.
+
+You no longer feel ready to stride towards your foes.
+%%%%
+# src: art-func.h:1526
+Storm clouds gather above {0}.
+
+Storm clouds gather above {0}.
+%%%%
+# src: art-func.h:1539
+The gloves are unable to connect with your magical essence.
+
+The gloves are unable to connect with your magical essence.
+%%%%
+# src: art-func.h:1543
+You feel an incredible surge of magic.
+
+You feel an incredible surge of magic.
+%%%%
+# src: art-func.h:1549
+The surge of magic dissipates.
+
+The surge of magic dissipates.
+%%%%
+# src: art-func.h:1557
+You feel a whimsical energy watch over you.
+
+You feel a whimsical energy watch over you.
+%%%%
+# src: art-func.h:1562
+The world feels relentlessly logical and grey.
+
+The world feels relentlessly logical and grey.
+%%%%
+# src: art-func.h:1583
+{0} slice{1} through the folds of space itself!
+
+{0} slice{1} through the folds of space itself!
+%%%%
+# src: art-func.h:1691
+The sceptre summons one of its terrible servants.
+
+The sceptre summons one of its terrible servants.
+%%%%
+# src: art-func.h:1731
+zonguldrok greeting
+
+zonguldrok greeting
+%%%%
+# src: art-func.h:1732
+zonguldrok reprise
+
+zonguldrok reprise
+%%%%
+# src: art-func.h:1746
+zonguldrok farewell
+
+zonguldrok farewell
+%%%%
+# src: art-func.h:1756, art-func.h:1774
+fungus thoughts
+
+fungus thoughts
+%%%%
+# src: art-func.h:1759
+Fedhas smiles on your commitment to the cycle of life.
+
+Fedhas smiles on your commitment to the cycle of life.
+%%%%
+# src: art-func.h:1767
+Your thoughts feel a little more lonely.
+
+Your thoughts feel a little more lonely.
+%%%%
+# src: art-func.h:1799
+You feel supremely confident.
+
+You feel supremely confident.
+%%%%
+# src: art-func.h:1807
+The air around you shimmers with cruel toxic glee.
+
+The air around you shimmers with cruel toxic glee.
+%%%%
+# src: art-func.h:1814
+fire dragon occultist scales greeting
+
+fire dragon occultist scales greeting
+%%%%
+# src: art-func.h:1820
+fire dragon occultist scales farewell
+
+fire dragon occultist scales farewell
+%%%%
+# src: art-func.h:1826
+ice dragon arcanist scales greeting
+
+ice dragon arcanist scales greeting
+%%%%
+# src: art-func.h:1832
+ice dragon arcanist scales farewell
+
+ice dragon arcanist scales farewell
+%%%%
+# src: art-func.h:1854
+The Stagehand's Sword gleams wickedly {0}
+
+The Stagehand's Sword gleams wickedly {0}
+%%%%
+# src: art-func.h:1855
+but you remain visible.
+
+but you remain visible.
+%%%%
+# src: art-func.h:1856
+and you become more transparent.
+
+and you become more transparent.
+%%%%
+# src: art-func.h:1857
+and you slip into invisibility!
+
+and you slip into invisibility!
+%%%%
+# src: art-func.h:1869
+You feel unable to tap into the sword's magical power.
+
+You feel unable to tap into the sword's magical power.
+%%%%
+# src: art-func.h:1875
+You feel potentially powerful.
+
+You feel potentially powerful.
+%%%%
+# src: art-func.h:1881
+You feel a bit dim.
+
+You feel a bit dim.
+%%%%
+# src: art-func.h:1894
+You feel a strange surge of divine displeasure.
+
+You feel a strange surge of divine displeasure.
+%%%%
+# src: art-func.h:1906
+seems less inclined to favour you.
+
+seems less inclined to favour you.
+%%%%
+# src: art-func.h:1921
+You feel a strange kinship with the steel in your {0}.
+
+You feel a strange kinship with the steel in your {0}.
+%%%%
+# src: art-func.h:1927
+You feel a cold wind start to gather around you.
+
+You feel a cold wind start to gather around you.
+%%%%
+# src: delay.h:132
+You finish doing something buggy.
+
+You finish doing something buggy.
+%%%%
+# src: delay.h:250, delay.h:287
+You continue {0} {1}.
+
+You continue {0} {1}.
+%%%%
+# src: delay.h:327
+You continue memorising.
+
+You continue memorising.
+%%%%
+# src: delay.h:353
+You continue meditating on the rock.
+
+You continue meditating on the rock.
+%%%%
+# src: delay.h:635
+You continue digging a shaft.
+
+You continue digging a shaft.
+%%%%
+# src: delay.h:688
+You continue imbuing your servitor.
+
+You continue imbuing your servitor.
+%%%%
+# src: delay.h:713
+You continue imprinting.
+
+You continue imprinting.
+%%%%
+# src: art-data.txt:203
+Sonic Wave: It radiates damaging sonic waves as it strikes, especially in combat involving dangerous or numerous foes.
+
+Sonic Wave: It radiates damaging sonic waves as it strikes, especially in combat involving dangerous or numerous foes.
+%%%%
+# src: art-data.txt:218
+RageSunder: After you perform multiple consecutive attacks, its next
+
+RageSunder: After you perform multiple consecutive attacks, its next
+%%%%
+# src: art-data.txt:218
+attack will deal greatly increased damage and also cleave into targets an extra
+
+attack will deal greatly increased damage and also cleave into targets an extra
+%%%%
+# src: art-data.txt:218
+space away. This effect charges faster and partially retains its charge between
+
+space away. This effect charges faster and partially retains its charge between
+%%%%
+# src: art-data.txt:218
+attacks while you are berserk.
+
+attacks while you are berserk.
+%%%%
+# src: art-data.txt:218
+It causes slowness and exhaustion when equipped.
+
+It causes slowness and exhaustion when equipped.
+%%%%
+# src: art-data.txt:218
+It extends the wielder's berserk rage when killing foes.
+
+It extends the wielder's berserk rage when killing foes.
+%%%%
+# src: art-data.txt:235
+Chaos Arc: It occasionally unleashes arcs of chaos on nearby creatures upon striking a foe.
+
+Chaos Arc: It occasionally unleashes arcs of chaos on nearby creatures upon striking a foe.
+%%%%
+# src: art-data.txt:248
+Prune:     It halves damage taken while paralysed, petrified or unconscious.
+
+Prune:     It halves damage taken while paralysed, petrified or unconscious.
+%%%%
+# src: art-data.txt:265
+Radiate: It can be activated via the 'a'bility menu to radiate toxic energy, with effectiveness depending on Evocations skill.
+
+Radiate: It can be activated via the 'a'bility menu to radiate toxic energy, with effectiveness depending on Evocations skill.
+%%%%
+# src: art-data.txt:265
+Alch: It enhances your alchemy magic.
+
+Alch: It enhances your alchemy magic.
+%%%%
+# src: art-data.txt:265
+rPois∞: It grants immunity to poison.
+
+rPois∞: It grants immunity to poison.
+%%%%
+# src: art-data.txt:269
+Envenom: If the wielder is skilled in Evocations, they can envenom those struck by it, dealing poison damage which bypasses armour.
+
+Envenom: If the wielder is skilled in Evocations, they can envenom those struck by it, dealing poison damage which bypasses armour.
+%%%%
+# src: art-data.txt:286
+Mindtap:  Whenever a successful spell causes magic to be channelled from it, it may also drain additional magic from other enemies in sight, with a chance increasing with spell level.
+
+Mindtap:  Whenever a successful spell causes magic to be channelled from it, it may also drain additional magic from other enemies in sight, with a chance increasing with spell level.
+%%%%
+# src: art-data.txt:302
+Megavamp:  It occasionally heals its wielder for the full amount of damage dealt when it wounds a living foe.
+
+Megavamp:  It occasionally heals its wielder for the full amount of damage dealt when it wounds a living foe.
+%%%%
+# src: art-data.txt:319
+Curses:    It inflicts powerful necromantic curses on any foe it strikes.
+
+Curses:    It inflicts powerful necromantic curses on any foe it strikes.
+%%%%
+# src: art-data.txt:331
+Torment:   It occasionally torments all nearby living foes when it strikes in combat.
+
+Torment:   It occasionally torments all nearby living foes when it strikes in combat.
+%%%%
+# src: art-data.txt:360
+Hellfire:  It temporarily reduces the fire resistance of those it strikes.
+
+Hellfire:  It temporarily reduces the fire resistance of those it strikes.
+%%%%
+# src: art-data.txt:371
++Damnation: It grants the ability to hurl damnation at the cost of health and magic, with strength depending on Evocations skill.
+
++Damnation: It grants the ability to hurl damnation at the cost of health and magic, with strength depending on Evocations skill.
+%%%%
+# src: art-data.txt:382
+Hellfire Court: It may summon demons of flame and damnation when striking foes.
+
+Hellfire Court: It may summon demons of flame and damnation when striking foes.
+%%%%
+# src: art-data.txt:433, art-data.txt:1110
+Umbra:     It surrounds you with an aura of shadow, increasing your stealth and reducing the accuracy of all others within it.
+
+Umbra:     It surrounds you with an aura of shadow, increasing your stealth and reducing the accuracy of all others within it.
+%%%%
+# src: art-data.txt:446
+Evervamp:  It heals its wielder for a portion of the damage dealt every time it strikes a living foe.
+
+Evervamp:  It heals its wielder for a portion of the damage dealt every time it strikes a living foe.
+%%%%
+# src: art-data.txt:489
+Execute:   It may instantly slay those it strikes, especially weaker foes.
+
+Execute:   It may instantly slay those it strikes, especially weaker foes.
+%%%%
+# src: art-data.txt:513
+Salvo: Any attack performed with it also shoots at up to 4 other unobstructed targets in range.
+
+Salvo: Any attack performed with it also shoots at up to 4 other unobstructed targets in range.
+%%%%
+# src: art-data.txt:536
+Spectral:  When it strikes, its spirit leaps out and fights alongside the wielder.
+
+Spectral:  When it strikes, its spirit leaps out and fights alongside the wielder.
+%%%%
+# src: art-data.txt:553
+Zealotry:  Whenever the wielder enters a berserk rage, their allies are berserked alongside them.
+
+Zealotry:  Whenever the wielder enters a berserk rage, their allies are berserked alongside them.
+%%%%
+# src: art-data.txt:566
+Damnation: Any ammunition fired from it explodes in a burst of damnation on striking a foe, dealing damage which bypasses armour.
+
+Damnation: Any ammunition fired from it explodes in a burst of damnation on striking a foe, dealing damage which bypasses armour.
+%%%%
+# src: art-data.txt:579
+Decimate: It inflicts additional damage proportional to its victim's maximum health.
+
+Decimate: It inflicts additional damage proportional to its victim's maximum health.
+%%%%
+# src: art-data.txt:591
+Halo:      It grants its wielder a halo, revealing invisible creatures and increasing accuracy against all within it other than the wielder.
+
+Halo:      It grants its wielder a halo, revealing invisible creatures and increasing accuracy against all within it other than the wielder.
+%%%%
+# src: art-data.txt:645
+Ele:       It enhances your fire, ice, earth and air magic. If skilled in Evocations, you can discharge powerful blasts of elemental energy when striking with it.
+
+Ele:       It enhances your fire, ice, earth and air magic. If skilled in Evocations, you can discharge powerful blasts of elemental energy when striking with it.
+%%%%
+# src: art-data.txt:661
+Acc+∞:     It never misses its target.
+
+Acc+∞:     It never misses its target.
+%%%%
+# src: art-data.txt:705
+Slay Drac: It inflicts extra damage against dragons and draconians.
+
+Slay Drac: It inflicts extra damage against dragons and draconians.
+%%%%
+# src: art-data.txt:717
+Stab:      It is more effective when stabbing unaware enemies, sometimes treating them as though they were completely helpless.
+
+Stab:      It is more effective when stabbing unaware enemies, sometimes treating them as though they were completely helpless.
+%%%%
+# src: art-data.txt:731
+Mutate:    It occasionally inflicts wild transmutation effects on those it strikes, inflicting malmutation or extra damage, or polymorphing them into a new form.
+
+Mutate:    It occasionally inflicts wild transmutation effects on those it strikes, inflicting malmutation or extra damage, or polymorphing them into a new form.
+%%%%
+# src: art-data.txt:744
+Deathbane: It inflicts significantly more damage against the undead.
+
+Deathbane: It inflicts significantly more damage against the undead.
+%%%%
+# src: art-data.txt:756
+Curare:    It occasionally inflicts asphyxiating poison on those it strikes, dealing poison damage and causing slowness.
+
+Curare:    It occasionally inflicts asphyxiating poison on those it strikes, dealing poison damage and causing slowness.
+%%%%
+# src: art-data.txt:793
+Disarm:    It may disarm weapon-wielding foes when striking them, dealing extra damage in the process.
+
+Disarm:    It may disarm weapon-wielding foes when striking them, dealing extra damage in the process.
+%%%%
+# src: art-data.txt:804
+Penet:     Any ammunition fired by it passes through the targets it hits, potentially hitting all targets in its path until it reaches maximum range.
+
+Penet:     Any ammunition fired by it passes through the targets it hits, potentially hitting all targets in its path until it reaches maximum range.
+%%%%
+# src: art-data.txt:838
+Quiet:      All noise in your surroundings is dampened.
+
+Quiet:      All noise in your surroundings is dampened.
+%%%%
+# src: art-data.txt:871
+Bear:      Going berserk makes the wearer exceptionally tough, and they are slowed for a shorter time afterward.
+
+Bear:      Going berserk makes the wearer exceptionally tough, and they are slowed for a shorter time afterward.
+%%%%
+# src: art-data.txt:908
+Detect:    It allows the wearer to sense nearby creatures.
+
+Detect:    It allows the wearer to sense nearby creatures.
+%%%%
+# src: art-data.txt:908
+Stab+:     It allows the wearer to make particularly effective stabbing attacks against helpless or unaware enemies with any melee weapon.
+
+Stab+:     It allows the wearer to make particularly effective stabbing attacks against helpless or unaware enemies with any melee weapon.
+%%%%
+# src: art-data.txt:935
+*Englaciate: It radiates cold, occasionally slowing all nearby creatures who are not resistant to cold.
+
+*Englaciate: It radiates cold, occasionally slowing all nearby creatures who are not resistant to cold.
+%%%%
+# src: art-data.txt:950
+Flames:    It surrounds you with flame clouds.
+
+Flames:    It surrounds you with flame clouds.
+%%%%
+# src: art-data.txt:950
+rFlCloud:  It grants immunity to flame clouds.
+
+rFlCloud:  It grants immunity to flame clouds.
+%%%%
+# src: art-data.txt:979
+Brill:     It increases the power of your magical spells and halves their MP cost (rounding up).
+
+Brill:     It increases the power of your magical spells and halves their MP cost (rounding up).
+%%%%
+# src: art-data.txt:979
+Will-∞:    It reduces your willpower to zero.
+
+Will-∞:    It reduces your willpower to zero.
+%%%%
+# src: art-data.txt:1002
+Dragonpray: It occasionally summons a dragon when using divine abilities with hostile monsters in sight. Chance is 10% + twice the piety cost of the ability used.
+
+Dragonpray: It occasionally summons a dragon when using divine abilities with hostile monsters in sight. Chance is 10% + twice the piety cost of the ability used.
+%%%%
+# src: art-data.txt:1017
+Dark:      It shrouds the wearer in darkness, reducing the range at which they can see and be seen by others.
+
+Dark:      It shrouds the wearer in darkness, reducing the range at which they can see and be seen by others.
+%%%%
+# src: art-data.txt:1050
+Riposte:   It allows the wearer to riposte with melee weapons, swiftly retaliating against missed or blocked melee attacks.
+
+Riposte:   It allows the wearer to riposte with melee weapons, swiftly retaliating against missed or blocked melee attacks.
+%%%%
+# src: art-data.txt:1062
+*Dazzle:   It may blind adjacent enemies who miss an attack against the wearer in melee combat.
+
+*Dazzle:   It may blind adjacent enemies who miss an attack against the wearer in melee combat.
+%%%%
+# src: art-data.txt:1077
+*Rats:     When the wearer is hurt, rats may emerge from it to assist them.
+
+*Rats:     When the wearer is hurt, rats may emerge from it to assist them.
+%%%%
+# src: art-data.txt:1093
+Loud:      It is deafeningly noisy when blocking attacks.
+
+Loud:      It is deafeningly noisy when blocking attacks.
+%%%%
+# src: art-data.txt:1101
+Inacc:     It reduces the accuracy of your attacks and spells.
+
+Inacc:     It reduces the accuracy of your attacks and spells.
+%%%%
+# src: art-data.txt:1141
+Fury:      It extends the wearer's berserk rage when killing foes.
+
+Fury:      It extends the wearer's berserk rage when killing foes.
+%%%%
+# src: art-data.txt:1176
+*Thunder:  It occasionally creates storm clouds above nearby enemies.
+
+*Thunder:  It occasionally creates storm clouds above nearby enemies.
+%%%%
+# src: art-data.txt:1176
+rCloud:    It grants its wearer immunity to clouds.
+
+rCloud:    It grants its wearer immunity to clouds.
+%%%%
+# src: art-data.txt:1201
+Demonic:   It occasionally summons demons to assist the wielder when it strikes in combat.
+
+Demonic:   It occasionally summons demons to assist the wielder when it strikes in combat.
+%%%%
+# src: art-data.txt:1203
+Mesm:      Its wielder is mesmerised by any visible foes, and it cannot be unequipped while any foes are visible.
+
+Mesm:      Its wielder is mesmerised by any visible foes, and it cannot be unequipped while any foes are visible.
+%%%%
+# src: art-data.txt:1214
+Swift:     It allows the wearer to cover ground more swiftly.
+
+Swift:     It allows the wearer to cover ground more swiftly.
+%%%%
+# src: art-data.txt:1248
+Manifold Assault: It sometimes launches melee attacks against multiple visible enemies.
+
+Manifold Assault: It sometimes launches melee attacks against multiple visible enemies.
+%%%%
+# src: art-data.txt:1265
+Shatter:   It releases a powerful concussive burst when it strikes, dealing extra damage to the target and all other creatures adjacent to them.
+
+Shatter:   It releases a powerful concussive burst when it strikes, dealing extra damage to the target and all other creatures adjacent to them.
+%%%%
+# src: art-data.txt:1281
+Avatar's Aegis: It grants the wearer a chance to resist fire, cold, poison, electricity, acid, and negative energy.
+
+Avatar's Aegis: It grants the wearer a chance to resist fire, cold, poison, electricity, acid, and negative energy.
+%%%%
+# src: art-data.txt:1326
+Ring+:   It enables you to equip an extra ring.
+
+Ring+:   It enables you to equip an extra ring.
+%%%%
+# src: art-data.txt:1378
+Discharge: It occasionally unleashes powerful arcs of lightning upon striking a foe. These may arc to other adjacent creatures (including the wielder, but dealing reduced damage to them) before grounding out.
+
+Discharge: It occasionally unleashes powerful arcs of lightning upon striking a foe. These may arc to other adjacent creatures (including the wielder, but dealing reduced damage to them) before grounding out.
+%%%%
+# src: art-data.txt:1392
+Disrupt:   It unleashes wild and unpredictable magical effects upon striking a wizard or a creature with magical abilities.
+
+Disrupt:   It unleashes wild and unpredictable magical effects upon striking a wizard or a creature with magical abilities.
+%%%%
+# src: art-data.txt:1405
+Silver:    It inflicts extra damage upon those it strikes, and deals substantially increased damage to chaotic, mutated and magically transformed beings.
+
+Silver:    It inflicts extra damage upon those it strikes, and deals substantially increased damage to chaotic, mutated and magically transformed beings.
+%%%%
+# src: art-data.txt:1419
+Immolate:  It fills those it strikes with an explosive inner flame.
+
+Immolate:  It fills those it strikes with an explosive inner flame.
+%%%%
+# src: art-data.txt:1420
+rFlCloud:  It grants immunity to clouds of flame.
+
+rFlCloud:  It grants immunity to clouds of flame.
+%%%%
+# src: art-data.txt:1449
+Spellvamp: It heals its wielder for a portion of the damage dealt when they wound a living foe with it or with a spell, but its wielder's spells cost health as well as magical power.
+
+Spellvamp: It heals its wielder for a portion of the damage dealt when they wound a living foe with it or with a spell, but its wielder's spells cost health as well as magical power.
+%%%%
+# src: art-data.txt:1501
+NoPotionHeal: Its wearer cannot be healed by potions.
+
+NoPotionHeal: Its wearer cannot be healed by potions.
+%%%%
+# src: art-data.txt:1513
+PotionHeal*2: Potions heal its wearer twice as much.
+
+PotionHeal*2: Potions heal its wearer twice as much.
+%%%%
+# src: art-data.txt:1527
+Freezing Cloud: It occasionally leaves clouds of freezing vapour upon striking a foe, and grants immunity to clouds of freezing vapour.
+
+Freezing Cloud: It occasionally leaves clouds of freezing vapour upon striking a foe, and grants immunity to clouds of freezing vapour.
+%%%%
+# src: art-data.txt:1554
+Omnireflect: It can block and reflect piercing ranged attacks, explosive projectiles, and magical attacks against the wielder's willpower.
+
+Omnireflect: It can block and reflect piercing ranged attacks, explosive projectiles, and magical attacks against the wielder's willpower.
+%%%%
+# src: art-data.txt:1569
+Freeze:    It freezes victims, dealing an additional one-quarter of any damage that pierces defenders' armour. It may also slow down cold-blooded creatures.
+
+Freeze:    It freezes victims, dealing an additional one-quarter of any damage that pierces defenders' armour. It may also slow down cold-blooded creatures.
+%%%%
+# src: art-data.txt:1569
+Rev:       It becomes more effective when it hits something. This effect fades over time.
+
+Rev:       It becomes more effective when it hits something. This effect fades over time.
+%%%%
+# src: art-data.txt:1589
+Reach+:    It can reach especially far, and its reaching attacks ignore other creatures in the way.
+
+Reach+:    It can reach especially far, and its reaching attacks ignore other creatures in the way.
+%%%%
+# src: art-data.txt:1599
+Battle: It summons a battlesphere in combat, with strength depending on Conjurations skill.
+
+Battle: It summons a battlesphere in combat, with strength depending on Conjurations skill.
+%%%%
+# src: art-data.txt:1599
+Destructive: It enhances your destructive magic, and weakens non-destructive magic.
+
+Destructive: It enhances your destructive magic, and weakens non-destructive magic.
+%%%%
+# src: art-data.txt:1615
+Corpsefed: It gathers nearby corpses to temporarily increase the armour it provides.
+
+Corpsefed: It gathers nearby corpses to temporarily increase the armour it provides.
+%%%%
+# src: art-data.txt:1615
+rMiasma:   It protects you from foul pestilence.
+
+rMiasma:   It protects you from foul pestilence.
+%%%%
+# src: art-data.txt:1627
+Rampage+∞: When moving toward enemies, its wearer moves as far as possible, alerting their target en route.
+
+Rampage+∞: When moving toward enemies, its wearer moves as far as possible, alerting their target en route.
+%%%%
+# src: art-data.txt:1640
+Infuse+∞:  It empowers its wearer's blows with all of their magic.
+
+Infuse+∞:  It empowers its wearer's blows with all of their magic.
+%%%%
+# src: art-data.txt:1640
+VampMP:    Blows struck in melee replenish the wearer's magic.
+
+VampMP:    Blows struck in melee replenish the wearer's magic.
+%%%%
+# src: art-data.txt:1650
+*Dream:    It absorbs a single lethal wound into itself, holding its wearer just short of death and releasing dream-creatures to guard them.
+
+*Dream:    It absorbs a single lethal wound into itself, holding its wearer just short of death and releasing dream-creatures to guard them.
+%%%%
+# src: art-data.txt:1661
+ID++:      It heals its wearer when they drink unknown potions, and restores their MP when they read unknown scrolls.
+
+ID++:      It heals its wearer when they drink unknown potions, and restores their MP when they read unknown scrolls.
+%%%%
+# src: art-data.txt:1683
+Coup de Grace: It may instantly kill foes which have little health.
+
+Coup de Grace: It may instantly kill foes which have little health.
+%%%%
+# src: art-data.txt:1694
+Meekguard: It provides extra protection to wielders with little health.
+
+Meekguard: It provides extra protection to wielders with little health.
+%%%%
+# src: art-data.txt:1708
+Anguish:   It makes its victims' attacks reflect back on them.
+
+Anguish:   It makes its victims' attacks reflect back on them.
+%%%%
+# src: art-data.txt:1731
+Steadfast: It prevents involuntary movement, except for blinking, teleportation, or banishment.
+
+Steadfast: It prevents involuntary movement, except for blinking, teleportation, or banishment.
+%%%%
+# src: art-data.txt:1746
+Reach-Cleave: It can be evoked to extend its reach, and strikes at all foes within reach, dealing less damage to those not targeted.
+
+Reach-Cleave: It can be evoked to extend its reach, and strikes at all foes within reach, dealing less damage to those not targeted.
+%%%%
+# src: art-data.txt:1748
+Poleaxe:   It uses either Axes or Polearms skill, whichever is higher.
+
+Poleaxe:   It uses either Axes or Polearms skill, whichever is higher.
+%%%%
+# src: art-data.txt:1757
+Invo=14:   It sets your Invocations skill to 14.
+
+Invo=14:   It sets your Invocations skill to 14.
+%%%%
+# src: art-data.txt:1757
+Evo=0:    It sets your Evocations skill to 0.
+
+Evo=0:    It sets your Evocations skill to 0.
+%%%%
+# src: art-data.txt:1770
+Slick:     Its wearer cannot be constricted, netted, webbed, or stopped by binding sigils.
+
+Slick:     Its wearer cannot be constricted, netted, webbed, or stopped by binding sigils.
+%%%%
+# src: art-data.txt:1770
+Slippery:  Its wearer slips away from damaging melee attacks, pulling the attacker onward.
+
+Slippery:  Its wearer slips away from damaging melee attacks, pulling the attacker onward.
+%%%%
+# src: art-data.txt:1786
+Knockback: It sometimes drives back enemies it hits.
+
+Knockback: It sometimes drives back enemies it hits.
+%%%%
+# src: art-data.txt:1801
+Valiant:   It becomes more powerful as more dangerous foes come into view.
+
+Valiant:   It becomes more powerful as more dangerous foes come into view.
+%%%%
+# src: art-data.txt:1815
+*Victory:  When the wearer kills a threatening monster, it has a chance to gain +1 AC, +1 Slay, and +1 Int, capping at +7. When the wearer uses a scroll or a potion with a hostile monster in sight, its bonuses reset to +0. Unequipping it also resets its bonuses to +0.
+
+*Victory:  When the wearer kills a threatening monster, it has a chance to gain +1 AC, +1 Slay, and +1 Int, capping at +7. When the wearer uses a scroll or a potion with a hostile monster in sight, its bonuses reset to +0. Unequipping it also resets its bonuses to +0.
+%%%%
+# src: art-data.txt:1831
+Shock:     When it blocks an attack, it may electrocute the attacker. This works even against foes who are a short distance away.
+
+Shock:     When it blocks an attack, it may electrocute the attacker. This works even against foes who are a short distance away.
+%%%%
+# src: art-data.txt:1849
+Backblast: When fired, it often launches its wielder backwards.
+
+Backblast: When fired, it often launches its wielder backwards.
+%%%%
+# src: art-data.txt:1861
+Gadgeteer:   Your evocable items recharge 30% faster and wands have a 30% chance to not spend a charge.
+
+Gadgeteer:   Your evocable items recharge 30% faster and wands have a 30% chance to not spend a charge.
+%%%%
+# src: art-data.txt:1861
+Wandboost:   Your wands are more powerful.
+
+Wandboost:   Your wands are more powerful.
+%%%%
+# src: art-data.txt:1871
+It massively reduces your stealth.
+
+It massively reduces your stealth.
+%%%%
+# src: art-data.txt:1871
+It interferes with translocations, delaying teleports.
+
+It interferes with translocations, delaying teleports.
+%%%%
+# src: art-data.txt:1871
+Charlatan: It boosts your other skills by 20% of your base Evocations skill.
+
+Charlatan: It boosts your other skills by 20% of your base Evocations skill.
+%%%%
+# src: art-data.txt:1885
+Inspire:   When you summon or create an ally, it gains Regeneration.
+
+Inspire:   When you summon or create an ally, it gains Regeneration.
+%%%%
+# src: art-data.txt:1885
+Amulet+:   You can equip an additional amulet.
+
+Amulet+:   You can equip an additional amulet.
+%%%%
+# src: art-data.txt:1899
+Reaping:   When you kill an enemy with your weapon, its spirit may be forced to fight for you.
+
+Reaping:   When you kill an enemy with your weapon, its spirit may be forced to fight for you.
+%%%%
+# src: art-data.txt:1899
+Hat+:   You can equip an additional hat (on the skull).
+
+Hat+:   You can equip an additional hat (on the skull).
+%%%%
+# src: art-data.txt:1915
+Shroompunch:   The cloak sometimes lashes out at its wearer's enemies, inflicting confusion with its spores.
+
+Shroompunch:   The cloak sometimes lashes out at its wearer's enemies, inflicting confusion with its spores.
+%%%%
+# src: art-data.txt:1915
+Gloves+:   Your cloak can equip an additional pair of gloves.
+
+Gloves+:   Your cloak can equip an additional pair of gloves.
+%%%%
+# src: art-data.txt:1930
+Majesty:   You are bathed in light that prevents you from turning invisible. Whenever you enter another floor, you announce yourself to nearby enemies and refuse to leave the floor again for some time.
+
+Majesty:   You are bathed in light that prevents you from turning invisible. Whenever you enter another floor, you announce yourself to nearby enemies and refuse to leave the floor again for some time.
+%%%%
+# src: art-data.txt:1930
+Ring++:   You can equip two additional rings.
+
+Ring++:   You can equip two additional rings.
+%%%%
+# src: art-data.txt:1953
+TrickPois: Whenever you inflict a negative status on an enemy, you also fully poison it. Those with rPois+ will only be lightly poisoned, and those with rPois∞ won't be poisoned at all.
+
+TrickPois: Whenever you inflict a negative status on an enemy, you also fully poison it. Those with rPois+ will only be lightly poisoned, and those with rPois∞ won't be poisoned at all.
+%%%%
+# src: art-data.txt:1969
+IceDoom:   Whenever you deal cold damage to an enemy without rCold∞, you inflict some doom upon it. Sufficient doom upon those who do not defy fate as you do will eventually result in long amounts of slowing, weakness, vitrification, blinding, or heavy draining.
+
+IceDoom:   Whenever you deal cold damage to an enemy without rCold∞, you inflict some doom upon it. Sufficient doom upon those who do not defy fate as you do will eventually result in long amounts of slowing, weakness, vitrification, blinding, or heavy draining.
+%%%%
+# src: art-data.txt:1983
+FireExpos: Whenever you deal fire damage to an enemy without rFire∞, you may briefly leave it exposed, making it take increased damage for non-attack sources, less capable of dodging non-attack projectiles, and mildly reducing its Willpower.
+
+FireExpos: Whenever you deal fire damage to an enemy without rFire∞, you may briefly leave it exposed, making it take increased damage for non-attack sources, less capable of dodging non-attack projectiles, and mildly reducing its Willpower.
+%%%%
+# src: art-data.txt:1983
+FireWiz:  It increases the success rate of your Fire Magic spells.
+
+FireWiz:  It increases the success rate of your Fire Magic spells.
+%%%%
+# src: art-data.txt:1998
+IceExpos:  Whenever you deal cold damage to an enemy without rCold∞, you may briefly leave it exposed, making it take increased damage for non-attack sources, less capable of dodging non-attack projectiles, and mildly reducing its Willpower.
+
+IceExpos:  Whenever you deal cold damage to an enemy without rCold∞, you may briefly leave it exposed, making it take increased damage for non-attack sources, less capable of dodging non-attack projectiles, and mildly reducing its Willpower.
+%%%%
+# src: art-data.txt:1998
+IceWiz:   It increases the success rate of your Ice Magic spells.
+
+IceWiz:   It increases the success rate of your Ice Magic spells.
+%%%%
+# src: art-data.txt:2014
+ShootingStar: When knocking back an enemy, and on one in four other hits, it spawns a shooting star with power proportional to the damage dealt.
+
+ShootingStar: When knocking back an enemy, and on one in four other hits, it spawns a shooting star with power proportional to the damage dealt.
+%%%%
+# src: art-data.txt:2027
+ConstrDrown: When attacking a constricted enemy, it has a one in three chance to flood their lungs with water.
+
+ConstrDrown: When attacking a constricted enemy, it has a one in three chance to flood their lungs with water.
+%%%%
+# src: art-data.txt:2027
+ConstrBog: When attacking a constricted enemy, it has a one in three chance to tempoarily transform the ground beneath them into a noxious bog.
+
+ConstrBog: When attacking a constricted enemy, it has a one in three chance to tempoarily transform the ground beneath them into a noxious bog.
+%%%%
+# src: art-data.txt:2043
+VirtueSH: It provides +5 SH for each of five conditions: You have at least 20 intelligence; at least 25 base EV; at least 15 base Invocations skill; at least +++++ stealth; your Staves skill is your highest skill, or is at the maximum skill level.
+
+VirtueSH: It provides +5 SH for each of five conditions: You have at least 20 intelligence; at least 25 base EV; at least 15 base Invocations skill; at least +++++ stealth; your Staves skill is your highest skill, or is at the maximum skill level.
+%%%%
+# src: art-data.txt:2043
+VirtueRefl: If you meet at least three of the five conditions, it provides reflection and an extra maximum block per turn.
+
+VirtueRefl: If you meet at least three of the five conditions, it provides reflection and an extra maximum block per turn.
+%%%%
+# src: art-data.txt:2060
+DevInvis: When you attack an enemy while devious, you have a chance to turn invisible. The chance increases the more devious you are.
+
+DevInvis: When you attack an enemy while devious, you have a chance to turn invisible. The chance increases the more devious you are.
+%%%%
+# src: art-data.txt:2073
+ValArchmagi: Enhances your magic if you have at least 80% of your maximum magical power remaining (before spending MP to cast the spell).
+
+ValArchmagi: Enhances your magic if you have at least 80% of your maximum magical power remaining (before spending MP to cast the spell).
+%%%%
+# src: art-data.txt:2073
+^Dim: Unequipping it temporarily diminishes your spells.
+
+^Dim: Unequipping it temporarily diminishes your spells.
+%%%%
+# src: art-data.txt:2089
+Corona: Enemies hit by the wearer's projectiles are outlined in light.
+
+Corona: Enemies hit by the wearer's projectiles are outlined in light.
+%%%%
+# src: art-data.txt:2116
+Apostate: Equipping it will reduce your piety. While worn, you gain piety at three quarters of the normal rate.
+
+Apostate: Equipping it will reduce your piety. While worn, you gain piety at three quarters of the normal rate.
+%%%%
+# src: art-data.txt:2131
+Mist:   It may create clouds of spectral mist when the wearer attacks or casts spells, and grants immunity from such clouds. Necromancy spells have a greater chance to produce spectral mist.
+
+Mist:   It may create clouds of spectral mist when the wearer attacks or casts spells, and grants immunity from such clouds. Necromancy spells have a greater chance to produce spectral mist.
+%%%%
+# src: art-data.txt:2145
+SecondWind: When you are badly injured, it rapidly regenerates a percentage of your health.
+
+SecondWind: When you are badly injured, it rapidly regenerates a percentage of your health.
+%%%%

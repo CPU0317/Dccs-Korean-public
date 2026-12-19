@@ -1,0 +1,1058 @@
+# 자동 생성: tools/extract_nouns.py (DCSS 0.35.0 원본 소스)
+# 키 = 관사 없는 영문 소문자 명사. 번역은 translations/ko/strings/ 의 같은 파일에 작성.
+%%%%
+# mutation-data.h short_desc
+iron-fused scales
+
+iron-fused scales
+%%%%
+# mutation-data.h short_desc
+inviolate magic
+
+inviolate magic
+%%%%
+# mutation-data.h short_desc
+tough skin
+
+tough skin
+%%%%
+# mutation-data.h short_desc
+clever
+
+clever
+%%%%
+# mutation-data.h short_desc
+heat vulnerability
+
+heat vulnerability
+%%%%
+# mutation-data.h short_desc
+cold vulnerability
+
+cold vulnerability
+%%%%
+# mutation-data.h short_desc
+demonic guardian
+
+demonic guardian
+%%%%
+# mutation-data.h short_desc
+electricity resistance
+
+electricity resistance
+%%%%
+# mutation-data.h short_desc
+electricity vulnerability
+
+electricity vulnerability
+%%%%
+# mutation-data.h short_desc
+regeneration
+
+regeneration
+%%%%
+# mutation-data.h short_desc
+inhibited regeneration
+
+inhibited regeneration
+%%%%
+# mutation-data.h short_desc
+feed off suffering
+
+feed off suffering
+%%%%
+# mutation-data.h short_desc
+spark swarm
+
+spark swarm
+%%%%
+# mutation-data.h short_desc
+lucky
+
+lucky
+%%%%
+# mutation-data.h short_desc
+dopey
+
+dopey
+%%%%
+# mutation-data.h short_desc
+clumsy
+
+clumsy
+%%%%
+# mutation-data.h short_desc
+teleportitis
+
+teleportitis
+%%%%
+# mutation-data.h short_desc
+persistent drain
+
+persistent drain
+%%%%
+# mutation-data.h short_desc
+contamination susceptible
+
+contamination susceptible
+%%%%
+# mutation-data.h short_desc
+slowness
+
+slowness
+%%%%
+# mutation-data.h short_desc
+deformed body
+
+deformed body
+%%%%
+# mutation-data.h short_desc
+screaming
+
+screaming
+%%%%
+# mutation-data.h short_desc
+clarity
+
+clarity
+%%%%
+# mutation-data.h short_desc
+poor constitution
+
+poor constitution
+%%%%
+# mutation-data.h short_desc
+mutation resistance
+
+mutation resistance
+%%%%
+# mutation-data.h short_desc
+evolution
+
+evolution
+%%%%
+# mutation-data.h short_desc
+devolution
+
+devolution
+%%%%
+# mutation-data.h short_desc
+protean grace
+
+protean grace
+%%%%
+# mutation-data.h short_desc
+frail
+
+frail
+%%%%
+# mutation-data.h short_desc
+robust
+
+robust
+%%%%
+# mutation-data.h short_desc
+torment resistance
+
+torment resistance
+%%%%
+# mutation-data.h short_desc
+negative energy resistance
+
+negative energy resistance
+%%%%
+# mutation-data.h short_desc
+in touch with death
+
+in touch with death
+%%%%
+# mutation-data.h short_desc
+evasive flight
+
+evasive flight
+%%%%
+# mutation-data.h short_desc
+acrobatic
+
+acrobatic
+%%%%
+# mutation-data.h short_desc
+off-hand wielding
+
+off-hand wielding
+%%%%
+# mutation-data.h short_desc
+slow wielding
+
+slow wielding
+%%%%
+# mutation-data.h short_desc
+initially attractive
+
+initially attractive
+%%%%
+# mutation-data.h short_desc
+warmup strikes
+
+warmup strikes
+%%%%
+# mutation-data.h short_desc
+no jewellery
+
+no jewellery
+%%%%
+# mutation-data.h short_desc
+horns
+
+horns
+%%%%
+# mutation-data.h short_desc
+beak
+
+beak
+%%%%
+# mutation-data.h short_desc
+claws
+
+claws
+%%%%
+# mutation-data.h short_desc
+fangs
+
+fangs
+%%%%
+# mutation-data.h short_desc
+hooves
+
+hooves
+%%%%
+# mutation-data.h short_desc
+antennae
+
+antennae
+%%%%
+# mutation-data.h short_desc
+talons
+
+talons
+%%%%
+# mutation-data.h short_desc
+tentacle spike
+
+tentacle spike
+%%%%
+# mutation-data.h short_desc
+naga tail
+
+naga tail
+%%%%
+# mutation-data.h short_desc
+stinger
+
+stinger
+%%%%
+# mutation-data.h short_desc
+big wings
+
+big wings
+%%%%
+# mutation-data.h short_desc
+frog-like legs
+
+frog-like legs
+%%%%
+# mutation-data.h short_desc
+armoured tail
+
+armoured tail
+%%%%
+# mutation-data.h short_desc
+shaggy fur
+
+shaggy fur
+%%%%
+# mutation-data.h short_desc
+high mp
+
+high MP
+%%%%
+# mutation-data.h short_desc
+low mp
+
+low MP
+%%%%
+# mutation-data.h short_desc
+subdued magic
+
+subdued magic
+%%%%
+# mutation-data.h short_desc
+efficient magic
+
+efficient magic
+%%%%
+# mutation-data.h short_desc
+ephemeral shield
+
+ephemeral shield
+%%%%
+# mutation-data.h short_desc
+time-warped blood
+
+time-warped blood
+%%%%
+# mutation-data.h short_desc
+demonic magic
+
+demonic magic
+%%%%
+# mutation-data.h short_desc
+forlorn
+
+forlorn
+%%%%
+# mutation-data.h short_desc
+sense surroundings
+
+sense surroundings
+%%%%
+# mutation-data.h short_desc
+icemail
+
+icemail
+%%%%
+# mutation-data.h short_desc
+condensation shield
+
+condensation shield
+%%%%
+# mutation-data.h short_desc
+passive freeze
+
+passive freeze
+%%%%
+# mutation-data.h short_desc
+nightstalker
+
+nightstalker
+%%%%
+# mutation-data.h short_desc
+spiny
+
+spiny
+%%%%
+# mutation-data.h short_desc
+powered by death
+
+powered by death
+%%%%
+# mutation-data.h short_desc
+powered by pain
+
+powered by pain
+%%%%
+# mutation-data.h short_desc
+augmentation
+
+augmentation
+%%%%
+# mutation-data.h short_desc
+magic shield
+
+magic shield
+%%%%
+# mutation-data.h short_desc
+magic regeneration
+
+magic regeneration
+%%%%
+# mutation-data.h short_desc
+magic link
+
+magic link
+%%%%
+# mutation-data.h short_desc
+gelatinous body
+
+gelatinous body
+%%%%
+# mutation-data.h short_desc
+eyeballs
+
+eyeballs
+%%%%
+# mutation-data.h short_desc
+translucent skin
+
+translucent skin
+%%%%
+# mutation-data.h short_desc
+pseudopods
+
+pseudopods
+%%%%
+# mutation-data.h short_desc
+acidic bite
+
+acidic bite
+%%%%
+# mutation-data.h short_desc
+slime shroud
+
+slime shroud
+%%%%
+# mutation-data.h short_desc
+antimagic bite
+
+antimagic bite
+%%%%
+# mutation-data.h short_desc
+efficient metabolism
+
+efficient metabolism
+%%%%
+# mutation-data.h short_desc
+no potion heal
+
+no potion heal
+%%%%
+# mutation-data.h short_desc
+reckless
+
+reckless
+%%%%
+# mutation-data.h short_desc
+spatial entanglement
+
+spatial entanglement
+%%%%
+# mutation-data.h short_desc
+repulsion field
+
+repulsion field
+%%%%
+# mutation-data.h short_desc
+icy blue scales
+
+icy blue scales
+%%%%
+# mutation-data.h short_desc
+iridescent scales
+
+iridescent scales
+%%%%
+# mutation-data.h short_desc
+large bone plates
+
+large bone plates
+%%%%
+# mutation-data.h short_desc
+molten scales
+
+molten scales
+%%%%
+# mutation-data.h short_desc
+rugged brown scales
+
+rugged brown scales
+%%%%
+# mutation-data.h short_desc
+slimy green scales
+
+slimy green scales
+%%%%
+# mutation-data.h short_desc
+thin metallic scales
+
+thin metallic scales
+%%%%
+# mutation-data.h short_desc
+thin skeletal structure
+
+thin skeletal structure
+%%%%
+# mutation-data.h short_desc
+yellow scales
+
+yellow scales
+%%%%
+# mutation-data.h short_desc
+sharp scales
+
+sharp scales
+%%%%
+# mutation-data.h short_desc
+sturdy frame
+
+sturdy frame
+%%%%
+# mutation-data.h short_desc
+sanguine armour
+
+sanguine armour
+%%%%
+# mutation-data.h short_desc
+big brain
+
+big brain
+%%%%
+# mutation-data.h short_desc
+camouflage
+
+camouflage
+%%%%
+# mutation-data.h short_desc
+ignite blood
+
+ignite blood
+%%%%
+# mutation-data.h short_desc
+foul stench
+
+foul stench
+%%%%
+# mutation-data.h short_desc
+tendrils
+
+tendrils
+%%%%
+# mutation-data.h short_desc
+jelly sensing items
+
+jelly sensing items
+%%%%
+# mutation-data.h short_desc
+jelly absorbing missiles
+
+jelly absorbing missiles
+%%%%
+# mutation-data.h short_desc
+stone body
+
+stone body
+%%%%
+# mutation-data.h short_desc
+black mark
+
+black mark
+%%%%
+# mutation-data.h short_desc
+aura of silence
+
+aura of silence
+%%%%
+# mutation-data.h short_desc
+bedevilling
+
+bedevilling
+%%%%
+# mutation-data.h short_desc
+corrupting presence
+
+corrupting presence
+%%%%
+# mutation-data.h short_desc
+demonic willpower
+
+demonic willpower
+%%%%
+# mutation-data.h short_desc
+weakness stinger
+
+weakness stinger
+%%%%
+# mutation-data.h short_desc
+demonic touch
+
+demonic touch
+%%%%
+# mutation-data.h short_desc
+cold-blooded
+
+cold-blooded
+%%%%
+# mutation-data.h short_desc
+renounce potions
+
+renounce potions
+%%%%
+# mutation-data.h short_desc
+renounce scrolls
+
+renounce scrolls
+%%%%
+# mutation-data.h short_desc
+missing a hand
+
+missing a hand
+%%%%
+# mutation-data.h short_desc
+booming voice
+
+booming voice
+%%%%
+# mutation-data.h short_desc
+potion fungus
+
+potion fungus
+%%%%
+# mutation-data.h short_desc
+no stealth
+
+no stealth
+%%%%
+# mutation-data.h short_desc
+inability to use devices
+
+inability to use devices
+%%%%
+# mutation-data.h short_desc
+hated by all
+
+hated by all
+%%%%
+# mutation-data.h short_desc
+cowardly
+
+cowardly
+%%%%
+# mutation-data.h short_desc
+inability to train dodging
+
+inability to train dodging
+%%%%
+# mutation-data.h short_desc
+inability to train armour
+
+inability to train armour
+%%%%
+# mutation-data.h short_desc
+no air magic
+
+no air magic
+%%%%
+# mutation-data.h short_desc
+no conjurations magic
+
+no conjurations magic
+%%%%
+# mutation-data.h short_desc
+no earth magic
+
+no earth magic
+%%%%
+# mutation-data.h short_desc
+no fire magic
+
+no fire magic
+%%%%
+# mutation-data.h short_desc
+no hexes magic
+
+no hexes magic
+%%%%
+# mutation-data.h short_desc
+no ice magic
+
+no ice magic
+%%%%
+# mutation-data.h short_desc
+no necromancy magic
+
+no necromancy magic
+%%%%
+# mutation-data.h short_desc
+no alchemy magic
+
+no alchemy magic
+%%%%
+# mutation-data.h short_desc
+no forgecraft magic
+
+no forgecraft magic
+%%%%
+# mutation-data.h short_desc
+no summoning magic
+
+no summoning magic
+%%%%
+# mutation-data.h short_desc
+no translocations magic
+
+no translocations magic
+%%%%
+# mutation-data.h short_desc
+reduced ac
+
+reduced AC
+%%%%
+# mutation-data.h short_desc
+reduced ev
+
+reduced EV
+%%%%
+# mutation-data.h short_desc
+disrupted magic
+
+disrupted magic
+%%%%
+# mutation-data.h short_desc
+mp-powered wands
+
+MP-powered wands
+%%%%
+# mutation-data.h short_desc
+unskilled
+
+unskilled
+%%%%
+# mutation-data.h short_desc
+inexperienced
+
+inexperienced
+%%%%
+# mutation-data.h short_desc
+stealthy paws
+
+stealthy paws
+%%%%
+# mutation-data.h short_desc
+missing an eye
+
+missing an eye
+%%%%
+# mutation-data.h short_desc
+temperature sensitive
+
+temperature sensitive
+%%%%
+# mutation-data.h short_desc
+no forms
+
+no forms
+%%%%
+# mutation-data.h short_desc
+treasure sense
+
+treasure sense
+%%%%
+# mutation-data.h short_desc
+acid resistance
+
+acid resistance
+%%%%
+# mutation-data.h short_desc
+four strong arms
+
+four strong arms
+%%%%
+# mutation-data.h short_desc
+no potions
+
+no potions
+%%%%
+# mutation-data.h short_desc
+faith
+
+faith
+%%%%
+# mutation-data.h short_desc
+retaliatory headbutt
+
+retaliatory headbutt
+%%%%
+# mutation-data.h short_desc
+steam resistance
+
+steam resistance
+%%%%
+# mutation-data.h short_desc
+no weapons or thrown items
+
+no weapons or thrown items
+%%%%
+# mutation-data.h short_desc
+no armour
+
+no armour
+%%%%
+# mutation-data.h short_desc
+multi-lived
+
+multi-lived
+%%%%
+# mutation-data.h short_desc
+distributed training
+
+distributed training
+%%%%
+# mutation-data.h short_desc
+nimble swimmer
+
+nimble swimmer
+%%%%
+# mutation-data.h short_desc
+tentacles
+
+tentacles
+%%%%
+# mutation-data.h short_desc
+mertail
+
+mertail
+%%%%
+# mutation-data.h short_desc
+float
+
+float
+%%%%
+# mutation-data.h short_desc
+innate caster
+
+innate caster
+%%%%
+# mutation-data.h short_desc
+hp casting
+
+HP casting
+%%%%
+# mutation-data.h short_desc
+extra vitality
+
+extra vitality
+%%%%
+# mutation-data.h short_desc
+ooze flood
+
+ooze flood
+%%%%
+# mutation-data.h short_desc
++los
+
++LOS
+%%%%
+# mutation-data.h short_desc
+divine attributes
+
+divine attributes
+%%%%
+# mutation-data.h short_desc
+otherworldly
+
+otherworldly
+%%%%
+# mutation-data.h short_desc
+foul shadow
+
+foul shadow
+%%%%
+# mutation-data.h short_desc
+explore regen
+
+explore regen
+%%%%
+# mutation-data.h short_desc
+double potion healing
+
+double potion healing
+%%%%
+# mutation-data.h short_desc
+drunken brawling
+
+drunken brawling
+%%%%
+# mutation-data.h short_desc
+artefact enchanting
+
+artefact enchanting
+%%%%
+# mutation-data.h short_desc
+runic magic
+
+runic magic
+%%%%
+# mutation-data.h short_desc
+formless
+
+formless
+%%%%
+# mutation-data.h short_desc
+trickster
+
+trickster
+%%%%
+# mutation-data.h short_desc
+mnemnophage
+
+mnemnophage
+%%%%
+# mutation-data.h short_desc
+spellclaws
+
+spellclaws
+%%%%
+# mutation-data.h short_desc
+accursed
+
+accursed
+%%%%
+# mutation-data.h short_desc
+spiteful blood
+
+spiteful blood
+%%%%
+# mutation-data.h short_desc
+north wind's embodiment
+
+North Wind's embodiment
+%%%%
+# mutation-data.h short_desc
+south wind's embodiment
+
+South Wind's embodiment
+%%%%
+# mutation-data.h short_desc
+west wind's embodiment
+
+West Wind's embodiment
+%%%%
+# mutation-data.h short_desc
+east wind's embodiment
+
+East Wind's embodiment
+%%%%
+# mutation-data.h short_desc
+gehenna destruction
+
+Gehenna destruction
+%%%%
+# mutation-data.h short_desc
+cocytus destruction
+
+Cocytus destruction
+%%%%
+# mutation-data.h short_desc
+tartarus destruction
+
+Tartarus destruction
+%%%%
+# mutation-data.h short_desc
+dis destruction
+
+Dis destruction
+%%%%
+# mutation-data.h short_desc
+mark of haemoclasm
+
+Mark of Haemoclasm
+%%%%
+# mutation-data.h short_desc
+mark of the legion
+
+Mark of the Legion
+%%%%
+# mutation-data.h short_desc
+mark of carnage
+
+Mark of Carnage
+%%%%
+# mutation-data.h short_desc
+mark of annihilation
+
+Mark of Annihilation
+%%%%
+# mutation-data.h short_desc
+mark of the tyrant
+
+Mark of the Tyrant
+%%%%
+# mutation-data.h short_desc
+mark of the celebrant
+
+Mark of the Celebrant
+%%%%
+# mutation-data.h short_desc
+mark of execution
+
+Mark of Execution
+%%%%
+# mutation-data.h short_desc
+mark of atrocity
+
+Mark of Atrocity
+%%%%
+# mutation-data.h short_desc
+mark of the fanatic
+
+Mark of the Fanatic
+%%%%
+# mutation-data.h short_desc
+removed mutation
+
+Removed Mutation
+%%%%
+# mutation.cc fake mutation
+--transformation--
+
+--transformation--
+%%%%
+# mutation.cc fake mutation
+amphibious
+
+amphibious
+%%%%
+# mutation.cc fake mutation
+boosted hp
+
+boosted hp
+%%%%
+# mutation.cc fake mutation
+reduced hp
+
+reduced hp
+%%%%
+# mutation.cc fake mutation
+no casting
+
+no casting
+%%%%
+# mutation.cc fake mutation
+(cold-blooded)
+
+(cold-blooded)
+%%%%
+# mutation.cc fake mutation
+blade armour
+
+blade armour
+%%%%
+# mutation.cc fake mutation
+reduced essence
+
+reduced essence
+%%%%
+# mutation.cc fake mutation
+unfitting armour
+
+unfitting armour
+%%%%
+# mutation.cc fake mutation
+no large weapons
+
+no large weapons
+%%%%
+# mutation.cc fake mutation
+fleshless physiology
+
+fleshless physiology
+%%%%
+# mutation.cc fake mutation
+plant physiology
+
+plant physiology
+%%%%
+# mutation.cc fake mutation
+undead
+
+undead
+%%%%

@@ -310,3 +310,89 @@ strings/messages.txt:{0} {1} with {2}{3}
 strings/messages.txt:{0} {1} into {2}{3}
 strings/messages.txt:{0} {1} into flame!
 strings/messages.txt:{0} suddenly {1} {2}!
+
+# 데이터 헤더의 데이터베이스 조회 키와 개발자용 디버그 문자열: 화면에 그대로 나오지 않거나 database/ 번역이 대신 보여 준다.
+strings/shared-data.txt:singing sword tension: {0}, tier: {1}
+strings/shared-data.txt:singing sword
+strings/shared-data.txt:killed a drac with hd {0}.
+strings/shared-data.txt:bad damage type for elemental staff; defaulting to earth
+strings/shared-data.txt:majin-bo greeting
+strings/shared-data.txt:zonguldrok greeting
+strings/shared-data.txt:zonguldrok reprise
+strings/shared-data.txt:zonguldrok farewell
+strings/shared-data.txt:fungus thoughts
+strings/shared-data.txt:fire dragon occultist scales greeting
+strings/shared-data.txt:fire dragon occultist scales farewell
+strings/shared-data.txt:ice dragon arcanist scales greeting
+strings/shared-data.txt:ice dragon arcanist scales farewell
+strings/shared-data.txt:you finish doing something buggy.
+
+# C++ 소스 표의 개발자용 디버그·로그 문장: 일반 플레이에서는 보이지 않아 원문 유지.
+strings/shared-source.txt:writing a mock-up of old level.
+strings/shared-source.txt:placing abyss feature: {0}.
+strings/shared-source.txt:new area abyss teleport.
+strings/shared-source.txt:destroying unusable weapon or armour!
+strings/shared-source.txt:destroying trog-gifted wrath of trog!
+strings/shared-source.txt:destroying oka-gifted reaping weapon.
+strings/shared-source.txt:destroying oka-gifted command armour.
+strings/shared-source.txt:destroying oka-gifted mask of the dragon.
+strings/shared-source.txt:destroying mask of the dragon after love sac!
+strings/shared-source.txt:destroying pain weapon after necro sac!
+strings/shared-source.txt:destroying armour of command after love, armour or summ sac!
+strings/shared-source.txt:destroying armour of death after necro sac!
+strings/shared-source.txt:destroying armour of resonance after forgecraft sac!
+strings/shared-source.txt:destroying holy weapon for evil player!
+strings/shared-source.txt:destroying foul flame weapon for holy player!
+strings/shared-source.txt:destroying already-seen item!
+strings/shared-source.txt:creating pool at {0},{1} with {2} tiles of water for {3} auts.
+strings/shared-source.txt:trying to spawn {0} jellies.
+strings/shared-source.txt:option '{0}' is disabled in this build.
+strings/shared-source.txt:error initialising console input mode.
+strings/shared-source.txt:error initialising console output mode.
+strings/shared-source.txt:could not initialise libw32c console support.
+strings/shared-source.txt:error in readconsoleinputw()!
+strings/shared-source.txt:headless crawl tiles build: requires -objstat or -mapstat.
+strings/shared-source.txt:headless crawl: requires -test, -script, -objstat, -builddb, or other similar parameter.
+strings/shared-source.txt:a single argument will be interpreted as a script name.
+strings/shared-source.txt:defaults to entire dungeon; level ranges follow des depth syntax.
+strings/shared-source.txt:defaults to entire dungeon; same level syntax as -mapstat.
+strings/shared-source.txt:unsupported branch summon spell {0}!
+strings/shared-source.txt:trying to scatter gold to {0}, {1}...
+strings/shared-source.txt:cell is visible...
+strings/shared-source.txt:non-damage {0} of {1}.
+strings/shared-source.txt:mounted kill: marking the other monster as reaped as well.
+strings/shared-source.txt:giving {0} to {1}...
+strings/shared-source.txt:destroying {0} because {1} doesn't want it!
+strings/shared-source.txt:destroying {0} because {1} doesn't want a {2} wand.
+strings/shared-source.txt:level has a custom monster set.
+strings/shared-source.txt:missing tentacle in path.
+strings/shared-source.txt:delete mutation failed: {0} conflicting with {1}.
+strings/shared-source.txt:innate mutation failed.
+strings/shared-source.txt:incompatible species and background ({0}) selected.
+strings/shared-source.txt:no valid rare temples.
+strings/shared-source.txt:hp shaved: {0}.
+strings/shared-source.txt:cannot poison, you are immune!
+strings/shared-source.txt:couldn't find any valid spell for slot {0}!
+strings/shared-source.txt:brand rolled {0} against defender hd: {1}.
+strings/shared-source.txt:monster '{0}' was already a gift of god '{1}', now god '{2}'.
+strings/shared-source.txt:bad god, no bishop!
+strings/shared-source.txt:error: unable to delete thing from shopping list!
+strings/shared-source.txt:exercise {0} by {1}.
+strings/shared-source.txt:trained all gnoll skills by 1 at total cost {0}.
+strings/shared-source.txt:trained {0} by {1}.
+strings/shared-source.txt:total skill points gained: {0}, cost: {1} skill xp.
+strings/shared-source.txt:majin bo might trigger, dam: {0}.
+strings/shared-source.txt:battlesphere targeting {0} at ({1}, {2}).
+strings/shared-source.txt:non-unix platform -> not running gdb.
+strings/shared-source.txt:missing status description.
+strings/shared-source.txt:you {0} {1} for {2}.
+strings/shared-source.txt:triggered dispersal.
+strings/shared-source.txt:attempting to shaft player.
+strings/shared-source.txt:pathfind with mode {0} without a game?
+strings/shared-source.txt:recursive viewwindow call attempted!
+strings/shared-source.txt:trying emergency untransformation.
+strings/shared-source.txt:xom event {0} has no associated data!
+strings/shared-source.txt:duplicate name '{0}'!
+strings/shared-source.txt:no action for '{0}'!
+strings/shared-source.txt:how many iterations per tension?
+strings/shared-source.txt:running {0} effects at each tension from 0 to {1}.

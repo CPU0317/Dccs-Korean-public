@@ -1,0 +1,728 @@
+# 자동 생성: tools/extract_nouns.py (DCSS 0.35.0 원본 소스)
+# 키 = 관사 없는 영문 소문자 명사. 번역은 translations/ko/strings/ 의 같은 파일에 작성.
+%%%%
+# duration-data.h short_text
+berserking
+
+berserking
+%%%%
+# duration-data.h short_text
+on berserk cooldown
+
+on berserk cooldown
+%%%%
+# duration-data.h short_text
+short of breath
+
+short of breath
+%%%%
+# duration-data.h short_text
+brilliant
+
+brilliant
+%%%%
+# duration-data.h short_text
+death channelling
+
+death channelling
+%%%%
+# duration-data.h short_text
+vitalised
+
+vitalised
+%%%%
+# duration-data.h short_text
+divinely vigorous
+
+divinely vigorous
+%%%%
+# duration-data.h short_text
+exhausted
+
+exhausted
+%%%%
+# duration-data.h short_text
+ice-armoured
+
+ice-armoured
+%%%%
+# duration-data.h short_text
+fiery-armoured
+
+fiery-armoured
+%%%%
+# duration-data.h short_text
+on fire
+
+on fire
+%%%%
+# duration-data.h short_text
+mighty
+
+mighty
+%%%%
+# duration-data.h short_text
+fragile (+50% incoming damage)
+
+fragile (+50% incoming damage)
+%%%%
+# duration-data.h short_text
+calling ooze
+
+calling ooze
+%%%%
+# duration-data.h short_text
+sleeping
+
+sleeping
+%%%%
+# duration-data.h short_text
+unswift
+
+unswift
+%%%%
+# duration-data.h short_text
+in death's door
+
+in death's door
+%%%%
+# duration-data.h short_text
+on death's door cooldown
+
+on death's door cooldown
+%%%%
+# duration-data.h short_text
+silenced
+
+silenced
+%%%%
+# duration-data.h short_text
+afraid
+
+afraid
+%%%%
+# duration-data.h short_text
+in a vortex
+
+in a vortex
+%%%%
+# duration-data.h short_text
+raining reagents
+
+raining reagents
+%%%%
+# duration-data.h short_text
+chanting a vengeful prayer
+
+chanting a vengeful prayer
+%%%%
+# duration-data.h short_text
+enshackling
+
+enshackling
+%%%%
+# duration-data.h short_text
+liquefying
+
+liquefying
+%%%%
+# duration-data.h short_text
+heroic
+
+heroic
+%%%%
+# duration-data.h short_text
+finesse-ful
+
+finesse-ful
+%%%%
+# duration-data.h short_text
+on vortex cooldown
+
+on vortex cooldown
+%%%%
+# duration-data.h short_text
+disjoining
+
+disjoining
+%%%%
+# duration-data.h short_text
+marked
+
+marked
+%%%%
+# duration-data.h short_text
+fugue
+
+fugue
+%%%%
+# duration-data.h short_text
+weakened
+
+weakened
+%%%%
+# duration-data.h short_text
+untranslocatable
+
+untranslocatable
+%%%%
+# duration-data.h short_text
+immotile
+
+immotile
+%%%%
+# duration-data.h short_text
+no stairs
+
+no stairs
+%%%%
+# duration-data.h short_text
+enlightened
+
+enlightened
+%%%%
+# duration-data.h short_text
+radiating poison
+
+radiating poison
+%%%%
+# duration-data.h short_text
+reciting
+
+reciting
+%%%%
+# duration-data.h short_text
+on recite cooldown
+
+on recite cooldown
+%%%%
+# duration-data.h short_text
+fire vulnerable
+
+fire vulnerable
+%%%%
+# duration-data.h short_text
+spiked
+
+spiked
+%%%%
+# duration-data.h short_text
+poison vulnerable
+
+poison vulnerable
+%%%%
+# duration-data.h short_text
+portalling projectiles
+
+portalling projectiles
+%%%%
+# duration-data.h short_text
+forested
+
+forested
+%%%%
+# duration-data.h short_text
+calling dragons
+
+calling dragons
+%%%%
+# duration-data.h short_text
+on dragon call cooldown
+
+on dragon call cooldown
+%%%%
+# duration-data.h short_text
+protected from fire
+
+protected from fire
+%%%%
+# duration-data.h short_text
+protected from cold
+
+protected from cold
+%%%%
+# duration-data.h short_text
+protected from electricity
+
+protected from electricity
+%%%%
+# duration-data.h short_text
+protected from physical damage
+
+protected from physical damage
+%%%%
+# duration-data.h short_text
+horrified
+
+horrified
+%%%%
+# duration-data.h short_text
+ephemerally shielded
+
+ephemerally shielded
+%%%%
+# duration-data.h short_text
+ambrosia-drunk
+
+ambrosia-drunk
+%%%%
+# duration-data.h short_text
+channelling
+
+channelling
+%%%%
+# duration-data.h short_text
+oblivion-hounded
+
+oblivion-hounded
+%%%%
+# duration-data.h short_text
+vertiginous
+
+vertiginous
+%%%%
+# duration-data.h short_text
+sanguine armoured
+
+sanguine armoured
+%%%%
+# duration-data.h short_text
+under a protective aura
+
+under a protective aura
+%%%%
+# duration-data.h short_text
+unable to hop
+
+unable to hop
+%%%%
+# duration-data.h short_text
+blinkbolt cooldown
+
+blinkbolt cooldown
+%%%%
+# duration-data.h short_text
+attractive
+
+attractive
+%%%%
+# duration-data.h short_text
+elixired
+
+elixired
+%%%%
+# duration-data.h short_text
+on word of chaos cooldown
+
+on word of chaos cooldown
+%%%%
+# duration-data.h short_text
+unable to cast spells
+
+unable to cast spells
+%%%%
+# duration-data.h short_text
+rising
+
+rising
+%%%%
+# duration-data.h short_text
+on blink cooldown
+
+on blink cooldown
+%%%%
+# duration-data.h short_text
+on gavotte cooldown
+
+on gavotte cooldown
+%%%%
+# duration-data.h short_text
+on hellfire mortar cooldown
+
+on hellfire mortar cooldown
+%%%%
+# duration-data.h short_text
+animating dead
+
+animating dead
+%%%%
+# duration-data.h short_text
+on siphon cooldown
+
+on siphon cooldown
+%%%%
+# duration-data.h short_text
+on bloodrite cooldown
+
+on bloodrite cooldown
+%%%%
+# duration-data.h short_text
+on swarm cooldown
+
+on swarm cooldown
+%%%%
+# duration-data.h short_text
+on stardust cooldown
+
+on stardust cooldown
+%%%%
+# duration-data.h short_text
+on mesmerism cooldown
+
+on mesmerism cooldown
+%%%%
+# duration-data.h short_text
+on lithotoxin cooldown
+
+on lithotoxin cooldown
+%%%%
+# duration-data.h short_text
+on eeljolt cooldown
+
+on eeljolt cooldown
+%%%%
+# duration-data.h short_text
+jinxed
+
+jinxed
+%%%%
+# duration-data.h short_text
+unable to call your familiar
+
+unable to call your familiar
+%%%%
+# duration-data.h short_text
+nightfall
+
+nightfall
+%%%%
+# duration-data.h short_text
+blinded
+
+blinded
+%%%%
+# duration-data.h short_text
+unleashing the legion
+
+unleashing the legion
+%%%%
+# duration-data.h short_text
+surrounded by blades
+
+surrounded by blades
+%%%%
+# duration-data.h short_text
+growing destruction
+
+growing destruction
+%%%%
+# duration-data.h short_text
+blinking rapidly
+
+blinking rapidly
+%%%%
+# duration-data.h short_text
+making a cacophony
+
+making a cacophony
+%%%%
+# duration-data.h short_text
+enkindled
+
+enkindled
+%%%%
+# duration-data.h short_text
+catalyst
+
+catalyst
+%%%%
+# duration-data.h short_text
+shroud timeout
+
+shroud timeout
+%%%%
+# duration-data.h short_text
+full of bloodlust
+
+full of bloodlust
+%%%%
+# duration-data.h short_text
+parry
+
+parry
+%%%%
+# duration-data.h short_text
+engorged
+
+engorged
+%%%%
+# duration-data.h short_text
+ready to rush forward
+
+ready to rush forward
+%%%%
+# duration-data.h short_text
+on sirocco cooldown
+
+on sirocco cooldown
+%%%%
+# duration-data.h short_text
+insubstantial
+
+insubstantial
+%%%%
+# duration-data.h short_text
+extra reach
+
+extra reach
+%%%%
+# duration-data.h short_text
+irate
+
+irate
+%%%%
+# duration-data.h short_text
+rampage 7
+
+rampage 7
+%%%%
+# duration-data.h short_text
+perfectly disguised
+
+perfectly disguised
+%%%%
+# duration-data.h short_text
+stumbling
+
+stumbling
+%%%%
+# duration-data.h short_text
+on second wind cooldown
+
+on second wind cooldown
+%%%%
+# duration-data.h short_text
+gold aura
+
+gold aura
+%%%%
+# duration-data.h short_text
+spewing sludge
+
+spewing sludge
+%%%%
+# duration-data.h short_text
+freezing walls
+
+freezing walls
+%%%%
+# duration-data.h short_text
+in a heavenly storm
+
+in a heavenly storm
+%%%%
+# duration-data.h short_text
+phalanx barrier
+
+phalanx barrier
+%%%%
+# duration-data.h short_text
+ooze regen
+
+ooze regen
+%%%%
+# status.cc short_text
+lit torch
+
+lit torch
+%%%%
+# status.cc short_text
+unable to drink
+
+unable to drink
+%%%%
+# status.cc short_text
+mesmerised
+
+mesmerised
+%%%%
+# status.cc short_text
+peeking
+
+peeking
+%%%%
+# status.cc short_text
+wreathed by umbra
+
+wreathed by umbra
+%%%%
+# status.cc short_text
+held
+
+held
+%%%%
+# status.cc short_text
+slowed movement
+
+slowed movement
+%%%%
+# status.cc short_text
+studying
+
+studying
+%%%%
+# status.cc short_text
+constricted (roots)
+
+constricted (roots)
+%%%%
+# status.cc short_text
+constricted (zombie hands)
+
+constricted (zombie hands)
+%%%%
+# status.cc short_text
+constricted
+
+constricted
+%%%%
+# status.cc short_text
+flooded lungs
+
+flooded lungs
+%%%%
+# status.cc short_text
+extremely drained
+
+extremely drained
+%%%%
+# status.cc short_text
+very heavily drained
+
+very heavily drained
+%%%%
+# status.cc short_text
+overwhelmed with horror
+
+overwhelmed with horror
+%%%%
+# status.cc short_text
+extremely horrified
+
+extremely horrified
+%%%%
+# status.cc short_text
+duelling
+
+duelling
+%%%%
+# status.cc short_text
+inugami summoned
+
+inugami summoned
+%%%%
+# status.cc short_text
+unable to read
+
+unable to read
+%%%%
+# status.cc short_text
+fire susceptible
+
+fire susceptible
+%%%%
+# status.cc short_text
+teleporting to hostiles
+
+teleporting to hostiles
+%%%%
+# status.cc short_text
+slimy shroud
+
+slimy shroud
+%%%%
+# status.cc short_text
+on disguise cooldown
+
+on disguise cooldown
+%%%%
+# status.cc short_text
+missing status
+
+missing status
+%%%%
+# status.cc short_text
+bezotted
+
+bezotted
+%%%%
+# status.cc short_text
+revving
+
+revving
+%%%%
+# status.cc short_text
+revved
+
+revved
+%%%%
+# status.cc short_text
+inhibited regen
+
+inhibited regen
+%%%%
+# status.cc short_text
+hasted and slowed
+
+hasted and slowed
+%%%%
+# status.cc short_text
+slowed
+
+slowed
+%%%%
+# status.cc short_text
+hasted
+
+hasted
+%%%%
+# status.cc short_text
+blessing of mannequins
+
+blessing of mannequins
+%%%%
+# status.cc short_text
+blessing of battleshape
+
+blessing of battleshape
+%%%%
+# status.cc short_text
+blessing of protean form
+
+blessing of protean form
+%%%%
+# status.cc short_text
+blessing of disguise
+
+blessing of disguise
+%%%%
+# output.cc movement speed
+very quick
+
+very quick
+%%%%
+# output.cc movement speed
+quick
+
+quick
+%%%%
+# output.cc movement speed
+very slow
+
+very slow
+%%%%
+# output.cc movement speed
+no striking features
+
+no striking features
+%%%%

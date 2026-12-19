@@ -211,6 +211,121 @@ card
 
 card
 %%%%
+# travel.cc feature list
+(not visited)
+
+(not visited)
+%%%%
+# item-name.cc bauble
+bauble
+
+bauble
+%%%%
+# item-name.cc bauble
+flux bauble
+
+flux bauble
+%%%%
+# item-name.cc bauble
+centipede bauble
+
+centipede bauble
+%%%%
+# item-name.cc rune_type_name
+iron rune of zot
+
+iron rune of Zot
+%%%%
+# item-name.cc rune_type_name
+obsidian rune of zot
+
+obsidian rune of Zot
+%%%%
+# item-name.cc rune_type_name
+icy rune of zot
+
+icy rune of Zot
+%%%%
+# item-name.cc rune_type_name
+bone rune of zot
+
+bone rune of Zot
+%%%%
+# item-name.cc rune_type_name
+slimy rune of zot
+
+slimy rune of Zot
+%%%%
+# item-name.cc rune_type_name
+silver rune of zot
+
+silver rune of Zot
+%%%%
+# item-name.cc rune_type_name
+serpentine rune of zot
+
+serpentine rune of Zot
+%%%%
+# item-name.cc rune_type_name
+elven rune of zot
+
+elven rune of Zot
+%%%%
+# item-name.cc rune_type_name
+golden rune of zot
+
+golden rune of Zot
+%%%%
+# item-name.cc rune_type_name
+decaying rune of zot
+
+decaying rune of Zot
+%%%%
+# item-name.cc rune_type_name
+barnacled rune of zot
+
+barnacled rune of Zot
+%%%%
+# item-name.cc rune_type_name
+gossamer rune of zot
+
+gossamer rune of Zot
+%%%%
+# item-name.cc rune_type_name
+mossy rune of zot
+
+mossy rune of Zot
+%%%%
+# item-name.cc rune_type_name
+demonic rune of zot
+
+demonic rune of Zot
+%%%%
+# item-name.cc rune_type_name
+abyssal rune of zot
+
+abyssal rune of Zot
+%%%%
+# item-name.cc rune_type_name
+glowing rune of zot
+
+glowing rune of Zot
+%%%%
+# item-name.cc rune_type_name
+magical rune of zot
+
+magical rune of Zot
+%%%%
+# item-name.cc rune_type_name
+fiery rune of zot
+
+fiery rune of Zot
+%%%%
+# item-name.cc rune_type_name
+dark rune of zot
+
+dark rune of Zot
+%%%%
 # english.cc reflexive pronoun
 itself
 

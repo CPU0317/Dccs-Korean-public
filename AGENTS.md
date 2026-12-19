@@ -34,6 +34,7 @@ Dungeon Crawl Stone Soup **0.35.0** 안드로이드판 100% 한글화 프로젝�
 | `translations/ko/descript/**` | 설명 DB 번역 (게임의 `dat/descript/ko` 를 통째로 교체) | 직접 |
 | `translations/ko/database/**` | 대사·FAQ·도움말·아티팩트 이름 | 직접 |
 | `translations/ko/strings/**` | 메시지 카탈로그·명사 표·동사 표 | 직접 |
+| `translations/ko/docs/**` | 게임 안 설명서(`crawl_manual.rst`)·빠른 시작 안내(`quickstart.md`) 한국어판 | 직접 |
 | `translations/ko/_orphans/**` | 0.35.0에 없는 옛 키 보관소 (게임 미사용) | 도구 생성 |
 | `docs/GLOSSARY.md` | 용어집 (번역의 기준) | 직접 |
 | `engine/**`, `patches/**` | 한글 출력 엔진, 원본 대비 패치 | 직접 |
@@ -124,6 +125,13 @@ claude/<주제>   작업 브랜치
   영어로 남은 조각은 환경 변수 `DCSS_L10N_UI_LOG=<파일>`로 게임을 실행하면 그 파일에 모인다.
   메시지 원문(색 태그 포함)은 `DCSS_L10N_MSG_LOG=<파일>`로 실행하면 모인다. 바닥 아이템 목록처럼 색 태그가 섞인 메시지를 확인할 때 쓴다.
   상태창처럼 칸 위치가 고정된 곳은 번역이 원문보다 넓지 않게 쓴다(한글 1자 = 2칸).
+- **표·변수 속 문장** (`shared-data.txt`, `shared-source.txt`, `tools/extract_data.py`가 생성): 메시지 함수의
+  인자가 아니라 데이터 표(`mutation-data.h`, `duration-data.h`, `art-data.txt` 등)나 C++ 변수에 든 문장.
+  메시지로도 화면 글자로도 나오므로 `shared-` 접두사로 두 카탈로그에 함께 읽힌다.
+  긴 문장은 `patches/0003-korean-wrap-before-translate.patch`가 줄바꿈(`linebreak_string`) 전에 번역한다.
+- **설명서** (`translations/ko/docs/`): 문단을 한 줄로 쓰고 `tools/wrap_rst_ko.py`로 74칸에 맞춰 줄을 나눈다.
+  `scripts/prepare.sh`가 `tools/unrest_ko.py --ko`로 `crawl_manual.txt`를 만든다(원본 `unrest.pl`은 바이트 단위로
+  줄을 나눠 한글을 깨뜨린다). 장 제목 줄(`A. 개요` 등)과 절 구조는 원문과 같게 유지한다.
 - 엔진 매칭 규칙: 빈칸은 비어 있을 수 없다(단, `riposte{1}.`처럼 단어 끝에 붙고 뒤에 공백·문장부호가 오는 빈칸은 비어도 된다). 맨 앞 빈칸 뒤에 공백 하나와 다른 빈칸이 오거나(`{0} {1} ...`),
   두 빈칸이 붙어 있으면(`{2}{3}`) 앞 빈칸을 가장 길게 잡는다. 나머지는 가장 짧게 잡는다.
 - 글자로 시작하는 키(`The {0} misses you.`)를 먼저 보지만, 빈칸으로 시작하는 키가 글자가 더 많으면(`{0} barely misses you.`) 그쪽이 이긴다.

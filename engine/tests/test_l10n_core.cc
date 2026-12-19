@@ -331,6 +331,14 @@ int main()
     EXPECT_EQ(attach_josa("부적 \"놀\" {Slay+3 SInv}", "이"),
               "부적 \"놀\" {Slay+3 SInv}이");
 
+    {
+        Catalog mu;
+        mu.load("%%%%\ntough skin\n\n질긴 피부\n%%%%\nstone body\n\n돌 몸\n%%%%\n",
+                Catalog::table::nouns);
+        EXPECT_EQ(mu.translate_fragment("tough skin 2, stone body,"),
+                  "질긴 피부 2, 돌 몸,");
+    }
+
     // --- {N:noun} holes must translate -----------------------------------
     Catalog nh;
     nh.load("%%%%\ncutter\n\n절단자\n%%%%\n", Catalog::table::nouns);

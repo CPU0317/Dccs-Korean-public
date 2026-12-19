@@ -2,9 +2,9 @@
 
 > 자동 생성 파일 — `tools/coverage.py`가 만든다. 직접 수정하지 말 것.
 
-- 대상 항목: **13394**개 / 영문 단어 수 **219,668**
-- 완료(ok): **13385** (99.9%) — 단어 기준 100.0%
-- 재번역 필요(stale): 0 / 미번역(missing): 0 / 영문 잔존(untranslated): 9
+- 대상 항목: **16680**개 / 영문 단어 수 **240,572**
+- 완료(ok): **16668** (99.9%) — 단어 기준 99.9%
+- 재번역 필요(stale): 0 / 미번역(missing): 0 / 영문 잔존(untranslated): 12
 
 | 파일 | 항목 | ok | stale | missing | 영문잔존 | 고아 | 미완료 단어 |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -76,17 +76,22 @@
 | strings/nouns-itemparts.txt | 209 | 209 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-items.txt | 297 | 297 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-keyhelp.txt | 71 | 71 | 0 | 0 | 0 | 0 | 0 |
-| strings/nouns-misc.txt | 81 | 81 | 0 | 0 | 0 | 0 | 0 |
+| strings/nouns-misc.txt | 104 | 104 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-monstatus.txt | 220 | 220 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-monsters.txt | 684 | 684 | 0 | 0 | 0 | 0 | 0 |
+| strings/nouns-mutations.txt | 211 | 211 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-shops.txt | 31 | 31 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-skills.txt | 26 | 26 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-species.txt | 4 | 4 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-spells.txt | 413 | 413 | 0 | 0 | 0 | 0 | 0 |
+| strings/nouns-statuses.txt | 145 | 145 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-titles.txt | 127 | 127 | 0 | 0 | 0 | 0 | 0 |
+| strings/nouns-unrands.txt | 155 | 155 | 0 | 0 | 0 | 0 | 0 |
+| strings/shared-data.txt | 1545 | 1545 | 0 | 0 | 0 | 0 | 0 |
 | strings/shared-features.txt | 9 | 9 | 0 | 0 | 0 | 0 | 0 |
 | strings/shared-godpowers.txt | 121 | 121 | 0 | 0 | 0 | 0 | 0 |
 | strings/shared-shops.txt | 8 | 8 | 0 | 0 | 0 | 0 | 0 |
+| strings/shared-source.txt | 1096 | 1093 | 0 | 0 | 3 | 0 | 39 |
 | strings/ui-keyhelp.txt | 87 | 85 | 0 | 0 | 2 | 0 | 13 |
-| strings/ui-screens.txt | 361 | 357 | 0 | 0 | 4 | 0 | 15 |
+| strings/ui-screens.txt | 472 | 468 | 0 | 0 | 4 | 0 | 15 |
 | strings/verbs-combat.txt | 121 | 121 | 0 | 0 | 0 | 0 | 0 |

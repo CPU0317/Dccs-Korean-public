@@ -1,0 +1,7662 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/shared-data.txt
+%%%%
+#ko-verified: 0.35.0
+Your scales are fused with iron. (AC + 5)
+
+비늘에 철이 녹아 붙어 있다. (AC + 5)
+%%%%
+#ko-verified: 0.35.0
+Iron fuses itself to your scales.
+
+철이 비늘에 녹아 붙는다.
+%%%%
+#ko-verified: 0.35.0
+The iron flakes away from your scales.
+
+비늘에서 철이 벗겨져 떨어진다.
+%%%%
+#ko-verified: 0.35.0
+Iron will fuse itself to your scales. (AC + 5)
+
+철이 비늘에 녹아 붙을 것이다. (AC + 5)
+%%%%
+#ko-verified: 0.35.0
+Your magical power and effects resist disruption.
+
+마력과 마법 효과가 교란에 저항한다.
+%%%%
+#ko-verified: 0.35.0
+Your magical power grows resistant to disruption.
+
+마력이 교란에 저항하게 된다.
+%%%%
+#ko-verified: 0.35.0
+Your magical power loses its resistance to disruption.
+
+마력이 교란에 대한 저항을 잃는다.
+%%%%
+#ko-verified: 0.35.0
+Your magical power will grow resistant to disruption.
+
+마력이 교란에 저항하게 될 것이다.
+%%%%
+#ko-verified: 0.35.0
+You have tough skin. (AC +1)
+
+피부가 질기다. (AC +1)
+%%%%
+#ko-verified: 0.35.0
+You have very tough skin. (AC +2)
+
+피부가 무척 질기다. (AC +2)
+%%%%
+#ko-verified: 0.35.0
+You have extremely tough skin. (AC +3)
+
+피부가 엄청나게 질기다. (AC +3)
+%%%%
+#ko-verified: 0.35.0
+Your skin toughens.
+
+피부가 질겨진다.
+%%%%
+#ko-verified: 0.35.0
+Your skin feels delicate.
+
+피부가 연약해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You are strong. (Str +4, Int/Dex -1)
+
+힘이 세다. (힘 +4, 지능/민첩 -1)
+%%%%
+#ko-verified: 0.35.0
+You are very strong. (Str +8, Int/Dex -2)
+
+힘이 아주 세다. (힘 +8, 지능/민첩 -2)
+%%%%
+#ko-verified: 0.35.0
+Your mind is acute. (Int +4, Str/Dex -1)
+
+머리가 예리하다. (지능 +4, 힘/민첩 -1)
+%%%%
+#ko-verified: 0.35.0
+Your mind is very acute. (Int +8, Str/Dex -2)
+
+머리가 아주 예리하다. (지능 +8, 힘/민첩 -2)
+%%%%
+#ko-verified: 0.35.0
+You are agile. (Dex +4, Str/Int -1)
+
+날렵하다. (민첩 +4, 힘/지능 -1)
+%%%%
+#ko-verified: 0.35.0
+You are very agile. (Dex +8, Str/Int -2)
+
+아주 날렵하다. (민첩 +8, 힘/지능 -2)
+%%%%
+#ko-verified: 0.35.0
+You are resistant to poisons. (rPois)
+
+독에 저항한다. (rPois)
+%%%%
+#ko-verified: 0.35.0
+You feel resistant to poisons.
+
+독에 저항이 생긴 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel less resistant to poisons.
+
+독에 대한 저항이 줄어든 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You are heat resistant. (rF+)
+
+열에 저항한다. (rF+)
+%%%%
+#ko-verified: 0.35.0
+You are very heat resistant. (rF++)
+
+열에 아주 강하다. (rF++)
+%%%%
+#ko-verified: 0.35.0
+You are almost immune to the effects of heat. (rF+++)
+
+열의 영향을 거의 받지 않는다. (rF+++)
+%%%%
+#ko-verified: 0.35.0
+You feel resistant to heat.
+
+열에 저항이 생긴 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel more resistant to heat.
+
+열에 더 강해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You no longer feel heat resistant.
+
+더 이상 열에 강하지 않은 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel less heat resistant.
+
+열에 덜 강해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You are cold resistant. (rC+)
+
+냉기에 저항한다. (rC+)
+%%%%
+#ko-verified: 0.35.0
+You are very cold resistant. (rC++)
+
+냉기에 아주 강하다. (rC++)
+%%%%
+#ko-verified: 0.35.0
+You are almost immune to the effects of cold. (rC+++)
+
+냉기의 영향을 거의 받지 않는다. (rC+++)
+%%%%
+#ko-verified: 0.35.0
+You feel more resistant to cold.
+
+냉기에 더 강해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You no longer feel cold resistant.
+
+더 이상 냉기에 강하지 않은 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel less cold resistant.
+
+냉기에 덜 강해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You are vulnerable to heat. (rF-)
+
+열에 약하다. (rF-)
+%%%%
+#ko-verified: 0.35.0
+You are very vulnerable to heat. (rF--)
+
+열에 아주 약하다. (rF--)
+%%%%
+#ko-verified: 0.35.0
+You are extremely vulnerable to heat. (rF---)
+
+열에 엄청나게 약하다. (rF---)
+%%%%
+#ko-verified: 0.35.0
+You feel vulnerable to heat.
+
+열에 약해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You no longer feel vulnerable to heat.
+
+더 이상 열에 약하지 않은 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel less vulnerable to heat.
+
+열에 덜 약해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You are vulnerable to cold. (rC-)
+
+냉기에 약하다. (rC-)
+%%%%
+#ko-verified: 0.35.0
+You are very vulnerable to cold. (rC--)
+
+냉기에 아주 약하다. (rC--)
+%%%%
+#ko-verified: 0.35.0
+You are extremely vulnerable to cold. (rC---)
+
+냉기에 엄청나게 약하다. (rC---)
+%%%%
+#ko-verified: 0.35.0
+You feel vulnerable to cold.
+
+냉기에 약해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You no longer feel vulnerable to cold.
+
+더 이상 냉기에 약하지 않은 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel less vulnerable to cold.
+
+냉기에 덜 약해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+A weak demonic guardian rushes to your aid.
+
+약한 악마 수호자가 도우러 달려온다.
+%%%%
+#ko-verified: 0.35.0
+A demonic guardian rushes to your aid.
+
+악마 수호자가 도우러 달려온다.
+%%%%
+#ko-verified: 0.35.0
+A powerful demonic guardian rushes to your aid.
+
+강력한 악마 수호자가 도우러 달려온다.
+%%%%
+#ko-verified: 0.35.0
+You feel the presence of a demonic guardian.
+
+악마 수호자의 존재가 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+Your guardian grows in power.
+
+수호자의 힘이 강해진다.
+%%%%
+#ko-verified: 0.35.0
+Your demonic guardian is gone.
+
+악마 수호자가 사라졌다.
+%%%%
+#ko-verified: 0.35.0
+Your demonic guardian is weakened.
+
+악마 수호자가 약해졌다.
+%%%%
+#ko-verified: 0.35.0
+You are resistant to electric shocks. (rElec)
+
+전기 충격에 저항한다. (rElec)
+%%%%
+#ko-verified: 0.35.0
+You feel insulated.
+
+절연된 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel conductive.
+
+전기가 잘 통하는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You are vulnerable to electric shocks. (rElec-)
+
+전기 충격에 약하다. (rElec-)
+%%%%
+#ko-verified: 0.35.0
+You feel vulnerable to electricity.
+
+전기에 약해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel less vulnerable to electricity.
+
+전기에 덜 약해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Your natural rate of healing is unusually fast.
+
+타고난 회복 속도가 유난히 빠르다.
+%%%%
+#ko-verified: 0.35.0
+You heal very quickly.
+
+아주 빨리 회복한다.
+%%%%
+#ko-verified: 0.35.0
+You regenerate.
+
+재생한다.
+%%%%
+#ko-verified: 0.35.0
+You begin to heal more quickly.
+
+더 빨리 회복하기 시작한다.
+%%%%
+#ko-verified: 0.35.0
+You begin to regenerate.
+
+재생하기 시작한다.
+%%%%
+#ko-verified: 0.35.0
+Your rate of healing slows.
+
+회복 속도가 느려진다.
+%%%%
+#ko-verified: 0.35.0
+You do not regenerate when monsters are visible.
+
+괴물이 보이면 재생하지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Your regeneration stops near monsters.
+
+괴물 근처에서는 재생이 멈춘다.
+%%%%
+#ko-verified: 0.35.0
+You begin to regenerate regardless of the presence of monsters.
+
+괴물이 있든 없든 재생하기 시작한다.
+%%%%
+#ko-verified: 0.35.0
+You can sometimes gain power from killing poisoned or drained foes.
+
+독에 걸리거나 흡수된 적을 죽이면 가끔 힘을 얻는다.
+%%%%
+#ko-verified: 0.35.0
+You can regularly gain power from killing poisoned or drained foes.
+
+독에 걸리거나 흡수된 적을 죽이면 자주 힘을 얻는다.
+%%%%
+#ko-verified: 0.35.0
+Vile energies swirl pleasantly through your soul.
+
+사악한 기운이 영혼 속에서 기분 좋게 소용돌이친다.
+%%%%
+#ko-verified: 0.35.0
+The vile energy whirls more vigorously through your soul.
+
+사악한 기운이 영혼 속에서 더 힘차게 휘몰아친다.
+%%%%
+#ko-verified: 0.35.0
+The vile energy swirling through your soul dissipates.
+
+영혼 속에서 소용돌이치던 사악한 기운이 흩어진다.
+%%%%
+#ko-verified: 0.35.0
+The vile energy whirling through your soul weakens.
+
+영혼 속에서 휘몰아치던 사악한 기운이 약해진다.
+%%%%
+#ko-verified: 0.35.0
+Foes you shock or burn may be outlined in light.
+
+감전시키거나 불태운 적이 빛으로 윤곽이 드러날 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Foes you shock or burn are regularly outlined in light.
+
+감전시키거나 불태운 적이 자주 빛으로 윤곽이 드러난다.
+%%%%
+#ko-verified: 0.35.0
+A subtle swarm of sparks and cinders bursts forth and dances around you.
+
+은은한 불꽃과 불씨 무리가 터져 나와 주위를 춤춘다.
+%%%%
+#ko-verified: 0.35.0
+Your quiet swarm of sparks and cinders mildly raises in intensity.
+
+잔잔한 불꽃과 불씨 무리가 조금 거세진다.
+%%%%
+#ko-verified: 0.35.0
+Your faint swarm of sparks and cinders peters out.
+
+희미한 불꽃과 불씨 무리가 꺼져 간다.
+%%%%
+#ko-verified: 0.35.0
+Your quiet swarm of sparks and cinders starts to taper off.
+
+잔잔한 불꽃과 불씨 무리가 잦아들기 시작한다.
+%%%%
+#ko-verified: 0.35.0
+You discover slightly more artefacts.
+
+아티팩트를 조금 더 많이 발견한다.
+%%%%
+#ko-verified: 0.35.0
+You discover more artefacts.
+
+아티팩트를 더 많이 발견한다.
+%%%%
+#ko-verified: 0.35.0
+You feel fortune smile upon you.
+
+행운이 미소 짓는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel fortune smile more brightly upon you.
+
+행운이 더 환하게 미소 짓는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel like your luck has run out.
+
+운이 다한 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel a little less lucky.
+
+운이 조금 줄어든 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You are weak. (Str -3)
+
+힘이 약하다. (힘 -3)
+%%%%
+#ko-verified: 0.35.0
+You are very weak. (Str -6)
+
+힘이 아주 약하다. (힘 -6)
+%%%%
+#ko-verified: 0.35.0
+You are dopey. (Int -3)
+
+멍청하다. (지능 -3)
+%%%%
+#ko-verified: 0.35.0
+You are very dopey. (Int -6)
+
+아주 멍청하다. (지능 -6)
+%%%%
+#ko-verified: 0.35.0
+You are clumsy. (Dex -3)
+
+서투르다. (민첩 -3)
+%%%%
+#ko-verified: 0.35.0
+You are very clumsy. (Dex -6)
+
+아주 서투르다. (민첩 -6)
+%%%%
+#ko-verified: 0.35.0
+Your attacks are a little less effective. (Slay -3)
+
+공격이 조금 덜 효과적이다. (Slay -3)
+%%%%
+#ko-verified: 0.35.0
+Your attacks are less effective. (Slay -5)
+
+공격이 덜 효과적이다. (Slay -5)
+%%%%
+#ko-verified: 0.35.0
+Your attacks are much less effective. (Slay -7)
+
+공격이 훨씬 덜 효과적이다. (Slay -7)
+%%%%
+#ko-verified: 0.35.0
+You feel meek.
+
+온순해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel even more meek.
+
+더욱 온순해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel meek as a lamb.
+
+어린 양처럼 온순해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel aggression return to you.
+
+공격성이 되돌아온 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel a little less meek.
+
+조금 덜 온순해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You are occasionally teleported next to monsters.
+
+가끔 괴물 옆으로 순간 이동된다.
+%%%%
+#ko-verified: 0.35.0
+You are often teleported next to monsters.
+
+자주 괴물 옆으로 순간 이동된다.
+%%%%
+#ko-verified: 0.35.0
+You feel weirdly uncertain.
+
+묘하게 불안정한 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel even more weirdly uncertain.
+
+더욱 묘하게 불안정한 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel stable.
+
+안정된 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Your health recovers twice as slowly from being drained.
+
+흡수당한 체력이 두 배 느리게 회복된다.
+%%%%
+#ko-verified: 0.35.0
+You begin to recover more slowly from draining effects.
+
+흡수 효과에서 더 느리게 회복하기 시작한다.
+%%%%
+#ko-verified: 0.35.0
+You recover from draining at a normal speed again.
+
+다시 보통 속도로 흡수 효과에서 회복한다.
+%%%%
+#ko-verified: 0.35.0
+You absorb twice as much mutagenic energy from being contaminated.
+
+오염되면 변이 에너지를 두 배로 흡수한다.
+%%%%
+#ko-verified: 0.35.0
+You feel more susceptible to contamination.
+
+오염에 더 민감해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel less susceptible to contamination.
+
+오염에 덜 민감해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You are strong-willed. (Will+)
+
+의지가 강하다. (Will+)
+%%%%
+#ko-verified: 0.35.0
+You are highly strong-willed. (Will++)
+
+의지가 아주 강하다. (Will++)
+%%%%
+#ko-verified: 0.35.0
+You are extremely strong-willed. (Will+++)
+
+의지가 엄청나게 강하다. (Will+++)
+%%%%
+#ko-verified: 0.35.0
+You feel more strong-willed.
+
+의지가 더 강해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel your will become almost unbreakable.
+
+의지가 거의 꺾이지 않을 것 같은 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You no longer feel strong-willed.
+
+더 이상 의지가 강하지 않은 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You move with supernatural speed. (Speed+)
+
+초자연적인 속도로 움직인다. (Speed+)
+%%%%
+#ko-verified: 0.35.0
+You move with supernatural speed. (Speed++)
+
+초자연적인 속도로 움직인다. (Speed++)
+%%%%
+#ko-verified: 0.35.0
+You move with supernatural speed. (Speed+++)
+
+초자연적인 속도로 움직인다. (Speed+++)
+%%%%
+#ko-verified: 0.35.0
+You feel quick.
+
+빨라진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel sluggish.
+
+굼떠진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You cover ground slowly.
+
+느리게 이동한다.
+%%%%
+#ko-verified: 0.35.0
+You cover ground very slowly.
+
+아주 느리게 이동한다.
+%%%%
+#ko-verified: 0.35.0
+You cover ground extremely slowly.
+
+엄청나게 느리게 이동한다.
+%%%%
+#ko-verified: 0.35.0
+You have supernaturally acute vision. (SInv)
+
+초자연적으로 시력이 예리하다. (SInv)
+%%%%
+#ko-verified: 0.35.0
+Your vision sharpens.
+
+시력이 예리해진다.
+%%%%
+#ko-verified: 0.35.0
+Your vision seems duller.
+
+시력이 둔해진 것 같다.
+%%%%
+#ko-verified: 0.35.0
+Armour fits poorly on your strangely shaped body.
+
+이상하게 생긴 몸에 갑옷이 잘 맞지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Your body twists and deforms.
+
+몸이 뒤틀리고 일그러진다.
+%%%%
+#ko-verified: 0.35.0
+Your body's shape seems more normal.
+
+몸의 모양이 조금 정상으로 돌아온 것 같다.
+%%%%
+#ko-verified: 0.35.0
+You can spit poison.
+
+독을 뱉을 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You can exhale a cloud of poison.
+
+독 구름을 내뿜을 수 있다.
+%%%%
+#ko-verified: 0.35.0
+There is a nasty taste in your mouth for a moment.
+
+잠깐 입안에 고약한 맛이 돈다.
+%%%%
+#ko-verified: 0.35.0
+You feel an ache in your throat.
+
+목이 아프다.
+%%%%
+#ko-verified: 0.35.0
+You occasionally shout uncontrollably at those who injure you.
+
+다치게 한 상대에게 가끔 참지 못하고 소리친다.
+%%%%
+#ko-verified: 0.35.0
+You frequently scream uncontrollably at those who injure you.
+
+다치게 한 상대에게 자주 참지 못하고 비명을 지른다.
+%%%%
+#ko-verified: 0.35.0
+You feel the urge to shout.
+
+소리치고 싶은 충동이 든다.
+%%%%
+#ko-verified: 0.35.0
+You feel a strong urge to scream.
+
+비명을 지르고 싶은 강한 충동이 든다.
+%%%%
+#ko-verified: 0.35.0
+Your urge to shout disappears.
+
+소리치고 싶은 충동이 사라진다.
+%%%%
+#ko-verified: 0.35.0
+Your urge to scream lessens.
+
+비명을 지르고 싶은 충동이 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+You possess an exceptional clarity of mind.
+
+정신이 유난히 맑다.
+%%%%
+#ko-verified: 0.35.0
+Your thoughts seem clearer.
+
+생각이 맑아진 것 같다.
+%%%%
+#ko-verified: 0.35.0
+Your thinking seems confused.
+
+생각이 혼란스러워진 것 같다.
+%%%%
+#ko-verified: 0.35.0
+Your body sometimes grows weak upon taking damage.
+
+피해를 입으면 가끔 몸이 약해진다.
+%%%%
+#ko-verified: 0.35.0
+Your body sometimes grows weak and slow upon taking damage.
+
+피해를 입으면 가끔 몸이 약해지고 느려진다.
+%%%%
+#ko-verified: 0.35.0
+You feel your constitution weaken.
+
+체질이 약해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel your constitution grow even weaker.
+
+체질이 더욱 약해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel your constitution return to normal.
+
+체질이 정상으로 돌아온 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel your constitution improve a little.
+
+체질이 조금 나아진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You are somewhat resistant to further mutation.
+
+추가 변이에 어느 정도 저항한다.
+%%%%
+#ko-verified: 0.35.0
+You are somewhat resistant to both further mutation and mutation removal.
+
+추가 변이와 변이 제거에 어느 정도 저항한다.
+%%%%
+#ko-verified: 0.35.0
+You are almost entirely resistant to further mutation and mutation removal.
+
+추가 변이와 변이 제거에 거의 완전히 저항한다.
+%%%%
+#ko-verified: 0.35.0
+You feel genetically stable.
+
+유전적으로 안정된 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel genetically immutable.
+
+유전적으로 변하지 않을 것 같은 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel genetically unstable.
+
+유전적으로 불안정한 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You have hidden genetic potential.
+
+숨겨진 유전적 잠재력이 있다.
+%%%%
+#ko-verified: 0.35.0
+You have great hidden genetic potential.
+
+숨겨진 유전적 잠재력이 크다.
+%%%%
+#ko-verified: 0.35.0
+You feel a hidden potential growing inside you.
+
+몸속에서 숨겨진 잠재력이 자라나는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Your hidden genetic potential grows.
+
+숨겨진 유전적 잠재력이 커진다.
+%%%%
+#ko-verified: 0.35.0
+You no longer feel a hidden potential within.
+
+더 이상 몸속에 숨겨진 잠재력이 느껴지지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Your hidden genetic potential wanes.
+
+숨겨진 유전적 잠재력이 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+You have hidden genetic defects.
+
+숨겨진 유전적 결함이 있다.
+%%%%
+#ko-verified: 0.35.0
+You have terrible hidden genetic defects.
+
+숨겨진 유전적 결함이 끔찍하다.
+%%%%
+#ko-verified: 0.35.0
+You feel a hidden malignance growing inside you.
+
+몸속에서 숨겨진 악성 변화가 자라나는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+The malignance inside you grows.
+
+몸속의 악성 변화가 커진다.
+%%%%
+#ko-verified: 0.35.0
+You no longer feel a malignance within.
+
+더 이상 몸속에 악성 변화가 느껴지지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Your genetic malignance weakens.
+
+유전적 악성 변화가 약해진다.
+%%%%
+#ko-verified: 0.35.0
+You are empowered by your non-innate mutations. (+
+
+타고나지 않은 변이로 힘을 얻는다. (+
+%%%%
+#ko-verified: 0.35.0
+Mutagenic power surges through your limbs.
+
+변이의 힘이 팔다리를 타고 솟구친다.
+%%%%
+#ko-verified: 0.35.0
+The mutagenic power surging through your limbs dissipates.
+
+팔다리를 타고 솟구치던 변이의 힘이 흩어진다.
+%%%%
+#ko-verified: 0.35.0
+You are frail. (-10% HP)
+
+허약하다. (HP -10%)
+%%%%
+#ko-verified: 0.35.0
+You are very frail. (-20% HP)
+
+아주 허약하다. (HP -20%)
+%%%%
+#ko-verified: 0.35.0
+You are extremely frail. (-30% HP)
+
+엄청나게 허약하다. (HP -30%)
+%%%%
+#ko-verified: 0.35.0
+You feel frail.
+
+허약해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel robust.
+
+튼튼해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You are robust. (+10% HP)
+
+튼튼하다. (HP +10%)
+%%%%
+#ko-verified: 0.35.0
+You are very robust. (+20% HP)
+
+아주 튼튼하다. (HP +20%)
+%%%%
+#ko-verified: 0.35.0
+You are extremely robust. (+30% HP)
+
+엄청나게 튼튼하다. (HP +30%)
+%%%%
+#ko-verified: 0.35.0
+You are resistant to unholy torment.
+
+사악한 고문에 저항한다.
+%%%%
+#ko-verified: 0.35.0
+You are immune to unholy pain and torment.
+
+사악한 고통과 고문에 면역이다.
+%%%%
+#ko-verified: 0.35.0
+You feel a strange anaesthesia.
+
+묘하게 감각이 무뎌진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel a very strange anaesthesia.
+
+아주 묘하게 감각이 무뎌진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You resist negative energy. (rN+)
+
+음에너지에 저항한다. (rN+)
+%%%%
+#ko-verified: 0.35.0
+You are quite resistant to negative energy. (rN++)
+
+음에너지에 꽤 강하다. (rN++)
+%%%%
+#ko-verified: 0.35.0
+You are immune to negative energy. (rN+++)
+
+음에너지에 면역이다. (rN+++)
+%%%%
+#ko-verified: 0.35.0
+You feel resistant to negative energy.
+
+음에너지에 저항이 생긴 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel more resistant to negative energy.
+
+음에너지에 더 강해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You are in touch with the powers of death.
+
+죽음의 힘과 맞닿아 있다.
+%%%%
+#ko-verified: 0.35.0
+You are strongly in touch with the powers of death.
+
+죽음의 힘과 깊이 맞닿아 있다.
+%%%%
+#ko-verified: 0.35.0
+You feel more in touch with the powers of death.
+
+죽음의 힘과 더 맞닿은 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Your magical flight helps you evade attacks. (EV +4)
+
+마법 비행 덕분에 공격을 피한다. (EV +4)
+%%%%
+#ko-verified: 0.35.0
+Your magical nature develops, letting you fly evasively.
+
+마법적 본성이 깨어나 공격을 피하며 날 수 있게 된다.
+%%%%
+#ko-verified: 0.35.0
+Your magical flight will help you evade attacks. (EV + 4)
+
+마법 비행 덕분에 공격을 피하게 될 것이다. (EV + 4)
+%%%%
+#ko-verified: 0.35.0
+You can magically evade attacks while moving or waiting.
+
+움직이거나 기다리는 동안 마법으로 공격을 피할 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You can wield a second weapon in your off-hand.
+
+보조 손에 두 번째 무기를 들 수 있다.
+%%%%
+#ko-verified: 0.35.0
+It takes a long time for you to wield or remove held weapons.
+
+손에 든 무기를 들거나 내려놓는 데 오래 걸린다.
+%%%%
+#ko-verified: 0.35.0
+You sometimes pull newly seen creatures towards you.
+
+새로 본 생물을 가끔 끌어당긴다.
+%%%%
+#ko-verified: 0.35.0
+You frequently pull newly seen creatures towards you.
+
+새로 본 생물을 자주 끌어당긴다.
+%%%%
+#ko-verified: 0.35.0
+You feel strangely attractive.
+
+묘하게 끌어당기는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel even more attractive.
+
+더욱 끌어당기는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel less attractive.
+
+덜 끌어당기는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel a little less attractive.
+
+조금 덜 끌어당기는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Your first few attacks do less damage.
+
+처음 몇 번의 공격은 피해가 적다.
+%%%%
+#ko-verified: 0.35.0
+You cannot equip rings or amulets.
+
+반지나 목걸이를 착용할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can hurl damnation.
+
+저주를 내던질 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You smell a hint of brimstone.
+
+희미하게 유황 냄새가 난다.
+%%%%
+#ko-verified: 0.35.0
+You have a pair of small horns on your head.
+
+머리에 작은 뿔 한 쌍이 있다.
+%%%%
+#ko-verified: 0.35.0
+You have a pair of horns on your head.
+
+머리에 뿔 한 쌍이 있다.
+%%%%
+#ko-verified: 0.35.0
+You have a pair of large horns on your head.
+
+머리에 큰 뿔 한 쌍이 있다.
+%%%%
+#ko-verified: 0.35.0
+A pair of horns grows on your head!
+
+머리에 뿔 한 쌍이 돋아난다!
+%%%%
+#ko-verified: 0.35.0
+The horns on your head grow some more.
+
+머리의 뿔이 조금 더 자란다.
+%%%%
+#ko-verified: 0.35.0
+The horns on your head shrink away.
+
+머리의 뿔이 줄어들어 사라진다.
+%%%%
+#ko-verified: 0.35.0
+The horns on your head shrink a bit.
+
+머리의 뿔이 조금 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+You have a beak for a mouth.
+
+입이 부리로 되어 있다.
+%%%%
+#ko-verified: 0.35.0
+Your mouth lengthens and hardens into a beak!
+
+입이 길어지고 단단해져 부리가 된다!
+%%%%
+#ko-verified: 0.35.0
+Your beak shortens and softens into a mouth.
+
+부리가 짧아지고 부드러워져 입이 된다.
+%%%%
+#ko-verified: 0.35.0
+You have sharp fingernails.
+
+손톱이 날카롭다.
+%%%%
+#ko-verified: 0.35.0
+You have very sharp fingernails.
+
+손톱이 아주 날카롭다.
+%%%%
+#ko-verified: 0.35.0
+You have claws for hands.
+
+손이 발톱으로 되어 있다.
+%%%%
+#ko-verified: 0.35.0
+Your fingernails lengthen.
+
+손톱이 길어진다.
+%%%%
+#ko-verified: 0.35.0
+Your fingernails sharpen.
+
+손톱이 날카로워진다.
+%%%%
+#ko-verified: 0.35.0
+Your hands twist into claws.
+
+손이 뒤틀려 발톱이 된다.
+%%%%
+#ko-verified: 0.35.0
+Your fingernails shrink to normal size.
+
+손톱이 보통 크기로 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+Your fingernails look duller.
+
+손톱이 무뎌진 것 같다.
+%%%%
+#ko-verified: 0.35.0
+Your hands feel fleshier.
+
+손이 살집이 붙은 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You have very sharp teeth.
+
+이빨이 아주 날카롭다.
+%%%%
+#ko-verified: 0.35.0
+You have extremely sharp teeth.
+
+이빨이 엄청나게 날카롭다.
+%%%%
+#ko-verified: 0.35.0
+You have razor-sharp teeth.
+
+이빨이 면도날처럼 날카롭다.
+%%%%
+#ko-verified: 0.35.0
+Your teeth lengthen and sharpen.
+
+이빨이 길어지고 날카로워진다.
+%%%%
+#ko-verified: 0.35.0
+Your teeth lengthen and sharpen some more.
+
+이빨이 조금 더 길어지고 날카로워진다.
+%%%%
+#ko-verified: 0.35.0
+Your teeth grow very long and razor-sharp.
+
+이빨이 아주 길어지고 면도날처럼 날카로워진다.
+%%%%
+#ko-verified: 0.35.0
+Your teeth shrink to normal size.
+
+이빨이 보통 크기로 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+Your teeth shrink and become duller.
+
+이빨이 줄어들고 무뎌진다.
+%%%%
+#ko-verified: 0.35.0
+You have large cloven feet.
+
+발이 크고 갈라져 있다.
+%%%%
+#ko-verified: 0.35.0
+You have hoof-like feet.
+
+발이 발굽처럼 생겼다.
+%%%%
+#ko-verified: 0.35.0
+You have hooves in place of feet.
+
+발 대신 발굽이 있다.
+%%%%
+#ko-verified: 0.35.0
+Your feet thicken and deform.
+
+발이 두꺼워지고 일그러진다.
+%%%%
+#ko-verified: 0.35.0
+Your feet have mutated into hooves.
+
+발이 발굽으로 변했다.
+%%%%
+#ko-verified: 0.35.0
+Your hooves expand and flesh out into feet!
+
+발굽이 넓어지고 살이 붙어 발이 된다!
+%%%%
+#ko-verified: 0.35.0
+Your hooves look more like feet.
+
+발굽이 조금 더 발처럼 보인다.
+%%%%
+#ko-verified: 0.35.0
+You have a pair of small antennae on your head.
+
+머리에 작은 더듬이 한 쌍이 있다.
+%%%%
+#ko-verified: 0.35.0
+You have a pair of antennae on your head.
+
+머리에 더듬이 한 쌍이 있다.
+%%%%
+#ko-verified: 0.35.0
+You have a pair of large antennae on your head. (SInv)
+
+머리에 큰 더듬이 한 쌍이 있다. (SInv)
+%%%%
+#ko-verified: 0.35.0
+A pair of antennae grows on your head!
+
+머리에 더듬이 한 쌍이 돋아난다!
+%%%%
+#ko-verified: 0.35.0
+The antennae on your head grow some more.
+
+머리의 더듬이가 조금 더 자란다.
+%%%%
+#ko-verified: 0.35.0
+The antennae on your head shrink away.
+
+머리의 더듬이가 줄어들어 사라진다.
+%%%%
+#ko-verified: 0.35.0
+The antennae on your head shrink a bit.
+
+머리의 더듬이가 조금 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+You have sharp toenails.
+
+발톱이 날카롭다.
+%%%%
+#ko-verified: 0.35.0
+You have razor-sharp toenails.
+
+발톱이 면도날처럼 날카롭다.
+%%%%
+#ko-verified: 0.35.0
+You have claws for feet.
+
+발이 갈퀴발로 되어 있다.
+%%%%
+#ko-verified: 0.35.0
+Your toenails lengthen and sharpen.
+
+발톱이 길어지고 날카로워진다.
+%%%%
+#ko-verified: 0.35.0
+Your feet stretch into talons.
+
+발이 늘어나 갈퀴발이 된다.
+%%%%
+#ko-verified: 0.35.0
+Your talons dull and shrink into feet.
+
+갈퀴발이 무뎌지고 줄어들어 발이 된다.
+%%%%
+#ko-verified: 0.35.0
+Your talons look more like feet.
+
+갈퀴발이 조금 더 발처럼 보인다.
+%%%%
+#ko-verified: 0.35.0
+One of your tentacles bears a spike.
+
+촉수 하나에 가시가 있다.
+%%%%
+#ko-verified: 0.35.0
+One of your tentacles bears a nasty spike.
+
+촉수 하나에 고약한 가시가 있다.
+%%%%
+#ko-verified: 0.35.0
+One of your tentacles bears a large vicious spike.
+
+촉수 하나에 크고 사나운 가시가 있다.
+%%%%
+#ko-verified: 0.35.0
+One of your lower tentacles grows a sharp spike.
+
+아래쪽 촉수 하나에 날카로운 가시가 돋는다.
+%%%%
+#ko-verified: 0.35.0
+Your tentacle spike grows bigger.
+
+촉수 가시가 커진다.
+%%%%
+#ko-verified: 0.35.0
+Your tentacle spike grows even bigger.
+
+촉수 가시가 더욱 커진다.
+%%%%
+#ko-verified: 0.35.0
+Your tentacle spike disappears.
+
+촉수 가시가 사라진다.
+%%%%
+#ko-verified: 0.35.0
+Your tentacle spike becomes smaller.
+
+촉수 가시가 작아진다.
+%%%%
+#ko-verified: 0.35.0
+Your tentacle spike recedes somewhat.
+
+촉수 가시가 조금 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+Your snake-like lower body moves slowly.
+
+뱀 같은 하반신이 느리게 움직인다.
+%%%%
+#ko-verified: 0.35.0
+Your snake-like lower body moves slowly, but can constrict enemies.
+
+뱀 같은 하반신이 느리게 움직이지만, 적을 조일 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Your lower body turns into a snake tail.
+
+하반신이 뱀 꼬리로 변한다.
+%%%%
+#ko-verified: 0.35.0
+Your tail grows strong enough to constrict your enemies.
+
+꼬리가 적을 조일 만큼 강해진다.
+%%%%
+#ko-verified: 0.35.0
+Your lower body returns to normal.
+
+하반신이 정상으로 돌아온다.
+%%%%
+#ko-verified: 0.35.0
+Your snake tail weakens and can no longer constrict your enemies.
+
+뱀 꼬리가 약해져 더 이상 적을 조일 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Your tail will grow strong enough to constrict your foes.
+
+꼬리가 적을 조일 만큼 강해질 것이다.
+%%%%
+#ko-verified: 0.35.0
+Your tail ends in a venomous barb.
+
+꼬리 끝에 독가시가 있다.
+%%%%
+#ko-verified: 0.35.0
+Your tail ends in a sharp venomous barb.
+
+꼬리 끝에 날카로운 독가시가 있다.
+%%%%
+#ko-verified: 0.35.0
+Your tail ends in a wickedly sharp and venomous barb.
+
+꼬리 끝에 사악하게 날카로운 독가시가 있다.
+%%%%
+#ko-verified: 0.35.0
+A venomous barb forms on the end of your tail.
+
+꼬리 끝에 독가시가 생긴다.
+%%%%
+#ko-verified: 0.35.0
+The barb on your tail looks sharper.
+
+꼬리의 가시가 더 날카로워 보인다.
+%%%%
+#ko-verified: 0.35.0
+The barb on your tail looks very sharp.
+
+꼬리의 가시가 아주 날카로워 보인다.
+%%%%
+#ko-verified: 0.35.0
+The barb on your tail disappears.
+
+꼬리의 가시가 사라진다.
+%%%%
+#ko-verified: 0.35.0
+The barb on your tail seems less sharp.
+
+꼬리의 가시가 덜 날카로워 보인다.
+%%%%
+#ko-verified: 0.35.0
+Your large and strong wings let you fly.
+
+크고 튼튼한 날개로 날 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Your wings grow larger and stronger.
+
+날개가 더 크고 튼튼해진다.
+%%%%
+#ko-verified: 0.35.0
+Your wings shrivel and weaken.
+
+날개가 쪼그라들고 약해진다.
+%%%%
+#ko-verified: 0.35.0
+You can hop short distances, but move slowly.
+
+짧은 거리를 도약할 수 있지만, 느리게 움직인다.
+%%%%
+#ko-verified: 0.35.0
+You can hop long distances, but move slowly.
+
+먼 거리를 도약할 수 있지만, 느리게 움직인다.
+%%%%
+#ko-verified: 0.35.0
+Your legs feel stronger.
+
+다리가 더 튼튼해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You have an armoured tail.
+
+갑옷 같은 꼬리가 있다.
+%%%%
+#ko-verified: 0.35.0
+You have a heavy armoured tail.
+
+무거운 갑옷 같은 꼬리가 있다.
+%%%%
+#ko-verified: 0.35.0
+You stampede swiftly towards enemies and can push them backward.
+
+적을 향해 빠르게 돌진하며 밀쳐 낼 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You become able to stampede towards enemies.
+
+적을 향해 돌진할 수 있게 된다.
+%%%%
+#ko-verified: 0.35.0
+Your stampede becomes supported by the winds.
+
+돌진에 바람의 힘이 실린다.
+%%%%
+#ko-verified: 0.35.0
+You can no longer stampede toward enemies.
+
+더 이상 적을 향해 돌진할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+One of the Four Winds will empower you as you Stampede.
+
+돌진할 때 네 바람 가운데 하나가 힘을 실어 줄 것이다.
+%%%%
+#ko-verified: 0.35.0
+You are covered in fur. (AC +1)
+
+털로 덮여 있다. (AC +1)
+%%%%
+#ko-verified: 0.35.0
+You are covered in thick fur. (AC +2)
+
+두꺼운 털로 덮여 있다. (AC +2)
+%%%%
+#ko-verified: 0.35.0
+Your thick and shaggy fur keeps you warm. (AC +3, rC+)
+
+두껍고 덥수룩한 털이 몸을 따뜻하게 해 준다. (AC +3, rC+)
+%%%%
+#ko-verified: 0.35.0
+Fur sprouts all over your body.
+
+온몸에 털이 돋아난다.
+%%%%
+#ko-verified: 0.35.0
+Your fur grows into a thick mane.
+
+털이 두꺼운 갈기로 자란다.
+%%%%
+#ko-verified: 0.35.0
+Your thick fur grows shaggy and warm.
+
+두꺼운 털이 덥수룩하고 따뜻해진다.
+%%%%
+#ko-verified: 0.35.0
+You shed all your fur.
+
+털이 모두 빠진다.
+%%%%
+#ko-verified: 0.35.0
+Your thick fur recedes somewhat.
+
+두꺼운 털이 조금 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+Your shaggy fur recedes somewhat.
+
+덥수룩한 털이 조금 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+Your shaggy fur will keep you warm. (AC + 3, rC+)
+
+덥수룩한 털이 몸을 따뜻하게 해 줄 것이다. (AC + 3, rC+)
+%%%%
+#ko-verified: 0.35.0
+high MP
+
+높은 MP
+%%%%
+#ko-verified: 0.35.0
+You have an increased reservoir of magic. (+10% MP)
+
+마력 저장량이 늘었다. (MP +10%)
+%%%%
+#ko-verified: 0.35.0
+You have a considerably increased reservoir of magic. (+20% MP)
+
+마력 저장량이 꽤 늘었다. (MP +20%)
+%%%%
+#ko-verified: 0.35.0
+You have a greatly increased reservoir of magic. (+30% MP)
+
+마력 저장량이 크게 늘었다. (MP +30%)
+%%%%
+#ko-verified: 0.35.0
+You feel more energetic.
+
+기운이 넘치는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel less energetic.
+
+기운이 빠지는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+low MP
+
+낮은 MP
+%%%%
+#ko-verified: 0.35.0
+Your magical capacity is low. (-10% MP)
+
+마력 용량이 적다. (MP -10%)
+%%%%
+#ko-verified: 0.35.0
+Your magical capacity is very low. (-20% MP)
+
+마력 용량이 아주 적다. (MP -20%)
+%%%%
+#ko-verified: 0.35.0
+Your magical capacity is extremely low. (-30% MP)
+
+마력 용량이 엄청나게 적다. (MP -30%)
+%%%%
+#ko-verified: 0.35.0
+Your spells are a little harder to cast, but a little more powerful.
+
+주문을 쓰기가 조금 어렵지만, 조금 더 강력하다.
+%%%%
+#ko-verified: 0.35.0
+Your spells are harder to cast, but more powerful.
+
+주문을 쓰기가 어렵지만, 더 강력하다.
+%%%%
+#ko-verified: 0.35.0
+Your spells are much harder to cast, but much more powerful.
+
+주문을 쓰기가 훨씬 어렵지만, 훨씬 더 강력하다.
+%%%%
+#ko-verified: 0.35.0
+You feel less in control of your magic.
+
+마법을 덜 다스리는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel your magical power running wild!
+
+마력이 날뛰는 느낌이다!
+%%%%
+#ko-verified: 0.35.0
+You regain control of your magic.
+
+마법을 다시 다스리게 된다.
+%%%%
+#ko-verified: 0.35.0
+You feel more in control of your magic.
+
+마법을 더 잘 다스리는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Your spells are a little easier to cast, but a little less powerful.
+
+주문을 쓰기가 조금 쉽지만, 조금 덜 강력하다.
+%%%%
+#ko-verified: 0.35.0
+Your spells are easier to cast, but less powerful.
+
+주문을 쓰기가 쉽지만, 덜 강력하다.
+%%%%
+#ko-verified: 0.35.0
+Your spells are much easier to cast, but much less powerful.
+
+주문을 쓰기가 훨씬 쉽지만, 훨씬 덜 강력하다.
+%%%%
+#ko-verified: 0.35.0
+Your connection to magic feels subdued.
+
+마법과의 연결이 가라앉은 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Your connection to magic feels more subdued.
+
+마법과의 연결이 더 가라앉은 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Your connection to magic feels nearly dormant.
+
+마법과의 연결이 거의 잠든 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Your magic regains its normal vibrancy.
+
+마법이 원래의 활기를 되찾는다.
+%%%%
+#ko-verified: 0.35.0
+Your connection to magic feels less subdued.
+
+마법과의 연결이 덜 가라앉은 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Spells you cast cost 1 less MP (to a minimum of 1).
+
+주문을 쓸 때 MP가 1 덜 든다 (최소 1).
+%%%%
+#ko-verified: 0.35.0
+Spells you cast cost 2 less MP (to a minimum of 1).
+
+주문을 쓸 때 MP가 2 덜 든다 (최소 1).
+%%%%
+#ko-verified: 0.35.0
+You gain a new grip on the flow of your magic.
+
+마력의 흐름을 새로 붙잡는다.
+%%%%
+#ko-verified: 0.35.0
+Your grip strengthens on the flow of your magic.
+
+마력의 흐름을 더 단단히 붙잡는다.
+%%%%
+#ko-verified: 0.35.0
+The flow of your magic slips from your grasp.
+
+마력의 흐름이 손아귀에서 빠져나간다.
+%%%%
+#ko-verified: 0.35.0
+The flow of your magic starts slipping from your grasp.
+
+마력의 흐름이 손아귀에서 빠져나가기 시작한다.
+%%%%
+#ko-verified: 0.35.0
+A shield forms around you when casting spells or using Invocations. (SH +7)
+
+주문을 쓰거나 기원술을 쓰면 주위에 방패가 생긴다. (SH +7)
+%%%%
+#ko-verified: 0.35.0
+Ambient excess energy starts collecting around you.
+
+주위에 남는 기운이 모이기 시작한다.
+%%%%
+#ko-verified: 0.35.0
+The ambient excess energy around you dissipates.
+
+주위의 남는 기운이 흩어진다.
+%%%%
+#ko-verified: 0.35.0
+Your blood hastes a few of your allies when you are sufficiently damaged.
+
+충분히 다치면 피가 동료 몇에게 가속을 건다.
+%%%%
+#ko-verified: 0.35.0
+Your blood hastes several of your allies when you are sufficiently damaged.
+
+충분히 다치면 피가 여러 동료에게 가속을 건다.
+%%%%
+#ko-verified: 0.35.0
+The flow of your blood desyncs from the flow of time itself.
+
+피의 흐름이 시간의 흐름과 어긋난다.
+%%%%
+#ko-verified: 0.35.0
+The flow of your blood has become unstuck from time.
+
+피의 흐름이 시간에서 떨어져 나왔다.
+%%%%
+#ko-verified: 0.35.0
+Your blood flow once more matches the normal passage of time.
+
+피의 흐름이 다시 보통의 시간 흐름과 맞는다.
+%%%%
+#ko-verified: 0.35.0
+Your blood flow starts aligning itself with the normal passage of time.
+
+피의 흐름이 보통의 시간 흐름에 맞춰지기 시작한다.
+%%%%
+#ko-verified: 0.35.0
+Spells you cast may paralyse adjacent enemies.
+
+쓴 주문이 인접한 적을 마비시킬 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Spells you cast may paralyse nearby enemies.
+
+쓴 주문이 근처의 적을 마비시킬 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Spells you cast and wands you use may paralyse nearby enemies.
+
+쓴 주문과 쓴 마법봉이 근처의 적을 마비시킬 수 있다.
+%%%%
+#ko-verified: 0.35.0
+A menacing aura infuses your magic.
+
+위협적인 기운이 마법에 스며든다.
+%%%%
+#ko-verified: 0.35.0
+Your magic grows more menacing.
+
+마법이 더 위협적으로 변한다.
+%%%%
+#ko-verified: 0.35.0
+Your wands become infused with your menacing aura.
+
+마법봉에 위협적인 기운이 스며든다.
+%%%%
+#ko-verified: 0.35.0
+You shall have no god before yourself.
+
+너 자신 외에 다른 신은 없을지어다.
+%%%%
+#ko-verified: 0.35.0
+You feel forlorn.
+
+쓸쓸한 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel more spiritual.
+
+더 영적인 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You passively map the area around you.
+
+주변 지형을 저절로 파악한다.
+%%%%
+#ko-verified: 0.35.0
+You passively map a large area around you.
+
+넓은 주변 지형을 저절로 파악한다.
+%%%%
+#ko-verified: 0.35.0
+You feel a strange attunement to the structure of the dungeons.
+
+던전의 구조와 묘하게 이어진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Your attunement to dungeon structure grows further.
+
+던전 구조와의 연결이 더 깊어진다.
+%%%%
+#ko-verified: 0.35.0
+You feel slightly disoriented.
+
+조금 방향 감각을 잃은 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+A meltable icy envelope protects you from harm. (AC +
+
+녹을 수 있는 얼음 막이 해로부터 지켜 준다. (AC +
+%%%%
+#ko-verified: 0.35.0
+A thick, meltable icy envelope protects you from harm. (AC +
+
+녹을 수 있는 두꺼운 얼음 막이 해로부터 지켜 준다. (AC +
+%%%%
+#ko-verified: 0.35.0
+An icy envelope takes form around you.
+
+주위에 얼음 막이 생긴다.
+%%%%
+#ko-verified: 0.35.0
+Your icy envelope grows thicker.
+
+얼음 막이 두꺼워진다.
+%%%%
+#ko-verified: 0.35.0
+A meltable shield of frost defends you. (SH +
+
+녹을 수 있는 서리 방패가 지켜 준다. (SH +
+%%%%
+#ko-verified: 0.35.0
+Frost condenses into a shield before you.
+
+서리가 앞에 엉겨 방패가 된다.
+%%%%
+#ko-verified: 0.35.0
+A frigid envelope surrounds you and freezes all who hurt you.
+
+차가운 막이 몸을 감싸 해치는 자를 모두 얼린다.
+%%%%
+#ko-verified: 0.35.0
+Your skin feels very cold.
+
+피부가 아주 차갑게 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+Your skin warms up.
+
+피부가 따뜻해진다.
+%%%%
+#ko-verified: 0.35.0
+You are slightly more attuned to the shadows.
+
+그림자와 조금 더 이어져 있다.
+%%%%
+#ko-verified: 0.35.0
+You are significantly more attuned to the shadows.
+
+그림자와 훨씬 더 이어져 있다.
+%%%%
+#ko-verified: 0.35.0
+You are completely attuned to the shadows.
+
+그림자와 완전히 이어져 있다.
+%%%%
+#ko-verified: 0.35.0
+You slip into the darkness of the dungeon.
+
+던전의 어둠 속으로 스며든다.
+%%%%
+#ko-verified: 0.35.0
+You slip further into the darkness.
+
+어둠 속으로 더 깊이 스며든다.
+%%%%
+#ko-verified: 0.35.0
+You are surrounded by darkness.
+
+어둠에 둘러싸여 있다.
+%%%%
+#ko-verified: 0.35.0
+Your affinity for the darkness vanishes.
+
+어둠과의 친화력이 사라진다.
+%%%%
+#ko-verified: 0.35.0
+Your affinity for the darkness weakens.
+
+어둠과의 친화력이 약해진다.
+%%%%
+#ko-verified: 0.35.0
+You are partially covered in sharp spines.
+
+몸 일부가 날카로운 가시로 덮여 있다.
+%%%%
+#ko-verified: 0.35.0
+You are mostly covered in sharp spines.
+
+몸 대부분이 날카로운 가시로 덮여 있다.
+%%%%
+#ko-verified: 0.35.0
+You are completely covered in sharp spines.
+
+온몸이 날카로운 가시로 덮여 있다.
+%%%%
+#ko-verified: 0.35.0
+Sharp spines emerge from parts of your body.
+
+몸 군데군데에서 날카로운 가시가 돋는다.
+%%%%
+#ko-verified: 0.35.0
+Sharp spines emerge from more of your body.
+
+몸 더 많은 곳에서 날카로운 가시가 돋는다.
+%%%%
+#ko-verified: 0.35.0
+Sharp spines emerge from your entire body.
+
+온몸에서 날카로운 가시가 돋는다.
+%%%%
+#ko-verified: 0.35.0
+Your sharp spines disappear entirely.
+
+날카로운 가시가 완전히 사라진다.
+%%%%
+#ko-verified: 0.35.0
+Your sharp spines retract somewhat.
+
+날카로운 가시가 조금 들어간다.
+%%%%
+#ko-verified: 0.35.0
+You regenerate a little health from kills.
+
+적을 죽이면 체력을 조금 재생한다.
+%%%%
+#ko-verified: 0.35.0
+You regenerate health from kills.
+
+적을 죽이면 체력을 재생한다.
+%%%%
+#ko-verified: 0.35.0
+You regenerate a lot of health from kills.
+
+적을 죽이면 체력을 많이 재생한다.
+%%%%
+#ko-verified: 0.35.0
+A wave of death washes over you.
+
+죽음의 물결이 몸을 휩쓴다.
+%%%%
+#ko-verified: 0.35.0
+The wave of death grows in power.
+
+죽음의 물결이 더 강해진다.
+%%%%
+#ko-verified: 0.35.0
+Your control of surrounding life forces is gone.
+
+주변 생명력을 다스리던 힘이 사라졌다.
+%%%%
+#ko-verified: 0.35.0
+Your control of surrounding life forces weakens.
+
+주변 생명력을 다스리던 힘이 약해진다.
+%%%%
+#ko-verified: 0.35.0
+You sometimes gain a little power by taking damage.
+
+피해를 입으면 가끔 힘을 조금 얻는다.
+%%%%
+#ko-verified: 0.35.0
+You sometimes gain power by taking damage.
+
+피해를 입으면 가끔 힘을 얻는다.
+%%%%
+#ko-verified: 0.35.0
+You are powered by pain.
+
+고통이 힘이 된다.
+%%%%
+#ko-verified: 0.35.0
+You feel energised by your suffering.
+
+고통이 기운을 북돋는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel even more energised by your suffering.
+
+고통이 기운을 더욱 북돋는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel completely energised by your suffering.
+
+고통이 기운을 한껏 북돋는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Your magical and physical power is slightly enhanced at high health.
+
+체력이 높을 때 마법과 신체의 힘이 조금 강해진다.
+%%%%
+#ko-verified: 0.35.0
+Your magical and physical power is enhanced at high health.
+
+체력이 높을 때 마법과 신체의 힘이 강해진다.
+%%%%
+#ko-verified: 0.35.0
+Your magical and physical power is greatly enhanced at high health.
+
+체력이 높을 때 마법과 신체의 힘이 크게 강해진다.
+%%%%
+#ko-verified: 0.35.0
+You feel power flowing into your body.
+
+몸속으로 힘이 흘러드는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel power rushing into your body.
+
+몸속으로 힘이 밀려드는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel saturated with power.
+
+힘이 가득 찬 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+When hurt, damage is shared between your health and your magic reserves.
+
+다치면 피해가 체력과 마력에 나뉘어 들어간다.
+%%%%
+#ko-verified: 0.35.0
+You feel your magical essence form a protective shroud around your flesh.
+
+마력의 정수가 살을 감싸는 보호막이 되는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Your magic begins to regenerate rapidly.
+
+마력이 빠르게 재생하기 시작한다.
+%%%%
+#ko-verified: 0.35.0
+When low on magic, you restore magic in place of health.
+
+마력이 부족하면 체력 대신 마력을 회복한다.
+%%%%
+#ko-verified: 0.35.0
+You feel your life force and your magical essence meld.
+
+생명력과 마력의 정수가 하나로 녹아드는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Your rubbery body absorbs attacks. (AC +1, EV +1)
+
+고무 같은 몸이 공격을 흡수한다. (AC +1, EV +1)
+%%%%
+#ko-verified: 0.35.0
+Your pliable body absorbs attacks. (AC +2, EV +2)
+
+유연한 몸이 공격을 흡수한다. (AC +2, EV +2)
+%%%%
+#ko-verified: 0.35.0
+Your gelatinous body deflects attacks. (AC +3, EV +3)
+
+젤라틴 같은 몸이 공격을 튕겨 낸다. (AC +3, EV +3)
+%%%%
+#ko-verified: 0.35.0
+Your body becomes stretchy.
+
+몸이 늘어나게 된다.
+%%%%
+#ko-verified: 0.35.0
+Your body becomes more malleable.
+
+몸이 더 말랑해진다.
+%%%%
+#ko-verified: 0.35.0
+Your body becomes viscous.
+
+몸이 끈적해진다.
+%%%%
+#ko-verified: 0.35.0
+Your body returns to its normal consistency.
+
+몸이 원래의 상태로 돌아온다.
+%%%%
+#ko-verified: 0.35.0
+Your body becomes less malleable.
+
+몸이 덜 말랑해진다.
+%%%%
+#ko-verified: 0.35.0
+Your body becomes less viscous.
+
+몸이 덜 끈적해진다.
+%%%%
+#ko-verified: 0.35.0
+Your body has grown eyes which may confuse attackers. (Acc +3)
+
+몸에 눈이 돋아나 공격자를 헷갈리게 할 수 있다. (Acc +3)
+%%%%
+#ko-verified: 0.35.0
+Your body has grown many eyes which may confuse attackers. (Acc +5)
+
+몸에 눈이 많이 돋아나 공격자를 헷갈리게 할 수 있다. (Acc +5)
+%%%%
+#ko-verified: 0.35.0
+Your body is covered in eyes which may confuse attackers. (Acc +7, SInv)
+
+몸이 눈으로 뒤덮여 공격자를 헷갈리게 할 수 있다. (Acc +7, SInv)
+%%%%
+#ko-verified: 0.35.0
+Eyeballs grow over part of your body.
+
+몸 일부에 눈알이 돋아난다.
+%%%%
+#ko-verified: 0.35.0
+Eyeballs cover a large portion of your body.
+
+몸 대부분을 눈알이 뒤덮는다.
+%%%%
+#ko-verified: 0.35.0
+Eyeballs cover you completely.
+
+온몸을 눈알이 뒤덮는다.
+%%%%
+#ko-verified: 0.35.0
+The eyeballs on your body disappear.
+
+몸의 눈알이 사라진다.
+%%%%
+#ko-verified: 0.35.0
+The eyeballs on your body recede somewhat.
+
+몸의 눈알이 조금 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+Your translucent skin slightly reduces your foes' accuracy. (Stealth+)
+
+반투명한 피부가 적의 명중률을 조금 떨어뜨린다. (Stealth+)
+%%%%
+#ko-verified: 0.35.0
+Your translucent skin reduces your foes' accuracy. (Stealth+)
+
+반투명한 피부가 적의 명중률을 떨어뜨린다. (Stealth+)
+%%%%
+#ko-verified: 0.35.0
+Your transparent skin significantly reduces your foes' accuracy. (Stealth+)
+
+투명한 피부가 적의 명중률을 크게 떨어뜨린다. (Stealth+)
+%%%%
+#ko-verified: 0.35.0
+Your skin becomes partially translucent.
+
+피부가 조금 반투명해진다.
+%%%%
+#ko-verified: 0.35.0
+Your skin becomes more translucent.
+
+피부가 더 반투명해진다.
+%%%%
+#ko-verified: 0.35.0
+Your skin becomes completely transparent.
+
+피부가 완전히 투명해진다.
+%%%%
+#ko-verified: 0.35.0
+Your skin returns to its normal opacity.
+
+피부가 원래대로 불투명해진다.
+%%%%
+#ko-verified: 0.35.0
+Your skin's translucency fades.
+
+피부의 반투명함이 옅어진다.
+%%%%
+#ko-verified: 0.35.0
+Your skin's transparency fades.
+
+피부의 투명함이 옅어진다.
+%%%%
+#ko-verified: 0.35.0
+Armour fits poorly on your pseudopods.
+
+위족에 갑옷이 잘 맞지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Armour fits poorly on your large pseudopods.
+
+큰 위족에 갑옷이 잘 맞지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Armour fits poorly on your massive pseudopods.
+
+거대한 위족에 갑옷이 잘 맞지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Pseudopods emerge from your body.
+
+몸에서 위족이 뻗어 나온다.
+%%%%
+#ko-verified: 0.35.0
+Your pseudopods grow in size.
+
+위족이 커진다.
+%%%%
+#ko-verified: 0.35.0
+Your pseudopods retract into your body.
+
+위족이 몸속으로 들어간다.
+%%%%
+#ko-verified: 0.35.0
+Your pseudopods become smaller.
+
+위족이 작아진다.
+%%%%
+#ko-verified: 0.35.0
+You have acidic saliva.
+
+침이 산성이다.
+%%%%
+#ko-verified: 0.35.0
+Acid begins to drip from your mouth.
+
+입에서 산이 떨어지기 시작한다.
+%%%%
+#ko-verified: 0.35.0
+Your mouth feels dry.
+
+입이 마른 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+A fragile, slimy shroud covers you, deflecting attacks.
+
+연약하고 끈적한 막이 몸을 감싸 공격을 튕겨 낸다.
+%%%%
+#ko-verified: 0.35.0
+A thin film of slime covers your body.
+
+얇은 점액 막이 몸을 덮는다.
+%%%%
+#ko-verified: 0.35.0
+Your film of slime dries up.
+
+점액 막이 말라 버린다.
+%%%%
+#ko-verified: 0.35.0
+Your bite disrupts and absorbs the magic of your enemies.
+
+물어뜯기가 적의 마법을 교란하고 흡수한다.
+%%%%
+#ko-verified: 0.35.0
+You feel a sudden thirst for magic.
+
+갑자기 마법에 목마른 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Your magical appetite wanes.
+
+마법에 대한 식욕이 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+Your metabolism doubles the duration of potion status effects.
+
+신진대사 덕분에 물약의 상태 효과가 두 배로 오래간다.
+%%%%
+#ko-verified: 0.35.0
+Your body churns, leaving you strangely parched.
+
+몸속이 요동치더니 묘하게 목이 탄다.
+%%%%
+#ko-verified: 0.35.0
+Your body churns, leaving you strangely quenched.
+
+몸속이 요동치더니 묘하게 갈증이 풀린다.
+%%%%
+#ko-verified: 0.35.0
+Potions are less effective at restoring your health.
+
+물약으로 체력이 덜 회복된다.
+%%%%
+#ko-verified: 0.35.0
+Potions cannot restore your health.
+
+물약으로 체력을 회복할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Your system partially rejects the healing effects of potions.
+
+몸이 물약의 회복 효과를 일부 거부한다.
+%%%%
+#ko-verified: 0.35.0
+Your system completely rejects the healing effects of potions.
+
+몸이 물약의 회복 효과를 완전히 거부한다.
+%%%%
+#ko-verified: 0.35.0
+Your system completely accepts the healing effects of potions.
+
+몸이 물약의 회복 효과를 완전히 받아들인다.
+%%%%
+#ko-verified: 0.35.0
+Your system partly accepts the healing effects of potions.
+
+몸이 물약의 회복 효과를 일부 받아들인다.
+%%%%
+#ko-verified: 0.35.0
+Your SH is halved, but you deal more damage with two-handed weapons.
+
+SH가 반으로 줄지만, 양손 무기로 피해를 더 준다.
+%%%%
+#ko-verified: 0.35.0
+You feel a sudden disregard for your own safety.
+
+갑자기 자기 안전 따위는 아무래도 좋은 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel a little less reckless.
+
+조금 덜 무모해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+When you translocate, a monster is sometimes pulled along with you.
+
+순간 이동할 때 가끔 괴물 하나가 함께 끌려온다.
+%%%%
+#ko-verified: 0.35.0
+You feel space start to knot itself around you.
+
+주위의 공간이 꼬이기 시작하는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel space untangle itself from you.
+
+주위에서 공간이 풀려나는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You are surrounded by a mild repulsion field. (EV +2)
+
+약한 반발장이 주위를 감싸고 있다. (EV +2)
+%%%%
+#ko-verified: 0.35.0
+You are surrounded by a moderate repulsion field. (EV +3)
+
+보통 반발장이 주위를 감싸고 있다. (EV +3)
+%%%%
+#ko-verified: 0.35.0
+You are surrounded by a strong repulsion field. (EV +4, RMsl)
+
+강한 반발장이 주위를 감싸고 있다. (EV +4, RMsl)
+%%%%
+#ko-verified: 0.35.0
+You begin to radiate repulsive energy.
+
+밀어내는 기운을 내뿜기 시작한다.
+%%%%
+#ko-verified: 0.35.0
+Your repulsive radiation grows stronger.
+
+밀어내는 기운이 더 강해진다.
+%%%%
+#ko-verified: 0.35.0
+You feel less repulsive.
+
+밀어내는 기운이 약해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You are partially covered in icy blue scales. (AC +2)
+
+몸 일부가 얼음처럼 푸른 비늘로 덮여 있다. (AC +2)
+%%%%
+#ko-verified: 0.35.0
+You are mostly covered in icy blue scales. (AC +3)
+
+몸 대부분이 얼음처럼 푸른 비늘로 덮여 있다. (AC +3)
+%%%%
+#ko-verified: 0.35.0
+You are completely covered in icy blue scales. (AC +4, rC+)
+
+온몸이 얼음처럼 푸른 비늘로 덮여 있다. (AC +4, rC+)
+%%%%
+#ko-verified: 0.35.0
+Icy blue scales grow over part of your body.
+
+몸 일부에 얼음처럼 푸른 비늘이 돋는다.
+%%%%
+#ko-verified: 0.35.0
+Icy blue scales spread over more of your body.
+
+얼음처럼 푸른 비늘이 몸 더 많은 곳으로 퍼진다.
+%%%%
+#ko-verified: 0.35.0
+Icy blue scales cover your body completely.
+
+얼음처럼 푸른 비늘이 온몸을 덮는다.
+%%%%
+#ko-verified: 0.35.0
+Your icy blue scales disappear.
+
+얼음처럼 푸른 비늘이 사라진다.
+%%%%
+#ko-verified: 0.35.0
+Your icy blue scales recede somewhat.
+
+얼음처럼 푸른 비늘이 조금 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+You are partially covered in iridescent scales. (AC +2)
+
+몸 일부가 무지갯빛 비늘로 덮여 있다. (AC +2)
+%%%%
+#ko-verified: 0.35.0
+You are mostly covered in iridescent scales. (AC +4)
+
+몸 대부분이 무지갯빛 비늘로 덮여 있다. (AC +4)
+%%%%
+#ko-verified: 0.35.0
+You are completely covered in iridescent scales. (AC +6)
+
+온몸이 무지갯빛 비늘로 덮여 있다. (AC +6)
+%%%%
+#ko-verified: 0.35.0
+Iridescent scales grow over part of your body.
+
+몸 일부에 무지갯빛 비늘이 돋는다.
+%%%%
+#ko-verified: 0.35.0
+Iridescent scales spread over more of your body.
+
+무지갯빛 비늘이 몸 더 많은 곳으로 퍼진다.
+%%%%
+#ko-verified: 0.35.0
+Iridescent scales cover your body completely.
+
+무지갯빛 비늘이 온몸을 덮는다.
+%%%%
+#ko-verified: 0.35.0
+Your iridescent scales disappear.
+
+무지갯빛 비늘이 사라진다.
+%%%%
+#ko-verified: 0.35.0
+Your iridescent scales recede somewhat.
+
+무지갯빛 비늘이 조금 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+You are partially covered in large bone plates. (SH +4)
+
+몸 일부가 큰 뼈판으로 덮여 있다. (SH +4)
+%%%%
+#ko-verified: 0.35.0
+You are mostly covered in large bone plates. (SH +6)
+
+몸 대부분이 큰 뼈판으로 덮여 있다. (SH +6)
+%%%%
+#ko-verified: 0.35.0
+You are completely covered in large bone plates. (SH +8)
+
+온몸이 큰 뼈판으로 덮여 있다. (SH +8)
+%%%%
+#ko-verified: 0.35.0
+Large bone plates grow over parts of your arms.
+
+팔 일부에 큰 뼈판이 돋는다.
+%%%%
+#ko-verified: 0.35.0
+Large bone plates spread over more of your arms.
+
+큰 뼈판이 팔 더 많은 곳으로 퍼진다.
+%%%%
+#ko-verified: 0.35.0
+Large bone plates cover your arms completely.
+
+큰 뼈판이 팔을 완전히 덮는다.
+%%%%
+#ko-verified: 0.35.0
+Your large bone plates disappear.
+
+큰 뼈판이 사라진다.
+%%%%
+#ko-verified: 0.35.0
+Your large bone plates recede somewhat.
+
+큰 뼈판이 조금 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+You are partially covered in molten scales. (AC +2)
+
+몸 일부가 녹아내린 비늘로 덮여 있다. (AC +2)
+%%%%
+#ko-verified: 0.35.0
+You are mostly covered in molten scales. (AC +3)
+
+몸 대부분이 녹아내린 비늘로 덮여 있다. (AC +3)
+%%%%
+#ko-verified: 0.35.0
+You are completely covered in molten scales. (AC +4, rF+)
+
+온몸이 녹아내린 비늘로 덮여 있다. (AC +4, rF+)
+%%%%
+#ko-verified: 0.35.0
+Molten scales grow over part of your body.
+
+몸 일부에 녹아내린 비늘이 돋는다.
+%%%%
+#ko-verified: 0.35.0
+Molten scales spread over more of your body.
+
+녹아내린 비늘이 몸 더 많은 곳으로 퍼진다.
+%%%%
+#ko-verified: 0.35.0
+Molten scales cover your body completely.
+
+녹아내린 비늘이 온몸을 덮는다.
+%%%%
+#ko-verified: 0.35.0
+Your molten scales disappear.
+
+녹아내린 비늘이 사라진다.
+%%%%
+#ko-verified: 0.35.0
+Your molten scales recede somewhat.
+
+녹아내린 비늘이 조금 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+You are partially covered in rugged brown scales. (AC +1, +3% HP)
+
+몸 일부가 거친 갈색 비늘로 덮여 있다. (AC +1, HP +3%)
+%%%%
+#ko-verified: 0.35.0
+You are mostly covered in rugged brown scales. (AC +2, +5% HP)
+
+몸 대부분이 거친 갈색 비늘로 덮여 있다. (AC +2, HP +5%)
+%%%%
+#ko-verified: 0.35.0
+You are completely covered in rugged brown scales. (AC +3, +7% HP)
+
+온몸이 거친 갈색 비늘로 덮여 있다. (AC +3, HP +7%)
+%%%%
+#ko-verified: 0.35.0
+Rugged brown scales grow over part of your body.
+
+몸 일부에 거친 갈색 비늘이 돋는다.
+%%%%
+#ko-verified: 0.35.0
+Rugged brown scales spread over more of your body.
+
+거친 갈색 비늘이 몸 더 많은 곳으로 퍼진다.
+%%%%
+#ko-verified: 0.35.0
+Rugged brown scales cover your body completely.
+
+거친 갈색 비늘이 온몸을 덮는다.
+%%%%
+#ko-verified: 0.35.0
+Your rugged brown scales disappear.
+
+거친 갈색 비늘이 사라진다.
+%%%%
+#ko-verified: 0.35.0
+Your rugged brown scales recede somewhat.
+
+거친 갈색 비늘이 조금 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+You are partially covered in slimy green scales. (AC +2)
+
+몸 일부가 끈적한 초록 비늘로 덮여 있다. (AC +2)
+%%%%
+#ko-verified: 0.35.0
+You are mostly covered in slimy green scales. (AC +3)
+
+몸 대부분이 끈적한 초록 비늘로 덮여 있다. (AC +3)
+%%%%
+#ko-verified: 0.35.0
+You are completely covered in slimy green scales. (AC +4, rPois)
+
+온몸이 끈적한 초록 비늘로 덮여 있다. (AC +4, rPois)
+%%%%
+#ko-verified: 0.35.0
+Slimy green scales grow over part of your body.
+
+몸 일부에 끈적한 초록 비늘이 돋는다.
+%%%%
+#ko-verified: 0.35.0
+Slimy green scales spread over more of your body.
+
+끈적한 초록 비늘이 몸 더 많은 곳으로 퍼진다.
+%%%%
+#ko-verified: 0.35.0
+Slimy green scales cover your body completely.
+
+끈적한 초록 비늘이 온몸을 덮는다.
+%%%%
+#ko-verified: 0.35.0
+Your slimy green scales disappear.
+
+끈적한 초록 비늘이 사라진다.
+%%%%
+#ko-verified: 0.35.0
+Your slimy green scales recede somewhat.
+
+끈적한 초록 비늘이 조금 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+You are partially covered in thin metallic scales. (AC +2)
+
+몸 일부가 얇은 금속 비늘로 덮여 있다. (AC +2)
+%%%%
+#ko-verified: 0.35.0
+You are mostly covered in thin metallic scales. (AC +3)
+
+몸 대부분이 얇은 금속 비늘로 덮여 있다. (AC +3)
+%%%%
+#ko-verified: 0.35.0
+You are completely covered in thin metallic scales. (AC +4, rElec)
+
+온몸이 얇은 금속 비늘로 덮여 있다. (AC +4, rElec)
+%%%%
+#ko-verified: 0.35.0
+Thin metallic scales grow over part of your body.
+
+몸 일부에 얇은 금속 비늘이 돋는다.
+%%%%
+#ko-verified: 0.35.0
+Thin metallic scales spread over more of your body.
+
+얇은 금속 비늘이 몸 더 많은 곳으로 퍼진다.
+%%%%
+#ko-verified: 0.35.0
+Thin metallic scales cover your body completely.
+
+얇은 금속 비늘이 온몸을 덮는다.
+%%%%
+#ko-verified: 0.35.0
+Your thin metallic scales disappear.
+
+얇은 금속 비늘이 사라진다.
+%%%%
+#ko-verified: 0.35.0
+Your thin metallic scales recede somewhat.
+
+얇은 금속 비늘이 조금 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+You have a somewhat thin skeletal structure. (Dex +2, Stealth+)
+
+뼈대가 조금 가늘다. (민첩 +2, Stealth+)
+%%%%
+#ko-verified: 0.35.0
+You have a moderately thin skeletal structure. (Dex +4, Stealth++)
+
+뼈대가 꽤 가늘다. (민첩 +4, Stealth++)
+%%%%
+#ko-verified: 0.35.0
+You have an unnaturally thin skeletal structure. (Dex +6, Stealth+++)
+
+뼈대가 비정상적으로 가늘다. (민첩 +6, Stealth+++)
+%%%%
+#ko-verified: 0.35.0
+Your bones become slightly less dense.
+
+뼈의 밀도가 아주 조금 낮아진다.
+%%%%
+#ko-verified: 0.35.0
+Your bones become somewhat less dense.
+
+뼈의 밀도가 조금 낮아진다.
+%%%%
+#ko-verified: 0.35.0
+Your bones become less dense.
+
+뼈의 밀도가 낮아진다.
+%%%%
+#ko-verified: 0.35.0
+Your skeletal structure returns to normal.
+
+뼈대가 정상으로 돌아온다.
+%%%%
+#ko-verified: 0.35.0
+Your skeletal structure densifies.
+
+뼈대가 단단해진다.
+%%%%
+#ko-verified: 0.35.0
+You are partially covered in yellow scales. (AC +2)
+
+몸 일부가 노란 비늘로 덮여 있다. (AC +2)
+%%%%
+#ko-verified: 0.35.0
+You are mostly covered in yellow scales. (AC +3)
+
+몸 대부분이 노란 비늘로 덮여 있다. (AC +3)
+%%%%
+#ko-verified: 0.35.0
+You are completely covered in yellow scales. (AC +4, rCorr)
+
+온몸이 노란 비늘로 덮여 있다. (AC +4, rCorr)
+%%%%
+#ko-verified: 0.35.0
+Yellow scales grow over part of your body.
+
+몸 일부에 노란 비늘이 돋는다.
+%%%%
+#ko-verified: 0.35.0
+Yellow scales spread over more of your body.
+
+노란 비늘이 몸 더 많은 곳으로 퍼진다.
+%%%%
+#ko-verified: 0.35.0
+Yellow scales cover your body completely.
+
+노란 비늘이 온몸을 덮는다.
+%%%%
+#ko-verified: 0.35.0
+Your yellow scales disappear.
+
+노란 비늘이 사라진다.
+%%%%
+#ko-verified: 0.35.0
+Your yellow scales recede somewhat.
+
+노란 비늘이 조금 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+You are partially covered in razor-sharp scales. (AC +1, Slay +1)
+
+몸 일부가 면도날 같은 비늘로 덮여 있다. (AC +1, Slay +1)
+%%%%
+#ko-verified: 0.35.0
+You are mostly covered in razor-sharp scales. (AC +2, Slay +2)
+
+몸 대부분이 면도날 같은 비늘로 덮여 있다. (AC +2, Slay +2)
+%%%%
+#ko-verified: 0.35.0
+You are completely covered in razor-sharp scales. (AC +3, Slay +3)
+
+온몸이 면도날 같은 비늘로 덮여 있다. (AC +3, Slay +3)
+%%%%
+#ko-verified: 0.35.0
+Sharp scales grow over part of your body.
+
+몸 일부에 날카로운 비늘이 돋는다.
+%%%%
+#ko-verified: 0.35.0
+Sharp scales spread over more of your body.
+
+날카로운 비늘이 몸 더 많은 곳으로 퍼진다.
+%%%%
+#ko-verified: 0.35.0
+Sharp scales cover your body completely.
+
+날카로운 비늘이 온몸을 덮는다.
+%%%%
+#ko-verified: 0.35.0
+Your sharp scales disappear.
+
+날카로운 비늘이 사라진다.
+%%%%
+#ko-verified: 0.35.0
+Your sharp scales recede somewhat.
+
+날카로운 비늘이 조금 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+Your movements are slightly less encumbered by armour. (ER -2)
+
+갑옷이 움직임을 조금 덜 방해한다. (ER -2)
+%%%%
+#ko-verified: 0.35.0
+Your movements are less encumbered by armour. (ER -4)
+
+갑옷이 움직임을 덜 방해한다. (ER -4)
+%%%%
+#ko-verified: 0.35.0
+Your movements are significantly less encumbered by armour. (ER -6)
+
+갑옷이 움직임을 훨씬 덜 방해한다. (ER -6)
+%%%%
+#ko-verified: 0.35.0
+You feel less encumbered by your armour.
+
+갑옷이 덜 거추장스러운 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel more encumbered by your armour.
+
+갑옷이 더 거추장스러운 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+When seriously injured, your blood forms armour. (AC +
+
+크게 다치면 피가 갑옷이 된다. (AC +
+%%%%
+#ko-verified: 0.35.0
+When seriously injured, your blood forms thick armour. (AC +
+
+크게 다치면 피가 두꺼운 갑옷이 된다. (AC +
+%%%%
+#ko-verified: 0.35.0
+When seriously injured, your blood forms very thick armour. (AC +
+
+크게 다치면 피가 아주 두꺼운 갑옷이 된다. (AC +
+%%%%
+#ko-verified: 0.35.0
+You feel your blood ready itself to protect you.
+
+피가 지켜 줄 채비를 하는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel your blood thicken.
+
+피가 걸쭉해지는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel your blood become entirely quiescent.
+
+피가 완전히 잠잠해지는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel your blood thin.
+
+피가 묽어지는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You have an unusually large brain. (Int +2)
+
+뇌가 유난히 크다. (지능 +2)
+%%%%
+#ko-verified: 0.35.0
+You have an extremely huge brain. (Int +4)
+
+뇌가 엄청나게 크다. (지능 +4)
+%%%%
+#ko-verified: 0.35.0
+You have an absolutely massive brain. (Int +6, Wiz)
+
+뇌가 어마어마하게 크다. (지능 +6, Wiz)
+%%%%
+#ko-verified: 0.35.0
+Your brain expands.
+
+뇌가 커진다.
+%%%%
+#ko-verified: 0.35.0
+Your brain expands to incredible size.
+
+뇌가 믿을 수 없을 만큼 커진다.
+%%%%
+#ko-verified: 0.35.0
+Your brain returns to normal size.
+
+뇌가 보통 크기로 돌아온다.
+%%%%
+#ko-verified: 0.35.0
+Your brain shrinks.
+
+뇌가 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+Your skin changes colour to match your surroundings (Stealth+).
+
+피부색이 주변에 맞춰 바뀐다 (Stealth+).
+%%%%
+#ko-verified: 0.35.0
+Your skin blends seamlessly with your surroundings (Stealth++).
+
+피부가 주변과 감쪽같이 어우러진다 (Stealth++).
+%%%%
+#ko-verified: 0.35.0
+Your skin perfectly mimics your surroundings (Stealth+++).
+
+피부가 주변을 완벽하게 흉내 낸다 (Stealth+++).
+%%%%
+#ko-verified: 0.35.0
+Your skin functions as natural camouflage.
+
+피부가 타고난 위장복 역할을 한다.
+%%%%
+#ko-verified: 0.35.0
+Your natural camouflage becomes more effective.
+
+타고난 위장이 더 효과적이 된다.
+%%%%
+#ko-verified: 0.35.0
+Your skin no longer functions as natural camouflage.
+
+피부가 더 이상 타고난 위장복 역할을 하지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Your natural camouflage becomes less effective.
+
+타고난 위장이 덜 효과적이 된다.
+%%%%
+#ko-verified: 0.35.0
+Your demonic aura sometimes causes spilled blood to erupt in flames.
+
+악마의 기운 때문에 흘린 피가 가끔 불길로 타오른다.
+%%%%
+#ko-verified: 0.35.0
+Your demonic aura often causes spilled blood to erupt in flames.
+
+악마의 기운 때문에 흘린 피가 자주 불길로 타오른다.
+%%%%
+#ko-verified: 0.35.0
+Your demonic aura causes all spilled blood to erupt in flames.
+
+악마의 기운 때문에 흘린 피가 모두 불길로 타오른다.
+%%%%
+#ko-verified: 0.35.0
+Your blood heats up.
+
+피가 뜨거워진다.
+%%%%
+#ko-verified: 0.35.0
+Your blood runs red-hot!
+
+피가 시뻘겋게 달아오른다!
+%%%%
+#ko-verified: 0.35.0
+Your blood burns even hotter!
+
+피가 더욱 뜨겁게 타오른다!
+%%%%
+#ko-verified: 0.35.0
+You may rarely emit foul miasma when damaged in melee.
+
+근접 공격으로 피해를 입으면 아주 가끔 역겨운 독기를 내뿜을 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You sometimes emit foul miasma when damaged in melee.
+
+근접 공격으로 피해를 입으면 가끔 역겨운 독기를 내뿜는다.
+%%%%
+#ko-verified: 0.35.0
+You frequently emit foul miasma when damaged in melee.
+
+근접 공격으로 피해를 입으면 자주 역겨운 독기를 내뿜는다.
+%%%%
+#ko-verified: 0.35.0
+You begin to emit a foul stench of rot and decay.
+
+썩고 부패한 역겨운 악취를 풍기기 시작한다.
+%%%%
+#ko-verified: 0.35.0
+Your foul stench grows more powerful.
+
+역겨운 악취가 더 강해진다.
+%%%%
+#ko-verified: 0.35.0
+You begin to radiate miasma.
+
+독기를 내뿜기 시작한다.
+%%%%
+#ko-verified: 0.35.0
+You are covered in slimy tendrils that may disarm your opponents.
+
+상대의 무장을 해제할 수 있는 끈적한 덩굴손으로 덮여 있다.
+%%%%
+#ko-verified: 0.35.0
+Thin, slimy tendrils emerge from your body.
+
+몸에서 가늘고 끈적한 덩굴손이 뻗어 나온다.
+%%%%
+#ko-verified: 0.35.0
+Your tendrils retract into your body.
+
+덩굴손이 몸속으로 들어간다.
+%%%%
+#ko-verified: 0.35.0
+You have a small jelly attached to you that senses nearby items.
+
+근처의 아이템을 감지하는 작은 젤리가 몸에 붙어 있다.
+%%%%
+#ko-verified: 0.35.0
+Your body partially splits into a small jelly.
+
+몸이 일부 갈라져 작은 젤리가 된다.
+%%%%
+#ko-verified: 0.35.0
+The jelly growth is reabsorbed into your body.
+
+젤리 덩어리가 몸속으로 다시 흡수된다.
+%%%%
+#ko-verified: 0.35.0
+You have a small jelly attached to you that may absorb projectiles.
+
+투사체를 흡수할 수 있는 작은 젤리가 몸에 붙어 있다.
+%%%%
+#ko-verified: 0.35.0
+Your stone body is resiliant and immune to petrification. (AC +
+
+돌로 된 몸은 튼튼하고 석화에 면역이다. (AC +
+%%%%
+#ko-verified: 0.35.0
+Your body vibrates.
+
+몸이 떨린다.
+%%%%
+#ko-verified: 0.35.0
+You briefly stop moving.
+
+잠깐 움직임이 멈춘다.
+%%%%
+#ko-verified: 0.35.0
+Your melee attacks may debilitate your foes.
+
+근접 공격이 적을 쇠약하게 할 수 있다.
+%%%%
+#ko-verified: 0.35.0
+An ominous black mark forms on your body.
+
+몸에 불길한 검은 표식이 생긴다.
+%%%%
+#ko-verified: 0.35.0
+You are surrounded by an aura of silence.
+
+침묵의 기운이 주위를 감싸고 있다.
+%%%%
+#ko-verified: 0.35.0
+An unnatural silence shrouds you.
+
+기이한 침묵이 몸을 감싼다.
+%%%%
+#ko-verified: 0.35.0
+Your hexes are more powerful.
+
+저주 마법이 더 강력하다.
+%%%%
+#ko-verified: 0.35.0
+You feel devilish.
+
+사악한 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Your presence sometimes corrodes those you injure.
+
+다치게 한 상대를 가끔 존재만으로 부식시킨다.
+%%%%
+#ko-verified: 0.35.0
+Your presence sometimes corrodes or deforms those you injure.
+
+다치게 한 상대를 가끔 존재만으로 부식시키거나 일그러뜨린다.
+%%%%
+#ko-verified: 0.35.0
+You feel corrupt.
+
+타락한 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Your corrupting presence intensifies.
+
+타락시키는 존재감이 강해진다.
+%%%%
+#ko-verified: 0.35.0
+You can speak a Word of Chaos.
+
+혼돈의 말을 할 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Your tongue twists.
+
+혀가 꼬인다.
+%%%%
+#ko-verified: 0.35.0
+You punish those that try to bend your will. (Will+)
+
+의지를 꺾으려는 자를 벌한다. (Will+)
+%%%%
+#ko-verified: 0.35.0
+You feel wilful.
+
+고집이 세진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You have a small tail.
+
+작은 꼬리가 있다.
+%%%%
+#ko-verified: 0.35.0
+You have a tail ending in a sharp stinger.
+
+꼬리 끝에 날카로운 침이 있다.
+%%%%
+#ko-verified: 0.35.0
+You have a sharp stinger which inflicts weakening toxins.
+
+쇠약하게 하는 독을 넣는 날카로운 침이 있다.
+%%%%
+#ko-verified: 0.35.0
+You grow a small tail.
+
+작은 꼬리가 자란다.
+%%%%
+#ko-verified: 0.35.0
+Your tail grows a sharp stinger.
+
+꼬리에 날카로운 침이 돋는다.
+%%%%
+#ko-verified: 0.35.0
+Your stinger grows larger and begins to produce weakening toxins.
+
+침이 커지고 쇠약하게 하는 독을 만들기 시작한다.
+%%%%
+#ko-verified: 0.35.0
+Your touch may inflict minor irresistible damage on your foes.
+
+손길이 적에게 저항할 수 없는 작은 피해를 줄 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Your touch may inflict irresistible damage on your foes.
+
+손길이 적에게 저항할 수 없는 피해를 줄 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Your touch may irresistibly damage your foes and sap their willpower.
+
+손길이 적에게 저항할 수 없는 피해를 주고 의지력을 빼앗을 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Your hands begin to faintly glow with unholy energy.
+
+손이 사악한 기운으로 희미하게 빛나기 시작한다.
+%%%%
+#ko-verified: 0.35.0
+Your hands glow brighter with unholy energy.
+
+손이 사악한 기운으로 더 밝게 빛난다.
+%%%%
+#ko-verified: 0.35.0
+Your hands twist and begin to emit a powerful aura of unholy energy.
+
+손이 뒤틀리며 강력한 사악한 기운을 내뿜기 시작한다.
+%%%%
+#ko-verified: 0.35.0
+You are cold-blooded and may be slowed by cold attacks.
+
+냉혈 동물이라 냉기 공격에 느려질 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You feel cold-blooded.
+
+냉혈 동물이 된 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel warm-blooded.
+
+온혈 동물이 된 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+flame cloud immunity
+
+화염 구름 면역
+%%%%
+#ko-verified: 0.35.0
+You are immune to clouds of flame.
+
+화염 구름에 면역이다.
+%%%%
+#ko-verified: 0.35.0
+You feel less concerned about heat.
+
+열이 덜 신경 쓰이는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+freezing cloud immunity
+
+얼어붙는 구름 면역
+%%%%
+#ko-verified: 0.35.0
+You are immune to freezing clouds.
+
+얼어붙는 구름에 면역이다.
+%%%%
+#ko-verified: 0.35.0
+You feel less concerned about cold.
+
+추위가 덜 신경 쓰이는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You refuse to drink potions in combat unless seriously injured.
+
+크게 다치지 않는 한 전투 중에 물약을 마시지 않는다.
+%%%%
+#ko-verified: 0.35.0
+You renounce the hedonism of uninhibited drinking.
+
+거리낌 없이 마시는 쾌락을 끊는다.
+%%%%
+#ko-verified: 0.35.0
+You feel willing to use your potions freely once again.
+
+다시 물약을 마음껏 쓸 마음이 든다.
+%%%%
+#ko-verified: 0.35.0
+You refuse to read scrolls in combat unless seriously injured.
+
+크게 다치지 않는 한 전투 중에 두루마리를 읽지 않는다.
+%%%%
+#ko-verified: 0.35.0
+You renounce the frivolity of worldly writings.
+
+세속적인 글의 경박함을 끊는다.
+%%%%
+#ko-verified: 0.35.0
+You feel willing to use your scrolls freely once again.
+
+다시 두루마리를 마음껏 쓸 마음이 든다.
+%%%%
+#ko-verified: 0.35.0
+You are missing a hand.
+
+손 하나가 없다.
+%%%%
+#ko-verified: 0.35.0
+One of your hands has vanished, leaving only a stump!
+
+손 하나가 사라지고 뭉툭한 팔만 남았다!
+%%%%
+#ko-verified: 0.35.0
+Your stump has regrown into a hand!
+
+뭉툭한 팔에서 손이 다시 자라났다!
+%%%%
+#ko-verified: 0.35.0
+You read scrolls incredibly loudly when enemies are in sight.
+
+적이 보이면 두루마리를 엄청나게 큰 소리로 읽는다.
+%%%%
+#ko-verified: 0.35.0
+You feel your voice swell to a thunderous volume.
+
+목소리가 우레처럼 커지는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You voice quiets to a reasonable volume.
+
+목소리가 적당한 크기로 잦아든다.
+%%%%
+#ko-verified: 0.35.0
+You may spread the effect of potions you drink to nearby monsters.
+
+마신 물약의 효과가 근처 괴물에게 퍼질 수 있다.
+%%%%
+#ko-verified: 0.35.0
+A symbiotic fungus spreads across your body.
+
+공생 균류가 온몸에 퍼진다.
+%%%%
+#ko-verified: 0.35.0
+The fungus across your body shrivels and falls away.
+
+몸을 덮던 균류가 쪼그라들어 떨어져 나간다.
+%%%%
+#ko-verified: 0.35.0
+You cannot be stealthy.
+
+은밀하게 움직일 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can no longer be stealthy.
+
+더 이상 은밀하게 움직일 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can once more be stealthy.
+
+다시 은밀하게 움직일 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You cannot study or use magical devices.
+
+마법 장치를 연구하거나 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can no longer study or use magical devices.
+
+더 이상 마법 장치를 연구하거나 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can once more study and use magical devices.
+
+다시 마법 장치를 연구하고 쓸 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You are hated by all.
+
+모두에게 미움받는다.
+%%%%
+#ko-verified: 0.35.0
+You are now hated by all.
+
+이제 모두에게 미움받는다.
+%%%%
+#ko-verified: 0.35.0
+You are no longer hated by all.
+
+더 이상 모두에게 미움받지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Your cowardice makes you less effective in combat with threatening foes.
+
+겁이 많아서 위협적인 적과 싸울 때 덜 효과적이다.
+%%%%
+#ko-verified: 0.35.0
+You have lost your courage.
+
+용기를 잃었다.
+%%%%
+#ko-verified: 0.35.0
+You have regained your courage.
+
+용기를 되찾았다.
+%%%%
+#ko-verified: 0.35.0
+You cannot train Dodging skill.
+
+회피술 기술을 익힐 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can no longer train Dodging skill.
+
+더 이상 회피술 기술을 익힐 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can once more train Dodging skill.
+
+다시 회피술 기술을 익힐 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You cannot train Armour skill.
+
+갑옷 착용 기술을 익힐 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can no longer train Armour skill.
+
+더 이상 갑옷 착용 기술을 익힐 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can once more train Armour skill.
+
+다시 갑옷 착용 기술을 익힐 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You cannot study or cast Air magic.
+
+대기 마법을 연구하거나 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can no longer study or cast Air magic.
+
+더 이상 대기 마법을 연구하거나 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can once more study and cast Air magic.
+
+다시 대기 마법을 연구하고 쓸 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You cannot study or cast Conjurations magic.
+
+파괴 마법을 연구하거나 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can no longer study or cast Conjurations magic.
+
+더 이상 파괴 마법을 연구하거나 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can once more study and cast Conjurations magic.
+
+다시 파괴 마법을 연구하고 쓸 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You cannot study or cast Earth magic.
+
+대지 마법을 연구하거나 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can no longer study or cast Earth magic.
+
+더 이상 대지 마법을 연구하거나 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can once more study and cast Earth magic.
+
+다시 대지 마법을 연구하고 쓸 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You cannot study or cast Fire magic.
+
+화염 마법을 연구하거나 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can no longer study or cast Fire magic.
+
+더 이상 화염 마법을 연구하거나 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can once more study and cast Fire magic.
+
+다시 화염 마법을 연구하고 쓸 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You cannot study or cast Hexes magic.
+
+저주 마법을 연구하거나 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can no longer study or cast Hexes magic.
+
+더 이상 저주 마법을 연구하거나 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can once more study and cast Hexes magic.
+
+다시 저주 마법을 연구하고 쓸 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You cannot study or cast Ice magic.
+
+냉기 마법을 연구하거나 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can no longer study or cast Ice magic.
+
+더 이상 냉기 마법을 연구하거나 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can once more study and cast Ice magic.
+
+다시 냉기 마법을 연구하고 쓸 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You cannot study or cast Necromancy magic.
+
+강령술 마법을 연구하거나 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can no longer study or cast Necromancy magic.
+
+더 이상 강령술 마법을 연구하거나 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can once more study and cast Necromancy magic.
+
+다시 강령술 마법을 연구하고 쓸 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You cannot study or cast Alchemy magic.
+
+연금술 마법을 연구하거나 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can no longer study or cast Alchemy magic.
+
+더 이상 연금술 마법을 연구하거나 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can once more study and cast Alchemy magic.
+
+다시 연금술 마법을 연구하고 쓸 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You cannot study or cast Forgecraft magic.
+
+주조 마법을 연구하거나 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can no longer study or cast Forgecraft magic.
+
+더 이상 주조 마법을 연구하거나 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can once more study and cast Forgecraft magic.
+
+다시 주조 마법을 연구하고 쓸 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You cannot study or cast Summoning magic.
+
+소환 마법을 연구하거나 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can no longer study or cast Summoning magic.
+
+더 이상 소환 마법을 연구하거나 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can once more study and cast Summoning magic.
+
+다시 소환 마법을 연구하고 쓸 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You cannot study or cast Translocations magic.
+
+공간 마법을 연구하거나 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can no longer study or cast Translocations magic.
+
+더 이상 공간 마법을 연구하거나 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can once more study and cast Translocations magic.
+
+다시 공간 마법을 연구하고 쓸 수 있다.
+%%%%
+#ko-verified: 0.35.0
+reduced AC
+
+AC 감소
+%%%%
+#ko-verified: 0.35.0
+You take slightly more damage. (AC -5)
+
+피해를 조금 더 받는다. (AC -5)
+%%%%
+#ko-verified: 0.35.0
+You take more damage. (AC -10)
+
+피해를 더 받는다. (AC -10)
+%%%%
+#ko-verified: 0.35.0
+You take considerably more damage. (AC -15)
+
+피해를 훨씬 더 받는다. (AC -15)
+%%%%
+#ko-verified: 0.35.0
+You feel more vulnerable to harm.
+
+해에 더 취약해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You no longer feel extra vulnerable to harm.
+
+더 이상 해에 유난히 취약하지 않은 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel less vulnerable to harm.
+
+해에 덜 취약해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+reduced EV
+
+EV 감소
+%%%%
+#ko-verified: 0.35.0
+You have somewhat slow reflexes. (EV -5)
+
+반사 신경이 조금 느리다. (EV -5)
+%%%%
+#ko-verified: 0.35.0
+You have slow reflexes. (EV -10)
+
+반사 신경이 느리다. (EV -10)
+%%%%
+#ko-verified: 0.35.0
+You have very slow reflexes. (EV -15)
+
+반사 신경이 아주 느리다. (EV -15)
+%%%%
+#ko-verified: 0.35.0
+Your reflexes slow.
+
+반사 신경이 느려진다.
+%%%%
+#ko-verified: 0.35.0
+Your reflexes slow further.
+
+반사 신경이 더 느려진다.
+%%%%
+#ko-verified: 0.35.0
+You reflexes return to normal.
+
+반사 신경이 정상으로 돌아온다.
+%%%%
+#ko-verified: 0.35.0
+You reflexes speed back up.
+
+반사 신경이 다시 빨라진다.
+%%%%
+#ko-verified: 0.35.0
+You are slightly weak-willed. (Will-)
+
+의지가 조금 약하다. (Will-)
+%%%%
+#ko-verified: 0.35.0
+You are weak-willed. (Will--)
+
+의지가 약하다. (Will--)
+%%%%
+#ko-verified: 0.35.0
+You are extremely weak-willed. (Will---)
+
+의지가 엄청나게 약하다. (Will---)
+%%%%
+#ko-verified: 0.35.0
+You feel weak-willed.
+
+의지가 약해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel more weak-willed.
+
+의지가 더 약해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You no longer feel weak-willed.
+
+더 이상 의지가 약하지 않은 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel less weak-willed.
+
+의지가 덜 약해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Your casting is slightly disrupted.
+
+주문 시전이 조금 방해받는다.
+%%%%
+#ko-verified: 0.35.0
+Your casting is disrupted.
+
+주문 시전이 방해받는다.
+%%%%
+#ko-verified: 0.35.0
+Your casting is seriously disrupted.
+
+주문 시전이 심하게 방해받는다.
+%%%%
+#ko-verified: 0.35.0
+Your ability to control magic is disrupted.
+
+마법을 다스리는 능력이 흐트러진다.
+%%%%
+#ko-verified: 0.35.0
+Your ability to control magic is more disrupted.
+
+마법을 다스리는 능력이 더 흐트러진다.
+%%%%
+#ko-verified: 0.35.0
+Your ability to control magic is no longer disrupted.
+
+마법을 다스리는 능력이 더 이상 흐트러지지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Your ability to control magic is less disrupted.
+
+마법을 다스리는 능력이 덜 흐트러진다.
+%%%%
+#ko-verified: 0.35.0
+MP-powered wands
+
+MP로 강화되는 마법봉
+%%%%
+#ko-verified: 0.35.0
+You expend magic power (3 MP) to strengthen your wands.
+
+마력(3 MP)을 써서 마법봉을 강화한다.
+%%%%
+#ko-verified: 0.35.0
+You feel your magical essence link to the dungeon's wands.
+
+마력의 정수가 던전의 마법봉과 이어지는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Your magical essence no longer links to wands of the dungeon.
+
+마력의 정수가 더 이상 던전의 마법봉과 이어지지 않는다.
+%%%%
+#ko-verified: 0.35.0
+You are somewhat unskilled. (-1 Apt)
+
+조금 미숙하다. (적성 -1)
+%%%%
+#ko-verified: 0.35.0
+You are unskilled. (-2 Apt)
+
+미숙하다. (적성 -2)
+%%%%
+#ko-verified: 0.35.0
+You are extremely unskilled. (-3 Apt)
+
+엄청나게 미숙하다. (적성 -3)
+%%%%
+#ko-verified: 0.35.0
+You feel less skilled.
+
+솜씨가 줄어든 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You regain all your skill.
+
+솜씨를 모두 되찾는다.
+%%%%
+#ko-verified: 0.35.0
+You regain some skill.
+
+솜씨를 일부 되찾는다.
+%%%%
+#ko-verified: 0.35.0
+You are somewhat inexperienced. (-1 XL)
+
+경험이 조금 부족하다. (XL -1)
+%%%%
+#ko-verified: 0.35.0
+You are inexperienced. (-2 XL)
+
+경험이 부족하다. (XL -2)
+%%%%
+#ko-verified: 0.35.0
+You are extremely inexperienced. (-3 XL)
+
+경험이 엄청나게 부족하다. (XL -3)
+%%%%
+#ko-verified: 0.35.0
+You feel less experienced.
+
+경험이 줄어든 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You regain all your potential.
+
+잠재력을 모두 되찾는다.
+%%%%
+#ko-verified: 0.35.0
+You regain some potential.
+
+잠재력을 일부 되찾는다.
+%%%%
+#ko-verified: 0.35.0
+Your paws help you pounce on unaware monsters.
+
+발 덕분에 눈치채지 못한 괴물에게 덮칠 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You are missing an eye, making it more difficult to aim.
+
+눈 하나가 없어서 조준하기가 더 어렵다.
+%%%%
+#ko-verified: 0.35.0
+Your right eye vanishes! The world loses its depth.
+
+오른쪽 눈이 사라진다! 세상이 깊이를 잃는다.
+%%%%
+#ko-verified: 0.35.0
+Your right eye suddenly reappears! The world regains its depth.
+
+오른쪽 눈이 갑자기 다시 나타난다! 세상이 깊이를 되찾는다.
+%%%%
+#ko-verified: 0.35.0
+You are sensitive to extremes of temperature. (rF-, rC-)
+
+극심한 온도에 민감하다. (rF-, rC-)
+%%%%
+#ko-verified: 0.35.0
+You feel sensitive to extremes of temperature.
+
+극심한 온도에 민감해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You no longer feel sensitive to extremes of temperature
+
+더 이상 극심한 온도에 민감하지 않은 느낌이다
+%%%%
+#ko-verified: 0.35.0
+You cannot voluntarily change form.
+
+마음대로 모습을 바꿀 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can no longer voluntarily change form.
+
+더 이상 마음대로 모습을 바꿀 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can once more change form.
+
+다시 모습을 바꿀 수 있다.
+%%%%
+#ko-verified: 0.35.0
+no regeneration
+
+재생 불가
+%%%%
+#ko-verified: 0.35.0
+You do not regenerate.
+
+재생하지 않는다.
+%%%%
+#ko-verified: 0.35.0
+You stop regenerating.
+
+재생이 멈춘다.
+%%%%
+#ko-verified: 0.35.0
+You start regenerating.
+
+재생하기 시작한다.
+%%%%
+#ko-verified: 0.35.0
+You have an uncanny knack for detecting items.
+
+아이템을 찾는 데 묘한 재주가 있다.
+%%%%
+#ko-verified: 0.35.0
+You suddenly feel aware of treasure.
+
+갑자기 보물의 기척이 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+You no longer feel aware of treasure.
+
+더 이상 보물의 기척이 느껴지지 않는다.
+%%%%
+#ko-verified: 0.35.0
+You are resistant to acid. (rCorr)
+
+산에 저항한다. (rCorr)
+%%%%
+#ko-verified: 0.35.0
+You feel resistant to acid.
+
+산에 저항이 생긴 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel less resistant to acid.
+
+산에 대한 저항이 줄어든 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Your four strong arms can wield two-handed weapons with a shield.
+
+튼튼한 팔 네 개로 양손 무기와 방패를 함께 들 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Two of your arms shrink away.
+
+팔 두 개가 줄어들어 사라진다.
+%%%%
+#ko-verified: 0.35.0
+You grow two extra arms.
+
+팔이 두 개 더 자란다.
+%%%%
+#ko-verified: 0.35.0
+You cannot drink.
+
+마실 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Your mouth dries to ashes.
+
+입이 바싹 말라 재가 된다.
+%%%%
+#ko-verified: 0.35.0
+You gain the ability to drink.
+
+마실 수 있게 된다.
+%%%%
+#ko-verified: 0.35.0
+You have a special connection with the divine. (Faith)
+
+신과 특별한 관계를 맺고 있다. (Faith)
+%%%%
+#ko-verified: 0.35.0
+You feel connected to something greater than you.
+
+자신보다 큰 무언가와 이어진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel rebellious.
+
+반항심이 드는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You reflexively headbutt those who attack you in melee.
+
+근접 공격을 해 오는 상대에게 반사적으로 박치기를 한다.
+%%%%
+#ko-verified: 0.35.0
+Your retaliatory reflexes feel sharp.
+
+반격 반사 신경이 예리해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Your retaliatory reflexes feel dull.
+
+반격 반사 신경이 무뎌진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You are immune to the effects of steam.
+
+증기의 영향을 받지 않는다.
+%%%%
+#ko-verified: 0.35.0
+You are now immune to the effects of steam.
+
+이제 증기의 영향을 받지 않는다.
+%%%%
+#ko-verified: 0.35.0
+You are no longer immune to the effects of steam.
+
+더 이상 증기에 면역이 아니다.
+%%%%
+#ko-verified: 0.35.0
+You are incapable of wielding weapons or throwing items.
+
+무기를 들거나 아이템을 던질 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can no longer grasp objects.
+
+더 이상 물건을 쥘 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can now grasp objects.
+
+이제 물건을 쥘 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You cannot wear armour.
+
+갑옷을 입을 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can no longer wear armour.
+
+더 이상 갑옷을 입을 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can now wear armour.
+
+이제 갑옷을 입을 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You gain extra lives every three experience levels.
+
+경험 레벨이 세 번 오를 때마다 목숨을 하나 더 얻는다.
+%%%%
+#ko-verified: 0.35.0
+You are no longer multi-lived.
+
+더 이상 목숨이 여러 개가 아니다.
+%%%%
+#ko-verified: 0.35.0
+You can now gain extra lives.
+
+이제 목숨을 더 얻을 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Your experience applies equally to all skills.
+
+경험이 모든 기술에 똑같이 들어간다.
+%%%%
+#ko-verified: 0.35.0
+Your experience now applies equally to all skills.
+
+이제 경험이 모든 기술에 똑같이 들어간다.
+%%%%
+#ko-verified: 0.35.0
+Your experience no longer applies equally to all skills.
+
+더 이상 경험이 모든 기술에 똑같이 들어가지 않는다.
+%%%%
+#ko-verified: 0.35.0
+You are camouflaged when in or above water. (Stealth+)
+
+물속이나 물 위에 있을 때 위장된다. (Stealth+)
+%%%%
+#ko-verified: 0.35.0
+You are very nimble when in or above water. (Stealth+, EV+, Speed+++)
+
+물속이나 물 위에 있을 때 아주 날렵하다. (Stealth+, EV+, Speed+++)
+%%%%
+#ko-verified: 0.35.0
+You feel comfortable near water.
+
+물가에 있으면 편안하다.
+%%%%
+#ko-verified: 0.35.0
+You feel very comfortable near water.
+
+물가에 있으면 아주 편안하다.
+%%%%
+#ko-verified: 0.35.0
+You feel less comfortable near water.
+
+물가가 덜 편안하게 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+You have tentacles for arms and can constrict enemies.
+
+팔이 촉수로 되어 있어 적을 조일 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Your arms feel tentacular.
+
+팔이 촉수 같은 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Your arms no longer feel tentacular.
+
+팔이 더 이상 촉수 같지 않다.
+%%%%
+#ko-verified: 0.35.0
+Your lower body shifts to a powerful aquatic tail in water.
+
+물에 들어가면 하반신이 강력한 물고기 꼬리로 바뀐다.
+%%%%
+#ko-verified: 0.35.0
+Your legs feel aquatic.
+
+다리가 물에 맞게 바뀐 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Your legs no longer feel aquatic.
+
+다리가 더 이상 물에 맞지 않는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You float through the air rather than walking.
+
+걷는 대신 공중에 떠다닌다.
+%%%%
+#ko-verified: 0.35.0
+You feel both weightless and legless.
+
+무게도 다리도 없는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel dragged down by the weight of the world.
+
+세상의 무게에 끌려 내려가는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You learn spells naturally, not from books.
+
+책이 아니라 저절로 주문을 익힌다.
+%%%%
+#ko-verified: 0.35.0
+You feel mystic power welling inside you.
+
+몸속에서 신비로운 힘이 솟아나는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel a greater respect for book-learning.
+
+책으로 배우는 것을 더 존중하게 된 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+HP casting
+
+HP 시전
+%%%%
+#ko-verified: 0.35.0
+Your magical power is your life essence.
+
+마력이 곧 생명의 정수다.
+%%%%
+#ko-verified: 0.35.0
+Your magical power and health merge together.
+
+마력과 체력이 하나로 합쳐진다.
+%%%%
+#ko-verified: 0.35.0
+Your life and magic unlink.
+
+생명과 마력이 분리된다.
+%%%%
+#ko-verified: 0.35.0
+You have superior vitality. (+4 MHP)
+
+생명력이 뛰어나다. (MHP +4)
+%%%%
+#ko-verified: 0.35.0
+You have much superior vitality. (+8 MHP)
+
+생명력이 아주 뛰어나다. (MHP +8)
+%%%%
+#ko-verified: 0.35.0
+You have exceptionally superior vitality. (+12 MHP)
+
+생명력이 엄청나게 뛰어나다. (MHP +12)
+%%%%
+#ko-verified: 0.35.0
+You feel more vital.
+
+생기가 넘치는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel less vital.
+
+생기가 줄어든 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Your melee attacks may flood your foes with ooze.
+
+근접 공격이 적을 점액으로 뒤덮을 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You begin exuding ooze.
+
+점액을 흘리기 시작한다.
+%%%%
+#ko-verified: 0.35.0
+You stop exuding ooze.
+
+점액 흘리기를 멈춘다.
+%%%%
+#ko-verified: 0.35.0
+You have an extended range of vision and can be seen from far away.
+
+시야가 넓지만 멀리서도 눈에 띈다.
+%%%%
+#ko-verified: 0.35.0
+The darkness flees at your approach.
+
+다가가면 어둠이 물러난다.
+%%%%
+#ko-verified: 0.35.0
+The shadows grow bolder once more.
+
+그림자가 다시 대담해진다.
+%%%%
+#ko-verified: 0.35.0
+Your divine heritage dramatically boosts your attributes as you level up.
+
+신성한 혈통 덕분에 레벨이 오를 때 능력치가 크게 오른다.
+%%%%
+#ko-verified: 0.35.0
+You feel more divine.
+
+더 신성해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel more mortal.
+
+더 필멸자다워진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+devour on kill
+
+처치 시 포식
+%%%%
+#ko-verified: 0.35.0
+You thrive by killing the living.
+
+살아 있는 것을 죽여서 힘을 얻는다.
+%%%%
+#ko-verified: 0.35.0
+You feel hungry for flesh.
+
+살점에 굶주린 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel less hungry for flesh.
+
+살점에 덜 굶주린 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You are easily found by Zot.
+
+조트에게 쉽게 발견된다.
+%%%%
+#ko-verified: 0.35.0
+You feel your time running out.
+
+시간이 다해 가는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel long-lived.
+
+오래 살 것 같은 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You are faintly shadowed, rarely releasing foul flame when damaged in melee.
+
+희미한 그림자에 싸여, 근접 공격으로 피해를 입으면 아주 가끔 사악한 불꽃을 내뿜는다.
+%%%%
+#ko-verified: 0.35.0
+You are shadowed, sometimes releasing foul flame when damaged in melee.
+
+그림자에 싸여, 근접 공격으로 피해를 입으면 가끔 사악한 불꽃을 내뿜는다.
+%%%%
+#ko-verified: 0.35.0
+You are darkly shadowed, often releasing foul flame when damaged in melee.
+
+짙은 그림자에 싸여, 근접 공격으로 피해를 입으면 자주 사악한 불꽃을 내뿜는다.
+%%%%
+#ko-verified: 0.35.0
+Your body darkens with foul flame.
+
+몸이 사악한 불꽃으로 어두워진다.
+%%%%
+#ko-verified: 0.35.0
+Your body becomes darker with foul flame.
+
+몸이 사악한 불꽃으로 더 어두워진다.
+%%%%
+#ko-verified: 0.35.0
+Your body's darkness fades completely.
+
+몸의 어둠이 완전히 사라진다.
+%%%%
+#ko-verified: 0.35.0
+Your body's darkness fades.
+
+몸의 어둠이 옅어진다.
+%%%%
+#ko-verified: 0.35.0
+You regain HP and MP as you explore.
+
+탐험하면서 HP와 MP를 회복한다.
+%%%%
+#ko-verified: 0.35.0
+You feel a fierce wanderlust.
+
+강렬한 방랑벽이 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+You feel like a homebody.
+
+집에만 있고 싶은 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You gain doubled healing and magic from potions.
+
+물약으로 얻는 회복과 마력이 두 배다.
+%%%%
+#ko-verified: 0.35.0
+You heal twice as much from potions.
+
+물약으로 두 배 더 회복한다.
+%%%%
+#ko-verified: 0.35.0
+You no longer heal twice as much from potions.
+
+더 이상 물약으로 두 배 더 회복하지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Whenever you drink a potion, you attack all enemies around you.
+
+물약을 마실 때마다 주위의 모든 적을 공격한다.
+%%%%
+#ko-verified: 0.35.0
+You brawl whenever you drink a potion.
+
+물약을 마실 때마다 난투를 벌인다.
+%%%%
+#ko-verified: 0.35.0
+You no longer brawl whenever you drink a potion.
+
+더 이상 물약을 마실 때마다 난투를 벌이지 않는다.
+%%%%
+#ko-verified: 0.35.0
+You can use scrolls of enchantment on lesser artefacts.
+
+하급 아티팩트에 강화 두루마리를 쓸 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You can now use scrolls of enchantment on lesser artefacts.
+
+이제 하급 아티팩트에 강화 두루마리를 쓸 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You can no longer use scrolls of enchantment on lesser artefacts.
+
+더 이상 하급 아티팩트에 강화 두루마리를 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Your spellcasting is much less encumbered by armour.
+
+주문 시전이 갑옷에 훨씬 덜 방해받는다.
+%%%%
+#ko-verified: 0.35.0
+Your spellcasting becomes less encumbered by armour.
+
+주문 시전이 갑옷에 덜 방해받게 된다.
+%%%%
+#ko-verified: 0.35.0
+Your spellcasting no longer less encumbered by armour.
+
+주문 시전이 더 이상 갑옷에 덜 방해받지 않는다.
+%%%%
+#ko-verified: 0.35.0
+You can equip up to 6 pieces of aux armour in any combination.
+
+보조 갑옷을 어떤 조합으로든 6개까지 착용할 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You can equip up to 6 pieces of aux armour in any combination and unleash them.
+
+보조 갑옷을 어떤 조합으로든 6개까지 착용하고 풀어놓을 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You feel ready to unleash a true cacophony.
+
+진짜 불협화음을 풀어놓을 준비가 된 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You will be able to unleash your equipped armour.
+
+착용한 갑옷을 풀어놓을 수 있게 될 것이다.
+%%%%
+#ko-verified: 0.35.0
+You gain AC when you inflict magical misfortune on nearby enemies.
+
+근처의 적에게 마법적 불운을 안기면 AC를 얻는다.
+%%%%
+#ko-verified: 0.35.0
+You can enhance your damage-dealing spells by burning harvested memories.
+
+거둔 기억을 불태워 피해를 주는 주문을 강화할 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Your flames flicker hungrily.
+
+불꽃이 굶주린 듯 일렁인다.
+%%%%
+#ko-verified: 0.35.0
+Your flames grow less ravenous.
+
+불꽃이 덜 굶주린다.
+%%%%
+#ko-verified: 0.35.0
+You will be able to burn memories to enhance your damage-dealing spells.
+
+기억을 불태워 피해를 주는 주문을 강화할 수 있게 될 것이다.
+%%%%
+#ko-verified: 0.35.0
+You perform a melee attack whenever you cast damage-dealing spells.
+
+피해를 주는 주문을 쓸 때마다 근접 공격을 한다.
+%%%%
+#ko-verified: 0.35.0
+You feel destructive magic coursing through your claws.
+
+발톱을 타고 파괴적인 마법이 흐르는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You no longer feel destructive magic coursing through your claws.
+
+더 이상 발톱을 타고 파괴적인 마법이 흐르지 않는다.
+%%%%
+#ko-verified: 0.35.0
+You recover more slowly from Doom and Banes.
+
+파멸과 재앙에서 더 느리게 회복한다.
+%%%%
+#ko-verified: 0.35.0
+You feel accursed.
+
+저주받은 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel less accursed.
+
+덜 저주받은 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Your shed blood may rise up to attack you.
+
+흘린 피가 일어나 덤벼들 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Your shed blood may rise up to attack you as a group.
+
+흘린 피가 무리 지어 일어나 덤벼들 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You feel a willful anger gathering in your blood.
+
+피 속에 고집스러운 분노가 모이는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel your blood grow even more spiteful.
+
+피가 더욱 앙심을 품는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Your blood calms down again.
+
+피가 다시 잠잠해진다.
+%%%%
+#ko-verified: 0.35.0
+Your blood feels a little less spiteful.
+
+피가 조금 덜 앙심을 품는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+North Wind's embodiment
+
+북풍의 화신
+%%%%
+#ko-verified: 0.35.0
+The North Wind lets you shrug off injuries taken while stampeding.
+
+북풍 덕분에 돌진하는 동안 입은 부상을 떨쳐 낸다.
+%%%%
+#ko-verified: 0.35.0
+You feel the indomitable North Wind bolstering your fortitude.
+
+꺾이지 않는 북풍이 인내력을 북돋는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+The winds are changing....
+
+바람이 바뀌고 있다....
+%%%%
+#ko-verified: 0.35.0
+South Wind's embodiment
+
+남풍의 화신
+%%%%
+#ko-verified: 0.35.0
+The South Wind quickens your rampage movements after stabbing.
+
+남풍 덕분에 기습한 뒤 광란의 움직임이 빨라진다.
+%%%%
+#ko-verified: 0.35.0
+You feel the capricious South Wind quickening your steps.
+
+변덕스러운 남풍이 발걸음을 재촉하는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+West Wind's embodiment
+
+서풍의 화신
+%%%%
+#ko-verified: 0.35.0
+The West Wind empowers your ranged attacks as you Rampage.
+
+서풍 덕분에 광란하는 동안 원거리 공격이 강해진다.
+%%%%
+#ko-verified: 0.35.0
+You feel the generous West Wind guiding your aim.
+
+너그러운 서풍이 조준을 이끄는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+East Wind's embodiment
+
+동풍의 화신
+%%%%
+#ko-verified: 0.35.0
+The East Wind leaves your foes to susceptible to magic after you Rampage.
+
+동풍 덕분에 광란한 뒤 적이 마법에 약해진다.
+%%%%
+#ko-verified: 0.35.0
+You feel the spiteful East Wind laying your enemies bare.
+
+심술궂은 동풍이 적을 무방비로 만드는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Gehenna destruction
+
+게헨나의 파괴
+%%%%
+#ko-verified: 0.35.0
+You draw destruction from the endless fires of Gehenna.
+
+게헨나의 끝없는 불길에서 파괴를 끌어온다.
+%%%%
+#ko-verified: 0.35.0
+You feel your soul grow hot with the fiery destruction of Gehenna.
+
+게헨나의 불타는 파괴로 영혼이 뜨거워지는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Cocytus destruction
+
+코키투스의 파괴
+%%%%
+#ko-verified: 0.35.0
+You draw destruction from the frigid wastes of Cocytus.
+
+코키투스의 얼어붙은 황무지에서 파괴를 끌어온다.
+%%%%
+#ko-verified: 0.35.0
+You feel your soul grow cold with the frigid destruction of Cocytus.
+
+코키투스의 얼어붙은 파괴로 영혼이 차가워지는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Tartarus destruction
+
+타르타로스의 파괴
+%%%%
+#ko-verified: 0.35.0
+You draw destruction from the wailing grief of Tartarus.
+
+타르타로스의 울부짖는 슬픔에서 파괴를 끌어온다.
+%%%%
+#ko-verified: 0.35.0
+You feel your soul grow tainted with the deathly destruction of Tartarus.
+
+타르타로스의 죽음 같은 파괴로 영혼이 더럽혀지는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Dis destruction
+
+디스의 파괴
+%%%%
+#ko-verified: 0.35.0
+You draw destruction from the ruthless spite of Dis.
+
+디스의 무자비한 앙심에서 파괴를 끌어온다.
+%%%%
+#ko-verified: 0.35.0
+You feel your soul grow bitter with the corrosive destruction of Dis.
+
+디스의 부식하는 파괴로 영혼이 쓰라려지는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Mark of Haemoclasm
+
+혈붕의 표식
+%%%%
+#ko-verified: 0.35.0
+You bear the Mark of Haemoclasm.
+
+혈붕의 표식을 지니고 있다.
+%%%%
+#ko-verified: 0.35.0
+Gore shall rain upon your enemies.
+
+적에게 피가 비처럼 쏟아질 것이다.
+%%%%
+#ko-verified: 0.35.0
+Mark of the Legion
+
+군단의 표식
+%%%%
+#ko-verified: 0.35.0
+You bear the Mark of the Legion.
+
+군단의 표식을 지니고 있다.
+%%%%
+#ko-verified: 0.35.0
+The armies of chaos are now yours to lead.
+
+이제 혼돈의 군대를 이끌 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Mark of Carnage
+
+살육의 표식
+%%%%
+#ko-verified: 0.35.0
+You bear the Mark of Carnage.
+
+살육의 표식을 지니고 있다.
+%%%%
+#ko-verified: 0.35.0
+Your servants grow eager to unleash destruction.
+
+하수인들이 파괴를 풀어놓고 싶어 안달한다.
+%%%%
+#ko-verified: 0.35.0
+Mark of Annihilation
+
+섬멸의 표식
+%%%%
+#ko-verified: 0.35.0
+You bear the Mark of Annihilation.
+
+섬멸의 표식을 지니고 있다.
+%%%%
+#ko-verified: 0.35.0
+You feel the destructive energies within you surge violently.
+
+안에 있는 파괴의 기운이 거세게 솟구치는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Mark of the Tyrant
+
+폭군의 표식
+%%%%
+#ko-verified: 0.35.0
+You bear the Mark of the Tyrant.
+
+폭군의 표식을 지니고 있다.
+%%%%
+#ko-verified: 0.35.0
+Even fiends shall kneel before you now.
+
+이제 악마조차 앞에 무릎 꿇을 것이다.
+%%%%
+#ko-verified: 0.35.0
+Mark of the Celebrant
+
+찬미자의 표식
+%%%%
+#ko-verified: 0.35.0
+You bear the Mark of the Celebrant.
+
+찬미자의 표식을 지니고 있다.
+%%%%
+#ko-verified: 0.35.0
+Your suffering will be repaid in blood.
+
+고통은 피로 갚아질 것이다.
+%%%%
+#ko-verified: 0.35.0
+Mark of Execution
+
+처형의 표식
+%%%%
+#ko-verified: 0.35.0
+You bear the Mark of Execution.
+
+처형의 표식을 지니고 있다.
+%%%%
+#ko-verified: 0.35.0
+Murder takes root in your soul.
+
+영혼에 살의가 뿌리내린다.
+%%%%
+#ko-verified: 0.35.0
+Mark of Atrocity
+
+잔학의 표식
+%%%%
+#ko-verified: 0.35.0
+You bear the Mark of Atrocity.
+
+잔학의 표식을 지니고 있다.
+%%%%
+#ko-verified: 0.35.0
+You will scour this world clean.
+
+이 세상을 깨끗이 쓸어버릴 것이다.
+%%%%
+#ko-verified: 0.35.0
+Mark of the Fanatic
+
+광신도의 표식
+%%%%
+#ko-verified: 0.35.0
+You bear the Mark of the Fanatic.
+
+광신도의 표식을 지니고 있다.
+%%%%
+#ko-verified: 0.35.0
+You will become an instrument of Makhleb's will.
+
+마클렙의 뜻을 이루는 도구가 될 것이다.
+%%%%
+#ko-verified: 0.35.0
+Removed mutation
+
+제거된 변이
+%%%%
+#ko-verified: 0.35.0
+You feel more conspicuous.
+
+더 눈에 띄는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You flicker back into view.
+
+깜빡이며 다시 모습이 드러난다.
+%%%%
+#ko-verified: 0.35.0
+The sprites lose interest in your situation.
+
+요정들이 처지에 흥미를 잃는다.
+%%%%
+#ko-verified: 0.35.0
+You lose your grip on the chains of life and death.
+
+삶과 죽음의 사슬을 쥐던 손아귀가 풀린다.
+%%%%
+#ko-verified: 0.35.0
+Your divinely inspired understanding of {0} fades.
+
+{0}에 대한 신이 내린 이해가 희미해진다.
+%%%%
+#ko-verified: 0.35.0
+Your vapourised {0} dissipates without effect.
+
+증발된 {0:이} 아무 효과 없이 흩어진다.
+%%%%
+#ko-verified: 0.35.0
+You are agile.
+
+날렵하다.
+%%%%
+#ko-verified: 0.35.0
+You feel a little less agile now.
+
+이제 조금 덜 날렵한 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You are possessed by a berserker rage.
+
+광전사의 분노에 사로잡혀 있다.
+%%%%
+#ko-verified: 0.35.0
+You are no longer berserk.
+
+더 이상 광폭화 상태가 아니다.
+%%%%
+#ko-verified: 0.35.0
+You are unable to berserk.
+
+광폭화할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You are short of breath.
+
+숨이 차다.
+%%%%
+#ko-verified: 0.35.0
+You have got your breath back.
+
+숨을 되찾았다.
+%%%%
+#ko-verified: 0.35.0
+You are brilliant.
+
+머리가 비상하다.
+%%%%
+#ko-verified: 0.35.0
+You feel a little less clever now.
+
+이제 조금 덜 영리한 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Your spell have diminished power.
+
+주문의 위력이 줄어들었다.
+%%%%
+#ko-verified: 0.35.0
+Your spells return to their normal power.
+
+주문이 원래의 위력을 되찾는다.
+%%%%
+#ko-verified: 0.35.0
+You feel less confused.
+
+혼란이 덜한 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You are no longer glowing.
+
+더 이상 빛나지 않는다.
+%%%%
+#ko-verified: 0.35.0
+You are channelling the dead.
+
+죽은 자를 끌어오고 있다.
+%%%%
+#ko-verified: 0.35.0
+Your unholy channel expires.
+
+사악한 끌어오기가 끝난다.
+%%%%
+#ko-verified: 0.35.0
+Your unholy channel is weakening.
+
+사악한 끌어오기가 약해지고 있다.
+%%%%
+#ko-verified: 0.35.0
+You are divinely vitalised.
+
+신성한 활력을 얻었다.
+%%%%
+#ko-verified: 0.35.0
+You are imbued with divine vigour.
+
+신성한 기운이 깃들어 있다.
+%%%%
+#ko-verified: 0.35.0
+You feel less exhausted.
+
+덜 지친 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You are protected by a layer of icy armour.
+
+얼음 갑옷 층이 지켜 주고 있다.
+%%%%
+#ko-verified: 0.35.0
+You are armoured with a cloak of flame.
+
+불꽃 망토를 갑옷처럼 두르고 있다.
+%%%%
+#ko-verified: 0.35.0
+Your fiery armour burns out.
+
+불꽃 갑옷이 다 타 버린다.
+%%%%
+#ko-verified: 0.35.0
+You are covered in liquid fire.
+
+액체 불에 뒤덮여 있다.
+%%%%
+#ko-verified: 0.35.0
+You are weak-willed.
+
+의지가 약해졌다.
+%%%%
+#ko-verified: 0.35.0
+You feel your willpower return.
+
+의지력이 되돌아오는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You are mighty.
+
+힘이 넘친다.
+%%%%
+#ko-verified: 0.35.0
+You feel a little less mighty now.
+
+이제 힘이 조금 덜 넘치는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You are paralysed.
+
+마비되었다.
+%%%%
+#ko-verified: 0.35.0
+You are petrified.
+
+석화되었다.
+%%%%
+#ko-verified: 0.35.0
+You are vexed.
+
+짜증이 났다.
+%%%%
+#ko-verified: 0.35.0
+You feel more in control of yourself again.
+
+다시 자신을 다스릴 수 있는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You are turning to stone.
+
+돌로 변해 가고 있다.
+%%%%
+#ko-verified: 0.35.0
+You are fragile as glass.
+
+유리처럼 약하다.
+%%%%
+#ko-verified: 0.35.0
+You feel less fragile.
+
+덜 약해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You are resistant to the elements.
+
+원소에 저항한다.
+%%%%
+#ko-verified: 0.35.0
+Your resistance to elements expires.
+
+원소에 대한 저항이 끝난다.
+%%%%
+#ko-verified: 0.35.0
+You start to feel less resistant.
+
+저항이 줄어드는 느낌이 들기 시작한다.
+%%%%
+#ko-verified: 0.35.0
+You feel less slimy.
+
+덜 끈적한 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Your slime is starting to congeal.
+
+점액이 굳기 시작한다.
+%%%%
+#ko-verified: 0.35.0
+You are calling forth ooze from nearby walls.
+
+근처의 벽에서 점액을 불러내고 있다.
+%%%%
+#ko-verified: 0.35.0
+You stop calling forth ooze.
+
+점액 불러내기를 멈춘다.
+%%%%
+#ko-verified: 0.35.0
+You are sleeping.
+
+잠들어 있다.
+%%%%
+#ko-verified: 0.35.0
+You can move swiftly.
+
+재빠르게 움직일 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You are covering ground slowly.
+
+느리게 이동하고 있다.
+%%%%
+#ko-verified: 0.35.0
+You are about to teleport.
+
+곧 순간 이동한다.
+%%%%
+#ko-verified: 0.35.0
+You are standing in death's doorway.
+
+죽음의 문턱에 서 있다.
+%%%%
+#ko-verified: 0.35.0
+Your life is in your own {0} again!
+
+다시 목숨이 자기 {0}에 달렸다!
+%%%%
+#ko-verified: 0.35.0
+Your time is quickly running out!
+
+시간이 빠르게 다해 가고 있다!
+%%%%
+#ko-verified: 0.35.0
+You are unable to enter death's door.
+
+죽음의 문턱에 들어설 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You step away from death's doorway.
+
+죽음의 문턱에서 물러난다.
+%%%%
+#ko-verified: 0.35.0
+Quad Damage is wearing off.
+
+4배 피해가 끝나 간다.
+%%%%
+#ko-verified: 0.35.0
+You radiate silence.
+
+침묵을 내뿜는다.
+%%%%
+#ko-verified: 0.35.0
+Your hearing returns.
+
+청각이 돌아온다.
+%%%%
+#ko-verified: 0.35.0
+You are terrified.
+
+겁에 질려 있다.
+%%%%
+#ko-verified: 0.35.0
+Your fear fades away.
+
+두려움이 사라진다.
+%%%%
+#ko-verified: 0.35.0
+You are in the eye of a polar vortex.
+
+극지 소용돌이의 눈 속에 있다.
+%%%%
+#ko-verified: 0.35.0
+You are unleashing a barrage of alchemical reagents.
+
+연금술 시약을 마구 퍼붓고 있다.
+%%%%
+#ko-verified: 0.35.0
+You are chanting a vengeful prayer.
+
+복수의 기도를 읊고 있다.
+%%%%
+#ko-verified: 0.35.0
+Your prayer is nearing its end.
+
+기도가 끝나 간다.
+%%%%
+#ko-verified: 0.35.0
+You are channelling the inexorable grasp of Yredelemnul.
+
+이레델렘눌의 거스를 수 없는 손아귀를 끌어오고 있다.
+%%%%
+#ko-verified: 0.35.0
+You are liquefying the ground beneath you.
+
+발밑의 땅을 액체로 만들고 있다.
+%%%%
+#ko-verified: 0.35.0
+The ground is no longer liquid beneath you.
+
+발밑의 땅이 더 이상 액체가 아니다.
+%%%%
+#ko-verified: 0.35.0
+You possess the skills of a mighty hero.
+
+강력한 영웅의 기술을 지니고 있다.
+%%%%
+#ko-verified: 0.35.0
+Your blows are lightning fast.
+
+공격이 번개처럼 빠르다.
+%%%%
+#ko-verified: 0.35.0
+You are unable to create a polar vortex.
+
+극지 소용돌이를 만들 수 없다.
+%%%%
+#ko-verified: 0.35.0
+The winds around you calm down.
+
+주위의 바람이 잦아든다.
+%%%%
+#ko-verified: 0.35.0
+You are disjoining your surroundings.
+
+주변을 분리하고 있다.
+%%%%
+#ko-verified: 0.35.0
+The translocation energy dissipates.
+
+전이 에너지가 흩어진다.
+%%%%
+#ko-verified: 0.35.0
+A sentinel's mark is revealing your location to enemies.
+
+파수꾼의 표식이 적에게 위치를 드러내고 있다.
+%%%%
+#ko-verified: 0.35.0
+The sentinel's mark upon you fades away.
+
+몸에 새겨진 파수꾼의 표식이 사라진다.
+%%%%
+#ko-verified: 0.35.0
+Your melee and ranged attacks are strengthened by the souls of the fallen.
+
+쓰러진 자들의 영혼이 근접 공격과 원거리 공격을 강화한다.
+%%%%
+#ko-verified: 0.35.0
+Your fugue has ended.
+
+둔주가 끝났다.
+%%%%
+#ko-verified: 0.35.0
+You are losing your grip on the fallen.
+
+쓰러진 자들을 붙잡던 손아귀가 풀리고 있다.
+%%%%
+#ko-verified: 0.35.0
+You are covered in terrible wounds.
+
+끔찍한 상처로 뒤덮여 있다.
+%%%%
+#ko-verified: 0.35.0
+Your attacks are enfeebled.
+
+공격이 약해졌다.
+%%%%
+#ko-verified: 0.35.0
+Your attacks no longer feel as feeble.
+
+공격이 더 이상 약하게 느껴지지 않는다.
+%%%%
+#ko-verified: 0.35.0
+You are firmly anchored to this plane.
+
+이 차원에 단단히 고정되어 있다.
+%%%%
+#ko-verified: 0.35.0
+You are no longer firmly anchored in space.
+
+더 이상 공간에 단단히 고정되어 있지 않다.
+%%%%
+#ko-verified: 0.35.0
+You are unable to move around.
+
+돌아다닐 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You are able to move again.
+
+다시 움직일 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You refuse to leave the level so soon after announcing yourself.
+
+존재를 알린 직후라 이 층을 떠날 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You feel willing to depart the floor again.
+
+다시 이 층을 떠날 마음이 든다.
+%%%%
+#ko-verified: 0.35.0
+You are enlightened. (Will+)
+
+깨달음을 얻었다. (Will+)
+%%%%
+#ko-verified: 0.35.0
+Your enlightenment fades.
+
+깨달음이 희미해진다.
+%%%%
+#ko-verified: 0.35.0
+You are radiating toxic energy.
+
+독성 에너지를 내뿜고 있다.
+%%%%
+#ko-verified: 0.35.0
+Your toxic aura wanes.
+
+독성 오라가 약해진다.
+%%%%
+#ko-verified: 0.35.0
+You are reciting Zin's Axioms of Law.
+
+진의 법의 공리를 낭송하고 있다.
+%%%%
+#ko-verified: 0.35.0
+You are unable to recite.
+
+낭송할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You are ready to recite again.
+
+다시 낭송할 준비가 되었다.
+%%%%
+#ko-verified: 0.35.0
+You are more vulnerable to fire.
+
+화염에 더 취약하다.
+%%%%
+#ko-verified: 0.35.0
+You feel less vulnerable to fire.
+
+화염에 덜 취약해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Barbed spikes are embedded in your body.
+
+가시 돋친 바늘이 몸에 박혀 있다.
+%%%%
+#ko-verified: 0.35.0
+You are more vulnerable to poison.
+
+독에 더 취약하다.
+%%%%
+#ko-verified: 0.35.0
+You feel less vulnerable to poison.
+
+독에 덜 취약해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You are partly encased in ice.
+
+몸이 일부 얼음에 갇혀 있다.
+%%%%
+#ko-verified: 0.35.0
+The ice encasing you melts away.
+
+몸을 가두던 얼음이 녹아 없어진다.
+%%%%
+#ko-verified: 0.35.0
+You are teleporting projectiles at a target.
+
+목표에게 투사체를 순간 이동시키고 있다.
+%%%%
+#ko-verified: 0.35.0
+Your dimensional bullseye dissipates.
+
+차원 과녁이 흩어진다.
+%%%%
+#ko-verified: 0.35.0
+You are summoning a forest.
+
+숲을 불러내고 있다.
+%%%%
+#ko-verified: 0.35.0
+Space becomes stable.
+
+공간이 안정된다.
+%%%%
+#ko-verified: 0.35.0
+You are beckoning forth a horde of dragons.
+
+드래곤 무리를 불러내고 있다.
+%%%%
+#ko-verified: 0.35.0
+The roar of the dragon horde subsides.
+
+드래곤 무리의 포효가 잦아든다.
+%%%%
+#ko-verified: 0.35.0
+You are unable to call dragons.
+
+드래곤을 부를 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can once more reach out to the dragon horde.
+
+다시 드래곤 무리에게 손을 뻗을 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Qazlal is protecting you from fire.
+
+카즐랄이 화염으로부터 지켜 주고 있다.
+%%%%
+#ko-verified: 0.35.0
+You feel less protected from fire.
+
+화염으로부터 덜 보호받는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Your protection from fire is fading.
+
+화염으로부터의 보호가 약해지고 있다.
+%%%%
+#ko-verified: 0.35.0
+Qazlal is protecting you from cold.
+
+카즐랄이 냉기로부터 지켜 주고 있다.
+%%%%
+#ko-verified: 0.35.0
+You feel less protected from cold.
+
+냉기로부터 덜 보호받는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Your protection from cold is fading.
+
+냉기로부터의 보호가 약해지고 있다.
+%%%%
+#ko-verified: 0.35.0
+Qazlal is protecting you from electricity.
+
+카즐랄이 전기로부터 지켜 주고 있다.
+%%%%
+#ko-verified: 0.35.0
+You feel less protected from electricity.
+
+전기로부터 덜 보호받는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Your protection from electricity is fading.
+
+전기로부터의 보호가 약해지고 있다.
+%%%%
+#ko-verified: 0.35.0
+Qazlal is protecting you from physical damage.
+
+카즐랄이 물리 피해로부터 지켜 주고 있다.
+%%%%
+#ko-verified: 0.35.0
+You feel less protected from physical attacks.
+
+물리 공격으로부터 덜 보호받는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Your protection from physical attacks is fading.
+
+물리 공격으로부터의 보호가 약해지고 있다.
+%%%%
+#ko-verified: 0.35.0
+You are corroded.
+
+부식되었다.
+%%%%
+#ko-verified: 0.35.0
+You are no longer corroded.
+
+더 이상 부식되지 않았다.
+%%%%
+#ko-verified: 0.35.0
+You are horrified, weakening your attacks and spells.
+
+공포에 질려 공격과 주문이 약해졌다.
+%%%%
+#ko-verified: 0.35.0
+You are shielded by the power of the Shining One.
+
+빛나는 자의 힘이 지켜 주고 있다.
+%%%%
+#ko-verified: 0.35.0
+You are briefly shielded after casting or invoking.
+
+주문을 쓰거나 기원한 뒤 잠깐 보호막이 생긴다.
+%%%%
+#ko-verified: 0.35.0
+You are regenerating under the effects of ambrosia.
+
+암브로시아의 효과로 재생하고 있다.
+%%%%
+#ko-verified: 0.35.0
+You are rapidly regenerating magical energy.
+
+마력을 빠르게 재생하고 있다.
+%%%%
+#ko-verified: 0.35.0
+A terrible howling echoes in your mind.
+
+끔찍한 울부짖음이 머릿속에 울린다.
+%%%%
+#ko-verified: 0.35.0
+The infernal howling subsides.
+
+지옥의 울부짖음이 잦아든다.
+%%%%
+#ko-verified: 0.35.0
+Vertigo is making it harder to attack, cast, and dodge.
+
+현기증 때문에 공격, 주문 시전, 회피가 더 어렵다.
+%%%%
+#ko-verified: 0.35.0
+The world stops spinning.
+
+세상이 그만 빙빙 돈다.
+%%%%
+#ko-verified: 0.35.0
+Your shed blood clings to and protects you.
+
+흘린 피가 몸에 달라붙어 지켜 준다.
+%%%%
+#ko-verified: 0.35.0
+Your blood armour dries and flakes away.
+
+피 갑옷이 말라 부서져 떨어진다.
+%%%%
+#ko-verified: 0.35.0
+Your weapon is exuding a protective aura.
+
+무기에서 보호 오라가 흘러나오고 있다.
+%%%%
+#ko-verified: 0.35.0
+You are unable to hop.
+
+도약할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You are ready to hop once more.
+
+다시 도약할 준비가 되었다.
+%%%%
+#ko-verified: 0.35.0
+You feel energetic enough to blinkbolt again.
+
+다시 점멸 번개를 쓸 기운이 난다.
+%%%%
+#ko-verified: 0.35.0
+You are acrobatic and have increased evasion.
+
+몸이 날래서 회피가 늘었다.
+%%%%
+#ko-verified: 0.35.0
+You attract monsters toward you.
+
+괴물을 끌어들인다.
+%%%%
+#ko-verified: 0.35.0
+You are rapidly regenerating health and magic.
+
+체력과 마력을 빠르게 재생하고 있다.
+%%%%
+#ko-verified: 0.35.0
+You are unable to speak a word of chaos.
+
+혼돈의 말을 할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You are ready to speak a word of chaos again.
+
+다시 혼돈의 말을 할 준비가 되었다.
+%%%%
+#ko-verified: 0.35.0
+Casting spells may cause you to lose access to your magic.
+
+주문을 쓰면 마법을 쓸 수 없게 될 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Your magic seems less tainted.
+
+마법이 덜 오염된 것 같다.
+%%%%
+#ko-verified: 0.35.0
+You are unable to cast spells.
+
+주문을 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You regain access to your magic.
+
+다시 마법을 쓸 수 있게 된다.
+%%%%
+#ko-verified: 0.35.0
+You are rising toward the ceiling.
+
+천장을 향해 떠오르고 있다.
+%%%%
+#ko-verified: 0.35.0
+Your sickness prevents you from regenerating health.
+
+병 때문에 체력을 재생하지 못한다.
+%%%%
+#ko-verified: 0.35.0
+You feel your health improve.
+
+체력이 나아지는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You are unable to blink.
+
+점멸할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You feel ready to blink again.
+
+다시 점멸할 준비가 된 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You are unable to cast Gavotte.
+
+가보트를 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Gravity stabilises in your vicinity.
+
+주위의 중력이 안정된다.
+%%%%
+#ko-verified: 0.35.0
+You are unable to cast Hellfire Mortar.
+
+지옥불 박격포를 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You feel ready to split the earth once more.
+
+다시 땅을 가를 준비가 된 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You are reanimating the dead.
+
+죽은 자를 되살리고 있다.
+%%%%
+#ko-verified: 0.35.0
+Your reaping aura expires.
+
+수확의 오라가 끝난다.
+%%%%
+#ko-verified: 0.35.0
+Your reaping aura is weakening.
+
+수확의 오라가 약해지고 있다.
+%%%%
+#ko-verified: 0.35.0
+You are unable to siphon essence.
+
+정수를 빨아들일 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You are ready to siphon essence again.
+
+다시 정수를 빨아들일 준비가 되었다.
+%%%%
+#ko-verified: 0.35.0
+You are unable to performed a blood rite.
+
+피의 의식을 행할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Your swarm has recently come to your defence.
+
+얼마 전 무리가 지켜 주러 나왔다.
+%%%%
+#ko-verified: 0.35.0
+Your orb of stardust has temporarily expended its magic.
+
+별가루의 오브가 잠시 마력을 다 썼다.
+%%%%
+#ko-verified: 0.35.0
+Your orb of mesmerism has temporarily expended its magic.
+
+최면의 오브가 잠시 마력을 다 썼다.
+%%%%
+#ko-verified: 0.35.0
+Your orb has recharged its mesmeric power.
+
+오브가 최면의 힘을 다시 채웠다.
+%%%%
+#ko-verified: 0.35.0
+Your lithotoxin has recently activated.
+
+얼마 전 석독이 발동했다.
+%%%%
+#ko-verified: 0.35.0
+Your hands have recently discharged their full voltage.
+
+얼마 전 손에서 전압을 모두 방출했다.
+%%%%
+#ko-verified: 0.35.0
+You are surrounded by jinxing sprites.
+
+징크스를 거는 요정들이 주위를 둘러싸고 있다.
+%%%%
+#ko-verified: 0.35.0
+The jinxing sprites lose interest in you.
+
+징크스를 거는 요정들이 흥미를 잃는다.
+%%%%
+#ko-verified: 0.35.0
+You are unable to call your canine familiar.
+
+개 사역마를 부를 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Your familiar recovers from its injuries.
+
+사역마가 부상에서 회복한다.
+%%%%
+#ko-verified: 0.35.0
+You may recruit a defeated apostle into your service
+
+쓰러뜨린 사도를 부하로 들일 수 있다
+%%%%
+#ko-verified: 0.35.0
+You are enveloped in primordial darkness.
+
+태고의 어둠에 휩싸여 있다.
+%%%%
+#ko-verified: 0.35.0
+Night gives way to day once more.
+
+밤이 물러가고 다시 낮이 온다.
+%%%%
+#ko-verified: 0.35.0
+The further away your target is the more your accuracy is reduced.
+
+목표가 멀수록 명중률이 더 떨어진다.
+%%%%
+#ko-verified: 0.35.0
+Your vision returns to normal.
+
+시야가 정상으로 돌아온다.
+%%%%
+#ko-verified: 0.35.0
+The sign of ruin enfeebles you when you suffer attacks.
+
+파멸의 징표 때문에 공격을 받으면 약해진다.
+%%%%
+#ko-verified: 0.35.0
+The sign of ruin upon you fades.
+
+몸에 새겨진 파멸의 징표가 사라진다.
+%%%%
+#ko-verified: 0.35.0
+You are beckoning forth the legions of chaos.
+
+혼돈의 군단을 불러내고 있다.
+%%%%
+#ko-verified: 0.35.0
+Your infernal gateway subsides.
+
+지옥문이 잦아든다.
+%%%%
+#ko-verified: 0.35.0
+You are surrounded by a whirlwind of blades.
+
+칼날 회오리가 주위를 감싸고 있다.
+%%%%
+#ko-verified: 0.35.0
+You feel a little less murderous for the moment.
+
+잠시 살의가 조금 가라앉는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Your Destruction is growing increasingly wild.
+
+파괴가 점점 더 거칠어지고 있다.
+%%%%
+#ko-verified: 0.35.0
+You are untethered in space.
+
+공간에서 풀려나 있다.
+%%%%
+#ko-verified: 0.35.0
+You feel more stable.
+
+더 안정된 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You are making an unholy racket with your haunted armour.
+
+유령 들린 갑옷으로 사악한 소음을 내고 있다.
+%%%%
+#ko-verified: 0.35.0
+Your flames burn bright with remembrance.
+
+불꽃이 기억으로 환하게 타오른다.
+%%%%
+#ko-verified: 0.35.0
+Your flames start to waver.
+
+불꽃이 흔들리기 시작한다.
+%%%%
+#ko-verified: 0.35.0
+Your strikes ignite an explosive catalyst.
+
+공격이 폭발성 촉매에 불을 붙인다.
+%%%%
+#ko-verified: 0.35.0
+Your shroud of slime is broken and needs time to repair.
+
+점액 장막이 깨져서 고칠 시간이 필요하다.
+%%%%
+#ko-verified: 0.35.0
+Your slime shroud regrows.
+
+점액 장막이 다시 자란다.
+%%%%
+#ko-verified: 0.35.0
+Your melee attacks are strengthened by primal bloodlust.
+
+원초적인 피의 갈증이 근접 공격을 강화한다.
+%%%%
+#ko-verified: 0.35.0
+Your bloodlust subsides.
+
+피의 갈증이 가라앉는다.
+%%%%
+#ko-verified: 0.35.0
+You feel your bloodlust ebbing.
+
+피의 갈증이 잦아드는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You are parrying attacks and have increased SH.
+
+공격을 쳐 내고 있어 SH가 늘었다.
+%%%%
+#ko-verified: 0.35.0
+You feel very devious.
+
+아주 교활해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel less devious.
+
+덜 교활해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Your maw is digesting a delicious meal.
+
+아가리가 맛있는 먹이를 소화하고 있다.
+%%%%
+#ko-verified: 0.35.0
+You finish digesting your meal.
+
+먹이를 다 소화한다.
+%%%%
+#ko-verified: 0.35.0
+You stop stampeding.
+
+돌진을 멈춘다.
+%%%%
+#ko-verified: 0.35.0
+Your tailwind grows less brisk.
+
+뒷바람이 덜 거세진다.
+%%%%
+#ko-verified: 0.35.0
+You are unable to cast Sirocco.
+
+시로코를 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You feel hot winds gather around you again.
+
+다시 뜨거운 바람이 주위에 모이는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You are insubstantial.
+
+실체가 없다.
+%%%%
+#ko-verified: 0.35.0
+You feel more solid again.
+
+다시 단단해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Your limbs are incredibly long.
+
+팔다리가 믿을 수 없을 만큼 길다.
+%%%%
+#ko-verified: 0.35.0
+Your limbs return to their normal size.
+
+팔다리가 원래 크기로 돌아온다.
+%%%%
+#ko-verified: 0.35.0
+You are quickly growing irritated.
+
+빠르게 짜증이 나고 있다.
+%%%%
+#ko-verified: 0.35.0
+You rampage instantly towards enemies.
+
+적을 향해 순식간에 광란한다.
+%%%%
+#ko-verified: 0.35.0
+Your burst of speed ends.
+
+순간 가속이 끝난다.
+%%%%
+#ko-verified: 0.35.0
+You are rapidly tossing pebbles at your foes.
+
+적에게 조약돌을 빠르게 던지고 있다.
+%%%%
+#ko-verified: 0.35.0
+You are stumbling and have reduced evasion.
+
+비틀거려서 회피가 줄었다.
+%%%%
+#ko-verified: 0.35.0
+You have recently used your second wind
+
+얼마 전 두 번째 바람을 썼다
+%%%%
+#ko-verified: 0.35.0
+You feel your endurance being bolstered by the wind.
+
+바람이 인내력을 북돋는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You flicker for a moment.
+
+잠깐 깜빡인다.
+%%%%
+#ko-verified: 0.35.0
+You break out of your daze.
+
+멍한 상태에서 벗어난다.
+%%%%
+#ko-verified: 0.35.0
+Your icy envelope is restored.
+
+얼음 막이 되살아난다.
+%%%%
+#ko-verified: 0.35.0
+Your willpower is greatly increased.
+
+의지력이 크게 늘었다.
+%%%%
+#ko-verified: 0.35.0
+You feel the effects of Trog's Hand fading.
+
+트로그의 손의 효과가 사라지는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You are spewing a noxious bog.
+
+독한 늪을 토해 내고 있다.
+%%%%
+#ko-verified: 0.35.0
+Your noxious spew wanes.
+
+독한 토사물이 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+You have covered nearby walls with an icy ambush.
+
+근처의 벽을 얼음 매복으로 덮었다.
+%%%%
+#ko-verified: 0.35.0
+Heavenly clouds are increasing your accuracy and damage.
+
+천상의 구름이 명중률과 피해를 높여 주고 있다.
+%%%%
+#ko-verified: 0.35.0
+You can drink potions again.
+
+다시 물약을 마실 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You can read scrolls again.
+
+다시 두루마리를 읽을 수 있다.
+%%%%
+#ko-verified: 0.35.0
+A servant of Beogh has come to challenge you.
+
+베오그의 하인이 도전하러 왔다.
+%%%%
+#ko-verified: 0.35.0
+You are seeking vengeance for the death of your brethren.
+
+형제들의 죽음에 복수하려 하고 있다.
+%%%%
+#ko-verified: 0.35.0
+You feel less drowsy.
+
+덜 졸린 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Your slimification abates.
+
+점액화가 잦아든다.
+%%%%
+#ko-verified: 0.35.0
+The regenerative ooze finishes dripping off of you.
+
+재생 점액이 몸에서 다 흘러내린다.
+%%%%
+#ko-verified: 0.35.0
+Your body feels full of potential once again.
+
+몸에 다시 잠재력이 가득 찬 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Xom fake banish
+
+좀의 가짜 추방
+%%%%
+#ko-verified: 0.35.0
+You often become slowed when damaged by fire.
+
+화염 피해를 입으면 자주 느려진다.
+%%%%
+#ko-verified: 0.35.0
+You often become weak and blind when damaged by cold.
+
+냉기 피해를 입으면 자주 약해지고 눈이 먼다.
+%%%%
+#ko-verified: 0.35.0
+You often become unable to move when damaged by electricity.
+
+전기 피해를 입으면 자주 움직일 수 없게 된다.
+%%%%
+#ko-verified: 0.35.0
+Your slaying and spellpower are decreased in confined spaces.
+
+좁은 곳에서는 살상력과 주문 위력이 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+Your evasion is greatly reduced while moving.
+
+움직이는 동안 회피가 크게 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+the Removed
+
+제거된 자
+%%%%
+#ko-verified: 0.35.0
+You feel a strange sense of nostalgia.
+
+묘한 향수가 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+You heal other nearby enemies whenever you kill a monster.
+
+괴물을 죽일 때마다 근처의 다른 적을 회복시킨다.
+%%%%
+#ko-verified: 0.35.0
+Enemies in your sight sometimes split into clones of themselves.
+
+시야 안의 적이 가끔 자신의 복제로 갈라진다.
+%%%%
+#ko-verified: 0.35.0
+the Dilettante
+
+어설픈 자
+%%%%
+#ko-verified: 0.35.0
+You are less proficient with several skills.
+
+여러 기술에 덜 능숙하다.
+%%%%
+#ko-verified: 0.35.0
+Enemies you spot sometimes become touched by paradox.
+
+발견한 적이 가끔 역설에 물든다.
+%%%%
+#ko-verified: 0.35.0
+Enemies you encounter may be immune to damage from range.
+
+마주친 적이 원거리 피해에 면역일 수 있다.
+%%%%
+#ko-verified: 0.35.0
+the Hunted
+
+쫓기는 자
+%%%%
+#ko-verified: 0.35.0
+When enemies are summoned, they will appear beside you instead.
+
+적이 소환되면 대신 옆에 나타난다.
+%%%%
+#ko-verified: 0.35.0
+When alone and injured, reapers sometimes come to claim you.
+
+혼자 다쳐 있으면 가끔 사신이 데리러 온다.
+%%%%
+#ko-verified: 0.35.0
+corrupt yourself such that
+
+몸을 이렇게 타락시켜
+%%%%
+#ko-verified: 0.35.0
+sacrificed purity
+
+순수함을 희생함
+%%%%
+#ko-verified: 0.35.0
+sacrifice your ability to read unless badly injured
+
+크게 다치지 않는 한 읽는 능력을 희생
+%%%%
+#ko-verified: 0.35.0
+sacrificed words
+
+말을 희생함
+%%%%
+#ko-verified: 0.35.0
+sacrifice your ability to drink unless badly injured
+
+크게 다치지 않는 한 마시는 능력을 희생
+%%%%
+#ko-verified: 0.35.0
+sacrificed drink
+
+마실 것을 희생함
+%%%%
+#ko-verified: 0.35.0
+sacrificed essence
+
+정수를 희생함
+%%%%
+#ko-verified: 0.35.0
+sacrificed health
+
+체력을 희생함
+%%%%
+#ko-verified: 0.35.0
+sacrifice your ability to go unnoticed
+
+들키지 않는 능력을 희생
+%%%%
+#ko-verified: 0.35.0
+sacrificed stealth
+
+은신을 희생함
+%%%%
+#ko-verified: 0.35.0
+sacrifice all use of magical tools
+
+마법 도구를 모두 쓰지 않기로 희생
+%%%%
+#ko-verified: 0.35.0
+sacrificed evocations
+
+마도구술을 희생함
+%%%%
+#ko-verified: 0.35.0
+sacrifice your ability to be loved
+
+사랑받는 능력을 희생
+%%%%
+#ko-verified: 0.35.0
+sacrificed love
+
+사랑을 희생함
+%%%%
+#ko-verified: 0.35.0
+sacrifice your courage
+
+용기를 희생
+%%%%
+#ko-verified: 0.35.0
+sacrificed courage
+
+용기를 희생함
+%%%%
+#ko-verified: 0.35.0
+sacrifice all use of
+
+다음을 모두 쓰지 않기로 희생:
+%%%%
+#ko-verified: 0.35.0
+sacrificed arcana
+
+비술을 희생함
+%%%%
+#ko-verified: 0.35.0
+sacrifice your Dodging skill
+
+회피술 기술을 희생
+%%%%
+#ko-verified: 0.35.0
+sacrificed dodging
+
+회피를 희생함
+%%%%
+#ko-verified: 0.35.0
+sacrifice your Armour skill
+
+갑옷 착용 기술을 희생
+%%%%
+#ko-verified: 0.35.0
+sacrificed armour
+
+갑옷을 희생함
+%%%%
+#ko-verified: 0.35.0
+sacrifice one of your
+
+다음 가운데 하나를 희생:
+%%%%
+#ko-verified: 0.35.0
+sacrificed a hand
+
+손 하나를 희생함
+%%%%
+#ko-verified: 0.35.0
+sacrifice your experiences
+
+경험을 희생
+%%%%
+#ko-verified: 0.35.0
+sacrificed experience
+
+경험을 희생함
+%%%%
+#ko-verified: 0.35.0
+sacrifice your skill
+
+기술을 희생
+%%%%
+#ko-verified: 0.35.0
+sacrificed skill
+
+기술을 희생함
+%%%%
+#ko-verified: 0.35.0
+sacrificed an eye
+
+눈 하나를 희생함
+%%%%
+#ko-verified: 0.35.0
+sacrifice your resistance to extreme temperatures
+
+극심한 온도에 대한 저항을 희생
+%%%%
+#ko-verified: 0.35.0
+sacrificed resistance
+
+저항을 희생함
+%%%%
+#ko-verified: 0.35.0
+sacrifice your ability to change forms
+
+모습을 바꾸는 능력을 희생
+%%%%
+#ko-verified: 0.35.0
+sacrificed forms
+
+변신을 희생함
+%%%%
+#ko-verified: 0.35.0
+the Dungeon
+
+던전
+%%%%
+#ko-verified: 0.35.0
+the Ecumenical Temple
+
+만신전
+%%%%
+#ko-verified: 0.35.0
+Orcish Mines
+
+오크 광산
+%%%%
+#ko-verified: 0.35.0
+the Orcish Mines
+
+오크 광산
+%%%%
+#ko-verified: 0.35.0
+Elven Halls
+
+엘프 전당
+%%%%
+#ko-verified: 0.35.0
+the Elven Halls
+
+엘프 전당
+%%%%
+#ko-verified: 0.35.0
+Dwarven Hall
+
+드워프 전당
+%%%%
+#ko-verified: 0.35.0
+the Dwarven Hall
+
+드워프 전당
+%%%%
+#ko-verified: 0.35.0
+the Lair of Beasts
+
+짐승 소굴
+%%%%
+#ko-verified: 0.35.0
+the Swamp
+
+늪
+%%%%
+#ko-verified: 0.35.0
+the Shoals
+
+여울
+%%%%
+#ko-verified: 0.35.0
+Snake Pit
+
+뱀 구덩이
+%%%%
+#ko-verified: 0.35.0
+the Snake Pit
+
+뱀 구덩이
+%%%%
+#ko-verified: 0.35.0
+Spider Nest
+
+거미 둥지
+%%%%
+#ko-verified: 0.35.0
+the Spider Nest
+
+거미 둥지
+%%%%
+#ko-verified: 0.35.0
+Slime Pits
+
+점액 구덩이
+%%%%
+#ko-verified: 0.35.0
+the Pits of Slime
+
+점액 구덩이
+%%%%
+#ko-verified: 0.35.0
+the Vaults
+
+금고
+%%%%
+#ko-verified: 0.35.0
+Hall of Blades
+
+칼날의 전당
+%%%%
+#ko-verified: 0.35.0
+the Hall of Blades
+
+칼날의 전당
+%%%%
+#ko-verified: 0.35.0
+the Crypt
+
+지하 묘지
+%%%%
+#ko-verified: 0.35.0
+the Tomb of the Ancients
+
+고대인의 무덤
+%%%%
+#ko-verified: 0.35.0
+the Depths
+
+심층부
+%%%%
+#ko-verified: 0.35.0
+the Vestibule of Hell
+
+지옥 현관
+%%%%
+#ko-verified: 0.35.0
+the Iron City of Dis
+
+강철 도시 디스
+%%%%
+#ko-verified: 0.35.0
+An ancient malice corrodes your equipment.
+
+오래된 악의가 장비를 부식시킨다.
+%%%%
+#ko-verified: 0.35.0
+Your scrolls appear blurry in the acrid smoke.
+
+매캐한 연기 속에서 두루마리가 흐릿하게 보인다.
+%%%%
+#ko-verified: 0.35.0
+Your potions freeze solid in the terrible cold.
+
+끔찍한 추위에 물약이 꽁꽁 언다.
+%%%%
+#ko-verified: 0.35.0
+This decaying realm drains your will.
+
+썩어 가는 이 영역이 의지를 빨아들인다.
+%%%%
+#ko-verified: 0.35.0
+the Realm of Zot
+
+조트의 영역
+%%%%
+#ko-verified: 0.35.0
+the Enchanted Forest
+
+마법의 숲
+%%%%
+#ko-verified: 0.35.0
+the Abyss
+
+어비스
+%%%%
+#ko-verified: 0.35.0
+You land on top of a ziggurat so tall you cannot make out the ground.
+
+땅이 보이지 않을 만큼 높은 지구라트 꼭대기에 내려선다.
+%%%%
+#ko-verified: 0.35.0
+You enter a labyrinth!
+
+미궁에 들어선다!
+%%%%
+#ko-verified: 0.35.0
+You enter an inter-dimensional bazaar!
+
+차원 사이의 시장에 들어선다!
+%%%%
+#ko-verified: 0.35.0
+a treasure trove
+
+보물고
+%%%%
+#ko-verified: 0.35.0
+You enter a treasure trove!
+
+보물고에 들어선다!
+%%%%
+#ko-verified: 0.35.0
+You enter a sewer!
+
+하수도에 들어선다!
+%%%%
+#ko-verified: 0.35.0
+an ossuary
+
+납골당
+%%%%
+#ko-verified: 0.35.0
+You enter an ossuary!
+
+납골당에 들어선다!
+%%%%
+#ko-verified: 0.35.0
+You enter a bailey!
+
+성채 안뜰에 들어선다!
+%%%%
+#ko-verified: 0.35.0
+You enter a gauntlet!
+
+시련장에 들어선다!
+%%%%
+#ko-verified: 0.35.0
+Ice Cave
+
+얼음 동굴
+%%%%
+#ko-verified: 0.35.0
+an ice cave
+
+얼음 동굴
+%%%%
+#ko-verified: 0.35.0
+You enter an ice cave!
+
+얼음 동굴에 들어선다!
+%%%%
+#ko-verified: 0.35.0
+You enter a volcano!
+
+화산에 들어선다!
+%%%%
+#ko-verified: 0.35.0
+a wizard's laboratory
+
+마법사의 연구실
+%%%%
+#ko-verified: 0.35.0
+You enter a wizard's laboratory!
+
+마법사의 연구실에 들어선다!
+%%%%
+#ko-verified: 0.35.0
+the Desolation of Salt
+
+소금 황무지
+%%%%
+#ko-verified: 0.35.0
+You enter a great desolation of salt!
+
+거대한 소금 황무지에 들어선다!
+%%%%
+#ko-verified: 0.35.0
+the Arena
+
+투기장
+%%%%
+#ko-verified: 0.35.0
+You enter Okawaru's Arena!
+
+오카와루의 투기장에 들어선다!
+%%%%
+#ko-verified: 0.35.0
+the Crucible of Flesh
+
+살덩이 도가니
+%%%%
+#ko-verified: 0.35.0
+You are dragged down into the Crucible of Flesh!
+
+살덩이 도가니로 끌려 내려간다!
+%%%%
+#ko-verified: 0.35.0
+the Necropolis
+
+망자의 도시
+%%%%
+#ko-verified: 0.35.0
+You enter an ornate necropolis!
+
+화려한 망자의 도시에 들어선다!
+%%%%
+#ko-verified: 0.35.0
+a gutter gulch
+
+하수 협곡
+%%%%
+#ko-verified: 0.35.0
+You enter the Vaults' gutter gulch!
+
+금고의 하수 협곡에 들어선다!
+%%%%
+#ko-verified: 0.35.0
+Xom's Arena of Wonders
+
+좀의 경이로운 투기장
+%%%%
+#ko-verified: 0.35.0
+You are whisked away to a strange place.
+
+낯선 곳으로 휙 옮겨진다.
+%%%%
+#ko-verified: 0.35.0
+You hear a faint sloshing from {0} as it returns to readiness.
+
+{0}에서 희미하게 찰랑이는 소리가 들리더니 다시 쓸 수 있게 된다.
+%%%%
+#ko-verified: 0.35.0
+Water glimmers in {0}, now refilled and ready to use.
+
+{0} 안에서 물이 반짝인다. 다시 채워져 쓸 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You hear chittering from {0}. It's ready.
+
+{0}에서 재잘거리는 소리가 들린다. 준비되었다.
+%%%%
+#ko-verified: 0.35.0
+{0} twitches, refilled and ready to use.
+
+{0:이} 꿈틀거린다. 다시 채워져 쓸 수 있다.
+%%%%
+#ko-verified: 0.35.0
+{0} jingles faintly as it regains its power.
+
+{0:이} 힘을 되찾으며 희미하게 짤랑거린다.
+%%%%
+#ko-verified: 0.35.0
+{0} shakes itself petulantly as it silently regains its power.
+
+{0:이} 심술궂게 몸을 흔들며 조용히 힘을 되찾는다.
+%%%%
+#ko-verified: 0.35.0
+The sword of Cerebov burns away your fire resistance.
+
+케레보프의 검이 화염 저항을 태워 없앤다.
+%%%%
+#ko-verified: 0.35.0
+The sword of Cerebov burns away {0} fire resistance.
+
+케레보프의 검이 {0} 화염 저항을 태워 없앤다.
+%%%%
+#ko-verified: 0.35.0
+You feel a strange sense of familiarity.
+
+묘하게 익숙한 느낌이 든다.
+%%%%
+#ko-verified: 0.35.0
+You feel oddly sad, like being parted from an old friend.
+
+오랜 친구와 헤어진 것처럼 묘하게 슬프다.
+%%%%
+#ko-verified: 0.35.0
+is haunted by guilt!
+
+죄책감에 시달린다!
+%%%%
+#ko-verified: 0.35.0
+A shiver runs down your spine.
+
+등골이 오싹해진다.
+%%%%
+#ko-verified: 0.35.0
+the scythe of Curses
+
+저주의 낫
+%%%%
+#ko-verified: 0.35.0
+{0} put{1} {2} out of {3} misery!
+
+{0:이} {2:을} 고통에서 해방시킨다!
+%%%%
+#ko-verified: 0.35.0
+{0} behead{1} {2}{3}!
+
+{0:이} {2}의 목을 벤다{3}!
+%%%%
+#ko-verified: 0.35.0
+You smell chlorine.
+
+염소 냄새가 난다.
+%%%%
+#ko-verified: 0.35.0
+The staff glows a sickly green.
+
+지팡이가 병든 초록빛으로 빛난다.
+%%%%
+#ko-verified: 0.35.0
+The smell of chlorine vanishes.
+
+염소 냄새가 사라진다.
+%%%%
+#ko-verified: 0.35.0
+The staff's sickly green glow vanishes.
+
+지팡이의 병든 초록빛이 사라진다.
+%%%%
+#ko-verified: 0.35.0
+The sword says, "Hi! I'm the Singing Sword!"
+
+검이 말한다. "안녕! 나는 노래하는 검이야!"
+%%%%
+#ko-verified: 0.35.0
+The Singing Sword hums in delight!
+
+노래하는 검이 기뻐하며 흥얼거린다!
+%%%%
+#ko-verified: 0.35.0
+Singing Sword
+
+노래하는 검
+%%%%
+#ko-verified: 0.35.0
+The Singing Sword sighs.
+
+노래하는 검이 한숨을 쉰다.
+%%%%
+#ko-verified: 0.35.0
+Sulking Sword
+
+토라진 검
+%%%%
+#ko-verified: 0.35.0
+Screaming Sword
+
+비명 지르는 검
+%%%%
+#ko-verified: 0.35.0
+You struggle to resist the curse of the Prune...
+
+가지의 저주를 버텨 내려 애쓴다...
+%%%%
+#ko-verified: 0.35.0
+The curse of the Prune has no hold on the dead.
+
+가지의 저주는 죽은 자를 붙잡지 못한다.
+%%%%
+#ko-verified: 0.35.0
+The curse of the Prune lifts from you.
+
+가지의 저주가 풀린다.
+%%%%
+#ko-verified: 0.35.0
+You feel lightning quick.
+
+번개처럼 빨라진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel rather sluggish.
+
+꽤 굼떠진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+A terrible, searing pain shoots up your arm!
+
+타는 듯한 끔찍한 고통이 팔을 타고 오른다!
+%%%%
+#ko-verified: 0.35.0
+You feel the exhaustion of battles past.
+
+지난 전투들의 피로가 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+You feel less violent.
+
+덜 난폭해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+The mace of Variability scintillates.
+
+변덕의 메이스가 번쩍인다.
+%%%%
+#ko-verified: 0.35.0
+You sense an extremely unholy aura.
+
+엄청나게 사악한 기운이 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+You hear a strange loud sound.
+
+이상하게 큰 소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+A gate to Pandemonium opens briefly!
+
+판데모니움으로 가는 문이 잠깐 열린다!
+%%%%
+#ko-verified: 0.35.0
+Visions of slaying {0} flood into your mind.
+
+{0:을} 죽이는 환영이 머릿속으로 밀려든다.
+%%%%
+#ko-verified: 0.35.0
+Your confusion fades away as the thirst for blood takes over your mind.
+
+피의 갈증이 머릿속을 차지하며 혼란이 사라진다.
+%%%%
+#ko-verified: 0.35.0
+Your thirst for blood fades away.
+
+피의 갈증이 사라진다.
+%%%%
+#ko-verified: 0.35.0
+You feel an uncomfortable desire to slay dragons.
+
+드래곤을 죽이고 싶은 불편한 욕망이 든다.
+%%%%
+#ko-verified: 0.35.0
+You feel an overwhelming desire to slay dragons!
+
+드래곤을 죽이고 싶은 압도적인 욕망이 든다!
+%%%%
+#ko-verified: 0.35.0
+<white>The lance glows brightly as it skewers {0}. You feel that it has reached its full power.</white>
+
+<white>창이 {0:을} 꿰뚫으며 환하게 빛난다. 창이 온전한 힘에 이른 것이 느껴진다.</white>
+%%%%
+#ko-verified: 0.35.0
+<green>The lance glows as it skewers {0}.</green>
+
+<green>창이 {0:을} 꿰뚫으며 빛난다.</green>
+%%%%
+#ko-verified: 0.35.0
+{0} {1} blasted by disruptive energy{2}
+
+{0:이} 교란의 에너지에 강타당한다{2}
+%%%%
+#ko-verified: 0.35.0
+Time to lay down the shillelagh law.
+
+몽둥이로 법을 세울 시간이다.
+%%%%
+#ko-verified: 0.35.0
+You feel oddly protected from the elements.
+
+원소로부터 묘하게 보호받는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You no longer feel protected from the elements.
+
+더 이상 원소로부터 보호받는 느낌이 들지 않는다.
+%%%%
+#ko-verified: 0.35.0
+The light fades from your surroundings.
+
+주위에서 빛이 사라진다.
+%%%%
+#ko-verified: 0.35.0
+The light returns to your surroundings.
+
+주위에 빛이 돌아온다.
+%%%%
+#ko-verified: 0.35.0
+Mutagenic energy flows through {0}!
+
+변이 에너지가 {0:을} 타고 흐른다!
+%%%%
+#ko-verified: 0.35.0
+the plutonium sword
+
+플루토늄 검
+%%%%
+#ko-verified: 0.35.0
+Your body deforms painfully.
+
+몸이 고통스럽게 일그러진다.
+%%%%
+#ko-verified: 0.35.0
+Your limbs ache and wobble like jelly.
+
+팔다리가 쑤시고 젤리처럼 흔들거린다.
+%%%%
+#ko-verified: 0.35.0
+Your body is flooded with magical radiation.
+
+몸에 마법 방사선이 넘쳐흐른다.
+%%%%
+#ko-verified: 0.35.0
+in twain
+
+두 동강으로
+%%%%
+#ko-verified: 0.35.0
+into a thin bloody mist
+
+가느다란 피안개로
+%%%%
+#ko-verified: 0.35.0
+fatally mangle
+
+치명적으로 짓이기다
+%%%%
+#ko-verified: 0.35.0
+like a pig carcass
+
+돼지 시체처럼
+%%%%
+#ko-verified: 0.35.0
+into pieces
+
+산산조각으로
+%%%%
+#ko-verified: 0.35.0
+damnation bolt
+
+저주의 화살
+%%%%
+#ko-verified: 0.35.0
+You feel the wind guiding your aim.
+
+바람이 조준을 이끄는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+The winds around you sigh wistfully and grow still.
+
+주위의 바람이 아쉬운 듯 한숨 쉬며 잠잠해진다.
+%%%%
+#ko-verified: 0.35.0
+The arc blade crackles to life.
+
+아크 블레이드가 지직거리며 깨어난다.
+%%%%
+#ko-verified: 0.35.0
+The arc blade stops crackling.
+
+아크 블레이드의 지직거림이 멈춘다.
+%%%%
+#ko-verified: 0.35.0
+The arc blade crackles.
+
+아크 블레이드가 지직거린다.
+%%%%
+#ko-verified: 0.35.0
+the demon whip "Spellbinder"
+
+악마 채찍 "마법 속박자"
+%%%%
+#ko-verified: 0.35.0
+You are filled with an inner flame.
+
+속에서 불꽃이 가득 차오른다.
+%%%%
+#ko-verified: 0.35.0
+Your inner flame fades away.
+
+속의 불꽃이 사라진다.
+%%%%
+#ko-verified: 0.35.0
+{0} is filled with an inner flame.
+
+{0} 속에서 불꽃이 가득 차오른다.
+%%%%
+#ko-verified: 0.35.0
+The dagger glows with an icy blue light!
+
+단검이 얼음 같은 푸른빛으로 빛난다!
+%%%%
+#ko-verified: 0.35.0
+The dagger stops glowing.
+
+단검의 빛이 멈춘다.
+%%%%
+#ko-verified: 0.35.0
+The scimitar bursts into red hot flame!
+
+시미터가 시뻘건 불꽃으로 타오른다!
+%%%%
+#ko-verified: 0.35.0
+The scimitar stops flaming.
+
+시미터의 불꽃이 멈춘다.
+%%%%
+#ko-verified: 0.35.0
+You feel a darkness envelop your magic.
+
+어둠이 마법을 감싸는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+A voice whispers, "
+
+목소리가 속삭인다. "
+%%%%
+#ko-verified: 0.35.0
+The darkness slowly releases its grasp on your magic.
+
+어둠이 천천히 마법을 놓아준다.
+%%%%
+#ko-verified: 0.35.0
+You feel like a king!
+
+왕이 된 기분이다!
+%%%%
+#ko-verified: 0.35.0
+You feel regal.
+
+위엄이 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+The captain's cutlass flashes! You lacerate {0}!!
+
+선장의 커틀러스가 번쩍인다! {0:을} 베어 가른다!!
+%%%%
+#ko-verified: 0.35.0
+{0} {1} falls to the floor!
+
+{0}의 {1:이} 바닥에 떨어진다!
+%%%%
+#ko-verified: 0.35.0
+En garde!
+
+앙가르드!
+%%%%
+#ko-verified: 0.35.0
+You sense a greater flux of ambient magical fields.
+
+주변 마력장의 흐름이 더 커진 것이 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+The vines latch onto your body!
+
+덩굴이 몸에 달라붙는다!
+%%%%
+#ko-verified: 0.35.0
+The vines fall away from your body!
+
+덩굴이 몸에서 떨어져 나간다!
+%%%%
+#ko-verified: 0.35.0
+Your attunement to healing potions increases.
+
+치유 물약과의 조율이 강해진다.
+%%%%
+#ko-verified: 0.35.0
+Your attunement to healing potions decreases.
+
+치유 물약과의 조율이 약해진다.
+%%%%
+#ko-verified: 0.35.0
+liquefies into a cloud of blood!
+
+피 구름이 되어 녹아내린다!
+%%%%
+#ko-verified: 0.35.0
+The engine hums to life!
+
+엔진이 웅웅거리며 깨어난다!
+%%%%
+#ko-verified: 0.35.0
+The engine shudders to a halt.
+
+엔진이 덜컹거리며 멈춘다.
+%%%%
+#ko-verified: 0.35.0
+Your corpse armour falls away.
+
+시체 갑옷이 떨어져 나간다.
+%%%%
+#ko-verified: 0.35.0
+A chunk of your corpse armour falls away.
+
+시체 갑옷 한 덩이가 떨어져 나간다.
+%%%%
+#ko-verified: 0.35.0
+The bodies of the dead rush to embrace you!
+
+죽은 자들의 몸이 달려와 몸을 감싼다!
+%%%%
+#ko-verified: 0.35.0
+Your shell of carrion and bone grows thicker.
+
+썩은 고기와 뼈의 껍데기가 두꺼워진다.
+%%%%
+#ko-verified: 0.35.0
+The air around you leaps into flame!
+
+주위의 공기에 불길이 치솟는다!
+%%%%
+#ko-verified: 0.35.0
+Your ring of flames gutters out.
+
+불꽃 고리가 사그라진다.
+%%%%
+#ko-verified: 0.35.0
+Your spectral weapon disappears.
+
+영체 무기가 사라진다.
+%%%%
+#ko-verified: 0.35.0
+The crystal ball is unable to connect with your magical essence.
+
+수정 구슬이 마력의 정수와 이어지지 못한다.
+%%%%
+#ko-verified: 0.35.0
+You feel ready to stride towards your foes.
+
+적을 향해 성큼성큼 걸어갈 준비가 된 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You no longer feel ready to stride towards your foes.
+
+더 이상 적을 향해 성큼성큼 걸어갈 준비가 된 느낌이 들지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Storm clouds gather above {0}.
+
+{0} 위로 폭풍 구름이 모인다.
+%%%%
+#ko-verified: 0.35.0
+The gloves are unable to connect with your magical essence.
+
+장갑이 마력의 정수와 이어지지 못한다.
+%%%%
+#ko-verified: 0.35.0
+You feel an incredible surge of magic.
+
+믿을 수 없을 만큼 마력이 솟구친다.
+%%%%
+#ko-verified: 0.35.0
+The surge of magic dissipates.
+
+솟구치던 마력이 흩어진다.
+%%%%
+#ko-verified: 0.35.0
+You feel a whimsical energy watch over you.
+
+변덕스러운 기운이 지켜보는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+The world feels relentlessly logical and grey.
+
+세상이 지독하게 논리적이고 잿빛으로 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+{0} slice{1} through the folds of space itself!
+
+{0:이} 공간의 주름 자체를 베어 가른다!
+%%%%
+#ko-verified: 0.35.0
+The sceptre summons one of its terrible servants.
+
+홀이 무시무시한 하인 하나를 불러낸다.
+%%%%
+#ko-verified: 0.35.0
+Fedhas smiles on your commitment to the cycle of life.
+
+페다스가 생명의 순환에 대한 헌신에 미소 짓는다.
+%%%%
+#ko-verified: 0.35.0
+Your thoughts feel a little more lonely.
+
+생각이 조금 더 외로워진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel supremely confident.
+
+더없이 자신감이 넘친다.
+%%%%
+#ko-verified: 0.35.0
+The air around you shimmers with cruel toxic glee.
+
+주위의 공기가 잔혹한 독기의 기쁨으로 일렁인다.
+%%%%
+#ko-verified: 0.35.0
+The Stagehand's Sword gleams wickedly {0}
+
+무대 담당의 검이 사악하게 번뜩인다 {0}
+%%%%
+#ko-verified: 0.35.0
+but you remain visible.
+
+하지만 여전히 보인다.
+%%%%
+#ko-verified: 0.35.0
+and you become more transparent.
+
+그리고 더 투명해진다.
+%%%%
+#ko-verified: 0.35.0
+and you slip into invisibility!
+
+그리고 투명해져 모습을 감춘다!
+%%%%
+#ko-verified: 0.35.0
+You feel unable to tap into the sword's magical power.
+
+검의 마력을 끌어낼 수 없는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel potentially powerful.
+
+잠재적으로 강력해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel a bit dim.
+
+조금 둔해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel a strange surge of divine displeasure.
+
+묘하게 신의 불쾌함이 솟구치는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+seems less inclined to favour you.
+
+덜 호의적인 것 같다.
+%%%%
+#ko-verified: 0.35.0
+You feel a strange kinship with the steel in your {0}.
+
+{0}의 강철과 묘한 동질감이 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+You feel a cold wind start to gather around you.
+
+주위에 찬 바람이 모이기 시작하는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You continue {0} {1}.
+
+계속 {0} {1}.
+%%%%
+#ko-verified: 0.35.0
+You continue memorising.
+
+계속 외운다.
+%%%%
+#ko-verified: 0.35.0
+You continue meditating on the rock.
+
+계속 바위 위에서 명상한다.
+%%%%
+#ko-verified: 0.35.0
+You continue digging a shaft.
+
+계속 수직굴을 판다.
+%%%%
+#ko-verified: 0.35.0
+You continue imbuing your servitor.
+
+계속 하인에게 힘을 불어넣는다.
+%%%%
+#ko-verified: 0.35.0
+You continue imprinting.
+
+계속 각인한다.
+%%%%
+#ko-verified: 0.35.0
+Sonic Wave: It radiates damaging sonic waves as it strikes, especially in combat involving dangerous or numerous foes.
+
+음파: 공격할 때 해로운 음파를 내뿜으며, 위험하거나 수가 많은 적과 싸울 때 특히 강하다.
+%%%%
+#ko-verified: 0.35.0
+RageSunder: After you perform multiple consecutive attacks, its next
+
+분노 쪼개기: 여러 번 연속으로 공격하면 다음
+%%%%
+#ko-verified: 0.35.0
+attack will deal greatly increased damage and also cleave into targets an extra
+
+공격이 훨씬 큰 피해를 주고 한 칸 더 멀리 있는 목표까지 베어 가른다.
+%%%%
+#ko-verified: 0.35.0
+space away. This effect charges faster and partially retains its charge between
+
+이 효과는 광폭화 상태에서 더 빨리 충전되고, 공격 사이에
+%%%%
+#ko-verified: 0.35.0
+attacks while you are berserk.
+
+충전을 일부 유지한다.
+%%%%
+#ko-verified: 0.35.0
+It causes slowness and exhaustion when equipped.
+
+착용하면 느려지고 탈진한다.
+%%%%
+#ko-verified: 0.35.0
+It extends the wielder's berserk rage when killing foes.
+
+적을 죽이면 착용자의 광폭화 분노가 길어진다.
+%%%%
+#ko-verified: 0.35.0
+Chaos Arc: It occasionally unleashes arcs of chaos on nearby creatures upon striking a foe.
+
+혼돈의 호: 적을 칠 때 가끔 근처의 생물에게 혼돈의 호를 풀어놓는다.
+%%%%
+#ko-verified: 0.35.0
+Prune:     It halves damage taken while paralysed, petrified or unconscious.
+
+가지:     마비, 석화, 의식 없는 상태일 때 받는 피해가 절반이 된다.
+%%%%
+#ko-verified: 0.35.0
+Radiate: It can be activated via the 'a'bility menu to radiate toxic energy, with effectiveness depending on Evocations skill.
+
+방사: '능력 메뉴(a)'로 발동해 독성 에너지를 내뿜을 수 있으며, 효과는 마도구술 기술에 따라 다르다.
+%%%%
+#ko-verified: 0.35.0
+Alch: It enhances your alchemy magic.
+
+연금: 연금술 마법을 강화한다.
+%%%%
+#ko-verified: 0.35.0
+rPois∞: It grants immunity to poison.
+
+rPois∞: 독에 면역이 된다.
+%%%%
+#ko-verified: 0.35.0
+Envenom: If the wielder is skilled in Evocations, they can envenom those struck by it, dealing poison damage which bypasses armour.
+
+독 주입: 착용자가 마도구술에 능숙하면 맞힌 적에게 독을 주입해 갑옷을 무시하는 독 피해를 줄 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Mindtap:  Whenever a successful spell causes magic to be channelled from it, it may also drain additional magic from other enemies in sight, with a chance increasing with spell level.
+
+정신 흡수:  주문이 성공해 이것에서 마력을 끌어오면, 시야 안의 다른 적에게서도 마력을 더 빨아들일 수 있으며, 주문 레벨이 높을수록 확률이 오른다.
+%%%%
+#ko-verified: 0.35.0
+Megavamp:  It occasionally heals its wielder for the full amount of damage dealt when it wounds a living foe.
+
+대흡혈:  살아 있는 적에게 상처를 입히면 가끔 준 피해 전부만큼 착용자를 회복시킨다.
+%%%%
+#ko-verified: 0.35.0
+Curses:    It inflicts powerful necromantic curses on any foe it strikes.
+
+저주:    맞힌 적에게 강력한 강령술 저주를 건다.
+%%%%
+#ko-verified: 0.35.0
+Torment:   It occasionally torments all nearby living foes when it strikes in combat.
+
+고문:   전투 중 적을 칠 때 가끔 근처의 살아 있는 적 모두를 고문한다.
+%%%%
+#ko-verified: 0.35.0
+Hellfire:  It temporarily reduces the fire resistance of those it strikes.
+
+지옥불:  맞힌 상대의 화염 저항을 일시적으로 낮춘다.
+%%%%
+#ko-verified: 0.35.0
++Damnation: It grants the ability to hurl damnation at the cost of health and magic, with strength depending on Evocations skill.
+
++천벌: 체력과 마력을 써서 저주를 내던지는 능력을 주며, 위력은 마도구술 기술에 따라 다르다.
+%%%%
+#ko-verified: 0.35.0
+Hellfire Court: It may summon demons of flame and damnation when striking foes.
+
+지옥불 궁정: 적을 칠 때 불꽃과 저주의 악마를 소환할 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Umbra:     It surrounds you with an aura of shadow, increasing your stealth and reducing the accuracy of all others within it.
+
+그림자:     그림자 오라로 주위를 감싸 은신을 높이고, 그 안에 있는 다른 모든 이의 명중률을 낮춘다.
+%%%%
+#ko-verified: 0.35.0
+Evervamp:  It heals its wielder for a portion of the damage dealt every time it strikes a living foe.
+
+상시 흡혈:  살아 있는 적을 칠 때마다 준 피해의 일부만큼 착용자를 회복시킨다.
+%%%%
+#ko-verified: 0.35.0
+Execute:   It may instantly slay those it strikes, especially weaker foes.
+
+처형:   맞힌 적을 즉사시킬 수 있으며, 약한 적일수록 잘 통한다.
+%%%%
+#ko-verified: 0.35.0
+Salvo: Any attack performed with it also shoots at up to 4 other unobstructed targets in range.
+
+일제 사격: 이것으로 하는 모든 공격은 사거리 안의 가로막히지 않은 다른 목표 최대 4명에게도 쏜다.
+%%%%
+#ko-verified: 0.35.0
+Spectral:  When it strikes, its spirit leaps out and fights alongside the wielder.
+
+영체:  칠 때 정령이 뛰쳐나와 착용자와 함께 싸운다.
+%%%%
+#ko-verified: 0.35.0
+Zealotry:  Whenever the wielder enters a berserk rage, their allies are berserked alongside them.
+
+광신:  착용자가 광폭화하면 동료들도 함께 광폭화한다.
+%%%%
+#ko-verified: 0.35.0
+Damnation: Any ammunition fired from it explodes in a burst of damnation on striking a foe, dealing damage which bypasses armour.
+
+천벌: 이것으로 쏜 탄약은 적을 맞히면 저주의 폭발을 일으켜 갑옷을 무시하는 피해를 준다.
+%%%%
+#ko-verified: 0.35.0
+Decimate: It inflicts additional damage proportional to its victim's maximum health.
+
+대학살: 희생자의 최대 체력에 비례하는 추가 피해를 준다.
+%%%%
+#ko-verified: 0.35.0
+Halo:      It grants its wielder a halo, revealing invisible creatures and increasing accuracy against all within it other than the wielder.
+
+후광:      착용자에게 후광을 주어 투명한 생물을 드러내고, 그 안에 있는 착용자 외 모두에 대한 명중률을 높인다.
+%%%%
+#ko-verified: 0.35.0
+Ele:       It enhances your fire, ice, earth and air magic. If skilled in Evocations, you can discharge powerful blasts of elemental energy when striking with it.
+
+원소:       화염, 냉기, 대지, 대기 마법을 강화한다. 마도구술에 능숙하면 이것으로 칠 때 강력한 원소 에너지를 방출할 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Acc+∞:     It never misses its target.
+
+명중+∞:     목표를 절대 빗나가지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Slay Drac: It inflicts extra damage against dragons and draconians.
+
+드라코 학살: 드래곤과 드라코니언에게 추가 피해를 준다.
+%%%%
+#ko-verified: 0.35.0
+Stab:      It is more effective when stabbing unaware enemies, sometimes treating them as though they were completely helpless.
+
+기습:      눈치채지 못한 적을 기습할 때 더 효과적이며, 가끔 완전히 무방비한 것처럼 다룬다.
+%%%%
+#ko-verified: 0.35.0
+Mutate:    It occasionally inflicts wild transmutation effects on those it strikes, inflicting malmutation or extra damage, or polymorphing them into a new form.
+
+변이:    맞힌 상대에게 가끔 거친 변성 효과를 일으켜 악성 변이나 추가 피해를 주거나, 새 모습으로 변이시킨다.
+%%%%
+#ko-verified: 0.35.0
+Deathbane: It inflicts significantly more damage against the undead.
+
+언데드 파멸: 언데드에게 훨씬 큰 피해를 준다.
+%%%%
+#ko-verified: 0.35.0
+Curare:    It occasionally inflicts asphyxiating poison on those it strikes, dealing poison damage and causing slowness.
+
+쿠라레:    맞힌 상대에게 가끔 질식시키는 독을 넣어 독 피해를 주고 느려지게 한다.
+%%%%
+#ko-verified: 0.35.0
+Disarm:    It may disarm weapon-wielding foes when striking them, dealing extra damage in the process.
+
+무장 해제:    무기를 든 적을 칠 때 무장을 해제하고 추가 피해를 줄 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Penet:     Any ammunition fired by it passes through the targets it hits, potentially hitting all targets in its path until it reaches maximum range.
+
+관통:     이것으로 쏜 탄약은 맞힌 목표를 꿰뚫고 지나가, 최대 사거리에 이를 때까지 경로의 모든 목표를 맞힐 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Quiet:      All noise in your surroundings is dampened.
+
+고요:      주위의 모든 소리가 약해진다.
+%%%%
+#ko-verified: 0.35.0
+Bear:      Going berserk makes the wearer exceptionally tough, and they are slowed for a shorter time afterward.
+
+곰:      광폭화하면 착용자가 유난히 튼튼해지고, 그 뒤에 느려지는 시간이 짧아진다.
+%%%%
+#ko-verified: 0.35.0
+Detect:    It allows the wearer to sense nearby creatures.
+
+감지:    착용자가 근처의 생물을 감지할 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Stab+:     It allows the wearer to make particularly effective stabbing attacks against helpless or unaware enemies with any melee weapon.
+
+기습+:     어떤 근접 무기로든 무방비하거나 눈치채지 못한 적에게 특히 효과적인 기습 공격을 할 수 있다.
+%%%%
+#ko-verified: 0.35.0
+*Englaciate: It radiates cold, occasionally slowing all nearby creatures who are not resistant to cold.
+
+*빙결: 냉기를 내뿜어 냉기에 저항하지 않는 근처의 생물을 가끔 모두 느려지게 한다.
+%%%%
+#ko-verified: 0.35.0
+Flames:    It surrounds you with flame clouds.
+
+불꽃:    화염 구름으로 주위를 감싼다.
+%%%%
+#ko-verified: 0.35.0
+rFlCloud:  It grants immunity to flame clouds.
+
+r화염구름:  화염 구름에 면역이 된다.
+%%%%
+#ko-verified: 0.35.0
+Brill:     It increases the power of your magical spells and halves their MP cost (rounding up).
+
+총명:     마법 주문의 위력을 높이고 MP 비용을 절반으로 줄인다 (올림).
+%%%%
+#ko-verified: 0.35.0
+Will-∞:    It reduces your willpower to zero.
+
+의지-∞:    의지력을 0으로 만든다.
+%%%%
+#ko-verified: 0.35.0
+Dragonpray: It occasionally summons a dragon when using divine abilities with hostile monsters in sight. Chance is 10% + twice the piety cost of the ability used.
+
+용의 기도: 적대적인 괴물이 보일 때 신의 능력을 쓰면 가끔 드래곤을 소환한다. 확률은 10% + 쓴 능력의 신앙심 비용의 두 배다.
+%%%%
+#ko-verified: 0.35.0
+Dark:      It shrouds the wearer in darkness, reducing the range at which they can see and be seen by others.
+
+어둠:      착용자를 어둠으로 감싸, 볼 수 있는 거리와 남에게 보이는 거리를 줄인다.
+%%%%
+#ko-verified: 0.35.0
+Riposte:   It allows the wearer to riposte with melee weapons, swiftly retaliating against missed or blocked melee attacks.
+
+반격:   근접 무기로 반격할 수 있게 해, 빗나가거나 막힌 근접 공격에 재빠르게 되갚는다.
+%%%%
+#ko-verified: 0.35.0
+*Dazzle:   It may blind adjacent enemies who miss an attack against the wearer in melee combat.
+
+*현혹:   근접전에서 착용자를 공격하다 빗나간 인접한 적의 눈을 멀게 할 수 있다.
+%%%%
+#ko-verified: 0.35.0
+*Rats:     When the wearer is hurt, rats may emerge from it to assist them.
+
+*쥐:     착용자가 다치면 쥐들이 나와 도울 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Loud:      It is deafeningly noisy when blocking attacks.
+
+시끄러움:      공격을 막을 때 귀청이 떨어질 듯 시끄럽다.
+%%%%
+#ko-verified: 0.35.0
+Inacc:     It reduces the accuracy of your attacks and spells.
+
+부정확:     공격과 주문의 명중률을 낮춘다.
+%%%%
+#ko-verified: 0.35.0
+Fury:      It extends the wearer's berserk rage when killing foes.
+
+격노:      적을 죽이면 착용자의 광폭화 분노가 길어진다.
+%%%%
+#ko-verified: 0.35.0
+*Thunder:  It occasionally creates storm clouds above nearby enemies.
+
+*천둥:  가끔 근처의 적 위에 폭풍 구름을 만든다.
+%%%%
+#ko-verified: 0.35.0
+rCloud:    It grants its wearer immunity to clouds.
+
+r구름:    착용자를 구름에 면역으로 만든다.
+%%%%
+#ko-verified: 0.35.0
+Demonic:   It occasionally summons demons to assist the wielder when it strikes in combat.
+
+악마:   전투 중 칠 때 가끔 악마를 소환해 착용자를 돕게 한다.
+%%%%
+#ko-verified: 0.35.0
+Mesm:      Its wielder is mesmerised by any visible foes, and it cannot be unequipped while any foes are visible.
+
+매혹:      착용자는 보이는 적에게 매혹되며, 적이 보이는 동안에는 벗을 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Swift:     It allows the wearer to cover ground more swiftly.
+
+신속:     착용자가 더 빨리 이동할 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Manifold Assault: It sometimes launches melee attacks against multiple visible enemies.
+
+다중 습격: 가끔 보이는 여러 적에게 근접 공격을 한다.
+%%%%
+#ko-verified: 0.35.0
+Shatter:   It releases a powerful concussive burst when it strikes, dealing extra damage to the target and all other creatures adjacent to them.
+
+분쇄:   칠 때 강력한 충격파를 내뿜어 목표와 그 옆의 모든 생물에게 추가 피해를 준다.
+%%%%
+#ko-verified: 0.35.0
+Avatar's Aegis: It grants the wearer a chance to resist fire, cold, poison, electricity, acid, and negative energy.
+
+화신의 방패: 착용자가 화염, 냉기, 독, 전기, 산, 음에너지에 저항할 기회를 준다.
+%%%%
+#ko-verified: 0.35.0
+Ring+:   It enables you to equip an extra ring.
+
+반지+:   반지를 하나 더 낄 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Discharge: It occasionally unleashes powerful arcs of lightning upon striking a foe. These may arc to other adjacent creatures (including the wielder, but dealing reduced damage to them) before grounding out.
+
+방전: 적을 칠 때 가끔 강력한 번개 호를 풀어놓는다. 번개는 땅으로 흩어지기 전에 다른 인접한 생물 (착용자도 포함되지만 피해는 줄어든다)에게 옮겨 갈 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Disrupt:   It unleashes wild and unpredictable magical effects upon striking a wizard or a creature with magical abilities.
+
+교란:   마법사나 마법 능력이 있는 생물을 칠 때 거칠고 예측할 수 없는 마법 효과를 일으킨다.
+%%%%
+#ko-verified: 0.35.0
+Silver:    It inflicts extra damage upon those it strikes, and deals substantially increased damage to chaotic, mutated and magically transformed beings.
+
+은:    맞힌 상대에게 추가 피해를 주며, 혼돈의 존재, 변이된 존재, 마법으로 변신한 존재에게는 훨씬 큰 피해를 준다.
+%%%%
+#ko-verified: 0.35.0
+Immolate:  It fills those it strikes with an explosive inner flame.
+
+발화:  맞힌 상대에게 폭발하는 내면의 불꽃을 채운다.
+%%%%
+#ko-verified: 0.35.0
+rFlCloud:  It grants immunity to clouds of flame.
+
+r화염구름:  화염 구름에 면역이 된다.
+%%%%
+#ko-verified: 0.35.0
+Spellvamp: It heals its wielder for a portion of the damage dealt when they wound a living foe with it or with a spell, but its wielder's spells cost health as well as magical power.
+
+주문 흡혈: 이것이나 주문으로 살아 있는 적에게 상처를 입히면 준 피해의 일부만큼 착용자를 회복시키지만, 착용자의 주문은 마력과 함께 체력도 쓴다.
+%%%%
+#ko-verified: 0.35.0
+NoPotionHeal: Its wearer cannot be healed by potions.
+
+물약 회복 불가: 착용자는 물약으로 회복할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+PotionHeal*2: Potions heal its wearer twice as much.
+
+물약 회복*2: 물약이 착용자를 두 배로 회복시킨다.
+%%%%
+#ko-verified: 0.35.0
+Freezing Cloud: It occasionally leaves clouds of freezing vapour upon striking a foe, and grants immunity to clouds of freezing vapour.
+
+얼어붙는 구름: 적을 칠 때 가끔 얼어붙는 증기 구름을 남기며, 얼어붙는 증기 구름에 면역이 된다.
+%%%%
+#ko-verified: 0.35.0
+Omnireflect: It can block and reflect piercing ranged attacks, explosive projectiles, and magical attacks against the wielder's willpower.
+
+전방위 반사: 꿰뚫는 원거리 공격, 폭발하는 투사체, 착용자의 의지력을 노리는 마법 공격을 막고 되튕길 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Freeze:    It freezes victims, dealing an additional one-quarter of any damage that pierces defenders' armour. It may also slow down cold-blooded creatures.
+
+빙결:    희생자를 얼려, 방어자의 갑옷을 꿰뚫은 피해의 4분의 1만큼 추가 피해를 준다. 냉혈 생물을 느려지게 할 수도 있다.
+%%%%
+#ko-verified: 0.35.0
+Rev:       It becomes more effective when it hits something. This effect fades over time.
+
+가속:       무언가를 맞힐수록 더 효과적이 된다. 이 효과는 시간이 지나면 사라진다.
+%%%%
+#ko-verified: 0.35.0
+Reach+:    It can reach especially far, and its reaching attacks ignore other creatures in the way.
+
+사거리+:    특히 멀리 닿으며, 닿는 공격이 가로막는 다른 생물을 무시한다.
+%%%%
+#ko-verified: 0.35.0
+Battle: It summons a battlesphere in combat, with strength depending on Conjurations skill.
+
+전투: 전투 중 전투 구체를 소환하며, 위력은 파괴 마법 기술에 따라 다르다.
+%%%%
+#ko-verified: 0.35.0
+Destructive: It enhances your destructive magic, and weakens non-destructive magic.
+
+파괴적: 파괴적인 마법을 강화하고, 파괴적이지 않은 마법은 약하게 한다.
+%%%%
+#ko-verified: 0.35.0
+Corpsefed: It gathers nearby corpses to temporarily increase the armour it provides.
+
+시체 포식: 근처의 시체를 모아 주는 방어력을 일시적으로 높인다.
+%%%%
+#ko-verified: 0.35.0
+rMiasma:   It protects you from foul pestilence.
+
+r독기:   역겨운 역병으로부터 지켜 준다.
+%%%%
+#ko-verified: 0.35.0
+Rampage+∞: When moving toward enemies, its wearer moves as far as possible, alerting their target en route.
+
+광란+∞: 적을 향해 움직일 때 착용자가 갈 수 있는 한 멀리 움직이며, 가는 길에 목표에게 들킨다.
+%%%%
+#ko-verified: 0.35.0
+Infuse+∞:  It empowers its wearer's blows with all of their magic.
+
+주입+∞:  착용자의 모든 마력을 타격에 실어 강화한다.
+%%%%
+#ko-verified: 0.35.0
+VampMP:    Blows struck in melee replenish the wearer's magic.
+
+흡혈MP:    근접전에서 가한 타격이 착용자의 마력을 채운다.
+%%%%
+#ko-verified: 0.35.0
+*Dream:    It absorbs a single lethal wound into itself, holding its wearer just short of death and releasing dream-creatures to guard them.
+
+*꿈:    치명적인 상처 하나를 대신 흡수해, 착용자를 죽기 직전에 붙잡아 두고 꿈의 생물을 풀어 지키게 한다.
+%%%%
+#ko-verified: 0.35.0
+ID++:      It heals its wearer when they drink unknown potions, and restores their MP when they read unknown scrolls.
+
+감정++:      모르는 물약을 마시면 착용자를 회복시키고, 모르는 두루마리를 읽으면 MP를 회복시킨다.
+%%%%
+#ko-verified: 0.35.0
+Coup de Grace: It may instantly kill foes which have little health.
+
+마지막 일격: 체력이 적은 적을 즉사시킬 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Meekguard: It provides extra protection to wielders with little health.
+
+약자 보호: 체력이 적은 착용자를 더 지켜 준다.
+%%%%
+#ko-verified: 0.35.0
+Anguish:   It makes its victims' attacks reflect back on them.
+
+고뇌:   희생자의 공격이 자신에게 되튕겨지게 한다.
+%%%%
+#ko-verified: 0.35.0
+Steadfast: It prevents involuntary movement, except for blinking, teleportation, or banishment.
+
+굳건함: 점멸, 순간 이동, 추방을 빼고는 원치 않는 이동을 막는다.
+%%%%
+#ko-verified: 0.35.0
+Reach-Cleave: It can be evoked to extend its reach, and strikes at all foes within reach, dealing less damage to those not targeted.
+
+사거리 베기: 발동하면 닿는 거리가 늘어나며, 닿는 거리 안의 모든 적을 치되 목표가 아닌 적에게는 피해를 덜 준다.
+%%%%
+#ko-verified: 0.35.0
+Poleaxe:   It uses either Axes or Polearms skill, whichever is higher.
+
+장대 도끼:   도끼류와 장병기 기술 가운데 높은 쪽을 쓴다.
+%%%%
+#ko-verified: 0.35.0
+Invo=14:   It sets your Invocations skill to 14.
+
+기원=14:   기원술 기술을 14로 정한다.
+%%%%
+#ko-verified: 0.35.0
+Evo=0:    It sets your Evocations skill to 0.
+
+마도=0:    마도구술 기술을 0으로 정한다.
+%%%%
+#ko-verified: 0.35.0
+Slick:     Its wearer cannot be constricted, netted, webbed, or stopped by binding sigils.
+
+미끈:     착용자는 조이기, 그물, 거미줄, 속박의 인장에 붙잡히지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Slippery:  Its wearer slips away from damaging melee attacks, pulling the attacker onward.
+
+미끄러움:  착용자가 피해를 주는 근접 공격을 미끄러지듯 피하며 공격자를 앞으로 끌어당긴다.
+%%%%
+#ko-verified: 0.35.0
+Knockback: It sometimes drives back enemies it hits.
+
+밀쳐내기: 맞힌 적을 가끔 밀쳐 낸다.
+%%%%
+#ko-verified: 0.35.0
+Valiant:   It becomes more powerful as more dangerous foes come into view.
+
+용맹:   더 위험한 적이 시야에 들어올수록 더 강력해진다.
+%%%%
+#ko-verified: 0.35.0
+*Victory:  When the wearer kills a threatening monster, it has a chance to gain +1 AC, +1 Slay, and +1 Int, capping at +7. When the wearer uses a scroll or a potion with a hostile monster in sight, its bonuses reset to +0. Unequipping it also resets its bonuses to +0.
+
+*승리:  착용자가 위협적인 괴물을 죽이면 AC +1, Slay +1, 지능 +1을 얻을 기회가 있으며, 최대 +7까지 오른다. 적대적인 괴물이 보일 때 두루마리나 물약을 쓰면 보너스가 +0으로 돌아간다. 벗어도 보너스가 +0으로 돌아간다.
+%%%%
+#ko-verified: 0.35.0
+Shock:     When it blocks an attack, it may electrocute the attacker. This works even against foes who are a short distance away.
+
+충격:     공격을 막으면 공격자를 감전시킬 수 있다. 조금 떨어진 적에게도 통한다.
+%%%%
+#ko-verified: 0.35.0
+Backblast: When fired, it often launches its wielder backwards.
+
+후폭풍: 쏘면 자주 착용자를 뒤로 날려 보낸다.
+%%%%
+#ko-verified: 0.35.0
+Gadgeteer:   Your evocable items recharge 30% faster and wands have a 30% chance to not spend a charge.
+
+기계공:   발동 아이템이 30% 더 빨리 충전되고, 마법봉은 30% 확률로 충전을 쓰지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Wandboost:   Your wands are more powerful.
+
+마법봉 강화:   마법봉이 더 강력해진다.
+%%%%
+#ko-verified: 0.35.0
+It massively reduces your stealth.
+
+은신을 크게 낮춘다.
+%%%%
+#ko-verified: 0.35.0
+It interferes with translocations, delaying teleports.
+
+전이를 방해해 순간 이동을 늦춘다.
+%%%%
+#ko-verified: 0.35.0
+Charlatan: It boosts your other skills by 20% of your base Evocations skill.
+
+사기꾼: 다른 기술을 기본 마도구술 기술의 20%만큼 높여 준다.
+%%%%
+#ko-verified: 0.35.0
+Inspire:   When you summon or create an ally, it gains Regeneration.
+
+고무:   동료를 소환하거나 만들면 그 동료가 재생을 얻는다.
+%%%%
+#ko-verified: 0.35.0
+Amulet+:   You can equip an additional amulet.
+
+목걸이+:   목걸이를 하나 더 걸 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Reaping:   When you kill an enemy with your weapon, its spirit may be forced to fight for you.
+
+수확:   무기로 적을 죽이면 그 영혼을 억지로 싸우게 할 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Hat+:   You can equip an additional hat (on the skull).
+
+모자+:   모자를 하나 더 쓸 수 있다 (해골 위에).
+%%%%
+#ko-verified: 0.35.0
+Shroompunch:   The cloak sometimes lashes out at its wearer's enemies, inflicting confusion with its spores.
+
+버섯 주먹:   망토가 가끔 착용자의 적에게 휘둘러져 포자로 혼란을 준다.
+%%%%
+#ko-verified: 0.35.0
+Gloves+:   Your cloak can equip an additional pair of gloves.
+
+장갑+:   망토가 장갑 한 켤레를 더 낄 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Majesty:   You are bathed in light that prevents you from turning invisible. Whenever you enter another floor, you announce yourself to nearby enemies and refuse to leave the floor again for some time.
+
+위엄:   빛에 휩싸여 투명해질 수 없다. 다른 층에 들어갈 때마다 근처의 적에게 존재를 알리며, 한동안 그 층을 떠나지 않으려 한다.
+%%%%
+#ko-verified: 0.35.0
+Ring++:   You can equip two additional rings.
+
+반지++:   반지를 두 개 더 낄 수 있다.
+%%%%
+#ko-verified: 0.35.0
+TrickPois: Whenever you inflict a negative status on an enemy, you also fully poison it. Those with rPois+ will only be lightly poisoned, and those with rPois∞ won't be poisoned at all.
+
+속임수 독: 적에게 부정적인 상태를 걸 때마다 그 적을 완전히 중독시킨다. rPois+가 있으면 가볍게만 중독되고, rPois∞가 있으면 전혀 중독되지 않는다.
+%%%%
+#ko-verified: 0.35.0
+IceDoom:   Whenever you deal cold damage to an enemy without rCold∞, you inflict some doom upon it. Sufficient doom upon those who do not defy fate as you do will eventually result in long amounts of slowing, weakness, vitrification, blinding, or heavy draining.
+
+얼음 파멸:   rCold∞가 없는 적에게 냉기 피해를 줄 때마다 파멸을 조금 내린다. 당신처럼 운명을 거스르지 못하는 자에게 파멸이 충분히 쌓이면 결국 오랫동안 느려지거나, 약해지거나, 유리화되거나, 눈이 멀거나, 심하게 흡수당한다.
+%%%%
+#ko-verified: 0.35.0
+FireExpos: Whenever you deal fire damage to an enemy without rFire∞, you may briefly leave it exposed, making it take increased damage for non-attack sources, less capable of dodging non-attack projectiles, and mildly reducing its Willpower.
+
+화염 노출: rFire∞가 없는 적에게 화염 피해를 주면 잠깐 노출 상태로 만들 수 있다. 노출된 적은 공격이 아닌 원인으로 받는 피해가 늘고, 공격이 아닌 투사체를 덜 피하며, 의지력이 조금 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+FireWiz:  It increases the success rate of your Fire Magic spells.
+
+화염 숙련:  화염 마법 주문의 성공률을 높인다.
+%%%%
+#ko-verified: 0.35.0
+IceExpos:  Whenever you deal cold damage to an enemy without rCold∞, you may briefly leave it exposed, making it take increased damage for non-attack sources, less capable of dodging non-attack projectiles, and mildly reducing its Willpower.
+
+얼음 노출:  rCold∞가 없는 적에게 냉기 피해를 주면 잠깐 노출 상태로 만들 수 있다. 노출된 적은 공격이 아닌 원인으로 받는 피해가 늘고, 공격이 아닌 투사체를 덜 피하며, 의지력이 조금 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+IceWiz:   It increases the success rate of your Ice Magic spells.
+
+얼음 숙련:   냉기 마법 주문의 성공률을 높인다.
+%%%%
+#ko-verified: 0.35.0
+ShootingStar: When knocking back an enemy, and on one in four other hits, it spawns a shooting star with power proportional to the damage dealt.
+
+별똥별: 적을 밀쳐 낼 때와 다른 공격 네 번 가운데 한 번, 준 피해에 비례하는 위력의 별똥별을 만든다.
+%%%%
+#ko-verified: 0.35.0
+ConstrDrown: When attacking a constricted enemy, it has a one in three chance to flood their lungs with water.
+
+조여 익사: 조이고 있는 적을 공격할 때 3분의 1 확률로 폐에 물을 채운다.
+%%%%
+#ko-verified: 0.35.0
+ConstrBog: When attacking a constricted enemy, it has a one in three chance to tempoarily transform the ground beneath them into a noxious bog.
+
+조여 늪: 조이고 있는 적을 공격할 때 3분의 1 확률로 발밑의 땅을 일시적으로 독한 늪으로 바꾼다.
+%%%%
+#ko-verified: 0.35.0
+VirtueSH: It provides +5 SH for each of five conditions: You have at least 20 intelligence; at least 25 base EV; at least 15 base Invocations skill; at least +++++ stealth; your Staves skill is your highest skill, or is at the maximum skill level.
+
+덕목SH: 다섯 가지 조건마다 SH +5를 준다: 지능 20 이상, 기본 EV 25 이상, 기본 기원술 기술 15 이상, 은신 +++++ 이상, 봉술이 가장 높은 기술이거나 최대 기술 레벨.
+%%%%
+#ko-verified: 0.35.0
+VirtueRefl: If you meet at least three of the five conditions, it provides reflection and an extra maximum block per turn.
+
+덕목반사: 다섯 조건 가운데 세 가지 이상을 충족하면 반사와 턴당 최대 막기 횟수 1회를 더 준다.
+%%%%
+#ko-verified: 0.35.0
+DevInvis: When you attack an enemy while devious, you have a chance to turn invisible. The chance increases the more devious you are.
+
+교활투명: 교활한 상태에서 적을 공격하면 투명해질 기회가 있다. 더 교활할수록 확률이 오른다.
+%%%%
+#ko-verified: 0.35.0
+ValArchmagi: Enhances your magic if you have at least 80% of your maximum magical power remaining (before spending MP to cast the spell).
+
+용맹대마법: 최대 마력의 80% 이상이 남아 있으면 (주문에 MP를 쓰기 전 기준) 마법을 강화한다.
+%%%%
+#ko-verified: 0.35.0
+^Dim: Unequipping it temporarily diminishes your spells.
+
+^약화: 벗으면 일시적으로 주문이 약해진다.
+%%%%
+#ko-verified: 0.35.0
+Corona: Enemies hit by the wearer's projectiles are outlined in light.
+
+코로나: 착용자의 투사체에 맞은 적이 빛으로 윤곽이 드러난다.
+%%%%
+#ko-verified: 0.35.0
+Apostate: Equipping it will reduce your piety. While worn, you gain piety at three quarters of the normal rate.
+
+배교자: 착용하면 신앙심이 줄어든다. 착용하는 동안 신앙심이 보통의 4분의 3 속도로 쌓인다.
+%%%%
+#ko-verified: 0.35.0
+Mist:   It may create clouds of spectral mist when the wearer attacks or casts spells, and grants immunity from such clouds. Necromancy spells have a greater chance to produce spectral mist.
+
+안개:   착용자가 공격하거나 주문을 쓸 때 영체 안개 구름을 만들 수 있으며, 그런 구름에 면역이 된다. 강령술 주문은 영체 안개를 만들 확률이 더 높다.
+%%%%
+#ko-verified: 0.35.0
+SecondWind: When you are badly injured, it rapidly regenerates a percentage of your health.
+
+두 번째 바람: 크게 다치면 체력의 일정 비율을 빠르게 재생한다.
+%%%%

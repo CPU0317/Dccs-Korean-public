@@ -258,6 +258,15 @@ def misc_nouns():
         for m in re.finditer(r"^flesh_name:\s*(.+)$", f.read_text(encoding="utf-8"), re.M):
             add(d, m.group(1).strip(), "dat/forms flesh_name")
     add(d, "card", "decks.cc")
+    add(d, "(not visited)", "travel.cc feature list")
+    for w in ("bauble", "flux bauble", "centipede bauble"):
+        add(d, w, "item-name.cc bauble")
+    # rune adjectives ("decaying rune of Zot"), item-name.cc rune_type_name
+    text = (SRC / "item-name.cc").read_text(encoding="utf-8")
+    body = func_body(text, "const char* rune_type_name(short p)")
+    for lit in re.findall(r'return "([^"]+)";', body):
+        if lit != "buggy":
+            add(d, lit + " rune of Zot", "item-name.cc rune_type_name")
     # reflexive pronouns ("fails to defend itself"); english.cc
     for w in ("itself", "himself", "herself", "yourself", "themself",
               "themselves"):
@@ -375,6 +384,45 @@ def card_names():
     return d
 
 
+def mutation_names():
+    """Mutation short names for the '%' screen ("tough skin 2"), from
+    mutation-data.h, and the fake mutations built in mutation.cc."""
+    d = OrderedDict()
+    text = drop_tag34((SRC / "mutation-data.h").read_text(encoding="utf-8"))
+    for m in re.finditer(r'\{\s*MUT_\w+\s*,[^,]*,[^,]*,[^"]*?"([^"]+)"', text):
+        add(d, m.group(1), "mutation-data.h short_desc")
+    mut = (SRC / "mutation.cc").read_text(encoding="utf-8")
+    for lit in re.findall(r'(?:push_back|_mut\s*=)\(?\s*\{\s*"([^"]+)"', mut):
+        add(d, lit, "mutation.cc fake mutation")
+    return d
+
+
+def unrand_names():
+    """Unrandart names and unidentified appearances from art-data.txt
+    ("Singing Sword", "great serpentine sword")."""
+    d = OrderedDict()
+    text = (SRC / "art-data.txt").read_text(encoding="utf-8")
+    for m in re.finditer(r"^(NAME|APPEAR):\s*(.+?)\s*$", text, re.M):
+        if "DUMMY" not in m.group(2):
+            add(d, m.group(2), "art-data.txt " + m.group(1))
+    return d
+
+
+def status_names():
+    """Player status words for the '@' line of the '%' screen ("berserking",
+    "very quick"): duration-data.h short_text and status.cc short_text."""
+    d = OrderedDict()
+    text = drop_tag34((SRC / "duration-data.h").read_text(encoding="utf-8"))
+    for m in re.finditer(r'\{\s*DUR_\w+,\s*[\w|]+,\s*"[^"]*",\s*"([^"]+)"', text):
+        add(d, m.group(1), "duration-data.h short_text")
+    st = (SRC / "status.cc").read_text(encoding="utf-8")
+    for lit in re.findall(r'short_text\s*=\s*"([^"]+)"', st):
+        add(d, lit, "status.cc short_text")
+    for w in ("very quick", "quick", "slow", "very slow", "no striking features"):
+        add(d, w, "output.cc movement speed")
+    return d
+
+
 def shop_types():
     """Shop names after the keeper's name ("Zitusche's Weapon Emporium"):
     shopping.cc shop_type_name + _shop_type_suffix."""
@@ -434,6 +482,9 @@ def main():
                      ("nouns-shops.txt", shop_types),
                      ("nouns-clouds.txt", cloud_names),
                      ("nouns-cards.txt", card_names),
+                     ("nouns-mutations.txt", mutation_names),
+                     ("nouns-statuses.txt", status_names),
+                     ("nouns-unrands.txt", unrand_names),
                      ("nouns-keyhelp.txt", keyhelp)):
         d = OrderedDict((k, v) for k, v in fn().items() if k not in seen)
         seen.update(d)

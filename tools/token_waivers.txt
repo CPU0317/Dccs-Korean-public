@@ -233,3 +233,29 @@ strings/messages-runtime.txt:zin releases {0} from {1} prison.
 strings/messages-runtime.txt:{0} loses {1} in your eyes.
 strings/messages-runtime.txt:{0} loses {1} in your eye.
 strings/messages-runtime.txt:the light of elyvilon comforts {0} and grants {1} more time in this world.
+strings/shared-data.txt:{0} put{1} {2} out of {3} misery!
+strings/shared-data.txt:{0} behead{1} {2}{3}!
+strings/shared-data.txt:{0} {1} blasted by disruptive energy{2}
+strings/shared-data.txt:{0} slice{1} through the folds of space itself!
+strings/shared-source.txt:your {0} prickle{1}.
+strings/shared-source.txt:it berserks you when you make melee attacks ({0}% chance).
+strings/shared-source.txt:at your current evocations and {0} skills, it has a {1}% chance to deal up to {2} additional {3} damage{4}.
+strings/shared-source.txt:the dream sheep shake{0} wool and sparkle{1}.
+strings/shared-source.txt:the dream sheep ruffle{0} wool and motes of dream dust sparkle, to no effect.
+strings/shared-source.txt:really {0} into that {1}?
+strings/shared-source.txt:you might {0} into a {1}, are you sure?
+strings/shared-source.txt:do you really want to {0} into the zot trap?
+strings/shared-source.txt:you might {0} into a zot trap, are you sure?
+strings/shared-source.txt:really {0} into a trap?
+strings/shared-source.txt:you might {0} into a trap, are you sure?
+strings/shared-source.txt:really {0} {1} that {2}?
+strings/shared-source.txt:you might {0} {1} that {2}, are you sure?
+strings/shared-source.txt:are you sure you want to {0} onto a binding sigil?
+strings/shared-source.txt:you might {0} onto a binding sigil, are you sure?
+strings/shared-source.txt:are you sure you want to {0} {1} {2} {3}?
+strings/shared-source.txt:you might {0} {1} {2} {3}, are you sure?
+strings/shared-source.txt:are you sure you want to {0} into a toxic bog?
+strings/shared-source.txt:you might {0} into a toxic bog, are you sure?
+strings/shared-source.txt:really {0} into a travel-excluded area?
+strings/shared-source.txt:you might {0} into a travel-excluded area, are you sure?
+strings/shared-source.txt:you have {0} tentacle{1} available for constriction.

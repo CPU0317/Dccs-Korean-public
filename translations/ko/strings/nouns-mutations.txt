@@ -1,0 +1,1057 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/nouns-mutations.txt
+%%%%
+#ko-verified: 0.35.0
+iron-fused scales
+
+철과 융합한 비늘
+%%%%
+#ko-verified: 0.35.0
+inviolate magic
+
+침범 불가 마력
+%%%%
+#ko-verified: 0.35.0
+tough skin
+
+질긴 피부
+%%%%
+#ko-verified: 0.35.0
+clever
+
+영리함
+%%%%
+#ko-verified: 0.35.0
+heat vulnerability
+
+열 취약
+%%%%
+#ko-verified: 0.35.0
+cold vulnerability
+
+냉기 취약
+%%%%
+#ko-verified: 0.35.0
+demonic guardian
+
+악마 수호자
+%%%%
+#ko-verified: 0.35.0
+electricity resistance
+
+전기 저항
+%%%%
+#ko-verified: 0.35.0
+electricity vulnerability
+
+전기 취약
+%%%%
+#ko-verified: 0.35.0
+regeneration
+
+재생
+%%%%
+#ko-verified: 0.35.0
+inhibited regeneration
+
+재생 억제
+%%%%
+#ko-verified: 0.35.0
+feed off suffering
+
+고통 흡수
+%%%%
+#ko-verified: 0.35.0
+spark swarm
+
+불꽃 무리
+%%%%
+#ko-verified: 0.35.0
+lucky
+
+행운
+%%%%
+#ko-verified: 0.35.0
+dopey
+
+멍청함
+%%%%
+#ko-verified: 0.35.0
+clumsy
+
+서투름
+%%%%
+#ko-verified: 0.35.0
+teleportitis
+
+순간이동증
+%%%%
+#ko-verified: 0.35.0
+persistent drain
+
+지속 흡수
+%%%%
+#ko-verified: 0.35.0
+contamination susceptible
+
+오염 민감
+%%%%
+#ko-verified: 0.35.0
+slowness
+
+느림
+%%%%
+#ko-verified: 0.35.0
+deformed body
+
+기형 신체
+%%%%
+#ko-verified: 0.35.0
+screaming
+
+비명
+%%%%
+#ko-verified: 0.35.0
+clarity
+
+명료함
+%%%%
+#ko-verified: 0.35.0
+poor constitution
+
+허약 체질
+%%%%
+#ko-verified: 0.35.0
+mutation resistance
+
+변이 저항
+%%%%
+#ko-verified: 0.35.0
+evolution
+
+진화
+%%%%
+#ko-verified: 0.35.0
+devolution
+
+퇴화
+%%%%
+#ko-verified: 0.35.0
+protean grace
+
+변화무쌍한 우아함
+%%%%
+#ko-verified: 0.35.0
+frail
+
+연약함
+%%%%
+#ko-verified: 0.35.0
+robust
+
+건장함
+%%%%
+#ko-verified: 0.35.0
+torment resistance
+
+고문 저항
+%%%%
+#ko-verified: 0.35.0
+negative energy resistance
+
+음에너지 저항
+%%%%
+#ko-verified: 0.35.0
+in touch with death
+
+죽음과 맞닿음
+%%%%
+#ko-verified: 0.35.0
+evasive flight
+
+회피 비행
+%%%%
+#ko-verified: 0.35.0
+acrobatic
+
+곡예
+%%%%
+#ko-verified: 0.35.0
+off-hand wielding
+
+보조손 무기 사용
+%%%%
+#ko-verified: 0.35.0
+slow wielding
+
+느린 무기 장착
+%%%%
+#ko-verified: 0.35.0
+initially attractive
+
+처음엔 매력적
+%%%%
+#ko-verified: 0.35.0
+warmup strikes
+
+예열 공격
+%%%%
+#ko-verified: 0.35.0
+no jewellery
+
+장신구 불가
+%%%%
+#ko-verified: 0.35.0
+horns
+
+뿔
+%%%%
+#ko-verified: 0.35.0
+beak
+
+부리
+%%%%
+#ko-verified: 0.35.0
+claws
+
+발톱
+%%%%
+#ko-verified: 0.35.0
+fangs
+
+송곳니
+%%%%
+#ko-verified: 0.35.0
+hooves
+
+발굽
+%%%%
+#ko-verified: 0.35.0
+antennae
+
+더듬이
+%%%%
+#ko-verified: 0.35.0
+talons
+
+갈고리 발톱
+%%%%
+#ko-verified: 0.35.0
+tentacle spike
+
+촉수 가시
+%%%%
+#ko-verified: 0.35.0
+naga tail
+
+나가 꼬리
+%%%%
+#ko-verified: 0.35.0
+stinger
+
+독침
+%%%%
+#ko-verified: 0.35.0
+big wings
+
+큰 날개
+%%%%
+#ko-verified: 0.35.0
+frog-like legs
+
+개구리 다리
+%%%%
+#ko-verified: 0.35.0
+armoured tail
+
+갑옷 꼬리
+%%%%
+#ko-verified: 0.35.0
+shaggy fur
+
+덥수룩한 털
+%%%%
+#ko-verified: 0.35.0
+high mp
+
+높은 마력
+%%%%
+#ko-verified: 0.35.0
+low mp
+
+낮은 마력
+%%%%
+#ko-verified: 0.35.0
+subdued magic
+
+억눌린 마법
+%%%%
+#ko-verified: 0.35.0
+efficient magic
+
+효율적 마법
+%%%%
+#ko-verified: 0.35.0
+ephemeral shield
+
+덧없는 방패
+%%%%
+#ko-verified: 0.35.0
+time-warped blood
+
+시간이 뒤틀린 피
+%%%%
+#ko-verified: 0.35.0
+demonic magic
+
+악마 마법
+%%%%
+#ko-verified: 0.35.0
+forlorn
+
+버림받음
+%%%%
+#ko-verified: 0.35.0
+sense surroundings
+
+주변 감지
+%%%%
+#ko-verified: 0.35.0
+icemail
+
+얼음 갑옷
+%%%%
+#ko-verified: 0.35.0
+condensation shield
+
+응결 방패
+%%%%
+#ko-verified: 0.35.0
+passive freeze
+
+수동 냉각
+%%%%
+#ko-verified: 0.35.0
+nightstalker
+
+밤의 추적자
+%%%%
+#ko-verified: 0.35.0
+spiny
+
+가시투성이
+%%%%
+#ko-verified: 0.35.0
+powered by death
+
+죽음의 힘
+%%%%
+#ko-verified: 0.35.0
+powered by pain
+
+고통의 힘
+%%%%
+#ko-verified: 0.35.0
+augmentation
+
+증강
+%%%%
+#ko-verified: 0.35.0
+magic shield
+
+마력 방패
+%%%%
+#ko-verified: 0.35.0
+magic regeneration
+
+마력 재생
+%%%%
+#ko-verified: 0.35.0
+magic link
+
+마력 연결
+%%%%
+#ko-verified: 0.35.0
+gelatinous body
+
+젤라틴 몸
+%%%%
+#ko-verified: 0.35.0
+eyeballs
+
+눈알
+%%%%
+#ko-verified: 0.35.0
+translucent skin
+
+반투명 피부
+%%%%
+#ko-verified: 0.35.0
+pseudopods
+
+위족
+%%%%
+#ko-verified: 0.35.0
+acidic bite
+
+산성 물기
+%%%%
+#ko-verified: 0.35.0
+slime shroud
+
+점액 막
+%%%%
+#ko-verified: 0.35.0
+antimagic bite
+
+반마법 물기
+%%%%
+#ko-verified: 0.35.0
+efficient metabolism
+
+효율적 대사
+%%%%
+#ko-verified: 0.35.0
+no potion heal
+
+물약 회복 불가
+%%%%
+#ko-verified: 0.35.0
+reckless
+
+무모함
+%%%%
+#ko-verified: 0.35.0
+spatial entanglement
+
+공간 얽힘
+%%%%
+#ko-verified: 0.35.0
+repulsion field
+
+반발장
+%%%%
+#ko-verified: 0.35.0
+icy blue scales
+
+얼음빛 푸른 비늘
+%%%%
+#ko-verified: 0.35.0
+iridescent scales
+
+무지갯빛 비늘
+%%%%
+#ko-verified: 0.35.0
+large bone plates
+
+큰 뼈판
+%%%%
+#ko-verified: 0.35.0
+molten scales
+
+녹아내린 비늘
+%%%%
+#ko-verified: 0.35.0
+rugged brown scales
+
+거친 갈색 비늘
+%%%%
+#ko-verified: 0.35.0
+slimy green scales
+
+끈적한 녹색 비늘
+%%%%
+#ko-verified: 0.35.0
+thin metallic scales
+
+얇은 금속 비늘
+%%%%
+#ko-verified: 0.35.0
+thin skeletal structure
+
+가는 골격
+%%%%
+#ko-verified: 0.35.0
+yellow scales
+
+노란 비늘
+%%%%
+#ko-verified: 0.35.0
+sharp scales
+
+날카로운 비늘
+%%%%
+#ko-verified: 0.35.0
+sturdy frame
+
+튼튼한 체격
+%%%%
+#ko-verified: 0.35.0
+sanguine armour
+
+피의 갑옷
+%%%%
+#ko-verified: 0.35.0
+big brain
+
+큰 뇌
+%%%%
+#ko-verified: 0.35.0
+camouflage
+
+위장
+%%%%
+#ko-verified: 0.35.0
+ignite blood
+
+피 점화
+%%%%
+#ko-verified: 0.35.0
+foul stench
+
+지독한 악취
+%%%%
+#ko-verified: 0.35.0
+tendrils
+
+덩굴손
+%%%%
+#ko-verified: 0.35.0
+jelly sensing items
+
+아이템 감지 젤리
+%%%%
+#ko-verified: 0.35.0
+jelly absorbing missiles
+
+투사체 흡수 젤리
+%%%%
+#ko-verified: 0.35.0
+stone body
+
+돌 몸
+%%%%
+#ko-verified: 0.35.0
+black mark
+
+검은 표식
+%%%%
+#ko-verified: 0.35.0
+aura of silence
+
+침묵의 기운
+%%%%
+#ko-verified: 0.35.0
+bedevilling
+
+골탕 먹이기
+%%%%
+#ko-verified: 0.35.0
+corrupting presence
+
+타락의 기운
+%%%%
+#ko-verified: 0.35.0
+demonic willpower
+
+악마의 의지
+%%%%
+#ko-verified: 0.35.0
+weakness stinger
+
+약화 독침
+%%%%
+#ko-verified: 0.35.0
+demonic touch
+
+악마의 손길
+%%%%
+#ko-verified: 0.35.0
+cold-blooded
+
+냉혈
+%%%%
+#ko-verified: 0.35.0
+renounce potions
+
+물약 포기
+%%%%
+#ko-verified: 0.35.0
+renounce scrolls
+
+두루마리 포기
+%%%%
+#ko-verified: 0.35.0
+missing a hand
+
+한 손 없음
+%%%%
+#ko-verified: 0.35.0
+booming voice
+
+우렁찬 목소리
+%%%%
+#ko-verified: 0.35.0
+potion fungus
+
+물약 곰팡이
+%%%%
+#ko-verified: 0.35.0
+no stealth
+
+은신 불가
+%%%%
+#ko-verified: 0.35.0
+inability to use devices
+
+장치 사용 불가
+%%%%
+#ko-verified: 0.35.0
+hated by all
+
+모두의 미움
+%%%%
+#ko-verified: 0.35.0
+cowardly
+
+겁쟁이
+%%%%
+#ko-verified: 0.35.0
+inability to train dodging
+
+회피 훈련 불가
+%%%%
+#ko-verified: 0.35.0
+inability to train armour
+
+갑옷 훈련 불가
+%%%%
+#ko-verified: 0.35.0
+no air magic
+
+공기 마법 불가
+%%%%
+#ko-verified: 0.35.0
+no conjurations magic
+
+파괴 마법 불가
+%%%%
+#ko-verified: 0.35.0
+no earth magic
+
+대지 마법 불가
+%%%%
+#ko-verified: 0.35.0
+no fire magic
+
+불 마법 불가
+%%%%
+#ko-verified: 0.35.0
+no hexes magic
+
+주술 마법 불가
+%%%%
+#ko-verified: 0.35.0
+no ice magic
+
+얼음 마법 불가
+%%%%
+#ko-verified: 0.35.0
+no necromancy magic
+
+강령 마법 불가
+%%%%
+#ko-verified: 0.35.0
+no alchemy magic
+
+연금 마법 불가
+%%%%
+#ko-verified: 0.35.0
+no forgecraft magic
+
+연성 마법 불가
+%%%%
+#ko-verified: 0.35.0
+no summoning magic
+
+소환 마법 불가
+%%%%
+#ko-verified: 0.35.0
+no translocations magic
+
+전이 마법 불가
+%%%%
+#ko-verified: 0.35.0
+reduced ac
+
+AC 감소
+%%%%
+#ko-verified: 0.35.0
+reduced ev
+
+EV 감소
+%%%%
+#ko-verified: 0.35.0
+disrupted magic
+
+교란된 마법
+%%%%
+#ko-verified: 0.35.0
+mp-powered wands
+
+마력으로 쓰는 마법봉
+%%%%
+#ko-verified: 0.35.0
+unskilled
+
+미숙함
+%%%%
+#ko-verified: 0.35.0
+inexperienced
+
+경험 부족
+%%%%
+#ko-verified: 0.35.0
+stealthy paws
+
+조용한 발
+%%%%
+#ko-verified: 0.35.0
+missing an eye
+
+한쪽 눈 없음
+%%%%
+#ko-verified: 0.35.0
+temperature sensitive
+
+온도 민감
+%%%%
+#ko-verified: 0.35.0
+no forms
+
+변신 불가
+%%%%
+#ko-verified: 0.35.0
+treasure sense
+
+보물 감지
+%%%%
+#ko-verified: 0.35.0
+acid resistance
+
+산 저항
+%%%%
+#ko-verified: 0.35.0
+four strong arms
+
+강한 네 팔
+%%%%
+#ko-verified: 0.35.0
+no potions
+
+물약 불가
+%%%%
+#ko-verified: 0.35.0
+faith
+
+신앙
+%%%%
+#ko-verified: 0.35.0
+retaliatory headbutt
+
+보복 박치기
+%%%%
+#ko-verified: 0.35.0
+steam resistance
+
+증기 저항
+%%%%
+#ko-verified: 0.35.0
+no weapons or thrown items
+
+무기·투척물 불가
+%%%%
+#ko-verified: 0.35.0
+no armour
+
+갑옷 불가
+%%%%
+#ko-verified: 0.35.0
+multi-lived
+
+여러 목숨
+%%%%
+#ko-verified: 0.35.0
+distributed training
+
+분산 훈련
+%%%%
+#ko-verified: 0.35.0
+nimble swimmer
+
+날렵한 헤엄
+%%%%
+#ko-verified: 0.35.0
+tentacles
+
+촉수
+%%%%
+#ko-verified: 0.35.0
+mertail
+
+인어 꼬리
+%%%%
+#ko-verified: 0.35.0
+float
+
+부유
+%%%%
+#ko-verified: 0.35.0
+innate caster
+
+타고난 시전자
+%%%%
+#ko-verified: 0.35.0
+hp casting
+
+체력 시전
+%%%%
+#ko-verified: 0.35.0
+extra vitality
+
+추가 생명력
+%%%%
+#ko-verified: 0.35.0
+ooze flood
+
+진흙 범람
+%%%%
+#ko-verified: 0.35.0
++los
+
++시야
+%%%%
+#ko-verified: 0.35.0
+divine attributes
+
+신성한 속성
+%%%%
+#ko-verified: 0.35.0
+otherworldly
+
+이세계적
+%%%%
+#ko-verified: 0.35.0
+foul shadow
+
+더러운 그림자
+%%%%
+#ko-verified: 0.35.0
+explore regen
+
+탐험 재생
+%%%%
+#ko-verified: 0.35.0
+double potion healing
+
+물약 회복 두 배
+%%%%
+#ko-verified: 0.35.0
+drunken brawling
+
+취권
+%%%%
+#ko-verified: 0.35.0
+artefact enchanting
+
+아티팩트 강화
+%%%%
+#ko-verified: 0.35.0
+runic magic
+
+룬 마법
+%%%%
+#ko-verified: 0.35.0
+formless
+
+형체 없음
+%%%%
+#ko-verified: 0.35.0
+trickster
+
+책략가
+%%%%
+#ko-verified: 0.35.0
+mnemnophage
+
+기억 포식자
+%%%%
+#ko-verified: 0.35.0
+spellclaws
+
+주문 발톱
+%%%%
+#ko-verified: 0.35.0
+accursed
+
+저주받음
+%%%%
+#ko-verified: 0.35.0
+spiteful blood
+
+앙심의 피
+%%%%
+#ko-verified: 0.35.0
+north wind's embodiment
+
+북풍의 화신
+%%%%
+#ko-verified: 0.35.0
+south wind's embodiment
+
+남풍의 화신
+%%%%
+#ko-verified: 0.35.0
+west wind's embodiment
+
+서풍의 화신
+%%%%
+#ko-verified: 0.35.0
+east wind's embodiment
+
+동풍의 화신
+%%%%
+#ko-verified: 0.35.0
+gehenna destruction
+
+게헨나 파괴
+%%%%
+#ko-verified: 0.35.0
+cocytus destruction
+
+코키투스 파괴
+%%%%
+#ko-verified: 0.35.0
+tartarus destruction
+
+타르타로스 파괴
+%%%%
+#ko-verified: 0.35.0
+dis destruction
+
+디스 파괴
+%%%%
+#ko-verified: 0.35.0
+mark of haemoclasm
+
+혈쇄의 표식
+%%%%
+#ko-verified: 0.35.0
+mark of the legion
+
+군단의 표식
+%%%%
+#ko-verified: 0.35.0
+mark of carnage
+
+학살의 표식
+%%%%
+#ko-verified: 0.35.0
+mark of annihilation
+
+섬멸의 표식
+%%%%
+#ko-verified: 0.35.0
+mark of the tyrant
+
+폭군의 표식
+%%%%
+#ko-verified: 0.35.0
+mark of the celebrant
+
+집전자의 표식
+%%%%
+#ko-verified: 0.35.0
+mark of execution
+
+처형의 표식
+%%%%
+#ko-verified: 0.35.0
+mark of atrocity
+
+잔학의 표식
+%%%%
+#ko-verified: 0.35.0
+mark of the fanatic
+
+광신자의 표식
+%%%%
+#ko-verified: 0.35.0
+removed mutation
+
+제거된 변이
+%%%%
+#ko-verified: 0.35.0
+--transformation--
+
+--변신--
+%%%%
+#ko-verified: 0.35.0
+amphibious
+
+양서
+%%%%
+#ko-verified: 0.35.0
+boosted hp
+
+체력 증가
+%%%%
+#ko-verified: 0.35.0
+reduced hp
+
+체력 감소
+%%%%
+#ko-verified: 0.35.0
+no casting
+
+주문 시전 불가
+%%%%
+#ko-verified: 0.35.0
+(cold-blooded)
+
+(냉혈)
+%%%%
+#ko-verified: 0.35.0
+blade armour
+
+칼날 갑옷
+%%%%
+#ko-verified: 0.35.0
+reduced essence
+
+정수 감소
+%%%%
+#ko-verified: 0.35.0
+unfitting armour
+
+맞지 않는 갑옷
+%%%%
+#ko-verified: 0.35.0
+no large weapons
+
+큰 무기 불가
+%%%%
+#ko-verified: 0.35.0
+fleshless physiology
+
+살 없는 체질
+%%%%
+#ko-verified: 0.35.0
+plant physiology
+
+식물 체질
+%%%%
+#ko-verified: 0.35.0
+undead
+
+언데드
+%%%%

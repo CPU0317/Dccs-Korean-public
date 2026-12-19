@@ -211,6 +211,121 @@ card
 카드
 %%%%
 #ko-verified: 0.35.0
+(not visited)
+
+(가 본 적 없음)
+%%%%
+#ko-verified: 0.35.0
+bauble
+
+장식구
+%%%%
+#ko-verified: 0.35.0
+flux bauble
+
+변환 장식구
+%%%%
+#ko-verified: 0.35.0
+centipede bauble
+
+지네 장식구
+%%%%
+#ko-verified: 0.35.0
+iron rune of zot
+
+조트의 강철 룬
+%%%%
+#ko-verified: 0.35.0
+obsidian rune of zot
+
+조트의 흑요석 룬
+%%%%
+#ko-verified: 0.35.0
+icy rune of zot
+
+조트의 얼음 룬
+%%%%
+#ko-verified: 0.35.0
+bone rune of zot
+
+조트의 뼈 룬
+%%%%
+#ko-verified: 0.35.0
+slimy rune of zot
+
+조트의 끈적한 룬
+%%%%
+#ko-verified: 0.35.0
+silver rune of zot
+
+조트의 은 룬
+%%%%
+#ko-verified: 0.35.0
+serpentine rune of zot
+
+조트의 뱀 룬
+%%%%
+#ko-verified: 0.35.0
+elven rune of zot
+
+조트의 엘프 룬
+%%%%
+#ko-verified: 0.35.0
+golden rune of zot
+
+조트의 황금 룬
+%%%%
+#ko-verified: 0.35.0
+decaying rune of zot
+
+조트의 썩어 가는 룬
+%%%%
+#ko-verified: 0.35.0
+barnacled rune of zot
+
+조트의 따개비 룬
+%%%%
+#ko-verified: 0.35.0
+gossamer rune of zot
+
+조트의 거미줄 룬
+%%%%
+#ko-verified: 0.35.0
+mossy rune of zot
+
+조트의 이끼 룬
+%%%%
+#ko-verified: 0.35.0
+demonic rune of zot
+
+조트의 악마 룬
+%%%%
+#ko-verified: 0.35.0
+abyssal rune of zot
+
+조트의 심연 룬
+%%%%
+#ko-verified: 0.35.0
+glowing rune of zot
+
+조트의 빛나는 룬
+%%%%
+#ko-verified: 0.35.0
+magical rune of zot
+
+조트의 마법 룬
+%%%%
+#ko-verified: 0.35.0
+fiery rune of zot
+
+조트의 불꽃 룬
+%%%%
+#ko-verified: 0.35.0
+dark rune of zot
+
+조트의 어둠 룬
+%%%%
+#ko-verified: 0.35.0
 itself
 
 자신

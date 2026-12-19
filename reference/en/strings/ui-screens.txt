@@ -1856,3 +1856,558 @@ Succumbed to poison
 
 {0} succumbed to poison ({1})
 %%%%
+# src: output.cc:2643
+HPRegen {0}/turn
+
+HPRegen {0}/turn
+%%%%
+# src: output.cc:2650
+MPRegen {0}/turn
+
+MPRegen {0}/turn
+%%%%
+# src: output.cc:2650
+MPRegen {0}/turn*
+
+MPRegen {0}/turn*
+%%%%
+# src: output.cc
+- Nothing wielded
+
+- Nothing wielded
+%%%%
+# src: output.cc
+Next:
+
+Next:
+%%%%
+# src: output.cc
+XL:     {0}   Next: {1}
+
+XL:     {0}   Next: {1}
+%%%%
+# src: dgn-overview.cc
+Gozag (${0})
+
+Gozag (${0})
+%%%%
+# src: stash.cc
+Search for what [? for help]?
+
+Search for what [? for help]?
+%%%%
+# src: item-name.cc:2302
+Runes of Zot (
+
+Runes of Zot (
+%%%%
+# src: item-name.cc:2302
+collected) & Orbs of Power
+
+collected) & Orbs of Power
+%%%%
+# src: item-name.cc:2310
+Gems ({0} collected
+
+Gems ({0} collected
+%%%%
+# src: item-name.cc:2310
+Gems ({0} collected)
+
+Gems ({0} collected)
+%%%%
+# src: item-name.cc:2327
+]: Show Gems
+
+]: Show Gems
+%%%%
+# src: item-name.cc:2327
+]: Show Runes
+
+]: Show Runes
+%%%%
+# src: item-name.cc:2327
+[!/^]: Show Gems
+
+[!/^]: Show Gems
+%%%%
+# src: item-name.cc:2327
+[!/^]: Show Runes
+
+[!/^]: Show Runes
+%%%%
+# src: item-name.cc:2329
+]: Less
+
+]: Less
+%%%%
+# src: item-name.cc:2329
+]: More
+
+]: More
+%%%%
+# src: directn.cc:521
+Visible Features
+
+Visible Features
+%%%%
+# src: directn.cc:521
+Visible Monsters
+
+Visible Monsters
+%%%%
+# src: directn.cc:521
+Visible Items
+
+Visible Items
+%%%%
+# src: directn.cc:521
+Visible Monsters/Items
+
+Visible Monsters/Items
+%%%%
+# src: directn.cc:521
+Visible Monsters/Features
+
+Visible Monsters/Features
+%%%%
+# src: directn.cc:521
+Visible Items/Features
+
+Visible Items/Features
+%%%%
+# src: directn.cc:521
+Visible Monsters/Items/Features
+
+Visible Monsters/Items/Features
+%%%%
+# src: directn.cc:524
+(select to examine)
+
+(select to examine)
+%%%%
+# src: directn.cc:526
+(select to target/travel, [
+
+(select to target/travel, [
+%%%%
+# src: directn.cc:526
+] to examine)
+
+] to examine)
+%%%%
+# src: directn.cc:646
+Features
+
+Features
+%%%%
+# src: directn.cc:646
+Monsters
+
+Monsters
+%%%%
+# src: directn.cc:646
+Items
+
+Items
+%%%%
+# src: command.cc
+Dungeon Crawl Help: Manual
+
+Dungeon Crawl Help: Manual
+%%%%
+# src: invent.cc
+[!] read|quaff
+
+[!] read|quaff
+%%%%
+# src: invent.cc
+read
+
+read
+%%%%
+# src: invent.cc
+quaff
+
+quaff
+%%%%
+# src: invent.cc
+|quaff
+
+|quaff
+%%%%
+# src: invent.cc
+] read|
+
+] read|
+%%%%
+# src: newgame.cc:1160
+Please select your
+
+Please select your
+%%%%
+# src: newgame.cc:1161
+background.
+
+background.
+%%%%
+# src: newgame.cc:1161
+species.
+
+species.
+%%%%
+# src: newgame.cc:1408
+Play a new game with your previous choice.
+
+Play a new game with your previous choice.
+%%%%
+# src: startup.cc:704
+quick-start last combo: {0} the {1}
+
+quick-start last combo: {0} the {1}
+%%%%
+# src: startup.cc:704
+quick-start last combo: {0}
+
+quick-start last combo: {0}
+%%%%
+# src: startup.cc:700
+quick-load last game: {0}
+
+quick-load last game: {0}
+%%%%
+# src: startup.cc:711
+Errors during initialization!
+
+Errors during initialization!
+%%%%
+# src: message.cc:2306
+Press Esc to close, arrows/pgup/pgdn to scroll.
+
+Press Esc to close, arrows/pgup/pgdn to scroll.
+%%%%
+# src: message.cc:2308
+Crawl encountered errors during initialization:
+
+Crawl encountered errors during initialization:
+%%%%
+# src: initfile.cc:1350
+Unknown background choice: {0}
+
+Unknown background choice: {0}
+%%%%
+# src: initfile.cc:1340
+Unknown species choice: {0}
+
+Unknown species choice: {0}
+%%%%
+# src: command.cc:1135
+Many commands have context sensitive help, among them <w>{0}</w>, <w>{1}</w>, <w>{2}</w> (or any form of targeting), <w>{3}</w>, and <w>{4}</w>.
+
+Many commands have context sensitive help, among them <w>{0}</w>, <w>{1}</w>, <w>{2}</w> (or any form of targeting), <w>{3}</w>, and <w>{4}</w>.
+%%%%
+# src: command.cc:1138
+You can read descriptions of your current spells (<w>{0}</w>), skills (<w>{1}?</w>) and abilities (<w>{2}!</w>).
+
+You can read descriptions of your current spells (<w>{0}</w>), skills (<w>{1}?</w>) and abilities (<w>{2}!</w>).
+%%%%
+# src: hiscores.cc oneline
+{0} blasted by {1:noun} ({2})
+
+{0} blasted by {1:noun} ({2})
+%%%%
+# src: hiscores.cc
+Blasted by {0:noun}
+
+Blasted by {0:noun}
+%%%%
+# src: hiscores.cc oneline
+{0} shot by {1:noun} ({2})
+
+{0} shot by {1:noun} ({2})
+%%%%
+# src: hiscores.cc
+Shot by {0:noun}
+
+Shot by {0:noun}
+%%%%
+# src: hiscores.cc oneline
+{0} hit from afar by {1:noun} ({2})
+
+{0} hit from afar by {1:noun} ({2})
+%%%%
+# src: hiscores.cc
+Hit from afar by {0:noun}
+
+Hit from afar by {0:noun}
+%%%%
+# src: hiscores.cc oneline
+{0} killed from afar by {1:noun} ({2})
+
+{0} killed from afar by {1:noun} ({2})
+%%%%
+# src: hiscores.cc
+Killed from afar by {0:noun}
+
+Killed from afar by {0:noun}
+%%%%
+# src: hiscores.cc oneline
+{0} headbutted by {1:noun} ({2})
+
+{0} headbutted by {1:noun} ({2})
+%%%%
+# src: hiscores.cc
+Headbutted by {0:noun}
+
+Headbutted by {0:noun}
+%%%%
+# src: hiscores.cc oneline
+{0} rolled over by {1:noun} ({2})
+
+{0} rolled over by {1:noun} ({2})
+%%%%
+# src: hiscores.cc
+Rolled over by {0:noun}
+
+Rolled over by {0:noun}
+%%%%
+# src: hiscores.cc oneline
+{0} incinerated by {1:noun} ({2})
+
+{0} incinerated by {1:noun} ({2})
+%%%%
+# src: hiscores.cc
+Incinerated by {0:noun}
+
+Incinerated by {0:noun}
+%%%%
+# src: hiscores.cc oneline
+{0} disjoined by {1:noun} ({2})
+
+{0} disjoined by {1:noun} ({2})
+%%%%
+# src: hiscores.cc
+Disjoined by {0:noun}
+
+Disjoined by {0:noun}
+%%%%
+# src: hiscores.cc oneline
+{0} frozen to death by {1:noun} ({2})
+
+{0} frozen to death by {1:noun} ({2})
+%%%%
+# src: hiscores.cc
+Frozen to death by {0:noun}
+
+Frozen to death by {0:noun}
+%%%%
+# src: hiscores.cc oneline
+{0} drowned by {1:noun} ({2})
+
+{0} drowned by {1:noun} ({2})
+%%%%
+# src: hiscores.cc
+Drowned by {0:noun}
+
+Drowned by {0:noun}
+%%%%
+# src: hiscores.cc oneline
+{0} blown up by {1:noun} ({2})
+
+{0} blown up by {1:noun} ({2})
+%%%%
+# src: hiscores.cc
+Blown up by {0:noun}
+
+Blown up by {0:noun}
+%%%%
+# src: hiscores.cc oneline
+{0} thrown by {1:noun} ({2})
+
+{0} thrown by {1:noun} ({2})
+%%%%
+# src: hiscores.cc
+Thrown by {0:noun}
+
+Thrown by {0:noun}
+%%%%
+# src: hiscores.cc oneline
+{0} constricted to death by {1:noun} ({2})
+
+{0} constricted to death by {1:noun} ({2})
+%%%%
+# src: hiscores.cc
+Constricted to death by {0:noun}
+
+Constricted to death by {0:noun}
+%%%%
+# src: hiscores.cc oneline
+{0} splashed by {1:noun} ({2})
+
+{0} splashed by {1:noun} ({2})
+%%%%
+# src: hiscores.cc
+Splashed by {0:noun}
+
+Splashed by {0:noun}
+%%%%
+# src: hiscores.cc oneline
+{0} mangled by {1:noun} ({2})
+
+{0} mangled by {1:noun} ({2})
+%%%%
+# src: hiscores.cc
+Mangled by {0:noun}
+
+Mangled by {0:noun}
+%%%%
+# src: hiscores.cc oneline
+{0} demolished by {1:noun} ({2})
+
+{0} demolished by {1:noun} ({2})
+%%%%
+# src: hiscores.cc
+Demolished by {0:noun}
+
+Demolished by {0:noun}
+%%%%
+# src: hiscores.cc oneline
+{0} annihilated by {1:noun} ({2})
+
+{0} annihilated by {1:noun} ({2})
+%%%%
+# src: hiscores.cc
+Annihilated by {0:noun}
+
+Annihilated by {0:noun}
+%%%%
+# src: hiscores.cc
+{0} frozen to death ({1})
+
+{0} frozen to death ({1})
+%%%%
+# src: hiscores.cc
+Frozen to death
+
+Frozen to death
+%%%%
+# src: hiscores.cc
+{0} starved to death ({1})
+
+{0} starved to death ({1})
+%%%%
+# src: hiscores.cc
+Starved to death
+
+Starved to death
+%%%%
+# src: hiscores.cc
+{0} burnt to a crisp ({1})
+
+{0} burnt to a crisp ({1})
+%%%%
+# src: hiscores.cc
+Burnt to a crisp
+
+Burnt to a crisp
+%%%%
+# src: hiscores.cc
+{0} drained of all life ({1})
+
+{0} drained of all life ({1})
+%%%%
+# src: hiscores.cc
+Drained of all life
+
+Drained of all life
+%%%%
+# src: hiscores.cc
+{0} got out of the dungeon alive
+
+{0} got out of the dungeon alive
+%%%%
+# src: hiscores.cc
+Got out of the dungeon alive
+
+Got out of the dungeon alive
+%%%%
+# src: hiscores.cc
+{0} got out of the dungeon
+
+{0} got out of the dungeon
+%%%%
+# src: hiscores.cc
+Got out of the dungeon
+
+Got out of the dungeon
+%%%%
+# src: hiscores.cc
+{0} safely got out of the dungeon
+
+{0} safely got out of the dungeon
+%%%%
+# src: hiscores.cc
+Safely got out of the dungeon
+
+Safely got out of the dungeon
+%%%%
+# src: hiscores.cc
+{0} quit the game ({1})
+
+{0} quit the game ({1})
+%%%%
+# src: hiscores.cc
+Quit the game
+
+Quit the game
+%%%%
+# src: hiscores.cc
+{0} splashed with acid ({1})
+
+{0} splashed with acid ({1})
+%%%%
+# src: hiscores.cc
+Splashed with acid
+
+Splashed with acid
+%%%%
+# src: hiscores.cc
+{0} turned to ash by lava ({1})
+
+{0} turned to ash by lava ({1})
+%%%%
+# src: hiscores.cc
+Turned to ash by lava
+
+Turned to ash by lava
+%%%%
+# src: hiscores.cc
+{0} took a swim in molten lava ({1})
+
+{0} took a swim in molten lava ({1})
+%%%%
+# src: hiscores.cc
+Took a swim in molten lava
+
+Took a swim in molten lava
+%%%%
+# src: hiscores.cc
+{0} forgot to breathe ({1})
+
+{0} forgot to breathe ({1})
+%%%%
+# src: hiscores.cc
+Forgot to breathe
+
+Forgot to breathe
+%%%%
+# src: hiscores.cc
+{0} blew themself up ({1})
+
+{0} blew themself up ({1})
+%%%%
+# src: hiscores.cc
+Blew themself up
+
+Blew themself up
+%%%%
