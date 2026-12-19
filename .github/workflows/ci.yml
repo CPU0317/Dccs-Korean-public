@@ -3,6 +3,8 @@ name: CI
 on:
   pull_request:
     branches: [develop, main]
+    # labeled: an approved:* label re-runs CI and, if green, merges (AGENTS.md §3)
+    types: [opened, synchronize, reopened, labeled, ready_for_review]
   push:
     branches: [develop, main]
   workflow_dispatch:
@@ -73,3 +75,49 @@ jobs:
           ./crawl -builddb
           ./crawl -test l10n_ko
         working-directory: build/crawl/crawl-ref/source
+
+  # Merge into develop when the other AI approved and all checks above passed.
+  # Lives here (not in a pull_request_target workflow) because those only run
+  # from the default branch, which is main and changes only with user approval.
+  automerge:
+    name: automerge
+    needs: [validate, engine-tests, console-build]
+    if: github.event_name == 'pull_request' && github.base_ref == 'develop'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const number = context.payload.pull_request.number;
+            const { data: pr } = await github.rest.pulls.get({ owner, repo, pull_number: number });
+            const labels = pr.labels.map(l => l.name);
+            const author = labels.includes('author:chatgpt') ? 'chatgpt'
+                         : labels.includes('author:claude') ? 'claude' : null;
+            const reviewer = author === 'chatgpt' ? 'claude' : 'chatgpt';
+            const why = [];
+            if (!author) why.push('no author:* label');
+            else if (!labels.includes(`approved:${reviewer}`)) why.push(`waiting for approved:${reviewer}`);
+            if (labels.includes('do-not-merge')) why.push('do-not-merge label');
+            if (pr.draft) why.push('draft');
+            if (pr.state !== 'open') why.push(`state ${pr.state}`);
+            if (pr.head.sha !== context.payload.pull_request.head.sha) why.push('newer commit pushed');
+            if (why.length) {
+              core.notice(`#${number} not merged: ${why.join('; ')}`);
+              return;
+            }
+            await github.rest.pulls.merge({ owner, repo, pull_number: number,
+              merge_method: 'squash', sha: pr.head.sha });
+            core.notice(`#${number} merged into develop`);
+            // Pushes made with GITHUB_TOKEN do not start workflows; ask for an
+            // APK build explicitly (works once android.yml is on the default branch).
+            try {
+              await github.rest.actions.createWorkflowDispatch({ owner, repo,
+                workflow_id: 'android.yml', ref: 'develop' });
+            } catch (e) {
+              core.warning(`APK build not dispatched: ${e.message}`);
+            }
