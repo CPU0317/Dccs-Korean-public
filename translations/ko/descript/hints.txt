@@ -77,6 +77,12 @@ death random 3
 직접 써 봐야 정체를 알 수 있다.
 %%%%
 #ko-verified: 0.35.0
+death random 4
+
+어떤 전투가 감당하기 벅차다고 느껴지면, 비상용 물건을 일찌감치 쓰는 것을 잊지 마세요. 순간이동 두루마리나 가속
+물약이 목숨을 구해 줄 수 있습니다.
+%%%%
+#ko-verified: 0.35.0
 death random 5
 
 가능하다면 절대 한 번에 둘 이상의 몬스터와 싸우지 마라. 늘 복도로 물러나서 몬스터들이 한 마리씩
@@ -143,6 +149,33 @@ http://crawl.develz.org/ 에 소개된 커뮤니티를 통해 다른 크롤 플�
 구할 수 있다.
 %%%%
 #ko-verified: 0.35.0
+HINT_CONVERT Ashenzari
+
+방금 <w>아셴자리</w>로 개종했습니다. 다른 신과 달리 아셴자리는 저주에만 관심이 있습니다. 던전을 탐험하면
+아셴자리가 저주를 제안하며, 저주받은 물건은 몸에서 뗄 수 없게 됩니다. 저주받은 물건을 많이 착용할수록
+아셴자리가 기술을 더 높여 주고 여러모로 도와줍니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_CONVERT Gozag
+
+방금 <w>고자그</w>로 개종했습니다. 다른 신과 달리 고자그는 금에만 관심이 있습니다. 신의 권능마다 금이 들고,
+적은 죽으면 금으로 변합니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_CONVERT Ru
+
+방금 <w>루</w>로 개종했습니다. 다른 신과 달리 루는 영구적인 희생을 받고 그 대가로 신앙심(신의 총애)을 줍니다.
+특정 기술을 수련할 수 없게 되거나 손 하나를 영원히 잃는 것 같은 희생입니다. 신앙심이 높을수록 루가 주는 능력이
+많아지고 그 능력도 강해집니다. 던전 깊은 곳을 탐험할수록 루가 더 많은 희생을 제안합니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_CONVERT Uskayaw
+
+방금 <w>우스카야우</w>로 개종했습니다. 다른 신과 달리 우스카야우의 총애는 던전을 탐험하거나 몬스터를 죽인다고
+서서히 쌓이지 않습니다. 대신 전투에서 피해를 줄수록 빠르게 쌓입니다. 전투를 오래 이어 가고 피해를 많이 줄수록
+더 큰 권능이 주어집니다. 전투가 끝나면 우스카야우의 총애는 금세 사라지므로 다음 전투에서 다시 쌓아야 합니다.
+%%%%
+#ko-verified: 0.35.0
 HINT_CONVERT Xom
 
 방금 <w>좀</w>을 숭배하기 시작했다. 좀의 추종자는 장난감 취급을 받아, 좀의 재미를 위해
@@ -162,6 +195,19 @@ HINT_CONVERT
 아바타를 <input>Shift-오른쪽 클릭</input>하여</localtiles> 확인할 수 있다.
 %%%%
 #ko-verified: 0.35.0
+HINT_REST_BETWEEN_FIGHTS
+
+싸움과 싸움 사이에는 쉬고, 탐험하지 않은 곳에는 체력과 마력이 가득 찬 상태로 들어가세요. 이미 탐험해서 몬스터를
+없앤 곳으로 물러나 쉬는 것이 가장 좋습니다. 탐험한 지역의 가장자리에서 쉬면 떠돌아다니는 몬스터 때문에 휴식이
+방해받을 가능성이 커집니다. 쉬려면 <w>5</w>나 <w>Shift-숫자패드 5</w><tiles>를 누르거나 <w>휴식 버튼을
+클릭</w>하세요</tiles>.
+%%%%
+#ko-verified: 0.35.0
+HINT_BERSERK_CONSERVES_HP
+
+또한 광폭화를 쓰면 애초에 체력을 덜 잃을 수 있습니다. 능력을 쓰려면 <w>a</w>를 누르세요.
+%%%%
+#ko-verified: 0.35.0
 HINT_SEEN_FIRST_OBJECT
 
 저 <console>$1 </console>은 아이템이다. 그곳으로 가서
@@ -174,4 +220,1305 @@ HINT_SEEN_FIRST_OBJECT
 있다. 아이템을 <input>오른쪽 클릭</input>할 때마다</localtiles><console><input>$cmd[CMD_DROP]</input>로
 다시 내려놓을 수 있다. 소지품(<input>$cmd[CMD_DISPLAY_INVENTORY]</input>)에서 아이템을 볼
 때마다</console> 그 성질과 설명을 읽을 수 있다.
+%%%%
+#ko-verified: 0.35.0
+HINT_SEEN_POTION
+
+첫 물약<console>('<w>$item[potion]</w>')</console>을 주웠습니다.
+<localtiles>물약을 <w>왼쪽 클릭</w>하거나</localtiles>
+<nomouse></nomouse> <w>$cmd[CMD_QUAFF]</w>를 누르면 마실 수 있습니다.
+
+감정 두루마리를 쓰거나 직접 마셔서 물약 하나를 식별하면, 같은 종류의 다른 물약도 모두 자동으로 알아봅니다.
+그래서 식별하려고 물약을 마셔 보는 것이 때로는 유용합니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_SEEN_SCROLL
+
+첫 두루마리<console>('<w>$item[scroll]</w>')</console>를 주웠습니다.
+<localtiles>두루마리를 <w>왼쪽 클릭</w>하거나</localtiles>
+<nomouse></nomouse> <w>$cmd[CMD_READ]</w>를 누르면 읽을 수 있습니다.
+
+감정 두루마리를 쓰거나 직접 읽어서 두루마리 하나를 식별하면, 같은 종류의 다른 두루마리도 모두 자동으로
+알아봅니다. 그래서 식별하려고 두루마리를 읽어 보는 것이 때로는 유용합니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_SEEN_WAND
+
+첫 마법봉<console>('<w>$item[wand]</w>')</console>을 주웠습니다.
+<localtiles>마법봉을 <w>왼쪽 클릭</w>하거나</localtiles>
+<nomouse></nomouse> <w>$cmd[CMD_EVOKE]</w>를 누르면 사용할 수 있습니다.
+
+같은 종류의 마법봉을 더 찾으면 이 마법봉에 합쳐져 충전량이 늘어납니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_SEEN_SPBOOK
+
+책<console>('<w>$item[book]</w>')</console>을 주웠습니다. 줍는 즉시 그 안의 주문이 주문 목록에 추가됩니다.
+<w>$cmd[CMD_MEMORISE_SPELL]</w>로 주문을 외우고, <w>$cmd[CMD_CAST_SPELL]</w>로 시전할 수 있습니다.
+{{
+    if you.god() == "Trog" then
+        return "하지만 트로그는 당신이 마법을 외우거나 공부하는 것을 싫어합니다!"
+    end
+}}
+%%%%
+#ko-verified: 0.35.0
+HINT_SEEN_WEAPON
+
+처음으로 무기<console>('<w>$item[weapon]</w>')</console>를 주웠습니다.
+<w>$cmd[CMD_WIELD_WEAPON]</w><localtiles>를 누르거나 무기를 <w>왼쪽 클릭</w>하면</localtiles> 손에 들 수
+있습니다. 다만 이 무기는 지금과 다른 기술을 수련시킬 수 있다는 점을 기억하세요. 무기의 속성은
+소지품(<w>$cmd[CMD_DISPLAY_INVENTORY]</w>)<localtiles>에서 보거나 무기를 <w>오른쪽 클릭</w>해서
+</localtiles> 확인할 수 있습니다.
+
+{{
+    if crawl.hints_type() == "berserk" then
+        return "도끼를 계속 쓰는 게 좋습니다. 그래도 다른 도끼의"
+               .. " 강화 수치를 확인해 볼 가치는 있습니다!"
+    end
+}}
+%%%%
+#ko-verified: 0.35.0
+HINT_SEEN_MISSILES
+
+처음으로 투사체 묶음<console>('<w>$item[missile]</w>')</console>을 주웠습니다. 부메랑이나 투척용 그물 같은
+투사체는 손으로 던질 수 있으며, 투척 기술을 수련할수록 효과가 좋아집니다.
+<localtiles>소지품에서 물건을 <w>오른쪽 클릭</w>하면</localtiles><nomouse>소지품에서 물건을 고르면</nomouse>
+(<w>$cmd[CMD_DISPLAY_INVENTORY]</w>) 더 많은 정보를 볼 수 있습니다.
+
+{{
+    if crawl.hints_type() == "ranger" then
+        return "이미 원거리 무기를 수련하고 있으니, 다른 원거리 공격 수단은 "
+               .. "딱히 필요하지 않습니다."
+    elseif crawl.hints_type() == "magic" then
+        return "하지만 주문을 쏘는 마법사라면 다른 원거리 공격 수단은"
+               .. " 딱히 필요하지 않습니다."
+    else
+        return ""
+    end
+}}
+%%%%
+#ko-verified: 0.35.0
+HINT_SEEN_ARMOUR
+
+처음으로 방어구<console>('<w>$item[armour]</w>')</console>를 주웠습니다. <localtiles>클릭하면 입고, 다시
+클릭하면 벗습니다. <w>오른쪽 클릭</w>하면 더 많은 정보를 볼 수 있습니다.
+</localtiles><nomouse><w>$cmd[CMD_WEAR_ARMOUR]</w>로 입고 <w>$cmd[CMD_REMOVE_ARMOUR]</w>로 다시 벗을 수
+있습니다. 방어구의 속성은 소지품(<w>$cmd[CMD_DISPLAY_INVENTORY]</w>)에서 볼 수 있습니다.
+</nomouse>
+
+{{
+    if you.get_base_mutation_level("horns") > 0 then
+        return "뿔 때문에 투구를 쓸 수 없다는 점에"
+               .. " 유의하세요. (<w>$cmd[CMD_DISPLAY_MUTATIONS]</w>를 누르면"
+               .. " 변이와 타고난 능력 목록을 볼 수 있습니다.)"
+    end
+}}
+%%%%
+#ko-verified: 0.35.0
+HINT_SEEN_JEWELLERY
+
+장신구를 주웠습니다. 반지
+<console>('<w>$item[jewellery]</w>') </console>나 목걸이<console>('<w>$item[amulet]</w>')</console>입니다.
+<nomouse><w>$cmd[CMD_WEAR_JEWELLERY]</w>로 착용하고 <w>$cmd[CMD_REMOVE_JEWELLERY]</w>로 뺄 수 있습니다.
+장신구의 속성은 소지품(<w>$cmd[CMD_DISPLAY_INVENTORY]</w>)에서 볼 수 있습니다.</nomouse>
+<localtiles>클릭하면 착용하고, 다시 클릭하면 뺍니다. <w>오른쪽 클릭</w>하면 속성을 볼 수 있습니다.</localtiles>
+%%%%
+#ko-verified: 0.35.0
+HINT_SEEN_MISC
+
+정말 신기한 물건입니다. <localtiles>클릭해서 사용(<w>$cmd[CMD_EVOKE]</w>)해 </localtiles>
+<nomouse>사용(<w>$cmd[CMD_EVOKE]</w>)해 </nomouse>보면 무엇을 하는지 알 수 있습니다. 평소처럼
+소지품(<w>$cmd[CMD_DISPLAY_INVENTORY]</w>)에서 고르면 더 많은 정보를 볼 수 있습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_SEEN_STAFF
+
+마법 지팡이<console>('<w>$item[magical staff]</w>')</console>를 주웠습니다.
+쓰려면 손에 들어야(<w>$cmd[CMD_WIELD_WEAPON]</w>) 합니다. 마법사는 지팡이로 특정 주문 계열의 위력을
+높입니다. 무기로도 쓸 수 있습니다.<localtiles> <w>왼쪽 클릭</w>하면 지팡이를 들 수 있습니다.</localtiles>
+%%%%
+#ko-verified: 0.35.0
+HINT_SEEN_GOLD
+
+처음으로 금 더미<console>
+('<yellow>$item[gold]</yellow>')</console>를 주웠습니다. <w>$cmd[CMD_LIST_GOLD]</w>를 누르면 가진 금을 볼
+수 있습니다. 금은 탐험하다 발견하는 상점에서 씁니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_SEEN_STAIRS
+
+이것<console>('$1')</console>은 내려가는 계단입니다. 계단을 따라 내려가면(<w>$cmd[CMD_GO_DOWNSTAIRS]</w>)
+다음(더 깊은) 층으로 갈 수 있습니다. 이 층으로 돌아오려면 올라가는 계단 위에서 <w>$cmd[CMD_GO_UPSTAIRS]</w>를
+누르세요. 계단을 이용하면 처음 보는 몬스터보다 먼저 행동할 기회가 반드시 주어지며, 그 뒤에는 몬스터가 먼저
+움직입니다.
+
+<localtiles>또는 서 있는 계단을 <w>왼쪽 클릭</w>해서 이용할 수도 있습니다.</localtiles>
+%%%%
+#ko-verified: 0.35.0
+HINT_SEEN_ESCAPE_HATCH
+
+이것<console>('$1')</console>은 탈출용 해치입니다. 계단처럼 <w>$cmd[CMD_GO_UPSTAIRS]</w>와
+<w>$cmd[CMD_GO_DOWNSTAIRS]</w>로<localtiles>(또는 <w>왼쪽 클릭</w>으로)</localtiles> 층을 떠날 수 있습니다.
+하지만 계단과 달리 해치는 일방통행이니 내려갈 때 조심하세요!
+%%%%
+#ko-verified: 0.35.0
+HINT_SEEN_BRANCH
+
+이것<console>('$1')</console>은 던전의 다른 갈래로 들어가는 입구입니다. 갈래마다 지형과 몬스터가 다르며, 어떤
+갈래에는 또 다른 갈래로 가는 입구가 있습니다. <localtiles>마우스를 입구 타일 위에 올려</localtiles><nomouse
+<w>$cmd[CMD_LOOK_AROUND]</w>를 누르고 커서를 입구로 옮겨 이 입구를 살펴보면 더 알아볼 수 있습니다.
+
+어떤 갈래는 지금 있는 갈래보다 훨씬 안전하고 보상도 큽니다. 어떤 갈래는 아주 위험하니 캐릭터가 더 강해진 뒤에
+가는 것이 좋습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_SEEN_PORTAL
+
+이것<console>('$1')</console>은 선택 층으로 가는 포털로, 위험이 더 큰 대신 전리품도 더 많습니다. 건너뛰어도
+불이익은 없지만, 기다리면 포털이 사라지므로 위험을 무릅쓸지 지금 정해야 합니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_SEEN_BAZAAR_PORTAL
+
+이것<console>('$1')</console>은 상점으로 가득한 차원 간 시장으로 가는 포털입니다. 곧 들어가지 않으면 사라지니
+서두르세요.
+%%%%
+#ko-verified: 0.35.0
+HINT_SEEN_PORTAL_2
+
+포털은 계단처럼 위에 서서 <localtiles><w>클릭</w>하거나 </localtiles><w>$cmd[CMD_GO_DOWNSTAIRS]</w>를 눌러
+들어갈 수 있습니다. 돌아오려면 <tiles>비슷하게 생긴 포털을 찾으세요.
+</tiles><console>다른 $1 포털을 찾으세요. 단, 처음 시작할 때 서 있던 고대의 돌 아치는 아닙니다!</console>
+%%%%
+#ko-verified: 0.35.0
+HINT_STAIR_BRAND
+
+<tiles>계단 타일 위의 작은 기호는 그 자리에 살펴볼 만한 물건이 있다는 뜻입니다.</tiles>
+<console>물건이 계단이나 탈출용 해치를 덮고 있으면, 계단 기호를 물건 기호로 가리는 대신 <w><<</w>나 <w>></w>
+기호를 강조해서 표시합니다.</console>
+%%%%
+#ko-verified: 0.35.0
+HINT_HEAP_BRAND
+
+<tiles>물건 타일 위의 작은 기호는 같은 더미에 살펴볼 만한 다른 물건이 적어도 하나 더 있다는 뜻입니다.</tiles>
+<console>한 칸에 물건이 둘 이상 있으면 그 칸이 강조되고, 더미 맨 위에 있는 물건의 기호가 보입니다.
+</console>
+%%%%
+#ko-verified: 0.35.0
+HINT_TRAP_BRAND
+
+<console>물건이 함정을 덮고 있으면, 함정 기호를 물건 기호로 가리는 대신 <w>^</w> 기호를 강조해서
+표시합니다.</console>
+%%%%
+#ko-verified: 0.35.0
+HINT_SEEN_TRAP
+
+방금 함정을 발견했습니다. 이런 고약한 장치는 이따금 발견됩니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_SEEN_ALTAR
+
+저것<console>($1)</console>은 제단입니다.
+<localtiles>마우스로 제단을 <w>오른쪽 클릭</w>하면</localtiles>
+<nomouse><w>$cmd[CMD_LOOK_AROUND]</w>로 제단을 겨눈 뒤 <w>$cmd[CMD_TARGET_DESCRIBE]</w>를 누르면</nomouse>
+짧은 설명을 볼 수 있습니다.
+
+제단 위에 서서 <w>$cmd[CMD_GO_UPSTAIRS]</w>나 <w>$cmd[CMD_GO_DOWNSTAIRS]</w>를 누르면 그 신을 믿거나 신에
+대한 정보를 읽을 수 있습니다. 신앙을 받아들이기 전에 확인을 묻습니다.
+
+{{
+    if you.god() == "No God" and crawl.hints_type() == "magic" then
+        return "경험이 적은 파괴 마법사에게 가장 쉬운 신은 아마 "
+               .. "베후메트일 것입니다. 하지만 시프 무나 같은 다른 신들도 "
+               .. "잘 맞을 수 있습니다."
+    end
+}}
+%%%%
+#ko-verified: 0.35.0
+HINT_SEEN_SHOP
+
+저것<console>($1)</console>은 상점입니다. 상점 칸 위에 서서
+<w>$cmd[CMD_GO_UPSTAIRS]</w>나 <w>$cmd[CMD_GO_DOWNSTAIRS]</w>를 누르거나
+<tiles> <w>왼쪽 클릭</w>하면<tiles>
+들어갈 수 있습니다.
+
+아직 살 수 없는 물건이 있다면, <w>Shift</w>를 누른 채 해당 글자를 눌러 쇼핑 목록에 넣을 수 있습니다. 그러면
+살 만큼 금을 모았을 때 게임이 알려 줍니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_SEEN_DOOR
+
+저것<console>($1)</console>은 닫힌 문입니다. 걸어 들어가면 열 수 있습니다.
+때로는 문을 닫는 것이 유용합니다. <nomouse>문 옆에서 <w>$cmd[CMD_CLOSE_DOOR]</w>를 눌러 닫으세요. 문이 여러
+개면 방향을 묻습니다.</nomouse><localtiles>문 옆에서 문을 클릭해 닫으세요.</localtiles>
+%%%%
+#ko-verified: 0.35.0
+HINT_SEEN_RUNED_DOOR
+
+저것<console>($1)</console>은 룬이 새겨진 문으로, 아마 그 너머에 유난히 위험한 무언가가 있을 것입니다. 몬스터는
+절대 이 문을 열지 않습니다. 당신이 열면 룬이 깨지고 평범한 문이 됩니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_KILLED_MONSTER
+
+축하합니다. 이 몬스터를 죽여서 캐릭터가 경험치를 얻었습니다! 경험치는 기술 일부를 올려 더 강해지게 해 줍니다.
+{{
+    if you.god() == "Trog" then
+        return "또한 대부분의 처치는 트로그의 총애를 얻게 해 줍니다."
+    end
+}}
+%%%%
+#ko-verified: 0.35.0
+HINT_NEW_LEVEL
+
+잘했습니다! 새 경험 레벨에 오르는 것은 언제나 좋은 일입니다. 체력과 마력이 늘고, 이따금 능력치(힘, 지능,
+민첩)도 오릅니다.
+
+{{
+    if crawl.hints_type() == "magic" then
+        return "경험 레벨이 오르면 더 어려운 주문도 배울 수"
+               .. " 있습니다. 두 번째 주문을"
+               .. " <w>$cmd[CMD_MEMORISE_SPELL]</w><tiles>로 외우거나"
+               .. " 암기 탭에서 <w>클릭</w>해 외울 수 있습니다</tiles>."
+    end
+}}
+%%%%
+#ko-verified: 0.35.0
+HINT_SKILL_RAISE
+
+기술 하나가 방금 한 단계 올랐습니다. 몬스터를 죽여 경험치를 얻을 때마다 쓰는 기술이 자동으로 수련됩니다.
+기본적으로 경험치는 실제로 쓰는 기술에 들어갑니다. 기술을 보거나 관리하려면 <w>$cmd[CMD_DISPLAY_SKILLS]</w>를
+누르세요<localtiles>(또는 오른쪽 아래의 기술 탭을 클릭하세요)</localtiles>.
+%%%%
+#ko-verified: 0.35.0
+HINT_GAINED_MAGICAL_SKILL
+
+마법 "계열"의 기술이 높으면 그 계열의 주문을 배우고 시전하기가 쉬워집니다. 여러 계열에 함께 속하는 주문이
+많은데, 이때는 그 계열 기술들의 평균으로 시전 성공률과 위력이 정해집니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_GAINED_MELEE_SKILL
+
+특정 종류의 무기 기술이 높으면 그 종류의 모든 무기로 피해를 조금 더 주고 훨씬 빨리 공격합니다. 한 가지 무기
+종류에, 보통은 처음 가진 무기에 집중하는 것이 좋습니다. 다만 특별히 좋은 무기를 찾았다면 바꿀 만합니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_GAINED_RANGED_SKILL
+
+원거리 무기 기술이 높으면 원거리 무기로 피해를 조금 더 주고 훨씬 빨리 공격합니다. 무거운 갑옷을 입으면 원거리
+무기 공격이 느려진다는 점을 기억하세요.
+%%%%
+#ko-verified: 0.35.0
+HINT_CHOOSE_STAT
+
+레벨 3, 9, 15... 에 오를 때마다 올릴 능력치를 고를 수 있습니다. 힘, 지능, 민첩 가운데 하나입니다.
+
+<w>힘</w>은 무거운 갑옷의 부담을 줄이고 대부분의 무기 피해를 조금 높입니다.
+
+<w>지능</w>은 주문을 더 안정적이고 강력하게 만듭니다.
+
+<w>민첩</w>은 회피와 은신을 높이고, 칼날 무기와 원거리 무기의 피해를 조금 높입니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_MALEVOLENCE
+
+던전을 탐험하며 새 타일을 드러낼 때마다, 던전의 사악한 힘이 무작위로 당신에게 나쁜 일을 일으킬 수 있습니다.
+그런 일이 생기면 잠시 멈추고, 신중하게 생각하고, 소모품이나 능력을 쓸 준비를 하세요. 살아남기 위해 싸우세요!
+%%%%
+#ko-verified: 0.35.0
+HINT_OPPORTUNITY_ATTACK
+
+적에게서 멀어지면 적이 낮은 확률(1/3)로 그 틈을 타 공짜 공격을 합니다. 자리를 옮기거나 물러나는 것이 여전히
+좋을 때가 많지만, 이런 추가 공격에 주의하세요.
+%%%%
+#ko-verified: 0.35.0
+HINT_YOU_ENCHANTED
+
+온갖 종류의 마법 효과가 일시적으로 당신에게 걸릴 수 있습니다.
+간단한 설명은 상태 영역 아래쪽에 나타납니다.
+자세한 내용은 <w>$cmd[CMD_DISPLAY_CHARACTER_STATUS]</w>를 누르세요. <w>$cmd[CMD_DISPLAY_COMMANDS]/T</w>를
+누르면 마법 효과의 전체 설명을 검색할 수 있습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_YOU_POISON
+
+독은 체력을 빠르게 깎습니다. <w>$cmd[CMD_REST]</w>로 독이 빠질 때까지 기다릴 수도 있지만, 전투 중이거나
+치명적으로 중독되었다면 치료 물약을 마시는 것이 좋습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_MULTI_PICKUP
+
+여기에 물건이 많습니다. 메뉴에서 주울 것을 고르세요. <w>$cmd[CMD_PICKUP]</w>를 누르거나<localtiles> 캐릭터
+인형을 <w>클릭</w>하면</localtiles> 줍기 메뉴가 열립니다. 메뉴를 나가려면 <w>Enter</w>로 선택을 확정하세요.
+%%%%
+#ko-verified: 0.35.0
+HINT_FULL_INVENTORY
+
+안타깝게도 소지품은 52개까지만 들 수 있는데, 배낭이 가득 찬 것 같습니다. 하지만 쉽게 해결할 수 있습니다. 지금
+필요 없는 물건 몇 개를 내려놓으세요(<w>$cmd[CMD_DROP]</w>). 내려놓기 메뉴에서 소지품 글자를 누르거나<localtiles>
+물건을 클릭해서</localtiles> 내려놓을 물건을 편하게 고를 수 있습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_SHIFT_RUN
+
+<w>Shift-방향키</w>나 <w>/ 방향키</w>를 누르면 키를 덜 누르고도 돌아다닐 수 있습니다. 몬스터가 보이거나
+캐릭터가 흥미로운 것을 볼 때까지 달려갑니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_MAP_VIEW
+
+층을 탐험하다 보면 방향을 잡기 어려워질 수 있습니다. <w>$cmd[CMD_DISPLAY_MAP]</w>를 누르면 층 지도가 열립니다.
+<w>?</w>를 누르면 층 지도 명령 목록이 나옵니다. 무엇보다 커서를 한 곳으로 옮기고 <w>.</w>나 <w>Enter</w>를
+누르면 캐릭터가 알아서 그곳으로 이동합니다.
+
+<localtiles>또한 오른쪽 미니맵을 <w>마우스 오른쪽 버튼</w>으로 클릭하면 그 던전 지역을 확대합니다. <w>마우스
+왼쪽 버튼</w>으로 클릭하면 그곳으로 이동합니다.</localtiles>
+%%%%
+#ko-verified: 0.35.0
+HINT_AUTO_EXPLORE
+
+층을 모두 탐험하고 흥미로워 보이는 물건을 다 줍는 일은 지루할 수 있습니다. 이 수고를 덜려면
+<w>$cmd[CMD_EXPLORE]</w>를 눌러 자동 탐험을 하세요. 지도에 없는 지역을 자동으로 탐험하고, 흥미로운 물건을
+자동으로 줍고, 몬스터나 흥미로운 던전 지형(계단, 제단 등)을 만나면 멈춥니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_DONE_EXPLORE
+
+이 층의 던전 탐험을 다 마쳤습니다! 층 지도(<w>$cmd[CMD_DISPLAY_MAP]</w>)에서 <w>></w>를 누르면 계단을 찾을 수
+있습니다. 커서가 가장 가까운 계단으로 이동하며, <w>.</w>나 <w>Enter</w>를 누르면 캐릭터가 그곳으로 갑니다. 크롤의
+각 층에는 <console>하얀 </console>올라가는 계단과 <console>하얀 </console>내려가는 계단이 셋씩 있습니다. 탐험하지
+못한 곳은 다른 층을 거쳐 갈 수 있는 경우가 많습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_AUTO_EXCLUSION
+
+자동 이동이나 자동 탐험이 위험한 곳으로 데려가지 않도록, 지도 화면(<w>$cmd[CMD_DISPLAY_MAP]</w>)에서 몬스터
+위치에 <w>e</w>를 눌러 이동 제외 구역을 켜고 끌 수 있습니다. 이 일을 쉽게 하도록, <w>auto_exclude</w> 옵션에
+있는 몇몇 움직이지 않는 몬스터(이 몬스터처럼)는 충분히 위험하다고 보고 제외 구역을 자동으로 설정합니다. 그
+몬스터를 죽이면 자동으로 풀립니다. <w>$cmd[CMD_DISPLAY_MAP]ee</w>로 직접 제외 구역을 지울 수도 있지만, 이
+몬스터를 auto_exclude 목록에서 빼지 않으면 다음 턴에 다시 설정됩니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_HEALING_POTIONS
+
+체력이 위험할 만큼 낮아지고 있습니다. 물러나거나 상처 치유 물약이나 치료 물약을 마시는 것이 좋겠습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_NEED_HEALING
+
+체력이나 마력이 적고 급히 움직일 필요가 없다면 잠시 쉴 수 있습니다. 쉬기 전에 이미 탐험해서 몬스터를 없앤 곳으로
+물러나는 것이 가장 좋습니다. 탐험한 지역의 가장자리에서 쉬면 떠도는 몬스터 때문에 휴식이 방해받을 위험이
+커집니다. 쉬려면 <w>$cmd[CMD_REST]</w>나 <w>shift-숫자패드-5</w>를 누르세요
+<localtiles>('휴식' 버튼을 클릭해도 됩니다)</localtiles>.
+%%%%
+#ko-verified: 0.35.0
+HINT_NEED_POISON_HEALING
+
+치명적으로 중독되었으니, 지금 상처 치유 물약이나 더 좋게는 치료 물약을 마시는(<w>$cmd[CMD_QUAFF]</w>) 것이
+좋겠습니다. 둘 다 본 적이 없다면 소지품에 있는 모르는 물약을 마셔 보세요. 행운을 빕니다!
+%%%%
+#ko-verified: 0.35.0
+HINT_ON_FIRE
+
+끈적한 액체 불꽃에 뒤덮였습니다. 턴을 움직이는 데 쓰면 더 빨리 끌 수 있고, 근처의 물웅덩이로 걸어 들어가면 완전히
+끌 수 있습니다. 다만 뛰어다니는 동안 당신에게 액체 불꽃을 뒤집어씌운 것이 다시 불을 붙일 수도 있습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_INVISIBLE_DANGER
+
+보이지 않는 몬스터와 싸우기는 어렵습니다. 투명한 것을 볼 수단이 없다면, 투명한 몬스터를 얕은 물이나 (안개
+두루마리로 만든) 불투명한 구름, 또는 복도로 유인해 움직임을 예측하기 쉽게 만들어 찾을 수 있습니다. 일이 잘
+풀리지 않으면 순간이동으로 빠져나가거나 아예 층을 떠나 보세요!
+%%%%
+#ko-verified: 0.35.0
+HINT_NEED_HEALING_INVIS
+
+최근 투명한 몬스터를 알아챘으니, 그 몬스터를 죽이거나 그 자리를 떠나지 않았다면 쉬는 것이 안전하지 않을 수
+있습니다. 그래도 체력이나 마력을 채워야 한다면 알맞은 물약을 마셔야 합니다. 평소처럼 쉬려면 먼저 위험에서
+벗어나야 합니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_CAN_BERSERK
+
+특히 어려운 적에게는 광폭화 능력(<w>$cmd[CMD_USE_ABILITY]</w>)을 쓰세요. 광폭한 동안 몬스터를 죽이면 광폭화가
+더 오래갑니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_POSTBERSERK
+
+광폭화는 몹시 지칩니다! 끝나고 나면 느려지며, 피로가 풀릴 만큼 시간이 지나기 전에는 다시 광폭해질 수 없습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_RUN_AWAY_1
+
+체력이 아주 낮고 죽을 위험에 처했다면 선택지를 신중히 살펴보세요. 계속 싸우는 대신 물러나거나 물건을 쓰는 것이
+나은 경우가 많습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_LAST_MINUTE_BERSERK
+
+트로그의 도움으로 광폭화 능력(<w>$cmd[CMD_USE_ABILITY]</w>)을 써서 일시적으로 체력과 힘을 높일 수 있습니다.
+마지막 순간에 광폭해지는 것은 위험할 때가 많고, 탈출용 물건을 쓸 수 없게 된다는 점을 명심하세요!
+%%%%
+#ko-verified: 0.35.0
+HINT_RUN_AWAY_2
+
+다른 층으로 물러날 때는, 계단을 오르내리기 시작할 때 바로 옆에 서 있던 몬스터가 따라올 수 있다는 점을 기억하세요.
+떨쳐 냈더라도 돌아오면 그 몬스터는 여전히 그 자리에 있으니, 돌아올 때는 다른 계단을 쓰는 것이 좋을 수 있습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_RETREAT_CASTER
+
+마력이 없으면 주문을 시전할 수 없습니다. 근접 전투도 가능하지만 당신의 강점은 아니니, (가능하다면) 물러나는
+것이 더 나을 수 있습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_ADVISE_USE_WAND
+
+\n또는 마법봉을 사용해(<w>$cmd[CMD_EVOKE]</w>) 적에게 피해를 주거나 적을 약하게 할 수도 있습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_YOU_MUTATED
+
+변이는 좋을 수도 나쁠 수도 있습니다. 나쁜 변이를 없애는 가장 흔한 방법은 변이 물약이지만, 새 변이가 생길
+수도 있습니다. <w>$cmd[CMD_DISPLAY_MUTATIONS]</w>로 변이를 확인하세요.
+%%%%
+#ko-verified: 0.35.0
+HINT_NEW_ABILITY_GOD_PASSIVE
+
+방금 신의 능력을 얻었습니다. <w>$cmd[CMD_DISPLAY_RELIGION]</w>를 누르거나
+<localtiles> <w>Shift</w>를 누른 채 캐릭터 타일을 <w>오른쪽 클릭</w>하면</localtiles> 능력을 살펴볼 수 있습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_NEW_ABILITY_GOD_ACTIVE
+
+방금 신의 능력을 얻었습니다. <w>$cmd[CMD_USE_ABILITY]</w>를 누르면 능력을 살펴보거나 쓸 수 있습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_NEW_ABILITY_ITEM
+
+방금 장착한 물건이 새 능력을 주었습니다. <w>$cmd[CMD_USE_ABILITY]</w>를 누르면<localtiles>(또는 <w>명령
+패널</w>에서 <w>클릭</w>하면)</localtiles> 능력을 살펴보거나 쓸 수 있습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_ITEM_FLIGHT
+
+비행하면 깊은 물이나 용암을 건널 수 있습니다. 비행하게 해 주는 물건은 착용하면 자동으로 작동합니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_ITEM_RESISTANCES
+
+이 물건을 장착하면 저항이 바뀝니다. 자세한 내용은 개요 화면(<w>$cmd[CMD_RESISTS_SCREEN]</w><localtiles>, 또는
+명령 패널의 <w>캐릭터 개요 버튼</w>을 클릭</localtiles>)에서 확인하세요.
+%%%%
+#ko-verified: 0.35.0
+HINT_GOD_DISPLEASED
+
+이런, 신앙심이 떨어져서 $1 신이 불쾌해하고 있습니다. 이단적인 행동을 저질렀거나, $1 신의 권능에 신앙심을 많이
+썼거나, 둘 다 때문일 수 있습니다. 신앙심이 0이 되면 파문당합니다. 서둘러 신앙심을 올리고 신을 그만 화나게
+하세요. 어쨌든 종교 설명을 다시 읽어 보는 것이 좋습니다. 읽으려면
+<w>$cmd[CMD_DISPLAY_RELIGION]</w>를 누르세요<localtiles>(또는 <w>Shift</w>를 누른 채 캐릭터를
+<w>오른쪽 클릭</w>하세요)</localtiles>.
+%%%%
+#ko-verified: 0.35.0
+HINT_EXCOMMUNICATED
+
+이런, 신앙심이 바닥나서(신의 총애가 사라져서) $1 신이 방금 당신을 파문했습니다. 종교 규칙을 거듭 어겼거나,
+얻는 것보다 빨리 신앙심을 썼거나, 둘 다 때문일 수 있습니다. $1 신의 제단을 찾으면 다시 개종할 수 있으며, 그러면
+모든 것이 괜찮아집니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_GOD_ABANDONED
+
+$1 신을 버린 것이 그리 현명한 선택이 아니었다고 생각되어 예전 신앙으로 돌아가고 싶다면, $1 신의 제단을 찾아
+다시 개종하면 모든 것이 괜찮아집니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_ENDURE_GOD_WRATH
+
+그렇지 않으면 신의 분노가 모두 풀릴 때까지 이 신의 불쾌함을 견뎌야 합니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_CONVERTED_GOOD_TO_GOOD
+
+다행히 $1 신은 당신이 $2 신으로 개종한 것을 개의치 않는 것 같습니다.
+{{
+    if you.piety_rank() > 0 then
+        return "신앙심도 일부 지켰습니다!"
+    end
+}}
+이런 동맹은 세 선한 신 사이에만 있으니, 늘 이럴 거라고 기대하지는 마세요.
+%%%%
+#ko-verified: 0.35.0
+HINT_CONVERTED_GOOD_TO_NEUTRAL
+
+다행히 $1 신은 당신이 $2 신으로 개종한 것을 개의치 않는 것 같습니다. $1 신은 선한 신 가운데 하나라 대개 개종에
+꽤 너그럽기 때문입니다. 다만 악의 길로 갈아탄다면 그 응징은 정말 끔찍할 수 있습니다!
+%%%%
+#ko-verified: 0.35.0
+HINT_CONVERTED_GOOD_TO_EVIL
+
+$1 신은 당신이 $2 신으로 개종한 것을 달가워하지 않는 것 같습니다. 하지만 선한 신에서 사악한 신으로 갈아타다니,
+대체 무엇을 기대했나요!? 신앙의 반대편에 있지 않은 신이었다면 $1 신은 훨씬 너그러웠을 것입니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_CONVERTED_NONGOOD_TO_HATED
+
+$1 신은 당신이 $2 신으로 개종한 것을 달가워하지 않는 것 같습니다. (사실 이런 배신에 대개 너그러운 것은 세 선한
+신뿐입니다.)
+%%%%
+#ko-verified: 0.35.0
+HINT_CONVERTED_WRATH
+
+안타깝게도 다시 개종하면 $1 신의 화는 풀리겠지만 $2 신이 화를 낼 테니, 어느 쪽이든 한 신의 분노를 견딜 수밖에
+없습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_WIELD_MELEE_WEAPON
+
+<w>$cmd[CMD_WEAPON_SWAP]</w>를 누르면 a칸의 무기로 쉽게 다시 바꿀 수 있습니다. 물건의 칸을 바꾸려면
+<w>$cmd[CMD_ADJUST_INVENTORY]i</w>를 누르고 알맞은 칸을 고르세요.
+%%%%
+#ko-verified: 0.35.0
+HINT_SEEN_MONSTER_TILES
+
+저 몬스터는 $1입니다. 몬스터 위에 마우스를 올리면 어떤 몬스터인지 알 수 있고, <w>오른쪽 클릭</w>하면 설명을
+읽을 수 있습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_SEEN_MONSTER_CONSOLE
+
+$1: 몬스터이며, 보통 글자 하나로 표시됩니다. 초반에 흔히 보는 몬스터는 <brown>r</brown>, <green>l</green>,
+<brown>K</brown>, <lightgrey>g</lightgrey> 같은 모양입니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_MONSTER_LIST_CONSOLE
+
+콘솔 설정이 허락하면 화면 어딘가에 몬스터 목록이 늘 표시됩니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_LEARN_ABOUT_MONSTER_CONSOLE
+
+<w>$cmd[CMD_LOOK_AROUND]</w>를 누르고 커서를 몬스터 위로 옮기면 정보를 볼 수 있고, 이어서
+<w>$cmd[CMD_TARGET_DESCRIBE]</w>를 누르면 몬스터 설명을 읽을 수 있습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_ATTACK_MONSTER
+
+든 무기로 이 몬스터를 공격하려면 그쪽으로 움직이기만 하면 됩니다.
+<tiles>잘못 클릭해서 죽는 일이 없도록, 우호적이지 않은 몬스터가 보이는 동안에는 먼 칸으로 자동 이동할 수 없다는
+점에 유의하세요.
+</tiles>
+%%%%
+#ko-verified: 0.35.0
+HINT_ATTACK_MONSTER_RANGED
+
+하지만 사냥꾼이라면 활로 상대하는 것이 좋습니다. 소지품(<w>i</w>)에서 단궁을 살펴보면 방법이 설명되어 있습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_RANGED_NOT_WIELDED
+
+먼저 손에 들고(<w>w</w>) 설명을 따르세요.<tiles>
+
+지름길로, 단궁을 <w>오른쪽 클릭</w>하면 설명을 읽고, <w>왼쪽 클릭</w>하면 손에 들 수 있습니다.</tiles>
+%%%%
+#ko-verified: 0.35.0
+HINT_RANGED_WIELDED
+
+<tiles>단궁을 <w>마우스 오른쪽 버튼</w>으로 클릭해도 설명을 읽을 수 있습니다.</tiles>
+%%%%
+#ko-verified: 0.35.0
+HINT_ATTACK_MONSTER_MAGIC
+
+하지만 파괴 마법사라면 마법으로 상대하는 것이 좋습니다. 주문 암기(<w>M</w>) 화면의 도움말 항목을 보면 방법이
+설명되어 있습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_FLEEING_MONSTER
+
+이제 저 몬스터는 당신을 두려워합니다! 꼭 쫓아갈 필요는 없습니다. 오히려 달아나게 내버려 둘 수 있습니다. 하지만
+달아나는 생물에게 무언가를 던져 공격하는 것이 유용할 때도 있습니다. 소지품(<w>$cmd[CMD_DISPLAY_INVENTORY]</w>)에
+돌이 있다면 하나를 살펴보세요. 방법이 설명되어 있습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_MONSTER_UNUSUAL
+
+저 몬스터는 좀 특이해 보입니다. <localtiles>몬스터 타일 위에 마우스를 올려</localtiles>
+<nomouse><w>$cmd[CMD_LOOK_AROUND]</w>를 누르고 커서를 그 칸으로 옮겨</nomouse> 좀 더 자세히 살펴보세요.
+%%%%
+#ko-verified: 0.35.0
+HINT_MONSTER_FRIENDLY
+
+저 몬스터는 당신에게 우호적이며 당신의 적을 공격합니다. <w>$cmd[CMD_SHOUT]</w>를 눌러 아군에게 명령할 수 있습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_TEMPORARILY_FRIENDLY
+
+하지만 <w>일시적으로만</w> 우호적이며, 그 효과가 끝나면 다시 위험해집니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_MONSTER_SHOUTED_UNSEEN
+
+이런, 모퉁이 너머에 있거나 투명한 어떤 몬스터가 당신을 알아챘습니다. 게다가 그 몬스터가 낸 소리에 근처의 다른
+몬스터들이 무슨 소동인지 보러 몰려올 것입니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_MONSTER_SHOUTED_SEEN
+
+이런, 저 몬스터가 당신을 알아챘습니다! 게다가 그 몬스터가 낸 소리에 근처의 다른 몬스터들이 무슨 소동인지 보러
+몰려올 것입니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_MONSTER_NO_SHOUT
+
+이런, 저 몬스터가 당신을 알아챘습니다! 다행히 아무 소리도 내지 않았지만, 많은 몬스터는 당신을 알아채면 소리를
+냅니다. 그러면 근처의 다른 몬스터들이 무슨 소동인지 보러 몰려옵니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_MONSTER_LEFT_LOS
+
+$1: 사라진 것이 아니라 지금 당신이 볼 수 없는 칸으로 움직였을 뿐입니다. 시야에서 벗어난 잠깐 사이에 무슨 일이
+생기지 않았다면 아직 근처에 있습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_SEEN_ZERO_EXP_MON
+
+저것<console>($1)</console>은 $2입니다. <w>엄밀히 말하면</w> 몬스터지만, 해롭지 않고 움직이지 않으니 던전의
+가구에 가깝습니다. 길을 막는다면 다른 몬스터처럼 공격해서 죽일 수 있지만, 경험치는 얻지 못합니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_ABYSS
+
+이런, 어비스에 떨어졌습니다! 어비스는 다녀온 곳을 기억하거나 지도에 남길 수 없는 특별한 곳입니다. 고약한
+몬스터로 가득하며, 아마 죽게 될 것입니다.
+
+출구<console>(깜빡이는 <w>$1</w>)</console>를 찾을 때까지 살아남을 확률을 높이려면 계속 움직이고, 몬스터와
+싸우지 말고, 바닥의 물건을 쫓아가지 마세요. 몬스터가 다가오면 물건과 능력을 써서 빠져나가세요.
+%%%%
+#ko-verified: 0.35.0
+HINT_SPELL_MISCAST_EFFECTS
+
+주문 시전에 실패하면, 특히 어려운 주문일수록 끔찍한 결과가 생길 수 있습니다. 주문 성공 확률은 마법 기술이
+높을수록 오르며, 몇몇 물건의 도움으로도 높일 수 있습니다. <w>$cmd[CMD_DISPLAY_SPELLS]</w> 명령을
+쓰거나<localtiles> 주문 타일 위에 마우스를 올려</localtiles> 지금의 실패 확률을 확인하세요.
+%%%%
+#ko-verified: 0.35.0
+HINT_YOU_MISCAST
+
+방금 주문 시전에 실패했습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_MISCAST_ARMOUR
+
+무거운 몸 갑옷을 입거나 방패, 특히 큰 방패를 들면 주문 시전 능력이 크게 떨어질 수 있습니다. 그 물건을 착용했을
+때와 벗었을 때 <w>$cmd[CMD_CAST_SPELL]\?</w> 화면의 실패 확률을 비교하면 효과를 확인할 수 있습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_MISCAST_CONTAMINATION_AND_MP
+
+주문 성공 확률이 높다면(<w>$cmd[CMD_CAST_SPELL]\?</w>나 <w>$cmd[CMD_DISPLAY_SPELLS]</w>로 확인할 수 있습니다)
+실패해도 주문이 듣지 않고 해롭지 않은 부작용이 생길 뿐입니다. 하지만 실패 확률이 높은 주문은 마력에 오염될
+확률과 해로운 부작용이 추가로 생길 확률이 있습니다. 마력 오염은 시간이 지나면 빠지므로 보통은 문제가 되지
+않지만, 짧은 시간에 거듭 오염되면 변이가 생기거나 다른 나쁜 부작용을 겪습니다.
+
+실패한 주문도 성공한 주문과 똑같이 MP를 모두 소모한다는 점에 유의하세요.
+%%%%
+#ko-verified: 0.35.0
+HINT_GLOWING
+
+마력 오염이 너무 많이 쌓여 몸이 빛나고 있습니다! 마력 오염은 보통 투명화 같은 강력한 마법을 쓰거나 주문
+시전에 실패하면 쌓입니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_CONTAMINATION_MILD
+
+상태가 회색으로만 표시되는 동안에는 실제로 아무 일도 일어나지 않습니다. 하지만 계속 마력 오염을 쌓으면 결국 정말로
+빛나기 시작하며, 변이가 생기거나 직접 피해를 입는 등 고약한 효과가 생길 수 있습니다. 게다가 빛나면 훨씬 눈에
+잘 띕니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_CONTAMINATION_SEVERE
+
+오염은 저절로 천천히 빠지므로 보통은 문제가 되지 않지만, 짧은 시간에 오염이 너무 많이 쌓여 변이가 생기거나 직접
+피해를 입는 등 고약한 효과가 생길 수 있습니다. 게다가 빛나면 훨씬 눈에 잘 띕니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_YOU_RESIST
+
+크롤에서 대부분의 공격은 AC로 막습니다. 화염이나 생명력 흡수 같은 일부 공격은 특정 저항으로 더 줄일 수 있습니다.
+감속이나 혼란 같은 저주 마법 효과는 의지력으로 저항합니다. 두 종류의 저항을 모두 높여 주는 물건을 찾을 수
+있습니다.
+
+지금의 저항을 보려면 <localtiles>캐릭터를 <w>오른쪽 클릭</w>하거나 </localtiles><w>$cmd[CMD_RESISTS_SCREEN]</w>를
+누르세요.
+%%%%
+#ko-verified: 0.35.0
+HINT_CAUGHT_IN_NET
+
+그물에 걸려 있는 동안에는 돌아다니거나 몬스터와 싸울 수 없습니다. 대신 움직이려 할 때마다 그물에서 빠져나오려는
+시도로 칩니다.
+{{
+    if crawl.hints_type() == "magic" then
+        return "주문 시전은 얼마든지 할 수 있으며, 마법봉, 두루마리,"
+               .. " 물약도 쓸 수 있습니다."
+    else
+        return "마법봉, 두루마리, 물약은 얼마든지"
+               .. " 쓸 수 있습니다."
+    end
+}}
+%%%%
+#ko-verified: 0.35.0
+HINT_YOU_SILENCE
+
+침묵 상태에서는 주문을 시전하거나, 두루마리를 읽거나, 신의 권능을 쓸 수 없습니다. 효과 범위 안의 몬스터도
+마찬가지입니다. 정적의 장(<tiles>특별한 테두리 타일</tiles><console>다른 색의 바닥 칸</console>으로 알아볼 수
+있습니다)은 늘 당신을 중심으로 하며 당신과 함께 움직입니다. 반경은 점점 줄어들어 결국 당신만 영향을 받다가
+효과가 완전히 사라집니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_LOAD_SAVED_GAME
+
+다시 오신 것을 환영합니다! 오랜만이라면 기억을 되살려 보는 게 좋겠습니다.\n
+{{
+    local msg = "소지품(<w>$cmd[CMD_DISPLAY_INVENTORY]</w>)"
+
+    if you.spell_letters() ~= nil and #you.spell_letters() > 0 then
+        msg = msg .. ", 주문(<w>$cmd[CMD_CAST_SPELL]?</w>)"
+    end
+
+    if you.ability_info() ~= nil and #you.ability_info() > 0 then
+        msg = msg .. ", 능력(<w>$cmd[CMD_USE_ABILITY]</w>)"
+    end
+
+    if you.how_mutated(true, true, true) > 0 then
+        msg = msg .. ", 변이 목록(<w>$cmd[CMD_DISPLAY_MUTATIONS]</w>)"
+    end
+
+    if you.god() ~= "No God" then
+        msg = msg .. ", 신앙 상태(<w>$cmd[CMD_DISPLAY_RELIGION]</w>)"
+    end
+
+    msg = msg .. ", 메시지 기록(<w>$cmd[CMD_REPLAY_MESSAGES]</w>)"
+    msg = msg .. ", 캐릭터 개요 화면(<w>$cmd[CMD_RESISTS_SCREEN]</w>)"
+    msg = msg .. ", 던전 개요 화면(<w>$cmd[CMD_DISPLAY_OVERMAP]</w>)"
+    msg = msg .. " 등을 확인해 보세요.";
+    return msg
+}}
+%%%%
+#ko-verified: 0.35.0
+HINT_AUTOPICKUP_THROWN
+
+던진 물건을 밟으면 자동으로 줍습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_GAINED_SPELLCASTING
+
+주문 시전 기술이 오를수록 더 많은 주문을 외울 수 있고, MP도 조금 늘어납니다. 모든 종류의 주문을 시전하는 실력도
+조금 좋아집니다.
+
+<w>$cmd[CMD_DISPLAY_SKILLS]</w>를 누르면 <localtiles>(또는 명령 패널의 <w>기술 버튼</w>을 클릭하면)</localtiles>
+기술을 살펴보고 수련을 관리할 수 있습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_FUMBLING_SHALLOW_WATER
+
+얕은 물에서 싸우면 이따금 미끄러져 공격을 헛칩니다. 가능하면 단단한 땅에서 싸우세요.
+%%%%
+#ko-verified: 0.35.0
+HINT_CLOUD_WARNING
+
+이 구름에 들어가 다치기보다는, 몇 턴 기다려(<w>$cmd[CMD_WAIT]</w>) 사라지는지 보거나 그냥 돌아가세요.
+%%%%
+#ko-verified: 0.35.0
+HINT_FOUND_UNKNOWN
+
+뭔가 새로운 것을 찾았습니다(그런데 뭔지는 모르겠네요)!
+%%%%
+#ko-verified: 0.35.0
+HINT_ABILITIES_SCREEN
+
+이 화면은 캐릭터의 재능을 보여 줍니다. 특정 물건, 신앙, 변이를 통해 새 능력을 얻을 수 있습니다. 능력을 쓰려면
+보통 마력 같은 대가가 듭니다. '<w>!</w>'나 '<w>?</w>'를 누르면 능력 선택과 설명을 오갈 수 있습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_SKILLS_SCREEN
+
+이 화면은 캐릭터의 기술을 보여 줍니다. 기술 옆의 숫자는 현재 레벨이며, 높을수록 좋습니다. <w>수련</w>은 수련
+비율을, <w>비용</w>은 상대적인 수련 비용을, <w>목표</w>는 기술 수련 목표를 보여 줍니다. 칸 글자를 눌러 수련할
+기술을 켜고 끌 수 있습니다. <darkgrey>회색</darkgrey> 기술은 수련되지 않으며, 그만큼 다른 기술의 수련이
+쉬워집니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_SKILL_TRAINING
+
+수련 비율(<brown>갈색</brown>)은 얻은 경험치 가운데 각 기술 수련에 쓰일 상대적인 양을 보여 줍니다. 최근에 쓴
+기술에 따라 자동으로 정해집니다. 기술을 끄면 수련 비율이 0이 됩니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_SKILL_COSTS
+
+수련 비용(<cyan>청록색</cyan>)은 해당 기술을 한 레벨 올리는 데 드는 경험치를, 적성 0인 기술을 0레벨에서 1레벨로
+올리는 비용과 비교해 보여 줍니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_SKILL_TARGETS
+
+기술의 글자를 누르면 수련 목표를 정할 수 있습니다. 목표에 이르면 메시지가 나오고 그 기술의 수련이 꺼집니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_SKILL_DESCRIPTIONS
+
+이 화면은 캐릭터의 기술을 보여 줍니다. 기술의 글자를 누르면 설명을 읽을 수 있고, <w>?</w>를 다시 누르면 기술
+선택으로 돌아갑니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_MEMORISE_SCREEN
+
+이 화면은 주문 목록에 있는 주문을 보여 줍니다. 여기서 주문을 골라 외우고, 설명을 보고, 검색하고, 정리할 수
+있습니다. 파괴 마법사는 외울 수 있는 주문 다섯 개와 이미 외운 주문 하나(마법 화살)로 시작합니다. (외운 주문을
+보려면 이 메뉴를 나가 <w>I</w>를 고르세요.)
+%%%%
+#ko-verified: 0.35.0
+HINT_MEMORISE
+
+<darkgray>회색으로 흐리게</darkgray> 표시되거나 <lightred>금지된
+</lightred> 주문이 아니라면, 이 메뉴에서 골라 바로 외울 수 있습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_CANNOT_MEMORISE
+
+지금은 주문을
+{{
+    if table.getn(you.spell_letters()) > 0 then
+        return "더"
+    end
+}}
+외울 수 없습니다. 레벨과 주문 시전 실력이 오르면 달라집니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_CAST_SPELL
+
+마법을 쓰려면 <tiles><w>Control 키</w>를 누른 채 겨눌 몬스터를(자신에게 시전하려면 캐릭터를) <w>마우스 왼쪽
+클릭</w>하고 메뉴에서 주문을 고르면 됩니다. 또는 <w>해당 탭</w>을 <w>클릭</w>해서 주문 시전 화면으로 바꿀 수도 있습니다.
+
+아니면 </tiles><w>$cmd[CMD_CAST_SPELL]</w>를 누르고 주문을 고르세요. 예를 들어 <w>a</w>입니다(<w>?</w>로
+확인하세요). 공격 주문의 경우:
+%%%%
+#ko-verified: 0.35.0
+HINT_TARGET_MODE
+
+그러면 가장 가까운 몬스터나 이전 대상이 이미 겨눠진 조준 모드로 바뀝니다. <w>+</w>나 <w>-</w>로 시야 안의 모든
+적대적인 몬스터를 차례로 고를 수도 있습니다. 알맞은 몬스터를 겨눴다면 <w>f</w>, <w>Enter</w>, <w>.</w> 가운데
+하나를 눌러 쏘세요. 빗나가면 <w>$1</w>로 같은 대상에게 다시 쏩니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_WEAPON_HAS_ABILITY
+
+(이 무기처럼) 어떤 무기는 손에 들면 사용할 수 있는 능력을 줍니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_ACTIVATE_ABILITY_ITEM_EQUIPPED
+
+그러려면 <w>$cmd[CMD_USE_ABILITY]</w>로 능력 메뉴를 열고 해당 능력을 고르세요. 이런 사용 시도는, 특히 수련하지
+않았다면 실패하기 쉽다는 점에 유의하세요.
+%%%%
+#ko-verified: 0.35.0
+HINT_ACTIVATE_ABILITY_WEAPON_NOT_WIELDED
+
+그러려면 먼저 손에 들고(<w>$cmd[CMD_WIELD_WEAPON]</w>), <w>$cmd[CMD_USE_ABILITY]</w>로 능력 메뉴를 열어 해당
+능력을 고르세요. 이런 사용 시도는, 특히 수련하지 않았다면 실패하기 쉽다는 점에 유의하세요.
+%%%%
+#ko-verified: 0.35.0
+HINT_ACTIVATE_ABILITY_ARMOUR_NOT_WORN
+
+그러려면 먼저 입고(<w>$cmd[CMD_WEAR_ARMOUR]</w>), <w>$cmd[CMD_USE_ABILITY]</w>로 능력 메뉴를 열어 해당 능력을
+고르세요. 이런 사용 시도는, 특히 수련하지 않았다면 실패하기 쉽다는 점에 유의하세요.
+%%%%
+#ko-verified: 0.35.0
+HINT_ACTIVATE_ABILITY_JEWELLERY_NOT_WORN
+
+그러려면 먼저 착용하고(<w>$cmd[CMD_WEAR_JEWELLERY]</w>), <w>$cmd[CMD_USE_ABILITY]</w>로 능력 메뉴를 열어 해당
+능력을 고르세요. 이런 사용 시도는, 특히 수련하지 않았다면 실패하기 쉽다는 점에 유의하세요.
+%%%%
+#ko-verified: 0.35.0
+HINT_THROW_INVENTORY_ITEM
+
+그러려면 <w>$cmd[CMD_FIRE]</w>를 눌러 발사한 뒤, 이 물건의 글자 <w>$1</w>를 누르세요.
+%%%%
+#ko-verified: 0.35.0
+HINT_THROW_GROUND_ITEM
+
+그러려면 <w>$cmd[CMD_FIRE]</w>를 눌러 발사한 뒤 이 물건을 고르세요.
+%%%%
+#ko-verified: 0.35.0
+HINT_WEAPON_HAS_RESIST
+
+이 무기는 든 자를 특정한 피해로부터 지켜 줍니다. 저항 등을 한눈에 보려면 <w>$cmd[CMD_RESISTS_SCREEN]</w>를
+누르세요<tiles>(또는 캐릭터를 <w>마우스 오른쪽 버튼</w>으로 클릭하세요)</tiles>.
+%%%%
+#ko-verified: 0.35.0
+HINT_WIELD_WEAPON
+
+<w>$cmd[CMD_WIELD_WEAPON]</w>로 이 무기를 들 수 있고, <w>$cmd[CMD_WEAPON_SWAP]</w>로 a칸과 b칸의 무기를 바꿔
+들 수 있습니다. (물건 칸을 바꾸려면 <w>$cmd[CMD_ADJUST_INVENTORY]i</w>를 쓰세요.)
+%%%%
+#ko-verified: 0.35.0
+HINT_WEAPON_SKILL
+
+하지만 한동안 <w>$1</w> 기술을 수련해 왔으니, <w>$2</w> 기술보다는 그쪽을 계속 수련하는 것이 좋을 수 있습니다.
+(실제 수치를 보려면 <w>$cmd[CMD_DISPLAY_SKILLS]</w>를 눌러 기술 관리 화면을 여세요.)
+%%%%
+#ko-verified: 0.35.0
+HINT_ATTACK_WITH_RANGED_WEAPON
+
+몬스터를 공격하려면 <tiles>몬스터를 <w>마우스 왼쪽 클릭</w>하세요.\n키보드로 원거리 무기를 쏘려면
+</tiles><w>$cmd[CMD_PRIMARY_ATTACK]</w>를 누르세요.
+%%%%
+#ko-verified: 0.35.0
+HINT_ATTACK_WITH_MELEE_WEAPON
+
+몬스터를 공격하려면 그쪽으로 걸어 들어가기만 하면 됩니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_THROWABLE
+
+$1: 발사 도구 없이 쏠(<w>$cmd[CMD_FIRE]</w>) 수 있습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_CANNOT_WEAR_HELMET
+
+뿔 때문에 투구를 쓸 수 없습니다. (<w>$cmd[CMD_DISPLAY_MUTATIONS]</w>를 누르면 변이와 타고난 능력 목록을 볼 수
+있습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_CANNOT_WEAR_BARDING
+
+나가와 질풍 켄타우로스만 마갑을 입을 수 있습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_EQUIP_UNEQUIP_ARMOUR
+
+<w>$cmd[CMD_WEAR_ARMOUR]</w>로 방어구를 입고 <w>$cmd[CMD_REMOVE_ARMOUR]</w>로 다시 벗을 수 있습니다<tiles>.
+또는 방어구 타일을 클릭해서 입거나 벗을 수도 있습니다</tiles>.
+%%%%
+#ko-verified: 0.35.0
+HINT_ARMOUR_HINDERS_CASTING
+
+장비 부담 수치가 높은 몸 갑옷은 주문 시전을 방해할 수 있다는 점에 유의하세요. 로브나 가죽 갑옷 같은 가벼운
+갑옷은 주문 시전자를 꿈꾸는 누구에게나 대체로 안전합니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_SHIELD_HINDERS_CASTING
+
+방패 기술을 충분히 올려 불이익을 없애기 전까지는 방패가 주문 시전을 방해한다는 점에 유의하세요.
+%%%%
+#ko-verified: 0.35.0
+HINT_NO_OFFHAND_WITH_MOST_LAUNCHERS
+
+원거리 무기는 대부분 양손 무기라 보조 손 물건과 함께 쓸 수 없다는 점에 유의하세요.
+%%%%
+#ko-verified: 0.35.0
+HINT_UNUSUAL_EQUIPMENT
+
+이처럼 설명이 특이한 무기와 방어구는 강화 수치가 높거나, 좋든 나쁘든 특별한 속성이 있을 가능성이 훨씬 큽니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_ARMOUR_HAS_RESIST
+
+이 방어구는 입은 자를 특정한 피해로부터 지켜 줍니다. 저항 등을 한눈에 보려면 <w>$cmd[CMD_RESISTS_SCREEN]</w>를
+누르세요<tiles>(또는 캐릭터를 <w>마우스 오른쪽 버튼</w>으로 클릭하세요)</tiles>.
+%%%%
+#ko-verified: 0.35.0
+HINT_ARMOUR_HAS_ABILITY
+
+(이 방어구처럼) 어떤 방어구는 입으면 <w>$cmd[CMD_USE_ABILITY]</w>로 사용할 수 있는 능력을 줍니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_WAND
+
+마법봉을 사용하면(<w>$cmd[CMD_EVOKE]</w>) 그 안의 마법을 풀어낼 수 있습니다.
+<tiles> 또는 1) <w>$1</w>를 누른 채 겨눌 몬스터를(자신을 겨누려면 캐릭터를) <w>마우스 왼쪽 클릭</w>하고 메뉴에서
+마법봉을 고르거나, 2) 마법봉 타일을 <w>마우스 왼쪽 클릭</w>한 뒤 대상을 <w>마우스 왼쪽 클릭</w>할 수
+있습니다.</tiles>
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_SCROLL
+
+<w>$cmd[CMD_READ]</w>를 누르면 이 두루마리를 읽습니다<tiles>. 또는 <w>마우스 왼쪽 버튼</w>으로 클릭해도
+됩니다</tiles>.
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_JEWELLERY
+
+장신구는 착용(<w>$cmd[CMD_WEAR_JEWELLERY]</w>)하거나 다시 뺄(<w>$cmd[CMD_REMOVE_JEWELLERY]</w>) 수
+있습니다<tiles>. 타일 버전에서는 소지품에서 물건을 클릭해서 둘 다 할 수 있습니다</tiles>.
+%%%%
+#ko-verified: 0.35.0
+HINT_JEWELLERY_HAS_RESIST
+
+이 물건은 착용한 자를 특정한 피해로부터 지켜 줍니다. 저항 등을 한눈에 보려면
+<w>$cmd[CMD_RESISTS_SCREEN]</w>를 누르세요<tiles>(또는 캐릭터를 <w>마우스 오른쪽 버튼</w>으로
+클릭하세요)</tiles>.
+%%%%
+#ko-verified: 0.35.0
+HINT_JEWELLERY_HAS_ABILITY
+
+(이 장신구처럼) 어떤 장신구는 착용하면 사용할 수 있는 능력(<w>$cmd[CMD_USE_ABILITY]</w>)을 줍니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_POTION
+
+<w>$cmd[CMD_QUAFF]를 누르면 이 물약을 마십니다</w><tiles>. 또는 <w>마우스 왼쪽 버튼</w>으로 클릭해도
+됩니다</tiles>.
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_MANUAL
+
+교본은 기술 수련에 큰 도움이 됩니다. 교본을 주우면 그 내용을 다 익힐 때까지 해당 기술이 더 효율적으로 수련되어
+더 빨리 오릅니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_SPELLBOOK
+
+주문서를 주우면 그 주문이 주문 목록에 추가됩니다. (주문 목록은 <w>$cmd[CMD_MEMORISE_SPELL]</w>로 볼 수 있습니다.)
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_CORPSE
+
+해골과 시체는 몇몇 강령술 주문의 재료로 쓸 수 있습니다. 그 밖에는 대체로 쓸모가 없습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_MAGICAL_STAFF
+
+이 지팡이는 주문 시전을 강화해, 관련된 주문 계열의 주문을 더 강력하게 만듭니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_MAGICAL_STAFF_HAS_RESISTANCE
+
+또한 든 자를 특정한 피해로부터 지켜 줍니다. 저항 등을 한눈에 보려면 <w>$cmd[CMD_RESISTS_SCREEN]</w>를
+누르세요<tiles>(또는 캐릭터를 <w>마우스 오른쪽 버튼</w>으로 클릭하세요)</tiles>.
+%%%%
+#ko-verified: 0.35.0
+HINT_MAGICAL_STAFF_WITH_TROG
+
+트로그는 마법을 쓰는 것을 못마땅해하니, 이 지팡이는 별 쓸모가 없을 것입니다. 지금 내려놓아도(<w>$cmd[CMD_DROP]</w>)
+됩니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_MISCELLANEOUS_ITEM
+
+잡동사니 물건에는 이따금 마법의 힘이 깃들어 있어, <w>$cmd[CMD_EVOKE]</w>로 사용해 그 힘을 끌어낼 수 있습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_TRAP_PLATE
+
+이 고약한 장치는 여러 가지 불쾌한 효과를 일으킬 수 있습니다. 위로 날아 지나가도 함정을 피할 수 없습니다.
+마법으로 만들어져 어쨌든 작동합니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_TRAP_SHAFT
+
+던전에는 수직 통로 같은 자연 장애물이 여럿 있으며, 이 통로는 한 층에서 세 층 아래로 이어집니다. 통로가 있다는
+것을 알고 나면 안전하게 넘어갈 수 있습니다.\n뛰어내리고 싶다면 <w>$cmd[CMD_GO_DOWNSTAIRS]</w>를 쓰세요. 이곳으로
+돌아오기 어려울 수 있으니 조심하세요.
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_TRAP_WEB
+
+거미 둥지 같은 던전의 몇몇 지역에는 잠시 당신을 옭아맬 수 있는 거대한 거미줄이 널려 있을 수 있습니다. 곤충, 점액
+생물, 실체 없는 존재는 거미줄 사이를 안전하게 다닐 수 있습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_DOWNSTAIRS
+
+계단을 따라 내려가면(<w>$cmd[CMD_GO_DOWNSTAIRS]</w>) 다음(더 깊은) 층으로 갈 수 있습니다. 이 층으로 다시
+돌아오려면 올라가는 계단 위에서 <w>$cmd[CMD_GO_UPSTAIRS]</w>를 누르세요.<tiles> 타일 버전에서는 <w>마우스 왼쪽
+버튼</w>을 클릭해서 어느 방향이든 똑같이 할 수 있습니다.</tiles>
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_UNKNOWN_STAIRS
+
+아직 이 계단을 지나간 적이 없습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_DUNGEON_EXIT
+
+이 계단은 던전 밖으로 이어집니다. 이 계단을 따라가면 게임이 끝납니다. 이기는 유일한 방법은 전설의 조트의 오브를
+밖으로 가지고 나가는 것입니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_UPSTAIRS
+
+계단을 따라 올라가면(<w>$cmd[CMD_GO_UPSTAIRS]</w>) 이전(더 얕은) 층으로 갈 수 있습니다. 이전 층에는 몬스터가 더
+적고, 이 층의 몬스터는 바로 옆에 서 있지 않으면 따라 올라올 수 없으므로 물러나거나 안전한 휴식 장소를 찾기에
+좋습니다. 이 층으로 다시 돌아오려면 내려가는 계단 위에서 <w>$cmd[CMD_GO_DOWNSTAIRS]</w>를 누르세요.<tiles> 타일
+버전에서는 대신 <w>마우스 왼쪽 버튼</w>을 클릭해서 둘 다 할 수 있습니다.</tiles>
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_ESCAPE_HATCH
+
+탈출용 해치는 <w>$cmd[CMD_GO_UPSTAIRS]</w>와 <w>$cmd[CMD_GO_DOWNSTAIRS]</w>로 층을 빠르게 떠나는 데 쓸 수
+있습니다. 보통은 바로 돌아올 수 없다는 점에 유의하세요.
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_CLOSED_DOOR
+
+이동이나 자동 탐험 중에 닫아 두고 싶은 문을 실수로 열지 않으려면, 지도 화면(<w>$cmd[CMD_DISPLAY_MAP]</w>)에서
+커서를 그 칸에 두고 <w>$cmd[CMD_MAP_EXCLUDE_AREA]$cmd[CMD_MAP_EXCLUDE_AREA]</w>를 눌러 제외 구역으로 표시할 수
+있습니다. 이렇게 하면 <w>$cmd[CMD_DISPLAY_MAP]$cmd[CMD_MAP_EXCLUDE_AREA]</w>를 다시 눌러 제외 구역을 지우기
+전까지 자동 이동이 그 칸에 절대 들어가지 않습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_ALTAR_ATHEIST
+
+신앙을 가질 기회입니다! 대체로 신은 신도를 돕고 온갖 권능을 내려 주지만, 많은 신은 그 대가로 헌신하는 삶이나
+끊임없는 공물, 혹은 즐거움을 요구합니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_FADED_ALTAR_ATHEIST
+
+이 제단은 너무 오래되어 어느 신에게 바친 것인지 알아볼 수 없습니다! 제단 위에 서서
+<w>$cmd[CMD_GO_DOWNSTAIRS]</w>를 눌러 개종하면 무작위 신을 섬기게 되며, 그 신은 감사의 뜻으로 신앙심을 조금 더
+내려 줍니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_NONFADED_ALTAR_ATHEIST
+
+제단 위에 서서 <w>$cmd[CMD_GO_DOWNSTAIRS]</w>를 누르면 <w>$1</w> 신에 대한 정보를 볼 수 있습니다. 신앙을
+받아들이기 전에 확인을 묻습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_FADED_ALTAR
+
+이 제단은 너무 오래되어 어느 신에게 바친 것인지 알아볼 수 없으며, 당신이 섬기는 신을 바꾸면 $1 신은 아마 좋아하지
+않을 것입니다. 위험을 무릅쓰겠다면 제단 위에 서서 <w>$cmd[CMD_GO_DOWNSTAIRS]</w>를 눌러 여기서 개종할 수 있습니다.
+그러면 무작위 신을 섬기게 되며, 그 신은 감사의 뜻으로 신앙심을 조금 더 내려 줍니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_NONFADED_ALTAR
+
+섬기는 신을 바꾸면 $1 신은 아마 좋아하지 않겠지만, 살펴보는 것은 괜찮습니다. <w>$2</w> 신에 대한 정보를 보려면
+제단 위에 서서 <w>$cmd[CMD_GO_DOWNSTAIRS]</w>를 누르세요. 신앙을 받아들이기 전에(그리고 지금의 신앙을 버리기
+전에!) 확인을 묻습니다.\n$1 신과의 현재 관계를 보려면 <w>$cmd[CMD_DISPLAY_RELIGION]</w>를 누르세요
+<tiles>(또는 <w>Shift</w>를 누른 채 캐릭터를 <w>마우스 오른쪽 버튼</w>으로 클릭하세요)</tiles>.
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_BRANCH_ENTRY
+
+크롤에 있는 여러 던전 곁갈래 가운데 하나로 들어가는 입구입니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_BRANCH_ENTRY_DANGEROUS
+
+조심하세요. 이런 곳은 때로 치명적일 수 있습니다!
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_HARMLESS_CLOUD_SINGULAR
+
+$1: 해롭지 않습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_HARMLESS_CLOUD_PLURAL
+
+$1: 해롭지 않습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_HARMFUL_CLOUD_SINGULAR
+
+$1: 아마 위험하니, 가능하면 들어가지 마세요.
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_HARMFUL_CLOUD_PLURAL
+
+$1: 아마 위험하니, 가능하면 들어가지 마세요.
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_CURRENTLY_HARMLESS_CLOUD_SINGULAR
+
+$1: 지금은 해롭지 않지만 언젠가 달라질 수 있습니다. 저항을 보려면 개요 화면(<w>$cmd[CMD_RESISTS_SCREEN]</w>)을
+확인하세요.
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_CURRENTLY_HARMLESS_CLOUD_PLURAL
+
+$1: 지금은 해롭지 않지만 언젠가 달라질 수 있습니다. 저항을 보려면 개요 화면(<w>$cmd[CMD_RESISTS_SCREEN]</w>)을
+확인하세요.
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_OPAQUE_CLOUD
+
+이 구름은 불투명합니다. 당신과 어떤 칸 사이에 불투명한 구름이 둘 이상 있으면 그 칸에 있는 것은 아무것도 볼 수
+없습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_UNIQUE_MONSTER
+
+던전에 모험가가 당신뿐이라고 생각했나요? 그렇다면 틀렸습니다! 이런 고유한 적은 보통 몬스터에게 없는 기술을 가진
+경우가 많으니 조심하세요.
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_PLAYER_GHOST
+
+죽은 모험가의 유령으로, 당신도 같은 길로 보내는 것보다 바라는 일이 없습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_NASTY_MONSTER
+
+이 몬스터는 정말 위험해 보입니다!
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_TOUGH_MONSTER
+
+이 몬스터는 꽤 위험해 보입니다!
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_BERSERKED_MONSTER
+
+광폭해진 몬스터는 피에 굶주려 미친 듯이 싸웁니다. 이런 피의 분노는 몬스터를 특히 위험하게 만듭니다!
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_FRIENDLY_MONSTER
+
+우호적인 몬스터는 당신을 따라다니며 전투를 도우려 합니다. 근처의 아군에게 말을 걸어(<w>$cmd[CMD_SHOUT]</w>)
+명령할 수 있습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_TEMPORARILY_FRIENDLY_MONSTER
+
+하지만 <w>일시적으로만</w> 우호적이며, 그 효과가 끝나면 다시 위험해집니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_DANGEROUS_UNAWARE_MONSTER
+
+자동 탐험이나 자동 이동 중에 실수로 이 몬스터의 시야에 들어가지 않도록, 그 칸을 위험한 곳으로 쉽게 표시할 수
+있습니다. <w>$cmd[CMD_LOOK_AROUND]</w>로 조준 모드에 들어가 커서를 몬스터의 칸에 올리고
+<w>$cmd[CMD_MAP_EXCLUDE_AREA]</w>를 누르세요. 그러면 이 칸과 반경 8 안의 모든 칸이 탐험이나 이동 모드가
+들어가지 않는 "제외" 구역으로 표시됩니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_RUN_AWAY
+
+지금이 도망칠 때일지도 모릅니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_RUN_AWAY_OR_BERSERK
+
+지금이 도망치거나 광폭화 능력(<w>a</w>)을 쓸 때일지도 모릅니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_UNAWARE_MONSTER
+
+아직은 당신을 알아채지 못한 것 같습니다. 마주치는 몬스터와 모두 싸울 필요는 없습니다. 때로는 신중함이 용기보다
+낫습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_DISTRACTED_MONSTER
+
+무언가에 정신이 팔린 것 같습니다. 이 기회를 노려 몰래 다가가거나, 몰래 빠져나갈 수 있습니다.
+%%%%
+#ko-verified: 0.35.0
+HINT_DESCRIBE_UNREMARKABLE_MONSTER
+
+이 몬스터는 별다른 저항이나 약점이 없어 보입니다. 날 수 없고 속도는 보통입니다. 다른, 아마 더 높은 레벨의
+몬스터를 살펴보면 그들을 상대할 중요한 단서를 얻을 수 있습니다.
 %%%%

@@ -3,8 +3,8 @@
 > 자동 생성 파일 — `tools/coverage.py`가 만든다. 직접 수정하지 말 것.
 
 - 대상 항목: **10787**개 / 영문 단어 수 **209,872**
-- 완료(ok): **7525** (69.8%) — 단어 기준 53.2%
-- 재번역 필요(stale): 15 / 미번역(missing): 3194 / 영문 잔존(untranslated): 53
+- 완료(ok): **7724** (71.6%) — 단어 기준 56.8%
+- 재번역 필요(stale): 15 / 미번역(missing): 2998 / 영문 잔존(untranslated): 50
 
 | 파일 | 항목 | ok | stale | missing | 영문잔존 | 고아 | 미완료 단어 |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -39,18 +39,18 @@
 | descript/egos.txt | 80 | 0 | 0 | 80 | 0 | 0 | 1,483 |
 | descript/features.txt | 299 | 299 | 0 | 0 | 0 | 0 | 0 |
 | descript/gods.txt | 82 | 82 | 0 | 0 | 0 | 0 | 0 |
-| descript/hints.txt | 217 | 21 | 0 | 196 | 0 | 0 | 7,308 |
+| descript/hints.txt | 217 | 217 | 0 | 0 | 0 | 0 | 0 |
 | descript/items.txt | 321 | 321 | 0 | 0 | 0 | 0 | 0 |
 | descript/monstatus.txt | 145 | 145 | 0 | 0 | 0 | 0 | 0 |
 | descript/monsters.txt | 743 | 743 | 0 | 0 | 0 | 0 | 0 |
-| descript/mutations.txt | 265 | 264 | 0 | 0 | 1 | 0 | 9 |
+| descript/mutations.txt | 265 | 265 | 0 | 0 | 0 | 0 | 0 |
 | descript/passives.txt | 20 | 0 | 0 | 20 | 0 | 0 | 204 |
 | descript/quotes.txt | 469 | 55 | 15 | 399 | 0 | 0 | 21,987 |
 | descript/skills.txt | 29 | 6 | 0 | 23 | 0 | 0 | 1,522 |
 | descript/species.txt | 27 | 15 | 0 | 12 | 0 | 0 | 265 |
 | descript/spells.txt | 411 | 411 | 0 | 0 | 0 | 0 | 0 |
 | descript/status.txt | 269 | 269 | 0 | 0 | 0 | 0 | 0 |
-| descript/tutorial.txt | 88 | 79 | 0 | 7 | 2 | 0 | 429 |
+| descript/tutorial.txt | 88 | 81 | 0 | 7 | 0 | 0 | 288 |
 | descript/unident.txt | 7 | 7 | 0 | 0 | 0 | 0 | 0 |
 | descript/unrand.txt | 154 | 154 | 0 | 0 | 0 | 0 | 0 |
 | strings/messages-combat-core.txt | 54 | 54 | 0 | 0 | 0 | 0 | 0 |

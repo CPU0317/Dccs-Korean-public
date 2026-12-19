@@ -133,7 +133,7 @@ LATIN_WORD = re.compile(r"[A-Za-z]{3,}")
 
 REDIRECT = re.compile(r"^\s*<[^<>\n]+>\s*$")
 # "[[other entry]]" includes another entry's text (monstatus, status ...).
-INCLUDE = re.compile(r"\[\[[^\[\]\n]+\]\]")
+INCLUDE = re.compile(r"\[\[[^\[\]\n]+\]\]|\$cmd\[[A-Z_]+\]|\$item\[[^\]\n]+\]")
 
 
 def hangul_ratio(text: str) -> float:

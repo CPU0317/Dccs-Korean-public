@@ -1,6 +1,4 @@
 missing	tutorial death
-untranslated	tutorial1 diagonal
-untranslated	tutorial1 exit
 missing	tutorial2 boomerangs
 missing	tutorial3 battle
 missing	tutorial3 trap
