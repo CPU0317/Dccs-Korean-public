@@ -1035,3 +1035,8 @@ manual
 
 (저주)
 %%%%
+#ko-verified: 0.35.0
+parchment
+
+양피지
+%%%%

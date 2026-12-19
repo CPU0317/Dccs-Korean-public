@@ -1,0 +1,437 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/ui-keyhelp.txt
+%%%%
+#ko-verified: 0.35.0
+<w>{0}</w>{1}: {2:noun}
+
+<w>{0}</w>{1}: {2}
+%%%%
+#ko-verified: 0.35.0
+<w>{0}</w>: {1:noun}
+
+<w>{0}</w>: {1}
+%%%%
+#ko-verified: 0.35.0
+<cyan>)</cyan> : hand weapons (<w>{0}</w>ield)
+
+<cyan>)</cyan> : 손 무기 (<w>{0}</w>: 들기)
+%%%%
+#ko-verified: 0.35.0
+<brown>(</brown> : missiles (<w>{0}</w>uiver,
+
+<brown>(</brown> : 탄환 (<w>{0}</w>: 발사 준비,
+%%%%
+#ko-verified: 0.35.0
+<cyan>[</cyan> : armour (<w>{0}</w>ear and <w>{1}</w>ake off)
+
+<cyan>[</cyan> : 방어구 (<w>{0}</w>: 입기, <w>{1}</w>: 벗기)
+%%%%
+#ko-verified: 0.35.0
+<w>?</w> : scrolls (<w>{0}</w>ead)
+
+<w>?</w> : 두루마리 (<w>{0}</w>: 읽기)
+%%%%
+#ko-verified: 0.35.0
+<magenta>!</magenta> : potions (<w>{0}</w>uaff)
+
+<magenta>!</magenta> : 물약 (<w>{0}</w>: 마시기)
+%%%%
+#ko-verified: 0.35.0
+<blue>=</blue> : rings (<w>{0}</w>ut on and <w>{1}</w>emove)
+
+<blue>=</blue> : 반지 (<w>{0}</w>: 끼기, <w>{1}</w>: 빼기)
+%%%%
+#ko-verified: 0.35.0
+<red>"</red> : amulets (<w>{0}</w>ut on and <w>{1}</w>emove)
+
+<red>"</red> : 목걸이 (<w>{0}</w>: 걸기, <w>{1}</w>: 빼기)
+%%%%
+#ko-verified: 0.35.0
+<lightred>%</lightred> : talismans (e<w>{0}</w>oke)
+
+<lightred>%</lightred> : 부적 (<w>{0}</w>: 발동)
+%%%%
+#ko-verified: 0.35.0
+<lightgrey>/</lightgrey> : wands (e<w>{0}</w>oke)
+
+<lightgrey>/</lightgrey> : 마법봉 (<w>{0}</w>: 발동)
+%%%%
+#ko-verified: 0.35.0
+<brown>|</brown> : staves (<w>{0}</w>ield)
+
+<brown>|</brown> : 지팡이 (<w>{0}</w>: 들기)
+%%%%
+#ko-verified: 0.35.0
+<lightgreen>}</lightgreen> : miscellaneous items (e<w>{0}</w>oke)
+
+<lightgreen>}</lightgreen> : 기타 아이템 (<w>{0}</w>: 발동)
+%%%%
+#ko-verified: 0.35.0
+<yellow>$</yellow> : gold (<w>{0}</w> counts gold)
+
+<yellow>$</yellow> : 금화 (<w>{0}</w>: 금화 세기)
+%%%%
+#ko-verified: 0.35.0
+<w>{0}</w>{1}: use special Ability (<w>{2}!</w> for help)
+
+<w>{0}</w>{1}: 특수 능력 사용 (<w>{2}!</w>: 도움말)
+%%%%
+#ko-verified: 0.35.0
+<w>{0}</w>{1}: tell allies (<w>{2}t</w> to shout)
+
+<w>{0}</w>{1}: 동료에게 명령 (<w>{2}t</w>: 외치기)
+%%%%
+#ko-verified: 0.35.0
+<w>{0}</w>{1}: add note (use <w>{2}:</w> to read notes)
+
+<w>{0}</w>{1}: 메모 추가 (<w>{2}:</w>: 메모 읽기)
+%%%%
+#ko-verified: 0.35.0
+<w>{0}</w>/<w>{1}</w>    : Open/Close door
+
+<w>{0}</w>/<w>{1}</w>    : 문 열기/닫기
+%%%%
+#ko-verified: 0.35.0
+<w>{0}</w>/<w>{1}</w>    : use staircase
+
+<w>{0}</w>/<w>{1}</w>    : 계단 이용
+%%%%
+#ko-verified: 0.35.0
+<w>{0}</w>{1}: eXamine level map (<w>{2}?</w> for help)
+
+<w>{0}</w>{1}: 층 지도 살펴보기 (<w>{2}?</w>: 도움말)
+%%%%
+#ko-verified: 0.35.0
+<w>{0}</w>/<w>{1}</w> : zoom out/in
+
+<w>{0}</w>/<w>{1}</w> : 축소/확대
+%%%%
+#ko-verified: 0.35.0
+<w>{0}#</w>: Drop exact number of items
+
+<w>{0}#</w>: 정한 개수만큼 버리기
+%%%%
+#ko-verified: 0.35.0
+(use <w>{0}</w> to assign slots)
+
+(<w>{0}</w>: 칸 지정)
+%%%%
+#ko-verified: 0.35.0
+<w>{0}</w>/<w>{1}</w> : Equip or Unequip an item
+
+<w>{0}</w>/<w>{1}</w> : 아이템 장비/해제
+%%%%
+#ko-verified: 0.35.0
+<w>{0}</w>/<w>{1}</w> : Wear or Take off armour
+
+<w>{0}</w>/<w>{1}</w> : 방어구 입기/벗기
+%%%%
+#ko-verified: 0.35.0
+<w>{0}</w>/<w>{1}</w> : Put on or Remove jewellery
+
+<w>{0}</w>/<w>{1}</w> : 장신구 착용/빼기
+%%%%
+#ko-verified: 0.35.0
+<w>{0}</w> or <w>{1}</w> : ascend/descend the stairs
+
+<w>{0}</w> 또는 <w>{1}</w> : 계단 오르기/내려가기
+%%%%
+#ko-verified: 0.35.0
+<w>{0}</w> to throw/fire missiles
+
+<w>{0}</w>: 탄환 던지기/쏘기
+%%%%
+#ko-verified: 0.35.0
+<w>{0}</w>/<w>{1}</w> to cast spells
+
+<w>{0}</w>/<w>{1}</w>: 주문 시전
+%%%%
+#ko-verified: 0.35.0
+<h>Movement:
+
+<h>이동:
+%%%%
+#ko-verified: 0.35.0
+To move in a direction or to attack,
+
+한 방향으로 움직이거나 공격하려면
+%%%%
+#ko-verified: 0.35.0
+use the numpad (try Numlock off and
+
+숫자 키패드(Numlock을 끄고 켜 보세요)
+%%%%
+#ko-verified: 0.35.0
+on) or vi keys:
+
+나 vi 키를 쓰세요:
+%%%%
+#ko-verified: 0.35.0
+<h>Rest:
+
+<h>휴식:
+%%%%
+#ko-verified: 0.35.0
+Health or Magic become full or
+
+체력이나 마력이 가득 차거나
+%%%%
+#ko-verified: 0.35.0
+something is detected. If Health
+
+무언가 발견되면 멈춤. 체력과 마력이
+%%%%
+#ko-verified: 0.35.0
+and Magic are already full, stops
+
+이미 가득 차 있으면 100턴이 지나면
+%%%%
+#ko-verified: 0.35.0
+when 100 turns over (<w>numpad-5</w>)
+
+멈춤 (<w>numpad-5</w>)
+%%%%
+#ko-verified: 0.35.0
+<h>Extended Movement:
+
+<h>확장 이동:
+%%%%
+#ko-verified: 0.35.0
+<w>/ Dir.</w>, <w>Shift-Dir.</w>: long walk
+
+<w>/ 방향</w>, <w>Shift-방향</w>: 오래 걷기
+%%%%
+#ko-verified: 0.35.0
+<w>* Dir.</w>, <w>Ctrl-Dir.</w> : attack without move
+
+<w>* 방향</w>, <w>Ctrl-방향</w> : 움직이지 않고 공격
+%%%%
+#ko-verified: 0.35.0
+<h>Autofight:
+
+<h>자동 전투:
+%%%%
+#ko-verified: 0.35.0
+<w>Tab</w>          : attack nearest monster,
+
+<w>Tab</w>          : 가장 가까운 몬스터 공격,
+%%%%
+#ko-verified: 0.35.0
+moving if necessary
+
+필요하면 이동
+%%%%
+#ko-verified: 0.35.0
+<w>Shift-Tab</w>, <w>p</w> : trigger quivered action;
+
+<w>Shift-Tab</w>, <w>p</w> : 발사 준비 행동 실행,
+%%%%
+#ko-verified: 0.35.0
+if targeted, aims at
+
+목표가 필요하면
+%%%%
+#ko-verified: 0.35.0
+nearest monster
+
+가장 가까운 몬스터를 노림
+%%%%
+#ko-verified: 0.35.0
+<h>Item types (and common commands)
+
+<h>아이템 종류 (와 자주 쓰는 명령)
+%%%%
+#ko-verified: 0.35.0
+<lightmagenta>0</lightmagenta> : the Orb of Zot
+
+<lightmagenta>0</lightmagenta> : 조트의 오브
+%%%%
+#ko-verified: 0.35.0
+Carry it to the surface and win!
+
+지상으로 가지고 나가면 승리!
+%%%%
+#ko-verified: 0.35.0
+<h>Other Gameplay Actions:
+
+<h>기타 게임 행동:
+%%%%
+#ko-verified: 0.35.0
+<h>Non-Gameplay Commands / Info
+
+<h>게임 밖 명령 / 정보
+%%%%
+#ko-verified: 0.35.0
+<w>F12</w> : read messages (online play only)
+
+<w>F12</w> : 메시지 읽기 (온라인 전용)
+%%%%
+#ko-verified: 0.35.0
+<h>Game Saving and Quitting:
+
+<h>게임 저장과 종료:
+%%%%
+#ko-verified: 0.35.0
+and quit the game
+
+게임 끝내기
+%%%%
+#ko-verified: 0.35.0
+<h>Player Character Information:
+
+<h>캐릭터 정보:
+%%%%
+#ko-verified: 0.35.0
+<h>Dungeon Interaction and Information:
+
+<h>던전 상호작용과 정보:
+%%%%
+#ko-verified: 0.35.0
+pickup part of a single stack
+
+한 묶음의 일부만 줍기
+%%%%
+#ko-verified: 0.35.0
+in view
+
+시야 안의
+%%%%
+#ko-verified: 0.35.0
+<h>Inventory management:
+
+<h>소지품 관리:
+%%%%
+#ko-verified: 0.35.0
+(press twice for pick up menu)
+
+(두 번 누르면 줍기 메뉴)
+%%%%
+#ko-verified: 0.35.0
+<h>Item Interaction:
+
+<h>아이템 사용:
+%%%%
+#ko-verified: 0.35.0
+<h>Additional help:
+
+<h>추가 도움말:
+%%%%
+#ko-verified: 0.35.0
+<w>Shift-Dir.</w> runs into one direction
+
+<w>Shift-방향</w>: 한 방향으로 달리기
+%%%%
+#ko-verified: 0.35.0
+<h>Attacking monsters
+
+<h>몬스터 공격
+%%%%
+#ko-verified: 0.35.0
+Walking into a monster will attack it
+
+몬스터 쪽으로 걸어가면
+%%%%
+#ko-verified: 0.35.0
+with the wielded weapon or barehanded.
+
+든 무기나 맨손으로 공격한다.
+%%%%
+#ko-verified: 0.35.0
+<h>Ranged combat and magic
+
+<h>원거리 전투와 마법
+%%%%
+#ko-verified: 0.35.0
+<h>Item types and inventory management
+
+<h>아이템 종류와 소지품 관리
+%%%%
+#ko-verified: 0.35.0
+<h>Additional important commands
+
+<h>그 밖의 중요한 명령
+%%%%
+#ko-verified: 0.35.0
+<h>Targeting
+
+<h>조준
+%%%%
+#ko-verified: 0.35.0
+<w>Enter</w> or <w>.</w> or <w>Del</w> : confirm target
+
+<w>Enter</w>, <w>.</w>, <w>Del</w> : 목표 확정
+%%%%
+#ko-verified: 0.35.0
+<w>+</w> and <w>-</w> : cycle between targets
+
+<w>+</w>, <w>-</w> : 목표 바꾸기
+%%%%
+#ko-verified: 0.35.0
+<w>f</w> or <w>p</w> : shoot at previous target
+
+<w>f</w>, <w>p</w> : 이전 목표에 쏘기
+%%%%
+#ko-verified: 0.35.0
+if still alive and in sight
+
+(아직 살아 있고 보이면)
+%%%%
+#ko-verified: 0.35.0
+<yellow>Dungeon Crawl Help: Key help</yellow>
+
+<yellow>던전 크롤 도움말: 키 안내</yellow>
+%%%%
+#ko-verified: 0.35.0
+Dungeon Crawl Help: Key help
+
+던전 크롤 도움말: 키 안내
+%%%%
+#ko-verified: 0.35.0
+Many commands have context sensitive
+
+많은 명령은 상황에 맞는
+%%%%
+#ko-verified: 0.35.0
+You can read descriptions of your
+
+설명을 읽을 수 있다:
+%%%%
+#ko-verified: 0.35.0
+<brown>(</brown> : missiles (<w>{0}</w>uiver, <w>{1}</w>ire, <w>{2}</w>/<w>{3}</w> cycle)
+
+<brown>(</brown> : 탄환 (<w>{0}</w>: 발사 준비, <w>{1}</w>: 발사, <w>{2}</w>/<w>{3}</w>: 바꾸기)
+%%%%
+#ko-verified: 0.35.0
+<lightcyan>{0}</lightcyan> : books (<w>{1}</w>emorise, <w>{2}</w>ap, <w>{3}</w>ap,
+
+<lightcyan>{0}</lightcyan> : 주문서 (<w>{1}</w>: 외우기, <w>{2}</w>/<w>{3}</w>: 시전,
+%%%%
+#ko-verified: 0.35.0
+pick up to add to library)
+
+주워서 주문 목록에 추가)
+%%%%
+#ko-verified: 0.35.0
+<lightred>percent</lightred> : talismans (e<w>{0}</w>oke)
+
+<lightred>%</lightred> : 부적 (<w>{0}</w>: 발동)
+%%%%
+#ko-verified: 0.35.0
+help, among them <w>{0}</w>, <w>{1}</w>, <w>{2}</w> (or any form of
+
+도움말이 있다. <w>{0}</w>, <w>{1}</w>, <w>{2}</w> (그리고 모든
+%%%%
+#ko-verified: 0.35.0
+targeting), <w>{0}</w>, and <w>{1}</w>.
+
+조준), <w>{0}</w>, <w>{1}</w> 등.
+%%%%
+#ko-verified: 0.35.0
+current spells (<w>{0}</w>), skills (<w>{1}?</w>) and
+
+현재 주문(<w>{0}</w>), 기술(<w>{1}?</w>),
+%%%%
+#ko-verified: 0.35.0
+abilities (<w>{0}!</w>).
+
+능력(<w>{0}!</w>).
+%%%%

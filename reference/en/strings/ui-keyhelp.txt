@@ -1,0 +1,437 @@
+# 수동 작성: 키 안내 화면(command.cc). 줄 단위 원문, % 자리는 {N}.
+%%%%
+# src: command.cc key help
+<w>{0}</w>{1}: {2:noun}
+
+<w>{0}</w>{1}: {2:noun}
+%%%%
+# src: command.cc key help
+<w>{0}</w>: {1:noun}
+
+<w>{0}</w>: {1:noun}
+%%%%
+# src: command.cc key help
+<cyan>)</cyan> : hand weapons (<w>{0}</w>ield)
+
+<cyan>)</cyan> : hand weapons (<w>{0}</w>ield)
+%%%%
+# src: command.cc key help
+<brown>(</brown> : missiles (<w>{0}</w>uiver,
+
+<brown>(</brown> : missiles (<w>{0}</w>uiver,
+%%%%
+# src: command.cc key help
+<cyan>[</cyan> : armour (<w>{0}</w>ear and <w>{1}</w>ake off)
+
+<cyan>[</cyan> : armour (<w>{0}</w>ear and <w>{1}</w>ake off)
+%%%%
+# src: command.cc key help
+<w>?</w> : scrolls (<w>{0}</w>ead)
+
+<w>?</w> : scrolls (<w>{0}</w>ead)
+%%%%
+# src: command.cc key help
+<magenta>!</magenta> : potions (<w>{0}</w>uaff)
+
+<magenta>!</magenta> : potions (<w>{0}</w>uaff)
+%%%%
+# src: command.cc key help
+<blue>=</blue> : rings (<w>{0}</w>ut on and <w>{1}</w>emove)
+
+<blue>=</blue> : rings (<w>{0}</w>ut on and <w>{1}</w>emove)
+%%%%
+# src: command.cc key help
+<red>"</red> : amulets (<w>{0}</w>ut on and <w>{1}</w>emove)
+
+<red>"</red> : amulets (<w>{0}</w>ut on and <w>{1}</w>emove)
+%%%%
+# src: command.cc key help
+<lightred>%</lightred> : talismans (e<w>{0}</w>oke)
+
+<lightred>%</lightred> : talismans (e<w>{0}</w>oke)
+%%%%
+# src: command.cc key help
+<lightgrey>/</lightgrey> : wands (e<w>{0}</w>oke)
+
+<lightgrey>/</lightgrey> : wands (e<w>{0}</w>oke)
+%%%%
+# src: command.cc key help
+<brown>|</brown> : staves (<w>{0}</w>ield)
+
+<brown>|</brown> : staves (<w>{0}</w>ield)
+%%%%
+# src: command.cc key help
+<lightgreen>}</lightgreen> : miscellaneous items (e<w>{0}</w>oke)
+
+<lightgreen>}</lightgreen> : miscellaneous items (e<w>{0}</w>oke)
+%%%%
+# src: command.cc key help
+<yellow>$</yellow> : gold (<w>{0}</w> counts gold)
+
+<yellow>$</yellow> : gold (<w>{0}</w> counts gold)
+%%%%
+# src: command.cc key help
+<w>{0}</w>{1}: use special Ability (<w>{2}!</w> for help)
+
+<w>{0}</w>{1}: use special Ability (<w>{2}!</w> for help)
+%%%%
+# src: command.cc key help
+<w>{0}</w>{1}: tell allies (<w>{2}t</w> to shout)
+
+<w>{0}</w>{1}: tell allies (<w>{2}t</w> to shout)
+%%%%
+# src: command.cc key help
+<w>{0}</w>{1}: add note (use <w>{2}:</w> to read notes)
+
+<w>{0}</w>{1}: add note (use <w>{2}:</w> to read notes)
+%%%%
+# src: command.cc key help
+<w>{0}</w>/<w>{1}</w>    : Open/Close door
+
+<w>{0}</w>/<w>{1}</w>    : Open/Close door
+%%%%
+# src: command.cc key help
+<w>{0}</w>/<w>{1}</w>    : use staircase
+
+<w>{0}</w>/<w>{1}</w>    : use staircase
+%%%%
+# src: command.cc key help
+<w>{0}</w>{1}: eXamine level map (<w>{2}?</w> for help)
+
+<w>{0}</w>{1}: eXamine level map (<w>{2}?</w> for help)
+%%%%
+# src: command.cc key help
+<w>{0}</w>/<w>{1}</w> : zoom out/in
+
+<w>{0}</w>/<w>{1}</w> : zoom out/in
+%%%%
+# src: command.cc key help
+<w>{0}#</w>: Drop exact number of items
+
+<w>{0}#</w>: Drop exact number of items
+%%%%
+# src: command.cc key help
+(use <w>{0}</w> to assign slots)
+
+(use <w>{0}</w> to assign slots)
+%%%%
+# src: command.cc key help
+<w>{0}</w>/<w>{1}</w> : Equip or Unequip an item
+
+<w>{0}</w>/<w>{1}</w> : Equip or Unequip an item
+%%%%
+# src: command.cc key help
+<w>{0}</w>/<w>{1}</w> : Wear or Take off armour
+
+<w>{0}</w>/<w>{1}</w> : Wear or Take off armour
+%%%%
+# src: command.cc key help
+<w>{0}</w>/<w>{1}</w> : Put on or Remove jewellery
+
+<w>{0}</w>/<w>{1}</w> : Put on or Remove jewellery
+%%%%
+# src: command.cc key help
+<w>{0}</w> or <w>{1}</w> : ascend/descend the stairs
+
+<w>{0}</w> or <w>{1}</w> : ascend/descend the stairs
+%%%%
+# src: command.cc key help
+<w>{0}</w> to throw/fire missiles
+
+<w>{0}</w> to throw/fire missiles
+%%%%
+# src: command.cc key help
+<w>{0}</w>/<w>{1}</w> to cast spells
+
+<w>{0}</w>/<w>{1}</w> to cast spells
+%%%%
+# src: command.cc key help
+<h>Movement:
+
+<h>Movement:
+%%%%
+# src: command.cc key help
+To move in a direction or to attack,
+
+To move in a direction or to attack,
+%%%%
+# src: command.cc key help
+use the numpad (try Numlock off and
+
+use the numpad (try Numlock off and
+%%%%
+# src: command.cc key help
+on) or vi keys:
+
+on) or vi keys:
+%%%%
+# src: command.cc key help
+<h>Rest:
+
+<h>Rest:
+%%%%
+# src: command.cc key help
+Health or Magic become full or
+
+Health or Magic become full or
+%%%%
+# src: command.cc key help
+something is detected. If Health
+
+something is detected. If Health
+%%%%
+# src: command.cc key help
+and Magic are already full, stops
+
+and Magic are already full, stops
+%%%%
+# src: command.cc key help
+when 100 turns over (<w>numpad-5</w>)
+
+when 100 turns over (<w>numpad-5</w>)
+%%%%
+# src: command.cc key help
+<h>Extended Movement:
+
+<h>Extended Movement:
+%%%%
+# src: command.cc key help
+<w>/ Dir.</w>, <w>Shift-Dir.</w>: long walk
+
+<w>/ Dir.</w>, <w>Shift-Dir.</w>: long walk
+%%%%
+# src: command.cc key help
+<w>* Dir.</w>, <w>Ctrl-Dir.</w> : attack without move
+
+<w>* Dir.</w>, <w>Ctrl-Dir.</w> : attack without move
+%%%%
+# src: command.cc key help
+<h>Autofight:
+
+<h>Autofight:
+%%%%
+# src: command.cc key help
+<w>Tab</w>          : attack nearest monster,
+
+<w>Tab</w>          : attack nearest monster,
+%%%%
+# src: command.cc key help
+moving if necessary
+
+moving if necessary
+%%%%
+# src: command.cc key help
+<w>Shift-Tab</w>, <w>p</w> : trigger quivered action;
+
+<w>Shift-Tab</w>, <w>p</w> : trigger quivered action;
+%%%%
+# src: command.cc key help
+if targeted, aims at
+
+if targeted, aims at
+%%%%
+# src: command.cc key help
+nearest monster
+
+nearest monster
+%%%%
+# src: command.cc key help
+<h>Item types (and common commands)
+
+<h>Item types (and common commands)
+%%%%
+# src: command.cc key help
+<lightmagenta>0</lightmagenta> : the Orb of Zot
+
+<lightmagenta>0</lightmagenta> : the Orb of Zot
+%%%%
+# src: command.cc key help
+Carry it to the surface and win!
+
+Carry it to the surface and win!
+%%%%
+# src: command.cc key help
+<h>Other Gameplay Actions:
+
+<h>Other Gameplay Actions:
+%%%%
+# src: command.cc key help
+<h>Non-Gameplay Commands / Info
+
+<h>Non-Gameplay Commands / Info
+%%%%
+# src: command.cc key help
+<w>F12</w> : read messages (online play only)
+
+<w>F12</w> : read messages (online play only)
+%%%%
+# src: command.cc key help
+<h>Game Saving and Quitting:
+
+<h>Game Saving and Quitting:
+%%%%
+# src: command.cc key help
+and quit the game
+
+and quit the game
+%%%%
+# src: command.cc key help
+<h>Player Character Information:
+
+<h>Player Character Information:
+%%%%
+# src: command.cc key help
+<h>Dungeon Interaction and Information:
+
+<h>Dungeon Interaction and Information:
+%%%%
+# src: command.cc key help
+pickup part of a single stack
+
+pickup part of a single stack
+%%%%
+# src: command.cc key help
+in view
+
+in view
+%%%%
+# src: command.cc key help
+<h>Inventory management:
+
+<h>Inventory management:
+%%%%
+# src: command.cc key help
+(press twice for pick up menu)
+
+(press twice for pick up menu)
+%%%%
+# src: command.cc key help
+<h>Item Interaction:
+
+<h>Item Interaction:
+%%%%
+# src: command.cc key help
+<h>Additional help:
+
+<h>Additional help:
+%%%%
+# src: command.cc key help
+<w>Shift-Dir.</w> runs into one direction
+
+<w>Shift-Dir.</w> runs into one direction
+%%%%
+# src: command.cc key help
+<h>Attacking monsters
+
+<h>Attacking monsters
+%%%%
+# src: command.cc key help
+Walking into a monster will attack it
+
+Walking into a monster will attack it
+%%%%
+# src: command.cc key help
+with the wielded weapon or barehanded.
+
+with the wielded weapon or barehanded.
+%%%%
+# src: command.cc key help
+<h>Ranged combat and magic
+
+<h>Ranged combat and magic
+%%%%
+# src: command.cc key help
+<h>Item types and inventory management
+
+<h>Item types and inventory management
+%%%%
+# src: command.cc key help
+<h>Additional important commands
+
+<h>Additional important commands
+%%%%
+# src: command.cc key help
+<h>Targeting
+
+<h>Targeting
+%%%%
+# src: command.cc key help
+<w>Enter</w> or <w>.</w> or <w>Del</w> : confirm target
+
+<w>Enter</w> or <w>.</w> or <w>Del</w> : confirm target
+%%%%
+# src: command.cc key help
+<w>+</w> and <w>-</w> : cycle between targets
+
+<w>+</w> and <w>-</w> : cycle between targets
+%%%%
+# src: command.cc key help
+<w>f</w> or <w>p</w> : shoot at previous target
+
+<w>f</w> or <w>p</w> : shoot at previous target
+%%%%
+# src: command.cc key help
+if still alive and in sight
+
+if still alive and in sight
+%%%%
+# src: command.cc key help
+<yellow>Dungeon Crawl Help: Key help</yellow>
+
+<yellow>Dungeon Crawl Help: Key help</yellow>
+%%%%
+# src: command.cc key help
+Dungeon Crawl Help: Key help
+
+Dungeon Crawl Help: Key help
+%%%%
+# src: command.cc key help
+Many commands have context sensitive
+
+Many commands have context sensitive
+%%%%
+# src: command.cc key help
+You can read descriptions of your
+
+You can read descriptions of your
+%%%%
+# src: command.cc key help
+<brown>(</brown> : missiles (<w>{0}</w>uiver, <w>{1}</w>ire, <w>{2}</w>/<w>{3}</w> cycle)
+
+<brown>(</brown> : missiles (<w>{0}</w>uiver, <w>{1}</w>ire, <w>{2}</w>/<w>{3}</w> cycle)
+%%%%
+# src: command.cc key help
+<lightcyan>{0}</lightcyan> : books (<w>{1}</w>emorise, <w>{2}</w>ap, <w>{3}</w>ap,
+
+<lightcyan>{0}</lightcyan> : books (<w>{1}</w>emorise, <w>{2}</w>ap, <w>{3}</w>ap,
+%%%%
+# src: command.cc key help
+pick up to add to library)
+
+pick up to add to library)
+%%%%
+# src: command.cc key help
+<lightred>percent</lightred> : talismans (e<w>{0}</w>oke)
+
+<lightred>percent</lightred> : talismans (e<w>{0}</w>oke)
+%%%%
+# src: command.cc key help
+help, among them <w>{0}</w>, <w>{1}</w>, <w>{2}</w> (or any form of
+
+help, among them <w>{0}</w>, <w>{1}</w>, <w>{2}</w> (or any form of
+%%%%
+# src: command.cc key help
+targeting), <w>{0}</w>, and <w>{1}</w>.
+
+targeting), <w>{0}</w>, and <w>{1}</w>.
+%%%%
+# src: command.cc key help
+current spells (<w>{0}</w>), skills (<w>{1}?</w>) and
+
+current spells (<w>{0}</w>), skills (<w>{1}?</w>) and
+%%%%
+# src: command.cc key help
+abilities (<w>{0}!</w>).
+
+abilities (<w>{0}!</w>).
+%%%%

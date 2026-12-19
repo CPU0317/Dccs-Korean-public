@@ -2,9 +2,9 @@
 
 > 자동 생성 파일 — `tools/coverage.py`가 만든다. 직접 수정하지 말 것.
 
-- 대상 항목: **12513**개 / 영문 단어 수 **214,759**
-- 완료(ok): **12222** (97.7%) — 단어 기준 97.1%
-- 재번역 필요(stale): 0 / 미번역(missing): 234 / 영문 잔존(untranslated): 57
+- 대상 항목: **12729**개 / 영문 단어 수 **215,669**
+- 완료(ok): **12436** (97.7%) — 단어 기준 97.1%
+- 재번역 필요(stale): 0 / 미번역(missing): 234 / 영문 잔존(untranslated): 59
 
 | 파일 | 항목 | ok | stale | missing | 영문잔존 | 고아 | 미완료 단어 |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -59,7 +59,7 @@
 | strings/messages-monsters.txt | 343 | 322 | 0 | 13 | 8 | 0 | 112 |
 | strings/messages-player.txt | 549 | 523 | 0 | 24 | 2 | 0 | 156 |
 | strings/messages-religion.txt | 322 | 314 | 0 | 8 | 0 | 0 | 44 |
-| strings/messages-runtime.txt | 79 | 79 | 0 | 0 | 0 | 0 | 0 |
+| strings/messages-runtime.txt | 92 | 92 | 0 | 0 | 0 | 0 | 0 |
 | strings/messages-spells.txt | 454 | 445 | 0 | 9 | 0 | 0 | 43 |
 | strings/messages-travel.txt | 254 | 249 | 0 | 4 | 1 | 0 | 22 |
 | strings/messages-ui.txt | 219 | 208 | 0 | 1 | 10 | 0 | 58 |
@@ -71,15 +71,19 @@
 | strings/nouns-godpowers.txt | 89 | 89 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-gods.txt | 29 | 29 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-godtitles.txt | 200 | 200 | 0 | 0 | 0 | 0 | 0 |
-| strings/nouns-itemparts.txt | 207 | 207 | 0 | 0 | 0 | 0 | 0 |
+| strings/nouns-itemparts.txt | 208 | 208 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-items.txt | 297 | 294 | 0 | 0 | 3 | 0 | 9 |
-| strings/nouns-misc.txt | 35 | 35 | 0 | 0 | 0 | 0 | 0 |
+| strings/nouns-keyhelp.txt | 71 | 71 | 0 | 0 | 0 | 0 | 0 |
+| strings/nouns-misc.txt | 42 | 42 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-monstatus.txt | 217 | 217 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-monsters.txt | 684 | 684 | 0 | 0 | 0 | 0 | 0 |
+| strings/nouns-shops.txt | 31 | 31 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-skills.txt | 26 | 26 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-species.txt | 4 | 4 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-spells.txt | 413 | 413 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-titles.txt | 127 | 127 | 0 | 0 | 0 | 0 | 0 |
 | strings/shared-godpowers.txt | 121 | 121 | 0 | 0 | 0 | 0 | 0 |
+| strings/shared-shops.txt | 6 | 6 | 0 | 0 | 0 | 0 | 0 |
+| strings/ui-keyhelp.txt | 87 | 85 | 0 | 0 | 2 | 0 | 13 |
 | strings/ui-screens.txt | 361 | 357 | 0 | 0 | 4 | 0 | 15 |
 | strings/verbs-combat.txt | 121 | 121 | 0 | 0 | 0 | 0 | 0 |

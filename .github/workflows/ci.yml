@@ -126,3 +126,9 @@ jobs:
             } catch (e) {
               core.warning(`APK build not dispatched: ${e.message}`);
             }
+            try {
+              await github.rest.actions.createWorkflowDispatch({ owner, repo,
+                workflow_id: 'windows.yml', ref: 'develop' });
+            } catch (e) {
+              core.warning(`Windows build not dispatched: ${e.message}`);
+            }

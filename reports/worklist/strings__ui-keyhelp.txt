@@ -1,0 +1,2 @@
+untranslated	when 100 turns over (<w>numpad-5</w>)
+untranslated	<w>Enter</w> or <w>.</w> or <w>Del</w> : confirm target

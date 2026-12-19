@@ -55,7 +55,8 @@ claude/<주제>   작업 브랜치
 3. **자기 검수** (아래 체크리스트) 후 `approved:claude` 라벨을 붙인다.
 4. **자동 병합 조건** (`.github/workflows/ci.yml`의 `automerge` 작업):
    `author:claude` + `approved:claude` + CI(`validate`, `engine-tests`, `console-build`) 통과 + `do-not-merge` 없음.
-5. develop 병합 시 APK가 자동 빌드된다 (Actions → *Android APK* → Artifacts).
+5. develop 병합 시 APK와 윈도우 zip이 자동 빌드된다 (Actions → *Android APK* / *Windows (PC)* → Artifacts).
+   develop 빌드는 다음 병합이 오면 취소되므로, 사용자에게 줄 빌드가 돌고 있는 동안은 병합을 미룬다.
 6. `develop → main` PR은 사용자가 승인·병합한다.
 
 ### 자기 검수 체크리스트 (`approved:claude` 전에 모두 확인)
@@ -144,7 +145,8 @@ claude/<주제>   작업 브랜치
 - 원본: `upstream/stone_soup-0.35.0/` (공식 0.35.0 릴리스, 사용자 제공, 무수정, SHA-256은 `upstream.lock`).
 - 엔진 수정은 `patches/*.patch` + `engine/` 신규 파일로만. 모든 변경 지점에 `DCSS-Korean` 주석.
 - 빌드 트리 조립: `scripts/prepare.sh` → 원본 복사, 패치, 번역·폰트 복사(기존 `dat/descript/ko` 교체).
-- 테스트: `engine/tests/`(단위), 콘솔 빌드 + 게임 내 테스트, APK 빌드(GitHub Actions).
+- 테스트: `engine/tests/`(단위), 콘솔 빌드 + 게임 내 테스트, APK·윈도우 빌드(GitHub Actions).
+- 윈도우: `make CROSSHOST=x86_64-w64-mingw32 FORCE_SSE=y ZIP_DOCS=../LICENSE package-windows-tiles` (MinGW-w64 posix, 리눅스에서 교차 컴파일).
 
 ## 6. 진척 기록 (매 작업 완료 후 필수)
 

@@ -1,0 +1,157 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/nouns-shops.txt
+%%%%
+#ko-verified: 0.35.0
+antique weapon shoppe
+
+골동품 무기 가게
+%%%%
+#ko-verified: 0.35.0
+antique weapon boutique
+
+골동품 무기 부티크
+%%%%
+#ko-verified: 0.35.0
+antique weapon emporium
+
+골동품 무기 대상점
+%%%%
+#ko-verified: 0.35.0
+antique weapon shop
+
+골동품 무기 상점
+%%%%
+#ko-verified: 0.35.0
+antique armour shoppe
+
+골동품 방어구 가게
+%%%%
+#ko-verified: 0.35.0
+antique armour boutique
+
+골동품 방어구 부티크
+%%%%
+#ko-verified: 0.35.0
+antique armour emporium
+
+골동품 방어구 대상점
+%%%%
+#ko-verified: 0.35.0
+antique armour shop
+
+골동품 방어구 상점
+%%%%
+#ko-verified: 0.35.0
+weapon shoppe
+
+무기 가게
+%%%%
+#ko-verified: 0.35.0
+weapon boutique
+
+무기 부티크
+%%%%
+#ko-verified: 0.35.0
+weapon emporium
+
+무기 대상점
+%%%%
+#ko-verified: 0.35.0
+weapon shop
+
+무기 상점
+%%%%
+#ko-verified: 0.35.0
+armour shoppe
+
+방어구 가게
+%%%%
+#ko-verified: 0.35.0
+armour boutique
+
+방어구 부티크
+%%%%
+#ko-verified: 0.35.0
+armour emporium
+
+방어구 대상점
+%%%%
+#ko-verified: 0.35.0
+armour shop
+
+방어구 상점
+%%%%
+#ko-verified: 0.35.0
+jewellery shoppe
+
+장신구 가게
+%%%%
+#ko-verified: 0.35.0
+jewellery boutique
+
+장신구 부티크
+%%%%
+#ko-verified: 0.35.0
+jewellery emporium
+
+장신구 대상점
+%%%%
+#ko-verified: 0.35.0
+jewellery shop
+
+장신구 상점
+%%%%
+#ko-verified: 0.35.0
+book shoppe
+
+주문서 가게
+%%%%
+#ko-verified: 0.35.0
+book boutique
+
+주문서 부티크
+%%%%
+#ko-verified: 0.35.0
+book emporium
+
+주문서 대상점
+%%%%
+#ko-verified: 0.35.0
+book shop
+
+주문서 상점
+%%%%
+#ko-verified: 0.35.0
+magic scroll shoppe
+
+마법 두루마리 가게
+%%%%
+#ko-verified: 0.35.0
+magic scroll boutique
+
+마법 두루마리 부티크
+%%%%
+#ko-verified: 0.35.0
+magic scroll emporium
+
+마법 두루마리 대상점
+%%%%
+#ko-verified: 0.35.0
+magic scroll shop
+
+마법 두루마리 상점
+%%%%
+#ko-verified: 0.35.0
+assorted antiques
+
+골동품 잡화점
+%%%%
+#ko-verified: 0.35.0
+distillery
+
+물약 양조장
+%%%%
+#ko-verified: 0.35.0
+general store
+
+잡화점
+%%%%

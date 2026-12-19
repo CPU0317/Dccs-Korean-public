@@ -1,0 +1,357 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/nouns-keyhelp.txt
+%%%%
+#ko-verified: 0.35.0
+wait a turn (also <w>s</w>, <w>del</w>)
+
+한 턴 기다리기 (<w>s</w>, <w>Del</w>도 됨)
+%%%%
+#ko-verified: 0.35.0
+rest and long wait; stops when
+
+휴식과 오래 기다리기. 다음 때 멈춤:
+%%%%
+#ko-verified: 0.35.0
+auto-explore
+
+자동 탐험
+%%%%
+#ko-verified: 0.35.0
+interlevel travel
+
+층간 이동
+%%%%
+#ko-verified: 0.35.0
+find items
+
+아이템 찾기
+%%%%
+#ko-verified: 0.35.0
+set waypoint
+
+경유지 지정
+%%%%
+#ko-verified: 0.35.0
+cast spell, abort without targets
+
+주문 시전, 목표가 없으면 취소
+%%%%
+#ko-verified: 0.35.0
+cast spell, no matter what
+
+주문 시전, 목표가 없어도 시전
+%%%%
+#ko-verified: 0.35.0
+list all memorised spells
+
+외운 주문 목록
+%%%%
+#ko-verified: 0.35.0
+memorise a spell from your library
+
+주문 목록에서 주문 외우기
+%%%%
+#ko-verified: 0.35.0
+re-do previous command
+
+이전 명령 다시 하기
+%%%%
+#ko-verified: 0.35.0
+repeat next command # of times
+
+다음 명령을 #번 반복
+%%%%
+#ko-verified: 0.35.0
+game menu
+
+게임 메뉴
+%%%%
+#ko-verified: 0.35.0
+show previous messages
+
+이전 메시지 보기
+%%%%
+#ko-verified: 0.35.0
+redraw screen
+
+화면 다시 그리기
+%%%%
+#ko-verified: 0.35.0
+clear main and level maps
+
+지도 표시 지우기
+%%%%
+#ko-verified: 0.35.0
+quick add macro
+
+빠른 매크로 추가
+%%%%
+#ko-verified: 0.35.0
+edit macros
+
+매크로 편집
+%%%%
+#ko-verified: 0.35.0
+annotate the dungeon level
+
+던전 층에 메모 달기
+%%%%
+#ko-verified: 0.35.0
+dump character to file
+
+캐릭터 기록을 파일로 저장
+%%%%
+#ko-verified: 0.35.0
+reassign inventory/spell letters
+
+소지품·주문 글자 바꾸기
+%%%%
+#ko-verified: 0.35.0
+edit player doll
+
+캐릭터 외형 편집
+%%%%
+#ko-verified: 0.35.0
+read messages (online play only)
+
+메시지 읽기 (온라인 전용)
+%%%%
+#ko-verified: 0.35.0
+save game and exit
+
+저장하고 나가기
+%%%%
+#ko-verified: 0.35.0
+save and exit without query
+
+묻지 않고 저장하고 나가기
+%%%%
+#ko-verified: 0.35.0
+abandon the current character
+
+현재 캐릭터 포기
+%%%%
+#ko-verified: 0.35.0
+display character status
+
+캐릭터 상태 보기
+%%%%
+#ko-verified: 0.35.0
+show skill screen
+
+기술 화면
+%%%%
+#ko-verified: 0.35.0
+character overview
+
+캐릭터 개요
+%%%%
+#ko-verified: 0.35.0
+show religion screen
+
+종교 화면
+%%%%
+#ko-verified: 0.35.0
+show abilities/mutations
+
+능력·변이 보기
+%%%%
+#ko-verified: 0.35.0
+show item knowledge
+
+아는 아이템 보기
+%%%%
+#ko-verified: 0.35.0
+show your spell library
+
+주문 목록 보기
+%%%%
+#ko-verified: 0.35.0
+show runes collected
+
+모은 룬 보기
+%%%%
+#ko-verified: 0.35.0
+display worn armour
+
+입은 방어구 보기
+%%%%
+#ko-verified: 0.35.0
+display worn jewellery
+
+착용한 장신구 보기
+%%%%
+#ko-verified: 0.35.0
+display gold in possession
+
+가진 금화 보기
+%%%%
+#ko-verified: 0.35.0
+display experience info
+
+경험치 정보 보기
+%%%%
+#ko-verified: 0.35.0
+examine occupied tile and
+
+서 있는 칸 살펴보기와
+%%%%
+#ko-verified: 0.35.0
+examine surroundings/targets
+
+주변·목표 살펴보기
+%%%%
+#ko-verified: 0.35.0
+list monsters, items, features
+
+몬스터·아이템·지형 목록
+%%%%
+#ko-verified: 0.35.0
+toggle view layers
+
+보기 층 전환
+%%%%
+#ko-verified: 0.35.0
+show dungeon overview
+
+던전 개요 보기
+%%%%
+#ko-verified: 0.35.0
+toggle auto-pickup
+
+자동 줍기 전환
+%%%%
+#ko-verified: 0.35.0
+suppress invisible monster warnings
+
+투명 몬스터 경고 끄기
+%%%%
+#ko-verified: 0.35.0
+mute/unmute sound effects
+
+효과음 끄기/켜기
+%%%%
+#ko-verified: 0.35.0
+show inventory list
+
+소지품 목록
+%%%%
+#ko-verified: 0.35.0
+pick up items (also <w>g</w>)
+
+아이템 줍기 (<w>g</w>도 됨)
+%%%%
+#ko-verified: 0.35.0
+drop an item
+
+아이템 버리기
+%%%%
+#ko-verified: 0.35.0
+drop the last item(s) you picked up
+
+마지막으로 주운 아이템 버리기
+%%%%
+#ko-verified: 0.35.0
+inscribe item
+
+아이템에 새기기
+%%%%
+#ko-verified: 0.35.0
+fire the currently quivered action
+
+발사 준비한 행동 실행
+%%%%
+#ko-verified: 0.35.0
+select an item and fire it
+
+아이템을 골라 발사
+%%%%
+#ko-verified: 0.35.0
+select action to be quivered
+
+발사 준비할 행동 고르기
+%%%%
+#ko-verified: 0.35.0
+swap between most recent quiver actions
+
+최근 발사 준비 행동 바꾸기
+%%%%
+#ko-verified: 0.35.0
+quaff a potion
+
+물약 마시기
+%%%%
+#ko-verified: 0.35.0
+read a scroll
+
+두루마리 읽기
+%%%%
+#ko-verified: 0.35.0
+wield an item (<w>-</w> for none)
+
+아이템 들기 (<w>-</w>: 맨손)
+%%%%
+#ko-verified: 0.35.0
+wield item a, or switch to b
+
+a 아이템 들기, 또는 b로 바꾸기
+%%%%
+#ko-verified: 0.35.0
+attack with wielded item
+
+든 무기로 공격
+%%%%
+#ko-verified: 0.35.0
+evoke wand and miscellaneous item
+
+마법봉·기타 아이템 발동
+%%%%
+#ko-verified: 0.35.0
+autoexplore
+
+자동 탐험
+%%%%
+#ko-verified: 0.35.0
+memorise spells and view spell
+
+주문 외우기와 주문 보기
+%%%%
+#ko-verified: 0.35.0
+inventory (select item to view)
+
+소지품 (아이템을 골라 보기)
+%%%%
+#ko-verified: 0.35.0
+pick up item from ground (also <w>g</w>)
+
+바닥의 아이템 줍기 (<w>g</w>도 됨)
+%%%%
+#ko-verified: 0.35.0
+drop item
+
+아이템 버리기
+%%%%
+#ko-verified: 0.35.0
+save the game and exit
+
+게임을 저장하고 나가기
+%%%%
+#ko-verified: 0.35.0
+use an ability
+
+능력 사용
+%%%%
+#ko-verified: 0.35.0
+show character overview
+
+캐릭터 개요 보기
+%%%%
+#ko-verified: 0.35.0
+show religion overview
+
+종교 개요 보기
+%%%%
+#ko-verified: 0.35.0
+show map of the whole level
+
+층 전체 지도 보기
+%%%%

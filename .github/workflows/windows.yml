@@ -1,0 +1,81 @@
+name: Windows (PC)
+
+# Builds the Windows tiles zip (crawl.exe + data + Korean font).
+# Cross-compiled with MinGW-w64 on Linux, the same way upstream 0.35.0
+# packages its Windows zips (make package-windows-tiles).
+#  * every push to develop / main, and manual runs
+#  * PRs that touch the engine, patches, fonts or build files
+
+on:
+  push:
+    branches: [develop, main]
+  pull_request:
+    branches: [develop, main]
+    paths:
+      - "engine/**"
+      - "patches/**"
+      - "fonts/**"
+      - "scripts/**"
+      - "upstream.lock"
+      - "upstream/**"
+      - ".github/workflows/windows.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: windows-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  zip:
+    name: windows tiles zip
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Assemble source tree (original 0.35.0 + patches + Korean data + font)
+        run: scripts/prepare.sh "$PWD/build/crawl"
+
+      - name: Install build dependencies (upstream 0.35.0 CI script)
+        run: python3 scripts/ci-deps.py --crosscompile --build-opts "TILES=1"
+
+      - name: Use the posix-thread MinGW-w64 compiler
+        run: |
+          sudo apt-get install -y g++-mingw-w64-x86-64-posix gcc-mingw-w64-x86-64-posix
+          sudo update-alternatives --set x86_64-w64-mingw32-g++ /usr/bin/x86_64-w64-mingw32-g++-posix
+          sudo update-alternatives --set x86_64-w64-mingw32-gcc /usr/bin/x86_64-w64-mingw32-gcc-posix
+
+      - uses: hendrikmuhs/ccache-action@v1.2
+        with:
+          key: windows
+
+      - name: Build and package
+        run: |
+          export PATH="/usr/lib/ccache:$PATH"
+          make -j"$(nproc)" CROSSHOST=x86_64-w64-mingw32 FORCE_SSE=y \
+               ZIP_DOCS=../LICENSE package-windows-tiles
+        working-directory: build/crawl/crawl-ref/source
+
+      - name: Check Korean data and font are packaged
+        run: |
+          Z=$(ls stone_soup-*-tiles-win32.zip | head -1)
+          unzip -l "$Z" | grep -q 'dat/strings/ko/' || { echo "dat/strings/ko missing"; exit 1; }
+          unzip -l "$Z" | grep -q 'NanumGothicCoding-Regular.ttf' || { echo "Korean font missing"; exit 1; }
+          unzip -l "$Z" | grep -q 'crawl.exe' || { echo "crawl.exe missing"; exit 1; }
+        working-directory: build/crawl/crawl-ref/source
+
+      - name: Collect zip
+        run: |
+          mkdir -p dist
+          cp build/crawl/crawl-ref/source/stone_soup-*-tiles-win32.zip \
+             "dist/DCSS-0.35.0-ko-windows-${GITHUB_SHA::7}.zip"
+          ls -la dist
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: DCSS-0.35.0-ko-windows
+          path: dist/*.zip
+          retention-days: 30

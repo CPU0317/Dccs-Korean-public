@@ -396,3 +396,68 @@ Where to? (? - help)
 
 ({0}) {1:noun}
 %%%%
+# src: items.cc pickup
+{0} - {1} (gained {2})
+
+{0} - {1} (gained {2})
+%%%%
+# src: player.cc door creak
+As you open the door, it creaks loudly!
+
+As you open the door, it creaks loudly!
+%%%%
+# src: player.cc door creak
+As you close the door, it creaks loudly!
+
+As you close the door, it creaks loudly!
+%%%%
+# src: player.cc door creak
+As you open the large door, it creaks loudly!
+
+As you open the large door, it creaks loudly!
+%%%%
+# src: player.cc door creak
+As you close the large door, it creaks loudly!
+
+As you close the large door, it creaks loudly!
+%%%%
+# src: player.cc door creak
+As you open the gate, it creaks loudly!
+
+As you open the gate, it creaks loudly!
+%%%%
+# src: player.cc door creak
+As you close the gate, it creaks loudly!
+
+As you close the gate, it creaks loudly!
+%%%%
+# src: player.cc door creak
+As you open the huge gate, it creaks loudly!
+
+As you open the huge gate, it creaks loudly!
+%%%%
+# src: player.cc door creak
+As you close the huge gate, it creaks loudly!
+
+As you close the huge gate, it creaks loudly!
+%%%%
+# src: mon-info / encounter
+It is wielding {0} and carrying {1}.
+
+It is wielding {0} and carrying {1}.
+%%%%
+# src: mon-info / encounter
+It is wielding {0}, and carrying {1}.
+
+It is wielding {0}, and carrying {1}.
+%%%%
+# src: monster.cc equip_weapon_message
+{0} wields {1}.
+
+{0} wields {1}.
+%%%%
+# src: monster.cc unequip_weapon_message
+{0} unwields {1}.
+
+{0} unwields {1}.
+%%%%

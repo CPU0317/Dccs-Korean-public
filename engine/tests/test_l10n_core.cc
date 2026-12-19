@@ -279,6 +279,13 @@ int main()
             Catalog::table::nouns);
     EXPECT_EQ(it.translate("You see here unknown magical staves."),
               "여기에 미확인 마법 지팡이가 있다.");
+    it.load("%%%%\nball python\n\n볼파이톤\n%%%%\n", Catalog::table::creatures);
+    EXPECT_EQ(it.translate("You see here a ball python corpse."),
+              "여기에 볼파이톤 시체가 있다.");
+    it.load("%%%%\nAs you open the door, it creaks loudly!\n\n문을 열자 크게 삐걱거렸다!\n%%%%\n"
+            "%%%%\nYou {0} {1}.\n\n{1:을} {0}.\n%%%%\n");
+    EXPECT_EQ(it.translate("As you open the door, it creaks loudly!"),
+              "문을 열자 크게 삐걱거렸다!");
     EXPECT_EQ(it.translate("You see here an iron wand."),
               "여기에 철 마법봉이 있다.");
 

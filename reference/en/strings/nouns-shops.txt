@@ -1,0 +1,158 @@
+# 자동 생성: tools/extract_nouns.py (DCSS 0.35.0 원본 소스)
+# 키 = 관사 없는 영문 소문자 명사. 번역은 translations/ko/strings/ 의 같은 파일에 작성.
+%%%%
+# shopping.cc shop_type_name + suffix
+antique weapon shoppe
+
+Antique Weapon Shoppe
+%%%%
+# shopping.cc shop_type_name + suffix
+antique weapon boutique
+
+Antique Weapon Boutique
+%%%%
+# shopping.cc shop_type_name + suffix
+antique weapon emporium
+
+Antique Weapon Emporium
+%%%%
+# shopping.cc shop_type_name + suffix
+antique weapon shop
+
+Antique Weapon Shop
+%%%%
+# shopping.cc shop_type_name + suffix
+antique armour shoppe
+
+Antique Armour Shoppe
+%%%%
+# shopping.cc shop_type_name + suffix
+antique armour boutique
+
+Antique Armour Boutique
+%%%%
+# shopping.cc shop_type_name + suffix
+antique armour emporium
+
+Antique Armour Emporium
+%%%%
+# shopping.cc shop_type_name + suffix
+antique armour shop
+
+Antique Armour Shop
+%%%%
+# shopping.cc shop_type_name + suffix
+weapon shoppe
+
+Weapon Shoppe
+%%%%
+# shopping.cc shop_type_name + suffix
+weapon boutique
+
+Weapon Boutique
+%%%%
+# shopping.cc shop_type_name + suffix
+weapon emporium
+
+Weapon Emporium
+%%%%
+# shopping.cc shop_type_name + suffix
+weapon shop
+
+Weapon Shop
+%%%%
+# shopping.cc shop_type_name + suffix
+armour shoppe
+
+Armour Shoppe
+%%%%
+# shopping.cc shop_type_name + suffix
+armour boutique
+
+Armour Boutique
+%%%%
+# shopping.cc shop_type_name + suffix
+armour emporium
+
+Armour Emporium
+%%%%
+# shopping.cc shop_type_name + suffix
+armour shop
+
+Armour Shop
+%%%%
+# shopping.cc shop_type_name + suffix
+jewellery shoppe
+
+Jewellery Shoppe
+%%%%
+# shopping.cc shop_type_name + suffix
+jewellery boutique
+
+Jewellery Boutique
+%%%%
+# shopping.cc shop_type_name + suffix
+jewellery emporium
+
+Jewellery Emporium
+%%%%
+# shopping.cc shop_type_name + suffix
+jewellery shop
+
+Jewellery Shop
+%%%%
+# shopping.cc shop_type_name + suffix
+book shoppe
+
+Book Shoppe
+%%%%
+# shopping.cc shop_type_name + suffix
+book boutique
+
+Book Boutique
+%%%%
+# shopping.cc shop_type_name + suffix
+book emporium
+
+Book Emporium
+%%%%
+# shopping.cc shop_type_name + suffix
+book shop
+
+Book Shop
+%%%%
+# shopping.cc shop_type_name + suffix
+magic scroll shoppe
+
+Magic Scroll Shoppe
+%%%%
+# shopping.cc shop_type_name + suffix
+magic scroll boutique
+
+Magic Scroll Boutique
+%%%%
+# shopping.cc shop_type_name + suffix
+magic scroll emporium
+
+Magic Scroll Emporium
+%%%%
+# shopping.cc shop_type_name + suffix
+magic scroll shop
+
+Magic Scroll Shop
+%%%%
+# shopping.cc shop_type_name
+assorted antiques
+
+Assorted Antiques
+%%%%
+# shopping.cc shop_type_name
+distillery
+
+Distillery
+%%%%
+# shopping.cc shop_type_name
+general store
+
+General Store
+%%%%

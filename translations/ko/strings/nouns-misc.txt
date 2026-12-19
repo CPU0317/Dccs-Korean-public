@@ -46,6 +46,41 @@ something
 무언가
 %%%%
 #ko-verified: 0.35.0
+sling bullet
+
+슬링 탄환
+%%%%
+#ko-verified: 0.35.0
+arrow
+
+화살
+%%%%
+#ko-verified: 0.35.0
+bolt
+
+볼트
+%%%%
+#ko-verified: 0.35.0
+needle
+
+바늘
+%%%%
+#ko-verified: 0.35.0
+stream of webbing
+
+거미줄 줄기
+%%%%
+#ko-verified: 0.35.0
+gold piece
+
+금화
+%%%%
+#ko-verified: 0.35.0
+open gate
+
+열린 관문
+%%%%
+#ko-verified: 0.35.0
 (very common)
 
 (매우 흔함)

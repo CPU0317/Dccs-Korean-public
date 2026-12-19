@@ -1036,3 +1036,8 @@ manual
 
 (curse)
 %%%%
+# item-name.cc name_aux
+parchment
+
+parchment
+%%%%

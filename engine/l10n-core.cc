@@ -410,6 +410,17 @@ void Catalog::reindex()
     }
 }
 
+// DCSS-Korean: a capture with a run of spaces between words spans two
+// columns of a screen table ("D.      Exploring"), not one phrase.
+static bool spans_columns(const std::string &cap)
+{
+    const size_t a = cap.find_first_not_of(' ');
+    if (a == std::string::npos)
+        return false;
+    const size_t b = cap.find_last_not_of(' ');
+    return cap.substr(a, b - a + 1).find("  ") != std::string::npos;
+}
+
 // DCSS-Korean: a {N:noun} hole is checked while matching, so that the
 // backtracking can try a shorter capture ("Jewellery" before "Jewellery   ").
 bool Catalog::noun_ok(const Pattern &p, size_t hole,
@@ -474,7 +485,8 @@ bool Catalog::match_from(const Pattern &p, const std::string &s, size_t pos,
         if (s.compare(s.size() - next.size(), next.size(), next) != 0)
             return false;
         caps[p.holes[hole]] = s.substr(pos, s.size() - next.size() - pos);
-        return (!p.verb_hole[hole] || is_verb(caps[p.holes[hole]]))
+        return !spans_columns(caps[p.holes[hole]])
+               && (!p.verb_hole[hole] || is_verb(caps[p.holes[hole]]))
                && noun_ok(p, hole, caps[p.holes[hole]]);
     }
     // DCSS-Korean: two holes with nothing or a single space between them
@@ -500,7 +512,8 @@ bool Catalog::match_from(const Pattern &p, const std::string &s, size_t pos,
     for (size_t at : cands)
     {
         caps[p.holes[hole]] = s.substr(pos, at - pos);
-        if ((!p.verb_hole[hole] || is_verb(caps[p.holes[hole]]))
+        if (!spans_columns(caps[p.holes[hole]])
+            && (!p.verb_hole[hole] || is_verb(caps[p.holes[hole]]))
             && noun_ok(p, hole, caps[p.holes[hole]])
             && match_from(p, s, at + next.size(), hole + 1, caps))
         {
@@ -713,6 +726,12 @@ std::string Catalog::translate(const std::string &msg) const
         const std::string trimmed = msg.substr(0, last + 1);
         const std::string t = translate(trimmed);
         return t == trimmed ? msg : t + msg.substr(last + 1);
+    }
+    // An exact key always wins, before any of the reshaping below.
+    {
+        auto it = exact.find(msg);
+        if (it != exact.end())
+            return it->second;
     }
     // "...!!!" -> try "...." first and put the original run back, so a
     // trailing punctuation hole ("{2}{3}") captures the '.' and not part of
@@ -935,27 +954,45 @@ std::string Catalog::translate_item(const std::string &frag) const
             if (!base.empty() && !ego.empty())
                 return ego + "의 " + base;
         }
-        // adjectives + noun
-        const size_t lsp = p.rfind(' ');
-        if (lsp == std::string::npos)
-            return "";
-        const std::string head = noun(p.substr(lsp + 1));
-        if (head.empty())
+        // known words and phrases in a row: "bubbling white potion",
+        // "ball python corpse" (longest known phrase first)
+        std::vector<std::string> words;
+        for (size_t i = 0; i <= p.size();)
+        {
+            size_t j = p.find(' ', i);
+            if (j == std::string::npos)
+                j = p.size();
+            words.push_back(p.substr(i, j - i));
+            i = j + 1;
+        }
+        if (words.size() < 2)
             return "";
         std::string out;
         size_t i = 0;
-        while (i < lsp)
+        while (i < words.size())
         {
-            size_t j = p.find(' ', i);
-            if (j == std::string::npos || j > lsp)
-                j = lsp;
-            const std::string w = noun(p.substr(i, j - i));
-            if (w.empty())
+            std::string hit;
+            size_t next = i;
+            for (size_t j = words.size(); j > i; --j)
+            {
+                if (i == 0 && j == words.size())
+                    continue;   // the whole phrase was tried above
+                std::string span = words[i];
+                for (size_t k = i + 1; k < j; ++k)
+                    span += " " + words[k];
+                hit = noun(span);
+                if (!hit.empty())
+                {
+                    next = j;
+                    break;
+                }
+            }
+            if (hit.empty())
                 return "";
-            out += w + " ";
-            i = j + 1;
+            out += (out.empty() ? "" : " ") + hit;
+            i = next;
         }
-        return out + head;
+        return out;
     };
 
     // "a +0 short sword; 4 stones" (items here)

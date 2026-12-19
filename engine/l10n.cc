@@ -144,6 +144,14 @@ std::string localise_message(const std::string &msg)
     const size_t tail = _trailing_tags(msg, head);
     const std::string body = msg.substr(head, msg.size() - head - tail);
     std::string translated = cat->translate(body);
+    // DCSS-Korean: a line that is only item names ("a +0 club; 2 stones",
+    // after "Things that are here:").
+    if (translated == body && !has_hangul(body))
+    {
+        const std::string items = cat->translate_item(body);
+        if (has_hangul(items))
+            translated = items;
+    }
     if (translated == body)
     {
         // DCSS-Korean: Korean text from the speech database with English

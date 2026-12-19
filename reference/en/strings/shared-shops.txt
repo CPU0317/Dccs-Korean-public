@@ -1,0 +1,32 @@
+# 수동 작성: 상점 이름·인사. 메시지와 화면 양쪽에 쓰인다.
+%%%%
+# src: shopping.cc shop names and greetings
+{0}'s {1:noun}
+
+{0}'s {1:noun}
+%%%%
+# src: shopping.cc shop names and greetings
+entrance to {0}'s {1:noun}
+
+entrance to {0}'s {1:noun}
+%%%%
+# src: shopping.cc shop names and greetings
+Welcome to {0}'s {1:noun}! What would you like to do?
+
+Welcome to {0}'s {1:noun}! What would you like to do?
+%%%%
+# src: shopping.cc shop names and greetings
+Thank you for shopping at {0}'s {1:noun}!
+
+Thank you for shopping at {0}'s {1:noun}!
+%%%%
+# src: shopping.cc shop names and greetings
+You can access your shopping list by pressing '$'.
+
+You can access your shopping list by pressing '$'.
+%%%%
+# src: shopping.cc shop names and greetings
+Your shopping list is now empty.
+
+Your shopping list is now empty.
+%%%%

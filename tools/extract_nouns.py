@@ -226,7 +226,7 @@ def item_parts():
     for w in ("bound", "chaotic", "replica", "enchanted", "embroidered", "shiny",
               "dyed", "runed", "glowing", "potion", "scroll", "wand", "ring",
               "amulet", "book", "manual", "staff", "(weapon)", "(offhand)",
-              "(worn)", "(quivered)", "(curse)"):
+              "(worn)", "(quivered)", "(curse)", "parchment"):
         add(d, w, "item-name.cc name_aux")
     return d
 
@@ -243,6 +243,10 @@ def misc_nouns():
         add(d, w, "item-name.cc corpse")
     add(d, "unarmed", "newgame.cc weapon choice")
     add(d, "something", "mon-util.cc unseen monster")
+    # monster projectiles and a few names built in code
+    for w in ("sling bullet", "arrow", "bolt", "needle", "stream of webbing",
+              "gold piece", "open gate", "large rock"):
+        add(d, w, "projectile / built name")
     # known-items menu ("potion of curing (very common)", "unknown potions")
     for w in ("(very common)", "(common)", "(uncommon)", "(rare)",
               "(very rare)", "unknown", "magical staff", "magical", "spellbook"):
@@ -324,6 +328,37 @@ def god_titles():
     return d
 
 
+def shop_types():
+    """Shop names after the keeper's name ("Zitusche's Weapon Emporium"):
+    shopping.cc shop_type_name + _shop_type_suffix."""
+    d = OrderedDict()
+    text = drop_tag34((SRC / "shopping.cc").read_text(encoding="utf-8"))
+    types = [n for _, n in CASE_RETURN.findall(func_body(text, "string shop_type_name(shop_type type)"))
+             if n != "Bug"]
+    body = func_body(text, "static const char *_shop_type_suffix(shop_type type, const coord_def &where)")
+    suffixes = [x for x in re.findall(r'"([^"]*)"', body) if x]
+    plain = ("General Store", "Assorted Antiques", "Distillery")
+    for t in types:
+        if t in plain:
+            add(d, t, "shopping.cc shop_type_name")
+        else:
+            for sfx in suffixes:
+                add(d, f"{t} {sfx}", "shopping.cc shop_type_name + suffix")
+    return d
+
+
+def keyhelp():
+    """Command descriptions on the key help screens (command.cc
+    _add_command): "<w>o</w>      : auto-explore"."""
+    d = OrderedDict()
+    text = drop_tag34((SRC / "command.cc").read_text(encoding="utf-8"))
+    for m in re.finditer(r'_add_command\(cols, \d, [A-Z_]+,\s*"((?:[^"\\]|\\.)*)"', text):
+        desc = m.group(1).replace("\\n", "")
+        if desc:
+            d.setdefault(desc.lower(), (desc, "command.cc _add_command"))
+    return d
+
+
 def write(name, d):
     lines = ["# 자동 생성: tools/extract_nouns.py (DCSS 0.35.0 원본 소스)",
              "# 키 = 관사 없는 영문 소문자 명사. 번역은 translations/ko/strings/ 의 같은 파일에 작성."]
@@ -348,7 +383,9 @@ def main():
                      ("nouns-monstatus.txt", mon_status),
                      ("nouns-godpowers.txt", god_power_phrases),
                      ("nouns-abilities.txt", abilities),
-                     ("nouns-godtitles.txt", god_titles)):
+                     ("nouns-godtitles.txt", god_titles),
+                     ("nouns-shops.txt", shop_types),
+                     ("nouns-keyhelp.txt", keyhelp)):
         d = OrderedDict((k, v) for k, v in fn().items() if k not in seen)
         seen.update(d)
         n = write(name, d)

@@ -46,6 +46,41 @@ something
 
 something
 %%%%
+# projectile / built name
+sling bullet
+
+sling bullet
+%%%%
+# projectile / built name
+arrow
+
+arrow
+%%%%
+# projectile / built name
+bolt
+
+bolt
+%%%%
+# projectile / built name
+needle
+
+needle
+%%%%
+# projectile / built name
+stream of webbing
+
+stream of webbing
+%%%%
+# projectile / built name
+gold piece
+
+gold piece
+%%%%
+# projectile / built name
+open gate
+
+open gate
+%%%%
 # known-items menu
 (very common)
 

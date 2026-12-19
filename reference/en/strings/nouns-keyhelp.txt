@@ -1,0 +1,358 @@
+# 자동 생성: tools/extract_nouns.py (DCSS 0.35.0 원본 소스)
+# 키 = 관사 없는 영문 소문자 명사. 번역은 translations/ko/strings/ 의 같은 파일에 작성.
+%%%%
+# command.cc _add_command
+wait a turn (also <w>s</w>, <w>del</w>)
+
+wait a turn (also <w>s</w>, <w>Del</w>)
+%%%%
+# command.cc _add_command
+rest and long wait; stops when
+
+rest and long wait; stops when
+%%%%
+# command.cc _add_command
+auto-explore
+
+auto-explore
+%%%%
+# command.cc _add_command
+interlevel travel
+
+interlevel travel
+%%%%
+# command.cc _add_command
+find items
+
+Find items
+%%%%
+# command.cc _add_command
+set waypoint
+
+set Waypoint
+%%%%
+# command.cc _add_command
+cast spell, abort without targets
+
+cast spell, abort without targets
+%%%%
+# command.cc _add_command
+cast spell, no matter what
+
+cast spell, no matter what
+%%%%
+# command.cc _add_command
+list all memorised spells
+
+list all memorised spells
+%%%%
+# command.cc _add_command
+memorise a spell from your library
+
+Memorise a spell from your library
+%%%%
+# command.cc _add_command
+re-do previous command
+
+re-do previous command
+%%%%
+# command.cc _add_command
+repeat next command # of times
+
+repeat next command # of times
+%%%%
+# command.cc _add_command
+game menu
+
+game menu
+%%%%
+# command.cc _add_command
+show previous messages
+
+show Previous messages
+%%%%
+# command.cc _add_command
+redraw screen
+
+Redraw screen
+%%%%
+# command.cc _add_command
+clear main and level maps
+
+Clear main and level maps
+%%%%
+# command.cc _add_command
+quick add macro
+
+quick add macro
+%%%%
+# command.cc _add_command
+edit macros
+
+edit macros
+%%%%
+# command.cc _add_command
+annotate the dungeon level
+
+annotate the dungeon level
+%%%%
+# command.cc _add_command
+dump character to file
+
+dump character to file
+%%%%
+# command.cc _add_command
+reassign inventory/spell letters
+
+reassign inventory/spell letters
+%%%%
+# command.cc _add_command
+edit player doll
+
+edit player doll
+%%%%
+# command.cc _add_command
+read messages (online play only)
+
+read messages (online play only)
+%%%%
+# command.cc _add_command
+save game and exit
+
+Save game and exit
+%%%%
+# command.cc _add_command
+save and exit without query
+
+Save and exit without query
+%%%%
+# command.cc _add_command
+abandon the current character
+
+Abandon the current character
+%%%%
+# command.cc _add_command
+display character status
+
+display character status
+%%%%
+# command.cc _add_command
+show skill screen
+
+show skill screen
+%%%%
+# command.cc _add_command
+character overview
+
+character overview
+%%%%
+# command.cc _add_command
+show religion screen
+
+show religion screen
+%%%%
+# command.cc _add_command
+show abilities/mutations
+
+show Abilities/mutations
+%%%%
+# command.cc _add_command
+show item knowledge
+
+show item knowledge
+%%%%
+# command.cc _add_command
+show your spell library
+
+show your spell library
+%%%%
+# command.cc _add_command
+show runes collected
+
+show runes collected
+%%%%
+# command.cc _add_command
+display worn armour
+
+display worn armour
+%%%%
+# command.cc _add_command
+display worn jewellery
+
+display worn jewellery
+%%%%
+# command.cc _add_command
+display gold in possession
+
+display gold in possession
+%%%%
+# command.cc _add_command
+display experience info
+
+display experience info
+%%%%
+# command.cc _add_command
+examine occupied tile and
+
+examine occupied tile and
+%%%%
+# command.cc _add_command
+examine surroundings/targets
+
+eXamine surroundings/targets
+%%%%
+# command.cc _add_command
+list monsters, items, features
+
+list monsters, items, features
+%%%%
+# command.cc _add_command
+toggle view layers
+
+toggle view layers
+%%%%
+# command.cc _add_command
+show dungeon overview
+
+show dungeon Overview
+%%%%
+# command.cc _add_command
+toggle auto-pickup
+
+toggle auto-pickup
+%%%%
+# command.cc _add_command
+suppress invisible monster warnings
+
+suppress invisible monster warnings
+%%%%
+# command.cc _add_command
+mute/unmute sound effects
+
+mute/unmute sound effects
+%%%%
+# command.cc _add_command
+show inventory list
+
+show Inventory list
+%%%%
+# command.cc _add_command
+pick up items (also <w>g</w>)
+
+pick up items (also <w>g</w>)
+%%%%
+# command.cc _add_command
+drop an item
+
+Drop an item
+%%%%
+# command.cc _add_command
+drop the last item(s) you picked up
+
+Drop the last item(s) you picked up
+%%%%
+# command.cc _add_command
+inscribe item
+
+inscribe item
+%%%%
+# command.cc _add_command
+fire the currently quivered action
+
+Fire the currently quivered action
+%%%%
+# command.cc _add_command
+select an item and fire it
+
+select an item and Fire it
+%%%%
+# command.cc _add_command
+select action to be quivered
+
+select action to be Quivered
+%%%%
+# command.cc _add_command
+swap between most recent quiver actions
+
+swap between most recent quiver actions
+%%%%
+# command.cc _add_command
+quaff a potion
+
+Quaff a potion
+%%%%
+# command.cc _add_command
+read a scroll
+
+Read a scroll
+%%%%
+# command.cc _add_command
+wield an item (<w>-</w> for none)
+
+Wield an item (<w>-</w> for none)
+%%%%
+# command.cc _add_command
+wield item a, or switch to b
+
+wield item a, or switch to b
+%%%%
+# command.cc _add_command
+attack with wielded item
+
+attack with wielded item
+%%%%
+# command.cc _add_command
+evoke wand and miscellaneous item
+
+eVoke wand and miscellaneous item
+%%%%
+# command.cc _add_command
+autoexplore
+
+autoexplore
+%%%%
+# command.cc _add_command
+memorise spells and view spell
+
+Memorise spells and view spell
+%%%%
+# command.cc _add_command
+inventory (select item to view)
+
+inventory (select item to view)
+%%%%
+# command.cc _add_command
+pick up item from ground (also <w>g</w>)
+
+pick up item from ground (also <w>g</w>)
+%%%%
+# command.cc _add_command
+drop item
+
+drop item
+%%%%
+# command.cc _add_command
+save the game and exit
+
+Save the game and exit
+%%%%
+# command.cc _add_command
+use an ability
+
+use an ability
+%%%%
+# command.cc _add_command
+show character overview
+
+show character overview
+%%%%
+# command.cc _add_command
+show religion overview
+
+show religion overview
+%%%%
+# command.cc _add_command
+show map of the whole level
+
+show map of the whole level
+%%%%

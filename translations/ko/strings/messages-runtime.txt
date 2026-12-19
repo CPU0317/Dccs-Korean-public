@@ -395,3 +395,68 @@ Where to? (? - help)
 
 ({0}) {1}
 %%%%
+#ko-verified: 0.35.0
+{0} - {1} (gained {2})
+
+{0} - {1} ({2}개 얻음)
+%%%%
+#ko-verified: 0.35.0
+As you open the door, it creaks loudly!
+
+문을 열자 크게 삐걱거렸다!
+%%%%
+#ko-verified: 0.35.0
+As you close the door, it creaks loudly!
+
+문을 닫자 크게 삐걱거렸다!
+%%%%
+#ko-verified: 0.35.0
+As you open the large door, it creaks loudly!
+
+큰 문을 열자 크게 삐걱거렸다!
+%%%%
+#ko-verified: 0.35.0
+As you close the large door, it creaks loudly!
+
+큰 문을 닫자 크게 삐걱거렸다!
+%%%%
+#ko-verified: 0.35.0
+As you open the gate, it creaks loudly!
+
+관문을 열자 크게 삐걱거렸다!
+%%%%
+#ko-verified: 0.35.0
+As you close the gate, it creaks loudly!
+
+관문을 닫자 크게 삐걱거렸다!
+%%%%
+#ko-verified: 0.35.0
+As you open the huge gate, it creaks loudly!
+
+거대한 관문을 열자 크게 삐걱거렸다!
+%%%%
+#ko-verified: 0.35.0
+As you close the huge gate, it creaks loudly!
+
+거대한 관문을 닫자 크게 삐걱거렸다!
+%%%%
+#ko-verified: 0.35.0
+It is wielding {0} and carrying {1}.
+
+{0:을} 들고 {1:을} 지니고 있다.
+%%%%
+#ko-verified: 0.35.0
+It is wielding {0}, and carrying {1}.
+
+{0:을} 들고 {1:을} 지니고 있다.
+%%%%
+#ko-verified: 0.35.0
+{0} wields {1}.
+
+{0:이} {1:을} 들었다.
+%%%%
+#ko-verified: 0.35.0
+{0} unwields {1}.
+
+{0:이} {1:을} 내려놓았다.
+%%%%
