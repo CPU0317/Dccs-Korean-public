@@ -13,7 +13,7 @@
 - [x] **#4~#6 명사 표 1,548개 번역·검수** (몬스터 684·아이템 249·지형 173·주문 413·신 29)
 
 ## 진행 순서 (남은 작업)
-1. [ ] #7 설명 DB: 몬스터 `descript/monsters.txt` — 재번역 201 + 신규 369
+1. [~] #7 설명 DB: 몬스터 `descript/monsters.txt` — 재번역 201 + 신규 369 (1차 210개 완료, 남은 360개)
 2. [ ] #8 설명 DB: 아이템·고유 아티팩트 (`items`, `unrand`, `unident`)
 3. [ ] #9 설명 DB: 주문·능력·신 (`spells`, `ability`, `gods`)
 4. [ ] 전투: `strings/verbs-combat.txt`(121) → `messages-combat-core.txt`(54)
