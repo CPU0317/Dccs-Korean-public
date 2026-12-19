@@ -130,6 +130,22 @@ int main()
     // unknown possessive stays as it was
     EXPECT_EQ(g.translate("Bob's power protects you."), "Bob's 권능이 당신을 지켜 준다.");
 
+    // --- ambiguous adjacent holes: "{0} {1} ..." and "...{2}{3}" ---------
+    Catalog a;
+    a.load("%%%%\nogre\n\n오거\n%%%%\norc\n\n오크\n%%%%\norc wizard\n\n오크 마법사\n"
+           "%%%%\nring\n\n반지\n%%%%\n", Catalog::table::nouns);
+    a.load("%%%%\n{0} {1} with {2}{3}\n\n{0:이} {2:과} 충돌했다{3}\n"
+           "%%%%\n{0} {1} knocked back by the blast.\n\n{0:이} 폭발에 뒤로 밀려났다.\n"
+           "%%%%\nYou {0} {1}.\n\n{1:을} 벗었다.\n%%%%\n");
+    EXPECT_EQ(resolve_inline_josa(a.translate("The ogre collides with the orc.")),
+              "오거가 오크와 충돌했다.");
+    EXPECT_EQ(resolve_inline_josa(a.translate("The ogre collides with the orc wizard!!")),
+              "오거가 오크 마법사와 충돌했다!!");
+    EXPECT_EQ(resolve_inline_josa(a.translate("The orc wizard is knocked back by the blast.")),
+              "오크 마법사가 폭발에 뒤로 밀려났다.");
+    EXPECT_EQ(resolve_inline_josa(a.translate("You remove your ring.")),
+              "당신의 반지를 벗었다.");
+
     std::printf("%d/%d checks passed\n", checks - failures, checks);
     return failures ? 1 : 0;
 }

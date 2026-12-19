@@ -1,0 +1,957 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/messages-items.txt
+%%%%
+#ko-verified: 0.35.0
+The demon of the infinite void smiles upon you.
+
+무한한 공허의 악마가 당신에게 미소 짓는다.
+%%%%
+#ko-verified: 0.35.0
+{0} snickers.
+
+{0:이} 낄낄거렸다.
+%%%%
+#ko-verified: 0.35.0
+You assemble {0} and install it in your exoskeleton!
+
+{0:을} 조립해 외골격에 장착했다!
+%%%%
+#ko-verified: 0.35.0
+Lua error: {0}
+
+Lua 오류: {0}
+%%%%
+#ko-verified: 0.35.0
+{0} offers you a choice of weapons!
+
+{0:이} 무기를 고르라고 내놓았다!
+%%%%
+#ko-verified: 0.35.0
+{0} offers you a choice of armour!
+
+{0:이} 방어구를 고르라고 내놓았다!
+%%%%
+#ko-verified: 0.35.0
+You don't have room to hold a gizmo! Drop something first.
+
+기즈모를 들 자리가 없다! 먼저 무언가를 내려놓으세요.
+%%%%
+#ko-verified: 0.35.0
+Your brain swirls with designs for {0}. You just need some more time...
+
+머릿속에 {0}의 설계가 소용돌이친다. 시간이 조금만 더 있으면 된다...
+%%%%
+#ko-verified: 0.35.0
+Ignoring fixed artefact property {0} with value {1} that's incompatible with the item {2}.
+
+아이템 {2}에 맞지 않는 고정 아티팩트 속성 {0} (값 {1})을 무시한다.
+%%%%
+#ko-verified: 0.35.0
+{0} goes to deal, but finds you have enough {1} cards.
+
+{0:이} 카드를 나눠 주려 했지만, 당신에게 {1} 카드가 이미 충분하다.
+%%%%
+#ko-verified: 0.35.0
+You {0} a card...
+
+카드를 한 장 뽑았다...
+%%%%
+#ko-verified: 0.35.0
+That deck is empty!
+
+그 덱은 비어 있다!
+%%%%
+#ko-verified: 0.35.0
+You are out of cards!
+
+카드가 다 떨어졌다!
+%%%%
+#ko-verified: 0.35.0
+There's only one card left!
+
+카드가 한 장밖에 남지 않았다!
+%%%%
+#ko-verified: 0.35.0
+You draw... (choose one card, ? for their descriptions)
+
+카드를 뽑는다... (한 장을 고르세요, ?를 누르면 설명)
+%%%%
+#ko-verified: 0.35.0
+You radiate a wave of entropy!
+
+엔트로피의 파동을 내뿜었다!
+%%%%
+#ko-verified: 0.35.0
+You reveal a symbol of torment!
+
+고통의 상징을 드러냈다!
+%%%%
+#ko-verified: 0.35.0
+You begin rapidly regenerating health and magic.
+
+체력과 마력이 빠르게 재생되기 시작했다.
+%%%%
+#ko-verified: 0.35.0
+You somehow manage to escape divine attention...
+
+어떻게든 신의 눈길을 피했다...
+%%%%
+#ko-verified: 0.35.0
+You see a puff of smoke.
+
+연기가 한 줄기 피어오르는 것이 보였다.
+%%%%
+#ko-verified: 0.35.0
+You sense the presence of something unfriendly.
+
+적대적인 무언가의 존재가 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+Clouds appear around your foes!
+
+적들 주위에 구름이 나타났다!
+%%%%
+#ko-verified: 0.35.0
+You {0} {1}{2} peal{3} of thunder!
+
+천둥소리가 울렸다!
+%%%%
+#ko-verified: 0.35.0
+{0} is dazed by the mutagenic energy.
+
+{0:이} 변이 에너지에 멍해졌다.
+%%%%
+#ko-verified: 0.35.0
+You feel a surge of magic.
+
+마력이 솟구치는 것이 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+You have {0} a buggy card!
+
+버그가 있는 카드를 받았다!
+%%%%
+#ko-verified: 0.35.0
+{0} (<w>?</w> for menu, <w>Esc</w> to quit)
+
+{0} (<w>?</w> 메뉴, <w>Esc</w> 나가기)
+%%%%
+#ko-verified: 0.35.0
+You don't have any such object.
+
+그런 물건은 가지고 있지 않다.
+%%%%
+#ko-verified: 0.35.0
+That's the wrong kind of item!
+
+알맞은 종류의 아이템이 아니다!
+%%%%
+#ko-verified: 0.35.0
+Bad name for item name cache: {0}
+
+아이템 이름 캐시의 잘못된 이름: {0}
+%%%%
+#ko-verified: 0.35.0
+You learned that {0} {1} actually {2}.
+
+사실은 {2:이라}는 것을 알게 되었다.
+%%%%
+#ko-verified: 0.35.0
+You can't wear anything.
+
+아무것도 입을 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can't remove your {0}, sorry.
+
+{0:을} 벗을 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can't {0} anything in your present form.
+
+지금 모습으로는 그렇게 할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can't {0} jewellery{1}.
+
+장신구를 쓰고 벗을 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can't carry that many items.
+
+그렇게 많은 아이템을 들 수 없다.
+%%%%
+#ko-verified: 0.35.0
+To do this, you must remove one of the following items:
+
+그렇게 하려면 다음 아이템 가운데 하나를 벗어야 한다:
+%%%%
+#ko-verified: 0.35.0
+(<w>?</w> for menu, <w>Esc</w> to cancel)
+
+(<w>?</w> 메뉴, <w>Esc</w> 취소)
+%%%%
+#ko-verified: 0.35.0
+Removing {0} right now would cause you to {1}!
+
+지금 {0:을} 벗으면 큰일 난다!
+%%%%
+#ko-verified: 0.35.0
+A cursed item is preventing you from removing {0}.
+
+저주받은 아이템 때문에 {0:을} 벗을 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You rip the centipede off your {0} and it falls limp.
+
+{0}에서 지네를 떼어 내자 축 늘어졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} is melded into your body!
+
+{0:이} 몸에 녹아들어 있다!
+%%%%
+#ko-verified: 0.35.0
+{0} is chained to your body!
+
+{0:이} 몸에 묶여 있다!
+%%%%
+#ko-verified: 0.35.0
+Your thirst for blood prevents you from unwielding your weapon!
+
+피에 대한 갈증 때문에 무기를 손에서 놓을 수 없다!
+%%%%
+#ko-verified: 0.35.0
+It would be unfitting for someone so glorious to remove their crown in front of an audience.
+
+그토록 영광스러운 이가 보는 눈 앞에서 왕관을 벗는 것은 어울리지 않는다.
+%%%%
+#ko-verified: 0.35.0
+You don't have anything to inscribe.
+
+새길 것이 없다.
+%%%%
+#ko-verified: 0.35.0
+You take an eager swig of the potion and {0}. Strong stuff!
+
+물약을 신나게 들이켜자 {0}. 독한 술이다!
+%%%%
+#ko-verified: 0.35.0
+You take a swig of the potion and {0}.
+
+물약을 한 모금 마시자 {0}.
+%%%%
+#ko-verified: 0.35.0
+Your mutated metabolism churns, savouring the {0}.
+
+변이된 신진대사가 꿈틀거리며 {0:을} 음미한다.
+%%%%
+#ko-verified: 0.35.0
+The energy of discovery flows from your fingertips!
+
+손끝에서 발견의 에너지가 흘러나온다!
+%%%%
+#ko-verified: 0.35.0
+{0} becomes incredibly heavy!
+
+{0:이} 엄청나게 무거워졌다!
+%%%%
+#ko-verified: 0.35.0
+{0} projects an invisible shield of force!
+
+{0:이} 보이지 않는 역장 방패를 펼쳤다!
+%%%%
+#ko-verified: 0.35.0
+{0} is engulfed in flames!
+
+{0:이} 불길에 휩싸였다!
+%%%%
+#ko-verified: 0.35.0
+{0} is covered with a thin layer of ice!
+
+{0:이} 얇은 얼음막으로 덮였다!
+%%%%
+#ko-verified: 0.35.0
+{0} craves living souls!
+
+{0:이} 살아 있는 영혼을 갈망한다!
+%%%%
+#ko-verified: 0.35.0
+{0} thirsts for the lives of mortals!
+
+{0:이} 필멸자의 목숨에 목말라한다!
+%%%%
+#ko-verified: 0.35.0
+{0} drips with poison.
+
+{0}에서 독이 뚝뚝 떨어진다.
+%%%%
+#ko-verified: 0.35.0
+{0} crackles with electricity.
+
+{0}에서 전기가 지직거린다.
+%%%%
+#ko-verified: 0.35.0
+{0} erupts in a glittering mayhem of colour.
+
+{0:이} 반짝이는 색채의 소용돌이로 폭발했다.
+%%%%
+#ko-verified: 0.35.0
+{0} oozes corrosive slime.
+
+{0}에서 부식성 점액이 스며 나온다.
+%%%%
+#ko-verified: 0.35.0
+{0} acquires a faint afterimage.
+
+{0}에 희미한 잔상이 생겼다.
+%%%%
+#ko-verified: 0.35.0
+{0} quivers with indignation.
+
+{0:이} 분개하며 떨린다.
+%%%%
+#ko-verified: 0.35.0
+{0} thrums with vital power.
+
+{0:이} 생명의 힘으로 웅웅 울린다.
+%%%%
+#ko-verified: 0.35.0
+{0} erupts in a tangle of vines.
+
+{0}에서 덩굴이 얽히며 뻗어 나왔다.
+%%%%
+#ko-verified: 0.35.0
+{0} becomes viciously sharp.
+
+{0:이} 무시무시하게 날카로워졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} begins to exert an overwhelming pressure.
+
+{0:이} 압도적인 압력을 내뿜기 시작했다.
+%%%%
+#ko-verified: 0.35.0
+{0} glints wickedly in the shadows.
+
+{0:이} 어둠 속에서 사악하게 번뜩인다.
+%%%%
+#ko-verified: 0.35.0
+{0} glows red for a {1}.
+
+{0:이} 잠시 붉게 빛났다.
+%%%%
+#ko-verified: 0.35.0
+{0} {1} green for a {2}.
+
+{0:이} 잠시 초록빛으로 빛났다.
+%%%%
+#ko-verified: 0.35.0
+A wave of despondency washes over your surroundings.
+
+낙담의 물결이 주변을 휩쓸었다.
+%%%%
+#ko-verified: 0.35.0
+A flurry of pebbles and grit begins flying from you!
+
+당신에게서 자갈과 모래가 마구 날아가기 시작했다!
+%%%%
+#ko-verified: 0.35.0
+A final flurry of detritus flies from you.
+
+마지막 잔해가 당신에게서 흩날린다.
+%%%%
+#ko-verified: 0.35.0
+This is a scroll of acquirement!
+
+이것은 획득 두루마리다!
+%%%%
+#ko-verified: 0.35.0
+Anything you acquired here would fall and be lost!
+
+여기서 얻은 것은 무엇이든 떨어져 사라질 것이다!
+%%%%
+#ko-verified: 0.35.0
+You assume a fearsome visage.
+
+무시무시한 얼굴을 했다.
+%%%%
+#ko-verified: 0.35.0
+The creatures around you are filled with an inner flame!
+
+주변의 생물들이 내면의 불꽃으로 가득 찼다!
+%%%%
+#ko-verified: 0.35.0
+The air around you briefly surges with heat, but it dissipates.
+
+주위 공기가 잠시 뜨겁게 달아올랐지만 곧 흩어졌다.
+%%%%
+#ko-verified: 0.35.0
+It is a scroll of enchant weapon.
+
+이것은 무기 강화 두루마리다.
+%%%%
+#ko-verified: 0.35.0
+It is a scroll of brand weapon.
+
+이것은 무기 속성 부여 두루마리다.
+%%%%
+#ko-verified: 0.35.0
+It is a scroll of identify.
+
+이것은 감정 두루마리다.
+%%%%
+#ko-verified: 0.35.0
+It is a scroll of enchant armour.
+
+이것은 방어구 강화 두루마리다.
+%%%%
+#ko-verified: 0.35.0
+This item has been removed, sorry!
+
+이 아이템은 삭제되었다!
+%%%%
+#ko-verified: 0.35.0
+It is a scroll of amnesia.
+
+이것은 망각 두루마리다.
+%%%%
+#ko-verified: 0.35.0
+You feel forgetful for a moment.
+
+잠시 무언가를 잊어버린 듯하다.
+%%%%
+#ko-verified: 0.35.0
+Read a buggy scroll, please report this.
+
+버그가 있는 두루마리를 읽었다. 제보해 주세요.
+%%%%
+#ko-verified: 0.35.0
+{0} responds to your shapeshifting skill and transforms into a {1}!
+
+{0:이} 당신의 변신술 기술에 반응해 {1:으로} 바뀌었다!
+%%%%
+#ko-verified: 0.35.0
+You can't pick that up.
+
+그건 주울 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Too many items on level, removing some.
+
+층에 아이템이 너무 많아 일부를 없앤다.
+%%%%
+#ko-verified: 0.35.0
+Item {0} claims to be held by monster {1}, but it isn't in the monster's inventory.
+
+아이템 {0}이 몬스터 {1}의 소지품이라고 하지만 몬스터의 소지품에 없다.
+%%%%
+#ko-verified: 0.35.0
+BUG WARNING: Problems unlinking item '{0}', ({1}, {2})!!!
+
+버그 경고: 아이템 '{0}' ({1}, {2})의 연결을 끊는 데 문제가 있다!!!
+%%%%
+#ko-verified: 0.35.0
+BUG WARNING: Item didn't seem to be linked at all.
+
+버그 경고: 아이템이 전혀 연결되어 있지 않은 것 같다.
+%%%%
+#ko-verified: 0.35.0
+Items here: {0}.
+
+여기 있는 아이템: {0}.
+%%%%
+#ko-verified: 0.35.0
+Things that are here:
+
+여기 있는 것:
+%%%%
+#ko-verified: 0.35.0
+There are no items here.
+
+여기에는 아이템이 없다.
+%%%%
+#ko-verified: 0.35.0
+There are no objects that can be picked up here.
+
+여기에는 주울 수 있는 물건이 없다.
+%%%%
+#ko-verified: 0.35.0
+There are several objects here.
+
+여기에 물건이 여러 개 있다.
+%%%%
+#ko-verified: 0.35.0
+You now have {0} gold piece{1}{2}.
+
+이제 금화가 {0}개 있다.
+%%%%
+#ko-verified: 0.35.0
+{0} burns to shimmering ash in your grasp.
+
+{0:이} 손안에서 타올라 반짝이는 재가 되었다.
+%%%%
+#ko-verified: 0.35.0
+You pick up {0} and begin reading...
+
+{0:을} 집어 들고 읽기 시작했다...
+%%%%
+#ko-verified: 0.35.0
+Unfortunately, you learned nothing new or useful.
+
+안타깝게도 새롭거나 쓸모 있는 것은 배우지 못했다.
+%%%%
+#ko-verified: 0.35.0
+You pick up {0}. Unfortunately, it's quite useless to you.
+
+{0:을} 집어 들었다. 안타깝게도 당신에게는 쓸모가 없다.
+%%%%
+#ko-verified: 0.35.0
+You pick up {0}, but it has nothing more to teach you.
+
+{0:을} 집어 들었지만, 더 배울 것이 없다.
+%%%%
+#ko-verified: 0.35.0
+You pick up another {0} and continue studying.
+
+{0:을} 하나 더 집어 들고 공부를 이어 갔다.
+%%%%
+#ko-verified: 0.35.0
+You pick up {0} and begin studying.
+
+{0:을} 집어 들고 공부를 시작했다.
+%%%%
+#ko-verified: 0.35.0
+You pick up the {0} rune and feel its power.
+
+{0} 룬을 집어 들자 그 힘이 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+You have collected all the runes! Now go and win!
+
+룬을 모두 모았다! 이제 가서 승리하라!
+%%%%
+#ko-verified: 0.35.0
+{0} runes! That's enough to enter the realm of Zot.
+
+룬 {0}개! 조트의 영역에 들어가기에 충분하다.
+%%%%
+#ko-verified: 0.35.0
+You've emptied out Pandemonium! Nothing left here but demons.
+
+판데모니움을 싹 비웠다! 이제 여기에는 악마밖에 없다.
+%%%%
+#ko-verified: 0.35.0
+You now have {0} runes.
+
+이제 룬이 {0}개 있다.
+%%%%
+#ko-verified: 0.35.0
+Press } to see all the runes you have collected.
+
+}를 누르면 모은 룬을 모두 볼 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You feel the abyssal rune guiding you out of this place.
+
+어비스 룬이 당신을 이곳 밖으로 이끄는 것이 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+You pick up {0} and feel its impossibly delicate weight in your {1}.
+
+{0:을} 집어 들자 믿을 수 없을 만큼 섬세한 무게가 손에 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+You've found all the gems! Together, they sparkle an otherworldly {0}!
+
+보석을 모두 찾았다! 보석들이 함께 이 세상 것이 아닌 {0} 빛으로 반짝인다!
+%%%%
+#ko-verified: 0.35.0
+Press } and ! to see all the gems you have collected.
+
+}와 !를 누르면 모은 보석을 모두 볼 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You pick up the Orb of Zot!
+
+조트의 오브를 집어 들었다!
+%%%%
+#ko-verified: 0.35.0
+Zot can harm you no longer.
+
+조트는 더 이상 당신을 해칠 수 없다.
+%%%%
+#ko-verified: 0.35.0
+{0}{1} (gained {2})
+
+{0}{1} ({2}개 얻음)
+%%%%
+#ko-verified: 0.35.0
+{0} cannot be improved any further.
+
+{0:은} 더 이상 강화할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+{0} (improved by +1).
+
+{0} (+1 강화됨).
+%%%%
+#ko-verified: 0.35.0
+{0} (gained {1} charge{2})
+
+{0} (충전 {1}회 얻음)
+%%%%
+#ko-verified: 0.35.0
+You see here {0}.
+
+여기에 {0:이} 있다.
+%%%%
+#ko-verified: 0.35.0
+You will have to take that off first.
+
+먼저 그것을 벗어야 한다.
+%%%%
+#ko-verified: 0.35.0
+Too many items on this level, not dropping the item.
+
+이 층에 아이템이 너무 많아 아이템을 떨어뜨리지 않는다.
+%%%%
+#ko-verified: 0.35.0
+You drop {0}.
+
+{0:을} 내려놓았다.
+%%%%
+#ko-verified: 0.35.0
+No item to drop.
+
+내려놓을 아이템이 없다.
+%%%%
+#ko-verified: 0.35.0
+Autopickup disabled for {0}.
+
+{0}의 자동 줍기를 껐다.
+%%%%
+#ko-verified: 0.35.0
+Autopickup disabled for {0} items.
+
+{0} 아이템의 자동 줍기를 껐다.
+%%%%
+#ko-verified: 0.35.0
+ch_force_autopickup failed: {0}
+
+ch_force_autopickup 실패: {0}
+%%%%
+#ko-verified: 0.35.0
+weird detected item
+
+이상한 감지된 아이템
+%%%%
+#ko-verified: 0.35.0
+undefined item
+
+정의되지 않은 아이템
+%%%%
+#ko-verified: 0.35.0
+weird item subtype and no info
+
+이상한 아이템 하위 종류이며 정보 없음
+%%%%
+#ko-verified: 0.35.0
+huge item subtype
+
+너무 큰 아이템 하위 종류
+%%%%
+#ko-verified: 0.35.0
+unided item of a type that can't be
+
+감정될 수 없는 종류의 미감정 아이템
+%%%%
+#ko-verified: 0.35.0
+item color invalid
+
+아이템 색이 잘못됨
+%%%%
+#ko-verified: 0.35.0
+item has uninitialized rnd
+
+아이템의 rnd가 초기화되지 않음
+%%%%
+#ko-verified: 0.35.0
+Which rune (ESC to exit)?
+
+어느 룬? (ESC 나가기)
+%%%%
+#ko-verified: 0.35.0
+Sorry, no books on that skill today.
+
+오늘은 그 기술에 관한 책이 없다.
+%%%%
+#ko-verified: 0.35.0
+That parchment doesn't seem to exist.
+
+그 양피지는 없는 것 같다.
+%%%%
+#ko-verified: 0.35.0
+You have identified the last {0}.
+
+마지막 {0:을} 감정했다.
+%%%%
+#ko-verified: 0.35.0
+You welcome {0}{1} into your grasp.
+
+{0}{1:을} 반갑게 손에 쥐었다.
+%%%%
+#ko-verified: 0.35.0
+You whisper farewell to {0}.
+
+{0}에게 작별 인사를 속삭였다.
+%%%%
+#ko-verified: 0.35.0
+<cyan>Lucky! {0} is actually {1}</cyan>!
+
+<cyan>운이 좋다! {0:은} 사실 {1:이다}</cyan>!
+%%%%
+#ko-verified: 0.35.0
+Running generate_weapon_item tests.
+
+generate_weapon_item 테스트를 실행한다.
+%%%%
+#ko-verified: 0.35.0
+Running generate_armour_item tests.
+
+generate_armour_item 테스트를 실행한다.
+%%%%
+#ko-verified: 0.35.0
+Running acquirement tests.
+
+획득 테스트를 실행한다.
+%%%%
+#ko-verified: 0.35.0
+You feel queasy.
+
+속이 메스껍다.
+%%%%
+#ko-verified: 0.35.0
+That felt strangely inert.
+
+묘하게 아무 효과가 없는 느낌이었다.
+%%%%
+#ko-verified: 0.35.0
+That seemed strangely inert.
+
+묘하게 아무 효과가 없는 것 같았다.
+%%%%
+#ko-verified: 0.35.0
+You feel much better.
+
+몸이 훨씬 나아졌다.
+%%%%
+#ko-verified: 0.35.0
+You feel {0} all of a sudden.
+
+갑자기 {0}.
+%%%%
+#ko-verified: 0.35.0
+You feel {0}clever all of a sudden.
+
+갑자기 머리가 맑아진다.
+%%%%
+#ko-verified: 0.35.0
+You feel {0}attractive to monsters.
+
+몬스터들의 눈길을 끄는 느낌이 든다.
+%%%%
+#ko-verified: 0.35.0
+You feel magically purged.
+
+마법적으로 정화된 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel slightly less contaminated with magical energies.
+
+마력 오염이 조금 줄어든 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel{0} invigorated.
+
+기운이 솟는다.
+%%%%
+#ko-verified: 0.35.0
+You feel briefly invigorated.
+
+잠시 기운이 솟는다.
+%%%%
+#ko-verified: 0.35.0
+You become {0}transparent, but the glow from {1} {2} prevents you from becoming completely invisible.
+
+몸이 투명해졌지만, {2}에서 나오는 빛 때문에 완전히 투명해지지는 못했다.
+%%%%
+#ko-verified: 0.35.0
+{0} appreciates the memories.
+
+{0:이} 그 기억을 고맙게 여긴다.
+%%%%
+#ko-verified: 0.35.0
+You feel more experienced!
+
+경험이 더 쌓인 느낌이다!
+%%%%
+#ko-verified: 0.35.0
+A flood of memories washes over you.
+
+기억이 홍수처럼 밀려든다.
+%%%%
+#ko-verified: 0.35.0
+Magic washes over you without effect.
+
+마법이 아무 효과 없이 당신을 휩쓸고 지나갔다.
+%%%%
+#ko-verified: 0.35.0
+{0} enhances the restoration.
+
+{0:이} 회복을 강화했다.
+%%%%
+#ko-verified: 0.35.0
+You savour every drop.
+
+한 방울도 남김없이 음미했다.
+%%%%
+#ko-verified: 0.35.0
+Magic courses through your body.
+
+마력이 온몸을 타고 흐른다.
+%%%%
+#ko-verified: 0.35.0
+You feel slightly irritated.
+
+약간 짜증이 난다.
+%%%%
+#ko-verified: 0.35.0
+You gain both the wisdom and the impatience of a great sage.
+
+위대한 현자의 지혜와 조급함을 함께 얻었다.
+%%%%
+#ko-verified: 0.35.0
+You feel protected.
+
+보호받는 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You're too dead to put down roots!
+
+뿌리를 내리기에는 너무 죽어 있다!
+%%%%
+#ko-verified: 0.35.0
+You feel woody for a moment.
+
+잠시 몸이 나무처럼 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+{0} cleanses your potion of mutation!
+
+{0:이} 당신의 변이 물약을 정화했다!
+%%%%
+#ko-verified: 0.35.0
+You feel extremely strange.
+
+몹시 이상한 느낌이 든다.
+%%%%
+#ko-verified: 0.35.0
+You feel tipsy.
+
+알딸딸하다.
+%%%%
+#ko-verified: 0.35.0
+You become very slightly more insubstantial.
+
+아주 조금 더 실체가 흐려졌다.
+%%%%
+#ko-verified: 0.35.0
+Your body becomes insubstantial.
+
+몸의 실체가 흐려졌다.
+%%%%
+#ko-verified: 0.35.0
+The liquid fire falls away from your body.
+
+액체 불이 몸에서 떨어져 나갔다.
+%%%%
+#ko-verified: 0.35.0
+You body stops petrifying.
+
+몸의 석화가 멈췄다.
+%%%%
+#ko-verified: 0.35.0
+The spiked barbs fall from your body.
+
+몸에 박힌 가시가 떨어져 나갔다.
+%%%%
+#ko-verified: 0.35.0
+You feel in a tremendous hurry.
+
+엄청나게 서두르고 싶어진다.
+%%%%
+#ko-verified: 0.35.0
+Your fungus emits {0} spores!
+
+당신의 균류가 {0} 포자를 내뿜었다!
+%%%%
+#ko-verified: 0.35.0
+It was {0}.
+
+그것은 {0:이다}.
+%%%%
+#ko-verified: 0.35.0
+You extract magical energy from the potion.
+
+물약에서 마력을 뽑아냈다.
+%%%%
+#ko-verified: 0.35.0
+{0} magic is enhanced!
+
+{0} 마법이 강화되었다!
+%%%%
+#ko-verified: 0.35.0
+{0} is healed!
+
+{0:이} 치료되었다!
+%%%%
+#ko-verified: 0.35.0
+{0} is enlightened!
+
+{0:이} 깨달음을 얻었다!
+%%%%
+#ko-verified: 0.35.0
+{0} becomes insubstantial!
+
+{0}의 실체가 흐려졌다!
+%%%%
+#ko-verified: 0.35.0
+Help! Non-existent shop.
+
+도와줘요! 없는 상점이에요.
+%%%%
+#ko-verified: 0.35.0
+{0} appears to be closed.
+
+{0:은} 문을 닫은 것 같다.
+%%%%
+#ko-verified: 0.35.0
+Thank you for shopping at {0}!
+
+{0}에서 쇼핑해 주셔서 감사합니다!
+%%%%
+#ko-verified: 0.35.0
+You can access your shopping list by pressing '$'.
+
+'$'를 누르면 쇼핑 목록을 볼 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Shopping list: removing {0}
+
+쇼핑 목록: {0} 삭제
+%%%%
+#ko-verified: 0.35.0
+Your shopping list is now empty.
+
+쇼핑 목록이 비었다.
+%%%%

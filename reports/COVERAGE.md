@@ -3,8 +3,8 @@
 > 자동 생성 파일 — `tools/coverage.py`가 만든다. 직접 수정하지 말 것.
 
 - 대상 항목: **10787**개 / 영문 단어 수 **209,872**
-- 완료(ok): **4416** (40.9%) — 단어 기준 35.8%
-- 재번역 필요(stale): 15 / 미번역(missing): 6339 / 영문 잔존(untranslated): 17
+- 완료(ok): **4785** (44.4%) — 단어 기준 36.9%
+- 재번역 필요(stale): 15 / 미번역(missing): 5944 / 영문 잔존(untranslated): 43
 
 | 파일 | 항목 | ok | stale | missing | 영문잔존 | 고아 | 미완료 단어 |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -55,14 +55,14 @@
 | descript/unrand.txt | 154 | 154 | 0 | 0 | 0 | 0 | 0 |
 | strings/messages-combat-core.txt | 54 | 54 | 0 | 0 | 0 | 0 | 0 |
 | strings/messages-combat.txt | 410 | 0 | 0 | 410 | 0 | 0 | 2,428 |
-| strings/messages-items.txt | 193 | 0 | 0 | 193 | 0 | 0 | 1,244 |
+| strings/messages-items.txt | 193 | 187 | 0 | 2 | 4 | 0 | 19 |
 | strings/messages-monsters.txt | 343 | 0 | 0 | 343 | 0 | 0 | 2,007 |
 | strings/messages-player.txt | 549 | 0 | 0 | 549 | 0 | 0 | 3,600 |
 | strings/messages-religion.txt | 322 | 0 | 0 | 322 | 0 | 0 | 2,258 |
 | strings/messages-spells.txt | 454 | 0 | 0 | 454 | 0 | 0 | 3,166 |
-| strings/messages-travel.txt | 254 | 253 | 0 | 0 | 1 | 0 | 6 |
-| strings/messages-ui.txt | 219 | 209 | 0 | 0 | 10 | 0 | 56 |
-| strings/messages.txt | 216 | 0 | 0 | 216 | 0 | 0 | 1,326 |
+| strings/messages-travel.txt | 254 | 248 | 0 | 5 | 1 | 0 | 26 |
+| strings/messages-ui.txt | 219 | 208 | 0 | 1 | 10 | 0 | 58 |
+| strings/messages.txt | 216 | 188 | 0 | 6 | 22 | 0 | 138 |
 | strings/nouns-features.txt | 173 | 173 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-gods.txt | 29 | 29 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-items.txt | 249 | 246 | 0 | 0 | 3 | 0 | 9 |

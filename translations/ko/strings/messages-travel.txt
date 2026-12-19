@@ -411,11 +411,6 @@ You weave more energy into your solar ember.
 태양 불씨에 에너지를 더 엮어 넣었다.
 %%%%
 #ko-verified: 0.35.0
-You {0} towards {1}{2}!
-
-{1}에게 달려들었다{2}!
-%%%%
-#ko-verified: 0.35.0
 {0} moves away as you attempt to {1} it!
 
 {0:이} 당신이 다가가려 하자 멀어졌다!
@@ -731,16 +726,6 @@ You hear a snapping sound.
 탁 하는 소리가 들렸다.
 %%%%
 #ko-verified: 0.35.0
-The wall freezes {0}{1}{2}
-
-벽이 {0:을} 얼렸다{1}{2}
-%%%%
-#ko-verified: 0.35.0
-The frigid air chills {0}{1}{2}
-
-얼음장 같은 공기가 {0:을} 얼렸다{1}{2}
-%%%%
-#ko-verified: 0.35.0
 {0} icy thorns crumble before {1}.
 
 얼음 가시가 {1} 앞에서 부서졌다.
@@ -869,11 +854,6 @@ You enter a devourer's trap.
 You set off the alarm!
 
 경보를 울렸다!
-%%%%
-#ko-verified: 0.35.0
-{0} {1} the alarm!
-
-{0:이} 경보를 울렸다!
 %%%%
 #ko-verified: 0.35.0
 The alarm trap vibrates slightly, failing to make a sound.
@@ -1149,11 +1129,6 @@ Waypoint {0} assigned to {1}.
 Stopped running for exclusion.
 
 이동 제외 구역 때문에 달리기를 멈췄다.
-%%%%
-#ko-verified: 0.35.0
-Found {0} {1}.
-
-{1} {0}개를 찾았다.
 %%%%
 #ko-verified: 0.35.0
 Found {0}

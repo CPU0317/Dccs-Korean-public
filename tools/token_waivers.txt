@@ -15,7 +15,6 @@ strings/messages-ui.txt:you are {0} empty-handed.
 strings/messages-ui.txt:you are too depleted to draw on your {0} recklessly!
 strings/messages-travel.txt:the substance of the abyss twists violently, and a gateway leading {0} appears!
 strings/messages-travel.txt:you {0} slowly and carefully through the {1}.
-strings/messages-travel.txt:you {0} towards {1}{2}!
 strings/messages-travel.txt:{0} moves away as you attempt to {1} it!
 strings/messages-travel.txt:you {0} downwards.
 strings/messages-travel.txt:you {0} {1} through the gate.
@@ -25,6 +24,37 @@ strings/messages-travel.txt:you {0} into a shaft and drop {1} floor{2}!
 strings/messages-travel.txt:{0} icy thorns crumble before {1}.
 strings/messages-travel.txt:this passage {0}!
 strings/messages-travel.txt:your strength is siphoned away as {0} grow{1} stronger!
-strings/messages-travel.txt:{0} {1} the alarm!
 strings/messages-travel.txt:{0} shaft crumbles and collapses.
 strings/messages-travel.txt:you {0} the net and break free!
+strings/messages.txt:{0} {1} free of {2}!
+strings/messages.txt:{0} {1} {2} grip on {3}.
+strings/messages.txt:{0} violently {1} moving{2}
+strings/messages.txt:{0} {1} knocked back{2}{3}.
+strings/messages.txt:{0} shudders{1}.
+strings/messages.txt:{0} spits out {1} more jellies.
+strings/messages.txt:{0} of the royal jelly's fragments survive.
+strings/messages.txt:{0} {1} knocked back by the blast.
+strings/messages.txt:you shed your tail {0}to distract predators!
+strings/messages.txt:{0} {1} blinded and untethered in space!
+strings/messages.txt:{0} {1} interlaced with infuriating chaos!
+strings/messages.txt:you feel {0} and {1}confused.
+strings/messages.txt:{0} slides {1} you!
+strings/messages.txt:{0} is forced to slowly start {1} a word of recall!
+strings/messages.txt:{0} shimmers and splits into {1}!
+strings/messages-items.txt:you {0} a card...
+strings/messages-items.txt:you {0} {1}{2} peal{3} of thunder!
+strings/messages-items.txt:you have {0} a buggy card!
+strings/messages-items.txt:you learned that {0} {1} actually {2}.
+strings/messages-items.txt:you can't {0} anything in your present form.
+strings/messages-items.txt:you can't {0} jewellery{1}.
+strings/messages-items.txt:removing {0} right now would cause you to {1}!
+strings/messages-items.txt:{0} glows red for a {1}.
+strings/messages-items.txt:{0} {1} green for a {2}.
+strings/messages-items.txt:you now have {0} gold piece{1}{2}.
+strings/messages-items.txt:you pick up {0} and feel its impossibly delicate weight in your {1}.
+strings/messages-items.txt:{0} (gained {1} charge{2})
+strings/messages-items.txt:you welcome {0}{1} into your grasp.
+strings/messages-items.txt:you feel {0}clever all of a sudden.
+strings/messages-items.txt:you feel {0}attractive to monsters.
+strings/messages-items.txt:you feel{0} invigorated.
+strings/messages-items.txt:you become {0}transparent, but the glow from {1} {2} prevents you from becoming completely invisible.

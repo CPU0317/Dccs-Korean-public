@@ -389,8 +389,25 @@ bool Catalog::match_from(const Pattern &p, const std::string &s, size_t pos,
         caps[p.holes[hole]] = s.substr(pos, s.size() - next.size() - pos);
         return !p.verb_hole[hole] || is_verb(caps[p.holes[hole]]);
     }
-    size_t at = pos + 1;
-    while ((at = s.find(next, at)) != std::string::npos)
+    // DCSS-Korean: two holes with nothing or a single space between them
+    // ("{0}{1}", "{0} {1} knocked back") are ambiguous. The later hole is
+    // usually short (punctuation, a conjugated verb such as "is"/"collides"),
+    // while a leading hole is a noun phrase ("the orc wizard"), so try the
+    // longest capture first in those two cases; otherwise shortest first.
+    const bool longest_first = next.empty()
+                               || (next == " " && hole == 0
+                                   && p.literals[0].empty());
+    std::vector<size_t> cands;
+    for (size_t at = pos + 1; (at = s.find(next, at)) != std::string::npos;
+         ++at)
+    {
+        if (at >= s.size())
+            break;
+        cands.push_back(at);
+    }
+    if (longest_first)
+        std::reverse(cands.begin(), cands.end());
+    for (size_t at : cands)
     {
         caps[p.holes[hole]] = s.substr(pos, at - pos);
         if ((!p.verb_hole[hole] || is_verb(caps[p.holes[hole]]))
@@ -398,7 +415,6 @@ bool Catalog::match_from(const Pattern &p, const std::string &s, size_t pos,
         {
             return true;
         }
-        ++at;
     }
     return false;
 }
@@ -478,10 +494,11 @@ std::string Catalog::translate_impl(const std::string &msg, int depth) const
 
 std::string Catalog::translate(const std::string &msg) const
 {
-    std::string r = translate_impl(msg, 0);
-    if (r != msg || msg.empty())
-        return r;
-    // "...!!!" -> try "...." and put the original run back.
+    if (msg.empty())
+        return msg;
+    // "...!!!" -> try "...." first and put the original run back, so a
+    // trailing punctuation hole ("{2}{3}") captures the '.' and not part of
+    // the '!' run. DCSS-Korean
     const size_t bang = msg.find_last_not_of('!');
     if (bang != std::string::npos && bang + 1 < msg.size())
     {
@@ -495,6 +512,9 @@ std::string Catalog::translate(const std::string &msg) const
             return t;
         }
     }
+    std::string r = translate_impl(msg, 0);
+    if (r != msg)
+        return r;
     // The engine capitalises messages after our hook; accept either case
     // of the first letter.
     if (isalpha(static_cast<unsigned char>(msg[0])))

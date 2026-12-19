@@ -1,216 +1,28 @@
-missing	{0} {1} free of {2}!
-missing	{0} {1} {2} grip on {3}.
 missing	{0} {1} constricted{2}{3}
 missing	{0} {1} with {2}{3}
 missing	{0} {1} into {2}{3}
-missing	{0} violently {1} moving{2}
-missing	{0} {1} knocked back{2}{3}.
-missing	{0} sends you backwards.
-missing	{0} is knocked back by {1}.
-missing	Adjust (g)ear, (s)pells, (a)bilities, (p)otions, sc(r)olls or e(v)ocables?
-missing	Adjust which spell?
-missing	Adjust to which letter?
-missing	You don't currently have any abilities.
-missing	Adjust which ability?
-missing	No such ability.
-missing	The sanctuary starts shrinking.
-missing	The sanctuary disappears.
-missing	By Zin's power, the foul cloud within the sanctuary is swept away.
-missing	By Zin's power, all foul fumes within the sanctuary are swept away.
-missing	By Zin's power, all blood is cleared from the sanctuary.
-missing	{0} turns to flee the light!
-missing	The monsters scatter in all directions!
-missing	Starting {0}: {1}
-missing	Test success: {0}
-missing	Running {0} {1}: {2}
-missing	Regenerating db: {0} [{1}]
-missing	Regenerating db: {0}
-missing	Unbalanced {{, bailing.
-missing	Unbalanced [[, bailing.
-missing	Too many nested replacements, bailing.
-missing	Too many string replacements, bailing.
-missing	Unbalanced @, bailing.
-missing	{0} averts the curse.
-missing	{0} partially averts the curse.
-missing	Couldn't read {0}: {1}
-missing	Failed to lock {0}: {1}
-missing	Your messages:
-missing	Unable to write lock {0}: {1}
-missing	Beep! Your pager goes off! Use _ to check your messages.
-missing	Sorry, you haven't seen any altar yet.
-missing	Sorry, you haven't seen any shop yet.
-missing	Annotate which branch? (. - {0}, ? - help, ! - show branch list)
-missing	There is no level above you.
-missing	There is no level below you in this branch.
-missing	That's not a valid depth.
-missing	Current level annotation: <lightgrey>{0}</lightgrey>
-missing	Cleared annotation.
-missing	The tide is released from {0} call.
-missing	Not in Shoals or no heightmap; tide not available.
-missing	Tide inertia: {0}. New value (smaller = faster tide) or use +/- to change tide:
-missing	You are terrified of {0}!
-missing	You are no longer terrified.
-missing	{0} reflects your damage back at you!
-missing	Your damage is reflected back at you!
-missing	{0} suffers a backlash!
-missing	{0} shudders{1}.
-missing	{0} spits out another jelly.
-missing	{0} spits out {1} more jellies.
-missing	One of the Royal Jelly's fragments survives.
-missing	{0} of the Royal Jelly's fragments survive.
-missing	{0} shudders and is absorbed by its neighbour.
-missing	{0} shudders and withdraws towards its neighbour.
 missing	{0} {1} discharges{2}, shocking {3}{4}
-missing	The air sparks with electricity, shocking {0}{1}
-missing	{0} {1} knocked back by the blast.
-missing	The injured {0} weaves a defensive illusion!
-missing	{0} bursts from {1}!
-missing	You feel extremely nervous for a moment...
-missing	A malignant aura surrounds {0}.
-missing	{0} breaks apart into shimmering stars!
-missing	A flurry of magic pours from {0} injured body!
-missing	{0} {1} unleashes a flurry of shooting stars!
-missing	Your orb flickers with a hungry flame!
-missing	You consecrate your suffering and invoke the rites of blood!
-missing	{0} unleashes a burst of psychic force!
-missing	You shed your tail {0}to distract predators!
-missing	Your assassin centipede leaps free of your {0} with a hiss!
-missing	Your assassin centipede withers and dies.
-missing	Texture {0} is bigger than maximum driver texture size ({1},{2} vs. {3}). Sprites from this texture will not display properly.
-missing	OpenGL error {0}
-missing	Mipmap Setup: Failed to load OpenGL version.
-missing	Mipmap Setup: Disabled because OpenGL version: {0} does not provide glGenerateMipmap.
-missing	Mipmap Setup: Disabled because SDL_GL_LoadLibrary failed.
-missing	Mipmap Setup: Failed to load glGenerateMipmap function.
-missing	Mipmap Setup: success, loaded with OpenGL version: {0}
-missing	Mipmap Setup: skipped, not supported in this build configuration.
-missing	call_dlua: cannot pass non-scalars yet (TODO)
-missing	env.mons[] is full, dismissing non-near monsters
-missing	Bad unique tracking: {0} placed={1} was_set={2} is_set={3}
-missing	dgn.set_random_mon_list() : colour for {0} being ignored.
-missing	dgn.set_random_mon_list() : items for {0} being ignored.
-missing	Turn is over
-missing	Bad item
-missing	Item is not equipped
-missing	That species isn't available.
-missing	Can't change to invalid xl {0}
-missing	[Hit ESC to exit interpreter.]
-missing	error calling __echo ({0})
-missing	adding {0} on index {1} ({2})
-missing	dgn_set_map failed for '{0}': {1}
-missing	dgn_set_map failed: {0}
-missing	Error: testing weight of {0} deployed for vault {1}.
-missing	Lua error copying hook ({0}) from '{1}' to '{2}': {3}
-missing	Lua error running hook '{0}' on map '{1}': {2}
-missing	Hydra spec wants {0} heads, clamping to 20.
-missing	Slime spec wants invalid size '{0}'
-missing	lua_marker exec error: {0}
-missing	lua_marker load error: {0}
-missing	lua_marker_mapless exec error: {0}
-missing	lua_marker: Expected table, didn't get it.
-missing	Couldn't find table.
-missing	mlua error: {0}
-missing	notify_dgn_event: Lua error: {0}
-missing	Lua marker property ({0}) error: {1}
-missing	Fatal lua error{0}: {1}
-missing	Skipping ({0},{1}): not safe to place map
-missing	Skipping ({0},{1}): not a good minivault place (tags: {2})
-missing	Regenerating des: {0}
-missing	Lua error (map {0}){1}: {2}
-missing	Your stasis prevents you from teleporting.
-missing	You spin around.
-missing	You are too frail to live.
-missing	You rejoin the land of the living...
-missing	Chose main temple {0}, size {1}
-missing	{0} overflow altars
-missing	Malformed temple tag '{0}' in map {1}
-missing	Map {0} has temple_overflow_god tags but no count tag
-missing	The Orb lets out an agonising shriek!
-missing	The Orb lets out a furious burst of light!
-missing	The lords of Pandemonium are not amused. Beware!
-missing	{0} tells them not to hurry.
-missing	monster {0} ({1}) at ({2}, {3}) was improperly placed. Updating env.mgrid.
-missing	You feel omnipotent.
-missing	{0} falls away.
-missing	Your search expression is invalid.
-missing	Can't find anything matching that.
-missing	Too many matches; use a more specific search.
-missing	Which direction?
-missing	unknown size for icon {0}
-missing	Couldn't find font '{0}', falling back on '{1}'
-missing	Zooming to {0}
-missing	Unable to find window icon '{0}'
-missing	Failed to load icon '{0}': {1}
-missing	You can only abyss_teleport() inside the Abyss.
-missing	Running Jiyva off-level sacrifice.
-missing	Cost level: {0}  Skill experience spent: {1}  Next cost level: {2} Skill cost: {3}
-missing	Failure to give mutation.
-missing	Failure to toggle bane.
-missing	Re-activating wizard mode.
-missing	WARNING: ABOUT TO ENTER WIZARD MODE!
-missing	If you continue, your game will not be scored!
-missing	Enter Wizard Command (? - help):
-missing	WARNING: ABOUT TO ENTER EXPLORE MODE!
-missing	In explore mode, death is optional.
-missing	Once you set a character to explore mode, you can't switch back.
-missing	Xom: tension: {0} -> tension bonus = {1}, eff. disposition: {2}
-missing	Xom: maxinterestingness = {0}, interestingness = {1}
-missing	_xom_makes_you_cast_random_spell(); spell: {0}
-missing	You detect items, but no nearby creatures.
-missing	You detect items and creatures!
-missing	You detect creatures, but no further items.
-missing	"No, never mind."
-missing	{0} {1} erupts in a glittering mayhem of colour.
-missing	Not even Xom can make wizards leave Sprint. Aborting Xom's Bazaar banishment.
-missing	_xom_random_pal(); xl variance roll: {0}
-missing	{0} looks rather more confused.
-missing	Some monsters swap places.
-missing	{0} reforms as {1}.
+untranslated	OpenGL error {0}
+untranslated	Mipmap Setup: Disabled because OpenGL version: {0} does not provide glGenerateMipmap.
+untranslated	Mipmap Setup: Disabled because SDL_GL_LoadLibrary failed.
+untranslated	Mipmap Setup: Failed to load glGenerateMipmap function.
+untranslated	Bad unique tracking: {0} placed={1} was_set={2} is_set={3}
+untranslated	dgn.set_random_mon_list() : colour for {0} being ignored.
+untranslated	dgn.set_random_mon_list() : items for {0} being ignored.
+untranslated	dgn_set_map failed for '{0}': {1}
+untranslated	dgn_set_map failed: {0}
+untranslated	lua_marker exec error: {0}
+untranslated	lua_marker load error: {0}
+untranslated	lua_marker_mapless exec error: {0}
+untranslated	mlua error: {0}
+untranslated	notify_dgn_event: Lua error: {0}
+untranslated	Map {0} has temple_overflow_god tags but no count tag
+untranslated	You can only abyss_teleport() inside the Abyss.
+untranslated	_xom_makes_you_cast_random_spell(); spell: {0}
+untranslated	_xom_random_pal(); xl variance roll: {0}
 missing	{0} {1} into flame!
-missing	{0} {1} dances into the air!
-missing	Demonic plants sprout up around you!
-missing	Toadstools sprout up around you!
-missing	{0} is shoved forward by the hand of Xom!
-missing	The dungeon shakes... harmlessly?
-missing	The dungeon rumbles... harmlessly?
-missing	Some rocks are dislodged from the ceiling.
-missing	Your body is suffused with distortional energy.
 missing	{0} suddenly {1} {2}!
-missing	{0} suddenly {1}and looks braver for a moment!
-missing	Skeletons, inanimate yet cursed, drop down from the ceiling.
-missing	A draining tide of despair and horror washes over you and your surroundings!
-missing	{0} {1} blinded and untethered in space!
-missing	{0} {1} interlaced with infuriating chaos!
-missing	You feel {0} and {1}confused.
-missing	Couldn't find ray between player and stairs.
-missing	Ray didn't cross stairs.
-missing	{0} slides {1} you!
-missing	_move_stair(): failed to move {0}
-missing	Nothing appears to happen... Ominous!
-missing	{0} purifies the foul vapours!
-missing	You feel nearly all of your power leaking away!
-missing	{0} is forced to slowly start {1} a word of recall!
-missing	Your {0} grow incredibly long!
-missing	Your {0} and {1} grow incredibly long!
-missing	{0} shimmers and splits into {1}!
-missing	Player is standing in deadly terrain, skipping Xom act.
-missing	Player is already dead, skipping Xom act.
-missing	xom_acts({0}, {1})
-missing	Xom tension: {0}
-missing	Xom revives you!
-missing	{0} dispatches reinforcements to the rest of the floor.
-missing	Xom even heals you! (How generous.)
-missing	Xom locks all of the stairs on the floor! (Kill monsters to unlock them again.)
-missing	Xom grants you chaotic knowledge of {0}.
-missing	Xom grants you {0} devoted guardians.
-missing	Xom grants you a devoted guardian.
-missing	You manifest living {0} spells as you rampage.
-missing	Xom raises dopplegangers of enemies you slay.
-missing	A polyhedron of chaotic magic now fights alongside you.
-missing	Your body ripples with infinite possibility.
-missing	You feel like a master of disguise.
-missing	{0} to avoid {1} notice.
-missing	With no witnesses left, you stow your disguise for future use.
-missing	Your disguise falls apart.
-missing	Can't write 'xom_debug.stat'. Aborting.
-missing	Results written into 'xom_debug.stat'.
+untranslated	_move_stair(): failed to move {0}
+untranslated	xom_acts({0}, {1})
+untranslated	Can't write 'xom_debug.stat'. Aborting.
+untranslated	Results written into 'xom_debug.stat'.

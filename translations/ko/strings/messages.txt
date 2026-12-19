@@ -1,0 +1,1052 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/messages.txt
+%%%%
+#ko-verified: 0.35.0
+{0} {1} free of {2}!
+
+{0:이} {2}에게서 벗어났다!
+%%%%
+#ko-verified: 0.35.0
+{0} {1} {2} grip on {3}.
+
+{0:이} {3:을} 놓아주었다.
+%%%%
+#ko-verified: 0.35.0
+{0} violently {1} moving{2}
+
+{0:이} 격렬하게 멈춰 섰다{2}
+%%%%
+#ko-verified: 0.35.0
+{0} {1} knocked back{2}{3}.
+
+{0:이} 뒤로 밀려났다.
+%%%%
+#ko-verified: 0.35.0
+{0} sends you backwards.
+
+{0:이} 당신을 뒤로 날려 보냈다.
+%%%%
+#ko-verified: 0.35.0
+{0} is knocked back by {1}.
+
+{0:이} {1} 때문에 뒤로 밀려났다.
+%%%%
+#ko-verified: 0.35.0
+Adjust (g)ear, (s)pells, (a)bilities, (p)otions, sc(r)olls or e(v)ocables?
+
+무엇을 조정할까요? 장비(g), 주문(s), 능력(a), 물약(p), 두루마리(r), 마도구(v)
+%%%%
+#ko-verified: 0.35.0
+Adjust which spell?
+
+어느 주문을 조정할까요?
+%%%%
+#ko-verified: 0.35.0
+Adjust to which letter?
+
+어느 글자로 바꿀까요?
+%%%%
+#ko-verified: 0.35.0
+You don't currently have any abilities.
+
+지금은 쓸 수 있는 능력이 없다.
+%%%%
+#ko-verified: 0.35.0
+Adjust which ability?
+
+어느 능력을 조정할까요?
+%%%%
+#ko-verified: 0.35.0
+No such ability.
+
+그런 능력은 없다.
+%%%%
+#ko-verified: 0.35.0
+The sanctuary starts shrinking.
+
+성역이 줄어들기 시작했다.
+%%%%
+#ko-verified: 0.35.0
+The sanctuary disappears.
+
+성역이 사라졌다.
+%%%%
+#ko-verified: 0.35.0
+By Zin's power, the foul cloud within the sanctuary is swept away.
+
+진의 권능으로 성역 안의 더러운 구름이 쓸려 나갔다.
+%%%%
+#ko-verified: 0.35.0
+By Zin's power, all foul fumes within the sanctuary are swept away.
+
+진의 권능으로 성역 안의 더러운 연기가 모두 쓸려 나갔다.
+%%%%
+#ko-verified: 0.35.0
+By Zin's power, all blood is cleared from the sanctuary.
+
+진의 권능으로 성역의 피가 모두 깨끗이 지워졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} turns to flee the light!
+
+{0:이} 빛을 피해 달아나기 시작했다!
+%%%%
+#ko-verified: 0.35.0
+The monsters scatter in all directions!
+
+몬스터들이 사방으로 흩어졌다!
+%%%%
+#ko-verified: 0.35.0
+Starting {0}: {1}
+
+{0} 시작: {1}
+%%%%
+#ko-verified: 0.35.0
+Test success: {0}
+
+테스트 성공: {0}
+%%%%
+#ko-verified: 0.35.0
+Running {0} {1}: {2}
+
+{0} {1} 실행 중: {2}
+%%%%
+#ko-verified: 0.35.0
+Regenerating db: {0} [{1}]
+
+DB 재생성 중: {0} [{1}]
+%%%%
+#ko-verified: 0.35.0
+Regenerating db: {0}
+
+DB 재생성 중: {0}
+%%%%
+#ko-verified: 0.35.0
+Unbalanced {{, bailing.
+
+{{의 짝이 맞지 않아 중단한다.
+%%%%
+#ko-verified: 0.35.0
+Unbalanced [[, bailing.
+
+[[의 짝이 맞지 않아 중단한다.
+%%%%
+#ko-verified: 0.35.0
+Too many nested replacements, bailing.
+
+중첩된 치환이 너무 많아 중단한다.
+%%%%
+#ko-verified: 0.35.0
+Too many string replacements, bailing.
+
+문자열 치환이 너무 많아 중단한다.
+%%%%
+#ko-verified: 0.35.0
+Unbalanced @, bailing.
+
+@의 짝이 맞지 않아 중단한다.
+%%%%
+#ko-verified: 0.35.0
+{0} averts the curse.
+
+{0:이} 저주를 막아 냈다.
+%%%%
+#ko-verified: 0.35.0
+{0} partially averts the curse.
+
+{0:이} 저주를 일부 막아 냈다.
+%%%%
+#ko-verified: 0.35.0
+Couldn't read {0}: {1}
+
+{0}을 읽을 수 없다: {1}
+%%%%
+#ko-verified: 0.35.0
+Failed to lock {0}: {1}
+
+{0}을 잠그지 못했다: {1}
+%%%%
+#ko-verified: 0.35.0
+Your messages:
+
+받은 메시지:
+%%%%
+#ko-verified: 0.35.0
+Unable to write lock {0}: {1}
+
+{0}에 쓰기 잠금을 걸 수 없다: {1}
+%%%%
+#ko-verified: 0.35.0
+Beep! Your pager goes off! Use _ to check your messages.
+
+삐! 호출기가 울린다! _를 눌러 메시지를 확인하세요.
+%%%%
+#ko-verified: 0.35.0
+Sorry, you haven't seen any altar yet.
+
+아직 본 제단이 없다.
+%%%%
+#ko-verified: 0.35.0
+Sorry, you haven't seen any shop yet.
+
+아직 본 상점이 없다.
+%%%%
+#ko-verified: 0.35.0
+Annotate which branch? (. - {0}, ? - help, ! - show branch list)
+
+어느 지역에 메모를 달까요? (. - {0}, ? - 도움말, ! - 지역 목록)
+%%%%
+#ko-verified: 0.35.0
+There is no level above you.
+
+위에 층이 없다.
+%%%%
+#ko-verified: 0.35.0
+There is no level below you in this branch.
+
+이 지역에는 아래층이 없다.
+%%%%
+#ko-verified: 0.35.0
+That's not a valid depth.
+
+올바른 깊이가 아니다.
+%%%%
+#ko-verified: 0.35.0
+Current level annotation: <lightgrey>{0}</lightgrey>
+
+현재 층 메모: <lightgrey>{0}</lightgrey>
+%%%%
+#ko-verified: 0.35.0
+Cleared annotation.
+
+메모를 지웠다.
+%%%%
+#ko-verified: 0.35.0
+The tide is released from {0} call.
+
+조수가 {0} 부름에서 풀려났다.
+%%%%
+#ko-verified: 0.35.0
+Not in Shoals or no heightmap; tide not available.
+
+여울이 아니거나 높이 지도가 없어 조수를 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Tide inertia: {0}. New value (smaller = faster tide) or use +/- to change tide:
+
+조수 관성: {0}. 새 값을 입력하거나(작을수록 조수가 빠름) +/-로 조수를 바꾸세요:
+%%%%
+#ko-verified: 0.35.0
+You are terrified of {0}!
+
+{0:이} 너무 무섭다!
+%%%%
+#ko-verified: 0.35.0
+You are no longer terrified.
+
+더 이상 겁에 질려 있지 않다.
+%%%%
+#ko-verified: 0.35.0
+{0} reflects your damage back at you!
+
+{0:이} 당신이 준 피해를 당신에게 되돌렸다!
+%%%%
+#ko-verified: 0.35.0
+Your damage is reflected back at you!
+
+당신이 준 피해가 당신에게 되돌아왔다!
+%%%%
+#ko-verified: 0.35.0
+{0} suffers a backlash!
+
+{0:이} 반동 피해를 입었다!
+%%%%
+#ko-verified: 0.35.0
+{0} shudders{1}.
+
+{0:이} 몸을 떨었다.
+%%%%
+#ko-verified: 0.35.0
+{0} spits out another jelly.
+
+{0:이} 젤리를 하나 더 뱉어 냈다.
+%%%%
+#ko-verified: 0.35.0
+{0} spits out {1} more jellies.
+
+{0:이} 젤리를 여러 개 더 뱉어 냈다.
+%%%%
+#ko-verified: 0.35.0
+One of the Royal Jelly's fragments survives.
+
+왕실 젤리의 조각 하나가 살아남았다.
+%%%%
+#ko-verified: 0.35.0
+{0} of the Royal Jelly's fragments survive.
+
+왕실 젤리의 조각 여러 개가 살아남았다.
+%%%%
+#ko-verified: 0.35.0
+{0} shudders and is absorbed by its neighbour.
+
+{0:이} 몸을 떨더니 옆의 것에 흡수되었다.
+%%%%
+#ko-verified: 0.35.0
+{0} shudders and withdraws towards its neighbour.
+
+{0:이} 몸을 떨더니 옆의 것 쪽으로 물러났다.
+%%%%
+#ko-verified: 0.35.0
+The air sparks with electricity, shocking {0}{1}
+
+공기에 전기 불꽃이 튀어 {0:을} 감전시켰다{1}
+%%%%
+#ko-verified: 0.35.0
+{0} {1} knocked back by the blast.
+
+{0:이} 폭발에 뒤로 밀려났다.
+%%%%
+#ko-verified: 0.35.0
+The injured {0} weaves a defensive illusion!
+
+다친 {0:이} 방어용 환영을 엮어 냈다!
+%%%%
+#ko-verified: 0.35.0
+{0} bursts from {1}!
+
+{0:이} {1}에게서 터져 나왔다!
+%%%%
+#ko-verified: 0.35.0
+You feel extremely nervous for a moment...
+
+잠시 극도로 불안해진다...
+%%%%
+#ko-verified: 0.35.0
+A malignant aura surrounds {0}.
+
+사악한 기운이 {0:을} 감쌌다.
+%%%%
+#ko-verified: 0.35.0
+{0} breaks apart into shimmering stars!
+
+{0:이} 반짝이는 별들로 부서졌다!
+%%%%
+#ko-verified: 0.35.0
+A flurry of magic pours from {0} injured body!
+
+{0} 다친 몸에서 마법이 쏟아져 나온다!
+%%%%
+#ko-verified: 0.35.0
+{0} {1} unleashes a flurry of shooting stars!
+
+{0} {1}에서 별똥별이 쏟아져 나온다!
+%%%%
+#ko-verified: 0.35.0
+Your orb flickers with a hungry flame!
+
+오브가 굶주린 불꽃으로 깜박인다!
+%%%%
+#ko-verified: 0.35.0
+You consecrate your suffering and invoke the rites of blood!
+
+당신의 고통을 바치며 피의 의식을 행했다!
+%%%%
+#ko-verified: 0.35.0
+{0} unleashes a burst of psychic force!
+
+{0:이} 정신력을 폭발시켰다!
+%%%%
+#ko-verified: 0.35.0
+You shed your tail {0}to distract predators!
+
+포식자의 주의를 돌리려고 꼬리를 떼어 냈다!
+%%%%
+#ko-verified: 0.35.0
+Your assassin centipede leaps free of your {0} with a hiss!
+
+암살자 지네가 쉭 소리를 내며 당신의 {0}에서 뛰쳐나왔다!
+%%%%
+#ko-verified: 0.35.0
+Your assassin centipede withers and dies.
+
+암살자 지네가 시들어 죽었다.
+%%%%
+#ko-verified: 0.35.0
+Texture {0} is bigger than maximum driver texture size ({1},{2} vs. {3}). Sprites from this texture will not display properly.
+
+텍스처 {0}이 드라이버의 최대 텍스처 크기보다 크다 ({1},{2} 대 {3}). 이 텍스처의 스프라이트는 제대로 표시되지 않는다.
+%%%%
+#ko-verified: 0.35.0
+OpenGL error {0}
+
+OpenGL 오류 {0}
+%%%%
+#ko-verified: 0.35.0
+Mipmap Setup: Failed to load OpenGL version.
+
+밉맵 설정: OpenGL 버전을 불러오지 못했다.
+%%%%
+#ko-verified: 0.35.0
+Mipmap Setup: Disabled because OpenGL version: {0} does not provide glGenerateMipmap.
+
+밉맵 설정: OpenGL 버전 {0}이 glGenerateMipmap을 제공하지 않아 껐다.
+%%%%
+#ko-verified: 0.35.0
+Mipmap Setup: Disabled because SDL_GL_LoadLibrary failed.
+
+밉맵 설정: SDL_GL_LoadLibrary가 실패해 껐다.
+%%%%
+#ko-verified: 0.35.0
+Mipmap Setup: Failed to load glGenerateMipmap function.
+
+밉맵 설정: glGenerateMipmap 함수를 불러오지 못했다.
+%%%%
+#ko-verified: 0.35.0
+Mipmap Setup: success, loaded with OpenGL version: {0}
+
+밉맵 설정: 성공, OpenGL 버전 {0}으로 불러왔다
+%%%%
+#ko-verified: 0.35.0
+Mipmap Setup: skipped, not supported in this build configuration.
+
+밉맵 설정: 이 빌드 구성에서 지원하지 않아 건너뛰었다.
+%%%%
+#ko-verified: 0.35.0
+call_dlua: cannot pass non-scalars yet (TODO)
+
+call_dlua: 아직 스칼라가 아닌 값은 넘길 수 없다 (TODO)
+%%%%
+#ko-verified: 0.35.0
+env.mons[] is full, dismissing non-near monsters
+
+env.mons[]가 가득 차서 가까이 있지 않은 몬스터를 내보낸다
+%%%%
+#ko-verified: 0.35.0
+Bad unique tracking: {0} placed={1} was_set={2} is_set={3}
+
+고유 몬스터 추적 오류: {0} placed={1} was_set={2} is_set={3}
+%%%%
+#ko-verified: 0.35.0
+dgn.set_random_mon_list() : colour for {0} being ignored.
+
+dgn.set_random_mon_list() : {0}의 색을 무시한다.
+%%%%
+#ko-verified: 0.35.0
+dgn.set_random_mon_list() : items for {0} being ignored.
+
+dgn.set_random_mon_list() : {0}의 아이템을 무시한다.
+%%%%
+#ko-verified: 0.35.0
+Turn is over
+
+턴이 끝났다
+%%%%
+#ko-verified: 0.35.0
+Bad item
+
+잘못된 아이템
+%%%%
+#ko-verified: 0.35.0
+Item is not equipped
+
+장착하지 않은 아이템이다
+%%%%
+#ko-verified: 0.35.0
+That species isn't available.
+
+그 종족은 고를 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Can't change to invalid xl {0}
+
+잘못된 경험 레벨 {0}으로 바꿀 수 없다
+%%%%
+#ko-verified: 0.35.0
+[Hit ESC to exit interpreter.]
+
+[ESC를 누르면 인터프리터를 나간다.]
+%%%%
+#ko-verified: 0.35.0
+error calling __echo ({0})
+
+__echo 호출 오류 ({0})
+%%%%
+#ko-verified: 0.35.0
+adding {0} on index {1} ({2})
+
+{0}을 색인 {1}에 추가 ({2})
+%%%%
+#ko-verified: 0.35.0
+dgn_set_map failed for '{0}': {1}
+
+'{0}'의 dgn_set_map 실패: {1}
+%%%%
+#ko-verified: 0.35.0
+dgn_set_map failed: {0}
+
+dgn_set_map 실패: {0}
+%%%%
+#ko-verified: 0.35.0
+Error: testing weight of {0} deployed for vault {1}.
+
+오류: 구역 {1}에 대해 가중치 {0} 테스트가 실행되었다.
+%%%%
+#ko-verified: 0.35.0
+Lua error copying hook ({0}) from '{1}' to '{2}': {3}
+
+훅 ({0})을 '{1}'에서 '{2}'로 복사하는 중 Lua 오류: {3}
+%%%%
+#ko-verified: 0.35.0
+Lua error running hook '{0}' on map '{1}': {2}
+
+맵 '{1}'에서 훅 '{0}'을 실행하는 중 Lua 오류: {2}
+%%%%
+#ko-verified: 0.35.0
+Hydra spec wants {0} heads, clamping to 20.
+
+히드라 설정이 머리 {0}개를 요구해 20개로 제한한다.
+%%%%
+#ko-verified: 0.35.0
+Slime spec wants invalid size '{0}'
+
+점액 설정이 잘못된 크기 '{0}'을 요구한다
+%%%%
+#ko-verified: 0.35.0
+lua_marker exec error: {0}
+
+lua_marker 실행 오류: {0}
+%%%%
+#ko-verified: 0.35.0
+lua_marker load error: {0}
+
+lua_marker 불러오기 오류: {0}
+%%%%
+#ko-verified: 0.35.0
+lua_marker_mapless exec error: {0}
+
+lua_marker_mapless 실행 오류: {0}
+%%%%
+#ko-verified: 0.35.0
+lua_marker: Expected table, didn't get it.
+
+lua_marker: 테이블이 와야 하는데 오지 않았다.
+%%%%
+#ko-verified: 0.35.0
+Couldn't find table.
+
+테이블을 찾을 수 없다.
+%%%%
+#ko-verified: 0.35.0
+mlua error: {0}
+
+mlua 오류: {0}
+%%%%
+#ko-verified: 0.35.0
+notify_dgn_event: Lua error: {0}
+
+notify_dgn_event: Lua 오류: {0}
+%%%%
+#ko-verified: 0.35.0
+Lua marker property ({0}) error: {1}
+
+Lua 표시 속성 ({0}) 오류: {1}
+%%%%
+#ko-verified: 0.35.0
+Fatal lua error{0}: {1}
+
+치명적인 Lua 오류{0}: {1}
+%%%%
+#ko-verified: 0.35.0
+Skipping ({0},{1}): not safe to place map
+
+({0},{1}) 건너뜀: 맵을 놓기에 안전하지 않다
+%%%%
+#ko-verified: 0.35.0
+Skipping ({0},{1}): not a good minivault place (tags: {2})
+
+({0},{1}) 건너뜀: 작은 구역을 놓기에 좋은 곳이 아니다 (태그: {2})
+%%%%
+#ko-verified: 0.35.0
+Regenerating des: {0}
+
+des 재생성 중: {0}
+%%%%
+#ko-verified: 0.35.0
+Lua error (map {0}){1}: {2}
+
+Lua 오류 (맵 {0}){1}: {2}
+%%%%
+#ko-verified: 0.35.0
+Your stasis prevents you from teleporting.
+
+정체 상태라 순간이동할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You spin around.
+
+빙글 돌았다.
+%%%%
+#ko-verified: 0.35.0
+You are too frail to live.
+
+살아가기에는 몸이 너무 허약하다.
+%%%%
+#ko-verified: 0.35.0
+You rejoin the land of the living...
+
+산 자들의 땅으로 돌아왔다...
+%%%%
+#ko-verified: 0.35.0
+Chose main temple {0}, size {1}
+
+주 신전 {0} 선택, 크기 {1}
+%%%%
+#ko-verified: 0.35.0
+{0} overflow altars
+
+추가 제단 {0}개
+%%%%
+#ko-verified: 0.35.0
+Malformed temple tag '{0}' in map {1}
+
+맵 {1}의 신전 태그 '{0}'이 잘못되었다
+%%%%
+#ko-verified: 0.35.0
+Map {0} has temple_overflow_god tags but no count tag
+
+맵 {0}에 temple_overflow_god 태그는 있지만 개수 태그가 없다
+%%%%
+#ko-verified: 0.35.0
+The Orb lets out an agonising shriek!
+
+오브가 고통스러운 비명을 내질렀다!
+%%%%
+#ko-verified: 0.35.0
+The Orb lets out a furious burst of light!
+
+오브가 맹렬한 빛을 터뜨렸다!
+%%%%
+#ko-verified: 0.35.0
+The lords of Pandemonium are not amused. Beware!
+
+판데모니움의 군주들이 언짢아한다. 조심하라!
+%%%%
+#ko-verified: 0.35.0
+{0} tells them not to hurry.
+
+{0:이} 그들에게 서두르지 말라고 일렀다.
+%%%%
+#ko-verified: 0.35.0
+monster {0} ({1}) at ({2}, {3}) was improperly placed. Updating env.mgrid.
+
+({2}, {3})의 몬스터 {0} ({1})이 잘못 배치되었다. env.mgrid를 갱신한다.
+%%%%
+#ko-verified: 0.35.0
+You feel omnipotent.
+
+전지전능해진 기분이다.
+%%%%
+#ko-verified: 0.35.0
+{0} falls away.
+
+{0:이} 떨어져 나갔다.
+%%%%
+#ko-verified: 0.35.0
+Your search expression is invalid.
+
+검색식이 잘못되었다.
+%%%%
+#ko-verified: 0.35.0
+Can't find anything matching that.
+
+일치하는 것을 찾을 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Too many matches; use a more specific search.
+
+일치하는 것이 너무 많다. 더 구체적으로 검색하세요.
+%%%%
+#ko-verified: 0.35.0
+Which direction?
+
+어느 방향으로?
+%%%%
+#ko-verified: 0.35.0
+unknown size for icon {0}
+
+아이콘 {0}의 크기를 알 수 없다
+%%%%
+#ko-verified: 0.35.0
+Couldn't find font '{0}', falling back on '{1}'
+
+글꼴 '{0}'을 찾을 수 없어 '{1}'을 대신 쓴다
+%%%%
+#ko-verified: 0.35.0
+Zooming to {0}
+
+{0}(으)로 확대/축소
+%%%%
+#ko-verified: 0.35.0
+Unable to find window icon '{0}'
+
+창 아이콘 '{0}'을 찾을 수 없다
+%%%%
+#ko-verified: 0.35.0
+Failed to load icon '{0}': {1}
+
+아이콘 '{0}'을 불러오지 못했다: {1}
+%%%%
+#ko-verified: 0.35.0
+You can only abyss_teleport() inside the Abyss.
+
+abyss_teleport()는 어비스 안에서만 쓸 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Running Jiyva off-level sacrifice.
+
+다른 층의 지바 희생 처리를 실행한다.
+%%%%
+#ko-verified: 0.35.0
+Cost level: {0}  Skill experience spent: {1}  Next cost level: {2} Skill cost: {3}
+
+비용 단계: {0}  쓴 기술 경험치: {1}  다음 비용 단계: {2} 기술 비용: {3}
+%%%%
+#ko-verified: 0.35.0
+Failure to give mutation.
+
+변이를 주지 못했다.
+%%%%
+#ko-verified: 0.35.0
+Failure to toggle bane.
+
+재앙을 켜고 끄지 못했다.
+%%%%
+#ko-verified: 0.35.0
+Re-activating wizard mode.
+
+마법사 모드를 다시 켠다.
+%%%%
+#ko-verified: 0.35.0
+WARNING: ABOUT TO ENTER WIZARD MODE!
+
+경고: 마법사 모드로 들어가려 한다!
+%%%%
+#ko-verified: 0.35.0
+If you continue, your game will not be scored!
+
+계속하면 이 게임은 점수에 기록되지 않는다!
+%%%%
+#ko-verified: 0.35.0
+Enter Wizard Command (? - help):
+
+마법사 명령 입력 (? - 도움말):
+%%%%
+#ko-verified: 0.35.0
+WARNING: ABOUT TO ENTER EXPLORE MODE!
+
+경고: 탐험 모드로 들어가려 한다!
+%%%%
+#ko-verified: 0.35.0
+In explore mode, death is optional.
+
+탐험 모드에서는 죽음이 선택 사항이다.
+%%%%
+#ko-verified: 0.35.0
+Once you set a character to explore mode, you can't switch back.
+
+캐릭터를 탐험 모드로 바꾸면 되돌릴 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Xom: tension: {0} -> tension bonus = {1}, eff. disposition: {2}
+
+좀: 긴장도: {0} -> 긴장도 보너스 = {1}, 실제 기분: {2}
+%%%%
+#ko-verified: 0.35.0
+Xom: maxinterestingness = {0}, interestingness = {1}
+
+좀: 최대 흥미도 = {0}, 흥미도 = {1}
+%%%%
+#ko-verified: 0.35.0
+_xom_makes_you_cast_random_spell(); spell: {0}
+
+_xom_makes_you_cast_random_spell(); 주문: {0}
+%%%%
+#ko-verified: 0.35.0
+You detect items, but no nearby creatures.
+
+아이템은 감지했지만 근처에 생물은 없다.
+%%%%
+#ko-verified: 0.35.0
+You detect items and creatures!
+
+아이템과 생물을 감지했다!
+%%%%
+#ko-verified: 0.35.0
+You detect creatures, but no further items.
+
+생물은 감지했지만 더 이상의 아이템은 없다.
+%%%%
+#ko-verified: 0.35.0
+"No, never mind."
+
+"아니, 됐어."
+%%%%
+#ko-verified: 0.35.0
+{0} {1} erupts in a glittering mayhem of colour.
+
+{0} {1:이} 반짝이는 색채의 소용돌이로 폭발했다.
+%%%%
+#ko-verified: 0.35.0
+Not even Xom can make wizards leave Sprint. Aborting Xom's Bazaar banishment.
+
+좀조차 마법사를 스프린트에서 내보낼 수는 없다. 좀의 시장 추방을 중단한다.
+%%%%
+#ko-verified: 0.35.0
+_xom_random_pal(); xl variance roll: {0}
+
+_xom_random_pal(); 경험 레벨 편차 굴림: {0}
+%%%%
+#ko-verified: 0.35.0
+{0} looks rather more confused.
+
+{0:이} 더 혼란스러워 보인다.
+%%%%
+#ko-verified: 0.35.0
+Some monsters swap places.
+
+몇몇 몬스터가 자리를 바꿨다.
+%%%%
+#ko-verified: 0.35.0
+{0} reforms as {1}.
+
+{0:이} {1:으로} 돌아갔다.
+%%%%
+#ko-verified: 0.35.0
+{0} {1} dances into the air!
+
+{0} {1:이} 허공으로 춤추듯 날아올랐다!
+%%%%
+#ko-verified: 0.35.0
+Demonic plants sprout up around you!
+
+당신 주위에 악마의 식물이 돋아났다!
+%%%%
+#ko-verified: 0.35.0
+Toadstools sprout up around you!
+
+당신 주위에 독버섯이 돋아났다!
+%%%%
+#ko-verified: 0.35.0
+{0} is shoved forward by the hand of Xom!
+
+{0:이} 좀의 손에 떠밀려 앞으로 나왔다!
+%%%%
+#ko-verified: 0.35.0
+The dungeon shakes... harmlessly?
+
+던전이 흔들린다... 아무 해 없이?
+%%%%
+#ko-verified: 0.35.0
+The dungeon rumbles... harmlessly?
+
+던전이 우르릉거린다... 아무 해 없이?
+%%%%
+#ko-verified: 0.35.0
+Some rocks are dislodged from the ceiling.
+
+천장에서 돌 몇 개가 떨어져 나왔다.
+%%%%
+#ko-verified: 0.35.0
+Your body is suffused with distortional energy.
+
+당신의 몸이 왜곡의 에너지로 가득 찼다.
+%%%%
+#ko-verified: 0.35.0
+{0} suddenly {1}and looks braver for a moment!
+
+{0:이} 갑자기 {1}잠시 더 용감해 보인다!
+%%%%
+#ko-verified: 0.35.0
+Skeletons, inanimate yet cursed, drop down from the ceiling.
+
+움직이지 않지만 저주받은 해골들이 천장에서 떨어진다.
+%%%%
+#ko-verified: 0.35.0
+A draining tide of despair and horror washes over you and your surroundings!
+
+절망과 공포가 기운을 빼앗는 파도처럼 당신과 주변을 휩쓸었다!
+%%%%
+#ko-verified: 0.35.0
+{0} {1} blinded and untethered in space!
+
+{0:이} 눈이 멀고 공간에서 떨어져 나갔다!
+%%%%
+#ko-verified: 0.35.0
+{0} {1} interlaced with infuriating chaos!
+
+{0:이} 짜증스러운 혼돈에 휘감겼다!
+%%%%
+#ko-verified: 0.35.0
+You feel {0} and {1}confused.
+
+힘이 넘치면서도 혼란스러워졌다.
+%%%%
+#ko-verified: 0.35.0
+Couldn't find ray between player and stairs.
+
+플레이어와 계단 사이의 광선을 찾을 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Ray didn't cross stairs.
+
+광선이 계단을 지나지 않았다.
+%%%%
+#ko-verified: 0.35.0
+{0} slides {1} you!
+
+{0:이} 미끄러지듯 움직였다!
+%%%%
+#ko-verified: 0.35.0
+_move_stair(): failed to move {0}
+
+_move_stair(): {0}을 옮기지 못했다
+%%%%
+#ko-verified: 0.35.0
+Nothing appears to happen... Ominous!
+
+아무 일도 일어나지 않은 것 같다... 불길하다!
+%%%%
+#ko-verified: 0.35.0
+{0} purifies the foul vapours!
+
+{0:이} 더러운 증기를 정화했다!
+%%%%
+#ko-verified: 0.35.0
+You feel nearly all of your power leaking away!
+
+힘이 거의 다 새어 나가는 것이 느껴진다!
+%%%%
+#ko-verified: 0.35.0
+{0} is forced to slowly start {1} a word of recall!
+
+{0:이} 억지로 귀환의 말을 천천히 외우기 시작했다!
+%%%%
+#ko-verified: 0.35.0
+Your {0} grow incredibly long!
+
+당신의 {0:이} 엄청나게 길어졌다!
+%%%%
+#ko-verified: 0.35.0
+Your {0} and {1} grow incredibly long!
+
+당신의 {0:과} {1:이} 엄청나게 길어졌다!
+%%%%
+#ko-verified: 0.35.0
+{0} shimmers and splits into {1}!
+
+{0:이} 일렁이더니 여럿으로 갈라졌다!
+%%%%
+#ko-verified: 0.35.0
+Player is standing in deadly terrain, skipping Xom act.
+
+플레이어가 치명적인 지형에 서 있어 좀의 행동을 건너뛴다.
+%%%%
+#ko-verified: 0.35.0
+Player is already dead, skipping Xom act.
+
+플레이어가 이미 죽어 좀의 행동을 건너뛴다.
+%%%%
+#ko-verified: 0.35.0
+xom_acts({0}, {1})
+
+xom_acts({0}, {1})
+%%%%
+#ko-verified: 0.35.0
+Xom tension: {0}
+
+좀 긴장도: {0}
+%%%%
+#ko-verified: 0.35.0
+Xom revives you!
+
+좀이 당신을 되살렸다!
+%%%%
+#ko-verified: 0.35.0
+{0} dispatches reinforcements to the rest of the floor.
+
+{0:이} 층 곳곳으로 지원군을 보냈다.
+%%%%
+#ko-verified: 0.35.0
+Xom even heals you! (How generous.)
+
+좀이 치료까지 해 주었다! (참 너그럽기도 하지.)
+%%%%
+#ko-verified: 0.35.0
+Xom locks all of the stairs on the floor! (Kill monsters to unlock them again.)
+
+좀이 층의 모든 계단을 잠갔다! (몬스터를 죽이면 다시 풀린다.)
+%%%%
+#ko-verified: 0.35.0
+Xom grants you chaotic knowledge of {0}.
+
+좀이 {0}에 대한 혼돈의 지식을 내려 주었다.
+%%%%
+#ko-verified: 0.35.0
+Xom grants you {0} devoted guardians.
+
+좀이 헌신적인 수호자 {0}명을 내려 주었다.
+%%%%
+#ko-verified: 0.35.0
+Xom grants you a devoted guardian.
+
+좀이 헌신적인 수호자를 내려 주었다.
+%%%%
+#ko-verified: 0.35.0
+You manifest living {0} spells as you rampage.
+
+날뛰는 동안 살아 있는 {0} 주문이 나타난다.
+%%%%
+#ko-verified: 0.35.0
+Xom raises dopplegangers of enemies you slay.
+
+좀이 당신이 죽인 적의 분신을 일으켜 세운다.
+%%%%
+#ko-verified: 0.35.0
+A polyhedron of chaotic magic now fights alongside you.
+
+혼돈의 마법으로 된 다면체가 이제 당신과 함께 싸운다.
+%%%%
+#ko-verified: 0.35.0
+Your body ripples with infinite possibility.
+
+당신의 몸이 무한한 가능성으로 일렁인다.
+%%%%
+#ko-verified: 0.35.0
+You feel like a master of disguise.
+
+변장의 달인이 된 기분이다.
+%%%%
+#ko-verified: 0.35.0
+{0} to avoid {1} notice.
+
+{1} 눈을 피하려고 {0}.
+%%%%
+#ko-verified: 0.35.0
+With no witnesses left, you stow your disguise for future use.
+
+목격자가 아무도 남지 않자 변장을 다음을 위해 챙겨 두었다.
+%%%%
+#ko-verified: 0.35.0
+Your disguise falls apart.
+
+변장이 벗겨졌다.
+%%%%
+#ko-verified: 0.35.0
+Can't write 'xom_debug.stat'. Aborting.
+
+'xom_debug.stat'을 쓸 수 없다. 중단한다.
+%%%%
+#ko-verified: 0.35.0
+Results written into 'xom_debug.stat'.
+
+결과를 'xom_debug.stat'에 기록했다.
+%%%%

@@ -121,11 +121,6 @@ No reachable target in view!
 시야 안에 닿을 수 있는 대상이 없다!
 %%%%
 #ko-verified: 0.35.0
-{0}{1} here.
-
-여기에 {0}{1:이} 있다.
-%%%%
-#ko-verified: 0.35.0
 Beware, the minotaur awaits!
 
 조심하라, 미노타우로스가 기다리고 있다!

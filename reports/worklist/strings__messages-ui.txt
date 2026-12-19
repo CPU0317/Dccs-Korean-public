@@ -1,3 +1,4 @@
+missing	{0}{1} here.
 untranslated	global_info:: num_visits: {0}, levels_seen: {1}
 untranslated	curr_PlaceInfo:: num_visits: {0}, levels_seen: {1}
 untranslated	Placed ghost is not MONS_PLAYER_GHOST, but {0}
