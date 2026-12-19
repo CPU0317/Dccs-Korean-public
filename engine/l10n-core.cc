@@ -68,6 +68,19 @@ final_kind classify(const std::string &word)
                 continue;
             }
         }
+        // DCSS-Korean: a trailing parenthetical ("아치 (빈 곳)") does not
+        // decide the particle; the word before it does.
+        if (word[end - 1] == ')')
+        {
+            const size_t lp = word.rfind('(', end - 1);
+            if (lp != std::string::npos && lp > 0)
+            {
+                end = lp;
+                while (end > 0 && word[end - 1] == ' ')
+                    --end;
+                continue;
+            }
+        }
         size_t start;
         const char32_t c = last_codepoint(word, end, &start);
         if (is_trailing_noise(c))

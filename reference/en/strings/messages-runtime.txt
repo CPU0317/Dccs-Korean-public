@@ -216,3 +216,33 @@ Where to? (Tab/Enter - {0}, ? - help)
 
 Where to? (Tab/Enter - {0}, ? - help)
 %%%%
+# src: melee-attack.cc (announce_hit, no damage)
+You {0:verb} {1} but do no damage.
+
+You {0:verb} {1} but do no damage.
+%%%%
+# src: melee-attack.cc (announce_hit, no damage)
+{0} {1:verb} you but does no damage.
+
+{0} {1:verb} you but does no damage.
+%%%%
+# src: melee-attack.cc (announce_hit, no damage)
+{0} {1:verb} {2} but does no damage.
+
+{0} {1:verb} {2} but does no damage.
+%%%%
+# src: constrict (grab)
+{0} grabs you.
+
+{0} grabs you.
+%%%%
+# src: constrict (grab)
+{0} grabs {1}.
+
+{0} grabs {1}.
+%%%%
+# src: constrict (grab)
+You grab {0}.
+
+You grab {0}.
+%%%%

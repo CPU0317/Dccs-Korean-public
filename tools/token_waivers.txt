@@ -108,7 +108,6 @@ strings/messages-combat.txt:{0} mind{1} blasted{2}
 strings/messages-combat.txt:{0} turn{1} aside {2} attack!
 strings/messages-combat.txt:you sink your fangs into {0} and drink {1} {2}.
 strings/messages-combat.txt:{0} crush{1} {2} against the {3}{4}
-strings/messages-combat.txt:{0} {1} {2} but {3} no damage.
 strings/messages-combat.txt:you spit out {0} as {1} {2} & {3} in your maw!
 strings/messages-combat.txt:your {0} flash{1} viciously!
 strings/messages-combat.txt:you drain {0} {1}.

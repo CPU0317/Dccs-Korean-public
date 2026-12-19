@@ -202,6 +202,10 @@ int main()
               "코볼트와 마주쳤다. 단검을 들고 있다.");
     EXPECT_EQ(m2.translate("Nothing here. Nothing there."), "Nothing here. Nothing there.");
 
+    // --- a trailing parenthetical does not decide the particle -----------
+    EXPECT_EQ(attach_josa("고대 석조 아치 (빈 곳)", "이"), "고대 석조 아치 (빈 곳)가");
+    EXPECT_EQ(attach_josa("문 (열림)", "을"), "문 (열림)을");
+
     std::printf("%d/%d checks passed\n", checks - failures, checks);
     return failures ? 1 : 0;
 }

@@ -215,3 +215,33 @@ Where to? (Tab/Enter - {0}, ? - help)
 
 어디로 가겠습니까? (Tab/Enter - {0}, ? - 도움말)
 %%%%
+#ko-verified: 0.35.0
+You {0:verb} {1} but do no damage.
+
+{1}{0}. 하지만 피해를 주지 못했다.
+%%%%
+#ko-verified: 0.35.0
+{0} {1:verb} you but does no damage.
+
+{0:이} 당신{1}. 하지만 피해를 주지 못했다.
+%%%%
+#ko-verified: 0.35.0
+{0} {1:verb} {2} but does no damage.
+
+{0:이} {2}{1}. 하지만 피해를 주지 못했다.
+%%%%
+#ko-verified: 0.35.0
+{0} grabs you.
+
+{0:이} 당신을 붙잡았다.
+%%%%
+#ko-verified: 0.35.0
+{0} grabs {1}.
+
+{0:이} {1:을} 붙잡았다.
+%%%%
+#ko-verified: 0.35.0
+You grab {0}.
+
+{0:을} 붙잡았다.
+%%%%

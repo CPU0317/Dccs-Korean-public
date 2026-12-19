@@ -681,11 +681,6 @@ A bog forms beneath {0}!
 {0} 아래에 늪이 생겼다!
 %%%%
 #ko-verified: 0.35.0
-{0} {1} {2} but {3} no damage.
-
-{0:이} {2:을} 공격했지만 피해를 주지 못했다.
-%%%%
-#ko-verified: 0.35.0
 {0} is engulfed in spores.
 
 {0:이} 포자에 뒤덮였다.
