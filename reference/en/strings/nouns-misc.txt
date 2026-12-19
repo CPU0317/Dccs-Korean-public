@@ -61,6 +61,11 @@ huge gate
 
 huge gate
 %%%%
+# mon-act.cc door opening
+huge open gate
+
+huge open gate
+%%%%
 # english.cc number_in_words
 zero
 

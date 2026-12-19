@@ -71,6 +71,19 @@ final_kind classify(const std::string &word)
                 continue;
             }
         }
+        // DCSS-Korean: artefact properties ("부적 \"Nano\" {Slay+3}") do not
+        // decide the particle either.
+        if (word[end - 1] == '}')
+        {
+            const size_t lb = word.rfind('{', end - 1);
+            if (lb != std::string::npos && lb > 0)
+            {
+                end = lb;
+                while (end > 0 && word[end - 1] == ' ')
+                    --end;
+                continue;
+            }
+        }
         // DCSS-Korean: a trailing parenthetical ("아치 (빈 곳)") does not
         // decide the particle; the word before it does.
         if (word[end - 1] == ')')
@@ -1146,6 +1159,19 @@ std::string Catalog::translate_item(const std::string &frag) const
             }
         }
     }
+    // DCSS-Korean: artefact properties or an inscription in braces stay at
+    // the end ("+11 Y의 메이스 {speed, rF++}").
+    std::string braces;
+    if (s.size() > 3 && s.back() == '}')
+    {
+        const size_t lb = s.rfind(" {");
+        if (lb != std::string::npos)
+        {
+            braces = s.substr(lb);
+            s = s.substr(0, lb);
+        }
+    }
+    status = braces + status;
     // article or count
     long count = 1;
     static const char *const arts[] = { "a ", "an ", "the ", "A ", "An ",

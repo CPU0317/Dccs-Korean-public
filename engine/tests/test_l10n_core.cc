@@ -321,6 +321,16 @@ int main()
         EXPECT_EQ(bk.translate_item("a +0 long sword"), "a +0 long sword");
     }
 
+    {
+        Catalog br;
+        br.load("%%%%\nmace\n\n메이스\n%%%%\n", Catalog::table::nouns);
+        EXPECT_EQ(br.translate_item("the +11 mace of 영광 {speed, rF++ Stlth+}"),
+                  "+11 영광의 메이스 {speed, rF++ Stlth+}");
+    }
+
+    EXPECT_EQ(attach_josa("부적 \"놀\" {Slay+3 SInv}", "이"),
+              "부적 \"놀\" {Slay+3 SInv}이");
+
     // --- {N:noun} holes must translate -----------------------------------
     Catalog nh;
     nh.load("%%%%\ncutter\n\n절단자\n%%%%\n", Catalog::table::nouns);

@@ -2,16 +2,16 @@
 
 > 자동 생성 파일 — `tools/coverage.py`가 만든다. 직접 수정하지 말 것.
 
-- 대상 항목: **13393**개 / 영문 단어 수 **219,665**
-- 완료(ok): **13381** (99.9%) — 단어 기준 99.7%
-- 재번역 필요(stale): 0 / 미번역(missing): 3 / 영문 잔존(untranslated): 9
+- 대상 항목: **13394**개 / 영문 단어 수 **219,668**
+- 완료(ok): **13385** (99.9%) — 단어 기준 100.0%
+- 재번역 필요(stale): 0 / 미번역(missing): 0 / 영문 잔존(untranslated): 9
 
 | 파일 | 항목 | ok | stale | missing | 영문잔존 | 고아 | 미완료 단어 |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | database/FAQ.txt | 38 | 38 | 0 | 0 | 0 | 0 | 0 |
 | database/colourname.txt | 9 | 9 | 0 | 0 | 0 | 0 | 0 |
 | database/decorlines.txt | 132 | 132 | 0 | 0 | 0 | 0 | 0 |
-| database/gizmo.txt | 3 | 0 | 0 | 3 | 0 | 0 | 544 |
+| database/gizmo.txt | 3 | 3 | 0 | 0 | 0 | 0 | 0 |
 | database/godname.txt | 23 | 23 | 0 | 0 | 0 | 0 | 0 |
 | database/godspeak.txt | 215 | 215 | 0 | 0 | 0 | 0 | 0 |
 | database/graffiti.txt | 58 | 58 | 0 | 0 | 0 | 0 | 0 |
@@ -76,7 +76,7 @@
 | strings/nouns-itemparts.txt | 209 | 209 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-items.txt | 297 | 297 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-keyhelp.txt | 71 | 71 | 0 | 0 | 0 | 0 | 0 |
-| strings/nouns-misc.txt | 80 | 80 | 0 | 0 | 0 | 0 | 0 |
+| strings/nouns-misc.txt | 81 | 81 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-monstatus.txt | 220 | 220 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-monsters.txt | 684 | 684 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-shops.txt | 31 | 31 | 0 | 0 | 0 | 0 | 0 |

@@ -61,6 +61,11 @@ huge gate
 거대한 관문
 %%%%
 #ko-verified: 0.35.0
+huge open gate
+
+열린 거대한 관문
+%%%%
+#ko-verified: 0.35.0
 zero
 
 0

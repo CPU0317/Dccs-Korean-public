@@ -245,7 +245,7 @@ def misc_nouns():
     add(d, "unarmed", "newgame.cc weapon choice")
     add(d, "something", "mon-util.cc unseen monster")
     # door words ("Something unseen opens the door."), mon-act.cc
-    for w in ("door", "gate", "huge gate"):
+    for w in ("door", "gate", "huge gate", "huge open gate"):
         add(d, w, "mon-act.cc door opening")
     # number_in_words() fills counts in a few messages ("Found three item.")
     for w in ("zero", "one", "two", "three", "four", "five", "six", "seven",

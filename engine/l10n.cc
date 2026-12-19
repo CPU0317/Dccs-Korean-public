@@ -13,6 +13,8 @@
 #include <memory>
 #include <set>
 #include <sstream>
+#include <utility>
+#include <vector>
 
 #include "files.h"
 #include "l10n-core.h"
@@ -137,12 +139,112 @@ static size_t _trailing_tags(const std::string &s, size_t from)
 
 std::string localise_message(const std::string &msg)
 {
+    // DCSS-Korean: developer aid; DCSS_L10N_MSG_LOG=<file> records every
+    // message as the game sends it (with colour tags).
+    {
+        static const char *log = getenv("DCSS_L10N_MSG_LOG");
+        if (log && *log)
+            std::ofstream(log, std::ios::app) << msg << "\n";
+    }
     const Catalog *cat = _get_catalog();
     if (!cat || cat->size() == 0)
         return msg;
+    // DCSS-Korean: "You encounter a bat and a kobold.\nThe kobold is
+    // wielding ..." is one message of several lines; translate each line.
+    if (msg.find('\n') != std::string::npos)
+    {
+        std::string out;
+        size_t at = 0;
+        while (true)
+        {
+            const size_t nl = msg.find('\n', at);
+            const std::string line = msg.substr(at, nl == std::string::npos
+                                                    ? std::string::npos
+                                                    : nl - at);
+            out += line.empty() ? line : localise_message(line);
+            if (nl == std::string::npos)
+                break;
+            out += '\n';
+            at = nl + 1;
+        }
+        return out;
+    }
     const size_t head = _leading_tags(msg);
     const size_t tail = _trailing_tags(msg, head);
     const std::string body = msg.substr(head, msg.size() - head - tail);
+    // DCSS-Korean: item names coloured inside a message ("You see here
+    // <lightblue>a +0 dagger</lightblue>."): translate the plain text, then
+    // put each colour back around the Korean of its span.
+    if (msg.find("</") != std::string::npos
+        && msg.find("<<") == std::string::npos
+        && msg.find("</", head) < msg.size() - tail)
+    {
+        const std::string &src = msg;
+        std::string plain;
+        std::vector<std::pair<std::string, std::string>> spans; // tag, text
+        bool ok = true;
+        // a colour that runs to the end of the line ("<lightgrey>a +0
+        // dagger; <darkgrey>a kobold corpse</darkgrey>") stays in front
+        const size_t lead = _leading_tags(src);
+        std::string prefix;
+        for (size_t i = 0; i < lead;)
+        {
+            const size_t close = src.find('>', i);
+            const std::string tag = src.substr(i + 1, close - i - 1);
+            if (src.find("</" + tag + ">", close) != std::string::npos)
+                break;
+            prefix += src.substr(i, close + 1 - i);
+            i = close + 1;
+        }
+        for (size_t i = prefix.size(); i < src.size();)
+        {
+            if (src[i] != '<')
+            {
+                plain += src[i++];
+                continue;
+            }
+            const size_t close = src.find('>', i);
+            if (close == std::string::npos || src[i + 1] == '/')
+            {
+                ok = false;
+                break;
+            }
+            const std::string tag = src.substr(i + 1, close - i - 1);
+            const std::string end_tag = "</" + tag + ">";
+            const size_t end = src.find(end_tag, close + 1);
+            if (end == std::string::npos
+                || src.find('<', close + 1) != end)
+            {
+                ok = false;
+                break;
+            }
+            const std::string text = src.substr(close + 1, end - close - 1);
+            spans.emplace_back(tag, text);
+            plain += text;
+            i = end + end_tag.size();
+        }
+        if (ok && !spans.empty())
+        {
+            const std::string t = localise_message(plain);
+            if (t != plain)
+            {
+                std::string out = t;
+                size_t from = 0;
+                for (const auto &sp : spans)
+                {
+                    std::string k = cat->translate_fragment(sp.second);
+                    size_t at = out.find(k, from);
+                    if (at == std::string::npos || k.empty())
+                        continue;
+                    const std::string open = "<" + sp.first + ">";
+                    out.insert(at + k.size(), "</" + sp.first + ">");
+                    out.insert(at, open);
+                    from = at + open.size() + k.size() + sp.first.size() + 3;
+                }
+                return prefix + out;
+            }
+        }
+    }
     std::string translated = cat->translate(body);
     // DCSS-Korean: a line that is only item names ("a +0 club; 2 stones",
     // after "Things that are here:").
