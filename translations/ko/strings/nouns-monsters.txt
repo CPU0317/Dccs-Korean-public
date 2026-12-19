@@ -1,0 +1,3422 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/nouns-monsters.txt
+%%%%
+#ko-verified: 0.35.0
+large abomination
+
+대형 흉물
+%%%%
+#ko-verified: 0.35.0
+small abomination
+
+소형 흉물
+%%%%
+#ko-verified: 0.35.0
+abyssal acolyte
+
+어비스의 시종
+%%%%
+#ko-verified: 0.35.0
+acid blob
+
+산성 방울
+%%%%
+#ko-verified: 0.35.0
+acid dragon
+
+산성 드래곤
+%%%%
+#ko-verified: 0.35.0
+adder
+
+살무사
+%%%%
+#ko-verified: 0.35.0
+agnes
+
+아그네스
+%%%%
+#ko-verified: 0.35.0
+air elemental
+
+대기 정령
+%%%%
+#ko-verified: 0.35.0
+aizul
+
+아이줄
+%%%%
+#ko-verified: 0.35.0
+alderking
+
+오리나무 왕
+%%%%
+#ko-verified: 0.35.0
+alligator snapping turtle
+
+악어거북
+%%%%
+#ko-verified: 0.35.0
+alligator
+
+앨리게이터
+%%%%
+#ko-verified: 0.35.0
+amaemon
+
+아마이몬
+%%%%
+#ko-verified: 0.35.0
+anaconda
+
+아나콘다
+%%%%
+#ko-verified: 0.35.0
+elementalist
+
+정령술사
+%%%%
+#ko-verified: 0.35.0
+hexer
+
+저주술사
+%%%%
+#ko-verified: 0.35.0
+knight
+
+기사
+%%%%
+#ko-verified: 0.35.0
+ancestor
+
+선조
+%%%%
+#ko-verified: 0.35.0
+ancient champion
+
+고대의 투사
+%%%%
+#ko-verified: 0.35.0
+ancient lich
+
+고대 리치
+%%%%
+#ko-verified: 0.35.0
+ancient zyme
+
+고대 자임
+%%%%
+#ko-verified: 0.35.0
+angel
+
+천사
+%%%%
+#ko-verified: 0.35.0
+animated tree
+
+살아 움직이는 나무
+%%%%
+#ko-verified: 0.35.0
+antaeus
+
+안타이오스
+%%%%
+#ko-verified: 0.35.0
+antique champion
+
+유서 깊은 투사
+%%%%
+#ko-verified: 0.35.0
+apis
+
+아피스
+%%%%
+#ko-verified: 0.35.0
+apocalypse crab
+
+종말의 게
+%%%%
+#ko-verified: 0.35.0
+arachne
+
+아라크네
+%%%%
+#ko-verified: 0.35.0
+arcanist
+
+비전술사
+%%%%
+#ko-verified: 0.35.0
+armour echo
+
+갑옷의 메아리
+%%%%
+#ko-verified: 0.35.0
+asmodeus
+
+아스모데우스
+%%%%
+#ko-verified: 0.35.0
+aspiring flesh
+
+야심찬 살덩이
+%%%%
+#ko-verified: 0.35.0
+assassin centipede
+
+암살자 지네
+%%%%
+#ko-verified: 0.35.0
+asterion
+
+아스테리온
+%%%%
+#ko-verified: 0.35.0
+azrael
+
+아즈라엘
+%%%%
+#ko-verified: 0.35.0
+azure jelly
+
+하늘빛 젤리
+%%%%
+#ko-verified: 0.35.0
+bai suzhen
+
+백소정
+%%%%
+#ko-verified: 0.35.0
+ball lightning
+
+구전광
+%%%%
+#ko-verified: 0.35.0
+ball python
+
+볼파이톤
+%%%%
+#ko-verified: 0.35.0
+ballistomycete spore
+
+발리스토미세테 포자
+%%%%
+#ko-verified: 0.35.0
+ballistomycete
+
+발리스토미세테
+%%%%
+#ko-verified: 0.35.0
+balrug
+
+발룩
+%%%%
+#ko-verified: 0.35.0
+barachi
+
+바라키
+%%%%
+#ko-verified: 0.35.0
+basilisk
+
+바실리스크
+%%%%
+#ko-verified: 0.35.0
+bat
+
+박쥐
+%%%%
+#ko-verified: 0.35.0
+battlesphere
+
+전투 구체
+%%%%
+#ko-verified: 0.35.0
+bear
+
+곰
+%%%%
+#ko-verified: 0.35.0
+bennu
+
+벤누
+%%%%
+#ko-verified: 0.35.0
+bes kemwar
+
+베스 켐와르
+%%%%
+#ko-verified: 0.35.0
+black bear
+
+흑곰
+%%%%
+#ko-verified: 0.35.0
+black draconian
+
+검은 드라코니언
+%%%%
+#ko-verified: 0.35.0
+black mamba
+
+블랙맘바
+%%%%
+#ko-verified: 0.35.0
+blazeheart core
+
+불꽃심장 핵
+%%%%
+#ko-verified: 0.35.0
+blazeheart golem
+
+불꽃심장 골렘
+%%%%
+#ko-verified: 0.35.0
+blink frog
+
+순간이동 개구리
+%%%%
+#ko-verified: 0.35.0
+blizzard demon
+
+눈보라 악마
+%%%%
+#ko-verified: 0.35.0
+bloated husk
+
+부풀어 오른 껍데기
+%%%%
+#ko-verified: 0.35.0
+block of ice
+
+얼음 덩어리
+%%%%
+#ko-verified: 0.35.0
+blorkula the orcula
+
+오크큘라 블로르큘라
+%%%%
+#ko-verified: 0.35.0
+bog body
+
+늪지 시신
+%%%%
+#ko-verified: 0.35.0
+boggart
+
+보가트
+%%%%
+#ko-verified: 0.35.0
+bombardier beetle
+
+폭탄먼지벌레
+%%%%
+#ko-verified: 0.35.0
+bomblet
+
+소형 폭탄
+%%%%
+#ko-verified: 0.35.0
+bone dragon
+
+뼈 드래곤
+%%%%
+#ko-verified: 0.35.0
+boreas
+
+보레아스
+%%%%
+#ko-verified: 0.35.0
+boris
+
+보리스
+%%%%
+#ko-verified: 0.35.0
+boulder beetle
+
+바위 딱정벌레
+%%%%
+#ko-verified: 0.35.0
+boulder
+
+바위
+%%%%
+#ko-verified: 0.35.0
+bound soul
+
+속박된 영혼
+%%%%
+#ko-verified: 0.35.0
+boundless tesseract
+
+무한의 테서랙트
+%%%%
+#ko-verified: 0.35.0
+brain worm
+
+뇌벌레
+%%%%
+#ko-verified: 0.35.0
+briar patch
+
+가시덤불
+%%%%
+#ko-verified: 0.35.0
+brimstone fiend
+
+유황 마귀
+%%%%
+#ko-verified: 0.35.0
+broodmother
+
+번식 어미
+%%%%
+#ko-verified: 0.35.0
+bullfrog
+
+황소개구리
+%%%%
+#ko-verified: 0.35.0
+bunyip
+
+버닙
+%%%%
+#ko-verified: 0.35.0
+burial acolyte
+
+장례 시종
+%%%%
+#ko-verified: 0.35.0
+burstshroom
+
+폭발버섯
+%%%%
+#ko-verified: 0.35.0
+bush
+
+덤불
+%%%%
+#ko-verified: 0.35.0
+butterfly
+
+나비
+%%%%
+#ko-verified: 0.35.0
+cacodemon
+
+카코데몬
+%%%%
+#ko-verified: 0.35.0
+cactus giant
+
+선인장 거인
+%%%%
+#ko-verified: 0.35.0
+cane toad
+
+수수두꺼비
+%%%%
+#ko-verified: 0.35.0
+cassandra
+
+카산드라
+%%%%
+#ko-verified: 0.35.0
+catoblepas
+
+카토블레파스
+%%%%
+#ko-verified: 0.35.0
+caustic shrike
+
+부식성 때까치
+%%%%
+#ko-verified: 0.35.0
+caustic sporangium
+
+부식성 포자낭
+%%%%
+#ko-verified: 0.35.0
+centaur warrior
+
+켄타우로스 전사
+%%%%
+#ko-verified: 0.35.0
+centaur
+
+켄타우로스
+%%%%
+#ko-verified: 0.35.0
+cerebov
+
+케레보프
+%%%%
+#ko-verified: 0.35.0
+cerulean imp
+
+청람색 임프
+%%%%
+#ko-verified: 0.35.0
+chaos battleshape
+
+혼돈의 전투체
+%%%%
+#ko-verified: 0.35.0
+chaos spawn
+
+혼돈의 산물
+%%%%
+#ko-verified: 0.35.0
+cherub
+
+케루빔
+%%%%
+#ko-verified: 0.35.0
+chonchon
+
+촌촌
+%%%%
+#ko-verified: 0.35.0
+chuck
+
+척
+%%%%
+#ko-verified: 0.35.0
+clockroach
+
+태엽바퀴벌레
+%%%%
+#ko-verified: 0.35.0
+dormant clockwork bee
+
+잠든 태엽 벌
+%%%%
+#ko-verified: 0.35.0
+clockwork bee
+
+태엽 벌
+%%%%
+#ko-verified: 0.35.0
+cloud mage
+
+구름 마법사
+%%%%
+#ko-verified: 0.35.0
+cognitogaunt
+
+인지 괴인
+%%%%
+#ko-verified: 0.35.0
+colossal amoeba
+
+거대 아메바
+%%%%
+#ko-verified: 0.35.0
+crab
+
+게
+%%%%
+#ko-verified: 0.35.0
+crawling flesh cage
+
+기어 다니는 살 우리
+%%%%
+#ko-verified: 0.35.0
+crazy yiuf
+
+미친 유프
+%%%%
+#ko-verified: 0.35.0
+creeping inferno
+
+기어 오는 지옥불
+%%%%
+#ko-verified: 0.35.0
+creeping plasmodium
+
+기어 다니는 변형체
+%%%%
+#ko-verified: 0.35.0
+crimson imp
+
+진홍색 임프
+%%%%
+#ko-verified: 0.35.0
+crocodile
+
+크로커다일
+%%%%
+#ko-verified: 0.35.0
+crystal echidna
+
+수정 가시두더지
+%%%%
+#ko-verified: 0.35.0
+crystal guardian
+
+수정 수호자
+%%%%
+#ko-verified: 0.35.0
+walking crystal tome
+
+걸어 다니는 수정 마도서
+%%%%
+#ko-verified: 0.35.0
+culicivora
+
+쿨리키보라
+%%%%
+#ko-verified: 0.35.0
+curse skull
+
+저주받은 해골
+%%%%
+#ko-verified: 0.35.0
+curse toe
+
+저주받은 발가락
+%%%%
+#ko-verified: 0.35.0
+cyclops
+
+키클롭스
+%%%%
+#ko-verified: 0.35.0
+daeva
+
+다에바
+%%%%
+#ko-verified: 0.35.0
+dancing weapon
+
+춤추는 무기
+%%%%
+#ko-verified: 0.35.0
+dart slug
+
+다트 민달팽이
+%%%%
+#ko-verified: 0.35.0
+death cob
+
+죽음의 옥수수
+%%%%
+#ko-verified: 0.35.0
+death drake
+
+죽음의 드레이크
+%%%%
+#ko-verified: 0.35.0
+death knight
+
+죽음의 기사
+%%%%
+#ko-verified: 0.35.0
+death scarab
+
+죽음의 풍뎅이
+%%%%
+#ko-verified: 0.35.0
+death yak
+
+죽음의 야크
+%%%%
+#ko-verified: 0.35.0
+deathcap
+
+독우산광대버섯
+%%%%
+#ko-verified: 0.35.0
+deep elf annihilator
+
+딥 엘프 섬멸자
+%%%%
+#ko-verified: 0.35.0
+deep elf archer
+
+딥 엘프 궁수
+%%%%
+#ko-verified: 0.35.0
+deep elf blademaster
+
+딥 엘프 검의 달인
+%%%%
+#ko-verified: 0.35.0
+deep elf death mage
+
+딥 엘프 죽음 마법사
+%%%%
+#ko-verified: 0.35.0
+deep elf demonologist
+
+딥 엘프 악마학자
+%%%%
+#ko-verified: 0.35.0
+deep elf elementalist
+
+딥 엘프 정령술사
+%%%%
+#ko-verified: 0.35.0
+deep elf high priest
+
+딥 엘프 대사제
+%%%%
+#ko-verified: 0.35.0
+deep elf knight
+
+딥 엘프 기사
+%%%%
+#ko-verified: 0.35.0
+deep elf master archer
+
+딥 엘프 궁술의 달인
+%%%%
+#ko-verified: 0.35.0
+deep elf pyromancer
+
+딥 엘프 화염술사
+%%%%
+#ko-verified: 0.35.0
+deep elf sorcerer
+
+딥 엘프 흑마법사
+%%%%
+#ko-verified: 0.35.0
+deep elf zephyrmancer
+
+딥 엘프 바람술사
+%%%%
+#ko-verified: 0.35.0
+deep troll earth mage
+
+딥 트롤 대지 마법사
+%%%%
+#ko-verified: 0.35.0
+deep troll shaman
+
+딥 트롤 주술사
+%%%%
+#ko-verified: 0.35.0
+deep troll
+
+딥 트롤
+%%%%
+#ko-verified: 0.35.0
+demigod
+
+반신
+%%%%
+#ko-verified: 0.35.0
+demonic crawler
+
+악마 같은 포복자
+%%%%
+#ko-verified: 0.35.0
+demonic plant
+
+악마의 식물
+%%%%
+#ko-verified: 0.35.0
+demonspawn blood saint
+
+데몬스폰 피의 성자
+%%%%
+#ko-verified: 0.35.0
+demonspawn corrupter
+
+데몬스폰 타락자
+%%%%
+#ko-verified: 0.35.0
+demonspawn soul scholar
+
+데몬스폰 영혼 학자
+%%%%
+#ko-verified: 0.35.0
+demonspawn warmonger
+
+데몬스폰 전쟁광
+%%%%
+#ko-verified: 0.35.0
+demonspawn
+
+데몬스폰
+%%%%
+#ko-verified: 0.35.0
+diamond obelisk
+
+다이아몬드 오벨리스크
+%%%%
+#ko-verified: 0.35.0
+diamond sawblade
+
+다이아몬드 톱날
+%%%%
+#ko-verified: 0.35.0
+dire elephant
+
+흉포한 코끼리
+%%%%
+#ko-verified: 0.35.0
+dispater
+
+디스파테르
+%%%%
+#ko-verified: 0.35.0
+dissolution
+
+디솔루션
+%%%%
+#ko-verified: 0.35.0
+walking divine tome
+
+걸어 다니는 신성 마도서
+%%%%
+#ko-verified: 0.35.0
+djinni
+
+지니
+%%%%
+#ko-verified: 0.35.0
+donald
+
+도널드
+%%%%
+#ko-verified: 0.35.0
+dowan
+
+도완
+%%%%
+#ko-verified: 0.35.0
+draconian annihilator
+
+드라코니언 섬멸자
+%%%%
+#ko-verified: 0.35.0
+draconian knight
+
+드라코니언 기사
+%%%%
+#ko-verified: 0.35.0
+draconian monk
+
+드라코니언 수도승
+%%%%
+#ko-verified: 0.35.0
+draconian scorcher
+
+드라코니언 그을리는 자
+%%%%
+#ko-verified: 0.35.0
+draconian shifter
+
+드라코니언 공간술사
+%%%%
+#ko-verified: 0.35.0
+draconian stormcaller
+
+드라코니언 폭풍 소환자
+%%%%
+#ko-verified: 0.35.0
+draconian
+
+드라코니언
+%%%%
+#ko-verified: 0.35.0
+dragon
+
+드래곤
+%%%%
+#ko-verified: 0.35.0
+drake
+
+드레이크
+%%%%
+#ko-verified: 0.35.0
+draugr
+
+드라우그
+%%%%
+#ko-verified: 0.35.0
+dread lich
+
+공포의 리치
+%%%%
+#ko-verified: 0.35.0
+dream sheep
+
+꿈의 양
+%%%%
+#ko-verified: 0.35.0
+drowned soul
+
+익사한 영혼
+%%%%
+#ko-verified: 0.35.0
+drude
+
+드루데
+%%%%
+#ko-verified: 0.35.0
+dryad
+
+드라이어드
+%%%%
+#ko-verified: 0.35.0
+duvessa
+
+두베사
+%%%%
+#ko-verified: 0.35.0
+dwarf
+
+드워프
+%%%%
+#ko-verified: 0.35.0
+earth elemental
+
+대지 정령
+%%%%
+#ko-verified: 0.35.0
+walking earthen tome
+
+걸어 다니는 대지 마도서
+%%%%
+#ko-verified: 0.35.0
+edmund
+
+에드먼드
+%%%%
+#ko-verified: 0.35.0
+efreet
+
+이프리트
+%%%%
+#ko-verified: 0.35.0
+eidolon
+
+에이돌론
+%%%%
+#ko-verified: 0.35.0
+eldritch tentacle segment
+
+섬뜩한 촉수 마디
+%%%%
+#ko-verified: 0.35.0
+eldritch tentacle
+
+섬뜩한 촉수
+%%%%
+#ko-verified: 0.35.0
+electric eel
+
+전기뱀장어
+%%%%
+#ko-verified: 0.35.0
+electric golem
+
+전기 골렘
+%%%%
+#ko-verified: 0.35.0
+eleionoma
+
+엘레이오노마
+%%%%
+#ko-verified: 0.35.0
+elemental wellspring
+
+정령의 샘
+%%%%
+#ko-verified: 0.35.0
+elemental
+
+정령
+%%%%
+#ko-verified: 0.35.0
+elephant slug
+
+코끼리 민달팽이
+%%%%
+#ko-verified: 0.35.0
+elephant
+
+코끼리
+%%%%
+#ko-verified: 0.35.0
+elf
+
+엘프
+%%%%
+#ko-verified: 0.35.0
+emperor scorpion
+
+황제 전갈
+%%%%
+#ko-verified: 0.35.0
+enchantress
+
+마녀
+%%%%
+#ko-verified: 0.35.0
+endoplasm
+
+내부 원형질
+%%%%
+#ko-verified: 0.35.0
+entropy weaver
+
+엔트로피 직조자
+%%%%
+#ko-verified: 0.35.0
+ereshkigal
+
+에레슈키갈
+%%%%
+#ko-verified: 0.35.0
+erica
+
+에리카
+%%%%
+#ko-verified: 0.35.0
+erolcha
+
+에롤차
+%%%%
+#ko-verified: 0.35.0
+erythrospite
+
+에리트로스파이트
+%%%%
+#ko-verified: 0.35.0
+ettin
+
+에틴
+%%%%
+#ko-verified: 0.35.0
+eustachio
+
+에우스타키오
+%%%%
+#ko-verified: 0.35.0
+executioner
+
+처형자
+%%%%
+#ko-verified: 0.35.0
+eye of devastation
+
+파멸의 눈
+%%%%
+#ko-verified: 0.35.0
+eye of draining
+
+흡수의 눈
+%%%%
+#ko-verified: 0.35.0
+fannar
+
+판나르
+%%%%
+#ko-verified: 0.35.0
+faun
+
+파우누스
+%%%%
+#ko-verified: 0.35.0
+felid
+
+펠리드
+%%%%
+#ko-verified: 0.35.0
+fenstrider witch
+
+늪걸음 마녀
+%%%%
+#ko-verified: 0.35.0
+fire bat
+
+불박쥐
+%%%%
+#ko-verified: 0.35.0
+fire crab
+
+불게
+%%%%
+#ko-verified: 0.35.0
+fire dragon
+
+화염 드래곤
+%%%%
+#ko-verified: 0.35.0
+fire elemental
+
+화염 정령
+%%%%
+#ko-verified: 0.35.0
+fire giant
+
+화염 거인
+%%%%
+#ko-verified: 0.35.0
+fire vortex
+
+화염 소용돌이
+%%%%
+#ko-verified: 0.35.0
+flayed ghost
+
+가죽 벗겨진 유령
+%%%%
+#ko-verified: 0.35.0
+floating eye
+
+떠다니는 눈
+%%%%
+#ko-verified: 0.35.0
+formicid
+
+포르미시드
+%%%%
+#ko-verified: 0.35.0
+formless jellyfish
+
+형체 없는 해파리
+%%%%
+#ko-verified: 0.35.0
+foxfire
+
+여우불
+%%%%
+#ko-verified: 0.35.0
+frances
+
+프랜시스
+%%%%
+#ko-verified: 0.35.0
+fravashi
+
+프라바시
+%%%%
+#ko-verified: 0.35.0
+frederick
+
+프레더릭
+%%%%
+#ko-verified: 0.35.0
+freezing wraith
+
+얼어붙은 망령
+%%%%
+#ko-verified: 0.35.0
+frilled lizard
+
+목도리도마뱀
+%%%%
+#ko-verified: 0.35.0
+giant frog
+
+거대 개구리
+%%%%
+#ko-verified: 0.35.0
+frost giant
+
+서리 거인
+%%%%
+#ko-verified: 0.35.0
+walking frostbound tome
+
+걸어 다니는 서리 마도서
+%%%%
+#ko-verified: 0.35.0
+fulminant prism
+
+폭발 프리즘
+%%%%
+#ko-verified: 0.35.0
+fungal shambler
+
+비틀대는 균류
+%%%%
+#ko-verified: 0.35.0
+fungus
+
+균류
+%%%%
+#ko-verified: 0.35.0
+gargoyle
+
+가고일
+%%%%
+#ko-verified: 0.35.0
+gastronok
+
+가스트로노크
+%%%%
+#ko-verified: 0.35.0
+geryon
+
+게리온
+%%%%
+#ko-verified: 0.35.0
+ghost crab
+
+유령게
+%%%%
+#ko-verified: 0.35.0
+ghost moth
+
+유령 나방
+%%%%
+#ko-verified: 0.35.0
+ghost
+
+유령
+%%%%
+#ko-verified: 0.35.0
+ghoul
+
+구울
+%%%%
+#ko-verified: 0.35.0
+giant lizard
+
+거대 도마뱀
+%%%%
+#ko-verified: 0.35.0
+giant
+
+거인
+%%%%
+#ko-verified: 0.35.0
+glass eye
+
+유리 눈
+%%%%
+#ko-verified: 0.35.0
+globe of annihilation
+
+섬멸의 구체
+%%%%
+#ko-verified: 0.35.0
+gloorx vloq
+
+글로륵스 블로크
+%%%%
+#ko-verified: 0.35.0
+glowing orange brain
+
+빛나는 주황색 뇌
+%%%%
+#ko-verified: 0.35.0
+glowing shapeshifter
+
+빛나는 변신체
+%%%%
+#ko-verified: 0.35.0
+glowmurk ghast
+
+흐린빛 구울
+%%%%
+#ko-verified: 0.35.0
+gnoll bouda
+
+놀 부다
+%%%%
+#ko-verified: 0.35.0
+gnoll sergeant
+
+놀 하사
+%%%%
+#ko-verified: 0.35.0
+gnoll
+
+놀
+%%%%
+#ko-verified: 0.35.0
+goblin rider
+
+고블린 기수
+%%%%
+#ko-verified: 0.35.0
+goblin
+
+고블린
+%%%%
+#ko-verified: 0.35.0
+god wrath avatar
+
+신벌의 화신
+%%%%
+#ko-verified: 0.35.0
+goji
+
+고지
+%%%%
+#ko-verified: 0.35.0
+golden dragon
+
+황금 드래곤
+%%%%
+#ko-verified: 0.35.0
+golden eye
+
+황금 눈
+%%%%
+#ko-verified: 0.35.0
+golem
+
+골렘
+%%%%
+#ko-verified: 0.35.0
+goliath frog
+
+골리앗 개구리
+%%%%
+#ko-verified: 0.35.0
+great orb of eyes
+
+거대한 눈알 구체
+%%%%
+#ko-verified: 0.35.0
+green death
+
+녹색 죽음
+%%%%
+#ko-verified: 0.35.0
+green draconian
+
+초록 드라코니언
+%%%%
+#ko-verified: 0.35.0
+grey draconian
+
+회색 드라코니언
+%%%%
+#ko-verified: 0.35.0
+grinder
+
+그라인더
+%%%%
+#ko-verified: 0.35.0
+grum
+
+그럼
+%%%%
+#ko-verified: 0.35.0
+grunn
+
+그룬
+%%%%
+#ko-verified: 0.35.0
+guardian mummy
+
+수호자 미라
+%%%%
+#ko-verified: 0.35.0
+guardian serpent
+
+수호 뱀
+%%%%
+#ko-verified: 0.35.0
+guardian sphinx
+
+수호 스핑크스
+%%%%
+#ko-verified: 0.35.0
+halazid warlock
+
+할라지드 흑마술사
+%%%%
+#ko-verified: 0.35.0
+halfling
+
+하플링
+%%%%
+#ko-verified: 0.35.0
+harold
+
+해럴드
+%%%%
+#ko-verified: 0.35.0
+harpy
+
+하피
+%%%%
+#ko-verified: 0.35.0
+haunted armour
+
+원혼 깃든 갑옷
+%%%%
+#ko-verified: 0.35.0
+head instructor
+
+수석 교관
+%%%%
+#ko-verified: 0.35.0
+hell hog
+
+지옥 멧돼지
+%%%%
+#ko-verified: 0.35.0
+hell hound
+
+지옥 사냥개
+%%%%
+#ko-verified: 0.35.0
+hell knight
+
+지옥 기사
+%%%%
+#ko-verified: 0.35.0
+hell lord
+
+지옥 군주
+%%%%
+#ko-verified: 0.35.0
+hell rat
+
+지옥 쥐
+%%%%
+#ko-verified: 0.35.0
+hell sentinel
+
+지옥 파수꾼
+%%%%
+#ko-verified: 0.35.0
+hellbinder
+
+지옥 결박자
+%%%%
+#ko-verified: 0.35.0
+hellephant
+
+지옥 코끼리
+%%%%
+#ko-verified: 0.35.0
+hellfire mortar
+
+지옥불 박격포
+%%%%
+#ko-verified: 0.35.0
+hellion
+
+헬리온
+%%%%
+#ko-verified: 0.35.0
+hellwing
+
+지옥 날개
+%%%%
+#ko-verified: 0.35.0
+herald of the abyss
+
+어비스의 전령
+%%%%
+#ko-verified: 0.35.0
+hippogriff
+
+히포그리프
+%%%%
+#ko-verified: 0.35.0
+hoarfrost cannon
+
+서리 대포
+%%%%
+#ko-verified: 0.35.0
+hobgoblin
+
+홉고블린
+%%%%
+#ko-verified: 0.35.0
+hog
+
+멧돼지
+%%%%
+#ko-verified: 0.35.0
+holy swine
+
+신성한 돼지
+%%%%
+#ko-verified: 0.35.0
+hornet
+
+말벌
+%%%%
+#ko-verified: 0.35.0
+hound
+
+사냥개
+%%%%
+#ko-verified: 0.35.0
+howler monkey
+
+짖는원숭이
+%%%%
+#ko-verified: 0.35.0
+human
+
+인간
+%%%%
+#ko-verified: 0.35.0
+hydra
+
+히드라
+%%%%
+#ko-verified: 0.35.0
+hypnotail
+
+최면꼬리
+%%%%
+#ko-verified: 0.35.0
+ice beast
+
+얼음 짐승
+%%%%
+#ko-verified: 0.35.0
+ice devil
+
+얼음 악마
+%%%%
+#ko-verified: 0.35.0
+ice dragon
+
+얼음 드래곤
+%%%%
+#ko-verified: 0.35.0
+ice fiend
+
+얼음 마귀
+%%%%
+#ko-verified: 0.35.0
+ice statue
+
+얼음 조각상
+%%%%
+#ko-verified: 0.35.0
+ignacio
+
+이그나시오
+%%%%
+#ko-verified: 0.35.0
+iguana
+
+이구아나
+%%%%
+#ko-verified: 0.35.0
+ijyb
+
+이짚
+%%%%
+#ko-verified: 0.35.0
+ilsuiw
+
+일스위
+%%%%
+#ko-verified: 0.35.0
+imperial myrmidon
+
+제국 미르미돈
+%%%%
+#ko-verified: 0.35.0
+inugami
+
+이누가미
+%%%%
+#ko-verified: 0.35.0
+iron dragon
+
+강철 드래곤
+%%%%
+#ko-verified: 0.35.0
+iron elemental
+
+강철 정령
+%%%%
+#ko-verified: 0.35.0
+iron giant
+
+강철 거인
+%%%%
+#ko-verified: 0.35.0
+iron golem
+
+강철 골렘
+%%%%
+#ko-verified: 0.35.0
+iron imp
+
+강철 임프
+%%%%
+#ko-verified: 0.35.0
+iron troll
+
+강철 트롤
+%%%%
+#ko-verified: 0.35.0
+ironbound beastmaster
+
+강철맹약 조련사
+%%%%
+#ko-verified: 0.35.0
+ironbound convoker
+
+강철맹약 소집자
+%%%%
+#ko-verified: 0.35.0
+ironbound frostheart
+
+강철맹약 서리심장
+%%%%
+#ko-verified: 0.35.0
+ironbound mechanist
+
+강철맹약 기계공
+%%%%
+#ko-verified: 0.35.0
+ironbound preserver
+
+강철맹약 수호자
+%%%%
+#ko-verified: 0.35.0
+ironbound thunderhulk
+
+강철맹약 천둥거구
+%%%%
+#ko-verified: 0.35.0
+jackal
+
+자칼
+%%%%
+#ko-verified: 0.35.0
+airy jade
+
+대기의 옥
+%%%%
+#ko-verified: 0.35.0
+earthen jade
+
+대지의 옥
+%%%%
+#ko-verified: 0.35.0
+fiery jade
+
+불의 옥
+%%%%
+#ko-verified: 0.35.0
+icy jade
+
+얼음의 옥
+%%%%
+#ko-verified: 0.35.0
+jelly
+
+젤리
+%%%%
+#ko-verified: 0.35.0
+jeremiah
+
+제레마이아
+%%%%
+#ko-verified: 0.35.0
+jessica
+
+제시카
+%%%%
+#ko-verified: 0.35.0
+jiangshi
+
+강시
+%%%%
+#ko-verified: 0.35.0
+jorgrun
+
+요르그룬
+%%%%
+#ko-verified: 0.35.0
+jorogumo
+
+조로구모
+%%%%
+#ko-verified: 0.35.0
+jory
+
+조리
+%%%%
+#ko-verified: 0.35.0
+joseph
+
+조지프
+%%%%
+#ko-verified: 0.35.0
+josephina
+
+조세피나
+%%%%
+#ko-verified: 0.35.0
+josephine
+
+조세핀
+%%%%
+#ko-verified: 0.35.0
+juggernaut
+
+저거너트
+%%%%
+#ko-verified: 0.35.0
+jumping spider
+
+깡충거미
+%%%%
+#ko-verified: 0.35.0
+khufu
+
+쿠푸
+%%%%
+#ko-verified: 0.35.0
+killer bee
+
+살인벌
+%%%%
+#ko-verified: 0.35.0
+killer klown
+
+살인 광대
+%%%%
+#ko-verified: 0.35.0
+kirke
+
+키르케
+%%%%
+#ko-verified: 0.35.0
+kobold blastminer
+
+코볼트 폭파 광부
+%%%%
+#ko-verified: 0.35.0
+kobold brigand
+
+코볼트 무법자
+%%%%
+#ko-verified: 0.35.0
+kobold demonologist
+
+코볼트 악마학자
+%%%%
+#ko-verified: 0.35.0
+kobold fleshcrafter
+
+코볼트 살덩이 조형사
+%%%%
+#ko-verified: 0.35.0
+kobold geomancer
+
+코볼트 지술사
+%%%%
+#ko-verified: 0.35.0
+kobold
+
+코볼트
+%%%%
+#ko-verified: 0.35.0
+komodo dragon
+
+코모도왕도마뱀
+%%%%
+#ko-verified: 0.35.0
+tentacle segment
+
+촉수 마디
+%%%%
+#ko-verified: 0.35.0
+tentacle
+
+촉수
+%%%%
+#ko-verified: 0.35.0
+kraken
+
+크라켄
+%%%%
+#ko-verified: 0.35.0
+laughing skull
+
+웃는 해골
+%%%%
+#ko-verified: 0.35.0
+lava snake
+
+용암 뱀
+%%%%
+#ko-verified: 0.35.0
+lemure
+
+레무르
+%%%%
+#ko-verified: 0.35.0
+lernaean hydra
+
+레르나의 히드라
+%%%%
+#ko-verified: 0.35.0
+lich
+
+리치
+%%%%
+#ko-verified: 0.35.0
+lightning spire
+
+번개 첨탑
+%%%%
+#ko-verified: 0.35.0
+lindwurm
+
+린트부름
+%%%%
+#ko-verified: 0.35.0
+living spell
+
+살아 있는 주문
+%%%%
+#ko-verified: 0.35.0
+lodul
+
+로둘
+%%%%
+#ko-verified: 0.35.0
+lom lobon
+
+롬 로본
+%%%%
+#ko-verified: 0.35.0
+lost soul
+
+길 잃은 영혼
+%%%%
+#ko-verified: 0.35.0
+louise
+
+루이즈
+%%%%
+#ko-verified: 0.35.0
+lurking horror
+
+숨어 있는 공포
+%%%%
+#ko-verified: 0.35.0
+maggie
+
+매기
+%%%%
+#ko-verified: 0.35.0
+malarious merfolk avatar
+
+말라리아 걸린 머포크 화신
+%%%%
+#ko-verified: 0.35.0
+mana viper
+
+마나 독사
+%%%%
+#ko-verified: 0.35.0
+mannequin
+
+마네킹
+%%%%
+#ko-verified: 0.35.0
+manticore
+
+만티코어
+%%%%
+#ko-verified: 0.35.0
+mara
+
+마라
+%%%%
+#ko-verified: 0.35.0
+margery
+
+마저리
+%%%%
+#ko-verified: 0.35.0
+marrowcuda
+
+골수 꼬치고기
+%%%%
+#ko-verified: 0.35.0
+martyred shade
+
+순교한 망령
+%%%%
+#ko-verified: 0.35.0
+maurice
+
+모리스
+%%%%
+#ko-verified: 0.35.0
+meliai
+
+멜리아이
+%%%%
+#ko-verified: 0.35.0
+menkaure
+
+멘카우레
+%%%%
+#ko-verified: 0.35.0
+mennas
+
+메나스
+%%%%
+#ko-verified: 0.35.0
+merfolk aquamancer
+
+머포크 물술사
+%%%%
+#ko-verified: 0.35.0
+merfolk avatar
+
+머포크 화신
+%%%%
+#ko-verified: 0.35.0
+merfolk impaler
+
+머포크 창잡이
+%%%%
+#ko-verified: 0.35.0
+merfolk javelineer
+
+머포크 투창병
+%%%%
+#ko-verified: 0.35.0
+merfolk siren
+
+머포크 세이렌
+%%%%
+#ko-verified: 0.35.0
+merfolk
+
+머포크
+%%%%
+#ko-verified: 0.35.0
+meteoran
+
+메테오란
+%%%%
+#ko-verified: 0.35.0
+minotaur
+
+미노타우로스
+%%%%
+#ko-verified: 0.35.0
+mlioglotl
+
+믈리오글로틀
+%%%%
+#ko-verified: 0.35.0
+mnoleg
+
+므놀레그
+%%%%
+#ko-verified: 0.35.0
+molten gargoyle
+
+녹아내린 가고일
+%%%%
+#ko-verified: 0.35.0
+monarch bomb
+
+군주 폭탄
+%%%%
+#ko-verified: 0.35.0
+mongrel wurm
+
+잡종 웜
+%%%%
+#ko-verified: 0.35.0
+moon troll
+
+달 트롤
+%%%%
+#ko-verified: 0.35.0
+morphogenic ooze
+
+형태 발생 점액
+%%%%
+#ko-verified: 0.35.0
+moth of wrath
+
+분노의 나방
+%%%%
+#ko-verified: 0.35.0
+moth
+
+나방
+%%%%
+#ko-verified: 0.35.0
+mountainshell
+
+산등껍질 거북
+%%%%
+#ko-verified: 0.35.0
+mummy priest
+
+미라 사제
+%%%%
+#ko-verified: 0.35.0
+mummy
+
+미라
+%%%%
+#ko-verified: 0.35.0
+murray
+
+머리
+%%%%
+#ko-verified: 0.35.0
+mutant beast
+
+변이 짐승
+%%%%
+#ko-verified: 0.35.0
+naga mage
+
+나가 마법사
+%%%%
+#ko-verified: 0.35.0
+naga ritualist
+
+나가 의식술사
+%%%%
+#ko-verified: 0.35.0
+naga sharpshooter
+
+나가 명사수
+%%%%
+#ko-verified: 0.35.0
+naga warrior
+
+나가 전사
+%%%%
+#ko-verified: 0.35.0
+naga
+
+나가
+%%%%
+#ko-verified: 0.35.0
+nagaraja
+
+나가라자
+%%%%
+#ko-verified: 0.35.0
+nameless horror
+
+이름 없는 공포
+%%%%
+#ko-verified: 0.35.0
+nargun
+
+나르군
+%%%%
+#ko-verified: 0.35.0
+nascent plasmodium
+
+갓 생긴 변형체
+%%%%
+#ko-verified: 0.35.0
+natasha
+
+나타샤
+%%%%
+#ko-verified: 0.35.0
+necromancer
+
+강령술사
+%%%%
+#ko-verified: 0.35.0
+necrophage
+
+시체 포식자
+%%%%
+#ko-verified: 0.35.0
+nekomata
+
+네코마타
+%%%%
+#ko-verified: 0.35.0
+nellie
+
+넬리
+%%%%
+#ko-verified: 0.35.0
+neqoxec
+
+네콕세크
+%%%%
+#ko-verified: 0.35.0
+nergalle
+
+네르갈레
+%%%%
+#ko-verified: 0.35.0
+nessos
+
+네소스
+%%%%
+#ko-verified: 0.35.0
+nikola
+
+니콜라
+%%%%
+#ko-verified: 0.35.0
+nobody
+
+아무도 아닌 자
+%%%%
+#ko-verified: 0.35.0
+norris
+
+노리스
+%%%%
+#ko-verified: 0.35.0
+oblivion hound
+
+망각의 사냥개
+%%%%
+#ko-verified: 0.35.0
+obsidian bat
+
+흑요석 박쥐
+%%%%
+#ko-verified: 0.35.0
+obsidian statue
+
+흑요석 조각상
+%%%%
+#ko-verified: 0.35.0
+occultist
+
+신비주의자
+%%%%
+#ko-verified: 0.35.0
+octopode
+
+옥토포드
+%%%%
+#ko-verified: 0.35.0
+ogre mage
+
+오거 마법사
+%%%%
+#ko-verified: 0.35.0
+ogre
+
+오거
+%%%%
+#ko-verified: 0.35.0
+oklob plant
+
+오클롭 식물
+%%%%
+#ko-verified: 0.35.0
+oklob sapling
+
+오클롭 묘목
+%%%%
+#ko-verified: 0.35.0
+oni incarcerator
+
+오니 투옥자
+%%%%
+#ko-verified: 0.35.0
+oni
+
+오니
+%%%%
+#ko-verified: 0.35.0
+ophan
+
+오판
+%%%%
+#ko-verified: 0.35.0
+orange demon
+
+주황 악마
+%%%%
+#ko-verified: 0.35.0
+orange crystal statue
+
+주황 수정 조각상
+%%%%
+#ko-verified: 0.35.0
+orb guardian
+
+오브 수호자
+%%%%
+#ko-verified: 0.35.0
+orb of destruction
+
+파괴의 구체
+%%%%
+#ko-verified: 0.35.0
+orb of entropy
+
+엔트로피의 구체
+%%%%
+#ko-verified: 0.35.0
+orb of fire
+
+불의 구체
+%%%%
+#ko-verified: 0.35.0
+orb of winter
+
+겨울의 구체
+%%%%
+#ko-verified: 0.35.0
+orb spider
+
+구체 거미
+%%%%
+#ko-verified: 0.35.0
+orc apostle
+
+오크 사도
+%%%%
+#ko-verified: 0.35.0
+orc high priest
+
+오크 대사제
+%%%%
+#ko-verified: 0.35.0
+orc knight
+
+오크 기사
+%%%%
+#ko-verified: 0.35.0
+orc priest
+
+오크 사제
+%%%%
+#ko-verified: 0.35.0
+orc sorcerer
+
+오크 흑마법사
+%%%%
+#ko-verified: 0.35.0
+orc warlord
+
+오크 군벌
+%%%%
+#ko-verified: 0.35.0
+orc warrior
+
+오크 전사
+%%%%
+#ko-verified: 0.35.0
+orc wizard
+
+오크 마법사
+%%%%
+#ko-verified: 0.35.0
+orc
+
+오크
+%%%%
+#ko-verified: 0.35.0
+pale draconian
+
+창백한 드라코니언
+%%%%
+#ko-verified: 0.35.0
+pandemonium lord
+
+판데모니움 군주
+%%%%
+#ko-verified: 0.35.0
+parghit
+
+파르기트
+%%%%
+#ko-verified: 0.35.0
+pargi
+
+파르기
+%%%%
+#ko-verified: 0.35.0
+peacekeeper
+
+평화 유지자
+%%%%
+#ko-verified: 0.35.0
+pearl dragon
+
+진주 드래곤
+%%%%
+#ko-verified: 0.35.0
+petrified flower
+
+석화된 꽃
+%%%%
+#ko-verified: 0.35.0
+phalanx beetle
+
+방진 딱정벌레
+%%%%
+#ko-verified: 0.35.0
+phantasmal warrior
+
+환영 전사
+%%%%
+#ko-verified: 0.35.0
+phantom
+
+팬텀
+%%%%
+#ko-verified: 0.35.0
+pharaoh ant
+
+파라오개미
+%%%%
+#ko-verified: 0.35.0
+pikel
+
+피켈
+%%%%
+#ko-verified: 0.35.0
+pile of debris
+
+잔해 더미
+%%%%
+#ko-verified: 0.35.0
+pile of flesh
+
+살덩이 더미
+%%%%
+#ko-verified: 0.35.0
+pillar of rime
+
+서리 기둥
+%%%%
+#ko-verified: 0.35.0
+pillar of salt
+
+소금 기둥
+%%%%
+#ko-verified: 0.35.0
+plant
+
+식물
+%%%%
+#ko-verified: 0.35.0
+platinum paragon
+
+백금 모범자
+%%%%
+#ko-verified: 0.35.0
+player ghost
+
+플레이어 유령
+%%%%
+#ko-verified: 0.35.0
+player illusion
+
+플레이어 환영
+%%%%
+#ko-verified: 0.35.0
+shadow
+
+그림자
+%%%%
+#ko-verified: 0.35.0
+player
+
+플레이어
+%%%%
+#ko-verified: 0.35.0
+polar bear
+
+북극곰
+%%%%
+#ko-verified: 0.35.0
+poltergeist
+
+폴터가이스트
+%%%%
+#ko-verified: 0.35.0
+polterguardian
+
+폴터가디언
+%%%%
+#ko-verified: 0.35.0
+polyphemus
+
+폴리페모스
+%%%%
+#ko-verified: 0.35.0
+prince ribbit
+
+리빗 왕자
+%%%%
+#ko-verified: 0.35.0
+profane servitor
+
+불경한 종복
+%%%%
+#ko-verified: 0.35.0
+program bug
+
+프로그램 버그
+%%%%
+#ko-verified: 0.35.0
+protean progenitor
+
+변화무쌍한 시조
+%%%%
+#ko-verified: 0.35.0
+purple draconian
+
+보라 드라코니언
+%%%%
+#ko-verified: 0.35.0
+putrid mouth
+
+썩은 아가리
+%%%%
+#ko-verified: 0.35.0
+queen bee
+
+여왕벌
+%%%%
+#ko-verified: 0.35.0
+quicksilver dragon
+
+수은 드래곤
+%%%%
+#ko-verified: 0.35.0
+quicksilver elemental
+
+수은 정령
+%%%%
+#ko-verified: 0.35.0
+quokka
+
+쿼카
+%%%%
+#ko-verified: 0.35.0
+radroach
+
+방사능 바퀴벌레
+%%%%
+#ko-verified: 0.35.0
+ragged hierophant
+
+누더기 사제왕
+%%%%
+#ko-verified: 0.35.0
+raiju
+
+라이주
+%%%%
+#ko-verified: 0.35.0
+rakshasa
+
+락샤사
+%%%%
+#ko-verified: 0.35.0
+rat
+
+쥐
+%%%%
+#ko-verified: 0.35.0
+raven
+
+까마귀
+%%%%
+#ko-verified: 0.35.0
+reaper
+
+사신
+%%%%
+#ko-verified: 0.35.0
+red devil
+
+붉은 악마
+%%%%
+#ko-verified: 0.35.0
+red draconian
+
+붉은 드라코니언
+%%%%
+#ko-verified: 0.35.0
+redback
+
+붉은등거미
+%%%%
+#ko-verified: 0.35.0
+rending blade
+
+찢어발기는 칼날
+%%%%
+#ko-verified: 0.35.0
+revenant soulmonger
+
+레버넌트 영혼 상인
+%%%%
+#ko-verified: 0.35.0
+revenant
+
+레버넌트
+%%%%
+#ko-verified: 0.35.0
+ribbon worm
+
+끈벌레
+%%%%
+#ko-verified: 0.35.0
+rime drake
+
+서리 드레이크
+%%%%
+#ko-verified: 0.35.0
+river rat
+
+강쥐
+%%%%
+#ko-verified: 0.35.0
+roaming sludgefish
+
+떠도는 오물고기
+%%%%
+#ko-verified: 0.35.0
+robin
+
+로빈
+%%%%
+#ko-verified: 0.35.0
+rock fish
+
+바위고기
+%%%%
+#ko-verified: 0.35.0
+rockslime
+
+바위 점액
+%%%%
+#ko-verified: 0.35.0
+roxanne
+
+록산느
+%%%%
+#ko-verified: 0.35.0
+royal jelly
+
+로열 젤리
+%%%%
+#ko-verified: 0.35.0
+royal mummy
+
+왕족 미라
+%%%%
+#ko-verified: 0.35.0
+rupert
+
+루퍼트
+%%%%
+#ko-verified: 0.35.0
+rust devil
+
+녹 악마
+%%%%
+#ko-verified: 0.35.0
+rusted inspector
+
+녹슨 감독관
+%%%%
+#ko-verified: 0.35.0
+sacred lotus
+
+신성한 연꽃
+%%%%
+#ko-verified: 0.35.0
+saint roka
+
+성 로카
+%%%%
+#ko-verified: 0.35.0
+salamander mystic
+
+샐러맨더 신비술사
+%%%%
+#ko-verified: 0.35.0
+salamander tyrant
+
+샐러맨더 폭군
+%%%%
+#ko-verified: 0.35.0
+salamander
+
+샐러맨더
+%%%%
+#ko-verified: 0.35.0
+saltling
+
+소금아이
+%%%%
+#ko-verified: 0.35.0
+satyr
+
+사티로스
+%%%%
+#ko-verified: 0.35.0
+scorpion
+
+전갈
+%%%%
+#ko-verified: 0.35.0
+scrapshell chimera
+
+고철껍질 키메라
+%%%%
+#ko-verified: 0.35.0
+screaming refraction
+
+비명 지르는 굴절체
+%%%%
+#ko-verified: 0.35.0
+scrub nettle
+
+관목 쐐기풀
+%%%%
+#ko-verified: 0.35.0
+sea snake
+
+바다뱀
+%%%%
+#ko-verified: 0.35.0
+searing wretch
+
+타오르는 비참자
+%%%%
+#ko-verified: 0.35.0
+seismosaurus egg
+
+세이스모사우루스 알
+%%%%
+#ko-verified: 0.35.0
+seismosaurus
+
+세이스모사우루스
+%%%%
+#ko-verified: 0.35.0
+easy sensed monster
+
+감지된 약한 몬스터
+%%%%
+#ko-verified: 0.35.0
+friendly sensed monster
+
+감지된 아군 몬스터
+%%%%
+#ko-verified: 0.35.0
+nasty sensed monster
+
+감지된 위험한 몬스터
+%%%%
+#ko-verified: 0.35.0
+tough sensed monster
+
+감지된 강한 몬스터
+%%%%
+#ko-verified: 0.35.0
+trivial sensed monster
+
+감지된 하찮은 몬스터
+%%%%
+#ko-verified: 0.35.0
+sensed monster
+
+감지된 몬스터
+%%%%
+#ko-verified: 0.35.0
+seraph
+
+세라핌
+%%%%
+#ko-verified: 0.35.0
+serpent of hell
+
+지옥의 뱀
+%%%%
+#ko-verified: 0.35.0
+servant of whispers
+
+속삭임의 종
+%%%%
+#ko-verified: 0.35.0
+sewage sovereign
+
+오물의 군주
+%%%%
+#ko-verified: 0.35.0
+shadow demon
+
+그림자 악마
+%%%%
+#ko-verified: 0.35.0
+shadow dragon
+
+그림자 드래곤
+%%%%
+#ko-verified: 0.35.0
+shadow imp
+
+그림자 임프
+%%%%
+#ko-verified: 0.35.0
+shadow prism
+
+그림자 프리즘
+%%%%
+#ko-verified: 0.35.0
+shadow puppet
+
+그림자 인형
+%%%%
+#ko-verified: 0.35.0
+shadow turret
+
+그림자 포탑
+%%%%
+#ko-verified: 0.35.0
+shadow wraith
+
+그림자 망령
+%%%%
+#ko-verified: 0.35.0
+shadowghast
+
+그림자 구울
+%%%%
+#ko-verified: 0.35.0
+shambling mangrove
+
+비틀대는 맹그로브
+%%%%
+#ko-verified: 0.35.0
+shapeshifter
+
+변신체
+%%%%
+#ko-verified: 0.35.0
+shard shrike
+
+파편 때까치
+%%%%
+#ko-verified: 0.35.0
+shining eye
+
+빛나는 눈
+%%%%
+#ko-verified: 0.35.0
+shock serpent
+
+전격 뱀
+%%%%
+#ko-verified: 0.35.0
+shooting star
+
+별똥별
+%%%%
+#ko-verified: 0.35.0
+sickly merfolk siren
+
+병약한 머포크 세이렌
+%%%%
+#ko-verified: 0.35.0
+sigmund
+
+지그문트
+%%%%
+#ko-verified: 0.35.0
+silent spectre
+
+침묵의 망령
+%%%%
+#ko-verified: 0.35.0
+simulacrum
+
+얼음 분신
+%%%%
+#ko-verified: 0.35.0
+sin beast
+
+죄악의 짐승
+%%%%
+#ko-verified: 0.35.0
+sixfirhy
+
+식스퍼히
+%%%%
+#ko-verified: 0.35.0
+skeletal warrior
+
+해골 전사
+%%%%
+#ko-verified: 0.35.0
+sky beast
+
+하늘 짐승
+%%%%
+#ko-verified: 0.35.0
+skyshark
+
+하늘상어
+%%%%
+#ko-verified: 0.35.0
+sleepcap
+
+잠버섯
+%%%%
+#ko-verified: 0.35.0
+slime creature
+
+점액 생물
+%%%%
+#ko-verified: 0.35.0
+slymdra
+
+슬라임드라
+%%%%
+#ko-verified: 0.35.0
+smoke demon
+
+연기 악마
+%%%%
+#ko-verified: 0.35.0
+snake
+
+뱀
+%%%%
+#ko-verified: 0.35.0
+snaplasher vine segment
+
+물어채찍 덩굴 마디
+%%%%
+#ko-verified: 0.35.0
+snaplasher vine
+
+물어채찍 덩굴
+%%%%
+#ko-verified: 0.35.0
+snapping turtle
+
+늑대거북
+%%%%
+#ko-verified: 0.35.0
+snorg
+
+스노르그
+%%%%
+#ko-verified: 0.35.0
+sojobo
+
+소조보
+%%%%
+#ko-verified: 0.35.0
+solar ember
+
+태양 불씨
+%%%%
+#ko-verified: 0.35.0
+sonja
+
+소냐
+%%%%
+#ko-verified: 0.35.0
+soul eater
+
+영혼 포식자
+%%%%
+#ko-verified: 0.35.0
+soul wisp
+
+영혼 도깨비불
+%%%%
+#ko-verified: 0.35.0
+spark wasp
+
+불꽃 말벌
+%%%%
+#ko-verified: 0.35.0
+spatial maelstrom
+
+공간 대소용돌이
+%%%%
+#ko-verified: 0.35.0
+spatial vortex
+
+공간 소용돌이
+%%%%
+#ko-verified: 0.35.0
+spectator
+
+구경꾼
+%%%%
+#ko-verified: 0.35.0
+spectral thing
+
+유령 같은 존재
+%%%%
+#ko-verified: 0.35.0
+spectral weapon
+
+유령 무기
+%%%%
+#ko-verified: 0.35.0
+spellspark servitor
+
+주문불꽃 종복
+%%%%
+#ko-verified: 0.35.0
+sphinx marauder
+
+스핑크스 약탈자
+%%%%
+#ko-verified: 0.35.0
+sphinx
+
+스핑크스
+%%%%
+#ko-verified: 0.35.0
+spider
+
+거미
+%%%%
+#ko-verified: 0.35.0
+splinterfrost barricade
+
+서리파편 방벽
+%%%%
+#ko-verified: 0.35.0
+spriggan air mage
+
+스프리건 대기 마법사
+%%%%
+#ko-verified: 0.35.0
+spriggan berserker
+
+스프리건 광전사
+%%%%
+#ko-verified: 0.35.0
+spriggan defender
+
+스프리건 수비병
+%%%%
+#ko-verified: 0.35.0
+spriggan druid
+
+스프리건 드루이드
+%%%%
+#ko-verified: 0.35.0
+spriggan rider
+
+스프리건 기수
+%%%%
+#ko-verified: 0.35.0
+spriggan
+
+스프리건
+%%%%
+#ko-verified: 0.35.0
+sprozz
+
+스프로즈
+%%%%
+#ko-verified: 0.35.0
+stack of scrap
+
+고철 더미
+%%%%
+#ko-verified: 0.35.0
+star jelly
+
+별 젤리
+%%%%
+#ko-verified: 0.35.0
+starcursed mass
+
+별의 저주를 받은 덩어리
+%%%%
+#ko-verified: 0.35.0
+starflower
+
+별꽃
+%%%%
+#ko-verified: 0.35.0
+starspawn tentacle segment
+
+별의 자손 촉수 마디
+%%%%
+#ko-verified: 0.35.0
+starspawn tentacle
+
+별의 자손 촉수
+%%%%
+#ko-verified: 0.35.0
+statue
+
+조각상
+%%%%
+#ko-verified: 0.35.0
+steam dragon
+
+증기 드래곤
+%%%%
+#ko-verified: 0.35.0
+steelbarb worm
+
+강철가시 벌레
+%%%%
+#ko-verified: 0.35.0
+stoker
+
+화부
+%%%%
+#ko-verified: 0.35.0
+stone giant
+
+바위 거인
+%%%%
+#ko-verified: 0.35.0
+storm dragon
+
+폭풍 드래곤
+%%%%
+#ko-verified: 0.35.0
+strange machine
+
+이상한 기계
+%%%%
+#ko-verified: 0.35.0
+sun demon
+
+태양 악마
+%%%%
+#ko-verified: 0.35.0
+sun moth
+
+태양 나방
+%%%%
+#ko-verified: 0.35.0
+swamp dragon
+
+늪 드래곤
+%%%%
+#ko-verified: 0.35.0
+swamp drake
+
+늪 드레이크
+%%%%
+#ko-verified: 0.35.0
+swamp worm
+
+늪 벌레
+%%%%
+#ko-verified: 0.35.0
+tainted leviathan
+
+오염된 리바이어던
+%%%%
+#ko-verified: 0.35.0
+tarantella
+
+타란텔라
+%%%%
+#ko-verified: 0.35.0
+telencephalon
+
+종뇌
+%%%%
+#ko-verified: 0.35.0
+tengu conjurer
+
+텐구 파괴술사
+%%%%
+#ko-verified: 0.35.0
+tengu reaver
+
+텐구 약탈자
+%%%%
+#ko-verified: 0.35.0
+tengu warrior
+
+텐구 전사
+%%%%
+#ko-verified: 0.35.0
+tengu
+
+텐구
+%%%%
+#ko-verified: 0.35.0
+tentacled monstrosity
+
+촉수 괴물
+%%%%
+#ko-verified: 0.35.0
+tentacled starspawn
+
+촉수 달린 별의 자손
+%%%%
+#ko-verified: 0.35.0
+terence
+
+테런스
+%%%%
+#ko-verified: 0.35.0
+thermic dynamo
+
+열 발전기
+%%%%
+#ko-verified: 0.35.0
+thorn hunter
+
+가시 사냥꾼
+%%%%
+#ko-verified: 0.35.0
+thrashing horror
+
+몸부림치는 공포
+%%%%
+#ko-verified: 0.35.0
+tiamat
+
+티아마트
+%%%%
+#ko-verified: 0.35.0
+titan
+
+티탄
+%%%%
+#ko-verified: 0.35.0
+toadstool
+
+독버섯
+%%%%
+#ko-verified: 0.35.0
+toenail golem
+
+발톱 골렘
+%%%%
+#ko-verified: 0.35.0
+tormentor
+
+고문자
+%%%%
+#ko-verified: 0.35.0
+torpor snail
+
+무기력 달팽이
+%%%%
+#ko-verified: 0.35.0
+training dummy
+
+훈련용 허수아비
+%%%%
+#ko-verified: 0.35.0
+troll
+
+트롤
+%%%%
+#ko-verified: 0.35.0
+twister
+
+회오리바람
+%%%%
+#ko-verified: 0.35.0
+two-headed ogre
+
+머리 둘 달린 오거
+%%%%
+#ko-verified: 0.35.0
+tyrant leech
+
+폭군 거머리
+%%%%
+#ko-verified: 0.35.0
+tzitzimitl
+
+치치미틀
+%%%%
+#ko-verified: 0.35.0
+ufetubus
+
+우페투부스
+%%%%
+#ko-verified: 0.35.0
+ugly thing
+
+흉측한 것
+%%%%
+#ko-verified: 0.35.0
+undertaker
+
+장의사
+%%%%
+#ko-verified: 0.35.0
+undying armoury
+
+불멸의 무기고
+%%%%
+#ko-verified: 0.35.0
+unseen horror
+
+보이지 않는 공포
+%%%%
+#ko-verified: 0.35.0
+urug
+
+우루그
+%%%%
+#ko-verified: 0.35.0
+ushabti
+
+우샤브티
+%%%%
+#ko-verified: 0.35.0
+vampire bat
+
+흡혈박쥐
+%%%%
+#ko-verified: 0.35.0
+vampire bloodprince
+
+뱀파이어 피의 군주
+%%%%
+#ko-verified: 0.35.0
+vampire knight
+
+뱀파이어 기사
+%%%%
+#ko-verified: 0.35.0
+vampire mage
+
+뱀파이어 마법사
+%%%%
+#ko-verified: 0.35.0
+vampire mosquito
+
+흡혈 모기
+%%%%
+#ko-verified: 0.35.0
+vampire
+
+뱀파이어
+%%%%
+#ko-verified: 0.35.0
+vashnia
+
+바슈니아
+%%%%
+#ko-verified: 0.35.0
+vault guard
+
+금고 경비병
+%%%%
+#ko-verified: 0.35.0
+vault sentinel
+
+금고 파수꾼
+%%%%
+#ko-verified: 0.35.0
+vault warden
+
+금고 간수장
+%%%%
+#ko-verified: 0.35.0
+very ugly thing
+
+아주 흉측한 것
+%%%%
+#ko-verified: 0.35.0
+vine stalker
+
+덩굴 추적자
+%%%%
+#ko-verified: 0.35.0
+void ooze
+
+공허 점액
+%%%%
+#ko-verified: 0.35.0
+vv
+
+브브
+%%%%
+#ko-verified: 0.35.0
+walking alembic
+
+걸어 다니는 증류기
+%%%%
+#ko-verified: 0.35.0
+walking tome
+
+걸어 다니는 마도서
+%%%%
+#ko-verified: 0.35.0
+wandering mushroom
+
+떠도는 버섯
+%%%%
+#ko-verified: 0.35.0
+war gargoyle
+
+전쟁 가고일
+%%%%
+#ko-verified: 0.35.0
+warg
+
+와르그
+%%%%
+#ko-verified: 0.35.0
+water elemental
+
+물 정령
+%%%%
+#ko-verified: 0.35.0
+water moccasin
+
+늪살무사
+%%%%
+#ko-verified: 0.35.0
+water nymph
+
+물의 님프
+%%%%
+#ko-verified: 0.35.0
+weeping skull
+
+흐느끼는 해골
+%%%%
+#ko-verified: 0.35.0
+wendigo
+
+웬디고
+%%%%
+#ko-verified: 0.35.0
+white draconian
+
+흰 드라코니언
+%%%%
+#ko-verified: 0.35.0
+white imp
+
+흰 임프
+%%%%
+#ko-verified: 0.35.0
+wight
+
+와이트
+%%%%
+#ko-verified: 0.35.0
+wiglaf
+
+위글라프
+%%%%
+#ko-verified: 0.35.0
+will-o-the-wisp
+
+도깨비불
+%%%%
+#ko-verified: 0.35.0
+wind drake
+
+바람 드레이크
+%%%%
+#ko-verified: 0.35.0
+withered plant
+
+시든 식물
+%%%%
+#ko-verified: 0.35.0
+wolf spider
+
+늑대거미
+%%%%
+#ko-verified: 0.35.0
+wolf
+
+늑대
+%%%%
+#ko-verified: 0.35.0
+worldbinder
+
+세계 결박자
+%%%%
+#ko-verified: 0.35.0
+wraith
+
+망령
+%%%%
+#ko-verified: 0.35.0
+wretched star
+
+비참한 별
+%%%%
+#ko-verified: 0.35.0
+wyrmhole
+
+웜홀
+%%%%
+#ko-verified: 0.35.0
+wyvern
+
+와이번
+%%%%
+#ko-verified: 0.35.0
+xak'krixis
+
+작크릭시스
+%%%%
+#ko-verified: 0.35.0
+xtahua
+
+크타우아
+%%%%
+#ko-verified: 0.35.0
+yak
+
+야크
+%%%%
+#ko-verified: 0.35.0
+yaktaur captain
+
+야크타우르 대장
+%%%%
+#ko-verified: 0.35.0
+yaktaur
+
+야크타우르
+%%%%
+#ko-verified: 0.35.0
+yellow draconian
+
+노란 드라코니언
+%%%%
+#ko-verified: 0.35.0
+ynoxinul
+
+이녹시눌
+%%%%
+#ko-verified: 0.35.0
+zenata
+
+제나타
+%%%%
+#ko-verified: 0.35.0
+zombie
+
+좀비
+%%%%
+#ko-verified: 0.35.0
+zykzyl
+
+지크질
+%%%%

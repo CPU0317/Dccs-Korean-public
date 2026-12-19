@@ -35,18 +35,26 @@ TOKEN_WAIVERS = ROOT / "tools" / "token_waivers.txt"
 
 
 def load_forbidden():
-    """Parse '| English | 한국어 | 금지 표현 |' rows of the glossary."""
+    """Parse rows of tables headed '| English | 한국어 | 금지 표현 | ... |'."""
     rules = []
     if not GLOSSARY.exists():
         return rules
+    in_table = False
     for line in GLOSSARY.read_text(encoding="utf-8").splitlines():
+        if not line.strip().startswith("|"):
+            in_table = False
+            continue
         cells = [c.strip() for c in line.strip().strip("|").split("|")]
-        if len(cells) >= 3 and cells[2] and cells[0] not in ("English", "---") \
-                and not cells[0].startswith("-"):
-            for bad in re.split(r"[,/]", cells[2]):
-                bad = bad.strip().strip("`")
-                if bad and bad != "-":
-                    rules.append((cells[0], cells[1], bad))
+        if cells[:3] == ["English", "한국어", "금지 표현"]:
+            in_table = True
+            continue
+        if not in_table or len(cells) < 3 or set(cells[0]) <= set("-: "):
+            continue
+        for bad in re.split(r"[,/]", cells[2]):
+            bad = bad.strip().strip("`")
+            if bad and bad != "-":
+                # must start a word: "볼트" must not match inside "코볼트"
+                rules.append((cells[0], cells[1], re.compile(r"(?<![가-힣])" + re.escape(bad))))
     return rules
 
 
@@ -106,8 +114,9 @@ def main() -> int:
                 if hangul_ratio(e.value) < 0.5 and src.strip():
                     warnings.append(f"W1 {where}: looks untranslated")
                 for en_term, ko_term, bad in forbidden:
-                    if bad in e.value:
-                        warnings.append(f"W2 {where}: '{bad}' -> use '{ko_term}' ({en_term})")
+                    m = bad.search(e.value)
+                    if m:
+                        warnings.append(f"W2 {where}: '{m.group(0)}' -> use '{ko_term}' ({en_term})")
 
     for w in warnings:
         print("warning:", w)

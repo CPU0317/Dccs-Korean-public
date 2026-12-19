@@ -1,0 +1,2067 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/nouns-spells.txt
+%%%%
+#ko-verified: 0.35.0
+cause fear
+
+공포 유발
+%%%%
+#ko-verified: 0.35.0
+magic dart
+
+마법 화살
+%%%%
+#ko-verified: 0.35.0
+fireball
+
+화염구
+%%%%
+#ko-verified: 0.35.0
+apportation
+
+물체 끌어오기
+%%%%
+#ko-verified: 0.35.0
+volatile blastmotes
+
+불안정한 폭발 입자
+%%%%
+#ko-verified: 0.35.0
+dig
+
+굴착
+%%%%
+#ko-verified: 0.35.0
+bolt of fire
+
+화염 탄
+%%%%
+#ko-verified: 0.35.0
+bolt of cold
+
+냉기 탄
+%%%%
+#ko-verified: 0.35.0
+lightning bolt
+
+번개 화살
+%%%%
+#ko-verified: 0.35.0
+arcjolt
+
+아크 충격
+%%%%
+#ko-verified: 0.35.0
+plasma beam
+
+플라스마 광선
+%%%%
+#ko-verified: 0.35.0
+permafrost eruption
+
+영구동토 분출
+%%%%
+#ko-verified: 0.35.0
+blinkbolt
+
+점멸 번개
+%%%%
+#ko-verified: 0.35.0
+vhi's electric charge
+
+비의 전격 돌진
+%%%%
+#ko-verified: 0.35.0
+vhi's electrolunge
+
+비의 전격 찌르기
+%%%%
+#ko-verified: 0.35.0
+bolt of magma
+
+마그마 탄
+%%%%
+#ko-verified: 0.35.0
+polymorph
+
+변형
+%%%%
+#ko-verified: 0.35.0
+slow
+
+감속
+%%%%
+#ko-verified: 0.35.0
+haste
+
+가속
+%%%%
+#ko-verified: 0.35.0
+petrify
+
+석화
+%%%%
+#ko-verified: 0.35.0
+confuse
+
+혼란
+%%%%
+#ko-verified: 0.35.0
+invisibility
+
+투명화
+%%%%
+#ko-verified: 0.35.0
+throw flame
+
+불꽃 던지기
+%%%%
+#ko-verified: 0.35.0
+throw frost
+
+서리 던지기
+%%%%
+#ko-verified: 0.35.0
+disjunction
+
+분리
+%%%%
+#ko-verified: 0.35.0
+freezing cloud
+
+빙결 구름
+%%%%
+#ko-verified: 0.35.0
+freezing gust
+
+얼어붙는 돌풍
+%%%%
+#ko-verified: 0.35.0
+mephitic cloud
+
+악취 구름
+%%%%
+#ko-verified: 0.35.0
+venom bolt
+
+맹독 탄
+%%%%
+#ko-verified: 0.35.0
+olgreb's toxic radiance
+
+올그렙의 독성 방사
+%%%%
+#ko-verified: 0.35.0
+teleport other
+
+대상 순간이동
+%%%%
+#ko-verified: 0.35.0
+death's door
+
+죽음의 문턱
+%%%%
+#ko-verified: 0.35.0
+mass confusion
+
+집단 혼란
+%%%%
+#ko-verified: 0.35.0
+smiting
+
+천벌
+%%%%
+#ko-verified: 0.35.0
+summon small mammal
+
+작은 포유류 소환
+%%%%
+#ko-verified: 0.35.0
+abjuration
+
+소환 해제
+%%%%
+#ko-verified: 0.35.0
+bolt of draining
+
+흡수 탄
+%%%%
+#ko-verified: 0.35.0
+lehudib's crystal spear
+
+레후딥의 수정 창
+%%%%
+#ko-verified: 0.35.0
+polar vortex
+
+극지 소용돌이
+%%%%
+#ko-verified: 0.35.0
+poisonous cloud
+
+독구름
+%%%%
+#ko-verified: 0.35.0
+fire storm
+
+화염 폭풍
+%%%%
+#ko-verified: 0.35.0
+call down damnation
+
+저주의 불 내리기
+%%%%
+#ko-verified: 0.35.0
+call down lightning
+
+번개 내리기
+%%%%
+#ko-verified: 0.35.0
+blink
+
+점멸
+%%%%
+#ko-verified: 0.35.0
+blink range
+
+원거리 점멸
+%%%%
+#ko-verified: 0.35.0
+blink away
+
+물러나는 점멸
+%%%%
+#ko-verified: 0.35.0
+blink close
+
+다가가는 점멸
+%%%%
+#ko-verified: 0.35.0
+iskenderun's mystic blast
+
+이스켄데룬의 신비 폭발
+%%%%
+#ko-verified: 0.35.0
+summon horrible things
+
+끔찍한 것들 소환
+%%%%
+#ko-verified: 0.35.0
+malign gateway
+
+사악한 관문
+%%%%
+#ko-verified: 0.35.0
+charm
+
+매혹
+%%%%
+#ko-verified: 0.35.0
+animate dead
+
+시체 되살리기
+%%%%
+#ko-verified: 0.35.0
+pain
+
+고통
+%%%%
+#ko-verified: 0.35.0
+soul splinter
+
+영혼 파편
+%%%%
+#ko-verified: 0.35.0
+vampiric draining
+
+흡혈
+%%%%
+#ko-verified: 0.35.0
+haunt
+
+원한의 출몰
+%%%%
+#ko-verified: 0.35.0
+martyr's knell
+
+순교자의 조종
+%%%%
+#ko-verified: 0.35.0
+borgnjor's revivification
+
+보르그뇨르의 소생
+%%%%
+#ko-verified: 0.35.0
+freeze
+
+빙결
+%%%%
+#ko-verified: 0.35.0
+ozocubu's refrigeration
+
+오조쿠부의 냉각
+%%%%
+#ko-verified: 0.35.0
+sticky flame
+
+들러붙는 불꽃
+%%%%
+#ko-verified: 0.35.0
+summon ice beast
+
+얼음 짐승 소환
+%%%%
+#ko-verified: 0.35.0
+ozocubu's armour
+
+오조쿠부의 갑옷
+%%%%
+#ko-verified: 0.35.0
+call imp
+
+임프 부르기
+%%%%
+#ko-verified: 0.35.0
+deflect missiles
+
+투사체 튕겨내기
+%%%%
+#ko-verified: 0.35.0
+berserker rage
+
+광전사의 분노
+%%%%
+#ko-verified: 0.35.0
+dispel undead
+
+언데드 퇴치
+%%%%
+#ko-verified: 0.35.0
+poison arrow
+
+독화살
+%%%%
+#ko-verified: 0.35.0
+banishment
+
+추방
+%%%%
+#ko-verified: 0.35.0
+sting
+
+독침
+%%%%
+#ko-verified: 0.35.0
+sublimation of blood
+
+피의 승화
+%%%%
+#ko-verified: 0.35.0
+tukima's dance
+
+투키마의 춤
+%%%%
+#ko-verified: 0.35.0
+summon demon
+
+악마 소환
+%%%%
+#ko-verified: 0.35.0
+summon greater demon
+
+상급 악마 소환
+%%%%
+#ko-verified: 0.35.0
+cigotuvi's putrefaction
+
+시고투비의 부패
+%%%%
+#ko-verified: 0.35.0
+iron shot
+
+강철 탄
+%%%%
+#ko-verified: 0.35.0
+bombard
+
+포격
+%%%%
+#ko-verified: 0.35.0
+stone arrow
+
+돌 화살
+%%%%
+#ko-verified: 0.35.0
+shock
+
+전격
+%%%%
+#ko-verified: 0.35.0
+swiftness
+
+신속
+%%%%
+#ko-verified: 0.35.0
+debugging ray
+
+디버깅 광선
+%%%%
+#ko-verified: 0.35.0
+agonising touch
+
+고뇌의 손길
+%%%%
+#ko-verified: 0.35.0
+curse of agony
+
+고뇌의 저주
+%%%%
+#ko-verified: 0.35.0
+mindburst
+
+정신 파열
+%%%%
+#ko-verified: 0.35.0
+death channel
+
+죽음의 통로
+%%%%
+#ko-verified: 0.35.0
+symbol of torment
+
+고통의 상징
+%%%%
+#ko-verified: 0.35.0
+siphon essence
+
+정수 흡수
+%%%%
+#ko-verified: 0.35.0
+throw icicle
+
+고드름 던지기
+%%%%
+#ko-verified: 0.35.0
+airstrike
+
+공습
+%%%%
+#ko-verified: 0.35.0
+momentum strike
+
+관성 타격
+%%%%
+#ko-verified: 0.35.0
+shadow creatures
+
+그림자 생물
+%%%%
+#ko-verified: 0.35.0
+confusing touch
+
+혼란의 손길
+%%%%
+#ko-verified: 0.35.0
+passwall
+
+벽 통과
+%%%%
+#ko-verified: 0.35.0
+ignite poison
+
+독 점화
+%%%%
+#ko-verified: 0.35.0
+call canine familiar
+
+개 사역마 부르기
+%%%%
+#ko-verified: 0.35.0
+summon dragon
+
+드래곤 소환
+%%%%
+#ko-verified: 0.35.0
+ensorcelled hibernation
+
+마법의 동면
+%%%%
+#ko-verified: 0.35.0
+metabolic englaciation
+
+대사 빙결
+%%%%
+#ko-verified: 0.35.0
+silence
+
+침묵
+%%%%
+#ko-verified: 0.35.0
+shatter
+
+분쇄
+%%%%
+#ko-verified: 0.35.0
+dispersal
+
+분산
+%%%%
+#ko-verified: 0.35.0
+static discharge
+
+정전기 방출
+%%%%
+#ko-verified: 0.35.0
+corona
+
+코로나
+%%%%
+#ko-verified: 0.35.0
+alistair's intoxication
+
+앨리스터의 중독
+%%%%
+#ko-verified: 0.35.0
+lee's rapid deconstruction
+
+리의 급속 분해
+%%%%
+#ko-verified: 0.35.0
+sandblast
+
+모래 분사
+%%%%
+#ko-verified: 0.35.0
+sculpt simulacrum
+
+얼음 분신 조형
+%%%%
+#ko-verified: 0.35.0
+conjure ball lightning
+
+구전광 생성
+%%%%
+#ko-verified: 0.35.0
+chain lightning
+
+연쇄 번개
+%%%%
+#ko-verified: 0.35.0
+portal projectile
+
+차원문 투사
+%%%%
+#ko-verified: 0.35.0
+monstrous menagerie
+
+괴물 동물원
+%%%%
+#ko-verified: 0.35.0
+paralyse
+
+마비
+%%%%
+#ko-verified: 0.35.0
+minor healing
+
+가벼운 치유
+%%%%
+#ko-verified: 0.35.0
+major healing
+
+강력한 치유
+%%%%
+#ko-verified: 0.35.0
+woodweal
+
+숲의 치유
+%%%%
+#ko-verified: 0.35.0
+hurl damnation
+
+지옥불 던지기
+%%%%
+#ko-verified: 0.35.0
+brain bite
+
+뇌 깨물기
+%%%%
+#ko-verified: 0.35.0
+noxious cloud
+
+유독 구름
+%%%%
+#ko-verified: 0.35.0
+steam ball
+
+증기 구체
+%%%%
+#ko-verified: 0.35.0
+ufetubi swarm
+
+우페투비 무리
+%%%%
+#ko-verified: 0.35.0
+summon sin beast
+
+죄악의 짐승 소환
+%%%%
+#ko-verified: 0.35.0
+bolt of devastation
+
+파멸의 탄
+%%%%
+#ko-verified: 0.35.0
+spit poison
+
+독 뱉기
+%%%%
+#ko-verified: 0.35.0
+summon undead
+
+언데드 소환
+%%%%
+#ko-verified: 0.35.0
+cantrip
+
+잔재주
+%%%%
+#ko-verified: 0.35.0
+quicksilver bolt
+
+수은 탄
+%%%%
+#ko-verified: 0.35.0
+metal splinters
+
+금속 파편
+%%%%
+#ko-verified: 0.35.0
+splinterspray
+
+파편 분사
+%%%%
+#ko-verified: 0.35.0
+miasma breath
+
+독기 숨결
+%%%%
+#ko-verified: 0.35.0
+summon drakes
+
+드레이크 소환
+%%%%
+#ko-verified: 0.35.0
+blink other
+
+대상 점멸
+%%%%
+#ko-verified: 0.35.0
+blink other close
+
+대상 끌어당기는 점멸
+%%%%
+#ko-verified: 0.35.0
+summon mushrooms
+
+버섯 소환
+%%%%
+#ko-verified: 0.35.0
+spit acid
+
+산 뱉기
+%%%%
+#ko-verified: 0.35.0
+caustic breath
+
+부식성 숨결
+%%%%
+#ko-verified: 0.35.0
+pyre arrow
+
+장작불 화살
+%%%%
+#ko-verified: 0.35.0
+fire breath
+
+화염 숨결
+%%%%
+#ko-verified: 0.35.0
+searing breath
+
+작열하는 숨결
+%%%%
+#ko-verified: 0.35.0
+chaos breath
+
+혼돈의 숨결
+%%%%
+#ko-verified: 0.35.0
+cold breath
+
+냉기 숨결
+%%%%
+#ko-verified: 0.35.0
+glacial breath
+
+빙하의 숨결
+%%%%
+#ko-verified: 0.35.0
+summon water elementals
+
+물 정령 소환
+%%%%
+#ko-verified: 0.35.0
+porkalator
+
+돼지 변신술
+%%%%
+#ko-verified: 0.35.0
+spawn tentacles
+
+촉수 생성
+%%%%
+#ko-verified: 0.35.0
+summon eyeballs
+
+눈알 소환
+%%%%
+#ko-verified: 0.35.0
+haste other
+
+대상 가속
+%%%%
+#ko-verified: 0.35.0
+touch of paradox
+
+역설의 손길
+%%%%
+#ko-verified: 0.35.0
+summon earth elementals
+
+대지 정령 소환
+%%%%
+#ko-verified: 0.35.0
+summon air elementals
+
+대기 정령 소환
+%%%%
+#ko-verified: 0.35.0
+summon fire elementals
+
+화염 정령 소환
+%%%%
+#ko-verified: 0.35.0
+sleep
+
+수면
+%%%%
+#ko-verified: 0.35.0
+mara summon
+
+마라의 환영 소환
+%%%%
+#ko-verified: 0.35.0
+summon illusion
+
+환영 소환
+%%%%
+#ko-verified: 0.35.0
+primal wave
+
+태고의 파도
+%%%%
+#ko-verified: 0.35.0
+call tide
+
+조류 부르기
+%%%%
+#ko-verified: 0.35.0
+ink cloud
+
+먹물 구름
+%%%%
+#ko-verified: 0.35.0
+might
+
+괴력
+%%%%
+#ko-verified: 0.35.0
+might other
+
+대상 괴력
+%%%%
+#ko-verified: 0.35.0
+awaken forest
+
+숲 깨우기
+%%%%
+#ko-verified: 0.35.0
+druid's call
+
+드루이드의 부름
+%%%%
+#ko-verified: 0.35.0
+brothers in arms
+
+전우
+%%%%
+#ko-verified: 0.35.0
+trog's hand
+
+트로그의 손
+%%%%
+#ko-verified: 0.35.0
+summon mortal champion
+
+필멸의 투사 소환
+%%%%
+#ko-verified: 0.35.0
+vanquished vanguard
+
+패배한 선봉대
+%%%%
+#ko-verified: 0.35.0
+summon holies
+
+성스러운 존재 소환
+%%%%
+#ko-verified: 0.35.0
+heal other
+
+대상 치유
+%%%%
+#ko-verified: 0.35.0
+holy flames
+
+성스러운 불꽃
+%%%%
+#ko-verified: 0.35.0
+holy breath
+
+성스러운 숨결
+%%%%
+#ko-verified: 0.35.0
+injury mirror
+
+상처 반사
+%%%%
+#ko-verified: 0.35.0
+drain life
+
+생명력 흡수
+%%%%
+#ko-verified: 0.35.0
+leda's liquefaction
+
+레다의 액화
+%%%%
+#ko-verified: 0.35.0
+summon hydra
+
+히드라 소환
+%%%%
+#ko-verified: 0.35.0
+mesmerise
+
+홀리기
+%%%%
+#ko-verified: 0.35.0
+hellfire court
+
+지옥불 궁정
+%%%%
+#ko-verified: 0.35.0
+petrifying cloud
+
+석화 구름
+%%%%
+#ko-verified: 0.35.0
+inner flame
+
+내면의 불꽃
+%%%%
+#ko-verified: 0.35.0
+ensnare
+
+옭아매기
+%%%%
+#ko-verified: 0.35.0
+greater ensnare
+
+강력한 옭아매기
+%%%%
+#ko-verified: 0.35.0
+thunderbolt
+
+벼락
+%%%%
+#ko-verified: 0.35.0
+iskenderun's battlesphere
+
+이스켄데룬의 전투 구체
+%%%%
+#ko-verified: 0.35.0
+summon minor demon
+
+하급 악마 소환
+%%%%
+#ko-verified: 0.35.0
+sticks to snakes
+
+막대기를 뱀으로
+%%%%
+#ko-verified: 0.35.0
+malmutate
+
+악성 변이
+%%%%
+#ko-verified: 0.35.0
+gloom
+
+어스름
+%%%%
+#ko-verified: 0.35.0
+beckoning gale
+
+손짓하는 돌풍
+%%%%
+#ko-verified: 0.35.0
+force lance
+
+힘의 창
+%%%%
+#ko-verified: 0.35.0
+sentinel's mark
+
+파수꾼의 표식
+%%%%
+#ko-verified: 0.35.0
+word of recall
+
+귀환의 말
+%%%%
+#ko-verified: 0.35.0
+injury bond
+
+상처 결속
+%%%%
+#ko-verified: 0.35.0
+spectral cloud
+
+유령 구름
+%%%%
+#ko-verified: 0.35.0
+ghostly fireball
+
+유령 화염구
+%%%%
+#ko-verified: 0.35.0
+call lost souls
+
+길 잃은 영혼 부르기
+%%%%
+#ko-verified: 0.35.0
+dimension anchor
+
+차원 닻
+%%%%
+#ko-verified: 0.35.0
+blink allies encircling
+
+아군 포위 점멸
+%%%%
+#ko-verified: 0.35.0
+awaken vines
+
+덩굴 깨우기
+%%%%
+#ko-verified: 0.35.0
+volley of thorns
+
+가시 일제 사격
+%%%%
+#ko-verified: 0.35.0
+cage of brambles
+
+가시덤불 감옥
+%%%%
+#ko-verified: 0.35.0
+waterstrike
+
+물의 일격
+%%%%
+#ko-verified: 0.35.0
+wind blast
+
+돌풍 폭발
+%%%%
+#ko-verified: 0.35.0
+strip willpower
+
+의지력 박탈
+%%%%
+#ko-verified: 0.35.0
+fugue of the fallen
+
+전사자의 둔주곡
+%%%%
+#ko-verified: 0.35.0
+summon vermin
+
+해충 소환
+%%%%
+#ko-verified: 0.35.0
+malign offering
+
+사악한 공물
+%%%%
+#ko-verified: 0.35.0
+searing ray
+
+작열 광선
+%%%%
+#ko-verified: 0.35.0
+discord
+
+불화
+%%%%
+#ko-verified: 0.35.0
+invisibility other
+
+대상 투명화
+%%%%
+#ko-verified: 0.35.0
+virulence
+
+독성 강화
+%%%%
+#ko-verified: 0.35.0
+orb of electricity
+
+전기 구체
+%%%%
+#ko-verified: 0.35.0
+flash freeze
+
+순간 빙결
+%%%%
+#ko-verified: 0.35.0
+creeping frost
+
+번지는 서리
+%%%%
+#ko-verified: 0.35.0
+legendary destruction
+
+전설적 파괴
+%%%%
+#ko-verified: 0.35.0
+forceful invitation
+
+강제 초대
+%%%%
+#ko-verified: 0.35.0
+plane rend
+
+차원 찢기
+%%%%
+#ko-verified: 0.35.0
+chain of chaos
+
+혼돈의 사슬
+%%%%
+#ko-verified: 0.35.0
+call of chaos
+
+혼돈의 부름
+%%%%
+#ko-verified: 0.35.0
+sign of ruin
+
+파멸의 징조
+%%%%
+#ko-verified: 0.35.0
+sap magic
+
+마력 고갈
+%%%%
+#ko-verified: 0.35.0
+major destruction
+
+대파괴
+%%%%
+#ko-verified: 0.35.0
+blink allies away
+
+아군 후퇴 점멸
+%%%%
+#ko-verified: 0.35.0
+summon forest
+
+숲 소환
+%%%%
+#ko-verified: 0.35.0
+forge lightning spire
+
+번개 첨탑 주조
+%%%%
+#ko-verified: 0.35.0
+forge blazeheart golem
+
+불꽃심장 골렘 주조
+%%%%
+#ko-verified: 0.35.0
+rebounding blaze
+
+튕기는 불길
+%%%%
+#ko-verified: 0.35.0
+rebounding chill
+
+튕기는 냉기
+%%%%
+#ko-verified: 0.35.0
+glaciate
+
+빙하화
+%%%%
+#ko-verified: 0.35.0
+dragon's call
+
+드래곤의 부름
+%%%%
+#ko-verified: 0.35.0
+summon mana viper
+
+마나 독사 소환
+%%%%
+#ko-verified: 0.35.0
+diminish spells
+
+주문 약화
+%%%%
+#ko-verified: 0.35.0
+corrosive bolt
+
+부식 탄
+%%%%
+#ko-verified: 0.35.0
+bolt of light
+
+빛의 탄
+%%%%
+#ko-verified: 0.35.0
+bolt of antimagic
+
+반마법 탄
+%%%%
+#ko-verified: 0.35.0
+bolt of flesh
+
+살덩이 탄
+%%%%
+#ko-verified: 0.35.0
+awaken flesh
+
+살덩이 깨우기
+%%%%
+#ko-verified: 0.35.0
+gehenna serpent of hell breath
+
+게헨나 지옥 뱀의 숨결
+%%%%
+#ko-verified: 0.35.0
+cocytus serpent of hell breath
+
+코키투스 지옥 뱀의 숨결
+%%%%
+#ko-verified: 0.35.0
+dis serpent of hell breath
+
+디스 지옥 뱀의 숨결
+%%%%
+#ko-verified: 0.35.0
+tartarus serpent of hell breath
+
+타르타로스 지옥 뱀의 숨결
+%%%%
+#ko-verified: 0.35.0
+summon emperor scorpions
+
+황제 전갈 소환
+%%%%
+#ko-verified: 0.35.0
+irradiate
+
+방사
+%%%%
+#ko-verified: 0.35.0
+spit lava
+
+용암 뱉기
+%%%%
+#ko-verified: 0.35.0
+electrical bolt
+
+전기 탄
+%%%%
+#ko-verified: 0.35.0
+flaming cloud
+
+불타는 구름
+%%%%
+#ko-verified: 0.35.0
+throw barbs
+
+가시 던지기
+%%%%
+#ko-verified: 0.35.0
+battlecry
+
+전투 함성
+%%%%
+#ko-verified: 0.35.0
+warning cry
+
+경고의 외침
+%%%%
+#ko-verified: 0.35.0
+hunting call
+
+사냥의 부름
+%%%%
+#ko-verified: 0.35.0
+funeral dirge
+
+장송곡
+%%%%
+#ko-verified: 0.35.0
+seal doors
+
+문 봉인
+%%%%
+#ko-verified: 0.35.0
+flay
+
+가죽 벗기기
+%%%%
+#ko-verified: 0.35.0
+berserk other
+
+대상 광폭화
+%%%%
+#ko-verified: 0.35.0
+corrupting pulse
+
+타락의 파동
+%%%%
+#ko-verified: 0.35.0
+siren song
+
+세이렌의 노래
+%%%%
+#ko-verified: 0.35.0
+avatar song
+
+화신의 노래
+%%%%
+#ko-verified: 0.35.0
+murky legion
+
+탁한 군단
+%%%%
+#ko-verified: 0.35.0
+paralysis gaze
+
+마비의 시선
+%%%%
+#ko-verified: 0.35.0
+confusion gaze
+
+혼란의 시선
+%%%%
+#ko-verified: 0.35.0
+antimagic gaze
+
+반마법의 시선
+%%%%
+#ko-verified: 0.35.0
+draining gaze
+
+흡수의 시선
+%%%%
+#ko-verified: 0.35.0
+weakening gaze
+
+약화의 시선
+%%%%
+#ko-verified: 0.35.0
+mourning wail
+
+애도의 울부짖음
+%%%%
+#ko-verified: 0.35.0
+death rattle
+
+임종의 숨소리
+%%%%
+#ko-verified: 0.35.0
+march of sorrows
+
+슬픔의 행진
+%%%%
+#ko-verified: 0.35.0
+summon scarabs
+
+풍뎅이 소환
+%%%%
+#ko-verified: 0.35.0
+throw ally
+
+아군 던지기
+%%%%
+#ko-verified: 0.35.0
+cleansing flame
+
+정화의 불꽃
+%%%%
+#ko-verified: 0.35.0
+gell's gravitas
+
+겔의 중력
+%%%%
+#ko-verified: 0.35.0
+yara's violent unravelling
+
+야라의 격렬한 해체
+%%%%
+#ko-verified: 0.35.0
+entropic weave
+
+엔트로피 직조
+%%%%
+#ko-verified: 0.35.0
+summon executioners
+
+처형자 소환
+%%%%
+#ko-verified: 0.35.0
+oblivion howl
+
+망각의 울부짖음
+%%%%
+#ko-verified: 0.35.0
+prayer of brilliance
+
+총명의 기도
+%%%%
+#ko-verified: 0.35.0
+iceblast
+
+얼음 폭발
+%%%%
+#ko-verified: 0.35.0
+slug dart
+
+민달팽이 다트
+%%%%
+#ko-verified: 0.35.0
+fleetfoot
+
+재빠른 발
+%%%%
+#ko-verified: 0.35.0
+infernal servant
+
+지옥의 종
+%%%%
+#ko-verified: 0.35.0
+bind souls
+
+영혼 속박
+%%%%
+#ko-verified: 0.35.0
+infestation
+
+들끓음
+%%%%
+#ko-verified: 0.35.0
+still winds
+
+고요한 바람
+%%%%
+#ko-verified: 0.35.0
+resonance strike
+
+공명 타격
+%%%%
+#ko-verified: 0.35.0
+ghostly sacrifice
+
+유령의 희생
+%%%%
+#ko-verified: 0.35.0
+dream dust
+
+꿈의 가루
+%%%%
+#ko-verified: 0.35.0
+lesser beckoning
+
+약한 손짓
+%%%%
+#ko-verified: 0.35.0
+upheaval
+
+지각 융기
+%%%%
+#ko-verified: 0.35.0
+mercury arrow
+
+수은 화살
+%%%%
+#ko-verified: 0.35.0
+poisonous vapours
+
+독성 증기
+%%%%
+#ko-verified: 0.35.0
+ignition
+
+점화
+%%%%
+#ko-verified: 0.35.0
+borgnjor's vile clutch
+
+보르그뇨르의 사악한 손아귀
+%%%%
+#ko-verified: 0.35.0
+fastroot
+
+빠른 뿌리
+%%%%
+#ko-verified: 0.35.0
+warp space
+
+공간 왜곡
+%%%%
+#ko-verified: 0.35.0
+sojourning bolt
+
+유랑의 탄
+%%%%
+#ko-verified: 0.35.0
+harpoon shot
+
+작살 사격
+%%%%
+#ko-verified: 0.35.0
+grasping roots
+
+움켜쥐는 뿌리
+%%%%
+#ko-verified: 0.35.0
+throw bolas
+
+볼라 던지기
+%%%%
+#ko-verified: 0.35.0
+throw klown pie
+
+광대 파이 던지기
+%%%%
+#ko-verified: 0.35.0
+sporulate
+
+포자 형성
+%%%%
+#ko-verified: 0.35.0
+launch sporangium
+
+포자낭 발사
+%%%%
+#ko-verified: 0.35.0
+starburst
+
+별 폭발
+%%%%
+#ko-verified: 0.35.0
+marshlight
+
+늪불
+%%%%
+#ko-verified: 0.35.0
+hailstorm
+
+우박 폭풍
+%%%%
+#ko-verified: 0.35.0
+eringya's noxious bog
+
+에린갸의 유독한 늪
+%%%%
+#ko-verified: 0.35.0
+agony
+
+고뇌
+%%%%
+#ko-verified: 0.35.0
+dispel undead range
+
+원거리 언데드 퇴치
+%%%%
+#ko-verified: 0.35.0
+frozen ramparts
+
+얼어붙은 성벽
+%%%%
+#ko-verified: 0.35.0
+maxwell's capacitive coupling
+
+맥스웰의 정전 결합
+%%%%
+#ko-verified: 0.35.0
+roll
+
+구르기
+%%%%
+#ko-verified: 0.35.0
+hurl sludge
+
+오물 던지기
+%%%%
+#ko-verified: 0.35.0
+summon tzitzimitl
+
+치치미틀 소환
+%%%%
+#ko-verified: 0.35.0
+summon hell sentinel
+
+지옥 파수꾼 소환
+%%%%
+#ko-verified: 0.35.0
+awaken armour
+
+갑옷 깨우기
+%%%%
+#ko-verified: 0.35.0
+manifold assault
+
+다중 강습
+%%%%
+#ko-verified: 0.35.0
+concentrate venom
+
+독 농축
+%%%%
+#ko-verified: 0.35.0
+eruption
+
+분화
+%%%%
+#ko-verified: 0.35.0
+pyroclastic surge
+
+화쇄 난류
+%%%%
+#ko-verified: 0.35.0
+stunning burst
+
+기절 폭발
+%%%%
+#ko-verified: 0.35.0
+corrupt
+
+타락
+%%%%
+#ko-verified: 0.35.0
+conjure living spells
+
+살아 있는 주문 생성
+%%%%
+#ko-verified: 0.35.0
+summon cactus giant
+
+선인장 거인 소환
+%%%%
+#ko-verified: 0.35.0
+stoke flames
+
+불길 돋우기
+%%%%
+#ko-verified: 0.35.0
+seracfall
+
+세락 붕괴
+%%%%
+#ko-verified: 0.35.0
+scorch
+
+그을리기
+%%%%
+#ko-verified: 0.35.0
+flame wave
+
+화염 파동
+%%%%
+#ko-verified: 0.35.0
+enfeeble
+
+쇠약화
+%%%%
+#ko-verified: 0.35.0
+summon spiders
+
+거미 소환
+%%%%
+#ko-verified: 0.35.0
+anguish
+
+비탄
+%%%%
+#ko-verified: 0.35.0
+summon scorpions
+
+전갈 소환
+%%%%
+#ko-verified: 0.35.0
+sheza's dance
+
+셰자의 춤
+%%%%
+#ko-verified: 0.35.0
+divine armament
+
+신성한 무장
+%%%%
+#ko-verified: 0.35.0
+kiss of death
+
+죽음의 입맞춤
+%%%%
+#ko-verified: 0.35.0
+jinxbite
+
+징크스 깨물기
+%%%%
+#ko-verified: 0.35.0
+sigil of binding
+
+결박의 인장
+%%%%
+#ko-verified: 0.35.0
+dimensional bullseye
+
+차원 과녁
+%%%%
+#ko-verified: 0.35.0
+brom's barrelling boulder
+
+브롬의 질주하는 바위
+%%%%
+#ko-verified: 0.35.0
+vitrify
+
+유리화
+%%%%
+#ko-verified: 0.35.0
+vitrifying gaze
+
+유리화의 시선
+%%%%
+#ko-verified: 0.35.0
+crystallising shot
+
+결정화 사격
+%%%%
+#ko-verified: 0.35.0
+tremorstone
+
+진동석
+%%%%
+#ko-verified: 0.35.0
+regenerate other
+
+대상 재생
+%%%%
+#ko-verified: 0.35.0
+mass regeneration
+
+집단 재생
+%%%%
+#ko-verified: 0.35.0
+noxious breath
+
+유독한 숨결
+%%%%
+#ko-verified: 0.35.0
+unleash destruction
+
+파괴 해방
+%%%%
+#ko-verified: 0.35.0
+hurl torchlight
+
+횃불 던지기
+%%%%
+#ko-verified: 0.35.0
+combustion breath
+
+연소의 숨결
+%%%%
+#ko-verified: 0.35.0
+nullifying breath
+
+무효화의 숨결
+%%%%
+#ko-verified: 0.35.0
+steam breath
+
+증기 숨결
+%%%%
+#ko-verified: 0.35.0
+mud breath
+
+진흙 숨결
+%%%%
+#ko-verified: 0.35.0
+galvanic breath
+
+전류의 숨결
+%%%%
+#ko-verified: 0.35.0
+maxwell's portable piledriver
+
+맥스웰의 휴대용 항타기
+%%%%
+#ko-verified: 0.35.0
+gell's gavotte
+
+겔의 가보트
+%%%%
+#ko-verified: 0.35.0
+magnavolt
+
+마그나볼트
+%%%%
+#ko-verified: 0.35.0
+fulsome fusillade
+
+풍성한 일제 사격
+%%%%
+#ko-verified: 0.35.0
+rimeblight
+
+서리 마름병
+%%%%
+#ko-verified: 0.35.0
+hoarfrost cannonade
+
+서리 포격
+%%%%
+#ko-verified: 0.35.0
+seismic stomp
+
+지진 발구르기
+%%%%
+#ko-verified: 0.35.0
+hoarfrost bullet
+
+서리 탄환
+%%%%
+#ko-verified: 0.35.0
+flashing balestra
+
+번쩍이는 발레스트라
+%%%%
+#ko-verified: 0.35.0
+phantom blitz
+
+환영 기습
+%%%%
+#ko-verified: 0.35.0
+bestow arms
+
+무기 하사
+%%%%
+#ko-verified: 0.35.0
+shadow shard
+
+그림자 파편
+%%%%
+#ko-verified: 0.35.0
+shadow beam
+
+그림자 광선
+%%%%
+#ko-verified: 0.35.0
+shadowball
+
+그림자 구체
+%%%%
+#ko-verified: 0.35.0
+creeping shadow
+
+번지는 그림자
+%%%%
+#ko-verified: 0.35.0
+shadow tempest
+
+그림자 폭풍
+%%%%
+#ko-verified: 0.35.0
+shadow shot
+
+그림자 사격
+%%%%
+#ko-verified: 0.35.0
+shadow bind
+
+그림자 속박
+%%%%
+#ko-verified: 0.35.0
+shadow torpor
+
+그림자 무기력
+%%%%
+#ko-verified: 0.35.0
+shadow draining
+
+그림자 흡수
+%%%%
+#ko-verified: 0.35.0
+grave claw
+
+무덤의 발톱
+%%%%
+#ko-verified: 0.35.0
+launch clockwork bee
+
+태엽 벌 발사
+%%%%
+#ko-verified: 0.35.0
+construct spike launcher
+
+가시 발사기 조립
+%%%%
+#ko-verified: 0.35.0
+kinetic grapnel
+
+운동 갈고리
+%%%%
+#ko-verified: 0.35.0
+diamond sawblades
+
+다이아몬드 톱날
+%%%%
+#ko-verified: 0.35.0
+shred
+
+찢어발기기
+%%%%
+#ko-verified: 0.35.0
+eringya's surprising crocodile
+
+에린갸의 깜짝 악어
+%%%%
+#ko-verified: 0.35.0
+alistair's walking alembic
+
+앨리스터의 걸어 다니는 증류기
+%%%%
+#ko-verified: 0.35.0
+forge monarch bomb
+
+군주 폭탄 주조
+%%%%
+#ko-verified: 0.35.0
+launch bomblet
+
+소형 폭탄 발사
+%%%%
+#ko-verified: 0.35.0
+splinterfrost shell
+
+서리파편 포탄
+%%%%
+#ko-verified: 0.35.0
+nazja's percussive tempering
+
+나즈야의 타격 담금질
+%%%%
+#ko-verified: 0.35.0
+nazja's all-purpose tempering
+
+나즈야의 만능 담금질
+%%%%
+#ko-verified: 0.35.0
+fortress blast
+
+요새 폭발
+%%%%
+#ko-verified: 0.35.0
+summon seismosaurus egg
+
+세이스모사우루스 알 소환
+%%%%
+#ko-verified: 0.35.0
+forge phalanx beetle
+
+방진 딱정벌레 주조
+%%%%
+#ko-verified: 0.35.0
+magma barrage
+
+마그마 연사
+%%%%
+#ko-verified: 0.35.0
+vex
+
+성가시게 하기
+%%%%
+#ko-verified: 0.35.0
+ravenous swarm
+
+굶주린 무리
+%%%%
+#ko-verified: 0.35.0
+dominate undead
+
+언데드 지배
+%%%%
+#ko-verified: 0.35.0
+detonation catalyst
+
+폭발 촉매
+%%%%
+#ko-verified: 0.35.0
+rust breath
+
+녹의 숨결
+%%%%
+#ko-verified: 0.35.0
+golden breath
+
+황금 숨결
+%%%%
+#ko-verified: 0.35.0
+sphinx sisters
+
+스핑크스 자매
+%%%%
+#ko-verified: 0.35.0
+ill omen
+
+불길한 징조
+%%%%
+#ko-verified: 0.35.0
+doom bolt
+
+파멸의 탄환
+%%%%
+#ko-verified: 0.35.0
+warp body
+
+신체 왜곡
+%%%%
+#ko-verified: 0.35.0
+ostracise
+
+추방령
+%%%%
+#ko-verified: 0.35.0
+mutagenic gaze
+
+변이 유발 시선
+%%%%
+#ko-verified: 0.35.0
+acid ball
+
+산성 구체
+%%%%
+#ko-verified: 0.35.0
+nonexistent spell
+
+존재하지 않는 주문
+%%%%
+#ko-verified: 0.35.0
+pyrrhic recollection
+
+상처뿐인 회상
+%%%%
+#ko-verified: 0.35.0
+planar overlay
+
+차원 중첩
+%%%%
+#ko-verified: 0.35.0
+doomsaying
+
+파멸 예언
+%%%%
+#ko-verified: 0.35.0
+sleetstrike
+
+진눈깨비 일격
+%%%%
+#ko-verified: 0.35.0
+landbreaker
+
+대지 파괴자
+%%%%
+#ko-verified: 0.35.0
+stampede
+
+짐승 떼 돌진
+%%%%
+#ko-verified: 0.35.0
+bolster
+
+강화
+%%%%
+#ko-verified: 0.35.0
+phase shift
+
+위상 변환
+%%%%
+#ko-verified: 0.35.0
+dragon veins
+
+용맥
+%%%%
+#ko-verified: 0.35.0
+dragon vein (fire)
+
+용맥 (불)
+%%%%
+#ko-verified: 0.35.0
+dragon vein (ice)
+
+용맥 (얼음)
+%%%%
+#ko-verified: 0.35.0
+dragon vein (air)
+
+용맥 (대기)
+%%%%
+#ko-verified: 0.35.0
+dragon vein (earth)
+
+용맥 (대지)
+%%%%
+#ko-verified: 0.35.0
+ice thorns
+
+얼음 가시
+%%%%
+#ko-verified: 0.35.0
+sirocco
+
+시로코
+%%%%
+#ko-verified: 0.35.0
+plinking
+
+핑 쏘기
+%%%%

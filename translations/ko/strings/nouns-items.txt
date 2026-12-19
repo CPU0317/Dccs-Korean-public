@@ -1,0 +1,1247 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/nouns-items.txt
+%%%%
+#ko-verified: 0.35.0
+club
+
+곤봉
+%%%%
+#ko-verified: 0.35.0
+whip
+
+채찍
+%%%%
+#ko-verified: 0.35.0
+mace
+
+메이스
+%%%%
+#ko-verified: 0.35.0
+flail
+
+도리깨
+%%%%
+#ko-verified: 0.35.0
+morningstar
+
+모닝스타
+%%%%
+#ko-verified: 0.35.0
+demon whip
+
+악마의 채찍
+%%%%
+#ko-verified: 0.35.0
+sacred scourge
+
+신성한 채찍
+%%%%
+#ko-verified: 0.35.0
+dire flail
+
+흉포한 도리깨
+%%%%
+#ko-verified: 0.35.0
+eveningstar
+
+이브닝스타
+%%%%
+#ko-verified: 0.35.0
+great mace
+
+대형 메이스
+%%%%
+#ko-verified: 0.35.0
+giant club
+
+거인의 곤봉
+%%%%
+#ko-verified: 0.35.0
+giant spiked club
+
+거인의 가시 곤봉
+%%%%
+#ko-verified: 0.35.0
+dagger
+
+단검
+%%%%
+#ko-verified: 0.35.0
+quick blade
+
+퀵 블레이드
+%%%%
+#ko-verified: 0.35.0
+short sword
+
+숏소드
+%%%%
+#ko-verified: 0.35.0
+rapier
+
+레이피어
+%%%%
+#ko-verified: 0.35.0
+athame
+
+아타메
+%%%%
+#ko-verified: 0.35.0
+falchion
+
+팔시온
+%%%%
+#ko-verified: 0.35.0
+long sword
+
+롱소드
+%%%%
+#ko-verified: 0.35.0
+scimitar
+
+시미터
+%%%%
+#ko-verified: 0.35.0
+demon blade
+
+악마의 검
+%%%%
+#ko-verified: 0.35.0
+eudemon blade
+
+선령의 검
+%%%%
+#ko-verified: 0.35.0
+double sword
+
+쌍날검
+%%%%
+#ko-verified: 0.35.0
+great sword
+
+대검
+%%%%
+#ko-verified: 0.35.0
+triple sword
+
+삼중검
+%%%%
+#ko-verified: 0.35.0
+hand axe
+
+손도끼
+%%%%
+#ko-verified: 0.35.0
+war axe
+
+전투 도끼
+%%%%
+#ko-verified: 0.35.0
+broad axe
+
+광폭 도끼
+%%%%
+#ko-verified: 0.35.0
+battleaxe
+
+배틀액스
+%%%%
+#ko-verified: 0.35.0
+executioner's axe
+
+처형인의 도끼
+%%%%
+#ko-verified: 0.35.0
+spear
+
+창
+%%%%
+#ko-verified: 0.35.0
+trident
+
+삼지창
+%%%%
+#ko-verified: 0.35.0
+halberd
+
+할버드
+%%%%
+#ko-verified: 0.35.0
+partisan
+
+파르티잔
+%%%%
+#ko-verified: 0.35.0
+demon trident
+
+악마의 삼지창
+%%%%
+#ko-verified: 0.35.0
+trishula
+
+트리슐라
+%%%%
+#ko-verified: 0.35.0
+glaive
+
+글레이브
+%%%%
+#ko-verified: 0.35.0
+bardiche
+
+바르디슈
+%%%%
+#ko-verified: 0.35.0
+staff
+
+지팡이
+%%%%
+#ko-verified: 0.35.0
+quarterstaff
+
+쿼터스태프
+%%%%
+#ko-verified: 0.35.0
+lajatang
+
+라자탕
+%%%%
+#ko-verified: 0.35.0
+sling
+
+투석구
+%%%%
+#ko-verified: 0.35.0
+hand cannon
+
+핸드 캐넌
+%%%%
+#ko-verified: 0.35.0
+shortbow
+
+단궁
+%%%%
+#ko-verified: 0.35.0
+orcbow
+
+오크 활
+%%%%
+#ko-verified: 0.35.0
+arbalest
+
+아르발레스트
+%%%%
+#ko-verified: 0.35.0
+longbow
+
+장궁
+%%%%
+#ko-verified: 0.35.0
+triple crossbow
+
+삼연발 석궁
+%%%%
+#ko-verified: 0.35.0
+animal skin
+
+짐승 가죽
+%%%%
+#ko-verified: 0.35.0
+robe
+
+로브
+%%%%
+#ko-verified: 0.35.0
+leather armour
+
+가죽 갑옷
+%%%%
+#ko-verified: 0.35.0
+ring mail
+
+링 메일
+%%%%
+#ko-verified: 0.35.0
+scale mail
+
+비늘 갑옷
+%%%%
+#ko-verified: 0.35.0
+chain mail
+
+사슬 갑옷
+%%%%
+#ko-verified: 0.35.0
+plate armour
+
+판금 갑옷
+%%%%
+#ko-verified: 0.35.0
+crystal plate armour
+
+수정 판금 갑옷
+%%%%
+#ko-verified: 0.35.0
+troll leather armour
+
+트롤 가죽 갑옷
+%%%%
+#ko-verified: 0.35.0
+cloak
+
+망토
+%%%%
+#ko-verified: 0.35.0
+scarf
+
+스카프
+%%%%
+#ko-verified: 0.35.0
+gloves
+
+장갑
+%%%%
+#ko-verified: 0.35.0
+helmet
+
+투구
+%%%%
+#ko-verified: 0.35.0
+hat
+
+모자
+%%%%
+#ko-verified: 0.35.0
+boots
+
+장화
+%%%%
+#ko-verified: 0.35.0
+barding
+
+마갑
+%%%%
+#ko-verified: 0.35.0
+orb
+
+오브
+%%%%
+#ko-verified: 0.35.0
+buckler
+
+버클러
+%%%%
+#ko-verified: 0.35.0
+kite shield
+
+카이트 실드
+%%%%
+#ko-verified: 0.35.0
+tower shield
+
+타워 실드
+%%%%
+#ko-verified: 0.35.0
+dart
+
+다트
+%%%%
+#ko-verified: 0.35.0
+stone
+
+돌
+%%%%
+#ko-verified: 0.35.0
+large rock
+
+큰 바위
+%%%%
+#ko-verified: 0.35.0
+javelin
+
+투창
+%%%%
+#ko-verified: 0.35.0
+throwing net
+
+투척 그물
+%%%%
+#ko-verified: 0.35.0
+boomerang
+
+부메랑
+%%%%
+#ko-verified: 0.35.0
+potion of curing
+
+치료 물약
+%%%%
+#ko-verified: 0.35.0
+potion of heal wounds
+
+상처 회복 물약
+%%%%
+#ko-verified: 0.35.0
+potion of haste
+
+가속 물약
+%%%%
+#ko-verified: 0.35.0
+potion of might
+
+괴력 물약
+%%%%
+#ko-verified: 0.35.0
+potion of attraction
+
+인력 물약
+%%%%
+#ko-verified: 0.35.0
+potion of brilliance
+
+총명 물약
+%%%%
+#ko-verified: 0.35.0
+potion of enlightenment
+
+깨달음 물약
+%%%%
+#ko-verified: 0.35.0
+potion of cancellation
+
+마법 해제 물약
+%%%%
+#ko-verified: 0.35.0
+potion of ambrosia
+
+암브로시아 물약
+%%%%
+#ko-verified: 0.35.0
+potion of invisibility
+
+투명화 물약
+%%%%
+#ko-verified: 0.35.0
+potion of moonshine
+
+밀주 물약
+%%%%
+#ko-verified: 0.35.0
+potion of experience
+
+경험 물약
+%%%%
+#ko-verified: 0.35.0
+potion of magic
+
+마력 물약
+%%%%
+#ko-verified: 0.35.0
+potion of berserk rage
+
+광폭화 물약
+%%%%
+#ko-verified: 0.35.0
+potion of mutation
+
+변이 물약
+%%%%
+#ko-verified: 0.35.0
+potion of resistance
+
+저항 물약
+%%%%
+#ko-verified: 0.35.0
+potion of lignification
+
+목질화 물약
+%%%%
+#ko-verified: 0.35.0
+potion of mist
+
+안개 물약
+%%%%
+#ko-verified: 0.35.0
+potion of berserk sage
+
+광폭 현자 물약
+%%%%
+#ko-verified: 0.35.0
+potion of expedience
+
+신속 물약
+%%%%
+#ko-verified: 0.35.0
+scroll of identify
+
+감정 두루마리
+%%%%
+#ko-verified: 0.35.0
+scroll of teleportation
+
+순간이동 두루마리
+%%%%
+#ko-verified: 0.35.0
+scroll of fear
+
+공포 두루마리
+%%%%
+#ko-verified: 0.35.0
+scroll of noise
+
+소음 두루마리
+%%%%
+#ko-verified: 0.35.0
+scroll of summoning
+
+소환 두루마리
+%%%%
+#ko-verified: 0.35.0
+scroll of enchant weapon
+
+무기 강화 두루마리
+%%%%
+#ko-verified: 0.35.0
+scroll of enchant armour
+
+방어구 강화 두루마리
+%%%%
+#ko-verified: 0.35.0
+scroll of torment
+
+고통 두루마리
+%%%%
+#ko-verified: 0.35.0
+scroll of immolation
+
+분신 두루마리
+%%%%
+#ko-verified: 0.35.0
+scroll of poison
+
+독 두루마리
+%%%%
+#ko-verified: 0.35.0
+scroll of butterflies
+
+나비 두루마리
+%%%%
+#ko-verified: 0.35.0
+scroll of blinking
+
+점멸 두루마리
+%%%%
+#ko-verified: 0.35.0
+scroll of revelation
+
+계시 두루마리
+%%%%
+#ko-verified: 0.35.0
+scroll of fog
+
+안개 두루마리
+%%%%
+#ko-verified: 0.35.0
+scroll of acquirement
+
+획득 두루마리
+%%%%
+#ko-verified: 0.35.0
+scroll of brand weapon
+
+무기 속성 부여 두루마리
+%%%%
+#ko-verified: 0.35.0
+scroll of vulnerability
+
+취약 두루마리
+%%%%
+#ko-verified: 0.35.0
+scroll of silence
+
+침묵 두루마리
+%%%%
+#ko-verified: 0.35.0
+scroll of amnesia
+
+망각 두루마리
+%%%%
+#ko-verified: 0.35.0
+scroll of frog
+
+개구리 두루마리
+%%%%
+#ko-verified: 0.35.0
+scroll of plinking
+
+핑 두루마리
+%%%%
+#ko-verified: 0.35.0
+wand of flame
+
+화염 마법봉
+%%%%
+#ko-verified: 0.35.0
+wand of paralysis
+
+마비 마법봉
+%%%%
+#ko-verified: 0.35.0
+wand of digging
+
+굴착 마법봉
+%%%%
+#ko-verified: 0.35.0
+wand of iceblast
+
+얼음 폭발 마법봉
+%%%%
+#ko-verified: 0.35.0
+wand of polymorph
+
+변형 마법봉
+%%%%
+#ko-verified: 0.35.0
+wand of charming
+
+매혹 마법봉
+%%%%
+#ko-verified: 0.35.0
+wand of acid
+
+산성 마법봉
+%%%%
+#ko-verified: 0.35.0
+wand of mindburst
+
+정신 파열 마법봉
+%%%%
+#ko-verified: 0.35.0
+wand of light
+
+빛 마법봉
+%%%%
+#ko-verified: 0.35.0
+wand of quicksilver
+
+수은 마법봉
+%%%%
+#ko-verified: 0.35.0
+wand of roots
+
+뿌리 마법봉
+%%%%
+#ko-verified: 0.35.0
+wand of warping
+
+왜곡 마법봉
+%%%%
+#ko-verified: 0.35.0
+box of beasts
+
+짐승 상자
+%%%%
+#ko-verified: 0.35.0
+horn of geryon
+
+게리온의 뿔피리
+%%%%
+#ko-verified: 0.35.0
+lightning rod
+
+피뢰침
+%%%%
+#ko-verified: 0.35.0
+quad damage
+
+4배 피해
+%%%%
+#ko-verified: 0.35.0
+phial of floods
+
+홍수의 약병
+%%%%
+#ko-verified: 0.35.0
+sack of spiders
+
+거미 자루
+%%%%
+#ko-verified: 0.35.0
+phantom mirror
+
+환영 거울
+%%%%
+#ko-verified: 0.35.0
+figurine of a ziggurat
+
+지구라트 조각상
+%%%%
+#ko-verified: 0.35.0
+tin of tremorstones
+
+진동석 깡통
+%%%%
+#ko-verified: 0.35.0
+condenser vane
+
+응축 날개판
+%%%%
+#ko-verified: 0.35.0
+gell's gravitambourine
+
+겔의 중력 탬버린
+%%%%
+#ko-verified: 0.35.0
+shop voucher
+
+상점 상품권
+%%%%
+#ko-verified: 0.35.0
+minor magic
+
+초급 마법
+%%%%
+#ko-verified: 0.35.0
+conjurations
+
+파괴 마법
+%%%%
+#ko-verified: 0.35.0
+flames
+
+불꽃
+%%%%
+#ko-verified: 0.35.0
+frost
+
+서리
+%%%%
+#ko-verified: 0.35.0
+wilderness
+
+황야
+%%%%
+#ko-verified: 0.35.0
+fire
+
+불
+%%%%
+#ko-verified: 0.35.0
+ice
+
+얼음
+%%%%
+#ko-verified: 0.35.0
+spatial translocations
+
+공간 이동
+%%%%
+#ko-verified: 0.35.0
+hexes
+
+저주 마법
+%%%%
+#ko-verified: 0.35.0
+lightning
+
+번개
+%%%%
+#ko-verified: 0.35.0
+death
+
+죽음
+%%%%
+#ko-verified: 0.35.0
+misfortune
+
+불운
+%%%%
+#ko-verified: 0.35.0
+spontaneous combustion
+
+자연 발화
+%%%%
+#ko-verified: 0.35.0
+battle
+
+전투
+%%%%
+#ko-verified: 0.35.0
+necromancy
+
+강령술
+%%%%
+#ko-verified: 0.35.0
+callings
+
+부름
+%%%%
+#ko-verified: 0.35.0
+air
+
+대기
+%%%%
+#ko-verified: 0.35.0
+warp
+
+왜곡
+%%%%
+#ko-verified: 0.35.0
+annihilations
+
+섬멸
+%%%%
+#ko-verified: 0.35.0
+unlife
+
+비생명
+%%%%
+#ko-verified: 0.35.0
+geomancy
+
+지술
+%%%%
+#ko-verified: 0.35.0
+earth
+
+대지
+%%%%
+#ko-verified: 0.35.0
+power
+
+힘
+%%%%
+#ko-verified: 0.35.0
+cantrips
+
+잔재주 마법
+%%%%
+#ko-verified: 0.35.0
+party tricks
+
+파티 묘기
+%%%%
+#ko-verified: 0.35.0
+debilitation
+
+쇠약
+%%%%
+#ko-verified: 0.35.0
+burglary
+
+절도
+%%%%
+#ko-verified: 0.35.0
+dreams
+
+꿈
+%%%%
+#ko-verified: 0.35.0
+transmutation
+
+변성
+%%%%
+#ko-verified: 0.35.0
+beasts
+
+짐승
+%%%%
+#ko-verified: 0.35.0
+spectacle
+
+구경거리
+%%%%
+#ko-verified: 0.35.0
+winter
+
+겨울
+%%%%
+#ko-verified: 0.35.0
+spheres
+
+구체
+%%%%
+#ko-verified: 0.35.0
+armaments
+
+무장
+%%%%
+#ko-verified: 0.35.0
+decay
+
+부패
+%%%%
+#ko-verified: 0.35.0
+displacement
+
+전위
+%%%%
+#ko-verified: 0.35.0
+senses
+
+감각
+%%%%
+#ko-verified: 0.35.0
+blasting
+
+폭파
+%%%%
+#ko-verified: 0.35.0
+iron
+
+강철
+%%%%
+#ko-verified: 0.35.0
+tundra
+
+툰드라
+%%%%
+#ko-verified: 0.35.0
+moon
+
+달
+%%%%
+#ko-verified: 0.35.0
+storms
+
+폭풍
+%%%%
+#ko-verified: 0.35.0
+weapons
+
+무기
+%%%%
+#ko-verified: 0.35.0
+sloth
+
+나태
+%%%%
+#ko-verified: 0.35.0
+blood
+
+피
+%%%%
+#ko-verified: 0.35.0
+dangerous friends
+
+위험한 친구들
+%%%%
+#ko-verified: 0.35.0
+touch
+
+손길
+%%%%
+#ko-verified: 0.35.0
+chaos
+
+혼돈
+%%%%
+#ko-verified: 0.35.0
+hunter
+
+사냥꾼
+%%%%
+#ko-verified: 0.35.0
+scorching
+
+작열
+%%%%
+#ko-verified: 0.35.0
+movement
+
+이동
+%%%%
+#ko-verified: 0.35.0
+wicked creation
+
+사악한 창조
+%%%%
+#ko-verified: 0.35.0
+maladies
+
+질병
+%%%%
+#ko-verified: 0.35.0
+fortress
+
+요새
+%%%%
+#ko-verified: 0.35.0
+cryoformation
+
+빙결 조형
+%%%%
+#ko-verified: 0.35.0
+grave
+
+무덤
+%%%%
+#ko-verified: 0.35.0
+metalworking
+
+금속 세공
+%%%%
+#ko-verified: 0.35.0
+duality
+
+이중성
+%%%%
+#ko-verified: 0.35.0
+contraptions
+
+장치
+%%%%
+#ko-verified: 0.35.0
+fixed theme
+
+고정 주제
+%%%%
+#ko-verified: 0.35.0
+ring of protection
+
+보호의 반지
+%%%%
+#ko-verified: 0.35.0
+ring of protection from fire
+
+화염 보호의 반지
+%%%%
+#ko-verified: 0.35.0
+ring of poison resistance
+
+독 저항의 반지
+%%%%
+#ko-verified: 0.35.0
+ring of protection from cold
+
+냉기 보호의 반지
+%%%%
+#ko-verified: 0.35.0
+ring of slaying
+
+살육의 반지
+%%%%
+#ko-verified: 0.35.0
+ring of see invisible
+
+투명 감지의 반지
+%%%%
+#ko-verified: 0.35.0
+ring of resist corrosion
+
+부식 저항의 반지
+%%%%
+#ko-verified: 0.35.0
+ring of evasion
+
+회피의 반지
+%%%%
+#ko-verified: 0.35.0
+ring of stealth
+
+은신의 반지
+%%%%
+#ko-verified: 0.35.0
+ring of strength
+
+힘의 반지
+%%%%
+#ko-verified: 0.35.0
+ring of dexterity
+
+민첩의 반지
+%%%%
+#ko-verified: 0.35.0
+ring of intelligence
+
+지능의 반지
+%%%%
+#ko-verified: 0.35.0
+ring of wizardry
+
+마법술의 반지
+%%%%
+#ko-verified: 0.35.0
+ring of magical power
+
+마력의 반지
+%%%%
+#ko-verified: 0.35.0
+ring of flight
+
+비행의 반지
+%%%%
+#ko-verified: 0.35.0
+ring of positive energy
+
+양에너지의 반지
+%%%%
+#ko-verified: 0.35.0
+ring of willpower
+
+의지력의 반지
+%%%%
+#ko-verified: 0.35.0
+amulet of magic regeneration
+
+마력 재생의 목걸이
+%%%%
+#ko-verified: 0.35.0
+amulet of the acrobat
+
+곡예사의 목걸이
+%%%%
+#ko-verified: 0.35.0
+amulet of guardian spirit
+
+수호령의 목걸이
+%%%%
+#ko-verified: 0.35.0
+amulet of faith
+
+신앙의 목걸이
+%%%%
+#ko-verified: 0.35.0
+amulet of reflection
+
+반사의 목걸이
+%%%%
+#ko-verified: 0.35.0
+amulet of regeneration
+
+재생의 목걸이
+%%%%
+#ko-verified: 0.35.0
+amulet of wildshape
+
+야생 변신의 목걸이
+%%%%
+#ko-verified: 0.35.0
+amulet of chemistry
+
+화학의 목걸이
+%%%%
+#ko-verified: 0.35.0
+amulet of dissipation
+
+소산의 목걸이
+%%%%
+#ko-verified: 0.35.0
+amulet of nothing
+
+무(無)의 목걸이
+%%%%
+#ko-verified: 0.35.0
+ring of ac
+
+방어도 반지
+%%%%
+#ko-verified: 0.35.0
+ring of rf+
+
+rF+ 반지
+%%%%
+#ko-verified: 0.35.0
+ring of rpois
+
+rPois 반지
+%%%%
+#ko-verified: 0.35.0
+ring of rc+
+
+rC+ 반지
+%%%%
+#ko-verified: 0.35.0
+ring of slay
+
+살육 반지
+%%%%
+#ko-verified: 0.35.0
+ring of sinv
+
+SInv 반지
+%%%%
+#ko-verified: 0.35.0
+ring of rcorr
+
+rCorr 반지
+%%%%
+#ko-verified: 0.35.0
+ring of ev
+
+회피 반지
+%%%%
+#ko-verified: 0.35.0
+ring of stlth+
+
+은신+ 반지
+%%%%
+#ko-verified: 0.35.0
+ring of str
+
+힘 반지
+%%%%
+#ko-verified: 0.35.0
+ring of dex
+
+민첩 반지
+%%%%
+#ko-verified: 0.35.0
+ring of int
+
+지능 반지
+%%%%
+#ko-verified: 0.35.0
+ring of wiz
+
+마법술 반지
+%%%%
+#ko-verified: 0.35.0
+ring of mp+9
+
+MP+9 반지
+%%%%
+#ko-verified: 0.35.0
+ring of fly
+
+비행 반지
+%%%%
+#ko-verified: 0.35.0
+ring of rn+
+
+rN+ 반지
+%%%%
+#ko-verified: 0.35.0
+ring of will+
+
+의지+ 반지
+%%%%
+#ko-verified: 0.35.0
+amulet of regenmp
+
+마력재생 목걸이
+%%%%
+#ko-verified: 0.35.0
+amulet of acrobat
+
+곡예사 목걸이
+%%%%
+#ko-verified: 0.35.0
+amulet of spirit
+
+수호령 목걸이
+%%%%
+#ko-verified: 0.35.0
+amulet of reflect
+
+반사 목걸이
+%%%%
+#ko-verified: 0.35.0
+amulet of regen
+
+재생 목걸이
+%%%%
+#ko-verified: 0.35.0
+amulet of dissipate
+
+소산 목걸이
+%%%%

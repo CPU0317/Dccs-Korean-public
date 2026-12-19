@@ -1,0 +1,147 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/nouns-gods.txt
+%%%%
+#ko-verified: 0.35.0
+no god
+
+신 없음
+%%%%
+#ko-verified: 0.35.0
+random
+
+무작위
+%%%%
+#ko-verified: 0.35.0
+nameless
+
+이름 없는 신
+%%%%
+#ko-verified: 0.35.0
+zin
+
+진
+%%%%
+#ko-verified: 0.35.0
+shining one
+
+빛나는 자
+%%%%
+#ko-verified: 0.35.0
+kikubaaqudgha
+
+키쿠바쿠드하
+%%%%
+#ko-verified: 0.35.0
+yredelemnul
+
+이레델렘눌
+%%%%
+#ko-verified: 0.35.0
+vehumet
+
+베후멧
+%%%%
+#ko-verified: 0.35.0
+okawaru
+
+오카와루
+%%%%
+#ko-verified: 0.35.0
+makhleb
+
+마클렙
+%%%%
+#ko-verified: 0.35.0
+sif muna
+
+시프 무나
+%%%%
+#ko-verified: 0.35.0
+trog
+
+트로그
+%%%%
+#ko-verified: 0.35.0
+nemelex xobeh
+
+네멜렉스 조베
+%%%%
+#ko-verified: 0.35.0
+elyvilon
+
+엘리빌론
+%%%%
+#ko-verified: 0.35.0
+lugonu
+
+루고누
+%%%%
+#ko-verified: 0.35.0
+beogh
+
+베오그
+%%%%
+#ko-verified: 0.35.0
+fedhas
+
+페다스
+%%%%
+#ko-verified: 0.35.0
+cheibriados
+
+체이브리아도스
+%%%%
+#ko-verified: 0.35.0
+xom
+
+좀
+%%%%
+#ko-verified: 0.35.0
+ashenzari
+
+아셴자리
+%%%%
+#ko-verified: 0.35.0
+dithmenos
+
+디스메노스
+%%%%
+#ko-verified: 0.35.0
+gozag
+
+고자그
+%%%%
+#ko-verified: 0.35.0
+qazlal
+
+카즐랄
+%%%%
+#ko-verified: 0.35.0
+ru
+
+루
+%%%%
+#ko-verified: 0.35.0
+uskayaw
+
+우스카야우
+%%%%
+#ko-verified: 0.35.0
+hepliaklqana
+
+헤플리아클카나
+%%%%
+#ko-verified: 0.35.0
+wu jian
+
+우 지안
+%%%%
+#ko-verified: 0.35.0
+ignis
+
+이그니스
+%%%%
+#ko-verified: 0.35.0
+unknown god
+
+알 수 없는 신
+%%%%

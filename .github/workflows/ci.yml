@@ -3,7 +3,7 @@ name: CI
 on:
   pull_request:
     branches: [develop, main]
-    # labeled: an approved:* label re-runs CI and, if green, merges (AGENTS.md §3)
+    # labeled: the approved:claude label re-runs CI and, if green, merges (AGENTS.md §3)
     types: [opened, synchronize, reopened, labeled, ready_for_review]
   push:
     branches: [develop, main]
@@ -76,7 +76,8 @@ jobs:
           ./crawl -test l10n_ko
         working-directory: build/crawl/crawl-ref/source
 
-  # Merge into develop when the other AI approved and all checks above passed.
+  # Merge into develop when the PR passed Claude's self-review (approved:claude)
+  # and all checks above passed. Sole developer: Claude (AGENTS.md, 2026-12-19).
   # Lives here (not in a pull_request_target workflow) because those only run
   # from the default branch, which is main and changes only with user approval.
   automerge:
@@ -96,12 +97,9 @@ jobs:
             const number = context.payload.pull_request.number;
             const { data: pr } = await github.rest.pulls.get({ owner, repo, pull_number: number });
             const labels = pr.labels.map(l => l.name);
-            const author = labels.includes('author:chatgpt') ? 'chatgpt'
-                         : labels.includes('author:claude') ? 'claude' : null;
-            const reviewer = author === 'chatgpt' ? 'claude' : 'chatgpt';
             const why = [];
-            if (!author) why.push('no author:* label');
-            else if (!labels.includes(`approved:${reviewer}`)) why.push(`waiting for approved:${reviewer}`);
+            if (!labels.includes('author:claude')) why.push('no author:claude label');
+            if (!labels.includes('approved:claude')) why.push('waiting for approved:claude (self-review)');
             if (labels.includes('do-not-merge')) why.push('do-not-merge label');
             if (pr.draft) why.push('draft');
             if (pr.state !== 'open') why.push(`state ${pr.state}`);

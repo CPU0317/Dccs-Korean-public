@@ -1,0 +1,867 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/nouns-features.txt
+%%%%
+#ko-verified: 0.35.0
+explore horizon
+
+탐색 경계
+%%%%
+#ko-verified: 0.35.0
+travel trail
+
+이동 경로
+%%%%
+#ko-verified: 0.35.0
+closed door
+
+닫힌 문
+%%%%
+#ko-verified: 0.35.0
+runed door
+
+룬이 새겨진 문
+%%%%
+#ko-verified: 0.35.0
+sealed door
+
+봉인된 문
+%%%%
+#ko-verified: 0.35.0
+sealed translucent door
+
+봉인된 반투명 문
+%%%%
+#ko-verified: 0.35.0
+closed translucent door
+
+닫힌 반투명 문
+%%%%
+#ko-verified: 0.35.0
+runed translucent door
+
+룬이 새겨진 반투명 문
+%%%%
+#ko-verified: 0.35.0
+tree
+
+나무
+%%%%
+#ko-verified: 0.35.0
+mangrove
+
+맹그로브
+%%%%
+#ko-verified: 0.35.0
+demonic tree
+
+악마의 나무
+%%%%
+#ko-verified: 0.35.0
+petrified tree
+
+석화된 나무
+%%%%
+#ko-verified: 0.35.0
+metal wall
+
+금속 벽
+%%%%
+#ko-verified: 0.35.0
+crystal wall
+
+수정 벽
+%%%%
+#ko-verified: 0.35.0
+rock wall
+
+암벽
+%%%%
+#ko-verified: 0.35.0
+slime covered rock wall
+
+점액으로 덮인 암벽
+%%%%
+#ko-verified: 0.35.0
+stone wall
+
+석벽
+%%%%
+#ko-verified: 0.35.0
+unnaturally hard rock wall
+
+비정상적으로 단단한 암벽
+%%%%
+#ko-verified: 0.35.0
+translucent rock wall
+
+반투명 암벽
+%%%%
+#ko-verified: 0.35.0
+translucent stone wall
+
+반투명 석벽
+%%%%
+#ko-verified: 0.35.0
+translucent unnaturally hard rock wall
+
+비정상적으로 단단한 반투명 암벽
+%%%%
+#ko-verified: 0.35.0
+iron grate
+
+쇠창살
+%%%%
+#ko-verified: 0.35.0
+open sea
+
+망망대해
+%%%%
+#ko-verified: 0.35.0
+endless lava
+
+끝없는 용암
+%%%%
+#ko-verified: 0.35.0
+endless expanse of salt
+
+끝없는 소금 벌판
+%%%%
+#ko-verified: 0.35.0
+orcish idol
+
+오크 우상
+%%%%
+#ko-verified: 0.35.0
+metal statue
+
+금속 조각상
+%%%%
+#ko-verified: 0.35.0
+granite statue
+
+화강암 조각상
+%%%%
+#ko-verified: 0.35.0
+zot statue
+
+조트 조각상
+%%%%
+#ko-verified: 0.35.0
+portal to somewhere
+
+어딘가로 가는 차원문
+%%%%
+#ko-verified: 0.35.0
+some lava
+
+용암
+%%%%
+#ko-verified: 0.35.0
+some deep water
+
+깊은 물
+%%%%
+#ko-verified: 0.35.0
+some shallow water
+
+얕은 물
+%%%%
+#ko-verified: 0.35.0
+toxic bog
+
+독성 늪
+%%%%
+#ko-verified: 0.35.0
+some mud
+
+진흙
+%%%%
+#ko-verified: 0.35.0
+airy dragon vein
+
+대기의 용맥
+%%%%
+#ko-verified: 0.35.0
+earthen dragon vein
+
+대지의 용맥
+%%%%
+#ko-verified: 0.35.0
+fiery dragon vein
+
+불의 용맥
+%%%%
+#ko-verified: 0.35.0
+icy dragon vein
+
+얼음의 용맥
+%%%%
+#ko-verified: 0.35.0
+patch of ice thorns
+
+얼음 가시 지대
+%%%%
+#ko-verified: 0.35.0
+patch of mould
+
+곰팡이 지대
+%%%%
+#ko-verified: 0.35.0
+floor
+
+바닥
+%%%%
+#ko-verified: 0.35.0
+orb dais
+
+오브 단상
+%%%%
+#ko-verified: 0.35.0
+collapsed entrance
+
+무너진 입구
+%%%%
+#ko-verified: 0.35.0
+broken door
+
+부서진 문
+%%%%
+#ko-verified: 0.35.0
+broken translucent door
+
+부서진 반투명 문
+%%%%
+#ko-verified: 0.35.0
+open door
+
+열린 문
+%%%%
+#ko-verified: 0.35.0
+open translucent door
+
+열린 반투명 문
+%%%%
+#ko-verified: 0.35.0
+net trap
+
+그물 함정
+%%%%
+#ko-verified: 0.35.0
+pressure plate
+
+압력판
+%%%%
+#ko-verified: 0.35.0
+dispersal trap
+
+분산 함정
+%%%%
+#ko-verified: 0.35.0
+teleport trap
+
+순간이동 함정
+%%%%
+#ko-verified: 0.35.0
+permanent teleport trap
+
+영구 순간이동 함정
+%%%%
+#ko-verified: 0.35.0
+tyrant's trap
+
+폭군의 함정
+%%%%
+#ko-verified: 0.35.0
+archmage's trap
+
+대마법사의 함정
+%%%%
+#ko-verified: 0.35.0
+harlequin's trap
+
+광대의 함정
+%%%%
+#ko-verified: 0.35.0
+devourer's trap
+
+포식자의 함정
+%%%%
+#ko-verified: 0.35.0
+alarm trap
+
+경보 함정
+%%%%
+#ko-verified: 0.35.0
+zot trap
+
+조트 함정
+%%%%
+#ko-verified: 0.35.0
+passage of golubria
+
+골루브리아의 통로
+%%%%
+#ko-verified: 0.35.0
+shaft
+
+수직 갱도
+%%%%
+#ko-verified: 0.35.0
+web
+
+거미줄
+%%%%
+#ko-verified: 0.35.0
+dispersal trap (recharging)
+
+분산 함정 (재충전 중)
+%%%%
+#ko-verified: 0.35.0
+shop
+
+상점
+%%%%
+#ko-verified: 0.35.0
+abandoned shop
+
+버려진 상점
+%%%%
+#ko-verified: 0.35.0
+empty arch of ancient stone
+
+고대 석조 아치 (빈 곳)
+%%%%
+#ko-verified: 0.35.0
+detected shop or portal
+
+감지된 상점 또는 차원문
+%%%%
+#ko-verified: 0.35.0
+escape hatch in the floor
+
+바닥의 탈출 해치
+%%%%
+#ko-verified: 0.35.0
+escape hatch in the ceiling
+
+천장의 탈출 해치
+%%%%
+#ko-verified: 0.35.0
+gateway to the iron city of dis
+
+강철 도시 디스로 가는 관문
+%%%%
+#ko-verified: 0.35.0
+gateway leading out of dis
+
+디스에서 나가는 관문
+%%%%
+#ko-verified: 0.35.0
+gateway to the ashen valley of gehenna
+
+잿빛 골짜기 게헨나로 가는 관문
+%%%%
+#ko-verified: 0.35.0
+gateway leading out of gehenna
+
+게헨나에서 나가는 관문
+%%%%
+#ko-verified: 0.35.0
+gateway to the freezing wastes of cocytus
+
+얼어붙은 황야 코키투스로 가는 관문
+%%%%
+#ko-verified: 0.35.0
+gateway leading out of cocytus
+
+코키투스에서 나가는 관문
+%%%%
+#ko-verified: 0.35.0
+gateway to the decaying netherworld of tartarus
+
+썩어 가는 저승 타르타로스로 가는 관문
+%%%%
+#ko-verified: 0.35.0
+gateway leading out of tartarus
+
+타르타로스에서 나가는 관문
+%%%%
+#ko-verified: 0.35.0
+gateway to hell
+
+지옥으로 가는 관문
+%%%%
+#ko-verified: 0.35.0
+gateway back to the dungeon
+
+던전으로 돌아가는 관문
+%%%%
+#ko-verified: 0.35.0
+one-way gate to the infinite horrors of the abyss
+
+어비스의 무한한 공포로 가는 일방통행 관문
+%%%%
+#ko-verified: 0.35.0
+exit through the horrors of the abyss
+
+어비스의 공포를 지나는 출구
+%%%%
+#ko-verified: 0.35.0
+gateway leading out of the abyss
+
+어비스에서 나가는 관문
+%%%%
+#ko-verified: 0.35.0
+one-way gate leading to the halls of pandemonium
+
+판데모니움의 전당으로 가는 일방통행 관문
+%%%%
+#ko-verified: 0.35.0
+gate leading to another region of pandemonium
+
+판데모니움의 다른 지역으로 가는 관문
+%%%%
+#ko-verified: 0.35.0
+gate leading out of pandemonium
+
+판데모니움에서 나가는 관문
+%%%%
+#ko-verified: 0.35.0
+gate to the vaults
+
+금고로 가는 관문
+%%%%
+#ko-verified: 0.35.0
+gate leading back out of this place
+
+이곳에서 나가는 관문
+%%%%
+#ko-verified: 0.35.0
+gate to the realm of zot
+
+조트의 영역으로 가는 관문
+%%%%
+#ko-verified: 0.35.0
+one-way gateway to a ziggurat
+
+지구라트로 가는 일방통행 관문
+%%%%
+#ko-verified: 0.35.0
+gateway to a bazaar
+
+시장으로 가는 관문
+%%%%
+#ko-verified: 0.35.0
+portal to a secret trove of treasure
+
+숨겨진 보물고로 가는 차원문
+%%%%
+#ko-verified: 0.35.0
+phantasmal passage
+
+환영의 통로
+%%%%
+#ko-verified: 0.35.0
+glowing drain
+
+빛나는 배수구
+%%%%
+#ko-verified: 0.35.0
+sand-covered staircase
+
+모래에 덮인 계단
+%%%%
+#ko-verified: 0.35.0
+flagged portal
+
+깃발 꽂힌 차원문
+%%%%
+#ko-verified: 0.35.0
+gate leading to a gauntlet
+
+시련장으로 가는 관문
+%%%%
+#ko-verified: 0.35.0
+frozen archway
+
+얼어붙은 아치
+%%%%
+#ko-verified: 0.35.0
+dark tunnel
+
+어두운 터널
+%%%%
+#ko-verified: 0.35.0
+mutagenic drain
+
+변이 유발 배수구
+%%%%
+#ko-verified: 0.35.0
+magical portal
+
+마법 차원문
+%%%%
+#ko-verified: 0.35.0
+crumbling gateway
+
+무너져 가는 관문
+%%%%
+#ko-verified: 0.35.0
+gate leading to okawaru's arena
+
+오카와루의 투기장으로 가는 관문
+%%%%
+#ko-verified: 0.35.0
+gate leading to the crucible of flesh
+
+살덩이 도가니로 가는 관문
+%%%%
+#ko-verified: 0.35.0
+gate leading to xom's arena
+
+좀의 투기장으로 가는 관문
+%%%%
+#ko-verified: 0.35.0
+ice covered gate leading back out of this place
+
+이곳에서 나가는 얼음 덮인 관문
+%%%%
+#ko-verified: 0.35.0
+rocky tunnel leading out of this place
+
+이곳에서 나가는 바위 터널
+%%%%
+#ko-verified: 0.35.0
+portal leading out of this place
+
+이곳에서 나가는 차원문
+%%%%
+#ko-verified: 0.35.0
+staircase leading out of the dungeon
+
+던전 밖으로 나가는 계단
+%%%%
+#ko-verified: 0.35.0
+staircase to the slime pits
+
+점액 구덩이로 가는 계단
+%%%%
+#ko-verified: 0.35.0
+staircase back to the lair
+
+짐승 소굴로 돌아가는 계단
+%%%%
+#ko-verified: 0.35.0
+staircase to the orcish mines
+
+오크 광산으로 가는 계단
+%%%%
+#ko-verified: 0.35.0
+staircase back to the dungeon
+
+던전으로 돌아가는 계단
+%%%%
+#ko-verified: 0.35.0
+staircase to the lair
+
+짐승 소굴로 가는 계단
+%%%%
+#ko-verified: 0.35.0
+staircase to the crypt
+
+지하 묘지로 가는 계단
+%%%%
+#ko-verified: 0.35.0
+staircase back to the vaults
+
+금고로 돌아가는 계단
+%%%%
+#ko-verified: 0.35.0
+staircase to the ecumenical temple
+
+만신전으로 가는 계단
+%%%%
+#ko-verified: 0.35.0
+staircase to the snake pit
+
+뱀 구덩이로 가는 계단
+%%%%
+#ko-verified: 0.35.0
+staircase to the elven halls
+
+엘프 전당으로 가는 계단
+%%%%
+#ko-verified: 0.35.0
+staircase back to the mines
+
+광산으로 돌아가는 계단
+%%%%
+#ko-verified: 0.35.0
+staircase to the tomb
+
+고대인의 무덤으로 가는 계단
+%%%%
+#ko-verified: 0.35.0
+staircase back to the crypt
+
+지하 묘지로 돌아가는 계단
+%%%%
+#ko-verified: 0.35.0
+staircase to the swamp
+
+늪으로 가는 계단
+%%%%
+#ko-verified: 0.35.0
+staircase to the shoals
+
+여울로 가는 계단
+%%%%
+#ko-verified: 0.35.0
+hole to the spider nest
+
+거미 둥지로 가는 구멍
+%%%%
+#ko-verified: 0.35.0
+crawl-hole back to the lair
+
+짐승 소굴로 돌아가는 기어가는 구멍
+%%%%
+#ko-verified: 0.35.0
+staircase to the depths
+
+심층부로 가는 계단
+%%%%
+#ko-verified: 0.35.0
+detected altar
+
+감지된 제단
+%%%%
+#ko-verified: 0.35.0
+glowing silver altar of zin
+
+진의 빛나는 은빛 제단
+%%%%
+#ko-verified: 0.35.0
+glowing golden altar of the shining one
+
+빛나는 자의 빛나는 황금 제단
+%%%%
+#ko-verified: 0.35.0
+ancient bone altar of kikubaaqudgha
+
+키쿠바쿠드하의 오래된 뼈 제단
+%%%%
+#ko-verified: 0.35.0
+basalt altar of yredelemnul
+
+이레델렘눌의 현무암 제단
+%%%%
+#ko-verified: 0.35.0
+shimmering altar of xom
+
+좀의 일렁이는 제단
+%%%%
+#ko-verified: 0.35.0
+radiant altar of vehumet
+
+베후멧의 찬란한 제단
+%%%%
+#ko-verified: 0.35.0
+iron altar of okawaru
+
+오카와루의 강철 제단
+%%%%
+#ko-verified: 0.35.0
+burning altar of makhleb
+
+마클렙의 불타는 제단
+%%%%
+#ko-verified: 0.35.0
+shimmering blue altar of sif muna
+
+시프 무나의 일렁이는 푸른 제단
+%%%%
+#ko-verified: 0.35.0
+bloodstained altar of trog
+
+트로그의 피 묻은 제단
+%%%%
+#ko-verified: 0.35.0
+sparkling altar of nemelex xobeh
+
+네멜렉스 조베의 반짝이는 제단
+%%%%
+#ko-verified: 0.35.0
+white marble altar of elyvilon
+
+엘리빌론의 흰 대리석 제단
+%%%%
+#ko-verified: 0.35.0
+corrupted altar of lugonu
+
+루고누의 타락한 제단
+%%%%
+#ko-verified: 0.35.0
+roughly hewn altar of beogh
+
+베오그의 거칠게 깎은 제단
+%%%%
+#ko-verified: 0.35.0
+viscous altar of jiyva
+
+지바의 끈적한 제단
+%%%%
+#ko-verified: 0.35.0
+blossoming altar of fedhas
+
+페다스의 꽃 피는 제단
+%%%%
+#ko-verified: 0.35.0
+snail-covered altar of cheibriados
+
+체이브리아도스의 달팽이 덮인 제단
+%%%%
+#ko-verified: 0.35.0
+broken altar of ashenzari
+
+아셴자리의 부서진 제단
+%%%%
+#ko-verified: 0.35.0
+shadowy altar of dithmenos
+
+디스메노스의 그림자 진 제단
+%%%%
+#ko-verified: 0.35.0
+opulent altar of gozag
+
+고자그의 호화로운 제단
+%%%%
+#ko-verified: 0.35.0
+stormy altar of qazlal
+
+카즐랄의 폭풍 이는 제단
+%%%%
+#ko-verified: 0.35.0
+sacrificial altar of ru
+
+루의 희생 제단
+%%%%
+#ko-verified: 0.35.0
+faded altar of an unknown god
+
+알 수 없는 신의 빛바랜 제단
+%%%%
+#ko-verified: 0.35.0
+hide-covered altar of uskayaw
+
+우스카야우의 가죽 덮인 제단
+%%%%
+#ko-verified: 0.35.0
+hazy altar of hepliaklqana
+
+헤플리아클카나의 흐릿한 제단
+%%%%
+#ko-verified: 0.35.0
+ornate altar of the wu jian council
+
+우 지안 의회의 화려한 제단
+%%%%
+#ko-verified: 0.35.0
+candlelit altar of ignis
+
+이그니스의 촛불 켜진 제단
+%%%%
+#ko-verified: 0.35.0
+fountain of clear blue water
+
+맑고 푸른 물의 샘
+%%%%
+#ko-verified: 0.35.0
+fountain of sparkling water
+
+반짝이는 물의 샘
+%%%%
+#ko-verified: 0.35.0
+fountain of blood
+
+피의 샘
+%%%%
+#ko-verified: 0.35.0
+fountain of eyes
+
+눈알의 샘
+%%%%
+#ko-verified: 0.35.0
+dry fountain
+
+마른 샘
+%%%%
+#ko-verified: 0.35.0
+decorative floor
+
+장식된 바닥
+%%%%
+#ko-verified: 0.35.0
+runelight
+
+룬 불빛
+%%%%
+#ko-verified: 0.35.0
+purified mutation catalyst
+
+정화된 변이 촉매
+%%%%
+#ko-verified: 0.35.0
+cache of baked goods
+
+구운 음식 보관함
+%%%%
+#ko-verified: 0.35.0
+cache of fruit
+
+과일 보관함
+%%%%
+#ko-verified: 0.35.0
+cache of meat
+
+고기 보관함
+%%%%
+#ko-verified: 0.35.0
+transporter
+
+전송 장치
+%%%%
+#ko-verified: 0.35.0
+transporter landing site
+
+전송 장치 도착 지점
+%%%%
+#ko-verified: 0.35.0
+sealed passage leading up
+
+위로 이어진 봉인된 통로
+%%%%
+#ko-verified: 0.35.0
+sealed passage leading down
+
+아래로 이어진 봉인된 통로
+%%%%
+#ko-verified: 0.35.0
+gateway leading deeper into the abyss
+
+어비스 깊은 곳으로 가는 관문
+%%%%
+#ko-verified: 0.35.0
+binding sigil
+
+결박 인장
+%%%%
+#ko-verified: 0.35.0
+spike launcher
+
+가시 발사기
+%%%%
+#ko-verified: 0.35.0
+frigid wall
+
+극한의 벽
+%%%%
