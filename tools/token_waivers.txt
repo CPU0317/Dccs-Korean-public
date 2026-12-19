@@ -70,3 +70,29 @@ strings/messages-player.txt:{0} quivers in your {1}.
 strings/messages-player.txt:{0} feels dull in your {1}.
 strings/messages-player.txt:gozag grants {0} a complimentary blessing in exchange for {1} services.
 strings/messages-player.txt:transforming right now would cause you to {0}!
+strings/messages-monsters.txt:{0} loses {1} grip on your mind.
+strings/messages-monsters.txt:{0} attack snaps {1} out of {2} fear.
+strings/messages-monsters.txt:{0} snaps out of {1} daze.
+strings/messages-monsters.txt:{0} is freed from {1} curse.
+strings/messages-monsters.txt:{0} turns {1} attention back to you.
+strings/messages-monsters.txt:{0} stops winding {1} clockwork bee.
+strings/messages-monsters.txt:{0} continues winding {1} clockwork bee....
+strings/messages-monsters.txt:{0} abandons {1} pursuit.
+strings/messages-monsters.txt:{0} regains {1} memory of {2}.
+strings/messages-monsters.txt:{0} falls from {1} now dead mount.
+strings/messages-monsters.txt:{0} is invisible, and you have no allies that can see {1}.
+strings/messages-monsters.txt:{0} is invisible, and {1} can't see {2}.
+strings/messages-religion.txt:{0} turns {1} attention towards your shadow.
+strings/messages-religion.txt:you challenge {0} to single combat, but {1} is merely a clone!
+strings/messages-religion.txt:{0} remembers more of {1} old skill.
+strings/messages-religion.txt:{0} remembers how to cast {1} spells more powerfully.
+strings/messages-religion.txt:{0} remembers how to pin enemies in place with {1} attacks.
+strings/messages-religion.txt:{0} remembers the full extent of {1} fortitude.
+strings/messages-spells.txt:you crush the flux bauble in your {0} and feel its energy flooding your body.
+strings/messages-spells.txt:{0} is pinned to {1} own shadow.
+strings/messages-spells.txt:{0} draws nearby shadows into {1}.
+strings/messages-spells.txt:{0} draws you further into {1} thrall.
+strings/messages-spells.txt:{0} cannot be bound by the sigil due to {1} high momentum!
+strings/messages-spells.txt:a fragment of {0} soul is dislodged from {1} body.
+strings/messages-spells.txt:{0} constructs a shell of ice in front of {1}.
+strings/messages-spells.txt:{0} forges a skittering defender to stand by {1} side.

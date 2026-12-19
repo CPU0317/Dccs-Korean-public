@@ -1,0 +1,1602 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/messages-monsters.txt
+%%%%
+#ko-verified: 0.35.0
+{0} stares at you suspiciously for a moment, then relaxes.
+
+{0:이} 잠시 의심스럽게 당신을 쳐다보더니 긴장을 풀었다.
+%%%%
+#ko-verified: 0.35.0
+{0} trembles before you.
+
+{0:이} 당신 앞에서 떤다.
+%%%%
+#ko-verified: 0.35.0
+You are mesmerised by {0}!
+
+{0}에게 홀렸다!
+%%%%
+#ko-verified: 0.35.0
+You can no longer hear {0} singing!
+
+더 이상 {0}의 노랫소리가 들리지 않는다!
+%%%%
+#ko-verified: 0.35.0
+The silence clears your mind.
+
+고요함에 정신이 맑아졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} stops singing.
+
+{0:이} 노래를 멈췄다.
+%%%%
+#ko-verified: 0.35.0
+{0} loses {1} grip on your mind.
+
+{0:이} 당신의 정신을 놓쳤다.
+%%%%
+#ko-verified: 0.35.0
+You are no longer mesmerised.
+
+더 이상 홀려 있지 않다.
+%%%%
+#ko-verified: 0.35.0
+{0} returns to the mists of memory.
+
+{0:이} 기억의 안개 속으로 돌아갔다.
+%%%%
+#ko-verified: 0.35.0
+{0} departs this earthly plane.
+
+{0:이} 이 지상의 차원을 떠났다.
+%%%%
+#ko-verified: 0.35.0
+Pikel's spell is broken, but his former {0} can only feel hate for you!
+
+피켈의 주문은 풀렸지만, 그의 옛 {0:은} 당신에게 증오만 느낀다!
+%%%%
+#ko-verified: 0.35.0
+With Pikel's spell broken, his former {0} freedom.
+
+피켈의 주문이 풀리자 그의 옛 {0:이} 자유를 얻었다.
+%%%%
+#ko-verified: 0.35.0
+The hog vanishes!
+
+멧돼지가 사라졌다!
+%%%%
+#ko-verified: 0.35.0
+Saving ghost: {0}
+
+유령 저장: {0}
+%%%%
+#ko-verified: 0.35.0
+{0} is empowered by the presence of the orb!
+
+{0:이} 오브의 존재로 강해졌다!
+%%%%
+#ko-verified: 0.35.0
+{0} separates from {1}.
+
+{0:이} {1}에게서 떨어져 나왔다.
+%%%%
+#ko-verified: 0.35.0
+{0} splits.
+
+{0:이} 갈라졌다.
+%%%%
+#ko-verified: 0.35.0
+Two slime creatures merge to form {0}.
+
+점액 생물 둘이 합쳐져 {0:이} 되었다.
+%%%%
+#ko-verified: 0.35.0
+Something merges into {0}, and it vanishes!
+
+무언가가 {0:과} 합쳐지며 사라졌다!
+%%%%
+#ko-verified: 0.35.0
+{0} merges with something you can't see.
+
+{0:이} 보이지 않는 무언가와 합쳐졌다.
+%%%%
+#ko-verified: 0.35.0
+A slime creature is ejected from {0} body as it begins to warp and change.
+
+{0} 몸이 뒤틀리며 변하기 시작하자 점액 생물 하나가 튀어나왔다.
+%%%%
+#ko-verified: 0.35.0
+{0} slime creatures are ejected from {1} body as it begins to warp and change.
+
+{1} 몸이 뒤틀리며 변하기 시작하자 점액 생물 {0}마리가 튀어나왔다.
+%%%%
+#ko-verified: 0.35.0
+{0} sacrifices itself to reknit {1}!
+
+{0:이} 스스로를 희생해 {1:을} 다시 엮었다!
+%%%%
+#ko-verified: 0.35.0
+Jet-black ravens fly out from beneath {0} foliage!
+
+{0} 잎사귀 밑에서 새까만 까마귀들이 날아올랐다!
+%%%%
+#ko-verified: 0.35.0
+Angry insects surge out from beneath {0} foliage!
+
+{0} 잎사귀 밑에서 성난 벌레 떼가 쏟아져 나왔다!
+%%%%
+#ko-verified: 0.35.0
+{0} cracks slightly.
+
+{0}에 금이 살짝 갔다.
+%%%%
+#ko-verified: 0.35.0
+{0} shakes eagerly.
+
+{0:이} 들뜬 듯 흔들린다.
+%%%%
+#ko-verified: 0.35.0
+{0} hatches with a roar like a landslide!
+
+{0:이} 산사태 같은 포효와 함께 부화했다!
+%%%%
+#ko-verified: 0.35.0
+{0} absorbs {1} nearby slime creatures and {2}.
+
+{0:이} 근처의 점액 생물 {1}마리를 흡수하고 {2}.
+%%%%
+#ko-verified: 0.35.0
+{0} absorbs a nearby slime creature and {1}.
+
+{0:이} 근처의 점액 생물 하나를 흡수하고 {1}.
+%%%%
+#ko-verified: 0.35.0
+{0} flows with the water.
+
+{0:이} 물과 함께 흘러갔다.
+%%%%
+#ko-verified: 0.35.0
+{0} flows through the trees.
+
+{0:이} 나무 사이로 흘러갔다.
+%%%%
+#ko-verified: 0.35.0
+{0} is distracted by {1}.
+
+{0:이} {1}에 한눈을 팔았다.
+%%%%
+#ko-verified: 0.35.0
+{0} glows brighter.
+
+{0:이} 더 밝게 빛난다.
+%%%%
+#ko-verified: 0.35.0
+{0} blazes with a fierce heat.
+
+{0:이} 맹렬한 열기로 타오른다.
+%%%%
+#ko-verified: 0.35.0
+You feel the power of Zot begin to gather its forces!
+
+조트의 힘이 군세를 모으기 시작하는 것이 느껴진다!
+%%%%
+#ko-verified: 0.35.0
+{0} raises briars to defend itself!
+
+{0:이} 자신을 지키려고 가시덤불을 일으켰다!
+%%%%
+#ko-verified: 0.35.0
+{0} is stunned by your conviction and fails to attack.
+
+{0:이} 당신의 확신에 압도되어 공격하지 못했다.
+%%%%
+#ko-verified: 0.35.0
+You redirect {0}'s attack!
+
+{0}의 공격을 다른 곳으로 돌렸다!
+%%%%
+#ko-verified: 0.35.0
+{0} swoops through the air toward {1}!
+
+{0:이} 공중을 가르며 {1}에게 덤벼들었다!
+%%%%
+#ko-verified: 0.35.0
+{0} slips past {1}!
+
+{0:이} {1:을} 스쳐 지나갔다!
+%%%%
+#ko-verified: 0.35.0
+{0} crumbles as it rolls away.
+
+{0:이} 굴러가며 부스러졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} slams into {1} and falls apart!
+
+{0:이} {1}에 부딪혀 부서졌다!
+%%%%
+#ko-verified: 0.35.0
+{0} crushes {1} against {2} and falls apart!
+
+{0:이} {1:을} {2}에 짓누르고 부서졌다!
+%%%%
+#ko-verified: 0.35.0
+{0} crumbles against {1}.
+
+{0:이} {1}에 부딪혀 부스러졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} is abraded by the {1} and falls apart.
+
+{0:이} {1}에 깎여 부서졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} sinks back into the magma.
+
+{0:이} 다시 마그마 속으로 가라앉았다.
+%%%%
+#ko-verified: 0.35.0
+sinks back into the magma.
+
+다시 마그마 속으로 가라앉았다.
+%%%%
+#ko-verified: 0.35.0
+{0} core grows cold and it stops moving.
+
+{0} 핵이 식으며 움직임을 멈췄다.
+%%%%
+#ko-verified: 0.35.0
+{0} core flares to life once more.
+
+{0} 핵이 다시 한번 활활 타올랐다.
+%%%%
+#ko-verified: 0.35.0
+{0} flashes!
+
+{0:이} 번쩍였다!
+%%%%
+#ko-verified: 0.35.0
+{0} violently releases its spores.
+
+{0:이} 포자를 격렬하게 내뿜었다.
+%%%%
+#ko-verified: 0.35.0
+{0} is dazed by the spores.
+
+{0:이} 포자에 멍해졌다.
+%%%%
+#ko-verified: 0.35.0
+You are dazed by the spores!
+
+포자에 멍해졌다!
+%%%%
+#ko-verified: 0.35.0
+{0} zaps a wand.
+
+{0:이} 마법봉을 휘둘렀다.
+%%%%
+#ko-verified: 0.35.0
+You hear a zap.
+
+지직 하는 소리가 들렸다.
+%%%%
+#ko-verified: 0.35.0
+for monster '{0}' consumed no energy
+
+몬스터 '{0}'에 대해 에너지를 소모하지 않았다
+%%%%
+#ko-verified: 0.35.0
+Monster {0} became detached from env.mgrid in handle_monster_move() loop
+
+몬스터 {0}이 handle_monster_move() 반복 중 env.mgrid에서 떨어져 나갔다
+%%%%
+#ko-verified: 0.35.0
+Monster {0} re-attached itself to env.mgrid in handle_monster_move() loop
+
+몬스터 {0}이 handle_monster_move() 반복 중 env.mgrid에 다시 붙었다
+%%%%
+#ko-verified: 0.35.0
+{0} crackles loudly.
+
+{0:이} 요란하게 지직거린다.
+%%%%
+#ko-verified: 0.35.0
+You hear a loud crackle.
+
+요란한 지직거림이 들렸다.
+%%%%
+#ko-verified: 0.35.0
+{0} returns to your side.
+
+{0:이} 당신 곁으로 돌아왔다.
+%%%%
+#ko-verified: 0.35.0
+{0} searing ray is interrupted.
+
+{0} 작열 광선이 끊겼다.
+%%%%
+#ko-verified: 0.35.0
+{0} is distracted by your dazzling golden aura.
+
+{0:이} 당신의 눈부신 황금빛 기운에 한눈을 팔았다.
+%%%%
+#ko-verified: 0.35.0
+Something you can't see is thrashing in a web.
+
+보이지 않는 무언가가 거미줄에서 버둥거린다.
+%%%%
+#ko-verified: 0.35.0
+{0} struggles to get unstuck from the web.
+
+{0:이} 거미줄에서 빠져나오려고 버둥거린다.
+%%%%
+#ko-verified: 0.35.0
+{0} tears free of the web.
+
+{0:이} 거미줄을 찢고 빠져나왔다.
+%%%%
+#ko-verified: 0.35.0
+Something wriggles in the net.
+
+무언가가 그물 속에서 꿈틀거린다.
+%%%%
+#ko-verified: 0.35.0
+{0} struggles against the net.
+
+{0:이} 그물에 맞서 버둥거린다.
+%%%%
+#ko-verified: 0.35.0
+The net rips apart, and {0} comes free!
+
+그물이 찢어지며 {0:이} 빠져나왔다!
+%%%%
+#ko-verified: 0.35.0
+All of a sudden the net rips apart!
+
+갑자기 그물이 찢어졌다!
+%%%%
+#ko-verified: 0.35.0
+You feel yourself growing ill in the presence of {0}.
+
+{0} 곁에 있으니 몸이 아파 오는 것이 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+{0} watery aura covers {1}.
+
+{0} 물의 기운이 {1:을} 덮었다.
+%%%%
+#ko-verified: 0.35.0
+{0} leaves your sight.
+
+{0:이} 시야에서 벗어났다.
+%%%%
+#ko-verified: 0.35.0
+{0} splits in two!
+
+{0:이} 둘로 갈라졌다!
+%%%%
+#ko-verified: 0.35.0
+You hear a squelching noise.
+
+철퍽거리는 소리가 들렸다.
+%%%%
+#ko-verified: 0.35.0
+{0} struggles to escape constriction.
+
+{0:이} 조임에서 벗어나려고 버둥거린다.
+%%%%
+#ko-verified: 0.35.0
+The door bursts into shrapnel!
+
+문이 터져 파편이 되었다!
+%%%%
+#ko-verified: 0.35.0
+{0} bursts through the door, destroying it!
+
+{0:이} 문을 부수고 뛰어들었다!
+%%%%
+#ko-verified: 0.35.0
+The door mysteriously vanishes.
+
+문이 기이하게 사라졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} eats the door!
+
+{0:이} 문을 먹어 치웠다!
+%%%%
+#ko-verified: 0.35.0
+{0} rages.
+
+{0:이} 날뛴다.
+%%%%
+#ko-verified: 0.35.0
+{0} flops around on dry land!
+
+{0:이} 마른 땅에서 퍼덕거린다!
+%%%%
+#ko-verified: 0.35.0
+{0} falters for a moment.
+
+{0:이} 잠시 비틀거렸다.
+%%%%
+#ko-verified: 0.35.0
+{0} knocks down a tree!
+
+{0:이} 나무를 쓰러뜨렸다!
+%%%%
+#ko-verified: 0.35.0
+stealth: {0}
+
+은신: {0}
+%%%%
+#ko-verified: 0.35.0
+Being near {0} leaves you feeling lethargic.
+
+{0} 가까이 있으니 무기력해진다.
+%%%%
+#ko-verified: 0.35.0
+{0} gaze reveals you to all!
+
+{0} 시선이 당신의 모습을 모두에게 드러냈다!
+%%%%
+#ko-verified: 0.35.0
+It's been too long! Stop travelling.
+
+너무 오래 걸렸다! 이동을 멈춘다.
+%%%%
+#ko-verified: 0.35.0
+{0} attack snaps {1} out of {2} fear.
+
+{0} 공격에 {1:이} 공포에서 깨어났다.
+%%%%
+#ko-verified: 0.35.0
+{0} snaps out of {1} daze.
+
+{0:이} 멍한 상태에서 정신을 차렸다.
+%%%%
+#ko-verified: 0.35.0
+{0} passes through the gate.
+
+{0:이} 관문을 통과했다.
+%%%%
+#ko-verified: 0.35.0
+The shaft crumbles and collapses.
+
+갱도가 바스러지며 무너졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} seems to step out of {1}!
+
+{0:이} {1}에게서 걸어 나온 것 같다!
+%%%%
+#ko-verified: 0.35.0
+{0} seems to draw {1} out of {2}!
+
+{0:이} {2}에게서 {1:을} 끌어낸 것 같다!
+%%%%
+#ko-verified: 0.35.0
+Suddenly you stand beside yourself.
+
+갑자기 당신 옆에 당신이 서 있다.
+%%%%
+#ko-verified: 0.35.0
+There is a horrible, sudden wrenching feeling in your soul!
+
+영혼이 갑자기 끔찍하게 비틀리는 느낌이 든다!
+%%%%
+#ko-verified: 0.35.0
+{0} is duplicated!
+
+{0:이} 복제되었다!
+%%%%
+#ko-verified: 0.35.0
+{0} is no longer in a wild frenzy.
+
+{0:은} 더 이상 광란에 빠져 있지 않다.
+%%%%
+#ko-verified: 0.35.0
+{0} is no longer berserk.
+
+{0:은} 더 이상 광폭화 상태가 아니다.
+%%%%
+#ko-verified: 0.35.0
+{0} looks more energetic.
+
+{0:이} 더 활기차 보인다.
+%%%%
+#ko-verified: 0.35.0
+{0} divine vigour fades away.
+
+{0} 신성한 활력이 사라졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} is no longer moving quickly.
+
+{0:은} 더 이상 빠르게 움직이지 않는다.
+%%%%
+#ko-verified: 0.35.0
+{0} slows down.
+
+{0:이} 느려졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} becomes audible again.
+
+{0}의 소리가 다시 들린다.
+%%%%
+#ko-verified: 0.35.0
+{0} no longer looks unusually strong.
+
+{0:은} 더 이상 유난히 강해 보이지 않는다.
+%%%%
+#ko-verified: 0.35.0
+{0} is no longer moving slowly.
+
+{0:은} 더 이상 느리게 움직이지 않는다.
+%%%%
+#ko-verified: 0.35.0
+{0} is no longer overcome with frustration.
+
+{0:은} 더 이상 짜증에 휩싸여 있지 않다.
+%%%%
+#ko-verified: 0.35.0
+{0} is no longer paralysed.
+
+{0:은} 더 이상 마비 상태가 아니다.
+%%%%
+#ko-verified: 0.35.0
+{0} is no longer petrified.
+
+{0:은} 더 이상 석화 상태가 아니다.
+%%%%
+#ko-verified: 0.35.0
+{0} seems less confused.
+
+{0:이} 덜 혼란스러워 보인다.
+%%%%
+#ko-verified: 0.35.0
+{0} appears from thin air!
+
+{0:이} 허공에서 나타났다!
+%%%%
+#ko-verified: 0.35.0
+{0} stops glowing.
+
+{0:이} 더 이상 빛나지 않는다.
+%%%%
+#ko-verified: 0.35.0
+{0} stops glowing and disappears.
+
+{0:이} 빛을 잃고 사라졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} stops burning.
+
+{0:이} 더 이상 타지 않는다.
+%%%%
+#ko-verified: 0.35.0
+{0} looks more healthy.
+
+{0:이} 더 건강해 보인다.
+%%%%
+#ko-verified: 0.35.0
+You lose your grip on {0} soul.
+
+{0} 영혼을 놓쳤다.
+%%%%
+#ko-verified: 0.35.0
+{0} is no longer liquefying the ground.
+
+{0:은} 더 이상 땅을 액화시키지 않는다.
+%%%%
+#ko-verified: 0.35.0
+{0} is no longer dazed.
+
+{0:은} 더 이상 멍하지 않다.
+%%%%
+#ko-verified: 0.35.0
+{0} inner flame fades away.
+
+{0} 내면의 불꽃이 사라졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} is no longer mute.
+
+{0:은} 더 이상 말을 못 하는 상태가 아니다.
+%%%%
+#ko-verified: 0.35.0
+{0} is no longer blind.
+
+{0:은} 더 이상 눈먼 상태가 아니다.
+%%%%
+#ko-verified: 0.35.0
+{0} is no longer stupefied.
+
+{0:은} 더 이상 멍청해진 상태가 아니다.
+%%%%
+#ko-verified: 0.35.0
+{0} is no longer mad.
+
+{0:은} 더 이상 미쳐 있지 않다.
+%%%%
+#ko-verified: 0.35.0
+{0} is no longer regenerating.
+
+{0:은} 더 이상 재생하지 않는다.
+%%%%
+#ko-verified: 0.35.0
+{0} is no longer strong-willed.
+
+{0:은} 더 이상 의지가 굳세지 않다.
+%%%%
+#ko-verified: 0.35.0
+{0} is no longer weakened.
+
+{0:은} 더 이상 약화 상태가 아니다.
+%%%%
+#ko-verified: 0.35.0
+{0} toxic aura wanes.
+
+{0} 독성 기운이 약해졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} is no longer more vulnerable to fire.
+
+{0:은} 더 이상 화염에 더 취약하지 않다.
+%%%%
+#ko-verified: 0.35.0
+{0} is no longer more vulnerable to poison.
+
+{0:은} 더 이상 독에 더 취약하지 않다.
+%%%%
+#ko-verified: 0.35.0
+{0} is no longer unusually agile.
+
+{0:은} 더 이상 유난히 날렵하지 않다.
+%%%%
+#ko-verified: 0.35.0
+{0} is no longer encased in ice.
+
+{0:은} 더 이상 얼음에 갇혀 있지 않다.
+%%%%
+#ko-verified: 0.35.0
+{0} sign of ruin fades away.
+
+{0} 파멸의 징조가 사라졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} is no longer being sapped.
+
+{0:은} 더 이상 기운을 빼앗기지 않는다.
+%%%%
+#ko-verified: 0.35.0
+{0} is no longer corroded.
+
+{0:은} 더 이상 부식 상태가 아니다.
+%%%%
+#ko-verified: 0.35.0
+{0} seems less drained.
+
+{0:이} 덜 흡수된 것 같다.
+%%%%
+#ko-verified: 0.35.0
+{0} is no longer deflecting missiles.
+
+{0:은} 더 이상 투사체를 쳐 내지 않는다.
+%%%%
+#ko-verified: 0.35.0
+{0} is no longer unusually resistant.
+
+{0:은} 더 이상 유난히 저항력이 강하지 않다.
+%%%%
+#ko-verified: 0.35.0
+{0} seems less brilliant.
+
+{0:이} 덜 총명해 보인다.
+%%%%
+#ko-verified: 0.35.0
+{0} loses the glow of perfection.
+
+{0:이} 완벽함의 광채를 잃었다.
+%%%%
+#ko-verified: 0.35.0
+{0} soul is no longer bound.
+
+{0} 영혼이 더 이상 묶여 있지 않다.
+%%%%
+#ko-verified: 0.35.0
+{0} is no longer infested.
+
+{0:은} 더 이상 벌레가 들끓지 않는다.
+%%%%
+#ko-verified: 0.35.0
+The zombie hands constricting {0} return to the earth.
+
+{0:을} 조이던 좀비 손들이 땅으로 돌아갔다.
+%%%%
+#ko-verified: 0.35.0
+The roots constricting {0} sink back into the ground.
+
+{0:을} 조이던 뿌리가 다시 땅속으로 가라앉았다.
+%%%%
+#ko-verified: 0.35.0
+{0} stops rolling and uncurls.
+
+{0:이} 구르기를 멈추고 몸을 폈다.
+%%%%
+#ko-verified: 0.35.0
+{0} no longer looks unusually toxic.
+
+{0:은} 더 이상 유난히 독해 보이지 않는다.
+%%%%
+#ko-verified: 0.35.0
+{0} lost momentum returns!
+
+{0} 잃었던 운동량이 돌아왔다!
+%%%%
+#ko-verified: 0.35.0
+{0} shapes itself into a furious {1}!
+
+{0:이} 사나운 {1}의 모습으로 변했다!
+%%%%
+#ko-verified: 0.35.0
+{0} is freed from {1} curse.
+
+{0:이} 저주에서 풀려났다.
+%%%%
+#ko-verified: 0.35.0
+{0} turns {1} attention back to you.
+
+{0:이} 다시 당신에게 관심을 돌렸다.
+%%%%
+#ko-verified: 0.35.0
+The grapnel comes loose from {0}.
+
+갈고리가 {0}에게서 빠졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} looks more stable.
+
+{0:이} 더 안정되어 보인다.
+%%%%
+#ko-verified: 0.35.0
+{0} is no longer laced with chaos.
+
+{0:은} 더 이상 혼돈에 휘감겨 있지 않다.
+%%%%
+#ko-verified: 0.35.0
+{0} wakes up again.
+
+{0:이} 다시 깨어났다.
+%%%%
+#ko-verified: 0.35.0
+{0} memory burns away to nothing.
+
+{0} 기억이 타서 아무것도 남지 않았다.
+%%%%
+#ko-verified: 0.35.0
+{0} is no longer touched by paradox.
+
+{0:은} 더 이상 역설에 닿아 있지 않다.
+%%%%
+#ko-verified: 0.35.0
+The ward upon {0} fades away.
+
+{0}에게 걸린 보호막이 사라졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} spells are no longer diminished.
+
+{0} 주문이 더 이상 약화되지 않는다.
+%%%%
+#ko-verified: 0.35.0
+{0} magic is no longer disrupted.
+
+{0} 마법이 더 이상 방해받지 않는다.
+%%%%
+#ko-verified: 0.35.0
+{0} dark mirror aura disappears.
+
+{0} 어둠의 거울 기운이 사라졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} is no longer exposed.
+
+{0:은} 더 이상 드러나 있지 않다.
+%%%%
+#ko-verified: 0.35.0
+{0} stops stampeding.
+
+{0:이} 돌진을 멈췄다.
+%%%%
+#ko-verified: 0.35.0
+{0} divine shield fades away.
+
+{0} 신성한 방패가 사라졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} is no longer glowing with power.
+
+{0:은} 더 이상 힘으로 빛나지 않는다.
+%%%%
+#ko-verified: 0.35.0
+{0} is no longer insubstantial
+
+{0:은} 더 이상 실체가 흐리지 않다
+%%%%
+#ko-verified: 0.35.0
+The pull of {0} song draws you forwards.
+
+{0} 노래에 이끌려 앞으로 끌려갔다.
+%%%%
+#ko-verified: 0.35.0
+The shadowy forms in the deep grow still as others approach.
+
+다른 이들이 다가오자 깊은 곳의 그림자 형체들이 잠잠해졌다.
+%%%%
+#ko-verified: 0.35.0
+Shadowy forms rise from the deep at {0} song!
+
+{0} 노래에 맞춰 깊은 곳에서 그림자 형체들이 솟아올랐다!
+%%%%
+#ko-verified: 0.35.0
+The flames covering {0} go out.
+
+{0:을} 덮고 있던 불꽃이 꺼졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} suddenly becomes enraged!
+
+{0:이} 갑자기 격노했다!
+%%%%
+#ko-verified: 0.35.0
+You hear a distant and violent thrashing sound.
+
+멀리서 격렬하게 버둥거리는 소리가 들렸다.
+%%%%
+#ko-verified: 0.35.0
+{0} writhes!
+
+{0:이} 몸부림쳤다!
+%%%%
+#ko-verified: 0.35.0
+The winds around {0} start to calm down.
+
+{0} 주위의 바람이 잦아들기 시작했다.
+%%%%
+#ko-verified: 0.35.0
+{0} is seared!
+
+{0:이} 그을렸다!
+%%%%
+#ko-verified: 0.35.0
+{0} chant is interrupted.
+
+{0} 영창이 끊겼다.
+%%%%
+#ko-verified: 0.35.0
+{0} stops winding {1} clockwork bee.
+
+{0:이} 태엽 벌의 태엽 감기를 멈췄다.
+%%%%
+#ko-verified: 0.35.0
+{0} continues winding {1} clockwork bee....
+
+{0:이} 태엽 벌의 태엽을 계속 감는다....
+%%%%
+#ko-verified: 0.35.0
+{0} gasps for air!
+
+{0:이} 숨을 헐떡인다!
+%%%%
+#ko-verified: 0.35.0
+The winds around {0} calm down.
+
+{0} 주위의 바람이 잦아들었다.
+%%%%
+#ko-verified: 0.35.0
+{0} song is interrupted.
+
+{0} 노래가 끊겼다.
+%%%%
+#ko-verified: 0.35.0
+{0} is no longer haunted by guilt.
+
+{0:은} 더 이상 죄책감에 시달리지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Your grip on {0} soul is slipping...
+
+{0} 영혼을 쥔 손아귀가 풀려 간다...
+%%%%
+#ko-verified: 0.35.0
+{0} recovers from rimeblight.
+
+{0:이} 서리 마름병에서 회복되었다.
+%%%%
+#ko-verified: 0.35.0
+No path found!
+
+경로를 찾지 못했다!
+%%%%
+#ko-verified: 0.35.0
+{0}: Target out of reach! What now?
+
+{0}: 대상에 닿을 수 없다! 이제 어떻게 하지?
+%%%%
+#ko-verified: 0.35.0
+Need to calculate a path... (dist = {0})
+
+경로를 계산해야 한다... (거리 = {0})
+%%%%
+#ko-verified: 0.35.0
+Distance too great, don't attempt pathfinding! ({0})
+
+거리가 너무 멀어 경로 탐색을 하지 않는다! ({0})
+%%%%
+#ko-verified: 0.35.0
+Need a path for {0} from ({1}, {2}) to ({3}, {4}), max. dist = {5}
+
+{0}의 ({1}, {2})에서 ({3}, {4})까지의 경로가 필요하다, 최대 거리 = {5}
+%%%%
+#ko-verified: 0.35.0
+merfolk avatar target is ({0}, {1}), dist = {2}
+
+머포크 화신의 대상은 ({0}, {1}), 거리 = {2}
+%%%%
+#ko-verified: 0.35.0
+Found a path to ({0}, {1}) with {2} surrounding water squares
+
+주변 물 칸 {2}개로 ({0}, {1})까지의 경로를 찾았다
+%%%%
+#ko-verified: 0.35.0
+Monster {0} reached target ({1}, {2})
+
+몬스터 {0}이 대상 ({1}, {2})에 도달했다
+%%%%
+#ko-verified: 0.35.0
+Arrived at first waypoint.
+
+첫 경유지에 도착했다.
+%%%%
+#ko-verified: 0.35.0
+We reached the end of our path: stop travelling.
+
+경로의 끝에 도착했다. 이동을 멈춘다.
+%%%%
+#ko-verified: 0.35.0
+Next waypoint: ({0}, {1})
+
+다음 경유지: ({0}, {1})
+%%%%
+#ko-verified: 0.35.0
+Can't see waypoint grid.
+
+경유지 칸이 보이지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Need to erase {0} of {1} waypoints.
+
+경유지 {1}개 가운데 {0}개를 지워야 한다.
+%%%%
+#ko-verified: 0.35.0
+Monster {0} (pp: {1}, {2}) is now patrolling to ({3}, {4})
+
+몬스터 {0} (pp: {1}, {2})이 이제 ({3}, {4})로 순찰한다
+%%%%
+#ko-verified: 0.35.0
+The monster is already there!
+
+몬스터가 이미 그곳에 있다!
+%%%%
+#ko-verified: 0.35.0
+Couldn't find a path from ({0},{1}) to ({2},{3}).
+
+({0},{1})에서 ({2},{3})까지의 경로를 찾을 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Looking at neighbour ({0},{1})
+
+이웃 칸 ({0},{1}) 확인 중
+%%%%
+#ko-verified: 0.35.0
+old dist: {0}, new dist: {1}, infinite: {2}
+
+이전 거리: {0}, 새 거리: {1}, 무한: {2}
+%%%%
+#ko-verified: 0.35.0
+Adding ({0},{1}) to hash (total dist = {2})
+
+({0},{1})을 해시에 추가 (총 거리 = {2})
+%%%%
+#ko-verified: 0.35.0
+Improving ({0},{1}) to total dist {2}
+
+({0},{1})의 총 거리를 {2}로 개선
+%%%%
+#ko-verified: 0.35.0
+Arrived at target.
+
+대상에 도착했다.
+%%%%
+#ko-verified: 0.35.0
+Returning ({0}, {1}) as best pos with total dist {2}.
+
+총 거리 {2}인 ({0}, {1})을 최적 위치로 반환한다.
+%%%%
+#ko-verified: 0.35.0
+No positions for path length {0}.
+
+경로 길이 {0}에 해당하는 위치가 없다.
+%%%%
+#ko-verified: 0.35.0
+Backtracking...
+
+되돌아가는 중...
+%%%%
+#ko-verified: 0.35.0
+prev: ({0}, {1}), pos: ({2}, {3})
+
+이전: ({0}, {1}), 위치: ({2}, {3})
+%%%%
+#ko-verified: 0.35.0
+Waypoints:
+
+경유지:
+%%%%
+#ko-verified: 0.35.0
+waypoint: ({0}, {1})
+
+경유지: ({0}, {1})
+%%%%
+#ko-verified: 0.35.0
+in spawn_random_monsters()
+
+spawn_random_monsters() 안
+%%%%
+#ko-verified: 0.35.0
+in place_monster()
+
+place_monster() 안
+%%%%
+#ko-verified: 0.35.0
+Choose band members...
+
+무리 구성원을 고른다...
+%%%%
+#ko-verified: 0.35.0
+Monster {0} is patrolling around ({1}, {2}).
+
+몬스터 {0}이 ({1}, {2}) 주변을 순찰 중이다.
+%%%%
+#ko-verified: 0.35.0
+Warning: monster '{0}' is not yet fully coded.
+
+경고: 몬스터 '{0}'은 아직 다 구현되지 않았다.
+%%%%
+#ko-verified: 0.35.0
+in _choose_band()
+
+_choose_band() 안
+%%%%
+#ko-verified: 0.35.0
+in mons_place()
+
+mons_place() 안
+%%%%
+#ko-verified: 0.35.0
+Set class RANDOM_MONSTER
+
+RANDOM_MONSTER 클래스로 설정
+%%%%
+#ko-verified: 0.35.0
+Call _pick_zot_exit_defender()
+
+_pick_zot_exit_defender() 호출
+%%%%
+#ko-verified: 0.35.0
+{0} feels only hate for you!
+
+{0:은} 당신에게 증오만 느낀다!
+%%%%
+#ko-verified: 0.35.0
+{0} form twists and warps, and jellies spill out!
+
+{0} 형체가 뒤틀리며 젤리들이 쏟아져 나왔다!
+%%%%
+#ko-verified: 0.35.0
+{0} appearance momentarily alters.
+
+{0} 모습이 잠시 바뀌었다.
+%%%%
+#ko-verified: 0.35.0
+{0} shudders.
+
+{0:이} 몸을 떨었다.
+%%%%
+#ko-verified: 0.35.0
+{0} looks momentarily different.
+
+{0:이} 잠시 달라 보인다.
+%%%%
+#ko-verified: 0.35.0
+{0} appears out of thin air!
+
+{0:이} 허공에서 나타났다!
+%%%%
+#ko-verified: 0.35.0
+{0} quivers momentarily.
+
+{0:이} 잠시 떨렸다.
+%%%%
+#ko-verified: 0.35.0
+Failed to spawn projectile.
+
+투사체를 만들지 못했다.
+%%%%
+#ko-verified: 0.35.0
+{0} dissipates.
+
+{0:이} 흩어졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} detonates violently!
+
+{0:이} 격렬하게 폭발했다!
+%%%%
+#ko-verified: 0.35.0
+{0} hits {1}.
+
+{0:이} {1:을} 공격했다.
+%%%%
+#ko-verified: 0.35.0
+The orb fizzles.
+
+오브가 흐지부지 사라졌다.
+%%%%
+#ko-verified: 0.35.0
+The orbs collide in a blinding explosion!
+
+오브들이 부딪쳐 눈부신 폭발을 일으켰다!
+%%%%
+#ko-verified: 0.35.0
+You hear a loud magical explosion!
+
+요란한 마법 폭발음이 들렸다!
+%%%%
+#ko-verified: 0.35.0
+Error! failed to place monster in tentacle connect change
+
+오류! 촉수 연결 변경 중 몬스터를 배치하지 못했다
+%%%%
+#ko-verified: 0.35.0
+link information corruption!!! tentacle in chain doesn't match mindex
+
+연결 정보 손상!!! 사슬의 촉수가 mindex와 맞지 않는다
+%%%%
+#ko-verified: 0.35.0
+The vine drags {0} backwards!
+
+덩굴이 {0:을} 뒤로 끌어당겼다!
+%%%%
+#ko-verified: 0.35.0
+tentacle connect failed! What the heck!  severed status {0}
+
+촉수 연결 실패! 이게 뭐지!  절단 상태 {0}
+%%%%
+#ko-verified: 0.35.0
+The tentacle pulls {0} backwards!
+
+촉수가 {0:을} 뒤로 끌어당겼다!
+%%%%
+#ko-verified: 0.35.0
+A tentacle reaches out from the kraken!
+
+크라켄에게서 촉수가 뻗어 나왔다!
+%%%%
+#ko-verified: 0.35.0
+Tentacles reach out from the kraken!
+
+크라켄에게서 촉수들이 뻗어 나왔다!
+%%%%
+#ko-verified: 0.35.0
+A tentacle flies out from the starspawn's body!
+
+별의 자손의 몸에서 촉수가 튀어나왔다!
+%%%%
+#ko-verified: 0.35.0
+Tentacles burst from the starspawn's body!
+
+별의 자손의 몸에서 촉수들이 터져 나왔다!
+%%%%
+#ko-verified: 0.35.0
+{0} abandons {1} pursuit.
+
+{0:이} 추격을 포기했다.
+%%%%
+#ko-verified: 0.35.0
+{0} is hit by a flying piece of {1}!
+
+{0:이} 날아온 {1} 조각에 맞았다!
+%%%%
+#ko-verified: 0.35.0
+{0} regains {1} memory of {2}.
+
+{0:이} {2}에 대한 기억을 되찾았다.
+%%%%
+#ko-verified: 0.35.0
+{0} avoids your attack.
+
+{0:이} 당신의 공격을 피했다.
+%%%%
+#ko-verified: 0.35.0
+Your guardian avoids your attack.
+
+당신의 수호자가 당신의 공격을 피했다.
+%%%%
+#ko-verified: 0.35.0
+{0} protects your slime from harm.
+
+{0:이} 당신의 점액을 해로움으로부터 지켰다.
+%%%%
+#ko-verified: 0.35.0
+It bursts into flame!
+
+그것이 불길에 휩싸였다!
+%%%%
+#ko-verified: 0.35.0
+It softly glows with a divine radiance!
+
+그것이 신성한 광휘로 은은하게 빛난다!
+%%%%
+#ko-verified: 0.35.0
+It glows horrifically with a foul blackness!
+
+그것이 더러운 검은빛으로 소름 끼치게 빛난다!
+%%%%
+#ko-verified: 0.35.0
+You hear the crackle of electricity.
+
+전기가 지직거리는 소리가 들렸다.
+%%%%
+#ko-verified: 0.35.0
+It begins to drip with poison!
+
+그것에서 독이 떨어지기 시작했다!
+%%%%
+#ko-verified: 0.35.0
+You sense an unholy aura.
+
+부정한 기운이 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+Its appearance distorts for a moment.
+
+그것의 모습이 잠시 일그러졌다.
+%%%%
+#ko-verified: 0.35.0
+It is briefly surrounded by a scintillating aura of random colours.
+
+그것이 잠시 온갖 색으로 번쩍이는 기운에 둘러싸였다.
+%%%%
+#ko-verified: 0.35.0
+It is briefly surrounded by shifting shadows.
+
+그것이 잠시 일렁이는 그림자에 둘러싸였다.
+%%%%
+#ko-verified: 0.35.0
+It begins to drip corrosive slime!
+
+그것에서 부식성 점액이 떨어지기 시작했다!
+%%%%
+#ko-verified: 0.35.0
+It stops flaming.
+
+그것이 더 이상 불타지 않는다.
+%%%%
+#ko-verified: 0.35.0
+It stops glowing.
+
+그것이 더 이상 빛나지 않는다.
+%%%%
+#ko-verified: 0.35.0
+It stops crackling.
+
+그것이 더 이상 지직거리지 않는다.
+%%%%
+#ko-verified: 0.35.0
+It stops dripping with poison.
+
+그것에서 더 이상 독이 떨어지지 않는다.
+%%%%
+#ko-verified: 0.35.0
+{0} picks up {1}.
+
+{0:이} {1:을} 집어 들었다.
+%%%%
+#ko-verified: 0.35.0
+Monster {0} already holding item {1}.
+
+몬스터 {0}이 이미 아이템 {1}을 들고 있다.
+%%%%
+#ko-verified: 0.35.0
+Item {0} thinks it's already held by monster {1}.
+
+아이템 {0}이 이미 몬스터 {1}에게 들려 있다고 여긴다.
+%%%%
+#ko-verified: 0.35.0
+Item {0}, held by dead monster, being picked up by monster {1}.
+
+죽은 몬스터가 들고 있던 아이템 {0}을 몬스터 {1}이 집어 든다.
+%%%%
+#ko-verified: 0.35.0
+Item {0}, held by monster {1}, being picked up by monster {2}.
+
+몬스터 {1}이 들고 있던 아이템 {0}을 몬스터 {2}가 집어 든다.
+%%%%
+#ko-verified: 0.35.0
+{0} drops {1}.
+
+{0:이} {1:을} 떨어뜨렸다.
+%%%%
+#ko-verified: 0.35.0
+You hear a splashing noise.
+
+첨벙거리는 소리가 들렸다.
+%%%%
+#ko-verified: 0.35.0
+{0} flies into a frenzy!
+
+{0:이} 광란에 빠졌다!
+%%%%
+#ko-verified: 0.35.0
+{0} goes berserk!
+
+{0:이} 광폭해졌다!
+%%%%
+#ko-verified: 0.35.0
+{0} wobbles for a moment.
+
+{0:이} 잠시 휘청거렸다.
+%%%%
+#ko-verified: 0.35.0
+{0} wobbles defiantly for a moment.
+
+{0:이} 잠시 꿋꿋하게 휘청거렸다.
+%%%%
+#ko-verified: 0.35.0
+{0} is devoured by a tear in reality.
+
+{0:이} 현실의 균열에 삼켜졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} is drained!
+
+{0:이} 흡수당했다!
+%%%%
+#ko-verified: 0.35.0
+{0} corrodes {1}!
+
+{0:이} {1:을} 부식시켰다!
+%%%%
+#ko-verified: 0.35.0
+{0} seems to be corroded for longer.
+
+{0:이} 더 오래 부식될 것 같다.
+%%%%
+#ko-verified: 0.35.0
+{0} is warded from harm.
+
+{0:이} 해로움으로부터 보호된다.
+%%%%
+#ko-verified: 0.35.0
+{0} begins to crumble.
+
+{0:이} 부스러지기 시작했다.
+%%%%
+#ko-verified: 0.35.0
+{0} begins to collapse.
+
+{0:이} 무너지기 시작했다.
+%%%%
+#ko-verified: 0.35.0
+{0} begins to die.
+
+{0:이} 죽어 가기 시작했다.
+%%%%
+#ko-verified: 0.35.0
+{0} is overwhelmed by frustration!
+
+{0:이} 짜증에 휩싸였다!
+%%%%
+#ko-verified: 0.35.0
+{0} looks sick.
+
+{0:이} 아파 보인다.
+%%%%
+#ko-verified: 0.35.0
+{0} twists and deforms.
+
+{0:이} 뒤틀리며 일그러졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} dives back into the {1}!
+
+{0:이} 다시 {1} 속으로 뛰어들었다!
+%%%%
+#ko-verified: 0.35.0
+The bloodstain on {0} disappears!
+
+{0}에 묻은 핏자국이 사라졌다!
+%%%%
+#ko-verified: 0.35.0
+{0} looks weaker.
+
+{0:이} 약해 보인다.
+%%%%
+#ko-verified: 0.35.0
+{0} looks even weaker.
+
+{0:이} 더욱 약해 보인다.
+%%%%
+#ko-verified: 0.35.0
+{0} spells grow weaker.
+
+{0} 주문이 약해졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} spells grow weaker yet longer.
+
+{0} 주문이 더 오래 약해졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} willpower is stripped away!
+
+{0} 의지력이 벗겨졌다!
+%%%%
+#ko-verified: 0.35.0
+{0} magic leaks into the air.
+
+{0} 마력이 공기 중으로 새어 나갔다.
+%%%%
+#ko-verified: 0.35.0
+{0} looks even more glass-like.
+
+{0:이} 더욱 유리처럼 보인다.
+%%%%
+#ko-verified: 0.35.0
+{0} becomes as fragile as glass!
+
+{0:이} 유리처럼 깨지기 쉬워졌다!
+%%%%
+#ko-verified: 0.35.0
+Your spectral weapon shares its damage with you!
+
+유령 무기가 받은 피해를 당신과 나눴다!
+%%%%
+#ko-verified: 0.35.0
+Flame seeps out of {0}.
+
+{0}에게서 불꽃이 스며 나온다.
+%%%%
+#ko-verified: 0.35.0
+A bracing wind gives {0} the strength to keep fighting!
+
+상쾌한 바람이 {0}에게 계속 싸울 힘을 주었다!
+%%%%
+#ko-verified: 0.35.0
+As {0} mount dies, {1} plunges down into {2}!
+
+{0} 탈것이 죽자 {1:이} {2} 속으로 떨어졌다!
+%%%%
+#ko-verified: 0.35.0
+{0} falls from {1} now dead mount.
+
+{0:이} 이제 죽은 탈것에서 떨어졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} roars in fury and transforms into a fierce dragon!
+
+{0:이} 분노에 포효하며 사나운 드래곤으로 변했다!
+%%%%
+#ko-verified: 0.35.0
+{0} blaze of memory is extinguished!
+
+{0} 기억의 불꽃이 꺼졌다!
+%%%%
+#ko-verified: 0.35.0
+{0} steals {1} of {2}!
+
+{0:이} {2} {1:을} 훔쳤다!
+%%%%
+#ko-verified: 0.35.0
+{0} steals {1}!
+
+{0:이} {1:을} 훔쳤다!
+%%%%
+#ko-verified: 0.35.0
+What are your orders?
+
+명령을 내리세요.
+%%%%
+#ko-verified: 0.35.0
+Orders for allies: a - Attack new target.
+
+아군 명령: a - 새 대상 공격.
+%%%%
+#ko-verified: 0.35.0
+r - Retreat!             s - Stop attacking.
+
+r - 후퇴!                s - 공격 중지.
+%%%%
+#ko-verified: 0.35.0
+g - Guard the area.      f - Follow me.
+
+g - 이 구역 경계.        f - 나를 따르라.
+%%%%
+#ko-verified: 0.35.0
+Anything else - Cancel.
+
+그 밖의 키 - 취소.
+%%%%
+#ko-verified: 0.35.0
+Follow me!
+
+나를 따르라!
+%%%%
+#ko-verified: 0.35.0
+Stop fighting!
+
+싸움을 멈춰라!
+%%%%
+#ko-verified: 0.35.0
+Guard this area!
+
+이 구역을 지켜라!
+%%%%
+#ko-verified: 0.35.0
+{0} is invisible, and you have no allies that can see {1}.
+
+{0:이} 투명한데, 그것을 볼 수 있는 아군이 없다.
+%%%%
+#ko-verified: 0.35.0
+Fall back!
+
+후퇴하라!
+%%%%
+#ko-verified: 0.35.0
+{0} is invisible, and {1} can't see {2}.
+
+{0:이} 투명해서 {1:이} 볼 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You're too berserk to give orders, and you can't shout!
+
+광폭화 상태라 명령을 내릴 수도, 소리칠 수도 없다!
+%%%%
+#ko-verified: 0.35.0
+Attack!
+
+공격하라!
+%%%%
+#ko-verified: 0.35.0
+You feel {0} rip itself from your throat, but you make no sound!
+
+목에서 {0:이} 터져 나오는 것이 느껴지지만, 아무 소리도 나지 않는다!
+%%%%
+#ko-verified: 0.35.0
+You feel a strong urge to {0}, but you are unable to make a sound!
+
+{0} 싶은 강한 충동이 들지만, 소리를 낼 수 없다!
+%%%%
+#ko-verified: 0.35.0
+You are unable to make a sound!
+
+소리를 낼 수 없다!
+%%%%
+#ko-verified: 0.35.0
+Writing noise grid with {0} noise sources
+
+소음원 {0}개로 소음 격자를 기록한다
+%%%%
