@@ -3,8 +3,8 @@
 > 자동 생성 파일 — `tools/coverage.py`가 만든다. 직접 수정하지 말 것.
 
 - 대상 항목: **10787**개 / 영문 단어 수 **209,872**
-- 완료(ok): **3954** (36.7%) — 단어 기준 34.3%
-- 재번역 필요(stale): 15 / 미번역(missing): 6812 / 영문 잔존(untranslated): 6
+- 완료(ok): **4416** (40.9%) — 단어 기준 35.8%
+- 재번역 필요(stale): 15 / 미번역(missing): 6339 / 영문 잔존(untranslated): 17
 
 | 파일 | 항목 | ok | stale | missing | 영문잔존 | 고아 | 미완료 단어 |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -60,8 +60,8 @@
 | strings/messages-player.txt | 549 | 0 | 0 | 549 | 0 | 0 | 3,600 |
 | strings/messages-religion.txt | 322 | 0 | 0 | 322 | 0 | 0 | 2,258 |
 | strings/messages-spells.txt | 454 | 0 | 0 | 454 | 0 | 0 | 3,166 |
-| strings/messages-travel.txt | 254 | 0 | 0 | 254 | 0 | 0 | 1,815 |
-| strings/messages-ui.txt | 219 | 0 | 0 | 219 | 0 | 0 | 1,298 |
+| strings/messages-travel.txt | 254 | 253 | 0 | 0 | 1 | 0 | 6 |
+| strings/messages-ui.txt | 219 | 209 | 0 | 0 | 10 | 0 | 56 |
 | strings/messages.txt | 216 | 0 | 0 | 216 | 0 | 0 | 1,326 |
 | strings/nouns-features.txt | 173 | 173 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-gods.txt | 29 | 29 | 0 | 0 | 0 | 0 | 0 |

@@ -1,0 +1,30 @@
+# E4 예외: 한국어 문장 구조상 원문 빈칸을 뺀 항목 (<section>/<file>:<key>)
+# 영어 조각(복수 s, on/off 류 부사, 영문 상태명 등)이 들어오는 빈칸은 번역문에서 생략한다.
+# 키는 소문자로 적는다 (검증기가 소문자로 비교).
+strings/messages-ui.txt:your summoned {0} left behind.
+strings/messages-ui.txt:your mindless puppet{0} behind{1}.
+strings/messages-ui.txt:{0} slides away from you right after you {1} it!
+strings/messages-ui.txt:no {0}quiver actions available for cycling.{1}
+strings/messages-ui.txt:you have {0} gold piece{1}.
+strings/messages-ui.txt:you also have {0} voucher{1}.
+strings/messages-ui.txt:something appears {0}!
+strings/messages-ui.txt:your mouth is {0} empty.
+strings/messages-ui.txt:you are {0} empty-clawed.
+strings/messages-ui.txt:you are {0} empty-tentacled.
+strings/messages-ui.txt:you are {0} empty-handed.
+strings/messages-ui.txt:you are too depleted to draw on your {0} recklessly!
+strings/messages-travel.txt:the substance of the abyss twists violently, and a gateway leading {0} appears!
+strings/messages-travel.txt:you {0} slowly and carefully through the {1}.
+strings/messages-travel.txt:you {0} towards {1}{2}!
+strings/messages-travel.txt:{0} moves away as you attempt to {1} it!
+strings/messages-travel.txt:you {0} downwards.
+strings/messages-travel.txt:you {0} {1} through the gate.
+strings/messages-travel.txt:you {0} {1}wards.
+strings/messages-travel.txt:in your confused state, you trip and fall {0}{1}.
+strings/messages-travel.txt:you {0} into a shaft and drop {1} floor{2}!
+strings/messages-travel.txt:{0} icy thorns crumble before {1}.
+strings/messages-travel.txt:this passage {0}!
+strings/messages-travel.txt:your strength is siphoned away as {0} grow{1} stronger!
+strings/messages-travel.txt:{0} {1} the alarm!
+strings/messages-travel.txt:{0} shaft crumbles and collapses.
+strings/messages-travel.txt:you {0} the net and break free!

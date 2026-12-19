@@ -118,6 +118,18 @@ int main()
     // '!' message that has no '.' form stays unchanged
     EXPECT_EQ(k.translate("Nothing here!"), "Nothing here!");
 
+    // --- possessive fragments ("Lugonu's Hand of Corruption") ------------
+    Catalog g;
+    g.load("%%%%\nlugonu\n\n루고누\n%%%%\norc\n\n오크\n%%%%\n", Catalog::table::nouns);
+    g.load("%%%%\n{0} Hand of Corruption reaches out!\n\n{0} 타락의 손길이 뻗어 나왔다!\n"
+           "%%%%\n{0} power protects you.\n\n{0} 권능이 당신을 지켜 준다.\n%%%%\n");
+    EXPECT_EQ(g.translate("Lugonu's Hand of Corruption reaches out!"),
+              "루고누의 타락의 손길이 뻗어 나왔다!");
+    EXPECT_EQ(g.translate("The orc's power protects you."),
+              "오크의 권능이 당신을 지켜 준다.");
+    // unknown possessive stays as it was
+    EXPECT_EQ(g.translate("Bob's power protects you."), "Bob's 권능이 당신을 지켜 준다.");
+
     std::printf("%d/%d checks passed\n", checks - failures, checks);
     return failures ? 1 : 0;
 }

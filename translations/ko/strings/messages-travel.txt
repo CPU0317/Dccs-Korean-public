@@ -1,0 +1,1272 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/messages-travel.txt
+%%%%
+#ko-verified: 0.35.0
+Your memory of the abyssal rune fades away.
+
+어비스 룬에 대한 기억이 희미해졌다.
+%%%%
+#ko-verified: 0.35.0
+The abyss shimmers again as the detected abyssal rune vanishes from your memory{0}.
+
+어비스가 다시 일렁이며, 감지했던 어비스 룬이 기억에서 사라졌다{0}.
+%%%%
+#ko-verified: 0.35.0
+The abyssal matter surrounding you shimmers strangely.
+
+주위를 둘러싼 어비스의 물질이 묘하게 일렁인다.
+%%%%
+#ko-verified: 0.35.0
+You detect the abyssal rune!
+
+어비스 룬을 감지했다!
+%%%%
+#ko-verified: 0.35.0
+You are banished to a different region of the Abyss.
+
+어비스의 다른 지역으로 추방되었다.
+%%%%
+#ko-verified: 0.35.0
+You are cast into the Abyss!
+
+어비스로 내던져졌다!
+%%%%
+#ko-verified: 0.35.0
+You are cast deeper into the Abyss!
+
+어비스 더 깊은 곳으로 내던져졌다!
+%%%%
+#ko-verified: 0.35.0
+The Abyss bends around you!
+
+어비스가 당신 주위로 휘어진다!
+%%%%
+#ko-verified: 0.35.0
+{0} is pulled into the Abyss.
+
+{0:이} 어비스로 끌려 들어갔다.
+%%%%
+#ko-verified: 0.35.0
+You are suddenly pulled into a different region of the Abyss!
+
+갑자기 어비스의 다른 지역으로 끌려갔다!
+%%%%
+#ko-verified: 0.35.0
+This place is already infused with evil and corruption.
+
+이곳은 이미 악과 타락으로 물들어 있다.
+%%%%
+#ko-verified: 0.35.0
+{0} Hand of Corruption reaches out!
+
+{0} 타락의 손길이 뻗어 나왔다!
+%%%%
+#ko-verified: 0.35.0
+The substance of the Abyss twists violently, and a gateway leading {0} appears!
+
+어비스의 물질이 격렬하게 뒤틀리며 관문이 나타났다!
+%%%%
+#ko-verified: 0.35.0
+Builder paused after veto; use &ctrl-r to resume.
+
+거부된 뒤 생성기가 멈췄다. 계속하려면 &ctrl-r을 쓰세요.
+%%%%
+#ko-verified: 0.35.0
+Failed to load map, reloading all maps ({0}).
+
+맵을 불러오지 못해 모든 맵을 다시 불러온다 ({0}).
+%%%%
+#ko-verified: 0.35.0
+Aborting &P builder on fatal lua error
+
+치명적인 Lua 오류로 &P 생성기를 중단한다
+%%%%
+#ko-verified: 0.35.0
+Builder <white>VETO</white> on fatal lua error: {0}
+
+치명적인 Lua 오류로 생성기 <white>거부</white>: {0}
+%%%%
+#ko-verified: 0.35.0
+Unable to generate level for '{0}'!
+
+'{0}'의 층을 생성할 수 없다!
+%%%%
+#ko-verified: 0.35.0
+branch epilogue for {0} failed: {1}
+
+{0}의 지역 마무리 처리 실패: {1}
+%%%%
+#ko-verified: 0.35.0
+Multiple locations with transporter destination name {0}.
+
+전송기 도착지 이름 {0}을 가진 위치가 여럿 있다.
+%%%%
+#ko-verified: 0.35.0
+Transporter with name {0} has no corresponding destination marker.
+
+이름이 {0}인 전송기에 맞는 도착지 표시가 없다.
+%%%%
+#ko-verified: 0.35.0
+Unused transporter destination with name {0}.
+
+쓰이지 않는 전송기 도착지 {0}.
+%%%%
+#ko-verified: 0.35.0
+Item {0} buggily placed in feature {1} at ({2}, {3}).
+
+아이템 {0}이 버그로 ({2}, {3})의 지형 {1} 안에 놓였다.
+%%%%
+#ko-verified: 0.35.0
+Item buggily placed out of bounds at ({0}, {1}).
+
+아이템이 버그로 경계 밖 ({0}, {1})에 놓였다.
+%%%%
+#ko-verified: 0.35.0
+Multiple branch exits on {0}
+
+{0}에 지역 출구가 여럿 있다
+%%%%
+#ko-verified: 0.35.0
+Couldn't find overflow temple map '{0}'!
+
+추가 신전 맵 '{0}'을 찾을 수 없다!
+%%%%
+#ko-verified: 0.35.0
+Already placed specialized single-altar temple for {0}
+
+{0}의 제단 하나짜리 특수 신전을 이미 배치했다
+%%%%
+#ko-verified: 0.35.0
+Couldn't find overflow temple for combination of tags {0}
+
+태그 조합 {0}에 맞는 추가 신전을 찾을 수 없다
+%%%%
+#ko-verified: 0.35.0
+Couldn't find overflow temple tag '{0}'!
+
+추가 신전 태그 '{0}'을 찾을 수 없다!
+%%%%
+#ko-verified: 0.35.0
+Couldn't place overflow temple '{0}', vetoing level.
+
+추가 신전 '{0}'을 배치할 수 없어 층을 거부한다.
+%%%%
+#ko-verified: 0.35.0
+Placed overflow temple {0}
+
+추가 신전 {0}을 배치했다
+%%%%
+#ko-verified: 0.35.0
+Overriding seed-determined temple map.
+
+시드로 정해진 신전 맵을 덮어쓴다.
+%%%%
+#ko-verified: 0.35.0
+Unable to find Temple vault '{0}'
+
+신전 구역 '{0}'을 찾을 수 없다
+%%%%
+#ko-verified: 0.35.0
+Whoops, nicked a vault in slime connectivity fixup
+
+이런, 점액 연결 수정 중에 구역 하나를 건드렸다
+%%%%
+#ko-verified: 0.35.0
+Unable to find exit from {0}
+
+{0}에서 나가는 출구를 찾을 수 없다
+%%%%
+#ko-verified: 0.35.0
+Failed to load map {0} in dgn_safe_place_map, reloading all maps
+
+dgn_safe_place_map에서 맵 {0}을 불러오지 못해 모든 맵을 다시 불러온다
+%%%%
+#ko-verified: 0.35.0
+{0}{1} tried to place a shaft at a branch end.
+
+{0}{1}이 지역 끝에 갱도를 배치하려 했다.
+%%%%
+#ko-verified: 0.35.0
+ERROR: {0} already generated somewhere else; please file a bug report.
+
+오류: {0}이 이미 다른 곳에 생성되었다. 버그를 제보해 주세요.
+%%%%
+#ko-verified: 0.35.0
+Ran out of altars for temple!
+
+신전에 놓을 제단이 다 떨어졌다!
+%%%%
+#ko-verified: 0.35.0
+Marking area around {0} as unsafe for travelling.
+
+{0} 주변을 이동하기에 안전하지 않은 곳으로 표시한다.
+%%%%
+#ko-verified: 0.35.0
+exclusion not up-to-date: e ({0},{1}) p ({2},{3})
+
+이동 제외 구역이 최신이 아니다: e ({0},{1}) p ({2},{3})
+%%%%
+#ko-verified: 0.35.0
+Clearing travel trail.
+
+이동 경로 표시를 지운다.
+%%%%
+#ko-verified: 0.35.0
+Clearing monster memory.
+
+몬스터 기억을 지운다.
+%%%%
+#ko-verified: 0.35.0
+You feel aware of your surroundings.
+
+주변이 환히 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+Marking recently encountered invisible creatures as non-dangerous.
+
+최근 마주친 투명한 생물을 위험하지 않은 것으로 표시한다.
+%%%%
+#ko-verified: 0.35.0
+You push {0} out of the way.
+
+{0:을} 밀쳐 길을 냈다.
+%%%%
+#ko-verified: 0.35.0
+{0} dissipates!
+
+{0:이} 흩어졌다!
+%%%%
+#ko-verified: 0.35.0
+You swap places with {0}.
+
+{0:과} 자리를 바꿨다.
+%%%%
+#ko-verified: 0.35.0
+The barbed spikes dig painfully into your body as you move.
+
+움직이자 미늘 가시가 몸에 아프게 파고든다.
+%%%%
+#ko-verified: 0.35.0
+Your icy armour cracks and falls away as you move.
+
+움직이자 얼음 갑옷이 갈라져 떨어져 나갔다.
+%%%%
+#ko-verified: 0.35.0
+The frozen ramparts melt away as you move.
+
+움직이자 얼어붙은 성벽이 녹아 없어졌다.
+%%%%
+#ko-verified: 0.35.0
+There's nothing to open nearby.
+
+근처에 열 것이 없다.
+%%%%
+#ko-verified: 0.35.0
+The door is shut tight!
+
+문이 꽉 닫혀 있다!
+%%%%
+#ko-verified: 0.35.0
+It's already open!
+
+이미 열려 있다!
+%%%%
+#ko-verified: 0.35.0
+That door is sealed shut!
+
+그 문은 봉인되어 있다!
+%%%%
+#ko-verified: 0.35.0
+There isn't anything that you can open there!
+
+그곳에는 열 수 있는 것이 없다!
+%%%%
+#ko-verified: 0.35.0
+You can't close doors while {0}.
+
+{0} 상태에서는 문을 닫을 수 없다.
+%%%%
+#ko-verified: 0.35.0
+It's broken and can't be closed.
+
+부서져서 닫을 수 없다.
+%%%%
+#ko-verified: 0.35.0
+There's nothing to close nearby.
+
+근처에 닫을 것이 없다.
+%%%%
+#ko-verified: 0.35.0
+It's already closed!
+
+이미 닫혀 있다!
+%%%%
+#ko-verified: 0.35.0
+It's broken and can't be closed!
+
+부서져서 닫을 수 없다!
+%%%%
+#ko-verified: 0.35.0
+There isn't anything that you can close there!
+
+그곳에는 닫을 수 있는 것이 없다!
+%%%%
+#ko-verified: 0.35.0
+The ferocious winds and tides of the open sea thwart your progress.
+
+망망대해의 사나운 바람과 물결이 앞길을 가로막는다.
+%%%%
+#ko-verified: 0.35.0
+The endless sea of lava is not a nice place.
+
+끝없는 용암의 바다는 좋은 곳이 아니다.
+%%%%
+#ko-verified: 0.35.0
+You cannot dig through the dense trees.
+
+빽빽한 나무를 파고 지나갈 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You cannot walk through the dense trees.
+
+빽빽한 나무 사이로 걸어갈 수 없다.
+%%%%
+#ko-verified: 0.35.0
+The malign portal rejects you as you step towards it.
+
+다가가자 사악한 차원문이 당신을 거부한다.
+%%%%
+#ko-verified: 0.35.0
+This wall is too hard to dig through.
+
+이 벽은 너무 단단해서 팔 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Trying to dig through that would dissolve your mandibles.
+
+그걸 파려고 하면 큰턱이 녹아 버릴 것이다.
+%%%%
+#ko-verified: 0.35.0
+You can't dig through that.
+
+그건 파고 지나갈 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You feel something solid in that direction.
+
+그 방향에 단단한 무언가가 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+You cannot move. (Use ctrl+direction or * direction to attack while stationary and confused.)
+
+움직일 수 없다. (혼란 상태에서 제자리에서 공격하려면 ctrl+방향 또는 * 방향을 쓰세요.)
+%%%%
+#ko-verified: 0.35.0
+You're too confused to move!
+
+너무 혼란스러워 움직일 수 없다!
+%%%%
+#ko-verified: 0.35.0
+You bump into {0}.
+
+{0:과} 부딪혔다.
+%%%%
+#ko-verified: 0.35.0
+You nearly stumble into {0}!
+
+하마터면 {0:과} 부딪힐 뻔했다!
+%%%%
+#ko-verified: 0.35.0
+A bitter wind exposes {0}.
+
+매서운 바람이 {0:을} 드러냈다.
+%%%%
+#ko-verified: 0.35.0
+You trail magic in your wake.
+
+지나간 자리에 마력의 자취가 남는다.
+%%%%
+#ko-verified: 0.35.0
+{0} refuses to make way for you. (Use ctrl+direction or * direction to attack.)
+
+{0:이} 길을 비켜 주지 않는다. (공격하려면 ctrl+방향 또는 * 방향을 쓰세요.)
+%%%%
+#ko-verified: 0.35.0
+You're too terrified to move while being watched!
+
+누가 지켜보는 동안에는 너무 무서워서 움직일 수 없다!
+%%%%
+#ko-verified: 0.35.0
+You dig through {0}.
+
+{0:을} 파고 지나갔다.
+%%%%
+#ko-verified: 0.35.0
+You {0} slowly and carefully through the {1}.
+
+{1} 사이를 천천히 조심스럽게 지나갔다.
+%%%%
+#ko-verified: 0.35.0
+You weave more energy into your solar ember.
+
+태양 불씨에 에너지를 더 엮어 넣었다.
+%%%%
+#ko-verified: 0.35.0
+You {0} towards {1}{2}!
+
+{1}에게 달려들었다{2}!
+%%%%
+#ko-verified: 0.35.0
+{0} moves away as you attempt to {1} it!
+
+{0:이} 당신이 다가가려 하자 멀어졌다!
+%%%%
+#ko-verified: 0.35.0
+The world spins around you as you enter the gateway.
+
+관문에 들어서자 세상이 빙글빙글 돈다.
+%%%%
+#ko-verified: 0.35.0
+A mysterious force pulls you upwards.
+
+신비한 힘이 당신을 위로 끌어올린다.
+%%%%
+#ko-verified: 0.35.0
+You {0} downwards.
+
+아래로 내려갔다.
+%%%%
+#ko-verified: 0.35.0
+The hatch slams shut behind you.
+
+뒤에서 해치가 쾅 닫혔다.
+%%%%
+#ko-verified: 0.35.0
+You {0} {1} through the gate.
+
+관문을 지나갔다.
+%%%%
+#ko-verified: 0.35.0
+You ooze up the stairs.
+
+계단을 스멀스멀 올라갔다.
+%%%%
+#ko-verified: 0.35.0
+You slide down the stairs, becoming coated in regenerative ooze.
+
+계단을 미끄러져 내려가며 재생의 점액으로 뒤덮였다.
+%%%%
+#ko-verified: 0.35.0
+You {0} {1}wards.
+
+계단을 지나갔다.
+%%%%
+#ko-verified: 0.35.0
+You have passed through the Ziggurat. Zot will hunt you nevermore.
+
+지구라트를 통과했다. 조트는 더 이상 당신을 쫓지 않는다.
+%%%%
+#ko-verified: 0.35.0
+There is nothing on the other side of the stone arch.
+
+돌 아치 너머에는 아무것도 없다.
+%%%%
+#ko-verified: 0.35.0
+This shop has been abandoned, nothing of value remains.
+
+버려진 상점이다. 값어치 있는 것은 아무것도 남아 있지 않다.
+%%%%
+#ko-verified: 0.35.0
+You can't go up here!
+
+여기서는 올라갈 수 없다!
+%%%%
+#ko-verified: 0.35.0
+You can't go down here!
+
+여기서는 내려갈 수 없다!
+%%%%
+#ko-verified: 0.35.0
+In your confused state, you trip and fall {0}{1}.
+
+혼란에 빠진 채 발을 헛디뎌 굴러떨어졌다.
+%%%%
+#ko-verified: 0.35.0
+You insert the {0} rune into the lock.
+
+{0} 룬을 자물쇠에 끼웠다.
+%%%%
+#ko-verified: 0.35.0
+The lock glows eerily!
+
+자물쇠가 으스스하게 빛난다!
+%%%%
+#ko-verified: 0.35.0
+Heavy smoke blows from the lock!
+
+자물쇠에서 짙은 연기가 뿜어져 나온다!
+%%%%
+#ko-verified: 0.35.0
+The gate opens wide!
+
+관문이 활짝 열렸다!
+%%%%
+#ko-verified: 0.35.0
+With a soft hiss the gate opens wide!
+
+부드럽게 쉭 소리를 내며 관문이 활짝 열렸다!
+%%%%
+#ko-verified: 0.35.0
+The nature of this place prevents you from teleporting.
+
+이곳의 성질 때문에 순간이동할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You feel stable on this floor.
+
+이 층에서는 안정된 느낌이 든다.
+%%%%
+#ko-verified: 0.35.0
+{0} power protects you from the chaos of Hell!
+
+{0} 권능이 지옥의 혼돈으로부터 당신을 지켜 준다!
+%%%%
+#ko-verified: 0.35.0
+You announce your regal presence to all who would look upon you.
+
+당신을 바라보는 모든 이에게 군주의 위엄을 드러냈다.
+%%%%
+#ko-verified: 0.35.0
+The shaft disappears in a puff of logic!
+
+갱도가 논리의 연기 속으로 사라졌다!
+%%%%
+#ko-verified: 0.35.0
+Strange, the shaft seems to lead back to this level.
+
+이상하게도 갱도가 다시 이 층으로 이어지는 것 같다.
+%%%%
+#ko-verified: 0.35.0
+The strain on the space-time continuum destroys the shaft!
+
+시공간 연속체에 가해진 부담으로 갱도가 무너졌다!
+%%%%
+#ko-verified: 0.35.0
+You {0} into a shaft and drop {1} floor{2}!
+
+갱도에 빠져 {1}층 아래로 떨어졌다!
+%%%%
+#ko-verified: 0.35.0
+With a burst of heat and light, you rocket upward!
+
+열기와 빛이 터져 나오며 위로 솟구쳐 올랐다!
+%%%%
+#ko-verified: 0.35.0
+In a burst of heat and light, you rocket briefly upward... but you can't rise from here.
+
+열기와 빛이 터져 나오며 잠깐 위로 솟구쳤지만... 여기서는 올라갈 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Your cacophony subsides as you depart the area.
+
+이곳을 떠나자 당신의 소란이 잦아들었다.
+%%%%
+#ko-verified: 0.35.0
+You have escaped!
+
+탈출했다!
+%%%%
+#ko-verified: 0.35.0
+Thank you for visiting Hell. Please come again soon.
+
+지옥을 찾아 주셔서 감사합니다. 곧 또 오세요.
+%%%%
+#ko-verified: 0.35.0
+You exit {0}.
+
+{0:을} 나왔다.
+%%%%
+#ko-verified: 0.35.0
+You pass through the gate.
+
+관문을 통과했다.
+%%%%
+#ko-verified: 0.35.0
+You plunge deeper into the Abyss.
+
+어비스 더 깊은 곳으로 뛰어들었다.
+%%%%
+#ko-verified: 0.35.0
+The abyssal rune of Zot can be found at this depth.
+
+이 깊이에서 조트의 어비스 룬을 찾을 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You enter the Abyss!
+
+어비스에 들어섰다!
+%%%%
+#ko-verified: 0.35.0
+To return, you must find a gate leading back.
+
+돌아가려면 되돌아가는 관문을 찾아야 한다.
+%%%%
+#ko-verified: 0.35.0
+Killing monsters will force the Abyss to allow you passage.
+
+몬스터를 죽이면 어비스가 어쩔 수 없이 길을 내줄 것이다.
+%%%%
+#ko-verified: 0.35.0
+You feel {0} slowing down the madness of this place.
+
+{0:이} 이곳의 광기를 늦추고 있는 것이 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+You pass into a different region of Pandemonium.
+
+판데모니움의 다른 지역으로 넘어갔다.
+%%%%
+#ko-verified: 0.35.0
+Welcome back to {0}!
+
+{0}에 다시 온 것을 환영한다!
+%%%%
+#ko-verified: 0.35.0
+Welcome to {0}!
+
+{0}에 온 것을 환영한다!
+%%%%
+#ko-verified: 0.35.0
+Zot already knows this place too well. Descend or flee this branch!
+
+조트는 이미 이곳을 너무 잘 알고 있다. 더 내려가거나 이 지역에서 달아나라!
+%%%%
+#ko-verified: 0.35.0
+Zot's attention fixes on you again. Descend or flee this branch!
+
+조트의 관심이 다시 당신에게 쏠렸다. 더 내려가거나 이 지역에서 달아나라!
+%%%%
+#ko-verified: 0.35.0
+Zot has no power in the Abyss.
+
+조트는 어비스에서 아무 힘도 없다.
+%%%%
+#ko-verified: 0.35.0
+You feel Zot lose track of you.
+
+조트가 당신을 놓친 것이 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+The door slams shut behind you.
+
+뒤에서 문이 쾅 닫혔다.
+%%%%
+#ko-verified: 0.35.0
+Mutagenic energy floods into you!
+
+변이 에너지가 당신 안으로 밀려든다!
+%%%%
+#ko-verified: 0.35.0
+Beware, you cannot shaft yourself on this level.
+
+조심하라, 이 층에서는 갱도를 파고 내려갈 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Error: no Hell exit level, how in the Vestibule did you get here? Let's go to D:1.
+
+오류: 지옥 출구 층이 없다. 대체 어떻게 여기 온 거지? D:1로 가자.
+%%%%
+#ko-verified: 0.35.0
+Error: no return path. You did create the exit manually, didn't you? Let's go to D:1.
+
+오류: 돌아갈 길이 없다. 출구를 직접 만들었겠지? D:1로 가자.
+%%%%
+#ko-verified: 0.35.0
+{0} seems more stable.
+
+{0:이} 더 안정된 것 같다.
+%%%%
+#ko-verified: 0.35.0
+{0} looks slightly unstable.
+
+{0:이} 약간 불안정해 보인다.
+%%%%
+#ko-verified: 0.35.0
+{0} flickers for a moment.
+
+{0:이} 잠시 깜박였다.
+%%%%
+#ko-verified: 0.35.0
+{0} disappears!
+
+{0:이} 사라졌다!
+%%%%
+#ko-verified: 0.35.0
+{0} reappears nearby!
+
+{0:이} 근처에 다시 나타났다!
+%%%%
+#ko-verified: 0.35.0
+You hear a sizzling splash.
+
+치익 하고 무언가 튀는 소리가 들렸다.
+%%%%
+#ko-verified: 0.35.0
+swap_features(): No boring squares on level?
+
+swap_features(): 층에 평범한 칸이 없다?
+%%%%
+#ko-verified: 0.35.0
+You fall into the {0}!
+
+{0} 속으로 빠졌다!
+%%%%
+#ko-verified: 0.35.0
+Your passage of Golubria closes with a snap!
+
+골루브리아의 통로가 탁 소리를 내며 닫혔다!
+%%%%
+#ko-verified: 0.35.0
+You hear a snapping sound.
+
+탁 하는 소리가 들렸다.
+%%%%
+#ko-verified: 0.35.0
+The wall freezes {0}{1}{2}
+
+벽이 {0:을} 얼렸다{1}{2}
+%%%%
+#ko-verified: 0.35.0
+The frigid air chills {0}{1}{2}
+
+얼음장 같은 공기가 {0:을} 얼렸다{1}{2}
+%%%%
+#ko-verified: 0.35.0
+{0} icy thorns crumble before {1}.
+
+얼음 가시가 {1} 앞에서 부서졌다.
+%%%%
+#ko-verified: 0.35.0
+The exit collapses.
+
+출구가 무너졌다.
+%%%%
+#ko-verified: 0.35.0
+You sense a hostile presence.
+
+적대적인 존재가 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+A huge vortex of air appears!
+
+거대한 공기 소용돌이가 나타났다!
+%%%%
+#ko-verified: 0.35.0
+The power of Zot is invoked against you!
+
+조트의 힘이 당신을 향해 발동되었다!
+%%%%
+#ko-verified: 0.35.0
+You enter the passage of Golubria.
+
+골루브리아의 통로에 들어섰다.
+%%%%
+#ko-verified: 0.35.0
+{0} enters the passage of Golubria.
+
+{0:이} 골루브리아의 통로에 들어섰다.
+%%%%
+#ko-verified: 0.35.0
+This passage {0}!
+
+이 통로는 쓸 수 없다!
+%%%%
+#ko-verified: 0.35.0
+You enter a dispersal trap!
+
+분산 함정에 들어섰다!
+%%%%
+#ko-verified: 0.35.0
+{0} enters a dispersal trap!
+
+{0:이} 분산 함정에 들어섰다!
+%%%%
+#ko-verified: 0.35.0
+You enter a teleport trap!
+
+순간이동 함정에 들어섰다!
+%%%%
+#ko-verified: 0.35.0
+The teleport trap disappears.
+
+순간이동 함정이 사라졌다.
+%%%%
+#ko-verified: 0.35.0
+You enter a tyrant's trap.
+
+폭군의 함정에 들어섰다.
+%%%%
+#ko-verified: 0.35.0
+Your strength is siphoned away, and you feel your attacks grow feeble!
+
+힘이 빨려 나가 공격이 약해지는 것이 느껴진다!
+%%%%
+#ko-verified: 0.35.0
+Your strength is siphoned away as {0} grow{1} stronger!
+
+힘이 빨려 나가고 {0:이} 강해졌다!
+%%%%
+#ko-verified: 0.35.0
+You enter an archmage's trap.
+
+대마법사의 함정에 들어섰다.
+%%%%
+#ko-verified: 0.35.0
+Your power is siphoned away!
+
+마력이 빨려 나갔다!
+%%%%
+#ko-verified: 0.35.0
+The spells of {0} are empowered!
+
+{0}의 주문이 강해졌다!
+%%%%
+#ko-verified: 0.35.0
+Your power is siphoned away as the spells of {0} are empowered!
+
+마력이 빨려 나가고 {0}의 주문이 강해졌다!
+%%%%
+#ko-verified: 0.35.0
+You enter a harlequin's trap.
+
+어릿광대의 함정에 들어섰다.
+%%%%
+#ko-verified: 0.35.0
+{0} the attacks of {1} are laced with chaos!
+
+{0} {1}의 공격에 혼돈이 깃들었다!
+%%%%
+#ko-verified: 0.35.0
+You feel a twinge of divine disapproval.
+
+신이 못마땅해하는 기색이 살짝 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+{0} enters a harlequin's trap.
+
+{0:이} 어릿광대의 함정에 들어섰다.
+%%%%
+#ko-verified: 0.35.0
+You enter a devourer's trap.
+
+포식자의 함정에 들어섰다.
+%%%%
+#ko-verified: 0.35.0
+{0} enters a devourer's trap.
+
+{0:이} 포식자의 함정에 들어섰다.
+%%%%
+#ko-verified: 0.35.0
+You set off the alarm!
+
+경보를 울렸다!
+%%%%
+#ko-verified: 0.35.0
+{0} {1} the alarm!
+
+{0:이} 경보를 울렸다!
+%%%%
+#ko-verified: 0.35.0
+The alarm trap vibrates slightly, failing to make a sound.
+
+경보 함정이 살짝 떨렸지만 소리는 나지 않았다.
+%%%%
+#ko-verified: 0.35.0
+{0} fails to trigger a net trap.
+
+{0:이} 그물 함정을 작동시키지 못했다.
+%%%%
+#ko-verified: 0.35.0
+{0} drops a net on you.
+
+{0:이} 당신에게 그물을 떨어뜨렸다.
+%%%%
+#ko-verified: 0.35.0
+Something launches a net on you.
+
+무언가가 당신에게 그물을 던졌다.
+%%%%
+#ko-verified: 0.35.0
+You trigger a net trap.
+
+그물 함정을 작동시켰다.
+%%%%
+#ko-verified: 0.35.0
+You avoid being caught in a net.
+
+그물에 걸리지 않고 피했다.
+%%%%
+#ko-verified: 0.35.0
+{0} passes through a web.
+
+{0:이} 거미줄을 지나갔다.
+%%%%
+#ko-verified: 0.35.0
+{0} oozes through a web.
+
+{0:이} 거미줄 사이로 스며 지나갔다.
+%%%%
+#ko-verified: 0.35.0
+You pick your way through the web.
+
+거미줄 사이로 조심조심 지나갔다.
+%%%%
+#ko-verified: 0.35.0
+{0} evades a web.
+
+{0:이} 거미줄을 피했다.
+%%%%
+#ko-verified: 0.35.0
+A web moves frantically as something is caught in it!
+
+무언가가 걸려 거미줄이 미친 듯이 흔들린다!
+%%%%
+#ko-verified: 0.35.0
+You enter the Zot trap.
+
+조트 함정에 들어섰다.
+%%%%
+#ko-verified: 0.35.0
+You hear a loud "Zot"!
+
+커다란 "조트!" 소리가 들렸다!
+%%%%
+#ko-verified: 0.35.0
+{0} shaft crumbles and collapses.
+
+갱도가 바스러지며 무너졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} reveals a hidden shaft just before you would have fallen in.
+
+{0:이} 당신이 빠지기 직전에 숨겨진 갱도를 드러내 주었다.
+%%%%
+#ko-verified: 0.35.0
+{0} reveals an alarm trap just before you would have tripped it.
+
+{0:이} 당신이 작동시키기 직전에 경보 함정을 드러내 주었다.
+%%%%
+#ko-verified: 0.35.0
+With a horrendous wail, an alarm goes off!
+
+끔찍한 울부짖음과 함께 경보가 울렸다!
+%%%%
+#ko-verified: 0.35.0
+{0} warns you in time for you to avoid it.
+
+{0:이} 제때 경고해 주어 피할 수 있었다.
+%%%%
+#ko-verified: 0.35.0
+You are caught in a web!
+
+거미줄에 걸렸다!
+%%%%
+#ko-verified: 0.35.0
+{0} is caught in a web!
+
+{0:이} 거미줄에 걸렸다!
+%%%%
+#ko-verified: 0.35.0
+You become entangled in the net!
+
+그물에 얽혔다!
+%%%%
+#ko-verified: 0.35.0
+The net passes right through {0}!
+
+그물이 {0:을} 그대로 통과했다!
+%%%%
+#ko-verified: 0.35.0
+{0} effortlessly oozes through the net!
+
+{0:이} 그물 사이로 손쉽게 스며 나왔다!
+%%%%
+#ko-verified: 0.35.0
+Something gets caught in the net!
+
+무언가가 그물에 걸렸다!
+%%%%
+#ko-verified: 0.35.0
+{0} is caught in the net!
+
+{0:이} 그물에 걸렸다!
+%%%%
+#ko-verified: 0.35.0
+You struggle to detach yourself from the web.
+
+거미줄에서 벗어나려고 몸부림쳤다.
+%%%%
+#ko-verified: 0.35.0
+You disentangle yourself.
+
+얽힌 것에서 빠져나왔다.
+%%%%
+#ko-verified: 0.35.0
+You {0} the net and break free!
+
+그물을 찢고 빠져나왔다!
+%%%%
+#ko-verified: 0.35.0
+You tear a large gash into the net.
+
+그물을 크게 찢었다.
+%%%%
+#ko-verified: 0.35.0
+You struggle against the net.
+
+그물에 맞서 몸부림쳤다.
+%%%%
+#ko-verified: 0.35.0
+Done exploring.
+
+탐색을 마쳤다.
+%%%%
+#ko-verified: 0.35.0
+Partly explored, {0}.
+
+일부만 탐색했다: {0}.
+%%%%
+#ko-verified: 0.35.0
+youpos: ({0}, {1}), dest: ({2}, {3}), unseen: ({4}, {5}), new_dest: ({6}, {7})
+
+현재 위치: ({0}, {1}), 목적지: ({2}, {3}), 미탐색: ({4}, {5}), 새 목적지: ({6}, {7})
+%%%%
+#ko-verified: 0.35.0
+Key pressed, stopping {0}.
+
+키를 눌러 {0}을 멈춘다.
+%%%%
+#ko-verified: 0.35.0
+You're in a travel-excluded area, stopping {0}.
+
+이동 제외 구역 안이라 {0}을 멈춘다.
+%%%%
+#ko-verified: 0.35.0
+You appear to be waiting for the end of something which may never occur. Examine your explore_auto_rest_status option.
+
+절대 끝나지 않을지도 모르는 무언가를 기다리고 있는 것 같다. explore_auto_rest_status 옵션을 확인하세요.
+%%%%
+#ko-verified: 0.35.0
+Stopping explore at target {0},{1}
+
+목표 {0},{1}에서 탐색을 멈춘다
+%%%%
+#ko-verified: 0.35.0
+Stopping explore; everything in los of {0},{1} is mapped
+
+탐색을 멈춘다. {0},{1}에서 보이는 곳은 모두 지도에 기록되었다
+%%%%
+#ko-verified: 0.35.0
+What level of {0}? (default {1}, ? - help)
+
+{0}의 몇 층? (기본값 {1}, ? - 도움말)
+%%%%
+#ko-verified: 0.35.0
+You're already at the bottom of this branch!
+
+이미 이 지역의 맨 아래층이다!
+%%%%
+#ko-verified: 0.35.0
+Sorry, you can't auto-travel out of here.
+
+여기서는 자동 이동으로 나갈 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Sorry, I don't know how to get there.
+
+그곳으로 가는 길을 모른다.
+%%%%
+#ko-verified: 0.35.0
+Level memory is imperfect, aborting.
+
+층에 대한 기억이 불완전해서 중단한다.
+%%%%
+#ko-verified: 0.35.0
+Sorry, I don't know how to traverse that place.
+
+그곳을 지나가는 방법을 모른다.
+%%%%
+#ko-verified: 0.35.0
+Calm down first, please.
+
+먼저 진정하세요.
+%%%%
+#ko-verified: 0.35.0
+Existing waypoints:
+
+저장된 경유지:
+%%%%
+#ko-verified: 0.35.0
+Delete which waypoint? (* - delete all, Esc - exit)
+
+어느 경유지를 지울까요? (* - 모두 지우기, Esc - 나가기)
+%%%%
+#ko-verified: 0.35.0
+All waypoints deleted. Have a nice day!
+
+경유지를 모두 지웠다. 좋은 하루 보내세요!
+%%%%
+#ko-verified: 0.35.0
+Waypoints on this level may disappear at any time.
+
+이 층의 경유지는 언제든 사라질 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Waypoints will disappear once you leave this level.
+
+이 층을 떠나면 경유지가 사라진다.
+%%%%
+#ko-verified: 0.35.0
+Assign waypoint to what number? (0-9{0})
+
+경유지를 몇 번에 지정할까요? (0-9{0})
+%%%%
+#ko-verified: 0.35.0
+Waypoint {0} re-assigned to {1}.
+
+경유지 {0}을 {1}(으)로 다시 지정했다.
+%%%%
+#ko-verified: 0.35.0
+Waypoint {0} re-assigned from {1} to {2}.
+
+경유지 {0}을 {1}에서 {2}(으)로 다시 지정했다.
+%%%%
+#ko-verified: 0.35.0
+Waypoint {0} assigned to {1}.
+
+경유지 {0}을 {1}에 지정했다.
+%%%%
+#ko-verified: 0.35.0
+Stopped running for exclusion.
+
+이동 제외 구역 때문에 달리기를 멈췄다.
+%%%%
+#ko-verified: 0.35.0
+Found {0} {1}.
+
+{1} {0}개를 찾았다.
+%%%%
+#ko-verified: 0.35.0
+Found {0}
+
+{0:을} 찾았다
+%%%%
+#ko-verified: 0.35.0
+Press 'a' to toggle all layers. Press any other key to exit.
+
+'a'를 누르면 모든 표시층을 켜고 끈다. 다른 키를 누르면 나간다.
+%%%%
+#ko-verified: 0.35.0
+Restoring view layers.
+
+표시층을 되돌린다.
+%%%%
+#ko-verified: 0.35.0
+Press: ? - help, v - describe, . - travel
+
+누르세요: ? - 도움말, v - 설명, . - 이동
+%%%%
+#ko-verified: 0.35.0
+Location ({0}, {1})
+
+위치 ({0}, {1})
+%%%%
+#ko-verified: 0.35.0
+<cyan>Here:</cyan> {0}
+
+<cyan>여기:</cyan> {0}
+%%%%
+#ko-verified: 0.35.0
+There is a cloud of {0} here.
+
+여기에 {0} 구름이 있다.
+%%%%
+#ko-verified: 0.35.0
+Level map wiped.
+
+층 지도를 지웠다.
+%%%%
+#ko-verified: 0.35.0
+Level map cleared.
+
+층 지도를 비웠다.
+%%%%
+#ko-verified: 0.35.0
+Remembered map restored.
+
+기억한 지도를 되살렸다.
+%%%%
+#ko-verified: 0.35.0
+No remembered map.
+
+기억한 지도가 없다.
+%%%%
+#ko-verified: 0.35.0
+You can't annotate this level.
+
+이 층에는 메모를 달 수 없다.
+%%%%
+#ko-verified: 0.35.0
+As you die, Zot loses track of you.
+
+당신이 죽자 조트가 당신을 놓쳤다.
+%%%%
+#ko-verified: 0.35.0
+As you enter the new level, Zot loses track of you.
+
+새 층에 들어서자 조트가 당신을 놓쳤다.
+%%%%
+#ko-verified: 0.35.0
+Zot's power touches on you...
+
+조트의 힘이 당신에게 닿는다...
+%%%%
+#ko-verified: 0.35.0
+You have lingered too long. Zot senses you. Dive deeper or flee this branch before you suffer!
+
+너무 오래 머물렀다. 조트가 당신을 감지했다. 고통받기 전에 더 깊이 내려가거나 이 지역에서 달아나라!
+%%%%
+#ko-verified: 0.35.0
+Zot draws nearer. Dive deeper or flee this branch before you suffer!
+
+조트가 가까이 다가온다. 고통받기 전에 더 깊이 내려가거나 이 지역에서 달아나라!
+%%%%
+#ko-verified: 0.35.0
+Zot has nearly found you. Suffering is imminent. Descend or flee this branch!
+
+조트가 당신을 거의 찾아냈다. 고통이 코앞이다. 더 내려가거나 이 지역에서 달아나라!
+%%%%
+#ko-verified: 0.35.0
+The power of Zot manifests... and reveals the {0} gem was a mimic! It cackles and vanishes.
+
+조트의 힘이 나타나... {0} 보석이 의태 몬스터였음을 드러냈다! 보석은 낄낄거리며 사라졌다.
+%%%%
+#ko-verified: 0.35.0
+With a frightful flash, the power of Zot shatters the {0} gem into ten thousand fragments!
+
+무시무시한 섬광과 함께 조트의 힘이 {0} 보석을 수만 조각으로 산산이 부쉈다!
+%%%%
+#ko-verified: 0.35.0
+If you linger in this branch much longer, the power of Zot will shatter your {0} gem.
+
+이 지역에 더 오래 머물면 조트의 힘이 당신의 {0} 보석을 부술 것이다.
+%%%%
+#ko-verified: 0.35.0
+Zot senses the otherworldly energies of your {0} gem, and will surely shatter it if you linger in this branch any longer!
+
+조트가 당신의 {0} 보석에서 이 세상 것이 아닌 기운을 감지했다. 이 지역에 조금이라도 더 머물면 틀림없이 부숴 버릴 것이다!
+%%%%
+#ko-verified: 0.35.0
+With a frightful flash, the power of Zot shatters your {0} gem into ten thousand fragments!
+
+무시무시한 섬광과 함께 조트의 힘이 당신의 {0} 보석을 수만 조각으로 산산이 부쉈다!
+%%%%

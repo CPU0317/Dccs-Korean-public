@@ -528,6 +528,14 @@ std::string Catalog::translate_fragment(const std::string &frag, int depth) cons
         if (frag.compare(0, art.size(), art) == 0 && frag.size() > art.size())
             return translate_fragment(frag.substr(art.size()), depth + 1);
     }
+    // DCSS-Korean: possessive "Lugonu's" / "the orc's" -> "루고누의" / "오크의".
+    if (frag.size() > 2 && frag.compare(frag.size() - 2, 2, "'s") == 0)
+    {
+        const std::string stem = frag.substr(0, frag.size() - 2);
+        const std::string t = translate_fragment(stem, depth + 1);
+        if (t != stem)
+            return t + "의";
+    }
     if (frag.compare(0, 5, "your ") == 0 || frag.compare(0, 5, "Your ") == 0)
     {
         const std::string rest = translate_fragment(frag.substr(5), depth + 1);

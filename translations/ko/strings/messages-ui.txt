@@ -1,0 +1,1097 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/messages-ui.txt
+%%%%
+#ko-verified: 0.35.0
+Char dumped successfully.
+
+캐릭터 정보를 저장했다.
+%%%%
+#ko-verified: 0.35.0
+Char dumped to '{0}'.
+
+캐릭터 정보를 '{0}'에 저장했다.
+%%%%
+#ko-verified: 0.35.0
+Error opening file '{0}'
+
+파일 '{0}'을 여는 중 오류가 발생했다
+%%%%
+#ko-verified: 0.35.0
+No questions found in FAQ! Please submit a bug report!
+
+FAQ에서 질문을 찾을 수 없다! 버그를 제보해 주세요!
+%%%%
+#ko-verified: 0.35.0
+You are not religious.
+
+당신은 신앙이 없다.
+%%%%
+#ko-verified: 0.35.0
+No monsters, items or features are visible.
+
+보이는 몬스터, 아이템, 지형이 없다.
+%%%%
+#ko-verified: 0.35.0
+There's something in the way.
+
+무언가가 가로막고 있다.
+%%%%
+#ko-verified: 0.35.0
+You can't see that place.
+
+그곳은 보이지 않는다.
+%%%%
+#ko-verified: 0.35.0
+That would be overly suicidal.
+
+그건 지나치게 자살 행위다.
+%%%%
+#ko-verified: 0.35.0
+That would be pointless.
+
+그건 의미가 없다.
+%%%%
+#ko-verified: 0.35.0
+Sorry, you can't target yourself.
+
+자기 자신을 대상으로 지정할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can't see any item there.
+
+그곳에 보이는 아이템이 없다.
+%%%%
+#ko-verified: 0.35.0
+Marked for pickup.
+
+주울 것으로 표시했다.
+%%%%
+#ko-verified: 0.35.0
+Targeting interrupted by HUP signal.
+
+HUP 신호로 대상 지정이 중단되었다.
+%%%%
+#ko-verified: 0.35.0
+This spell doesn't need a beam path.
+
+이 주문은 광선 경로가 필요 없다.
+%%%%
+#ko-verified: 0.35.0
+Trying to run portal debug at {0}/{1}...
+
+{0}/{1}에서 차원문 디버그를 실행하는 중...
+%%%%
+#ko-verified: 0.35.0
+Got result: {0}!
+
+결과: {0}!
+%%%%
+#ko-verified: 0.35.0
+Brought monster down to 1 HP.
+
+몬스터의 체력을 1로 낮췄다.
+%%%%
+#ko-verified: 0.35.0
+There are no valid targets to list.
+
+목록에 표시할 유효한 대상이 없다.
+%%%%
+#ko-verified: 0.35.0
+You cannot set exclusions on this level.
+
+이 층에서는 이동 제외 구역을 설정할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Placed new exclusion.
+
+새 이동 제외 구역을 설정했다.
+%%%%
+#ko-verified: 0.35.0
+Removed exclusion.
+
+이동 제외 구역을 지웠다.
+%%%%
+#ko-verified: 0.35.0
+Reduced exclusion size to a single square.
+
+이동 제외 구역을 한 칸으로 줄였다.
+%%%%
+#ko-verified: 0.35.0
+No reachable target in view!
+
+시야 안에 닿을 수 있는 대상이 없다!
+%%%%
+#ko-verified: 0.35.0
+{0}{1} here.
+
+여기에 {0}{1:이} 있다.
+%%%%
+#ko-verified: 0.35.0
+Beware, the minotaur awaits!
+
+조심하라, 미노타우로스가 기다리고 있다!
+%%%%
+#ko-verified: 0.35.0
+Incomplete or corrupted data directory '{0}'
+
+데이터 디렉터리 '{0}'이 불완전하거나 손상되었다
+%%%%
+#ko-verified: 0.35.0
+Data directory '{0}' found.
+
+데이터 디렉터리 '{0}'을 찾았다.
+%%%%
+#ko-verified: 0.35.0
+Your summoned {0} left behind.
+
+소환한 아군은 남겨졌다.
+%%%%
+#ko-verified: 0.35.0
+Your mindless puppet{0} behind{1}.
+
+생각 없는 꼭두각시는 뒤에 남는다.
+%%%%
+#ko-verified: 0.35.0
+Second portal entrance for {0}!
+
+{0}의 두 번째 차원문 입구다!
+%%%%
+#ko-verified: 0.35.0
+Portal {0} already exists!
+
+차원문 {0}이 이미 있다!
+%%%%
+#ko-verified: 0.35.0
+Emergency fixup: removing player from wall at {0},{1}. Please report this as a bug!
+
+긴급 수정: {0},{1}의 벽 속에서 플레이어를 꺼냈다. 버그로 제보해 주세요!
+%%%%
+#ko-verified: 0.35.0
+Loading... branch: {0}, level: {1}
+
+불러오는 중... 지역: {0}, 층: {1}
+%%%%
+#ko-verified: 0.35.0
+&P with '{0}' failed; clearing force props and trying with random generation next.
+
+'{0}'으로 &P 실패. 강제 속성을 지우고 무작위 생성으로 다시 시도한다.
+%%%%
+#ko-verified: 0.35.0
+Level annotation: {0}
+
+층 메모: {0}
+%%%%
+#ko-verified: 0.35.0
+global_info:: num_visits: {0}, levels_seen: {1}
+
+global_info:: 방문 횟수: {0}, 본 층 수: {1}
+%%%%
+#ko-verified: 0.35.0
+curr_PlaceInfo:: num_visits: {0}, levels_seen: {1}
+
+curr_PlaceInfo:: 방문 횟수: {0}, 본 층 수: {1}
+%%%%
+#ko-verified: 0.35.0
+Fixing up corrupted PlaceInfo for {0} (levels_seen is {1})
+
+{0}의 손상된 PlaceInfo를 고치는 중 (본 층 수: {1})
+%%%%
+#ko-verified: 0.35.0
+{0} slides away from you right after you {1} it!
+
+{0:이} 당신에게서 미끄러져 멀어졌다!
+%%%%
+#ko-verified: 0.35.0
+{0} settles down.
+
+{0:이} 가라앉았다.
+%%%%
+#ko-verified: 0.35.0
+Char dump unsuccessful! Sorry about that.
+
+캐릭터 정보를 저장하지 못했다! 죄송합니다.
+%%%%
+#ko-verified: 0.35.0
+Bones file exists but can't be opened: {0}
+
+유령 파일이 있지만 열 수 없다: {0}
+%%%%
+#ko-verified: 0.35.0
+Unable to open bones file {0} for writing
+
+유령 파일 {0}을 쓰기용으로 열 수 없다
+%%%%
+#ko-verified: 0.35.0
+Error installing bones file to {0}
+
+유령 파일을 {0}에 설치하는 중 오류가 발생했다
+%%%%
+#ko-verified: 0.35.0
+Failed to unlink probably corrupt bones file: {0}
+
+손상된 것으로 보이는 유령 파일을 지우지 못했다: {0}
+%%%%
+#ko-verified: 0.35.0
+Bones file to back up doesn't exist: {0}
+
+백업할 유령 파일이 없다: {0}
+%%%%
+#ko-verified: 0.35.0
+Unable to open bones backup file {0} for writing
+
+유령 백업 파일 {0}을 쓰기용으로 열 수 없다
+%%%%
+#ko-verified: 0.35.0
+Error backing up bones file to {0}
+
+유령 파일을 {0}에 백업하는 중 오류가 발생했다
+%%%%
+#ko-verified: 0.35.0
+Ghost file "{0}" seems to be invalid (short read); deleting it.
+
+유령 파일 "{0}"이 올바르지 않은 것 같다(읽기 부족). 삭제한다.
+%%%%
+#ko-verified: 0.35.0
+Mismatch between bones backup filename '{0}' and version {1}.{2}!
+
+유령 백업 파일 이름 '{0}'과 버전 {1}.{2}가 맞지 않는다!
+%%%%
+#ko-verified: 0.35.0
+Failed to unlink bones file: {0}
+
+유령 파일을 지우지 못했다: {0}
+%%%%
+#ko-verified: 0.35.0
+Placed ghost is not alive.
+
+배치한 유령이 살아 있지 않다.
+%%%%
+#ko-verified: 0.35.0
+Placed ghost is not MONS_PLAYER_GHOST, but {0}
+
+배치한 유령이 MONS_PLAYER_GHOST가 아니라 {0}이다
+%%%%
+#ko-verified: 0.35.0
+ERROR: Could not lock file {0}
+
+오류: 파일 {0}을 잠글 수 없다
+%%%%
+#ko-verified: 0.35.0
+Error, no hint for '{0}'.
+
+오류: '{0}'에 대한 힌트가 없다.
+%%%%
+#ko-verified: 0.35.0
+See you next game!
+
+다음 게임에서 또 만나요!
+%%%%
+#ko-verified: 0.35.0
+Error, no message for '{0}'.
+
+오류: '{0}'에 대한 메시지가 없다.
+%%%%
+#ko-verified: 0.35.0
+Options error: Bad monster_list_colour: '{0}'
+
+옵션 오류: 잘못된 monster_list_colour: '{0}'
+%%%%
+#ko-verified: 0.35.0
+Bad monster_list_colour key: {0}
+
+잘못된 monster_list_colour 키: {0}
+%%%%
+#ko-verified: 0.35.0
+Options error: Bad custom_text_colours key: '{0}'
+
+옵션 오류: 잘못된 custom_text_colours 키: '{0}'
+%%%%
+#ko-verified: 0.35.0
+Bad custom_text_colours: {0}
+
+잘못된 custom_text_colours: {0}
+%%%%
+#ko-verified: 0.35.0
+Unknown species choice: {0}
+
+알 수 없는 종족 선택: {0}
+%%%%
+#ko-verified: 0.35.0
+Unknown background choice: {0}
+
+알 수 없는 직업 선택: {0}
+%%%%
+#ko-verified: 0.35.0
+Invalid glyph override: {0}
+
+잘못된 기호 재정의: {0}
+%%%%
+#ko-verified: 0.35.0
+User lua is disabled in this build! `{0}`
+
+이 빌드에서는 사용자 Lua를 쓸 수 없다! `{0}`
+%%%%
+#ko-verified: 0.35.0
+User lua is disabled in this build! (file: {0})
+
+이 빌드에서는 사용자 Lua를 쓸 수 없다! (파일: {0})
+%%%%
+#ko-verified: 0.35.0
+Options error: Missing colour in message_colour setting: '{0}'
+
+옵션 오류: message_colour 설정에 색이 없다: '{0}'
+%%%%
+#ko-verified: 0.35.0
+Options error: Bad colour '{0}' in message_colour setting: '{1}'
+
+옵션 오류: message_colour 설정의 잘못된 색 '{0}': '{1}'
+%%%%
+#ko-verified: 0.35.0
+Options error: Missing tag/color in colour mapping: '{0}'
+
+옵션 오류: 색 지정에 태그나 색이 없다: '{0}'
+%%%%
+#ko-verified: 0.35.0
+Options error: Unknown color in colour mapping: '{0}'
+
+옵션 오류: 색 지정에 알 수 없는 색이 있다: '{0}'
+%%%%
+#ko-verified: 0.35.0
+Options error: invalid sound mapping '{0}'
+
+옵션 오류: 잘못된 소리 지정 '{0}'
+%%%%
+#ko-verified: 0.35.0
+Options warning: `sound` will have no effect on this build.
+
+옵션 경고: 이 빌드에서는 `sound`가 효과가 없다.
+%%%%
+#ko-verified: 0.35.0
+Error parsing slot mapping: '{0}'
+
+슬롯 지정을 해석하는 중 오류: '{0}'
+%%%%
+#ko-verified: 0.35.0
+Error parsing consumable mapping: '{0}'
+
+소모품 지정을 해석하는 중 오류: '{0}'
+%%%%
+#ko-verified: 0.35.0
+Setting crawl_dir to `{0}`.
+
+crawl_dir을 `{0}`(으)로 설정한다.
+%%%%
+#ko-verified: 0.35.0
+Bad bindkey bracketing in '{0}'
+
+'{0}'의 bindkey 괄호가 잘못되었다
+%%%%
+#ko-verified: 0.35.0
+No key in bindkey directive '{0}'
+
+bindkey 지시문 '{0}'에 키가 없다
+%%%%
+#ko-verified: 0.35.0
+Invalid keyseq '{0}' in bindkey directive '{1}'
+
+bindkey 지시문 '{1}'의 키 순서 '{0}'이 잘못되었다
+%%%%
+#ko-verified: 0.35.0
+Invalid key '{0}' in bindkey directive '{1}'
+
+bindkey 지시문 '{1}'의 키 '{0}'이 잘못되었다
+%%%%
+#ko-verified: 0.35.0
+No command name for bindkey directive '{0}'
+
+bindkey 지시문 '{0}'에 명령 이름이 없다
+%%%%
+#ko-verified: 0.35.0
+No command named '{0}'
+
+'{0}'이라는 명령이 없다
+%%%%
+#ko-verified: 0.35.0
+lua_file failed: clua not enabled on this build!
+
+lua_file 실패: 이 빌드에서는 clua가 켜져 있지 않다!
+%%%%
+#ko-verified: 0.35.0
+Options error: {0} ({1}:{2})
+
+옵션 오류: {0} ({1}:{2})
+%%%%
+#ko-verified: 0.35.0
+Couldn't open {0} for writing!
+
+{0}을 쓰기용으로 열 수 없다!
+%%%%
+#ko-verified: 0.35.0
+(Key replay ran out of keys)
+
+(키 재생에 쓸 키가 다 떨어졌다)
+%%%%
+#ko-verified: 0.35.0
+Flushing non-empty key buffer (Buffer is '{0}')
+
+비어 있지 않은 키 버퍼를 비운다 (버퍼: '{0}')
+%%%%
+#ko-verified: 0.35.0
+Flushing non-empty key buffer
+
+비어 있지 않은 키 버퍼를 비운다
+%%%%
+#ko-verified: 0.35.0
+key_to_command(): command '{0}' ({1}:{2}) wrong for desired context {3}
+
+key_to_command(): 명령 '{0}' ({1}:{2})은 원하는 문맥 {3}에 맞지 않는다
+%%%%
+#ko-verified: 0.35.0
+Cannot bind command #{0} to a key.
+
+명령 #{0}을 키에 지정할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Cannot bind command '{0}' to a key.
+
+명령 '{0}'을 키에 지정할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Ignoring menu bindkey of {0} for webtiles client
+
+웹타일 클라이언트에서는 {0}의 메뉴 bindkey를 무시한다
+%%%%
+#ko-verified: 0.35.0
+Cannot bind user function keys to a command.
+
+사용자 기능 키를 명령에 지정할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Cannot bind synthetic keys to a command.
+
+합성 키를 명령에 지정할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Key {0} in context {1} cannot be rebound.
+
+문맥 {1}의 키 {0}은 다시 지정할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Press <w>?</w> for a list of commands and other information.
+
+명령 목록과 기타 정보를 보려면 <w>?</w>를 누르세요.
+%%%%
+#ko-verified: 0.35.0
+You begin with {0}{1}{2}.
+
+시작 장비: {0}{1}{2}.
+%%%%
+#ko-verified: 0.35.0
+You can't repeat informational commands.
+
+정보 명령은 반복할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can't repeat multi-turn commands.
+
+여러 턴짜리 명령은 반복할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can't repeat that command.
+
+그 명령은 반복할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can't repeat map commands.
+
+지도 명령은 반복할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can't repeat mouse clicks or movements.
+
+마우스 클릭이나 움직임은 반복할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can't repeat the repeat command!
+
+반복 명령은 반복할 수 없다!
+%%%%
+#ko-verified: 0.35.0
+Why would you want to repeat a run command?
+
+달리기 명령을 왜 반복하려는가?
+%%%%
+#ko-verified: 0.35.0
+No previous command to repeat.
+
+반복할 이전 명령이 없다.
+%%%%
+#ko-verified: 0.35.0
+Unknown command, not repeating.
+
+알 수 없는 명령이라 반복하지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Infinite lua loop detected, aborting.
+
+Lua 무한 루프가 감지되어 중단한다.
+%%%%
+#ko-verified: 0.35.0
+Banning ready() after {0} throttles
+
+{0}번 제한된 뒤 ready()를 금지한다
+%%%%
+#ko-verified: 0.35.0
+You can't repeat {0} actions.
+
+{0} 행동은 반복할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+It simply wouldn't do to leave so soon after announcing yourself.
+
+정체를 밝히자마자 이렇게 빨리 떠날 수는 없다.
+%%%%
+#ko-verified: 0.35.0
+This shop appears to be closed.
+
+이 상점은 문을 닫은 것 같다.
+%%%%
+#ko-verified: 0.35.0
+A magical barricade bars your way!
+
+마법의 방벽이 길을 막고 있다!
+%%%%
+#ko-verified: 0.35.0
+You need a rune to leave the Vaults.
+
+금고를 떠나려면 룬이 필요하다.
+%%%%
+#ko-verified: 0.35.0
+You need at least {0} runes to enter the Realm of Zot.
+
+조트의 영역에 들어가려면 룬이 적어도 {0}개 필요하다.
+%%%%
+#ko-verified: 0.35.0
+The stairs are too slimy for you to climb back up!
+
+계단이 너무 미끄러워 다시 올라갈 수 없다!
+%%%%
+#ko-verified: 0.35.0
+This transporter is marked as excluded!
+
+이 전송기는 이동 제외 구역으로 표시되어 있다!
+%%%%
+#ko-verified: 0.35.0
+Alright, then stay!
+
+좋아, 그럼 남아 있어라!
+%%%%
+#ko-verified: 0.35.0
+The transporter is blocked on the other side!
+
+전송기 반대편이 막혀 있다!
+%%%%
+#ko-verified: 0.35.0
+The transporter is blocked by a creature on the other side!
+
+전송기 반대편을 생물이 막고 있다!
+%%%%
+#ko-verified: 0.35.0
+You enter the transporter and appear at another place.
+
+전송기에 들어가자 다른 곳에 나타났다.
+%%%%
+#ko-verified: 0.35.0
+You are a level {0} {1} {2}.
+
+당신은 {0}레벨 {1} {2:이다}.
+%%%%
+#ko-verified: 0.35.0
+You are {0}% of the way to level {1}.
+
+{1}레벨까지 {0}% 왔다.
+%%%%
+#ko-verified: 0.35.0
+I'm sorry, level {0} is as high as you can go.
+
+미안하지만 {0}레벨이 오를 수 있는 최고 레벨이다.
+%%%%
+#ko-verified: 0.35.0
+With the way you've been playing, I'm surprised you got this far.
+
+지금까지 해 온 걸 보면 여기까지 온 것도 놀랍다.
+%%%%
+#ko-verified: 0.35.0
+You'll get an extra life in {0}.{1} levels' worth of XP.
+
+{0}.{1}레벨만큼 경험치를 더 얻으면 목숨을 하나 더 얻는다.
+%%%%
+#ko-verified: 0.35.0
+If you died right now, you'd get an extra life in {0}.{1} levels' worth of XP.
+
+지금 죽는다면, {0}.{1}레벨만큼 경험치를 더 얻었을 때 목숨을 하나 더 얻게 된다.
+%%%%
+#ko-verified: 0.35.0
+Turns spent on this level: {0}
+
+이 층에서 보낸 턴: {0}
+%%%%
+#ko-verified: 0.35.0
+Cannot rest while time is frozen.
+
+시간이 멈춘 동안에는 쉴 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You start waiting.
+
+기다리기 시작했다.
+%%%%
+#ko-verified: 0.35.0
+You start resting.
+
+쉬기 시작했다.
+%%%%
+#ko-verified: 0.35.0
+Move the cursor to view the level map, or type <w>?</w> for a list of commands.
+
+커서를 움직여 층 지도를 보거나, <w>?</w>를 눌러 명령 목록을 보세요.
+%%%%
+#ko-verified: 0.35.0
+Returning to the game...
+
+게임으로 돌아간다...
+%%%%
+#ko-verified: 0.35.0
+No {0}quiver actions available for cycling.{1}
+
+순환할 수 있는 발사 행동이 없다.{1}
+%%%%
+#ko-verified: 0.35.0
+You have {0} gold piece{1}.
+
+금화 {0}개를 가지고 있다.
+%%%%
+#ko-verified: 0.35.0
+You also have {0} voucher{1}.
+
+상품권도 {0}장 가지고 있다.
+%%%%
+#ko-verified: 0.35.0
+You should not fight recklessly!
+
+무모하게 싸워서는 안 된다!
+%%%%
+#ko-verified: 0.35.0
+Nothing quivered!
+
+발사 준비된 것이 없다!
+%%%%
+#ko-verified: 0.35.0
+Autopickup is now {0}.
+
+자동 줍기: {0}.
+%%%%
+#ko-verified: 0.35.0
+Sound effects are now {0}.
+
+효과음: {0}.
+%%%%
+#ko-verified: 0.35.0
+Saving game... please wait.
+
+게임을 저장하는 중... 잠시 기다리세요.
+%%%%
+#ko-verified: 0.35.0
+Unknown command. (For a list of commands type <w>?\?</w>.)
+
+알 수 없는 명령이다. (명령 목록은 <w>?\?</w>를 누르세요.)
+%%%%
+#ko-verified: 0.35.0
+Unknown command.
+
+알 수 없는 명령이다.
+%%%%
+#ko-verified: 0.35.0
+You have a vision of a gate.
+
+관문의 환영이 보였다.
+%%%%
+#ko-verified: 0.35.0
+You have a vision of multiple gates.
+
+여러 관문의 환영이 보였다.
+%%%%
+#ko-verified: 0.35.0
+Outside, the world ends.
+
+바깥에서 세상이 끝난다.
+%%%%
+#ko-verified: 0.35.0
+Sorry, but your quest for the Orb is now rather pointless. You quit...
+
+안타깝지만 오브를 찾는 여정은 이제 별 의미가 없다. 당신은 포기했다...
+%%%%
+#ko-verified: 0.35.0
+TENSION = {0}
+
+긴장도 = {0}
+%%%%
+#ko-verified: 0.35.0
+You feel a strong urge to attack something.
+
+무언가를 공격하고 싶은 강한 충동이 든다.
+%%%%
+#ko-verified: 0.35.0
+You feel your anger nearly subside.
+
+분노가 거의 가라앉는 것이 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+Your blood rage is quickly leaving you.
+
+피의 분노가 빠르게 빠져나가고 있다.
+%%%%
+#ko-verified: 0.35.0
+(Key replay stole keys)
+
+(키 재생이 키를 가로챘다)
+%%%%
+#ko-verified: 0.35.0
+You must enter the number of times for the command to repeat.
+
+명령을 반복할 횟수를 입력해야 한다.
+%%%%
+#ko-verified: 0.35.0
+Enter command to be repeated:
+
+반복할 명령을 입력하세요:
+%%%%
+#ko-verified: 0.35.0
+Can't re-do previous command from within a macro.
+
+매크로 안에서는 이전 명령을 다시 실행할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Trying to re-do re-do command, aborting.
+
+다시 실행 명령을 다시 실행하려 해서 중단한다.
+%%%%
+#ko-verified: 0.35.0
+oops, hit overflow
+
+이런, 오버플로가 발생했다
+%%%%
+#ko-verified: 0.35.0
+Something appears {0}!
+
+무언가가 나타났다!
+%%%%
+#ko-verified: 0.35.0
+Nothing appears to happen.
+
+아무 일도 일어나지 않은 것 같다.
+%%%%
+#ko-verified: 0.35.0
+You are unaffected.
+
+당신은 영향을 받지 않았다.
+%%%%
+#ko-verified: 0.35.0
+You resist.
+
+당신은 저항했다.
+%%%%
+#ko-verified: 0.35.0
+You partially resist.
+
+당신은 부분적으로 저항했다.
+%%%%
+#ko-verified: 0.35.0
+You are too berserk!
+
+광폭화 상태라 할 수 없다!
+%%%%
+#ko-verified: 0.35.0
+You are too confused!
+
+너무 혼란스러워 할 수 없다!
+%%%%
+#ko-verified: 0.35.0
+You can't do that in your present form.
+
+지금 모습으로는 그렇게 할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You aren't carrying anything.
+
+아무것도 가지고 있지 않다.
+%%%%
+#ko-verified: 0.35.0
+You can't do that yet.
+
+아직 그렇게 할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Okay, then.
+
+알았다.
+%%%%
+#ko-verified: 0.35.0
+Why would you want to do that?
+
+왜 그런 일을 하려는가?
+%%%%
+#ko-verified: 0.35.0
+There's nothing there!
+
+그곳에는 아무것도 없다!
+%%%%
+#ko-verified: 0.35.0
+There's nothing close enough!
+
+충분히 가까이 있는 것이 없다!
+%%%%
+#ko-verified: 0.35.0
+The spell fizzles.
+
+주문이 흐지부지 사라졌다.
+%%%%
+#ko-verified: 0.35.0
+Huh?
+
+응?
+%%%%
+#ko-verified: 0.35.0
+Your mouth is {0} empty.
+
+입이 비어 있다.
+%%%%
+#ko-verified: 0.35.0
+You are {0} empty-clawed.
+
+발톱이 비어 있다.
+%%%%
+#ko-verified: 0.35.0
+You are {0} empty-tentacled.
+
+촉수가 비어 있다.
+%%%%
+#ko-verified: 0.35.0
+You are {0} empty-handed.
+
+손이 비어 있다.
+%%%%
+#ko-verified: 0.35.0
+You blink.
+
+순간이동했다.
+%%%%
+#ko-verified: 0.35.0
+You feel a strange sense of stasis.
+
+묘하게 정체된 느낌이 든다.
+%%%%
+#ko-verified: 0.35.0
+You don't know any spells.
+
+아는 주문이 없다.
+%%%%
+#ko-verified: 0.35.0
+You feel your magic capacity increase.
+
+최대 마력이 늘어나는 것이 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+You feel your magic capacity decrease.
+
+최대 마력이 줄어드는 것이 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+You feel momentarily disoriented.
+
+잠시 방향 감각을 잃었다.
+%%%%
+#ko-verified: 0.35.0
+You detect nothing.
+
+아무것도 감지되지 않았다.
+%%%%
+#ko-verified: 0.35.0
+You cannot move.
+
+움직일 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You die...
+
+당신은 죽었다...
+%%%%
+#ko-verified: 0.35.0
+You see a ghostly outline there, and the spell fizzles.
+
+그곳에 유령 같은 윤곽이 보이더니 주문이 흐지부지 사라졌다.
+%%%%
+#ko-verified: 0.35.0
+Your health is already full.
+
+체력이 이미 가득 찼다.
+%%%%
+#ko-verified: 0.35.0
+Your reserves of magic are already full.
+
+마력이 이미 가득 찼다.
+%%%%
+#ko-verified: 0.35.0
+You feel better.
+
+몸이 나아졌다.
+%%%%
+#ko-verified: 0.35.0
+You feel your power returning.
+
+힘이 돌아오는 것이 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+You feel momentarily drained.
+
+잠시 기운이 빠지는 것이 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+You suddenly feel drained of magical energy!
+
+갑자기 마력이 빠져나가는 것이 느껴진다!
+%%%%
+#ko-verified: 0.35.0
+Your god isn't willing to do this for you now.
+
+당신의 신은 지금 당신을 위해 이 일을 해 줄 생각이 없다.
+%%%%
+#ko-verified: 0.35.0
+There is no available space!
+
+빈 공간이 없다!
+%%%%
+#ko-verified: 0.35.0
+Buggy note passed: unknown note type
+
+버그 있는 기록이 전달되었다: 알 수 없는 기록 종류
+%%%%
+#ko-verified: 0.35.0
+{0} (Confirm with "{1}".)
+
+{0} ("{1}"(으)로 확인)
+%%%%
+#ko-verified: 0.35.0
+You are too injured to fight recklessly!
+
+너무 다쳐서 무모하게 싸울 수 없다!
+%%%%
+#ko-verified: 0.35.0
+You are out of magic!
+
+마력이 바닥났다!
+%%%%
+#ko-verified: 0.35.0
+You are too depleted to draw on your {0} recklessly!
+
+너무 지쳐서 무모하게 힘을 끌어다 쓸 수 없다!
+%%%%
+#ko-verified: 0.35.0
+You deconstruct {0}.
+
+{0:을} 해체했다.
+%%%%
+#ko-verified: 0.35.0
+You nearly hit yourself!
+
+하마터면 자기 자신을 칠 뻔했다!
+%%%%
+#ko-verified: 0.35.0
+You're too confused to aim your attacks!
+
+너무 혼란스러워 공격을 겨눌 수 없다!
+%%%%
+#ko-verified: 0.35.0
+You're too confused to attack without stumbling around!
+
+너무 혼란스러워 비틀거리지 않고는 공격할 수 없다!
+%%%%
+#ko-verified: 0.35.0
+You cannot attack while {0}.
+
+{0} 상태에서는 공격할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Your weapon can't reach that far!
+
+무기가 그렇게 멀리 닿지 않는다!
+%%%%
+#ko-verified: 0.35.0
+You attack {0}.
+
+{0:을} 공격했다.
+%%%%
+#ko-verified: 0.35.0
+You fail to reach past {0}.
+
+{0} 너머로 닿지 못했다.
+%%%%
+#ko-verified: 0.35.0
+You reach to attack!
+
+팔을 뻗어 공격했다!
+%%%%
+#ko-verified: 0.35.0
+{0} is in the way.
+
+{0:이} 가로막고 있다.
+%%%%
+#ko-verified: 0.35.0
+You swing at nothing.
+
+허공에 무기를 휘둘렀다.
+%%%%
+#ko-verified: 0.35.0
+You attack empty space.
+
+빈 공간을 공격했다.
+%%%%
+#ko-verified: 0.35.0
+{0} forbids the use of this item.
+
+{0:이} 이 아이템의 사용을 금한다.
+%%%%
+#ko-verified: 0.35.0
+You can't see any hostile targets in range.
+
+사정거리 안에 보이는 적대적인 대상이 없다.
+%%%%
+#ko-verified: 0.35.0
+No targets found!
+
+대상을 찾지 못했다!
+%%%%
+#ko-verified: 0.35.0
+Clearing quiver.
+
+발사 준비를 비운다.
+%%%%
+#ko-verified: 0.35.0
+You have nothing to quiver.
+
+발사 준비할 것이 없다.
+%%%%
+#ko-verified: 0.35.0
+You cannot train this skill.
+
+이 기술은 수련할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can't change your training allocations!
+
+수련 배분을 바꿀 수 없다!
+%%%%
+#ko-verified: 0.35.0
+There's no point to toggling this skill anymore.
+
+이 기술을 더 이상 켜고 끌 의미가 없다.
+%%%%
