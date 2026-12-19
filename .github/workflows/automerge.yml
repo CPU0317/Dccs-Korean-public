@@ -1,0 +1,80 @@
+name: Auto-merge to develop
+
+# Merges a PR into develop when (AGENTS.md §3):
+#   * base branch is develop (never main — main needs the user)
+#   * the PR has author:chatgpt or author:claude
+#   * the OTHER AI has added its approved:<ai> label
+#   * required CI checks (validate, engine-tests, console-build) succeeded
+#   * no do-not-merge label
+# After merging it dispatches the Android APK build for develop, because
+# pushes made with GITHUB_TOKEN do not trigger workflows on their own.
+#
+# This workflow never checks out or runs PR code.
+
+on:
+  pull_request_target:
+    types: [labeled, unlabeled, synchronize, opened, reopened, ready_for_review]
+    branches: [develop]
+  workflow_run:
+    workflows: [CI]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  checks: read
+  actions: write
+
+concurrency:
+  group: automerge
+  cancel-in-progress: false
+
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const REQUIRED = ['validate', 'engine-tests', 'console-build'];
+            const { owner, repo } = context.repo;
+
+            const prs = (await github.paginate(github.rest.pulls.list,
+              { owner, repo, state: 'open', base: 'develop', per_page: 100 }));
+
+            for (const pr of prs) {
+              const labels = pr.labels.map(l => l.name);
+              const author = labels.includes('author:chatgpt') ? 'chatgpt'
+                           : labels.includes('author:claude') ? 'claude' : null;
+              const reviewer = author === 'chatgpt' ? 'claude' : 'chatgpt';
+              const why = [];
+              if (!author) why.push('no author:* label');
+              else if (!labels.includes(`approved:${reviewer}`)) why.push(`waiting for approved:${reviewer}`);
+              if (labels.includes('do-not-merge')) why.push('do-not-merge');
+              if (pr.draft) why.push('draft');
+
+              const runs = await github.paginate(github.rest.checks.listForRef,
+                { owner, repo, ref: pr.head.sha, per_page: 100 });
+              for (const name of REQUIRED) {
+                const r = runs.filter(c => c.name === name)
+                              .sort((a, b) => new Date(b.started_at) - new Date(a.started_at))[0];
+                if (!r) why.push(`${name}: not run`);
+                else if (r.status !== 'completed') why.push(`${name}: ${r.status}`);
+                else if (r.conclusion !== 'success') why.push(`${name}: ${r.conclusion}`);
+              }
+
+              if (why.length) {
+                core.info(`#${pr.number} not merged: ${why.join('; ')}`);
+                continue;
+              }
+              try {
+                await github.rest.pulls.merge({ owner, repo, pull_number: pr.number,
+                  merge_method: 'squash', sha: pr.head.sha });
+                core.notice(`#${pr.number} merged into develop`);
+                await github.rest.actions.createWorkflowDispatch({ owner, repo,
+                  workflow_id: 'android.yml', ref: 'develop' });
+              } catch (e) {
+                core.warning(`#${pr.number} merge failed: ${e.message}`);
+              }
+            }

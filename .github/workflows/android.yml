@@ -1,0 +1,106 @@
+name: Android APK
+
+# Builds an installable (debug-signed) APK.
+#  * every push to develop / main, and manual runs
+#  * PRs that touch the engine, patches, fonts or build files
+# Release signing for main is added only after the user provides keystore
+# secrets (ANDROID_KEYSTORE_BASE64 etc.); until then the debug key is cached
+# so consecutive builds can be installed over each other.
+
+on:
+  push:
+    branches: [develop, main]
+  pull_request:
+    branches: [develop, main]
+    paths:
+      - "engine/**"
+      - "patches/**"
+      - "fonts/**"
+      - "scripts/**"
+      - "upstream.lock"
+      - ".github/workflows/android.yml"
+  workflow_dispatch:
+    inputs:
+      abis:
+        description: "NDK ABIs"
+        default: "arm64-v8a armeabi-v7a"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: android-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  apk:
+    name: apk
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      NDK_CCACHE: ccache
+      ABIS: ${{ github.event.inputs.abis || (github.event_name == 'pull_request' && 'arm64-v8a' || 'arm64-v8a armeabi-v7a') }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Assemble source tree (upstream 0.35.0 + patches + Korean data + font)
+        run: scripts/prepare.sh "$PWD/build/crawl"
+
+      - name: Restrict ABIs
+        run: sed -i "s/^APP_ABI := .*/APP_ABI := $ABIS/" android-project/jni/Application.mk
+        working-directory: build/crawl/crawl-ref/source
+
+      - name: Install build dependencies (upstream script)
+        run: ./deps.py --build-opts "ANDROID=1"
+        working-directory: build/crawl/.github/workflows
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: 9.5.0   # matches upstream 0.35.0 CI (AGP 9.3.1)
+
+      - uses: hendrikmuhs/ccache-action@v1.2
+        with:
+          key: android
+
+      - name: Reuse debug signing key between builds
+        uses: actions/cache@v4
+        with:
+          path: ~/.android/debug.keystore
+          key: dcss-korean-debug-keystore
+
+      - name: Prepare Android project (tiles, data, fonts)
+        run: |
+          export PATH="/usr/lib/ccache:$PATH"
+          make -j"$(nproc)" ANDROID=${{ github.run_number }} android
+        working-directory: build/crawl/crawl-ref/source
+
+      - name: Check Korean data and font are packaged
+        run: |
+          A=app/src/main/assets
+          ls "$A/dat/descript/ko" | head
+          test -d "$A/dat/strings" || { echo "dat/strings missing"; exit 1; }
+          find "$A" -name 'NanumGothicCoding-Regular.ttf' | grep -q . || { echo "Korean font missing"; exit 1; }
+        working-directory: build/crawl/crawl-ref/source/android-project
+
+      - name: Build APK
+        run: gradle --no-daemon :app:assembleDebug
+        working-directory: build/crawl/crawl-ref/source/android-project
+
+      - name: Collect APK
+        run: |
+          mkdir -p dist
+          for f in build/crawl/crawl-ref/source/android-project/app/build/outputs/apk/debug/*.apk; do
+            cp "$f" "dist/DCSS-0.35.0-ko-$(git rev-parse --short HEAD)-$(basename "$f")"
+          done
+          ls -la dist
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: DCSS-0.35.0-ko-apk
+          path: dist/*.apk
+          retention-days: 30
