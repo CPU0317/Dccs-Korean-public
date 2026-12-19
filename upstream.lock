@@ -1,0 +1,4 @@
+# Upstream DCSS version this project translates. Changing it needs user approval.
+UPSTREAM_URL=https://github.com/crawl/crawl.git
+UPSTREAM_TAG=0.35.0
+UPSTREAM_COMMIT=c5371359e89cfeca8e81a352f17019da98ac79e1

@@ -1,0 +1,131 @@
+diff --git a/crawl-ref/source/Makefile b/crawl-ref/source/Makefile
+index 0b341fe..c4825c7 100644
+--- a/crawl-ref/source/Makefile
++++ b/crawl-ref/source/Makefile
+@@ -1004,8 +1004,10 @@ webdir_fp := $(abspath $(strip $(DESTDIR))$(strip $(WEBDIR)))
+ # Fonts.
+ ifdef TILES
+ 
+-OUR_PROPORTIONAL_FONT=DejaVuSans.ttf
+-OUR_MONOSPACED_FONT=DejaVuSansMono.ttf
++# DCSS-Korean: a Hangul-capable font (SIL OFL, installed into contrib/fonts
++# by scripts/prepare.sh) replaces DejaVu for all tiles text.
++OUR_PROPORTIONAL_FONT=NanumGothicCoding-Regular.ttf
++OUR_MONOSPACED_FONT=NanumGothicCoding-Regular.ttf
+ 
+ ifdef PROPORTIONAL_FONT
+   DEFINES += -DPROPORTIONAL_FONT=\"$(PROPORTIONAL_FONT)\"
+@@ -1596,6 +1598,11 @@ endif
+ 	for LANG in $(LANGUAGES); \
+ 		do $(COPY) dat/descript/$$LANG/*.txt $(datadir_fp)/dat/descript/$$LANG; \
+ 	done
++	# DCSS-Korean: message catalogs (dat/strings/<lang>/)
++	if [ -d dat/strings ]; then \
++		mkdir -p $(datadir_fp)/dat/strings && \
++		$(COPY_R) dat/strings/* $(datadir_fp)/dat/strings/; \
++	fi
+ 	mkdir -p $(datadir_fp)/dat/dist_bones
+ 	$(COPY) dat/dist_bones/* $(datadir_fp)/dat/dist_bones/
+ 	$(COPY) ../docs/*.txt $(datadir_fp)/docs/
+diff --git a/crawl-ref/source/Makefile.obj b/crawl-ref/source/Makefile.obj
+index 3ff0cae..1abf1ff 100644
+--- a/crawl-ref/source/Makefile.obj
++++ b/crawl-ref/source/Makefile.obj
+@@ -93,6 +93,8 @@ items.o \
+ jobs.o \
+ json.o \
+ kills.o \
++l10n.o \
++l10n-core.o \
+ known-items.o \
+ l-autofight.o \
+ l-colour.o \
+diff --git a/crawl-ref/source/android-project/jni/src/Android.mk b/crawl-ref/source/android-project/jni/src/Android.mk
+index 6557190..52c4a2e 100644
+--- a/crawl-ref/source/android-project/jni/src/Android.mk
++++ b/crawl-ref/source/android-project/jni/src/Android.mk
+@@ -112,6 +112,8 @@ LOCAL_SRC_FILES := $(SDL_PATH)/src/main/android/SDL_android_main.c \
+     $(CRAWL_PATH)/jobs.cc \
+     $(CRAWL_PATH)/json.cc \
+     $(CRAWL_PATH)/kills.cc \
++    $(CRAWL_PATH)/l10n.cc \
++    $(CRAWL_PATH)/l10n-core.cc \
+     $(CRAWL_PATH)/known-items.cc \
+     $(CRAWL_PATH)/l-autofight.cc \
+     $(CRAWL_PATH)/l-colour.cc \
+diff --git a/crawl-ref/source/fontwrapper-ft.cc b/crawl-ref/source/fontwrapper-ft.cc
+index 0daea2c..3da6611 100644
+--- a/crawl-ref/source/fontwrapper-ft.cc
++++ b/crawl-ref/source/fontwrapper-ft.cc
+@@ -103,6 +103,22 @@ bool FTFontWrapper::configure_font()
+     m_max_advance   = coord_def(0,0);
+     m_max_advance.x = metrics.max_advance >> 6;
+     m_max_advance.y = (metrics.ascender-metrics.descender)>>6;
++
++    // DCSS-Korean: fonts that cover Hangul report the double-width glyph
++    // advance as max_advance, which would double the spacing of all Latin
++    // text in fixed-width regions. Use the ASCII advance as the cell width
++    // for such fonts; wide glyphs keep their own (two-cell) advance and the
++    // atlas cells below are still sized for the widest glyph.
++    const int wide_advance = m_max_advance.x;
++    {
++        int ascii_advance = 0;
++        for (FT_ULong c = 0x20; c < 0x7f; c++)
++            if (!FT_Load_Char(face, c, FT_LOAD_DEFAULT))
++                ascii_advance = max(ascii_advance,
++                                    (int)(face->glyph->advance.x >> 6));
++        if (ascii_advance > 0 && wide_advance * 10 >= ascii_advance * 18)
++            m_max_advance.x = ascii_advance;
++    }
+     m_ascender      = (metrics.ascender>>6);
+     // if you're looking for realistic glyph sizes use m_max_advance
+     // or char_width, these are still scaled.
+@@ -114,7 +130,7 @@ bool FTFontWrapper::configure_font()
+ 
+     charsz = coord_def(1,1);
+     // Grow character size to power of 2
+-    while (charsz.x <= m_max_advance.x)
++    while (charsz.x <= wide_advance)
+         charsz.x *= 2;
+     while (charsz.y <= m_max_advance.y)
+         charsz.y *= 2;
+diff --git a/crawl-ref/source/initfile.cc b/crawl-ref/source/initfile.cc
+index 8db9845..fe8f014 100644
+--- a/crawl-ref/source/initfile.cc
++++ b/crawl-ref/source/initfile.cc
+@@ -2672,6 +2672,11 @@ game_options::game_options()
+     lang_name(nullptr)
+ {
+     reset_options();
++#ifndef DCSS_KOREAN_DEFAULT_EN
++    // DCSS-Korean: Korean is the default display language. Players can
++    // still choose another with "language = en" in their init file.
++    set_lang("ko");
++#endif
+ }
+ 
+ void base_game_options::reset_aliases(bool clear)
+diff --git a/crawl-ref/source/message.cc b/crawl-ref/source/message.cc
+index fbd2ff1..1eba5fe 100644
+--- a/crawl-ref/source/message.cc
++++ b/crawl-ref/source/message.cc
+@@ -6,6 +6,7 @@
+ #include "AppHdr.h"
+ 
+ #include "message.h"
++#include "l10n.h" // DCSS-Korean
+ 
+ #include <sstream>
+ 
+@@ -1571,6 +1572,11 @@ static void _mpr(string text, msg_channel_type channel, int param, bool nojoin,
+     bool do_flash_screen = _check_flash_screen(text, channel);
+     bool join = !domore && !nojoin && _check_join(text, channel);
+ 
++    // DCSS-Korean: translate only what is displayed. Mutes, force_more,
++    // Lua c_message hooks and joining above have already seen English.
++    if (channel != MSGCH_DIAGNOSTICS && channel != MSGCH_ERROR)
++        text = l10n::localise_message(text);
++
+     // Must do this before converting to formatted string and back;
+     // that doesn't preserve close tags!
+ 
