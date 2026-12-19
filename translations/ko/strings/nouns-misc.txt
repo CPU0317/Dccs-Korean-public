@@ -45,3 +45,133 @@ something
 
 무언가
 %%%%
+#ko-verified: 0.35.0
+(very common)
+
+(매우 흔함)
+%%%%
+#ko-verified: 0.35.0
+(common)
+
+(흔함)
+%%%%
+#ko-verified: 0.35.0
+(uncommon)
+
+(드묾)
+%%%%
+#ko-verified: 0.35.0
+(rare)
+
+(희귀)
+%%%%
+#ko-verified: 0.35.0
+(very rare)
+
+(매우 희귀)
+%%%%
+#ko-verified: 0.35.0
+unknown
+
+미확인
+%%%%
+#ko-verified: 0.35.0
+magical staff
+
+마법 지팡이
+%%%%
+#ko-verified: 0.35.0
+magical
+
+마법
+%%%%
+#ko-verified: 0.35.0
+spellbook
+
+주문서
+%%%%
+#ko-verified: 0.35.0
+misc
+
+기타
+%%%%
+#ko-verified: 0.35.0
+hand weapons
+
+손 무기
+%%%%
+#ko-verified: 0.35.0
+missiles
+
+탄환
+%%%%
+#ko-verified: 0.35.0
+wands
+
+마법봉
+%%%%
+#ko-verified: 0.35.0
+scrolls
+
+두루마리
+%%%%
+#ko-verified: 0.35.0
+jewellery
+
+장신구
+%%%%
+#ko-verified: 0.35.0
+potions
+
+물약
+%%%%
+#ko-verified: 0.35.0
+books
+
+주문서
+%%%%
+#ko-verified: 0.35.0
+magical staves
+
+마법 지팡이
+%%%%
+#ko-verified: 0.35.0
+orbs of power
+
+힘의 오브
+%%%%
+#ko-verified: 0.35.0
+miscellaneous
+
+기타
+%%%%
+#ko-verified: 0.35.0
+carrion
+
+썩은 고기
+%%%%
+#ko-verified: 0.35.0
+runes of zot
+
+조트의 룬
+%%%%
+#ko-verified: 0.35.0
+ancient gems
+
+고대 보석
+%%%%
+#ko-verified: 0.35.0
+talismans
+
+부적
+%%%%
+#ko-verified: 0.35.0
+gizmo
+
+기계 장치
+%%%%
+#ko-verified: 0.35.0
+baubles
+
+장신 소품
+%%%%

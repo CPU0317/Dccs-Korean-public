@@ -410,6 +410,45 @@ void Catalog::reindex()
     }
 }
 
+// DCSS-Korean: a {N:noun} hole is checked while matching, so that the
+// backtracking can try a shorter capture ("Jewellery" before "Jewellery   ").
+bool Catalog::noun_ok(const Pattern &p, size_t hole,
+                      const std::string &cap) const
+{
+    if (!p.noun_hole[hole])
+        return true;
+    if (cap.empty() || cap.front() == ' ' || cap.back() == ' ')
+        return false;
+    // cheap checks only: this runs for every candidate split
+    auto one = [this](const std::string &w) {
+        return nouns_.count(lower(w)) > 0 || has_hangul(translate_item(w));
+    };
+    if (one(cap))
+        return true;
+    // "constriction, wandering", "a bat and a rat"
+    if (cap.find(", ") == std::string::npos
+        && cap.find(" and ") == std::string::npos)
+    {
+        return false;
+    }
+    std::string rest = cap;
+    for (size_t at; (at = rest.find(" and ")) != std::string::npos;)
+        rest.replace(at, 5, ", ");
+    size_t at = 0;
+    while (true)
+    {
+        const size_t c = rest.find(", ", at);
+        if (!one(rest.substr(at, c == std::string::npos ? std::string::npos
+                                                        : c - at)))
+        {
+            return false;
+        }
+        if (c == std::string::npos)
+            return true;
+        at = c + 2;
+    }
+}
+
 // Backtracking match of literal/hole sequence; holes are non-empty except
 // for glued suffix holes (see may_be_empty).
 bool Catalog::match_from(const Pattern &p, const std::string &s, size_t pos,
@@ -435,7 +474,8 @@ bool Catalog::match_from(const Pattern &p, const std::string &s, size_t pos,
         if (s.compare(s.size() - next.size(), next.size(), next) != 0)
             return false;
         caps[p.holes[hole]] = s.substr(pos, s.size() - next.size() - pos);
-        return !p.verb_hole[hole] || is_verb(caps[p.holes[hole]]);
+        return (!p.verb_hole[hole] || is_verb(caps[p.holes[hole]]))
+               && noun_ok(p, hole, caps[p.holes[hole]]);
     }
     // DCSS-Korean: two holes with nothing or a single space between them
     // ("{0}{1}", "{0} {1} knocked back") are ambiguous. The later hole is
@@ -461,6 +501,7 @@ bool Catalog::match_from(const Pattern &p, const std::string &s, size_t pos,
     {
         caps[p.holes[hole]] = s.substr(pos, at - pos);
         if ((!p.verb_hole[hole] || is_verb(caps[p.holes[hole]]))
+            && noun_ok(p, hole, caps[p.holes[hole]])
             && match_from(p, s, at + next.size(), hole + 1, caps))
         {
             return true;
@@ -497,8 +538,24 @@ std::string Catalog::expand(const Pattern &p,
                             const std::vector<std::string> &caps,
                             int depth) const
 {
+    // screen columns (Hangul is two wide)
+    auto cols = [](const std::string &x) {
+        int w = 0;
+        for (size_t k = 0; k < x.size();)
+        {
+            const unsigned char ch = static_cast<unsigned char>(x[k]);
+            const int len = ch < 0x80 ? 1 : ch < 0xE0 ? 2 : ch < 0xF0 ? 3 : 4;
+            w += len == 3 && ch >= 0xEA && ch <= 0xED ? 2 : 1;
+            k += len;
+        }
+        return w;
+    };
     std::string out;
     const std::string &t = p.tmpl;
+    // DCSS-Korean: padding hole right after a translated hole ("{0}{1}(...")
+    // keeps the column where the next text starts.
+    int width_change = 0;
+    bool prev_was_hole = false;
     for (size_t i = 0; i < t.size();)
     {
         int idx;
@@ -508,6 +565,18 @@ std::string Catalog::expand(const Pattern &p,
         if (after == std::string::npos)
         {
             out += t[i++];
+            prev_was_hole = false;
+            continue;
+        }
+        if (prev_was_hole && idx < static_cast<int>(caps.size())
+            && !caps[idx].empty()
+            && caps[idx].find_first_not_of(' ') == std::string::npos)
+        {
+            const int n = std::max(1, static_cast<int>(caps[idx].size())
+                                      + width_change);
+            out.append(n, ' ');
+            prev_was_hole = false;
+            i = after;
             continue;
         }
         std::string val;
@@ -534,6 +603,9 @@ std::string Catalog::expand(const Pattern &p,
             }
         }
         out += particle.empty() ? val : attach_josa(val, particle);
+        if (idx < static_cast<int>(caps.size()))
+            width_change = cols(caps[idx]) - cols(val);
+        prev_was_hole = true;
         i = after;
     }
     return out;
@@ -718,15 +790,17 @@ std::string Catalog::translate_fragment(const std::string &frag, int depth) cons
         return "당신";
     if (frag == "your" || frag == "Your")
         return "당신의";
-    // A fragment may itself be a composed phrase ("{0} of {1}").
-    std::string r = translate_impl(frag, depth);
-    if (r != frag)
-        return r;
+    // Item names first: "+0 robe (worn)" must not reach a generic
+    // "{0} ({1})" key.
     {
         const std::string it = translate_item(frag);
         if (it != frag)
             return it;
     }
+    // A fragment may itself be a composed phrase ("{0} of {1}").
+    std::string r = translate_impl(frag, depth);
+    if (r != frag)
+        return r;
     // DCSS-Korean: "a bat and a rat", "a bat, a rat and a goblin"
     // or a plain comma list ("constriction, wandering")
     const size_t and_at = frag.rfind(" and ");
@@ -802,7 +876,10 @@ std::string Catalog::translate_item(const std::string &frag) const
     auto singulars = [](const std::string &w) {
         std::vector<std::string> v;
         if (w.size() > 3 && w.compare(w.size() - 3, 3, "ves") == 0)
+        {
             v.push_back(w.substr(0, w.size() - 3) + "f");
+            v.push_back(w.substr(0, w.size() - 3) + "ff");   // staves
+        }
         if (w.size() > 2 && w.compare(w.size() - 2, 2, "es") == 0)
             v.push_back(w.substr(0, w.size() - 2));
         if (w.size() > 1 && w.back() == 's')
@@ -974,10 +1051,13 @@ std::string Catalog::translate_item(const std::string &frag) const
         s = s.substr(s.find(" of ") + 4);
     if (s.empty())
         return frag;
-    std::string core = phrase(s, count != 1);
-    // bare plural without a count ("quivering stones")
-    if (core.empty() && count == 1 && !stripped)
-        core = phrase(s, true);
+    // bare plural without a count ("quivering stones", "magical staves"):
+    // try the singular first so "staves" is not the skill name
+    const bool bare_plural = count == 1 && !stripped && s.size() > 1
+                             && s.back() == 's';
+    std::string core = phrase(s, count != 1 || bare_plural);
+    if (core.empty() && bare_plural)
+        core = phrase(s, false);
     if (core.empty() || (ench.empty() && status.empty() && count == 1
                          && !stripped && core == noun(s)))
     {

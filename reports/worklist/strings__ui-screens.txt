@@ -1,3 +1,4 @@
 untranslated	Esc - Quit
 untranslated	Enter - Begin!
 untranslated	Esc
+untranslated	Where to? (Tab/Enter - {0}, ? - help)

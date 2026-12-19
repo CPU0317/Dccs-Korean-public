@@ -2,9 +2,9 @@
 
 > 자동 생성 파일 — `tools/coverage.py`가 만든다. 직접 수정하지 말 것.
 
-- 대상 항목: **11781**개 / 영문 단어 수 **212,010**
-- 완료(ok): **11491** (97.5%) — 단어 기준 97.1%
-- 재번역 필요(stale): 0 / 미번역(missing): 234 / 영문 잔존(untranslated): 56
+- 대상 항목: **11930**개 / 영문 단어 수 **212,392**
+- 완료(ok): **11639** (97.6%) — 단어 기준 97.1%
+- 재번역 필요(stale): 0 / 미번역(missing): 234 / 영문 잔존(untranslated): 57
 
 | 파일 | 항목 | ok | stale | missing | 영문잔존 | 고아 | 미완료 단어 |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -69,13 +69,13 @@
 | strings/nouns-features.txt | 175 | 175 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-gods.txt | 29 | 29 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-itemparts.txt | 207 | 207 | 0 | 0 | 0 | 0 | 0 |
-| strings/nouns-items.txt | 249 | 246 | 0 | 0 | 3 | 0 | 9 |
-| strings/nouns-misc.txt | 9 | 9 | 0 | 0 | 0 | 0 | 0 |
-| strings/nouns-monstatus.txt | 219 | 219 | 0 | 0 | 0 | 0 | 0 |
+| strings/nouns-items.txt | 297 | 294 | 0 | 0 | 3 | 0 | 9 |
+| strings/nouns-misc.txt | 35 | 35 | 0 | 0 | 0 | 0 | 0 |
+| strings/nouns-monstatus.txt | 217 | 217 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-monsters.txt | 684 | 684 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-skills.txt | 26 | 26 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-species.txt | 4 | 4 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-spells.txt | 413 | 413 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-titles.txt | 127 | 127 | 0 | 0 | 0 | 0 | 0 |
-| strings/ui-screens.txt | 245 | 242 | 0 | 0 | 3 | 0 | 7 |
+| strings/ui-screens.txt | 322 | 318 | 0 | 0 | 4 | 0 | 15 |
 | strings/verbs-combat.txt | 121 | 121 | 0 | 0 | 0 | 0 | 0 |

@@ -1047,11 +1047,6 @@ maybe fake
 maybe fake
 %%%%
 # mon-info.cc equipment
-wands
-
-wands
-%%%%
-# mon-info.cc equipment
 polearm
 
 polearm
@@ -1070,11 +1065,6 @@ launchers
 missile
 
 missile
-%%%%
-# mon-info.cc equipment
-missiles
-
-missiles
 %%%%
 # mon-info.cc equipment
 reaching

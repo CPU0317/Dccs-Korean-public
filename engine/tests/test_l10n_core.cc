@@ -274,6 +274,11 @@ int main()
               "볼파이톤 (조이기, 배회 중)");
     EXPECT_EQ(hud.translate("3 jackals (wandering)"), "자칼 3마리 (배회 중)");
     EXPECT_EQ(hud.translate("jackal (fizzbuzz)"), "jackal (fizzbuzz)");
+    it.load("%%%%\nstaves\n\n봉술\n%%%%\nstaff\n\n지팡이\n%%%%\n"
+            "magical\n\n마법\n%%%%\nunknown\n\n미확인\n%%%%\n",
+            Catalog::table::nouns);
+    EXPECT_EQ(it.translate("You see here unknown magical staves."),
+              "여기에 미확인 마법 지팡이가 있다.");
     EXPECT_EQ(it.translate("You see here an iron wand."),
               "여기에 철 마법봉이 있다.");
 

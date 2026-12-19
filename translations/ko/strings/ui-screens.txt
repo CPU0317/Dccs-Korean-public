@@ -1225,3 +1225,388 @@ You aren't carrying any {0:noun}.
 
 ] 나가기
 %%%%
+#ko-verified: 0.35.0
+Equip or unequip which item?
+
+어느 아이템을 장비하거나 해제하겠습니까?
+%%%%
+#ko-verified: 0.35.0
+Equip which item?
+
+어느 아이템을 장비하겠습니까?
+%%%%
+#ko-verified: 0.35.0
+Wield or unwield which item (- for none)?
+
+어느 아이템을 들거나 내려놓겠습니까? (- 맨손)
+%%%%
+#ko-verified: 0.35.0
+Wield which item (- for none)?
+
+어느 아이템을 들겠습니까? (- 맨손)
+%%%%
+#ko-verified: 0.35.0
+Wear or take off which item?
+
+어느 아이템을 입거나 벗겠습니까?
+%%%%
+#ko-verified: 0.35.0
+Wear which item?
+
+어느 아이템을 입겠습니까?
+%%%%
+#ko-verified: 0.35.0
+Drink which item?
+
+어느 아이템을 마시겠습니까?
+%%%%
+#ko-verified: 0.35.0
+Read which item?
+
+어느 아이템을 읽겠습니까?
+%%%%
+#ko-verified: 0.35.0
+Evoke which item?
+
+어느 아이템을 발동하겠습니까?
+%%%%
+#ko-verified: 0.35.0
+Zap which item?
+
+어느 아이템을 발사하겠습니까?
+%%%%
+#ko-verified: 0.35.0
+Unequip which item?
+
+어느 아이템을 해제하겠습니까?
+%%%%
+#ko-verified: 0.35.0
+Inscribe which item?
+
+어느 아이템에 새기겠습니까?
+%%%%
+#ko-verified: 0.35.0
+Identify which item? (\ to view known items)
+
+어느 아이템을 감정하겠습니까? (\ 아는 아이템 보기)
+%%%%
+#ko-verified: 0.35.0
+Enchant which item?
+
+어느 아이템을 강화하겠습니까?
+%%%%
+#ko-verified: 0.35.0
+Quiver which item? (- for none)
+
+어느 아이템을 발사 준비하겠습니까? (- 없음)
+%%%%
+#ko-verified: 0.35.0
+Quiver which item?
+
+어느 아이템을 발사 준비하겠습니까?
+%%%%
+#ko-verified: 0.35.0
+Adjust which item?
+
+어느 아이템의 칸을 바꾸겠습니까?
+%%%%
+#ko-verified: 0.35.0
+Where to? (? - help)
+
+어디로? (? - 도움말)
+%%%%
+#ko-verified: 0.35.0
+Where to? (Tab - {0}, ? - help)
+
+어디로? (Tab - {0}, ? - 도움말)
+%%%%
+#ko-verified: 0.35.0
+Where to? (Tab/Enter - {0}, ? - help)
+
+어디로? (Tab/Enter - {0}, ? - 도움말)
+%%%%
+#ko-verified: 0.35.0
+Known
+
+아는 것
+%%%%
+#ko-verified: 0.35.0
+Conjuration
+
+파괴
+%%%%
+#ko-verified: 0.35.0
+Hexes
+
+저주
+%%%%
+#ko-verified: 0.35.0
+Fire
+
+화염
+%%%%
+#ko-verified: 0.35.0
+Ice
+
+냉기
+%%%%
+#ko-verified: 0.35.0
+Air
+
+대기
+%%%%
+#ko-verified: 0.35.0
+Earth
+
+대지
+%%%%
+#ko-verified: 0.35.0
+Alchemy
+
+연금술
+%%%%
+#ko-verified: 0.35.0
+Necromancy
+
+강령술
+%%%%
+#ko-verified: 0.35.0
+Summoning
+
+소환
+%%%%
+#ko-verified: 0.35.0
+Translocation
+
+공간
+%%%%
+#ko-verified: 0.35.0
+Forgecraft
+
+주조
+%%%%
+#ko-verified: 0.35.0
+Your spells (describe)
+
+주문 목록 (설명)
+%%%%
+#ko-verified: 0.35.0
+Your spells (cast)
+
+주문 목록 (시전)
+%%%%
+#ko-verified: 0.35.0
+Your spells (hide)
+
+주문 목록 (숨기기)
+%%%%
+#ko-verified: 0.35.0
+Type
+
+계열
+%%%%
+#ko-verified: 0.35.0
+Failure
+
+실패율
+%%%%
+#ko-verified: 0.35.0
+Power
+
+위력
+%%%%
+#ko-verified: 0.35.0
+Range
+
+사거리
+%%%%
+#ko-verified: 0.35.0
+Noise
+
+소음
+%%%%
+#ko-verified: 0.35.0
+Nothing wielded
+
+든 무기 없음
+%%%%
+#ko-verified: 0.35.0
+] toggle spell headers
+
+] 주문 머리말 전환
+%%%%
+#ko-verified: 0.35.0
+] help    [
+
+] 도움말    [
+%%%%
+#ko-verified: 0.35.0
+[<w>Esc</w>] exit
+
+[<w>Esc</w>] 나가기
+%%%%
+#ko-verified: 0.35.0
+{0} - {1:noun}
+
+{0} - {1}
+%%%%
+#ko-verified: 0.35.0
+{0} + {1:noun}
+
+{0} + {1}
+%%%%
+#ko-verified: 0.35.0
+Exploring
+
+탐험 중
+%%%%
+#ko-verified: 0.35.0
+safe
+
+안전
+%%%%
+#ko-verified: 0.35.0
+magic regeneration
+
+마력 재생
+%%%%
+#ko-verified: 0.35.0
+You regenerate magic rapidly.
+
+마력이 빠르게 재생된다.
+%%%%
+#ko-verified: 0.35.0
+] unrecognised
+
+] 미확인
+%%%%
+#ko-verified: 0.35.0
+] toggle selected  [
+
+] 선택 항목 전환  [
+%%%%
+#ko-verified: 0.35.0
+] set a skill target
+
+] 기술 목표 설정
+%%%%
+#ko-verified: 0.35.0
+] select
+
+] 선택
+%%%%
+#ko-verified: 0.35.0
+] recognised  [
+
+] 확인됨  [
+%%%%
+#ko-verified: 0.35.0
+] page up
+
+] 이전 쪽
+%%%%
+#ko-verified: 0.35.0
+] Help
+
+] 도움말
+%%%%
+#ko-verified: 0.35.0
+Select a spell to describe
+
+설명할 주문을 고르세요
+%%%%
+#ko-verified: 0.35.0
+Recognised items. (Select to toggle autopickup)
+
+확인된 아이템 (선택하면 자동 줍기 전환)
+%%%%
+#ko-verified: 0.35.0
+(_ for help)
+
+(_ 도움말)
+%%%%
+#ko-verified: 0.35.0
+Other Items
+
+기타 아이템
+%%%%
+#ko-verified: 0.35.0
+Letters toggle autopickup  [
+
+글자: 자동 줍기 전환  [
+%%%%
+#ko-verified: 0.35.0
+Items not yet recognised:
+
+아직 확인되지 않은 아이템:
+%%%%
+#ko-verified: 0.35.0
+Innate Abilities, Weirdness & Mutations
+
+타고난 능력, 기이함과 변이
+%%%%
+#ko-verified: 0.35.0
+Casting:
+
+시전:
+%%%%
+#ko-verified: 0.35.0
+Magical Staves (select all with
+
+마법 지팡이 (모두 선택:
+%%%%
+#ko-verified: 0.35.0
+(select all with
+
+(모두 선택:
+%%%%
+#ko-verified: 0.35.0
+{0:noun} (select all with {1})
+
+{0} (모두 선택: {1})
+%%%%
+#ko-verified: 0.35.0
+{0:noun}{1}(select all with
+
+{0}{1}(모두 선택:
+%%%%
+#ko-verified: 0.35.0
+{0:noun}{1}(select first with
+
+{0}{1}(첫 항목 선택:
+%%%%
+#ko-verified: 0.35.0
+{0:noun}{1}(go to first with
+
+{0}{1}(첫 항목으로:
+%%%%
+#ko-verified: 0.35.0
+{0:noun}{1}(select all with {2}
+
+{0}{1}(모두 선택: {2}
+%%%%
+#ko-verified: 0.35.0
+{0:noun}{1}(select first with {2}
+
+{0}{1}(첫 항목 선택: {2}
+%%%%
+#ko-verified: 0.35.0
+{0:noun}{1}(go to first with {2}
+
+{0}{1}(첫 항목으로: {2}
+%%%%
+#ko-verified: 0.35.0
+Armour{0}(go to first with {1}
+
+방어구{0}(첫 항목으로: {1}
+%%%%
+#ko-verified: 0.35.0
+Armour{0}(select all with {1}
+
+방어구{0}(모두 선택: {1}
+%%%%
+#ko-verified: 0.35.0
+Armour{0}(select first with {1}
+
+방어구{0}(첫 항목 선택: {1}
+%%%%

@@ -102,6 +102,14 @@ def items():
         cls = "ring" if enum.startswith("RING_") else "amulet" if enum.startswith("AMU_") else None
         if cls:
             add(d, f"{cls} of {n}", "jewellery")
+    for m in re.finditer(r'\{\s*STAFF_[A-Z_]+,\s*"([^"]+)"', prop):
+        add(d, f"staff of {m.group(1)}", "staff")
+    for _, n in CASE_RETURN.findall(func_body(prop, "string talisman_type_name(int type)")):
+        add(d, n, "talisman")
+    for m in re.finditer(r'\{\s*GEM_[A-Z_]+,\s*"([^"]+)"', prop):
+        add(d, f"{m.group(1)} gem", "gem")
+    for w in ("gem", "rune of Zot"):
+        add(d, w, "item-name.cc")
     return d
 
 
@@ -235,6 +243,14 @@ def misc_nouns():
         add(d, w, "item-name.cc corpse")
     add(d, "unarmed", "newgame.cc weapon choice")
     add(d, "something", "mon-util.cc unseen monster")
+    # known-items menu ("potion of curing (very common)", "unknown potions")
+    for w in ("(very common)", "(common)", "(uncommon)", "(rare)",
+              "(very rare)", "unknown", "magical staff", "magical", "spellbook"):
+        add(d, w, "known-items menu")
+    inv = drop_tag34((SRC / "invent.cc").read_text(encoding="utf-8"))
+    body = func_body(inv, "const char *item_class_name(int type, bool terse)")
+    for lit in re.findall(r'"([^"]+)"', body):
+        add(d, lit, "invent.cc item_class_name")
     return d
 
 

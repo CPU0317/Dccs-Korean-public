@@ -1236,3 +1236,393 @@ You aren't carrying any {0:noun}.
 
 ] exit
 %%%%
+# src: item-use.cc / travel.cc prompts
+Equip or unequip which item?
+
+Equip or unequip which item?
+%%%%
+# src: item-use.cc / travel.cc prompts
+Equip which item?
+
+Equip which item?
+%%%%
+# src: item-use.cc / travel.cc prompts
+Wield or unwield which item (- for none)?
+
+Wield or unwield which item (- for none)?
+%%%%
+# src: item-use.cc / travel.cc prompts
+Wield which item (- for none)?
+
+Wield which item (- for none)?
+%%%%
+# src: item-use.cc / travel.cc prompts
+Wear or take off which item?
+
+Wear or take off which item?
+%%%%
+# src: item-use.cc / travel.cc prompts
+Wear which item?
+
+Wear which item?
+%%%%
+# src: item-use.cc / travel.cc prompts
+Drink which item?
+
+Drink which item?
+%%%%
+# src: item-use.cc / travel.cc prompts
+Read which item?
+
+Read which item?
+%%%%
+# src: item-use.cc / travel.cc prompts
+Evoke which item?
+
+Evoke which item?
+%%%%
+# src: item-use.cc / travel.cc prompts
+Zap which item?
+
+Zap which item?
+%%%%
+# src: item-use.cc / travel.cc prompts
+Unequip which item?
+
+Unequip which item?
+%%%%
+# src: item-use.cc / travel.cc prompts
+Inscribe which item?
+
+Inscribe which item?
+%%%%
+# src: item-use.cc / travel.cc prompts
+Identify which item? (\ to view known items)
+
+Identify which item? (\ to view known items)
+%%%%
+# src: item-use.cc / travel.cc prompts
+Enchant which item?
+
+Enchant which item?
+%%%%
+# src: item-use.cc / travel.cc prompts
+Quiver which item? (- for none)
+
+Quiver which item? (- for none)
+%%%%
+# src: item-use.cc / travel.cc prompts
+Quiver which item?
+
+Quiver which item?
+%%%%
+# src: item-use.cc / travel.cc prompts
+Adjust which item?
+
+Adjust which item?
+%%%%
+# src: item-use.cc / travel.cc prompts
+Where to? (? - help)
+
+Where to? (? - help)
+%%%%
+# src: item-use.cc / travel.cc prompts
+Where to? (Tab - {0}, ? - help)
+
+Where to? (Tab - {0}, ? - help)
+%%%%
+# src: item-use.cc / travel.cc prompts
+Where to? (Tab/Enter - {0}, ? - help)
+
+Where to? (Tab/Enter - {0}, ? - help)
+%%%%
+# src: item-use.cc / travel.cc prompts
+Known
+
+Known
+%%%%
+# src: spl-cast.cc / spl-util.cc menus
+Conjuration
+
+Conjuration
+%%%%
+# src: spl-cast.cc / spl-util.cc menus
+Hexes
+
+Hexes
+%%%%
+# src: spl-cast.cc / spl-util.cc menus
+Fire
+
+Fire
+%%%%
+# src: spl-cast.cc / spl-util.cc menus
+Ice
+
+Ice
+%%%%
+# src: spl-cast.cc / spl-util.cc menus
+Air
+
+Air
+%%%%
+# src: spl-cast.cc / spl-util.cc menus
+Earth
+
+Earth
+%%%%
+# src: spl-cast.cc / spl-util.cc menus
+Alchemy
+
+Alchemy
+%%%%
+# src: spl-cast.cc / spl-util.cc menus
+Necromancy
+
+Necromancy
+%%%%
+# src: spl-cast.cc / spl-util.cc menus
+Summoning
+
+Summoning
+%%%%
+# src: spl-cast.cc / spl-util.cc menus
+Translocation
+
+Translocation
+%%%%
+# src: spl-cast.cc / spl-util.cc menus
+Forgecraft
+
+Forgecraft
+%%%%
+# src: spl-cast.cc / spl-util.cc menus
+Your spells (describe)
+
+Your spells (describe)
+%%%%
+# src: spl-cast.cc / spl-util.cc menus
+Your spells (cast)
+
+Your spells (cast)
+%%%%
+# src: spl-cast.cc / spl-util.cc menus
+Your spells (hide)
+
+Your spells (hide)
+%%%%
+# src: spl-cast.cc / spl-util.cc menus
+Type
+
+Type
+%%%%
+# src: spl-cast.cc / spl-util.cc menus
+Failure
+
+Failure
+%%%%
+# src: spl-cast.cc / spl-util.cc menus
+Level
+
+Level
+%%%%
+# src: spl-cast.cc / spl-util.cc menus
+Power
+
+Power
+%%%%
+# src: spl-cast.cc / spl-util.cc menus
+Range
+
+Range
+%%%%
+# src: spl-cast.cc / spl-util.cc menus
+Noise
+
+Noise
+%%%%
+# src: spl-cast.cc / spl-util.cc menus
+Nothing wielded
+
+Nothing wielded
+%%%%
+# src: spl-cast.cc / spl-util.cc menus
+] toggle spell headers
+
+] toggle spell headers
+%%%%
+# src: spl-cast.cc / spl-util.cc menus
+] help    [
+
+] help    [
+%%%%
+# src: spl-cast.cc / spl-util.cc menus
+[<w>Esc</w>] exit
+
+[<w>Esc</w>] exit
+%%%%
+# src: menus (known items, skills, abilities, spells)
+{0} - {1:noun}
+
+{0} - {1:noun}
+%%%%
+# src: menus (known items, skills, abilities, spells)
+{0} + {1:noun}
+
+{0} + {1:noun}
+%%%%
+# src: menus (known items, skills, abilities, spells)
+Exploring
+
+Exploring
+%%%%
+# src: menus (known items, skills, abilities, spells)
+safe
+
+safe
+%%%%
+# src: menus (known items, skills, abilities, spells)
+magic regeneration
+
+magic regeneration
+%%%%
+# src: menus (known items, skills, abilities, spells)
+You regenerate magic rapidly.
+
+You regenerate magic rapidly.
+%%%%
+# src: menus (known items, skills, abilities, spells)
+] unrecognised
+
+] unrecognised
+%%%%
+# src: menus (known items, skills, abilities, spells)
+] toggle selected  [
+
+] toggle selected  [
+%%%%
+# src: menus (known items, skills, abilities, spells)
+] set a skill target
+
+] set a skill target
+%%%%
+# src: menus (known items, skills, abilities, spells)
+] select
+
+] select
+%%%%
+# src: menus (known items, skills, abilities, spells)
+] recognised  [
+
+] recognised  [
+%%%%
+# src: menus (known items, skills, abilities, spells)
+] page up
+
+] page up
+%%%%
+# src: menus (known items, skills, abilities, spells)
+] Help
+
+] Help
+%%%%
+# src: menus (known items, skills, abilities, spells)
+Select a spell to describe
+
+Select a spell to describe
+%%%%
+# src: menus (known items, skills, abilities, spells)
+Recognised items. (Select to toggle autopickup)
+
+Recognised items. (Select to toggle autopickup)
+%%%%
+# src: menus (known items, skills, abilities, spells)
+(_ for help)
+
+(_ for help)
+%%%%
+# src: menus (known items, skills, abilities, spells)
+Other Items
+
+Other Items
+%%%%
+# src: menus (known items, skills, abilities, spells)
+Letters toggle autopickup  [
+
+Letters toggle autopickup  [
+%%%%
+# src: menus (known items, skills, abilities, spells)
+Items not yet recognised:
+
+Items not yet recognised:
+%%%%
+# src: menus (known items, skills, abilities, spells)
+Innate Abilities, Weirdness & Mutations
+
+Innate Abilities, Weirdness & Mutations
+%%%%
+# src: menus (known items, skills, abilities, spells)
+Casting:
+
+Casting:
+%%%%
+# src: menus (known items, skills, abilities, spells)
+Magical Staves (select all with
+
+Magical Staves (select all with
+%%%%
+# src: invent.cc category headers
+(select all with
+
+(select all with
+%%%%
+# src: invent.cc category headers
+{0:noun} (select all with {1})
+
+{0:noun} (select all with {1})
+%%%%
+# src: invent.cc:1035 category headers
+{0:noun}{1}(select all with
+
+{0:noun}{1}(select all with
+%%%%
+# src: invent.cc:1035 category headers
+{0:noun}{1}(select first with
+
+{0:noun}{1}(select first with
+%%%%
+# src: invent.cc:1035 category headers
+{0:noun}{1}(go to first with
+
+{0:noun}{1}(go to first with
+%%%%
+# src: invent.cc:1035 category headers (with hotkeys)
+{0:noun}{1}(select all with {2}
+
+{0:noun}{1}(select all with {2}
+%%%%
+# src: invent.cc:1035 category headers (with hotkeys)
+{0:noun}{1}(select first with {2}
+
+{0:noun}{1}(select first with {2}
+%%%%
+# src: invent.cc:1035 category headers (with hotkeys)
+{0:noun}{1}(go to first with {2}
+
+{0:noun}{1}(go to first with {2}
+%%%%
+# src: invent.cc:1035 (armour is also a skill name)
+Armour{0}(go to first with {1}
+
+Armour{0}(go to first with {1}
+%%%%
+# src: invent.cc:1035 (armour is also a skill name)
+Armour{0}(select all with {1}
+
+Armour{0}(select all with {1}
+%%%%
+# src: invent.cc:1035 (armour is also a skill name)
+Armour{0}(select first with {1}
+
+Armour{0}(select first with {1}
+%%%%

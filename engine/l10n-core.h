@@ -94,6 +94,7 @@ public:
     std::string translate_fragment(const std::string &frag, int depth = 0) const;
     bool nouns_translate(const Pattern &p, const std::vector<std::string> &caps,
                          int depth) const;
+    bool noun_ok(const Pattern &p, size_t hole, const std::string &cap) const;
     // Item names built by item-name.cc ("a +1 dagger of electrocution",
     // "3 bubbling white potions", "+0 robe (worn)"); unchanged when a part
     // is not in the noun tables.

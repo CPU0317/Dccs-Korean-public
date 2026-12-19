@@ -198,6 +198,123 @@ static int _columns(const std::string &s)
     return w;
 }
 
+
+// DCSS-Korean: width on screen without formatted_string colour tags.
+static int _visible_columns(const std::string &s)
+{
+    std::string plain;
+    for (size_t i = 0; i < s.size(); ++i)
+    {
+        if (s[i] == '<' && i + 1 < s.size() && s[i + 1] != '<')
+        {
+            const size_t e = s.find('>', i);
+            if (e != std::string::npos)
+            {
+                i = e;
+                continue;
+            }
+        }
+        plain += s[i];
+    }
+    return _columns(plain);
+}
+
+// One table cell ("<lightgrey>Shock", "Conjuration/Air", "a - Shock"):
+// a Korean translation, or the cell unchanged.
+static std::string _localise_cell(const std::string &cell)
+{
+    // leading colour tags stay in front
+    size_t body = 0;
+    while (body < cell.size() && cell[body] == '<'
+           && body + 1 < cell.size() && cell[body + 1] != '<')
+    {
+        const size_t e = cell.find('>', body);
+        if (e == std::string::npos)
+            break;
+        body = e + 1;
+    }
+    std::string lead = cell.substr(0, body);
+    std::string text = cell.substr(body);
+    // hotkey prefix "a - "
+    if (text.size() > 4 && text[1] == ' ' && text[2] == '-' && text[3] == ' ')
+    {
+        const std::string rest = _localise_cell(text.substr(4));
+        return rest == text.substr(4) ? cell : lead + text.substr(0, 4) + rest;
+    }
+    if (!_has_letter(text) || has_hangul(text))
+        return cell;
+    auto one = [](const std::string &w) {
+        std::string t = _ui_catalog->translate(w);
+        if (t == w)
+            t = _ui_catalog->translate_fragment(w);
+        return has_hangul(t) ? resolve_inline_josa(t) : w;
+    };
+    std::string t = one(text);
+    if (t == text && text.find('/') != std::string::npos
+        && text.find(' ') == std::string::npos)
+    {
+        // "Conjuration/Air"
+        std::string out;
+        size_t at = 0;
+        while (true)
+        {
+            const size_t sl = text.find('/', at);
+            const std::string part = text.substr(at, sl == std::string::npos
+                                                     ? std::string::npos
+                                                     : sl - at);
+            const std::string tp = one(part);
+            if (tp == part)
+                return cell;
+            out += tp;
+            if (sl == std::string::npos)
+                break;
+            out += '/';
+            at = sl + 1;
+        }
+        t = out;
+    }
+    return t == text ? cell : lead + t;
+}
+
+// DCSS-Korean: a table row whose columns are padded with spaces
+// ("a - Shock          Conjuration/Air     6%    1"): translate each cell
+// and keep every column at its original screen position.
+static std::string _localise_columns(const std::string &core)
+{
+    if (core.find("  ") == std::string::npos)
+        return core;
+    struct cell { std::string text; int col; };
+    std::vector<cell> cells;
+    size_t i = 0;
+    while (i < core.size())
+    {
+        const size_t start = core.find_first_not_of(' ', i);
+        if (start == std::string::npos)
+            break;
+        size_t end = core.find("  ", start);
+        if (end == std::string::npos)
+            end = core.size();
+        cells.push_back({core.substr(start, end - start),
+                         _visible_columns(core.substr(0, start))});
+        i = end;
+    }
+    bool changed = false;
+    std::string out;
+    int col = 0;
+    for (const cell &c : cells)
+    {
+        const std::string t = _localise_cell(c.text);
+        changed = changed || t != c.text;
+        if (c.col > col)
+            out.append(c.col - col, ' ');
+        else if (!out.empty())
+            out += ' ';
+        out += t;
+        col = _visible_columns(out);
+    }
+    return changed ? out : core;
+}
+
 std::string localise_ui(const std::string &text)
 {
     if (!_has_letter(text))
@@ -221,6 +338,8 @@ std::string localise_ui(const std::string &text)
         if (has_hangul(f))
             t = f;
     }
+    if (t == core)
+        t = _localise_columns(core);
     if (t == core)
     {
         _log_untranslated(core);

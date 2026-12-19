@@ -1046,11 +1046,6 @@ maybe fake
 가짜일 수도 있음
 %%%%
 #ko-verified: 0.35.0
-wands
-
-마법봉
-%%%%
-#ko-verified: 0.35.0
 polearm
 
 장병기
@@ -1067,11 +1062,6 @@ launchers
 %%%%
 #ko-verified: 0.35.0
 missile
-
-투사체
-%%%%
-#ko-verified: 0.35.0
-missiles
 
 투사체
 %%%%

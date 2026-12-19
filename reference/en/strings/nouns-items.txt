@@ -1246,3 +1246,243 @@ amulet of dissipate
 
 amulet of Dissipate
 %%%%
+# staff
+staff of fire
+
+staff of fire
+%%%%
+# staff
+staff of cold
+
+staff of cold
+%%%%
+# staff
+staff of alchemy
+
+staff of alchemy
+%%%%
+# staff
+staff of necromancy
+
+staff of necromancy
+%%%%
+# staff
+staff of conjuration
+
+staff of conjuration
+%%%%
+# staff
+staff of air
+
+staff of air
+%%%%
+# staff
+staff of earth
+
+staff of earth
+%%%%
+# talisman
+quill talisman
+
+quill talisman
+%%%%
+# talisman
+inkwell talisman
+
+inkwell talisman
+%%%%
+# talisman
+vision talisman
+
+vision talisman
+%%%%
+# talisman
+gecko talisman
+
+gecko talisman
+%%%%
+# talisman
+protean talisman
+
+protean talisman
+%%%%
+# talisman
+rimehorn talisman
+
+rimehorn talisman
+%%%%
+# talisman
+mist talisman
+
+mist talisman
+%%%%
+# talisman
+spider talisman
+
+spider talisman
+%%%%
+# talisman
+wellspring talisman
+
+wellspring talisman
+%%%%
+# talisman
+scarab talisman
+
+scarab talisman
+%%%%
+# talisman
+medusa talisman
+
+medusa talisman
+%%%%
+# talisman
+spore talisman
+
+spore talisman
+%%%%
+# talisman
+jade talisman
+
+jade talisman
+%%%%
+# talisman
+maw talisman
+
+maw talisman
+%%%%
+# talisman
+serpent talisman
+
+serpent talisman
+%%%%
+# talisman
+eel talisman
+
+eel talisman
+%%%%
+# talisman
+blade talisman
+
+blade talisman
+%%%%
+# talisman
+lupine talisman
+
+lupine talisman
+%%%%
+# talisman
+fortress talisman
+
+fortress talisman
+%%%%
+# talisman
+granite talisman
+
+granite talisman
+%%%%
+# talisman
+hive talisman
+
+hive talisman
+%%%%
+# talisman
+dragon-coil talisman
+
+dragon-coil talisman
+%%%%
+# talisman
+riddle talisman
+
+riddle talisman
+%%%%
+# talisman
+sanguine talisman
+
+sanguine talisman
+%%%%
+# talisman
+talisman of death
+
+talisman of death
+%%%%
+# talisman
+storm talisman
+
+storm talisman
+%%%%
+# gem
+smoky gem
+
+smoky gem
+%%%%
+# gem
+shimmering gem
+
+shimmering gem
+%%%%
+# gem
+earthy gem
+
+earthy gem
+%%%%
+# gem
+mossy gem
+
+mossy gem
+%%%%
+# gem
+azure gem
+
+azure gem
+%%%%
+# gem
+jade gem
+
+jade gem
+%%%%
+# gem
+milky-white gem
+
+milky-white gem
+%%%%
+# gem
+starry gem
+
+starry gem
+%%%%
+# gem
+shining gem
+
+shining gem
+%%%%
+# gem
+ivory gem
+
+ivory gem
+%%%%
+# gem
+sanguine gem
+
+sanguine gem
+%%%%
+# gem
+midnight gem
+
+midnight gem
+%%%%
+# gem
+prismatic gem
+
+prismatic gem
+%%%%
+# item-name.cc
+gem
+
+gem
+%%%%
+# item-name.cc
+rune of zot
+
+rune of Zot
+%%%%

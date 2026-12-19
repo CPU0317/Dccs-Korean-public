@@ -46,3 +46,133 @@ something
 
 something
 %%%%
+# known-items menu
+(very common)
+
+(very common)
+%%%%
+# known-items menu
+(common)
+
+(common)
+%%%%
+# known-items menu
+(uncommon)
+
+(uncommon)
+%%%%
+# known-items menu
+(rare)
+
+(rare)
+%%%%
+# known-items menu
+(very rare)
+
+(very rare)
+%%%%
+# known-items menu
+unknown
+
+unknown
+%%%%
+# known-items menu
+magical staff
+
+magical staff
+%%%%
+# known-items menu
+magical
+
+magical
+%%%%
+# known-items menu
+spellbook
+
+spellbook
+%%%%
+# invent.cc item_class_name
+misc
+
+misc
+%%%%
+# invent.cc item_class_name
+hand weapons
+
+Hand Weapons
+%%%%
+# invent.cc item_class_name
+missiles
+
+Missiles
+%%%%
+# invent.cc item_class_name
+wands
+
+Wands
+%%%%
+# invent.cc item_class_name
+scrolls
+
+Scrolls
+%%%%
+# invent.cc item_class_name
+jewellery
+
+Jewellery
+%%%%
+# invent.cc item_class_name
+potions
+
+Potions
+%%%%
+# invent.cc item_class_name
+books
+
+Books
+%%%%
+# invent.cc item_class_name
+magical staves
+
+Magical Staves
+%%%%
+# invent.cc item_class_name
+orbs of power
+
+Orbs of Power
+%%%%
+# invent.cc item_class_name
+miscellaneous
+
+Miscellaneous
+%%%%
+# invent.cc item_class_name
+carrion
+
+Carrion
+%%%%
+# invent.cc item_class_name
+runes of zot
+
+Runes of Zot
+%%%%
+# invent.cc item_class_name
+ancient gems
+
+Ancient Gems
+%%%%
+# invent.cc item_class_name
+talismans
+
+Talismans
+%%%%
+# invent.cc item_class_name
+gizmo
+
+Gizmo
+%%%%
+# invent.cc item_class_name
+baubles
+
+Baubles
+%%%%

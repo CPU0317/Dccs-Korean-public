@@ -1245,3 +1245,243 @@ amulet of dissipate
 
 소산 목걸이
 %%%%
+#ko-verified: 0.35.0
+staff of fire
+
+화염 지팡이
+%%%%
+#ko-verified: 0.35.0
+staff of cold
+
+냉기 지팡이
+%%%%
+#ko-verified: 0.35.0
+staff of alchemy
+
+연금술 지팡이
+%%%%
+#ko-verified: 0.35.0
+staff of necromancy
+
+강령술 지팡이
+%%%%
+#ko-verified: 0.35.0
+staff of conjuration
+
+파괴 지팡이
+%%%%
+#ko-verified: 0.35.0
+staff of air
+
+대기 지팡이
+%%%%
+#ko-verified: 0.35.0
+staff of earth
+
+대지 지팡이
+%%%%
+#ko-verified: 0.35.0
+quill talisman
+
+깃펜 부적
+%%%%
+#ko-verified: 0.35.0
+inkwell talisman
+
+잉크병 부적
+%%%%
+#ko-verified: 0.35.0
+vision talisman
+
+환시 부적
+%%%%
+#ko-verified: 0.35.0
+gecko talisman
+
+도마뱀붙이 부적
+%%%%
+#ko-verified: 0.35.0
+protean talisman
+
+변화무쌍 부적
+%%%%
+#ko-verified: 0.35.0
+rimehorn talisman
+
+서리뿔 부적
+%%%%
+#ko-verified: 0.35.0
+mist talisman
+
+안개 부적
+%%%%
+#ko-verified: 0.35.0
+spider talisman
+
+거미 부적
+%%%%
+#ko-verified: 0.35.0
+wellspring talisman
+
+샘 부적
+%%%%
+#ko-verified: 0.35.0
+scarab talisman
+
+풍뎅이 부적
+%%%%
+#ko-verified: 0.35.0
+medusa talisman
+
+메두사 부적
+%%%%
+#ko-verified: 0.35.0
+spore talisman
+
+포자 부적
+%%%%
+#ko-verified: 0.35.0
+jade talisman
+
+비취 부적
+%%%%
+#ko-verified: 0.35.0
+maw talisman
+
+아가리 부적
+%%%%
+#ko-verified: 0.35.0
+serpent talisman
+
+뱀 부적
+%%%%
+#ko-verified: 0.35.0
+eel talisman
+
+장어 부적
+%%%%
+#ko-verified: 0.35.0
+blade talisman
+
+칼날 부적
+%%%%
+#ko-verified: 0.35.0
+lupine talisman
+
+늑대 부적
+%%%%
+#ko-verified: 0.35.0
+fortress talisman
+
+요새 부적
+%%%%
+#ko-verified: 0.35.0
+granite talisman
+
+화강암 부적
+%%%%
+#ko-verified: 0.35.0
+hive talisman
+
+벌집 부적
+%%%%
+#ko-verified: 0.35.0
+dragon-coil talisman
+
+용 똬리 부적
+%%%%
+#ko-verified: 0.35.0
+riddle talisman
+
+수수께끼 부적
+%%%%
+#ko-verified: 0.35.0
+sanguine talisman
+
+핏빛 부적
+%%%%
+#ko-verified: 0.35.0
+talisman of death
+
+죽음의 부적
+%%%%
+#ko-verified: 0.35.0
+storm talisman
+
+폭풍 부적
+%%%%
+#ko-verified: 0.35.0
+smoky gem
+
+연기빛 보석
+%%%%
+#ko-verified: 0.35.0
+shimmering gem
+
+어른거리는 보석
+%%%%
+#ko-verified: 0.35.0
+earthy gem
+
+흙빛 보석
+%%%%
+#ko-verified: 0.35.0
+mossy gem
+
+이끼 보석
+%%%%
+#ko-verified: 0.35.0
+azure gem
+
+하늘빛 보석
+%%%%
+#ko-verified: 0.35.0
+jade gem
+
+비취 보석
+%%%%
+#ko-verified: 0.35.0
+milky-white gem
+
+우윳빛 보석
+%%%%
+#ko-verified: 0.35.0
+starry gem
+
+별빛 보석
+%%%%
+#ko-verified: 0.35.0
+shining gem
+
+빛나는 보석
+%%%%
+#ko-verified: 0.35.0
+ivory gem
+
+상아빛 보석
+%%%%
+#ko-verified: 0.35.0
+sanguine gem
+
+핏빛 보석
+%%%%
+#ko-verified: 0.35.0
+midnight gem
+
+한밤 보석
+%%%%
+#ko-verified: 0.35.0
+prismatic gem
+
+무지갯빛 보석
+%%%%
+#ko-verified: 0.35.0
+gem
+
+보석
+%%%%
+#ko-verified: 0.35.0
+rune of zot
+
+조트의 룬
+%%%%
