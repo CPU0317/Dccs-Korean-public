@@ -1,0 +1,1003 @@
+# 자동 생성: tools/extract_nouns.py (DCSS 0.35.0 원본 소스)
+# 키 = 관사 없는 영문 소문자 명사. 번역은 translations/ko/strings/ 의 같은 파일에 작성.
+%%%%
+# describe-god.cc divine_title
+buglet
+
+Buglet
+%%%%
+# describe-god.cc divine_title
+bogeybug
+
+Bogeybug
+%%%%
+# describe-god.cc divine_title
+bugger
+
+Bugger
+%%%%
+# describe-god.cc divine_title
+bugbear
+
+Bugbear
+%%%%
+# describe-god.cc divine_title
+bugged one
+
+Bugged One
+%%%%
+# describe-god.cc divine_title
+giant bug
+
+Giant Bug
+%%%%
+# describe-god.cc divine_title
+lord of the bugs
+
+Lord of the Bugs
+%%%%
+# describe-god.cc divine_title
+blasphemer
+
+Blasphemer
+%%%%
+# describe-god.cc divine_title
+anchorite
+
+Anchorite
+%%%%
+# describe-god.cc divine_title
+apologist
+
+Apologist
+%%%%
+# describe-god.cc divine_title
+pious
+
+Pious
+%%%%
+# describe-god.cc divine_title
+devout
+
+Devout
+%%%%
+# describe-god.cc divine_title
+orthodox
+
+Orthodox
+%%%%
+# describe-god.cc divine_title
+immaculate
+
+Immaculate
+%%%%
+# describe-god.cc divine_title
+bringer of law
+
+Bringer of Law
+%%%%
+# describe-god.cc divine_title
+honourless
+
+Honourless
+%%%%
+# describe-god.cc divine_title
+acolyte
+
+Acolyte
+%%%%
+# describe-god.cc divine_title
+righteous
+
+Righteous
+%%%%
+# describe-god.cc divine_title
+unflinching
+
+Unflinching
+%%%%
+# describe-god.cc divine_title
+holy warrior
+
+Holy Warrior
+%%%%
+# describe-god.cc divine_title
+exorcist
+
+Exorcist
+%%%%
+# describe-god.cc divine_title
+demon slayer
+
+Demon Slayer
+%%%%
+# describe-god.cc divine_title
+bringer of light
+
+Bringer of Light
+%%%%
+# describe-god.cc divine_title
+tormented
+
+Tormented
+%%%%
+# describe-god.cc divine_title
+purveyor of pain
+
+Purveyor of Pain
+%%%%
+# describe-god.cc divine_title
+pupil of sorrows
+
+Pupil of Sorrows
+%%%%
+# describe-god.cc divine_title
+merchant of misery
+
+Merchant of Misery
+%%%%
+# describe-god.cc divine_title
+scholar of souls
+
+Scholar of Souls
+%%%%
+# describe-god.cc divine_title
+artisan of death
+
+Artisan of Death
+%%%%
+# describe-god.cc divine_title
+demagogue of despair
+
+Demagogue of Despair
+%%%%
+# describe-god.cc divine_title
+lord of darkness
+
+Lord of Darkness
+%%%%
+# describe-god.cc divine_title
+traitor
+
+Traitor
+%%%%
+# describe-god.cc divine_title
+torchbearer
+
+Torchbearer
+%%%%
+# describe-god.cc divine_title
+despoiler
+
+Despoiler
+%%%%
+# describe-god.cc divine_title
+black crusader
+
+Black Crusader
+%%%%
+# describe-god.cc divine_title
+fallen @genus@
+
+Fallen @Genus@
+%%%%
+# describe-god.cc divine_title
+harbinger of doom
+
+Harbinger of Doom
+%%%%
+# describe-god.cc divine_title
+inexorable tide
+
+Inexorable Tide
+%%%%
+# describe-god.cc divine_title
+bringer of blasphemy
+
+Bringer of Blasphemy
+%%%%
+# describe-god.cc divine_title
+toy
+
+Toy
+%%%%
+# describe-god.cc divine_title
+meek
+
+Meek
+%%%%
+# describe-god.cc divine_title
+sorcerer's apprentice
+
+Sorcerer's Apprentice
+%%%%
+# describe-god.cc divine_title
+scholar of destruction
+
+Scholar of Destruction
+%%%%
+# describe-god.cc divine_title
+caster of ruination
+
+Caster of Ruination
+%%%%
+# describe-god.cc divine_title
+traumaturge
+
+Traumaturge
+%%%%
+# describe-god.cc divine_title
+battlemage
+
+Battlemage
+%%%%
+# describe-god.cc divine_title
+warlock
+
+Warlock
+%%%%
+# describe-god.cc divine_title
+luminary of lethal lore
+
+Luminary of Lethal Lore
+%%%%
+# describe-god.cc divine_title
+coward
+
+Coward
+%%%%
+# describe-god.cc divine_title
+struggler
+
+Struggler
+%%%%
+# describe-god.cc divine_title
+combatant
+
+Combatant
+%%%%
+# describe-god.cc divine_title
+@genus@-at-arms
+
+@Genus@-At-Arms
+%%%%
+# describe-god.cc divine_title
+myrmidon
+
+Myrmidon
+%%%%
+# describe-god.cc divine_title
+warmonger
+
+Warmonger
+%%%%
+# describe-god.cc divine_title
+victor of a thousand battles
+
+Victor of a Thousand Battles
+%%%%
+# describe-god.cc divine_title
+orderly
+
+Orderly
+%%%%
+# describe-god.cc divine_title
+spawn of chaos
+
+Spawn of Chaos
+%%%%
+# describe-god.cc divine_title
+disciple of destruction
+
+Disciple of Destruction
+%%%%
+# describe-god.cc divine_title
+fanfare of bloodshed
+
+Fanfare of Bloodshed
+%%%%
+# describe-god.cc divine_title
+fiendish
+
+Fiendish
+%%%%
+# describe-god.cc divine_title
+demolition @genus@
+
+Demolition @Genus@
+%%%%
+# describe-god.cc divine_title
+pandemonic
+
+Pandemonic
+%%%%
+# describe-god.cc divine_title
+champion of chaos
+
+Champion of Chaos
+%%%%
+# describe-god.cc divine_title
+ignorant
+
+Ignorant
+%%%%
+# describe-god.cc divine_title
+disciple
+
+Disciple
+%%%%
+# describe-god.cc divine_title
+student
+
+Student
+%%%%
+# describe-god.cc divine_title
+adept
+
+Adept
+%%%%
+# describe-god.cc divine_title
+scribe
+
+Scribe
+%%%%
+# describe-god.cc divine_title
+scholar
+
+Scholar
+%%%%
+# describe-god.cc divine_title
+sage
+
+Sage
+%%%%
+# describe-god.cc divine_title
+genius of the arcane
+
+Genius of the Arcane
+%%%%
+# describe-god.cc divine_title
+puny
+
+Puny
+%%%%
+# describe-god.cc divine_title
+troglodyte
+
+Troglodyte
+%%%%
+# describe-god.cc divine_title
+angry troglodyte
+
+Angry Troglodyte
+%%%%
+# describe-god.cc divine_title
+@genus@ of prey
+
+@Genus@ of Prey
+%%%%
+# describe-god.cc divine_title
+rampant
+
+Rampant
+%%%%
+# describe-god.cc divine_title
+wild @genus@
+
+Wild @Genus@
+%%%%
+# describe-god.cc divine_title
+bane of scribes
+
+Bane of Scribes
+%%%%
+# describe-god.cc divine_title
+unlucky @genus@
+
+Unlucky @Genus@
+%%%%
+# describe-god.cc divine_title
+pannier
+
+Pannier
+%%%%
+# describe-god.cc divine_title
+jester
+
+Jester
+%%%%
+# describe-god.cc divine_title
+fortune-teller
+
+Fortune-Teller
+%%%%
+# describe-god.cc divine_title
+soothsayer
+
+Soothsayer
+%%%%
+# describe-god.cc divine_title
+magus
+
+Magus
+%%%%
+# describe-god.cc divine_title
+cardsharp
+
+Cardsharp
+%%%%
+# describe-god.cc divine_title
+hand of fortune
+
+Hand of Fortune
+%%%%
+# describe-god.cc divine_title
+sinner
+
+Sinner
+%%%%
+# describe-god.cc divine_title
+practitioner
+
+Practitioner
+%%%%
+# describe-god.cc divine_title
+comforter
+
+Comforter
+%%%%
+# describe-god.cc divine_title
+caregiver
+
+Caregiver
+%%%%
+# describe-god.cc divine_title
+mender
+
+Mender
+%%%%
+# describe-god.cc divine_title
+pacifist
+
+Pacifist
+%%%%
+# describe-god.cc divine_title
+purifying @genus@
+
+Purifying @Genus@
+%%%%
+# describe-god.cc divine_title
+bringer of life
+
+Bringer of Life
+%%%%
+# describe-god.cc divine_title
+pure
+
+Pure
+%%%%
+# describe-god.cc divine_title
+abyss-baptised
+
+Abyss-Baptised
+%%%%
+# describe-god.cc divine_title
+unweaver
+
+Unweaver
+%%%%
+# describe-god.cc divine_title
+distorting @genus@
+
+Distorting @Genus@
+%%%%
+# describe-god.cc divine_title
+agent of entropy
+
+Agent of Entropy
+%%%%
+# describe-god.cc divine_title
+schismatic
+
+Schismatic
+%%%%
+# describe-god.cc divine_title
+envoy of void
+
+Envoy of Void
+%%%%
+# describe-god.cc divine_title
+corrupter of planes
+
+Corrupter of Planes
+%%%%
+# describe-god.cc divine_title
+convert
+
+Convert
+%%%%
+# describe-god.cc divine_title
+proselytiser
+
+Proselytiser
+%%%%
+# describe-god.cc divine_title
+priest
+
+Priest
+%%%%
+# describe-god.cc divine_title
+missionary
+
+Missionary
+%%%%
+# describe-god.cc divine_title
+evangelist
+
+Evangelist
+%%%%
+# describe-god.cc divine_title
+unifier
+
+Unifier
+%%%%
+# describe-god.cc divine_title
+messiah
+
+Messiah
+%%%%
+# describe-god.cc divine_title
+scum
+
+Scum
+%%%%
+# describe-god.cc divine_title
+squelcher
+
+Squelcher
+%%%%
+# describe-god.cc divine_title
+ooze
+
+Ooze
+%%%%
+# describe-god.cc divine_title
+dissolving @genus@
+
+Dissolving @Genus@
+%%%%
+# describe-god.cc divine_title
+blob
+
+Blob
+%%%%
+# describe-god.cc divine_title
+@walking@ fertiliser
+
+@Walking@ Fertiliser
+%%%%
+# describe-god.cc divine_title
+fungal
+
+Fungal
+%%%%
+# describe-god.cc divine_title
+green @genus@
+
+Green @Genus@
+%%%%
+# describe-god.cc divine_title
+cultivator
+
+Cultivator
+%%%%
+# describe-god.cc divine_title
+fruitful
+
+Fruitful
+%%%%
+# describe-god.cc divine_title
+photosynthesist
+
+Photosynthesist
+%%%%
+# describe-god.cc divine_title
+force of nature
+
+Force of Nature
+%%%%
+# describe-god.cc divine_title
+hasty
+
+Hasty
+%%%%
+# describe-god.cc divine_title
+sluggish @genus@
+
+Sluggish @Genus@
+%%%%
+# describe-god.cc divine_title
+deliberate
+
+Deliberate
+%%%%
+# describe-god.cc divine_title
+unhurried
+
+Unhurried
+%%%%
+# describe-god.cc divine_title
+contemplative
+
+Contemplative
+%%%%
+# describe-god.cc divine_title
+epochal
+
+Epochal
+%%%%
+# describe-god.cc divine_title
+timeless
+
+Timeless
+%%%%
+# describe-god.cc divine_title
+@adj@ aeon
+
+@Adj@ Aeon
+%%%%
+# describe-god.cc divine_title
+star-crossed
+
+Star-crossed
+%%%%
+# describe-god.cc divine_title
+cursed
+
+Cursed
+%%%%
+# describe-god.cc divine_title
+initiated
+
+Initiated
+%%%%
+# describe-god.cc divine_title
+seer
+
+Seer
+%%%%
+# describe-god.cc divine_title
+oracle
+
+Oracle
+%%%%
+# describe-god.cc divine_title
+illuminatus
+
+Illuminatus
+%%%%
+# describe-god.cc divine_title
+prince of secrets
+
+Prince of Secrets
+%%%%
+# describe-god.cc divine_title
+omniscient
+
+Omniscient
+%%%%
+# describe-god.cc divine_title
+conspicuous
+
+Conspicuous
+%%%%
+# describe-god.cc divine_title
+nocturnal
+
+Nocturnal
+%%%%
+# describe-god.cc divine_title
+bump in the night
+
+Bump in the Night
+%%%%
+# describe-god.cc divine_title
+thespian
+
+Thespian
+%%%%
+# describe-god.cc divine_title
+tenebrous
+
+Tenebrous
+%%%%
+# describe-god.cc divine_title
+puppetmaster
+
+Puppetmaster
+%%%%
+# describe-god.cc divine_title
+@walking@ midnight
+
+@Walking@ Midnight
+%%%%
+# describe-god.cc divine_title
+who hides the stars
+
+Who Hides the Stars
+%%%%
+# describe-god.cc divine_title
+profligate
+
+Profligate
+%%%%
+# describe-god.cc divine_title
+pauper
+
+Pauper
+%%%%
+# describe-god.cc divine_title
+entrepreneur
+
+Entrepreneur
+%%%%
+# describe-god.cc divine_title
+capitalist
+
+Capitalist
+%%%%
+# describe-god.cc divine_title
+rich
+
+Rich
+%%%%
+# describe-god.cc divine_title
+opulent
+
+Opulent
+%%%%
+# describe-god.cc divine_title
+tycoon
+
+Tycoon
+%%%%
+# describe-god.cc divine_title
+plutocrat
+
+Plutocrat
+%%%%
+# describe-god.cc divine_title
+unspoiled
+
+Unspoiled
+%%%%
+# describe-god.cc divine_title
+@adj@ mishap
+
+@Adj@ Mishap
+%%%%
+# describe-god.cc divine_title
+@adj@ disaster
+
+@Adj@ Disaster
+%%%%
+# describe-god.cc divine_title
+eye of the storm
+
+Eye of the Storm
+%%%%
+# describe-god.cc divine_title
+@adj@ catastrophe
+
+@Adj@ Catastrophe
+%%%%
+# describe-god.cc divine_title
+@adj@ cataclysm
+
+@Adj@ Cataclysm
+%%%%
+# describe-god.cc divine_title
+end of an era
+
+End of an Era
+%%%%
+# describe-god.cc divine_title
+sleeper
+
+Sleeper
+%%%%
+# describe-god.cc divine_title
+questioner
+
+Questioner
+%%%%
+# describe-god.cc divine_title
+initiate
+
+Initiate
+%%%%
+# describe-god.cc divine_title
+seeker of truth
+
+Seeker of Truth
+%%%%
+# describe-god.cc divine_title
+@walker@ of the path
+
+@Walker@ of the Path
+%%%%
+# describe-god.cc divine_title
+lifter of the veil
+
+Lifter of the Veil
+%%%%
+# describe-god.cc divine_title
+transcendent
+
+Transcendent
+%%%%
+# describe-god.cc divine_title
+drop of water
+
+Drop of Water
+%%%%
+# describe-god.cc divine_title
+prude
+
+Prude
+%%%%
+# describe-god.cc divine_title
+wallflower
+
+Wallflower
+%%%%
+# describe-god.cc divine_title
+party-goer
+
+Party-goer
+%%%%
+# describe-god.cc divine_title
+dancer
+
+Dancer
+%%%%
+# describe-god.cc divine_title
+impassioned
+
+Impassioned
+%%%%
+# describe-god.cc divine_title
+rapturous
+
+Rapturous
+%%%%
+# describe-god.cc divine_title
+ecstatic
+
+Ecstatic
+%%%%
+# describe-god.cc divine_title
+rhythm of life and death
+
+Rhythm of Life and Death
+%%%%
+# describe-god.cc divine_title
+damnatio memoriae
+
+Damnatio Memoriae
+%%%%
+# describe-god.cc divine_title
+hazy
+
+Hazy
+%%%%
+# describe-god.cc divine_title
+@adj@ @child@
+
+@Adj@ @Child@
+%%%%
+# describe-god.cc divine_title
+storyteller
+
+Storyteller
+%%%%
+# describe-god.cc divine_title
+brooding
+
+Brooding
+%%%%
+# describe-god.cc divine_title
+anamnesiscian
+
+Anamnesiscian
+%%%%
+# describe-god.cc divine_title
+grand scion
+
+Grand Scion
+%%%%
+# describe-god.cc divine_title
+unforgettable
+
+Unforgettable
+%%%%
+# describe-god.cc divine_title
+wooden rat
+
+Wooden Rat
+%%%%
+# describe-god.cc divine_title
+young dog
+
+Young Dog
+%%%%
+# describe-god.cc divine_title
+young crane
+
+Young Crane
+%%%%
+# describe-god.cc divine_title
+young tiger
+
+Young Tiger
+%%%%
+# describe-god.cc divine_title
+young dragon
+
+Young Dragon
+%%%%
+# describe-god.cc divine_title
+red sash
+
+Red Sash
+%%%%
+# describe-god.cc divine_title
+golden sash
+
+Golden Sash
+%%%%
+# describe-god.cc divine_title
+sifu
+
+Sifu
+%%%%
+# describe-god.cc divine_title
+extinguished
+
+Extinguished
+%%%%
+# describe-god.cc divine_title
+last ember
+
+Last Ember
+%%%%
+# describe-god.cc divine_title
+glowing coal
+
+Glowing Coal
+%%%%
+# describe-god.cc divine_title
+thurifer
+
+Thurifer
+%%%%
+# describe-god.cc divine_title
+hearthfire
+
+Hearthfire
+%%%%
+# describe-god.cc divine_title
+furnace
+
+Furnace
+%%%%
+# describe-god.cc divine_title
+raging flame
+
+Raging Flame
+%%%%
+# describe-god.cc divine_title
+inferno
+
+Inferno
+%%%%

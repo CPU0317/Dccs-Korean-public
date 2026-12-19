@@ -1,0 +1,447 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/nouns-godpowers.txt
+%%%%
+#ko-verified: 0.35.0
+recite zin's axioms of law
+
+진의 법의 공리를 낭송할
+%%%%
+#ko-verified: 0.35.0
+call upon zin for vitalisation
+
+진에게 활력을 청할
+%%%%
+#ko-verified: 0.35.0
+call upon zin to imprison the lawless
+
+진에게 무법자를 가두어 달라고 청할
+%%%%
+#ko-verified: 0.35.0
+call upon zin to create a sanctuary
+
+진에게 성역을 만들어 달라고 청할
+%%%%
+#ko-verified: 0.35.0
+donate money to zin
+
+진에게 돈을 바칠
+%%%%
+#ko-verified: 0.35.0
+call upon the shining one for a divine shield
+
+빛나는 자에게 신성한 방패를 청할
+%%%%
+#ko-verified: 0.35.0
+channel blasts of cleansing flame
+
+정화의 불길을 내뿜을
+%%%%
+#ko-verified: 0.35.0
+summon a divine warrior
+
+신성한 전사를 소환할
+%%%%
+#ko-verified: 0.35.0
+bring forth the wretched and dying
+
+비참하게 죽어 가는 자들을 불러낼
+%%%%
+#ko-verified: 0.35.0
+invoke the sign of ruin
+
+파멸의 표식을 불러낼
+%%%%
+#ko-verified: 0.35.0
+light the black torch and reap souls in yredelemnul's name
+
+검은 횃불을 밝혀 이레델렘눌의 이름으로 영혼을 거둘
+%%%%
+#ko-verified: 0.35.0
+recall your undead harvest
+
+거둔 언데드를 불러들일
+%%%%
+#ko-verified: 0.35.0
+hurl gouts of umbral torchlight
+
+어둠의 횃불 빛을 내던질
+%%%%
+#ko-verified: 0.35.0
+bind living souls
+
+산 자의 영혼을 속박할
+%%%%
+#ko-verified: 0.35.0
+engulf your surroundings in yredelemnul's grip
+
+주변을 이레델렘눌의 손아귀로 뒤덮을
+%%%%
+#ko-verified: 0.35.0
+gain magical power from killing
+
+적을 죽여 마력을 얻을
+%%%%
+#ko-verified: 0.35.0
+gain great but temporary skills
+
+강력하지만 일시적인 기술을 얻을
+%%%%
+#ko-verified: 0.35.0
+speed up your combat
+
+전투 속도를 높일
+%%%%
+#ko-verified: 0.35.0
+enter into single combat with a foe
+
+적과 일대일 결투를 벌일
+%%%%
+#ko-verified: 0.35.0
+gain health from killing
+
+적을 죽여 체력을 얻을
+%%%%
+#ko-verified: 0.35.0
+unleash makhleb's destructive might
+
+마클렙의 파괴적인 힘을 풀어놓을
+%%%%
+#ko-verified: 0.35.0
+summon an infernal servant of makhleb
+
+마클렙의 지옥 하수인을 소환할
+%%%%
+#ko-verified: 0.35.0
+call upon sif muna for magical energy
+
+시프 무나에게 마력을 청할
+%%%%
+#ko-verified: 0.35.0
+freely open your mind to new spells
+
+새 주문에 마음을 자유롭게 열
+%%%%
+#ko-verified: 0.35.0
+forget spells at will
+
+마음대로 주문을 잊을
+%%%%
+#ko-verified: 0.35.0
+call upon sif muna to cast any spell from your library
+
+시프 무나에게 주문 목록의 어떤 주문이든 대신 시전해 달라고 청할
+%%%%
+#ko-verified: 0.35.0
+go berserk at will
+
+마음대로 광폭화할
+%%%%
+#ko-verified: 0.35.0
+call upon trog for regeneration and willpower
+
+트로그에게 재생과 의지력을 청할
+%%%%
+#ko-verified: 0.35.0
+call in reinforcements
+
+지원군을 부를
+%%%%
+#ko-verified: 0.35.0
+draw from decks of power
+
+권능의 카드 더미에서 카드를 뽑을
+%%%%
+#ko-verified: 0.35.0
+choose one out of three cards
+
+카드 세 장 중 한 장을 고를
+%%%%
+#ko-verified: 0.35.0
+deal four cards at a time
+
+카드 네 장을 한꺼번에 돌릴
+%%%%
+#ko-verified: 0.35.0
+stack five cards from your decks
+
+카드 더미에서 카드 다섯 장을 쌓을
+%%%%
+#ko-verified: 0.35.0
+stack cards
+
+카드를 쌓을
+%%%%
+#ko-verified: 0.35.0
+purify yourself
+
+스스로를 정화할
+%%%%
+#ko-verified: 0.35.0
+attempt to pacify hostile creatures
+
+적대적인 생물을 진정시키려 할
+%%%%
+#ko-verified: 0.35.0
+provide healing for yourself
+
+스스로를 치유할
+%%%%
+#ko-verified: 0.35.0
+comfort your suffering allies
+
+고통받는 동료를 위로할
+%%%%
+#ko-verified: 0.35.0
+call upon elyvilon for divine vigour
+
+엘리빌론에게 신성한 활력을 청할
+%%%%
+#ko-verified: 0.35.0
+depart the abyss
+
+어비스를 떠날
+%%%%
+#ko-verified: 0.35.0
+depart the abyss at will
+
+마음대로 어비스를 떠날
+%%%%
+#ko-verified: 0.35.0
+banish your foes
+
+적을 추방할
+%%%%
+#ko-verified: 0.35.0
+corrupt the fabric of space
+
+공간의 구조를 오염시킬
+%%%%
+#ko-verified: 0.35.0
+gate yourself to the abyss
+
+스스로 어비스로 넘어갈
+%%%%
+#ko-verified: 0.35.0
+smite your foes
+
+적을 내리칠
+%%%%
+#ko-verified: 0.35.0
+recall your apostles
+
+사도를 불러들일
+%%%%
+#ko-verified: 0.35.0
+walk on water
+
+물 위를 걸을
+%%%%
+#ko-verified: 0.35.0
+rally a vengeful horde
+
+복수에 불타는 무리를 규합할
+%%%%
+#ko-verified: 0.35.0
+call acidic ooze from nearby walls
+
+근처 벽에서 산성 점액을 불러낼
+%%%%
+#ko-verified: 0.35.0
+turn your foes to slime
+
+적을 점액으로 바꿀
+%%%%
+#ko-verified: 0.35.0
+encircle yourself with summoned briar patches
+
+소환한 가시덤불로 자신을 둘러쌀
+%%%%
+#ko-verified: 0.35.0
+grow a ballistomycete
+
+발리스토미세테를 키울
+%%%%
+#ko-verified: 0.35.0
+transform dungeon walls and trees into plant allies
+
+던전 벽과 나무를 식물 동료로 바꿀
+%%%%
+#ko-verified: 0.35.0
+grow an oklob plant
+
+오클롭 식물을 키울
+%%%%
+#ko-verified: 0.35.0
+bend time to slow others
+
+시간을 굽혀 다른 이들을 느리게 할
+%%%%
+#ko-verified: 0.35.0
+warp the flow of time around you
+
+주변의 시간 흐름을 비틀
+%%%%
+#ko-verified: 0.35.0
+inflict damage on those overly hasty
+
+지나치게 서두르는 자에게 피해를 줄
+%%%%
+#ko-verified: 0.35.0
+step out of the flow of time
+
+시간의 흐름에서 벗어날
+%%%%
+#ko-verified: 0.35.0
+mislead enemies by swapping places with your shadow
+
+그림자와 자리를 바꿔 적을 속일
+%%%%
+#ko-verified: 0.35.0
+unleash an enemy's spells as if they were a marionette
+
+적을 꼭두각시처럼 다뤄 그 주문을 풀어놓을
+%%%%
+#ko-verified: 0.35.0
+surround yourself with impenetrable night
+
+꿰뚫을 수 없는 밤으로 자신을 둘러쌀
+%%%%
+#ko-verified: 0.35.0
+purchase blessings with gold
+
+금화로 축복을 살
+%%%%
+#ko-verified: 0.35.0
+fund merchants seeking to open stores in the dungeon
+
+던전에 가게를 열려는 상인에게 돈을 댈
+%%%%
+#ko-verified: 0.35.0
+bribe branches to halt enemies' attacks and recruit allies
+
+지역에 뇌물을 바쳐 적의 공격을 멈추고 동료를 모을
+%%%%
+#ko-verified: 0.35.0
+call upon nature to destroy your foes
+
+자연에게 적을 멸해 달라고 청할
+%%%%
+#ko-verified: 0.35.0
+give life to nearby clouds
+
+근처 구름에 생명을 불어넣을
+%%%%
+#ko-verified: 0.35.0
+call upon nature's wrath in a wide area around you
+
+주변 넓은 지역에 자연의 분노를 불러낼
+%%%%
+#ko-verified: 0.35.0
+heal your body and restore your magic
+
+몸을 치유하고 마력을 회복할
+%%%%
+#ko-verified: 0.35.0
+gather your power into a mighty leap
+
+힘을 모아 크게 도약할
+%%%%
+#ko-verified: 0.35.0
+wreak a terrible wrath on your foes
+
+적에게 끔찍한 분노를 퍼부을
+%%%%
+#ko-verified: 0.35.0
+stomp with the beat
+
+박자에 맞춰 발을 구를
+%%%%
+#ko-verified: 0.35.0
+pass through a line of other dancers
+
+다른 춤꾼들의 줄을 빠져나갈
+%%%%
+#ko-verified: 0.35.0
+merge with and destroy a victim
+
+희생자와 합쳐져 그를 파괴할
+%%%%
+#ko-verified: 0.35.0
+recall your ancestor
+
+조상을 불러들일
+%%%%
+#ko-verified: 0.35.0
+remember your ancestor's identity
+
+조상의 정체를 기억해 낼
+%%%%
+#ko-verified: 0.35.0
+swap creatures with your ancestor
+
+조상과 생물의 자리를 바꿀
+%%%%
+#ko-verified: 0.35.0
+heal and protect your ancestor
+
+조상을 치유하고 보호할
+%%%%
+#ko-verified: 0.35.0
+perform damaging attacks by moving towards foes
+
+적을 향해 움직이며 피해를 주는 공격을 할
+%%%%
+#ko-verified: 0.35.0
+perform lunging strikes
+
+돌진 공격을 할
+%%%%
+#ko-verified: 0.35.0
+lightly attack monsters by moving around them
+
+몬스터 주위를 돌며 가볍게 공격할
+%%%%
+#ko-verified: 0.35.0
+perform spinning attacks
+
+회전 공격을 할
+%%%%
+#ko-verified: 0.35.0
+perform airborne attacks
+
+공중 공격을 할
+%%%%
+#ko-verified: 0.35.0
+briefly move at supernatural speeds
+
+잠시 초자연적인 속도로 움직일
+%%%%
+#ko-verified: 0.35.0
+move at supernatural speeds
+
+초자연적인 속도로 움직일
+%%%%
+#ko-verified: 0.35.0
+summon a storm of heavenly clouds to empower your attacks
+
+하늘의 구름 폭풍을 불러 공격을 강화할
+%%%%
+#ko-verified: 0.35.0
+summon a storm of heavenly clouds
+
+하늘의 구름 폭풍을 불러낼
+%%%%
+#ko-verified: 0.35.0
+armour yourself in flame
+
+불꽃으로 몸을 감쌀
+%%%%
+#ko-verified: 0.35.0
+call a swarm of foxfires against your foes
+
+적에게 여우불 떼를 불러낼
+%%%%
+#ko-verified: 0.35.0
+rocket upward and away, once
+
+단 한 번, 위로 솟구쳐 멀리 날아갈
+%%%%

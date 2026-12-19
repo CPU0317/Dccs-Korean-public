@@ -1,0 +1,448 @@
+# 자동 생성: tools/extract_nouns.py (DCSS 0.35.0 원본 소스)
+# 키 = 관사 없는 영문 소문자 명사. 번역은 translations/ko/strings/ 의 같은 파일에 작성.
+%%%%
+# religion.cc god_powers
+recite zin's axioms of law
+
+recite Zin's Axioms of Law
+%%%%
+# religion.cc god_powers
+call upon zin for vitalisation
+
+call upon Zin for vitalisation
+%%%%
+# religion.cc god_powers
+call upon zin to imprison the lawless
+
+call upon Zin to imprison the lawless
+%%%%
+# religion.cc god_powers
+call upon zin to create a sanctuary
+
+call upon Zin to create a sanctuary
+%%%%
+# religion.cc god_powers
+donate money to zin
+
+donate money to Zin
+%%%%
+# religion.cc god_powers
+call upon the shining one for a divine shield
+
+call upon the Shining One for a divine shield
+%%%%
+# religion.cc god_powers
+channel blasts of cleansing flame
+
+channel blasts of cleansing flame
+%%%%
+# religion.cc god_powers
+summon a divine warrior
+
+summon a divine warrior
+%%%%
+# religion.cc god_powers
+bring forth the wretched and dying
+
+bring forth the wretched and dying
+%%%%
+# religion.cc god_powers
+invoke the sign of ruin
+
+invoke the sign of ruin
+%%%%
+# religion.cc god_powers
+light the black torch and reap souls in yredelemnul's name
+
+light the black torch and reap souls in Yredelemnul's name
+%%%%
+# religion.cc god_powers
+recall your undead harvest
+
+recall your undead harvest
+%%%%
+# religion.cc god_powers
+hurl gouts of umbral torchlight
+
+hurl gouts of umbral torchlight
+%%%%
+# religion.cc god_powers
+bind living souls
+
+bind living souls
+%%%%
+# religion.cc god_powers
+engulf your surroundings in yredelemnul's grip
+
+engulf your surroundings in Yredelemnul's grip
+%%%%
+# religion.cc god_powers
+gain magical power from killing
+
+gain magical power from killing
+%%%%
+# religion.cc god_powers
+gain great but temporary skills
+
+gain great but temporary skills
+%%%%
+# religion.cc god_powers
+speed up your combat
+
+speed up your combat
+%%%%
+# religion.cc god_powers
+enter into single combat with a foe
+
+enter into single combat with a foe
+%%%%
+# religion.cc god_powers
+gain health from killing
+
+gain health from killing
+%%%%
+# religion.cc god_powers
+unleash makhleb's destructive might
+
+unleash Makhleb's destructive might
+%%%%
+# religion.cc god_powers
+summon an infernal servant of makhleb
+
+summon an infernal servant of Makhleb
+%%%%
+# religion.cc god_powers
+call upon sif muna for magical energy
+
+call upon Sif Muna for magical energy
+%%%%
+# religion.cc god_powers
+freely open your mind to new spells
+
+freely open your mind to new spells
+%%%%
+# religion.cc god_powers
+forget spells at will
+
+forget spells at will
+%%%%
+# religion.cc god_powers
+call upon sif muna to cast any spell from your library
+
+call upon Sif Muna to cast any spell from your library
+%%%%
+# religion.cc god_powers
+go berserk at will
+
+go berserk at will
+%%%%
+# religion.cc god_powers
+call upon trog for regeneration and willpower
+
+call upon Trog for regeneration and willpower
+%%%%
+# religion.cc god_powers
+call in reinforcements
+
+call in reinforcements
+%%%%
+# religion.cc god_powers
+draw from decks of power
+
+draw from decks of power
+%%%%
+# religion.cc god_powers
+choose one out of three cards
+
+choose one out of three cards
+%%%%
+# religion.cc god_powers
+deal four cards at a time
+
+deal four cards at a time
+%%%%
+# religion.cc god_powers
+stack five cards from your decks
+
+stack five cards from your decks
+%%%%
+# religion.cc god_powers
+stack cards
+
+stack cards
+%%%%
+# religion.cc god_powers
+purify yourself
+
+purify yourself
+%%%%
+# religion.cc god_powers
+attempt to pacify hostile creatures
+
+attempt to pacify hostile creatures
+%%%%
+# religion.cc god_powers
+provide healing for yourself
+
+provide healing for yourself
+%%%%
+# religion.cc god_powers
+comfort your suffering allies
+
+comfort your suffering allies
+%%%%
+# religion.cc god_powers
+call upon elyvilon for divine vigour
+
+call upon Elyvilon for divine vigour
+%%%%
+# religion.cc god_powers
+depart the abyss
+
+depart the Abyss
+%%%%
+# religion.cc god_powers
+depart the abyss at will
+
+depart the Abyss at will
+%%%%
+# religion.cc god_powers
+banish your foes
+
+banish your foes
+%%%%
+# religion.cc god_powers
+corrupt the fabric of space
+
+corrupt the fabric of space
+%%%%
+# religion.cc god_powers
+gate yourself to the abyss
+
+gate yourself to the Abyss
+%%%%
+# religion.cc god_powers
+smite your foes
+
+smite your foes
+%%%%
+# religion.cc god_powers
+recall your apostles
+
+recall your apostles
+%%%%
+# religion.cc god_powers
+walk on water
+
+walk on water
+%%%%
+# religion.cc god_powers
+rally a vengeful horde
+
+rally a vengeful horde
+%%%%
+# religion.cc god_powers
+call acidic ooze from nearby walls
+
+call acidic ooze from nearby walls
+%%%%
+# religion.cc god_powers
+turn your foes to slime
+
+turn your foes to slime
+%%%%
+# religion.cc god_powers
+encircle yourself with summoned briar patches
+
+encircle yourself with summoned briar patches
+%%%%
+# religion.cc god_powers
+grow a ballistomycete
+
+grow a ballistomycete
+%%%%
+# religion.cc god_powers
+transform dungeon walls and trees into plant allies
+
+transform dungeon walls and trees into plant allies
+%%%%
+# religion.cc god_powers
+grow an oklob plant
+
+grow an oklob plant
+%%%%
+# religion.cc god_powers
+bend time to slow others
+
+bend time to slow others
+%%%%
+# religion.cc god_powers
+warp the flow of time around you
+
+warp the flow of time around you
+%%%%
+# religion.cc god_powers
+inflict damage on those overly hasty
+
+inflict damage on those overly hasty
+%%%%
+# religion.cc god_powers
+step out of the flow of time
+
+step out of the flow of time
+%%%%
+# religion.cc god_powers
+mislead enemies by swapping places with your shadow
+
+mislead enemies by swapping places with your shadow
+%%%%
+# religion.cc god_powers
+unleash an enemy's spells as if they were a marionette
+
+unleash an enemy's spells as if they were a marionette
+%%%%
+# religion.cc god_powers
+surround yourself with impenetrable night
+
+surround yourself with impenetrable night
+%%%%
+# religion.cc god_powers
+purchase blessings with gold
+
+purchase blessings with gold
+%%%%
+# religion.cc god_powers
+fund merchants seeking to open stores in the dungeon
+
+fund merchants seeking to open stores in the dungeon
+%%%%
+# religion.cc god_powers
+bribe branches to halt enemies' attacks and recruit allies
+
+bribe branches to halt enemies' attacks and recruit allies
+%%%%
+# religion.cc god_powers
+call upon nature to destroy your foes
+
+call upon nature to destroy your foes
+%%%%
+# religion.cc god_powers
+give life to nearby clouds
+
+give life to nearby clouds
+%%%%
+# religion.cc god_powers
+call upon nature's wrath in a wide area around you
+
+call upon nature's wrath in a wide area around you
+%%%%
+# religion.cc god_powers
+heal your body and restore your magic
+
+heal your body and restore your magic
+%%%%
+# religion.cc god_powers
+gather your power into a mighty leap
+
+gather your power into a mighty leap
+%%%%
+# religion.cc god_powers
+wreak a terrible wrath on your foes
+
+wreak a terrible wrath on your foes
+%%%%
+# religion.cc god_powers
+stomp with the beat
+
+stomp with the beat
+%%%%
+# religion.cc god_powers
+pass through a line of other dancers
+
+pass through a line of other dancers
+%%%%
+# religion.cc god_powers
+merge with and destroy a victim
+
+merge with and destroy a victim
+%%%%
+# religion.cc god_powers
+recall your ancestor
+
+recall your ancestor
+%%%%
+# religion.cc god_powers
+remember your ancestor's identity
+
+remember your ancestor's identity
+%%%%
+# religion.cc god_powers
+swap creatures with your ancestor
+
+swap creatures with your ancestor
+%%%%
+# religion.cc god_powers
+heal and protect your ancestor
+
+heal and protect your ancestor
+%%%%
+# religion.cc god_powers
+perform damaging attacks by moving towards foes
+
+perform damaging attacks by moving towards foes
+%%%%
+# religion.cc god_powers
+perform lunging strikes
+
+perform lunging strikes
+%%%%
+# religion.cc god_powers
+lightly attack monsters by moving around them
+
+lightly attack monsters by moving around them
+%%%%
+# religion.cc god_powers
+perform spinning attacks
+
+perform spinning attacks
+%%%%
+# religion.cc god_powers
+perform airborne attacks
+
+perform airborne attacks
+%%%%
+# religion.cc god_powers
+briefly move at supernatural speeds
+
+briefly move at supernatural speeds
+%%%%
+# religion.cc god_powers
+move at supernatural speeds
+
+move at supernatural speeds
+%%%%
+# religion.cc god_powers
+summon a storm of heavenly clouds to empower your attacks
+
+summon a storm of heavenly clouds to empower your attacks
+%%%%
+# religion.cc god_powers
+summon a storm of heavenly clouds
+
+summon a storm of heavenly clouds
+%%%%
+# religion.cc god_powers
+armour yourself in flame
+
+armour yourself in flame
+%%%%
+# religion.cc god_powers
+call a swarm of foxfires against your foes
+
+call a swarm of foxfires against your foes
+%%%%
+# religion.cc god_powers
+rocket upward and away, once
+
+rocket upward and away, once
+%%%%

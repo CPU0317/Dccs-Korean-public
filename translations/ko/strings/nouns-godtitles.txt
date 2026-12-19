@@ -1,0 +1,1002 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/nouns-godtitles.txt
+%%%%
+#ko-verified: 0.35.0
+buglet
+
+꼬마 벌레
+%%%%
+#ko-verified: 0.35.0
+bogeybug
+
+도깨비 벌레
+%%%%
+#ko-verified: 0.35.0
+bugger
+
+벌레 녀석
+%%%%
+#ko-verified: 0.35.0
+bugbear
+
+버그베어
+%%%%
+#ko-verified: 0.35.0
+bugged one
+
+벌레 먹은 자
+%%%%
+#ko-verified: 0.35.0
+giant bug
+
+거대 벌레
+%%%%
+#ko-verified: 0.35.0
+lord of the bugs
+
+벌레의 군주
+%%%%
+#ko-verified: 0.35.0
+blasphemer
+
+신성 모독자
+%%%%
+#ko-verified: 0.35.0
+anchorite
+
+은둔 수도자
+%%%%
+#ko-verified: 0.35.0
+apologist
+
+호교론자
+%%%%
+#ko-verified: 0.35.0
+pious
+
+경건한 자
+%%%%
+#ko-verified: 0.35.0
+devout
+
+독실한 자
+%%%%
+#ko-verified: 0.35.0
+orthodox
+
+정통파
+%%%%
+#ko-verified: 0.35.0
+immaculate
+
+무결한 자
+%%%%
+#ko-verified: 0.35.0
+bringer of law
+
+법을 가져오는 자
+%%%%
+#ko-verified: 0.35.0
+honourless
+
+명예 없는 자
+%%%%
+#ko-verified: 0.35.0
+acolyte
+
+시종
+%%%%
+#ko-verified: 0.35.0
+righteous
+
+의로운 자
+%%%%
+#ko-verified: 0.35.0
+unflinching
+
+굴하지 않는 자
+%%%%
+#ko-verified: 0.35.0
+holy warrior
+
+성전사
+%%%%
+#ko-verified: 0.35.0
+exorcist
+
+퇴마사
+%%%%
+#ko-verified: 0.35.0
+demon slayer
+
+악마 학살자
+%%%%
+#ko-verified: 0.35.0
+bringer of light
+
+빛을 가져오는 자
+%%%%
+#ko-verified: 0.35.0
+tormented
+
+고통받는 자
+%%%%
+#ko-verified: 0.35.0
+purveyor of pain
+
+고통의 공급자
+%%%%
+#ko-verified: 0.35.0
+pupil of sorrows
+
+슬픔의 제자
+%%%%
+#ko-verified: 0.35.0
+merchant of misery
+
+비참의 상인
+%%%%
+#ko-verified: 0.35.0
+scholar of souls
+
+영혼의 학자
+%%%%
+#ko-verified: 0.35.0
+artisan of death
+
+죽음의 장인
+%%%%
+#ko-verified: 0.35.0
+demagogue of despair
+
+절망의 선동가
+%%%%
+#ko-verified: 0.35.0
+lord of darkness
+
+어둠의 군주
+%%%%
+#ko-verified: 0.35.0
+traitor
+
+배신자
+%%%%
+#ko-verified: 0.35.0
+torchbearer
+
+횃불잡이
+%%%%
+#ko-verified: 0.35.0
+despoiler
+
+약탈자
+%%%%
+#ko-verified: 0.35.0
+black crusader
+
+검은 십자군
+%%%%
+#ko-verified: 0.35.0
+fallen @genus@
+
+타락한 @Genus@
+%%%%
+#ko-verified: 0.35.0
+harbinger of doom
+
+파멸의 전령
+%%%%
+#ko-verified: 0.35.0
+inexorable tide
+
+거스를 수 없는 물결
+%%%%
+#ko-verified: 0.35.0
+bringer of blasphemy
+
+모독을 가져오는 자
+%%%%
+#ko-verified: 0.35.0
+toy
+
+장난감
+%%%%
+#ko-verified: 0.35.0
+meek
+
+온순한 자
+%%%%
+#ko-verified: 0.35.0
+sorcerer's apprentice
+
+마법사의 제자
+%%%%
+#ko-verified: 0.35.0
+scholar of destruction
+
+파괴의 학자
+%%%%
+#ko-verified: 0.35.0
+caster of ruination
+
+파멸의 시전자
+%%%%
+#ko-verified: 0.35.0
+traumaturge
+
+상처술사
+%%%%
+#ko-verified: 0.35.0
+battlemage
+
+전투 마법사
+%%%%
+#ko-verified: 0.35.0
+warlock
+
+흑마법사
+%%%%
+#ko-verified: 0.35.0
+luminary of lethal lore
+
+치명적 지식의 대가
+%%%%
+#ko-verified: 0.35.0
+coward
+
+겁쟁이
+%%%%
+#ko-verified: 0.35.0
+struggler
+
+발버둥치는 자
+%%%%
+#ko-verified: 0.35.0
+combatant
+
+전투원
+%%%%
+#ko-verified: 0.35.0
+@genus@-at-arms
+
+무장한 @Genus@
+%%%%
+#ko-verified: 0.35.0
+myrmidon
+
+정예병
+%%%%
+#ko-verified: 0.35.0
+warmonger
+
+전쟁광
+%%%%
+#ko-verified: 0.35.0
+victor of a thousand battles
+
+천 번의 전투의 승리자
+%%%%
+#ko-verified: 0.35.0
+orderly
+
+질서 정연한 자
+%%%%
+#ko-verified: 0.35.0
+spawn of chaos
+
+혼돈의 자식
+%%%%
+#ko-verified: 0.35.0
+disciple of destruction
+
+파괴의 제자
+%%%%
+#ko-verified: 0.35.0
+fanfare of bloodshed
+
+유혈의 팡파르
+%%%%
+#ko-verified: 0.35.0
+fiendish
+
+악마 같은 자
+%%%%
+#ko-verified: 0.35.0
+demolition @genus@
+
+파괴하는 @Genus@
+%%%%
+#ko-verified: 0.35.0
+pandemonic
+
+판데모니움의 자
+%%%%
+#ko-verified: 0.35.0
+champion of chaos
+
+혼돈의 투사
+%%%%
+#ko-verified: 0.35.0
+ignorant
+
+무지한 자
+%%%%
+#ko-verified: 0.35.0
+disciple
+
+제자
+%%%%
+#ko-verified: 0.35.0
+student
+
+학생
+%%%%
+#ko-verified: 0.35.0
+adept
+
+숙련자
+%%%%
+#ko-verified: 0.35.0
+scribe
+
+필경사
+%%%%
+#ko-verified: 0.35.0
+scholar
+
+학자
+%%%%
+#ko-verified: 0.35.0
+sage
+
+현자
+%%%%
+#ko-verified: 0.35.0
+genius of the arcane
+
+비전의 천재
+%%%%
+#ko-verified: 0.35.0
+puny
+
+허약한 자
+%%%%
+#ko-verified: 0.35.0
+troglodyte
+
+혈거인
+%%%%
+#ko-verified: 0.35.0
+angry troglodyte
+
+성난 혈거인
+%%%%
+#ko-verified: 0.35.0
+@genus@ of prey
+
+사냥하는 @Genus@
+%%%%
+#ko-verified: 0.35.0
+rampant
+
+날뛰는 자
+%%%%
+#ko-verified: 0.35.0
+wild @genus@
+
+야생의 @Genus@
+%%%%
+#ko-verified: 0.35.0
+bane of scribes
+
+필경사의 재앙
+%%%%
+#ko-verified: 0.35.0
+unlucky @genus@
+
+불운한 @Genus@
+%%%%
+#ko-verified: 0.35.0
+pannier
+
+짐바구니
+%%%%
+#ko-verified: 0.35.0
+jester
+
+광대
+%%%%
+#ko-verified: 0.35.0
+fortune-teller
+
+점쟁이
+%%%%
+#ko-verified: 0.35.0
+soothsayer
+
+예언가
+%%%%
+#ko-verified: 0.35.0
+magus
+
+마구스
+%%%%
+#ko-verified: 0.35.0
+cardsharp
+
+카드 사기꾼
+%%%%
+#ko-verified: 0.35.0
+hand of fortune
+
+운명의 손
+%%%%
+#ko-verified: 0.35.0
+sinner
+
+죄인
+%%%%
+#ko-verified: 0.35.0
+practitioner
+
+수련자
+%%%%
+#ko-verified: 0.35.0
+comforter
+
+위로하는 자
+%%%%
+#ko-verified: 0.35.0
+caregiver
+
+돌보는 자
+%%%%
+#ko-verified: 0.35.0
+mender
+
+치유자
+%%%%
+#ko-verified: 0.35.0
+pacifist
+
+평화주의자
+%%%%
+#ko-verified: 0.35.0
+purifying @genus@
+
+정화하는 @Genus@
+%%%%
+#ko-verified: 0.35.0
+bringer of life
+
+생명을 가져오는 자
+%%%%
+#ko-verified: 0.35.0
+pure
+
+순수한 자
+%%%%
+#ko-verified: 0.35.0
+abyss-baptised
+
+어비스 세례자
+%%%%
+#ko-verified: 0.35.0
+unweaver
+
+풀어헤치는 자
+%%%%
+#ko-verified: 0.35.0
+distorting @genus@
+
+왜곡하는 @Genus@
+%%%%
+#ko-verified: 0.35.0
+agent of entropy
+
+엔트로피의 대리인
+%%%%
+#ko-verified: 0.35.0
+schismatic
+
+분리주의자
+%%%%
+#ko-verified: 0.35.0
+envoy of void
+
+공허의 사절
+%%%%
+#ko-verified: 0.35.0
+corrupter of planes
+
+차원의 타락자
+%%%%
+#ko-verified: 0.35.0
+convert
+
+개종자
+%%%%
+#ko-verified: 0.35.0
+proselytiser
+
+전도자
+%%%%
+#ko-verified: 0.35.0
+priest
+
+사제
+%%%%
+#ko-verified: 0.35.0
+missionary
+
+선교사
+%%%%
+#ko-verified: 0.35.0
+evangelist
+
+복음 전도사
+%%%%
+#ko-verified: 0.35.0
+unifier
+
+통일자
+%%%%
+#ko-verified: 0.35.0
+messiah
+
+메시아
+%%%%
+#ko-verified: 0.35.0
+scum
+
+찌꺼기
+%%%%
+#ko-verified: 0.35.0
+squelcher
+
+철벅이
+%%%%
+#ko-verified: 0.35.0
+ooze
+
+점액
+%%%%
+#ko-verified: 0.35.0
+dissolving @genus@
+
+녹아내리는 @Genus@
+%%%%
+#ko-verified: 0.35.0
+blob
+
+덩어리
+%%%%
+#ko-verified: 0.35.0
+@walking@ fertiliser
+
+@Walking@ 비료
+%%%%
+#ko-verified: 0.35.0
+fungal
+
+곰팡이 같은 자
+%%%%
+#ko-verified: 0.35.0
+green @genus@
+
+초록 @Genus@
+%%%%
+#ko-verified: 0.35.0
+cultivator
+
+경작자
+%%%%
+#ko-verified: 0.35.0
+fruitful
+
+열매 맺는 자
+%%%%
+#ko-verified: 0.35.0
+photosynthesist
+
+광합성가
+%%%%
+#ko-verified: 0.35.0
+force of nature
+
+자연의 힘
+%%%%
+#ko-verified: 0.35.0
+hasty
+
+성급한 자
+%%%%
+#ko-verified: 0.35.0
+sluggish @genus@
+
+느릿한 @Genus@
+%%%%
+#ko-verified: 0.35.0
+deliberate
+
+신중한 자
+%%%%
+#ko-verified: 0.35.0
+unhurried
+
+서두르지 않는 자
+%%%%
+#ko-verified: 0.35.0
+contemplative
+
+명상하는 자
+%%%%
+#ko-verified: 0.35.0
+epochal
+
+한 시대의 자
+%%%%
+#ko-verified: 0.35.0
+timeless
+
+시간을 초월한 자
+%%%%
+#ko-verified: 0.35.0
+@adj@ aeon
+
+@Adj@ 영겁
+%%%%
+#ko-verified: 0.35.0
+star-crossed
+
+불운한 별의 자
+%%%%
+#ko-verified: 0.35.0
+cursed
+
+저주받은 자
+%%%%
+#ko-verified: 0.35.0
+initiated
+
+입문자
+%%%%
+#ko-verified: 0.35.0
+seer
+
+선지자
+%%%%
+#ko-verified: 0.35.0
+oracle
+
+신탁자
+%%%%
+#ko-verified: 0.35.0
+illuminatus
+
+깨우친 자
+%%%%
+#ko-verified: 0.35.0
+prince of secrets
+
+비밀의 왕자
+%%%%
+#ko-verified: 0.35.0
+omniscient
+
+전지한 자
+%%%%
+#ko-verified: 0.35.0
+conspicuous
+
+눈에 띄는 자
+%%%%
+#ko-verified: 0.35.0
+nocturnal
+
+야행성
+%%%%
+#ko-verified: 0.35.0
+bump in the night
+
+밤의 기척
+%%%%
+#ko-verified: 0.35.0
+thespian
+
+배우
+%%%%
+#ko-verified: 0.35.0
+tenebrous
+
+어둑한 자
+%%%%
+#ko-verified: 0.35.0
+puppetmaster
+
+인형술사
+%%%%
+#ko-verified: 0.35.0
+@walking@ midnight
+
+@Walking@ 한밤
+%%%%
+#ko-verified: 0.35.0
+who hides the stars
+
+별을 가리는 자
+%%%%
+#ko-verified: 0.35.0
+profligate
+
+낭비가
+%%%%
+#ko-verified: 0.35.0
+pauper
+
+빈민
+%%%%
+#ko-verified: 0.35.0
+entrepreneur
+
+사업가
+%%%%
+#ko-verified: 0.35.0
+capitalist
+
+자본가
+%%%%
+#ko-verified: 0.35.0
+rich
+
+부자
+%%%%
+#ko-verified: 0.35.0
+opulent
+
+대부호
+%%%%
+#ko-verified: 0.35.0
+tycoon
+
+거물
+%%%%
+#ko-verified: 0.35.0
+plutocrat
+
+금권가
+%%%%
+#ko-verified: 0.35.0
+unspoiled
+
+오염되지 않은 자
+%%%%
+#ko-verified: 0.35.0
+@adj@ mishap
+
+@Adj@ 사고
+%%%%
+#ko-verified: 0.35.0
+@adj@ disaster
+
+@Adj@ 재난
+%%%%
+#ko-verified: 0.35.0
+eye of the storm
+
+폭풍의 눈
+%%%%
+#ko-verified: 0.35.0
+@adj@ catastrophe
+
+@Adj@ 참사
+%%%%
+#ko-verified: 0.35.0
+@adj@ cataclysm
+
+@Adj@ 대격변
+%%%%
+#ko-verified: 0.35.0
+end of an era
+
+한 시대의 끝
+%%%%
+#ko-verified: 0.35.0
+sleeper
+
+잠든 자
+%%%%
+#ko-verified: 0.35.0
+questioner
+
+묻는 자
+%%%%
+#ko-verified: 0.35.0
+initiate
+
+입문자
+%%%%
+#ko-verified: 0.35.0
+seeker of truth
+
+진리의 구도자
+%%%%
+#ko-verified: 0.35.0
+@walker@ of the path
+
+@Walker@ 길을 걷는 자
+%%%%
+#ko-verified: 0.35.0
+lifter of the veil
+
+장막을 걷는 자
+%%%%
+#ko-verified: 0.35.0
+transcendent
+
+초월자
+%%%%
+#ko-verified: 0.35.0
+drop of water
+
+물 한 방울
+%%%%
+#ko-verified: 0.35.0
+prude
+
+숙맥
+%%%%
+#ko-verified: 0.35.0
+wallflower
+
+벽의 꽃
+%%%%
+#ko-verified: 0.35.0
+party-goer
+
+파티광
+%%%%
+#ko-verified: 0.35.0
+dancer
+
+무희
+%%%%
+#ko-verified: 0.35.0
+impassioned
+
+열정적인 자
+%%%%
+#ko-verified: 0.35.0
+rapturous
+
+황홀한 자
+%%%%
+#ko-verified: 0.35.0
+ecstatic
+
+무아지경
+%%%%
+#ko-verified: 0.35.0
+rhythm of life and death
+
+삶과 죽음의 리듬
+%%%%
+#ko-verified: 0.35.0
+damnatio memoriae
+
+기록 말살
+%%%%
+#ko-verified: 0.35.0
+hazy
+
+흐릿한 자
+%%%%
+#ko-verified: 0.35.0
+@adj@ @child@
+
+@Adj@ @Child@
+%%%%
+#ko-verified: 0.35.0
+storyteller
+
+이야기꾼
+%%%%
+#ko-verified: 0.35.0
+brooding
+
+생각에 잠긴 자
+%%%%
+#ko-verified: 0.35.0
+anamnesiscian
+
+상기술사
+%%%%
+#ko-verified: 0.35.0
+grand scion
+
+위대한 후예
+%%%%
+#ko-verified: 0.35.0
+unforgettable
+
+잊을 수 없는 자
+%%%%
+#ko-verified: 0.35.0
+wooden rat
+
+나무 쥐
+%%%%
+#ko-verified: 0.35.0
+young dog
+
+어린 개
+%%%%
+#ko-verified: 0.35.0
+young crane
+
+어린 학
+%%%%
+#ko-verified: 0.35.0
+young tiger
+
+어린 호랑이
+%%%%
+#ko-verified: 0.35.0
+young dragon
+
+어린 용
+%%%%
+#ko-verified: 0.35.0
+red sash
+
+붉은 띠
+%%%%
+#ko-verified: 0.35.0
+golden sash
+
+황금 띠
+%%%%
+#ko-verified: 0.35.0
+sifu
+
+사부
+%%%%
+#ko-verified: 0.35.0
+extinguished
+
+꺼진 자
+%%%%
+#ko-verified: 0.35.0
+last ember
+
+마지막 불씨
+%%%%
+#ko-verified: 0.35.0
+glowing coal
+
+타오르는 숯
+%%%%
+#ko-verified: 0.35.0
+thurifer
+
+향로잡이
+%%%%
+#ko-verified: 0.35.0
+hearthfire
+
+화롯불
+%%%%
+#ko-verified: 0.35.0
+furnace
+
+용광로
+%%%%
+#ko-verified: 0.35.0
+raging flame
+
+맹렬한 불꽃
+%%%%
+#ko-verified: 0.35.0
+inferno
+
+지옥불
+%%%%

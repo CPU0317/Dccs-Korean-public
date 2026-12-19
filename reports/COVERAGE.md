@@ -2,8 +2,8 @@
 
 > 자동 생성 파일 — `tools/coverage.py`가 만든다. 직접 수정하지 말 것.
 
-- 대상 항목: **11930**개 / 영문 단어 수 **212,392**
-- 완료(ok): **11639** (97.6%) — 단어 기준 97.1%
+- 대상 항목: **12489**개 / 영문 단어 수 **214,646**
+- 완료(ok): **12198** (97.7%) — 단어 기준 97.1%
 - 재번역 필요(stale): 0 / 미번역(missing): 234 / 영문 잔존(untranslated): 57
 
 | 파일 | 항목 | ok | stale | missing | 영문잔존 | 고아 | 미완료 단어 |
@@ -64,10 +64,13 @@
 | strings/messages-travel.txt | 254 | 249 | 0 | 4 | 1 | 0 | 22 |
 | strings/messages-ui.txt | 219 | 208 | 0 | 1 | 10 | 0 | 58 |
 | strings/messages.txt | 216 | 189 | 0 | 5 | 22 | 0 | 133 |
+| strings/nouns-abilities.txt | 134 | 134 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-backgrounds.txt | 25 | 25 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-branches.txt | 51 | 51 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-features.txt | 175 | 175 | 0 | 0 | 0 | 0 | 0 |
+| strings/nouns-godpowers.txt | 89 | 89 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-gods.txt | 29 | 29 | 0 | 0 | 0 | 0 | 0 |
+| strings/nouns-godtitles.txt | 200 | 200 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-itemparts.txt | 207 | 207 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-items.txt | 297 | 294 | 0 | 0 | 3 | 0 | 9 |
 | strings/nouns-misc.txt | 35 | 35 | 0 | 0 | 0 | 0 | 0 |
@@ -77,5 +80,6 @@
 | strings/nouns-species.txt | 4 | 4 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-spells.txt | 413 | 413 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-titles.txt | 127 | 127 | 0 | 0 | 0 | 0 | 0 |
-| strings/ui-screens.txt | 322 | 318 | 0 | 0 | 4 | 0 | 15 |
+| strings/shared-godpowers.txt | 121 | 121 | 0 | 0 | 0 | 0 | 0 |
+| strings/ui-screens.txt | 337 | 333 | 0 | 0 | 4 | 0 | 15 |
 | strings/verbs-combat.txt | 121 | 121 | 0 | 0 | 0 | 0 | 0 |

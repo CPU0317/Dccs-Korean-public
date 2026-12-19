@@ -272,6 +272,58 @@ def mon_status():
     return d
 
 
+def _god_power_strings():
+    text = drop_tag34((SRC / "religion.cc").read_text(encoding="utf-8"))
+    body = func_body(text, "const vector<vector<god_power>> & get_all_god_powers()")
+    out = []
+    for m in re.finditer(r'"((?:[^"\\]|\\.)*)"(?:\s*"((?:[^"\\]|\\.)*)")*', body):
+        lit = "".join(re.findall(r'"((?:[^"\\]|\\.)*)"', m.group(0)))
+        lit = lit.replace('\\"', '"')
+        if lit:
+            out.append(lit)
+    return out
+
+
+def god_power_phrases():
+    """Lowercase god power phrases: "You can {phrase}." (religion.cc)."""
+    d = OrderedDict()
+    for lit in _god_power_strings():
+        if not lit[0].isupper():
+            add(d, lit, "religion.cc god_powers")
+    return d
+
+
+def god_power_sentences():
+    """Whole-sentence god powers, shown in messages and on the god screen."""
+    d = OrderedDict()
+    for k in ("You can {0:noun}.", "You can now {0:noun}.",
+              "You can no longer {0:noun}."):
+        d[k] = (k, "religion.cc god_power::display / describe-god.cc")
+    for lit in _god_power_strings():
+        if lit[0].isupper() and lit not in d:
+            d[lit] = (lit, "religion.cc god_powers")
+    return d
+
+
+def abilities():
+    """Ability names (ability.cc Ability_list), shown on the ability menu."""
+    d = OrderedDict()
+    text = drop_tag34((SRC / "ability.cc").read_text(encoding="utf-8"))
+    for m in re.finditer(r'\{\s*ABIL_[A-Z0-9_]+,\s*"([^"]+)"', text):
+        add(d, m.group(1), "ability.cc Ability_list")
+    return d
+
+
+def god_titles():
+    """Piety rank titles (describe-god.cc divine_title), god screen."""
+    d = OrderedDict()
+    text = drop_tag34((SRC / "describe-god.cc").read_text(encoding="utf-8"))
+    i = text.index("static const char *divine_title[][8]")
+    for lit in re.findall(r'"([^"]+)"', text[i:text.index("};", i)]):
+        add(d, lit, "describe-god.cc divine_title")
+    return d
+
+
 def write(name, d):
     lines = ["# 자동 생성: tools/extract_nouns.py (DCSS 0.35.0 원본 소스)",
              "# 키 = 관사 없는 영문 소문자 명사. 번역은 translations/ko/strings/ 의 같은 파일에 작성."]
@@ -293,12 +345,17 @@ def main():
                      ("nouns-titles.txt", titles), ("nouns-branches.txt", branches),
                      ("nouns-itemparts.txt", item_parts),
                      ("nouns-misc.txt", misc_nouns),
-                     ("nouns-monstatus.txt", mon_status)):
+                     ("nouns-monstatus.txt", mon_status),
+                     ("nouns-godpowers.txt", god_power_phrases),
+                     ("nouns-abilities.txt", abilities),
+                     ("nouns-godtitles.txt", god_titles)):
         d = OrderedDict((k, v) for k, v in fn().items() if k not in seen)
         seen.update(d)
         n = write(name, d)
         total += n
         print(f"{name}: {n}")
+    n = write("shared-godpowers.txt", god_power_sentences())
+    print(f"shared-godpowers.txt: {n}")
     print(f"total {total}")
 
 

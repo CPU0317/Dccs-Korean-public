@@ -85,6 +85,10 @@ static const Catalog *_get_catalog()
             t = Catalog::table::messages;
             ui = true;
         }
+        // DCSS-Korean: text shown both as a message and on a screen
+        // (god powers): loaded into both catalogs.
+        else if (_starts_with(file, "shared"))
+            t = Catalog::table::messages;
         else
             continue;
         if (!_read_file(dir + "/" + file, text))
@@ -94,7 +98,7 @@ static const Catalog *_get_catalog()
         if (!ui)
             _catalog->load(text, t);
         if (ui || t == Catalog::table::nouns
-            || t == Catalog::table::creatures)
+            || t == Catalog::table::creatures || _starts_with(file, "shared"))
             _ui_catalog->load(text, t);
     }
     return _catalog.get();
@@ -223,6 +227,14 @@ static int _visible_columns(const std::string &s)
 // a Korean translation, or the cell unchanged.
 static std::string _localise_cell(const std::string &cell)
 {
+    // a trailing line break stays outside the translated text
+    if (!cell.empty() && (cell.back() == '\n' || cell.back() == ' '))
+    {
+        const size_t e = cell.find_last_not_of(" \n");
+        if (e == std::string::npos)
+            return cell;
+        return _localise_cell(cell.substr(0, e + 1)) + cell.substr(e + 1);
+    }
     // leading colour tags stay in front
     size_t body = 0;
     while (body < cell.size() && cell[body] == '<'

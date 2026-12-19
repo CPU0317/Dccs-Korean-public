@@ -1,0 +1,608 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/shared-godpowers.txt
+%%%%
+#ko-verified: 0.35.0
+You can {0:noun}.
+
+{0} 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You can now {0:noun}.
+
+이제 {0} 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You can no longer {0:noun}.
+
+더 이상 {0} 수 없다.
+%%%%
+#ko-verified: 0.35.0
+Zin will now cleanse your potions of mutation.
+
+이제 진이 당신의 변이 물약을 정화해 준다.
+%%%%
+#ko-verified: 0.35.0
+Zin will no longer cleanse your potions of mutation.
+
+진이 더 이상 당신의 변이 물약을 정화해 주지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Zin will cleanse your potions of mutation.
+
+진이 당신의 변이 물약을 정화해 준다.
+%%%%
+#ko-verified: 0.35.0
+Your summoned allies will not expire while fighting evil.
+
+악과 싸우는 동안에는 소환한 동료가 사라지지 않는다.
+%%%%
+#ko-verified: 0.35.0
+You can now gain power from killing the unholy and evil.
+
+이제 부정한 자와 사악한 자를 죽여 힘을 얻을 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You can no longer gain power from killing the unholy and evil.
+
+더 이상 부정한 자와 사악한 자를 죽여 힘을 얻을 수 없다.
+%%%%
+#ko-verified: 0.35.0
+You can gain power from killing the unholy and evil.
+
+부정한 자와 사악한 자를 죽여 힘을 얻을 수 있다.
+%%%%
+#ko-verified: 0.35.0
+The Shining One may bless your followers whenever you slay foes.
+
+적을 죽일 때마다 빛나는 자가 당신의 추종자를 축복할 수 있다.
+%%%%
+#ko-verified: 0.35.0
+The Shining One will no longer blesses your followers when you slay foes.
+
+적을 죽여도 빛나는 자가 더 이상 당신의 추종자를 축복하지 않는다.
+%%%%
+#ko-verified: 0.35.0
+The Shining One sometimes blesses your followers when you slay foes.
+
+적을 죽이면 빛나는 자가 가끔 당신의 추종자를 축복한다.
+%%%%
+#ko-verified: 0.35.0
+The Shining One will bless your weapon with holy wrath... once.
+
+빛나는 자가 당신의 무기에 신성한 분노를 축복해 준다... 단 한 번.
+%%%%
+#ko-verified: 0.35.0
+The Shining One is no longer ready to bless your weapon.
+
+빛나는 자는 더 이상 당신의 무기를 축복할 준비가 되어 있지 않다.
+%%%%
+#ko-verified: 0.35.0
+Kikubaaqudgha is now protecting you from necromantic miscasts and death curses.
+
+이제 키쿠바쿠드하가 강령술 시전 실패와 죽음의 저주로부터 당신을 보호한다.
+%%%%
+#ko-verified: 0.35.0
+Kikubaaqudgha will no longer protect you from necromantic miscasts or death curses.
+
+키쿠바쿠드하가 더 이상 강령술 시전 실패나 죽음의 저주로부터 당신을 보호하지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Kikubaaqudgha protects you from necromantic miscasts and death curses.
+
+키쿠바쿠드하가 강령술 시전 실패와 죽음의 저주로부터 당신을 보호한다.
+%%%%
+#ko-verified: 0.35.0
+Kikubaaqudgha is now protecting you from unholy torment.
+
+이제 키쿠바쿠드하가 부정한 고문으로부터 당신을 보호한다.
+%%%%
+#ko-verified: 0.35.0
+Kikubaaqudgha will no longer protect you from unholy torment.
+
+키쿠바쿠드하가 더 이상 부정한 고문으로부터 당신을 보호하지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Kikubaaqudgha protects you from unholy torment.
+
+키쿠바쿠드하가 부정한 고문으로부터 당신을 보호한다.
+%%%%
+#ko-verified: 0.35.0
+Kikubaaqudgha will grant you forbidden knowledge or bloody your weapon with pain... once.
+
+키쿠바쿠드하가 금지된 지식을 내리거나 당신의 무기를 고통으로 물들여 준다... 단 한 번.
+%%%%
+#ko-verified: 0.35.0
+Kikubaaqudgha is no longer ready to enhance your necromancy.
+
+키쿠바쿠드하는 더 이상 당신의 강령술을 강화할 준비가 되어 있지 않다.
+%%%%
+#ko-verified: 0.35.0
+Kikubaaqudgha will grant you forbidden knowledge.
+
+키쿠바쿠드하가 금지된 지식을 내려 준다.
+%%%%
+#ko-verified: 0.35.0
+Yredelemnul will now gift you temporary undead servants when you light the torch.
+
+이제 횃불을 밝히면 이레델렘눌이 일시적인 언데드 하수인을 내려 준다.
+%%%%
+#ko-verified: 0.35.0
+Yredelemnul will no longer gift you temporary undead servants when you light the torch.
+
+횃불을 밝혀도 이레델렘눌이 더 이상 언데드 하수인을 내려 주지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Yredelemnul will gift you temporary undead servants when you light the torch.
+
+횃불을 밝히면 이레델렘눌이 일시적인 언데드 하수인을 내려 준다.
+%%%%
+#ko-verified: 0.35.0
+Vehumet is now aiding your destructive spells.
+
+이제 베후멧이 당신의 파괴 주문을 돕는다.
+%%%%
+#ko-verified: 0.35.0
+Vehumet will no longer aid your destructive spells.
+
+베후멧이 더 이상 당신의 파괴 주문을 돕지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Vehumet aids your destructive spells.
+
+베후멧이 당신의 파괴 주문을 돕는다.
+%%%%
+#ko-verified: 0.35.0
+Vehumet is now extending the range of your destructive spells.
+
+이제 베후멧이 당신의 파괴 주문 사거리를 늘려 준다.
+%%%%
+#ko-verified: 0.35.0
+Vehumet will no longer extend the range of your destructive spells.
+
+베후멧이 더 이상 당신의 파괴 주문 사거리를 늘려 주지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Vehumet extends the range of your destructive spells.
+
+베후멧이 당신의 파괴 주문 사거리를 늘려 준다.
+%%%%
+#ko-verified: 0.35.0
+Okawaru requires that you fight alone, and prevents you from gaining allies.
+
+오카와루는 당신이 홀로 싸우기를 요구하며, 동료를 얻지 못하게 한다.
+%%%%
+#ko-verified: 0.35.0
+Okawaru will now gift you throwing weapons as you gain piety.
+
+이제 신앙이 오르면 오카와루가 투척 무기를 내려 준다.
+%%%%
+#ko-verified: 0.35.0
+Okawaru will no longer gift you throwing weapons.
+
+오카와루가 더 이상 투척 무기를 내려 주지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Okawaru will gift you throwing weapons as you gain piety.
+
+신앙이 오르면 오카와루가 투척 무기를 내려 준다.
+%%%%
+#ko-verified: 0.35.0
+Okawaru will grant you a choice of weapons... once.
+
+오카와루가 무기를 고를 기회를 준다... 단 한 번.
+%%%%
+#ko-verified: 0.35.0
+Okawaru is no longer ready to gift you weaponry.
+
+오카와루는 더 이상 무기를 내려 줄 준비가 되어 있지 않다.
+%%%%
+#ko-verified: 0.35.0
+Okawaru will grant you a choice of armour... once.
+
+오카와루가 방어구를 고를 기회를 준다... 단 한 번.
+%%%%
+#ko-verified: 0.35.0
+Okawaru is no longer ready to gift you armour.
+
+오카와루는 더 이상 방어구를 내려 줄 준비가 되어 있지 않다.
+%%%%
+#ko-verified: 0.35.0
+Makhleb will allow you to brand your body with an infernal mark... once.
+
+마클렙이 당신의 몸에 지옥의 낙인을 새기도록 허락한다... 단 한 번.
+%%%%
+#ko-verified: 0.35.0
+Makhleb will no longer allow you to brand your body with an infernal mark.
+
+마클렙은 더 이상 당신의 몸에 지옥의 낙인을 새기도록 허락하지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Sif Muna will now gift you books as you gain piety.
+
+이제 신앙이 오르면 시프 무나가 주문서를 내려 준다.
+%%%%
+#ko-verified: 0.35.0
+Sif Muna will no longer gift you books.
+
+시프 무나가 더 이상 주문서를 내려 주지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Sif Muna will gift you books as you gain piety.
+
+신앙이 오르면 시프 무나가 주문서를 내려 준다.
+%%%%
+#ko-verified: 0.35.0
+Trog will now gift you melee weapons as you gain piety.
+
+이제 신앙이 오르면 트로그가 근접 무기를 내려 준다.
+%%%%
+#ko-verified: 0.35.0
+Trog will no longer gift you weapons.
+
+트로그가 더 이상 무기를 내려 주지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Trog will gift you melee weapons as you gain piety.
+
+신앙이 오르면 트로그가 근접 무기를 내려 준다.
+%%%%
+#ko-verified: 0.35.0
+Nemelex will now gift you decks of power as you gain piety.
+
+이제 신앙이 오르면 네멜렉스가 권능의 카드 더미를 내려 준다.
+%%%%
+#ko-verified: 0.35.0
+Nemelex will no longer gift you decks.
+
+네멜렉스가 더 이상 카드 더미를 내려 주지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Nemelex will gift you decks of power as you gain piety.
+
+신앙이 오르면 네멜렉스가 권능의 카드 더미를 내려 준다.
+%%%%
+#ko-verified: 0.35.0
+Elyvilon prevents you from doing harm to neutral creatures.
+
+엘리빌론은 당신이 중립 생물을 해치지 못하게 한다.
+%%%%
+#ko-verified: 0.35.0
+Lugonu protects you from the effects of unwielding distortion weapons.
+
+루고누가 왜곡 무기를 내려놓을 때의 영향으로부터 당신을 보호한다.
+%%%%
+#ko-verified: 0.35.0
+Lugonu may banish nearby foes when other gods try to punish you.
+
+다른 신이 당신을 벌하려 하면 루고누가 근처의 적을 추방할 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Lugonu will corrupt your weapon with distortion... once.
+
+루고누가 당신의 무기를 왜곡으로 오염시켜 준다... 단 한 번.
+%%%%
+#ko-verified: 0.35.0
+Lugonu is no longer ready to corrupt your weapon.
+
+루고누는 더 이상 당신의 무기를 오염시킬 준비가 되어 있지 않다.
+%%%%
+#ko-verified: 0.35.0
+Beogh will now send orc apostles to challenge you in battle as you gain piety.
+
+이제 신앙이 오르면 베오그가 오크 사도를 보내 당신에게 결투를 청하게 한다.
+%%%%
+#ko-verified: 0.35.0
+Beogh will no longer send orc apostles to challenge you in battle.
+
+베오그가 더 이상 오크 사도를 보내 결투를 청하게 하지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Beogh will send orc apostles to challenge you in battle as you gain piety.
+
+신앙이 오르면 베오그가 오크 사도를 보내 당신에게 결투를 청하게 한다.
+%%%%
+#ko-verified: 0.35.0
+You can recruit apostles that you defeat into your service.
+
+쓰러뜨린 사도를 당신의 휘하로 들일 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Your apostles are sometimes healed when you deal damage.
+
+당신이 피해를 줄 때 가끔 당신의 사도가 치유된다.
+%%%%
+#ko-verified: 0.35.0
+Jiyva is now protecting you from corrosive effects.
+
+이제 지바가 부식 효과로부터 당신을 보호한다.
+%%%%
+#ko-verified: 0.35.0
+Jiyva will no longer protect you from corrosive effects.
+
+지바가 더 이상 부식 효과로부터 당신을 보호하지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Jiyva protects you from corrosive effects.
+
+지바가 부식 효과로부터 당신을 보호한다.
+%%%%
+#ko-verified: 0.35.0
+Jiyva will now mutate your body as you gain piety.
+
+이제 신앙이 오르면 지바가 당신의 몸을 변이시킨다.
+%%%%
+#ko-verified: 0.35.0
+Jiyva will no longer mutate your body.
+
+지바가 더 이상 당신의 몸을 변이시키지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Jiyva will mutate your body as you gain piety.
+
+신앙이 오르면 지바가 당신의 몸을 변이시킨다.
+%%%%
+#ko-verified: 0.35.0
+You may now expel jellies when seriously injured.
+
+이제 심하게 다치면 젤리를 뿜어낼 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You will no longer expel jellies when injured.
+
+더 이상 다쳐도 젤리를 뿜어내지 않는다.
+%%%%
+#ko-verified: 0.35.0
+You may expel jellies when seriously injured.
+
+심하게 다치면 젤리를 뿜어낼 수 있다.
+%%%%
+#ko-verified: 0.35.0
+You can walk through plants and fire through allied plants.
+
+식물 사이로 걸어가고 아군 식물 너머로 쏠 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Cheibriados is now slowing the effects of poison on you.
+
+이제 체이브리아도스가 당신에게 듣는 독의 효과를 늦춰 준다.
+%%%%
+#ko-verified: 0.35.0
+Cheibriados will no longer slow the effects of poison on you.
+
+체이브리아도스가 더 이상 독의 효과를 늦춰 주지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Cheibriados slows the effects of poison on you.
+
+체이브리아도스가 당신에게 듣는 독의 효과를 늦춰 준다.
+%%%%
+#ko-verified: 0.35.0
+Ashenzari warns you of distant threats and treasures.\nAshenzari shows you where magical portals lie.
+
+아셴자리가 멀리 있는 위협과 보물을 알려 준다.
+아셴자리가 마법 관문이 있는 곳을 보여 준다.
+%%%%
+#ko-verified: 0.35.0
+Ashenzari will now identify your possessions.
+
+이제 아셴자리가 당신의 소지품을 감정해 준다.
+%%%%
+#ko-verified: 0.35.0
+Ashenzari will no longer identify your possessions.
+
+아셴자리가 더 이상 당신의 소지품을 감정해 주지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Ashenzari identifies your possessions.
+
+아셴자리가 당신의 소지품을 감정해 준다.
+%%%%
+#ko-verified: 0.35.0
+Ashenzari will now reveal the unseen.
+
+이제 아셴자리가 보이지 않는 것을 드러내 준다.
+%%%%
+#ko-verified: 0.35.0
+Ashenzari will no longer reveal the unseen.
+
+아셴자리가 더 이상 보이지 않는 것을 드러내 주지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Ashenzari reveals the unseen.
+
+아셴자리가 보이지 않는 것을 드러내 준다.
+%%%%
+#ko-verified: 0.35.0
+Ashenzari will now keep your mind clear.
+
+이제 아셴자리가 당신의 정신을 맑게 지켜 준다.
+%%%%
+#ko-verified: 0.35.0
+Ashenzari will no longer keep your mind clear.
+
+아셴자리가 더 이상 당신의 정신을 맑게 지켜 주지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Ashenzari keeps your mind clear.
+
+아셴자리가 당신의 정신을 맑게 지켜 준다.
+%%%%
+#ko-verified: 0.35.0
+Ashenzari will now protect you from the dungeon's malevolent forces.
+
+이제 아셴자리가 던전의 사악한 힘으로부터 당신을 보호한다.
+%%%%
+#ko-verified: 0.35.0
+Ashenzari no longer protects you from the dungeon's malevolent forces.
+
+아셴자리가 더 이상 던전의 사악한 힘으로부터 당신을 보호하지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Ashenzari protects you from the dungeon's malevolent forces.
+
+아셴자리가 던전의 사악한 힘으로부터 당신을 보호한다.
+%%%%
+#ko-verified: 0.35.0
+Ashenzari reveals the structure of the nearby dungeon.
+
+아셴자리가 근처 던전의 구조를 드러내 준다.
+%%%%
+#ko-verified: 0.35.0
+Ashenzari no longer reveals the structure of the nearby dungeon.
+
+아셴자리가 더 이상 근처 던전의 구조를 드러내 주지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Dithmenos quiets all noise in your surroundings.
+
+디스메노스가 주변의 모든 소음을 잠재운다.
+%%%%
+#ko-verified: 0.35.0
+Dithmenos no longer quiets all noise in your surroundings.
+
+디스메노스가 더 이상 주변의 소음을 잠재우지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Your shadow now sometimes tangibly mimics your actions.
+
+이제 당신의 그림자가 가끔 실체를 띠고 당신의 행동을 따라 한다.
+%%%%
+#ko-verified: 0.35.0
+Your shadow no longer tangibly mimics your actions.
+
+당신의 그림자가 더 이상 실체를 띠고 행동을 따라 하지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Your shadow sometimes tangibly mimics your actions.
+
+당신의 그림자가 가끔 실체를 띠고 당신의 행동을 따라 한다.
+%%%%
+#ko-verified: 0.35.0
+Gozag turns your defeated foes' bodies to gold.
+
+고자그가 쓰러뜨린 적의 몸을 금으로 바꾼다.
+%%%%
+#ko-verified: 0.35.0
+Your enemies may become distracted by gold.
+
+적이 금에 정신이 팔릴 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Qazlal grants you and your divine allies immunity to clouds.
+
+카즐랄이 당신과 신성한 동료에게 구름 면역을 내린다.
+%%%%
+#ko-verified: 0.35.0
+You are now surrounded by a storm.
+
+이제 폭풍이 당신을 둘러싼다.
+%%%%
+#ko-verified: 0.35.0
+Your storm dissipates completely.
+
+당신의 폭풍이 완전히 흩어졌다.
+%%%%
+#ko-verified: 0.35.0
+You are surrounded by a storm.
+
+폭풍이 당신을 둘러싸고 있다.
+%%%%
+#ko-verified: 0.35.0
+The storm surrounding you is now powerful enough to repel missiles.
+
+이제 당신을 둘러싼 폭풍이 투사체를 튕겨 낼 만큼 강하다.
+%%%%
+#ko-verified: 0.35.0
+The storm surrounding you is now too weak to repel missiles.
+
+이제 당신을 둘러싼 폭풍이 너무 약해 투사체를 튕겨 내지 못한다.
+%%%%
+#ko-verified: 0.35.0
+The storm surrounding you is powerful enough to repel missiles.
+
+당신을 둘러싼 폭풍이 투사체를 튕겨 낼 만큼 강하다.
+%%%%
+#ko-verified: 0.35.0
+You will now adapt resistances upon receiving elemental damage.
+
+이제 원소 피해를 받으면 저항력이 적응한다.
+%%%%
+#ko-verified: 0.35.0
+You will no longer adapt resistances upon receiving elemental damage.
+
+더 이상 원소 피해를 받아도 저항력이 적응하지 않는다.
+%%%%
+#ko-verified: 0.35.0
+You adapt resistances upon receiving elemental damage.
+
+원소 피해를 받으면 저항력이 적응한다.
+%%%%
+#ko-verified: 0.35.0
+You now exude an aura of power that intimidates your foes.
+
+이제 적을 위협하는 힘의 기운을 내뿜는다.
+%%%%
+#ko-verified: 0.35.0
+You no longer exude an aura of power that intimidates your foes.
+
+더 이상 적을 위협하는 힘의 기운을 내뿜지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Your aura of power can now strike those that harm you.
+
+이제 당신의 힘의 기운이 당신을 해치는 자를 칠 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Your aura of power no longer strikes those that harm you.
+
+당신의 힘의 기운이 더 이상 당신을 해치는 자를 치지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Your aura of power can strike those that harm you.
+
+당신의 힘의 기운이 당신을 해치는 자를 칠 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Uskayaw will force your foes to helplessly watch your dance.
+
+우스카야우가 적이 꼼짝 못 하고 당신의 춤을 지켜보게 한다.
+%%%%
+#ko-verified: 0.35.0
+Uskayaw will no longer force your foes to helplessly watch your dance.
+
+우스카야우가 더 이상 적이 당신의 춤을 지켜보게 하지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Uskayaw will force your foes to share their pain.
+
+우스카야우가 적들이 고통을 나누게 한다.
+%%%%
+#ko-verified: 0.35.0
+Uskayaw will no longer force your foes to share their pain.
+
+우스카야우가 더 이상 적들이 고통을 나누게 하지 않는다.
+%%%%
+#ko-verified: 0.35.0
+Your ancestor manifests to aid you.
+
+조상이 나타나 당신을 돕는다.
+%%%%
+#ko-verified: 0.35.0
+You now drain nearby creatures when transferring your ancestor.
+
+이제 조상을 옮길 때 근처 생물의 생명력을 흡수한다.
+%%%%
+#ko-verified: 0.35.0
+You no longer drain nearby creatures when transferring your ancestor.
+
+더 이상 조상을 옮길 때 근처 생물의 생명력을 흡수하지 않는다.
+%%%%
+#ko-verified: 0.35.0
+You drain nearby creatures when transferring your ancestor.
+
+조상을 옮길 때 근처 생물의 생명력을 흡수한다.
+%%%%
+#ko-verified: 0.35.0
+You are resistant to fire.
+
+화염에 저항력이 있다.
+%%%%

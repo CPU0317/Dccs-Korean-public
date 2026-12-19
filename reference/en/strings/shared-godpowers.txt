@@ -1,0 +1,608 @@
+# 자동 생성: tools/extract_nouns.py (DCSS 0.35.0 원본 소스)
+# 키 = 관사 없는 영문 소문자 명사. 번역은 translations/ko/strings/ 의 같은 파일에 작성.
+%%%%
+# religion.cc god_power::display / describe-god.cc
+You can {0:noun}.
+
+You can {0:noun}.
+%%%%
+# religion.cc god_power::display / describe-god.cc
+You can now {0:noun}.
+
+You can now {0:noun}.
+%%%%
+# religion.cc god_power::display / describe-god.cc
+You can no longer {0:noun}.
+
+You can no longer {0:noun}.
+%%%%
+# religion.cc god_powers
+Zin will now cleanse your potions of mutation.
+
+Zin will now cleanse your potions of mutation.
+%%%%
+# religion.cc god_powers
+Zin will no longer cleanse your potions of mutation.
+
+Zin will no longer cleanse your potions of mutation.
+%%%%
+# religion.cc god_powers
+Zin will cleanse your potions of mutation.
+
+Zin will cleanse your potions of mutation.
+%%%%
+# religion.cc god_powers
+Your summoned allies will not expire while fighting evil.
+
+Your summoned allies will not expire while fighting evil.
+%%%%
+# religion.cc god_powers
+You can now gain power from killing the unholy and evil.
+
+You can now gain power from killing the unholy and evil.
+%%%%
+# religion.cc god_powers
+You can no longer gain power from killing the unholy and evil.
+
+You can no longer gain power from killing the unholy and evil.
+%%%%
+# religion.cc god_powers
+You can gain power from killing the unholy and evil.
+
+You can gain power from killing the unholy and evil.
+%%%%
+# religion.cc god_powers
+The Shining One may bless your followers whenever you slay foes.
+
+The Shining One may bless your followers whenever you slay foes.
+%%%%
+# religion.cc god_powers
+The Shining One will no longer blesses your followers when you slay foes.
+
+The Shining One will no longer blesses your followers when you slay foes.
+%%%%
+# religion.cc god_powers
+The Shining One sometimes blesses your followers when you slay foes.
+
+The Shining One sometimes blesses your followers when you slay foes.
+%%%%
+# religion.cc god_powers
+The Shining One will bless your weapon with holy wrath... once.
+
+The Shining One will bless your weapon with holy wrath... once.
+%%%%
+# religion.cc god_powers
+The Shining One is no longer ready to bless your weapon.
+
+The Shining One is no longer ready to bless your weapon.
+%%%%
+# religion.cc god_powers
+Kikubaaqudgha is now protecting you from necromantic miscasts and death curses.
+
+Kikubaaqudgha is now protecting you from necromantic miscasts and death curses.
+%%%%
+# religion.cc god_powers
+Kikubaaqudgha will no longer protect you from necromantic miscasts or death curses.
+
+Kikubaaqudgha will no longer protect you from necromantic miscasts or death curses.
+%%%%
+# religion.cc god_powers
+Kikubaaqudgha protects you from necromantic miscasts and death curses.
+
+Kikubaaqudgha protects you from necromantic miscasts and death curses.
+%%%%
+# religion.cc god_powers
+Kikubaaqudgha is now protecting you from unholy torment.
+
+Kikubaaqudgha is now protecting you from unholy torment.
+%%%%
+# religion.cc god_powers
+Kikubaaqudgha will no longer protect you from unholy torment.
+
+Kikubaaqudgha will no longer protect you from unholy torment.
+%%%%
+# religion.cc god_powers
+Kikubaaqudgha protects you from unholy torment.
+
+Kikubaaqudgha protects you from unholy torment.
+%%%%
+# religion.cc god_powers
+Kikubaaqudgha will grant you forbidden knowledge or bloody your weapon with pain... once.
+
+Kikubaaqudgha will grant you forbidden knowledge or bloody your weapon with pain... once.
+%%%%
+# religion.cc god_powers
+Kikubaaqudgha is no longer ready to enhance your necromancy.
+
+Kikubaaqudgha is no longer ready to enhance your necromancy.
+%%%%
+# religion.cc god_powers
+Kikubaaqudgha will grant you forbidden knowledge.
+
+Kikubaaqudgha will grant you forbidden knowledge.
+%%%%
+# religion.cc god_powers
+Yredelemnul will now gift you temporary undead servants when you light the torch.
+
+Yredelemnul will now gift you temporary undead servants when you light the torch.
+%%%%
+# religion.cc god_powers
+Yredelemnul will no longer gift you temporary undead servants when you light the torch.
+
+Yredelemnul will no longer gift you temporary undead servants when you light the torch.
+%%%%
+# religion.cc god_powers
+Yredelemnul will gift you temporary undead servants when you light the torch.
+
+Yredelemnul will gift you temporary undead servants when you light the torch.
+%%%%
+# religion.cc god_powers
+Vehumet is now aiding your destructive spells.
+
+Vehumet is now aiding your destructive spells.
+%%%%
+# religion.cc god_powers
+Vehumet will no longer aid your destructive spells.
+
+Vehumet will no longer aid your destructive spells.
+%%%%
+# religion.cc god_powers
+Vehumet aids your destructive spells.
+
+Vehumet aids your destructive spells.
+%%%%
+# religion.cc god_powers
+Vehumet is now extending the range of your destructive spells.
+
+Vehumet is now extending the range of your destructive spells.
+%%%%
+# religion.cc god_powers
+Vehumet will no longer extend the range of your destructive spells.
+
+Vehumet will no longer extend the range of your destructive spells.
+%%%%
+# religion.cc god_powers
+Vehumet extends the range of your destructive spells.
+
+Vehumet extends the range of your destructive spells.
+%%%%
+# religion.cc god_powers
+Okawaru requires that you fight alone, and prevents you from gaining allies.
+
+Okawaru requires that you fight alone, and prevents you from gaining allies.
+%%%%
+# religion.cc god_powers
+Okawaru will now gift you throwing weapons as you gain piety.
+
+Okawaru will now gift you throwing weapons as you gain piety.
+%%%%
+# religion.cc god_powers
+Okawaru will no longer gift you throwing weapons.
+
+Okawaru will no longer gift you throwing weapons.
+%%%%
+# religion.cc god_powers
+Okawaru will gift you throwing weapons as you gain piety.
+
+Okawaru will gift you throwing weapons as you gain piety.
+%%%%
+# religion.cc god_powers
+Okawaru will grant you a choice of weapons... once.
+
+Okawaru will grant you a choice of weapons... once.
+%%%%
+# religion.cc god_powers
+Okawaru is no longer ready to gift you weaponry.
+
+Okawaru is no longer ready to gift you weaponry.
+%%%%
+# religion.cc god_powers
+Okawaru will grant you a choice of armour... once.
+
+Okawaru will grant you a choice of armour... once.
+%%%%
+# religion.cc god_powers
+Okawaru is no longer ready to gift you armour.
+
+Okawaru is no longer ready to gift you armour.
+%%%%
+# religion.cc god_powers
+Makhleb will allow you to brand your body with an infernal mark... once.
+
+Makhleb will allow you to brand your body with an infernal mark... once.
+%%%%
+# religion.cc god_powers
+Makhleb will no longer allow you to brand your body with an infernal mark.
+
+Makhleb will no longer allow you to brand your body with an infernal mark.
+%%%%
+# religion.cc god_powers
+Sif Muna will now gift you books as you gain piety.
+
+Sif Muna will now gift you books as you gain piety.
+%%%%
+# religion.cc god_powers
+Sif Muna will no longer gift you books.
+
+Sif Muna will no longer gift you books.
+%%%%
+# religion.cc god_powers
+Sif Muna will gift you books as you gain piety.
+
+Sif Muna will gift you books as you gain piety.
+%%%%
+# religion.cc god_powers
+Trog will now gift you melee weapons as you gain piety.
+
+Trog will now gift you melee weapons as you gain piety.
+%%%%
+# religion.cc god_powers
+Trog will no longer gift you weapons.
+
+Trog will no longer gift you weapons.
+%%%%
+# religion.cc god_powers
+Trog will gift you melee weapons as you gain piety.
+
+Trog will gift you melee weapons as you gain piety.
+%%%%
+# religion.cc god_powers
+Nemelex will now gift you decks of power as you gain piety.
+
+Nemelex will now gift you decks of power as you gain piety.
+%%%%
+# religion.cc god_powers
+Nemelex will no longer gift you decks.
+
+Nemelex will no longer gift you decks.
+%%%%
+# religion.cc god_powers
+Nemelex will gift you decks of power as you gain piety.
+
+Nemelex will gift you decks of power as you gain piety.
+%%%%
+# religion.cc god_powers
+Elyvilon prevents you from doing harm to neutral creatures.
+
+Elyvilon prevents you from doing harm to neutral creatures.
+%%%%
+# religion.cc god_powers
+Lugonu protects you from the effects of unwielding distortion weapons.
+
+Lugonu protects you from the effects of unwielding distortion weapons.
+%%%%
+# religion.cc god_powers
+Lugonu may banish nearby foes when other gods try to punish you.
+
+Lugonu may banish nearby foes when other gods try to punish you.
+%%%%
+# religion.cc god_powers
+Lugonu will corrupt your weapon with distortion... once.
+
+Lugonu will corrupt your weapon with distortion... once.
+%%%%
+# religion.cc god_powers
+Lugonu is no longer ready to corrupt your weapon.
+
+Lugonu is no longer ready to corrupt your weapon.
+%%%%
+# religion.cc god_powers
+Beogh will now send orc apostles to challenge you in battle as you gain piety.
+
+Beogh will now send orc apostles to challenge you in battle as you gain piety.
+%%%%
+# religion.cc god_powers
+Beogh will no longer send orc apostles to challenge you in battle.
+
+Beogh will no longer send orc apostles to challenge you in battle.
+%%%%
+# religion.cc god_powers
+Beogh will send orc apostles to challenge you in battle as you gain piety.
+
+Beogh will send orc apostles to challenge you in battle as you gain piety.
+%%%%
+# religion.cc god_powers
+You can recruit apostles that you defeat into your service.
+
+You can recruit apostles that you defeat into your service.
+%%%%
+# religion.cc god_powers
+Your apostles are sometimes healed when you deal damage.
+
+Your apostles are sometimes healed when you deal damage.
+%%%%
+# religion.cc god_powers
+Jiyva is now protecting you from corrosive effects.
+
+Jiyva is now protecting you from corrosive effects.
+%%%%
+# religion.cc god_powers
+Jiyva will no longer protect you from corrosive effects.
+
+Jiyva will no longer protect you from corrosive effects.
+%%%%
+# religion.cc god_powers
+Jiyva protects you from corrosive effects.
+
+Jiyva protects you from corrosive effects.
+%%%%
+# religion.cc god_powers
+Jiyva will now mutate your body as you gain piety.
+
+Jiyva will now mutate your body as you gain piety.
+%%%%
+# religion.cc god_powers
+Jiyva will no longer mutate your body.
+
+Jiyva will no longer mutate your body.
+%%%%
+# religion.cc god_powers
+Jiyva will mutate your body as you gain piety.
+
+Jiyva will mutate your body as you gain piety.
+%%%%
+# religion.cc god_powers
+You may now expel jellies when seriously injured.
+
+You may now expel jellies when seriously injured.
+%%%%
+# religion.cc god_powers
+You will no longer expel jellies when injured.
+
+You will no longer expel jellies when injured.
+%%%%
+# religion.cc god_powers
+You may expel jellies when seriously injured.
+
+You may expel jellies when seriously injured.
+%%%%
+# religion.cc god_powers
+You can walk through plants and fire through allied plants.
+
+You can walk through plants and fire through allied plants.
+%%%%
+# religion.cc god_powers
+Cheibriados is now slowing the effects of poison on you.
+
+Cheibriados is now slowing the effects of poison on you.
+%%%%
+# religion.cc god_powers
+Cheibriados will no longer slow the effects of poison on you.
+
+Cheibriados will no longer slow the effects of poison on you.
+%%%%
+# religion.cc god_powers
+Cheibriados slows the effects of poison on you.
+
+Cheibriados slows the effects of poison on you.
+%%%%
+# religion.cc god_powers
+Ashenzari warns you of distant threats and treasures.\nAshenzari shows you where magical portals lie.
+
+Ashenzari warns you of distant threats and treasures.\nAshenzari shows you where magical portals lie.
+%%%%
+# religion.cc god_powers
+Ashenzari will now identify your possessions.
+
+Ashenzari will now identify your possessions.
+%%%%
+# religion.cc god_powers
+Ashenzari will no longer identify your possessions.
+
+Ashenzari will no longer identify your possessions.
+%%%%
+# religion.cc god_powers
+Ashenzari identifies your possessions.
+
+Ashenzari identifies your possessions.
+%%%%
+# religion.cc god_powers
+Ashenzari will now reveal the unseen.
+
+Ashenzari will now reveal the unseen.
+%%%%
+# religion.cc god_powers
+Ashenzari will no longer reveal the unseen.
+
+Ashenzari will no longer reveal the unseen.
+%%%%
+# religion.cc god_powers
+Ashenzari reveals the unseen.
+
+Ashenzari reveals the unseen.
+%%%%
+# religion.cc god_powers
+Ashenzari will now keep your mind clear.
+
+Ashenzari will now keep your mind clear.
+%%%%
+# religion.cc god_powers
+Ashenzari will no longer keep your mind clear.
+
+Ashenzari will no longer keep your mind clear.
+%%%%
+# religion.cc god_powers
+Ashenzari keeps your mind clear.
+
+Ashenzari keeps your mind clear.
+%%%%
+# religion.cc god_powers
+Ashenzari will now protect you from the dungeon's malevolent forces.
+
+Ashenzari will now protect you from the dungeon's malevolent forces.
+%%%%
+# religion.cc god_powers
+Ashenzari no longer protects you from the dungeon's malevolent forces.
+
+Ashenzari no longer protects you from the dungeon's malevolent forces.
+%%%%
+# religion.cc god_powers
+Ashenzari protects you from the dungeon's malevolent forces.
+
+Ashenzari protects you from the dungeon's malevolent forces.
+%%%%
+# religion.cc god_powers
+Ashenzari reveals the structure of the nearby dungeon.
+
+Ashenzari reveals the structure of the nearby dungeon.
+%%%%
+# religion.cc god_powers
+Ashenzari no longer reveals the structure of the nearby dungeon.
+
+Ashenzari no longer reveals the structure of the nearby dungeon.
+%%%%
+# religion.cc god_powers
+Dithmenos quiets all noise in your surroundings.
+
+Dithmenos quiets all noise in your surroundings.
+%%%%
+# religion.cc god_powers
+Dithmenos no longer quiets all noise in your surroundings.
+
+Dithmenos no longer quiets all noise in your surroundings.
+%%%%
+# religion.cc god_powers
+Your shadow now sometimes tangibly mimics your actions.
+
+Your shadow now sometimes tangibly mimics your actions.
+%%%%
+# religion.cc god_powers
+Your shadow no longer tangibly mimics your actions.
+
+Your shadow no longer tangibly mimics your actions.
+%%%%
+# religion.cc god_powers
+Your shadow sometimes tangibly mimics your actions.
+
+Your shadow sometimes tangibly mimics your actions.
+%%%%
+# religion.cc god_powers
+Gozag turns your defeated foes' bodies to gold.
+
+Gozag turns your defeated foes' bodies to gold.
+%%%%
+# religion.cc god_powers
+Your enemies may become distracted by gold.
+
+Your enemies may become distracted by gold.
+%%%%
+# religion.cc god_powers
+Qazlal grants you and your divine allies immunity to clouds.
+
+Qazlal grants you and your divine allies immunity to clouds.
+%%%%
+# religion.cc god_powers
+You are now surrounded by a storm.
+
+You are now surrounded by a storm.
+%%%%
+# religion.cc god_powers
+Your storm dissipates completely.
+
+Your storm dissipates completely.
+%%%%
+# religion.cc god_powers
+You are surrounded by a storm.
+
+You are surrounded by a storm.
+%%%%
+# religion.cc god_powers
+The storm surrounding you is now powerful enough to repel missiles.
+
+The storm surrounding you is now powerful enough to repel missiles.
+%%%%
+# religion.cc god_powers
+The storm surrounding you is now too weak to repel missiles.
+
+The storm surrounding you is now too weak to repel missiles.
+%%%%
+# religion.cc god_powers
+The storm surrounding you is powerful enough to repel missiles.
+
+The storm surrounding you is powerful enough to repel missiles.
+%%%%
+# religion.cc god_powers
+You will now adapt resistances upon receiving elemental damage.
+
+You will now adapt resistances upon receiving elemental damage.
+%%%%
+# religion.cc god_powers
+You will no longer adapt resistances upon receiving elemental damage.
+
+You will no longer adapt resistances upon receiving elemental damage.
+%%%%
+# religion.cc god_powers
+You adapt resistances upon receiving elemental damage.
+
+You adapt resistances upon receiving elemental damage.
+%%%%
+# religion.cc god_powers
+You now exude an aura of power that intimidates your foes.
+
+You now exude an aura of power that intimidates your foes.
+%%%%
+# religion.cc god_powers
+You no longer exude an aura of power that intimidates your foes.
+
+You no longer exude an aura of power that intimidates your foes.
+%%%%
+# religion.cc god_powers
+Your aura of power can now strike those that harm you.
+
+Your aura of power can now strike those that harm you.
+%%%%
+# religion.cc god_powers
+Your aura of power no longer strikes those that harm you.
+
+Your aura of power no longer strikes those that harm you.
+%%%%
+# religion.cc god_powers
+Your aura of power can strike those that harm you.
+
+Your aura of power can strike those that harm you.
+%%%%
+# religion.cc god_powers
+Uskayaw will force your foes to helplessly watch your dance.
+
+Uskayaw will force your foes to helplessly watch your dance.
+%%%%
+# religion.cc god_powers
+Uskayaw will no longer force your foes to helplessly watch your dance.
+
+Uskayaw will no longer force your foes to helplessly watch your dance.
+%%%%
+# religion.cc god_powers
+Uskayaw will force your foes to share their pain.
+
+Uskayaw will force your foes to share their pain.
+%%%%
+# religion.cc god_powers
+Uskayaw will no longer force your foes to share their pain.
+
+Uskayaw will no longer force your foes to share their pain.
+%%%%
+# religion.cc god_powers
+Your ancestor manifests to aid you.
+
+Your ancestor manifests to aid you.
+%%%%
+# religion.cc god_powers
+You now drain nearby creatures when transferring your ancestor.
+
+You now drain nearby creatures when transferring your ancestor.
+%%%%
+# religion.cc god_powers
+You no longer drain nearby creatures when transferring your ancestor.
+
+You no longer drain nearby creatures when transferring your ancestor.
+%%%%
+# religion.cc god_powers
+You drain nearby creatures when transferring your ancestor.
+
+You drain nearby creatures when transferring your ancestor.
+%%%%
+# religion.cc god_powers
+You are resistant to fire.
+
+You are resistant to fire.
+%%%%

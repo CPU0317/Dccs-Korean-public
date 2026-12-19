@@ -1610,3 +1610,78 @@ Armour{0}(select first with {1}
 
 방어구{0}(첫 항목 선택: {1}
 %%%%
+#ko-verified: 0.35.0
+None
+
+없음
+%%%%
+#ko-verified: 0.35.0
+Piety-
+
+신앙-
+%%%%
+#ko-verified: 0.35.0
+Piety--
+
+신앙--
+%%%%
+#ko-verified: 0.35.0
+Piety---
+
+신앙---
+%%%%
+#ko-verified: 0.35.0
+(Piety-)
+
+(신앙-)
+%%%%
+#ko-verified: 0.35.0
+(Piety--)
+
+(신앙--)
+%%%%
+#ko-verified: 0.35.0
+(Piety---)
+
+(신앙---)
+%%%%
+#ko-verified: 0.35.0
+Saved games:
+
+저장된 게임:
+%%%%
+#ko-verified: 0.35.0
+New Game
+
+새 게임
+%%%%
+#ko-verified: 0.35.0
+{0}, a level {1} {2:noun} {3:noun}
+
+{0}, 레벨 {1} {2} {3}
+%%%%
+#ko-verified: 0.35.0
+{0}, a level {1} {2:noun} {3:noun} of {4:noun}
+
+{0}, 레벨 {1} {2} {3} ({4}의 신도)
+%%%%
+#ko-verified: 0.35.0
+[tab] quick-load last game: {0} the {1:noun} {2:noun}
+
+[tab] 마지막 게임 바로 불러오기: {1} {2} {0}
+%%%%
+#ko-verified: 0.35.0
+{0:noun} [{1}]
+
+{0} [{1}]
+%%%%
+#ko-verified: 0.35.0
+{0} the {1:noun} ({2:noun} {3:noun}){4}Turns: {5}, Time: {6}
+
+{1} {0} ({2} {3}){4}턴: {5}, 시간: {6}
+%%%%
+#ko-verified: 0.35.0
+{0} the {1:noun} ({2:noun} {3:noun})
+
+{1} {0} ({2} {3})
+%%%%

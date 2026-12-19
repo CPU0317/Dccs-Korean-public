@@ -1626,3 +1626,78 @@ Armour{0}(select first with {1}
 
 Armour{0}(select first with {1}
 %%%%
+# src: ability.cc costs / title screen (newgame.cc)
+None
+
+None
+%%%%
+# src: ability.cc costs / title screen (newgame.cc)
+Piety-
+
+Piety-
+%%%%
+# src: ability.cc costs / title screen (newgame.cc)
+Piety--
+
+Piety--
+%%%%
+# src: ability.cc costs / title screen (newgame.cc)
+Piety---
+
+Piety---
+%%%%
+# src: ability.cc costs / title screen (newgame.cc)
+(Piety-)
+
+(Piety-)
+%%%%
+# src: ability.cc costs / title screen (newgame.cc)
+(Piety--)
+
+(Piety--)
+%%%%
+# src: ability.cc costs / title screen (newgame.cc)
+(Piety---)
+
+(Piety---)
+%%%%
+# src: ability.cc costs / title screen (newgame.cc)
+Saved games:
+
+Saved games:
+%%%%
+# src: ability.cc costs / title screen (newgame.cc)
+New Game
+
+New Game
+%%%%
+# src: ability.cc costs / title screen (newgame.cc)
+{0}, a level {1} {2:noun} {3:noun}
+
+{0}, a level {1} {2:noun} {3:noun}
+%%%%
+# src: ability.cc costs / title screen (newgame.cc)
+{0}, a level {1} {2:noun} {3:noun} of {4:noun}
+
+{0}, a level {1} {2:noun} {3:noun} of {4:noun}
+%%%%
+# src: ability.cc costs / title screen (newgame.cc)
+[tab] quick-load last game: {0} the {1:noun} {2:noun}
+
+[tab] quick-load last game: {0} the {1:noun} {2:noun}
+%%%%
+# src: output.cc character overview
+{0:noun} [{1}]
+
+{0:noun} [{1}]
+%%%%
+# src: output.cc character overview
+{0} the {1:noun} ({2:noun} {3:noun}){4}Turns: {5}, Time: {6}
+
+{0} the {1:noun} ({2:noun} {3:noun}){4}Turns: {5}, Time: {6}
+%%%%
+# src: output.cc character overview
+{0} the {1:noun} ({2:noun} {3:noun})
+
+{0} the {1:noun} ({2:noun} {3:noun})
+%%%%

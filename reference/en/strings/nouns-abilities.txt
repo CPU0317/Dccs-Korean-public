@@ -1,0 +1,673 @@
+# 자동 생성: tools/extract_nouns.py (DCSS 0.35.0 원본 소스)
+# 키 = 관사 없는 영문 소문자 명사. 번역은 translations/ko/strings/ 의 같은 파일에 작성.
+%%%%
+# ability.cc Ability_list
+no ability
+
+No ability
+%%%%
+# ability.cc Ability_list
+breathe poison gas
+
+Breathe Poison Gas
+%%%%
+# ability.cc Ability_list
+word of chaos
+
+Word of Chaos
+%%%%
+# ability.cc Ability_list
+shaft self
+
+Shaft Self
+%%%%
+# ability.cc Ability_list
+hop
+
+Hop
+%%%%
+# ability.cc Ability_list
+imbue servitor
+
+Imbue Servitor
+%%%%
+# ability.cc Ability_list
+imprint weapon
+
+Imprint Weapon
+%%%%
+# ability.cc Ability_list
+end transformation
+
+End Transformation
+%%%%
+# ability.cc Ability_list
+invent gizmo
+
+Invent Gizmo
+%%%%
+# ability.cc Ability_list
+cacophony
+
+Cacophony
+%%%%
+# ability.cc Ability_list
+bat swarm
+
+Bat Swarm
+%%%%
+# ability.cc Ability_list
+enkindle
+
+Enkindle
+%%%%
+# ability.cc Ability_list
+jump
+
+Jump
+%%%%
+# ability.cc Ability_list
+watery grave
+
+Watery Grave
+%%%%
+# ability.cc Ability_list
+bestial takedown
+
+Bestial Takedown
+%%%%
+# ability.cc Ability_list
+breathe rust
+
+Breathe Rust
+%%%%
+# ability.cc Ability_list
+evoke blink
+
+Evoke Blink
+%%%%
+# ability.cc Ability_list
+evoke invisibility
+
+Evoke Invisibility
+%%%%
+# ability.cc Ability_list
+evoke damnation
+
+Evoke Damnation
+%%%%
+# ability.cc Ability_list
+evoke the staff of olgreb
+
+Evoke the Staff of Olgreb
+%%%%
+# ability.cc Ability_list
+recite
+
+Recite
+%%%%
+# ability.cc Ability_list
+vitalisation
+
+Vitalisation
+%%%%
+# ability.cc Ability_list
+imprison
+
+Imprison
+%%%%
+# ability.cc Ability_list
+sanctuary
+
+Sanctuary
+%%%%
+# ability.cc Ability_list
+donate gold
+
+Donate Gold
+%%%%
+# ability.cc Ability_list
+divine shield
+
+Divine Shield
+%%%%
+# ability.cc Ability_list
+summon divine warrior
+
+Summon Divine Warrior
+%%%%
+# ability.cc Ability_list
+brand weapon with holy wrath
+
+Brand Weapon With Holy Wrath
+%%%%
+# ability.cc Ability_list
+unearth wretches
+
+Unearth Wretches
+%%%%
+# ability.cc Ability_list
+receive forbidden knowledge
+
+Receive Forbidden Knowledge
+%%%%
+# ability.cc Ability_list
+brand weapon with pain
+
+Brand Weapon With Pain
+%%%%
+# ability.cc Ability_list
+light the black torch
+
+Light the Black Torch
+%%%%
+# ability.cc Ability_list
+recall undead harvest
+
+Recall Undead Harvest
+%%%%
+# ability.cc Ability_list
+bind soul
+
+Bind Soul
+%%%%
+# ability.cc Ability_list
+fathomless shackles
+
+Fathomless Shackles
+%%%%
+# ability.cc Ability_list
+heroism
+
+Heroism
+%%%%
+# ability.cc Ability_list
+finesse
+
+Finesse
+%%%%
+# ability.cc Ability_list
+duel
+
+Duel
+%%%%
+# ability.cc Ability_list
+receive weapon
+
+Receive Weapon
+%%%%
+# ability.cc Ability_list
+receive armour
+
+Receive Armour
+%%%%
+# ability.cc Ability_list
+infernal legion
+
+Infernal Legion
+%%%%
+# ability.cc Ability_list
+brand self #1
+
+Brand Self #1
+%%%%
+# ability.cc Ability_list
+brand self #2
+
+Brand Self #2
+%%%%
+# ability.cc Ability_list
+brand self #3
+
+Brand Self #3
+%%%%
+# ability.cc Ability_list
+vessel of slaughter
+
+Vessel of Slaughter
+%%%%
+# ability.cc Ability_list
+channel magic
+
+Channel Magic
+%%%%
+# ability.cc Ability_list
+forget spell
+
+Forget Spell
+%%%%
+# ability.cc Ability_list
+divine exegesis
+
+Divine Exegesis
+%%%%
+# ability.cc Ability_list
+repeat exegesis
+
+Repeat Exegesis
+%%%%
+# ability.cc Ability_list
+purification
+
+Purification
+%%%%
+# ability.cc Ability_list
+pacify
+
+Pacify
+%%%%
+# ability.cc Ability_list
+heal self
+
+Heal Self
+%%%%
+# ability.cc Ability_list
+divine alms
+
+Divine Alms
+%%%%
+# ability.cc Ability_list
+aura of vigour
+
+Aura of Vigour
+%%%%
+# ability.cc Ability_list
+banish
+
+Banish
+%%%%
+# ability.cc Ability_list
+enter the abyss
+
+Enter the Abyss
+%%%%
+# ability.cc Ability_list
+brand weapon with distortion
+
+Brand Weapon With Distortion
+%%%%
+# ability.cc Ability_list
+draw destruction
+
+Draw Destruction
+%%%%
+# ability.cc Ability_list
+draw escape
+
+Draw Escape
+%%%%
+# ability.cc Ability_list
+draw summoning
+
+Draw Summoning
+%%%%
+# ability.cc Ability_list
+draw stack
+
+Draw Stack
+%%%%
+# ability.cc Ability_list
+triple draw
+
+Triple Draw
+%%%%
+# ability.cc Ability_list
+deal four
+
+Deal Four
+%%%%
+# ability.cc Ability_list
+stack five
+
+Stack Five
+%%%%
+# ability.cc Ability_list
+dismiss apostle #1
+
+Dismiss Apostle #1
+%%%%
+# ability.cc Ability_list
+dismiss apostle #2
+
+Dismiss Apostle #2
+%%%%
+# ability.cc Ability_list
+dismiss apostle #3
+
+Dismiss Apostle #3
+%%%%
+# ability.cc Ability_list
+recall apostles
+
+Recall Apostles
+%%%%
+# ability.cc Ability_list
+recruit apostle
+
+Recruit Apostle
+%%%%
+# ability.cc Ability_list
+blood for blood
+
+Blood for Blood
+%%%%
+# ability.cc Ability_list
+oozemancy
+
+Oozemancy
+%%%%
+# ability.cc Ability_list
+slimify
+
+Slimify
+%%%%
+# ability.cc Ability_list
+wall of briars
+
+Wall of Briars
+%%%%
+# ability.cc Ability_list
+grow ballistomycete
+
+Grow Ballistomycete
+%%%%
+# ability.cc Ability_list
+overgrow
+
+Overgrow
+%%%%
+# ability.cc Ability_list
+grow oklob
+
+Grow Oklob
+%%%%
+# ability.cc Ability_list
+bend time
+
+Bend Time
+%%%%
+# ability.cc Ability_list
+temporal distortion
+
+Temporal Distortion
+%%%%
+# ability.cc Ability_list
+slouch
+
+Slouch
+%%%%
+# ability.cc Ability_list
+step from time
+
+Step From Time
+%%%%
+# ability.cc Ability_list
+ritual of binding
+
+Ritual of Binding
+%%%%
+# ability.cc Ability_list
+shatter the chains
+
+Shatter the Chains
+%%%%
+# ability.cc Ability_list
+shadowslip
+
+Shadowslip
+%%%%
+# ability.cc Ability_list
+aphotic marionette
+
+Aphotic Marionette
+%%%%
+# ability.cc Ability_list
+primordial nightfall
+
+Primordial Nightfall
+%%%%
+# ability.cc Ability_list
+draw out power
+
+Draw Out Power
+%%%%
+# ability.cc Ability_list
+power leap
+
+Power Leap
+%%%%
+# ability.cc Ability_list
+apocalypse
+
+Apocalypse
+%%%%
+# ability.cc Ability_list
+sacrifice purity
+
+Sacrifice Purity
+%%%%
+# ability.cc Ability_list
+sacrifice words
+
+Sacrifice Words
+%%%%
+# ability.cc Ability_list
+sacrifice drink
+
+Sacrifice Drink
+%%%%
+# ability.cc Ability_list
+sacrifice essence
+
+Sacrifice Essence
+%%%%
+# ability.cc Ability_list
+sacrifice health
+
+Sacrifice Health
+%%%%
+# ability.cc Ability_list
+sacrifice stealth
+
+Sacrifice Stealth
+%%%%
+# ability.cc Ability_list
+sacrifice artifice
+
+Sacrifice Artifice
+%%%%
+# ability.cc Ability_list
+sacrifice love
+
+Sacrifice Love
+%%%%
+# ability.cc Ability_list
+sacrifice courage
+
+Sacrifice Courage
+%%%%
+# ability.cc Ability_list
+sacrifice arcana
+
+Sacrifice Arcana
+%%%%
+# ability.cc Ability_list
+sacrifice nimbleness
+
+Sacrifice Nimbleness
+%%%%
+# ability.cc Ability_list
+sacrifice durability
+
+Sacrifice Durability
+%%%%
+# ability.cc Ability_list
+sacrifice a hand
+
+Sacrifice a Hand
+%%%%
+# ability.cc Ability_list
+sacrifice experience
+
+Sacrifice Experience
+%%%%
+# ability.cc Ability_list
+sacrifice skill
+
+Sacrifice Skill
+%%%%
+# ability.cc Ability_list
+sacrifice an eye
+
+Sacrifice an Eye
+%%%%
+# ability.cc Ability_list
+sacrifice resistance
+
+Sacrifice Resistance
+%%%%
+# ability.cc Ability_list
+sacrifice forms
+
+Sacrifice Forms
+%%%%
+# ability.cc Ability_list
+reject sacrifices
+
+Reject Sacrifices
+%%%%
+# ability.cc Ability_list
+purchase blessing
+
+Purchase Blessing
+%%%%
+# ability.cc Ability_list
+call merchant
+
+Call Merchant
+%%%%
+# ability.cc Ability_list
+bribe branch
+
+Bribe Branch
+%%%%
+# ability.cc Ability_list
+elemental force
+
+Elemental Force
+%%%%
+# ability.cc Ability_list
+disaster area
+
+Disaster Area
+%%%%
+# ability.cc Ability_list
+stomp
+
+Stomp
+%%%%
+# ability.cc Ability_list
+line pass
+
+Line Pass
+%%%%
+# ability.cc Ability_list
+grand finale
+
+Grand Finale
+%%%%
+# ability.cc Ability_list
+recall ancestor
+
+Recall Ancestor
+%%%%
+# ability.cc Ability_list
+transference
+
+Transference
+%%%%
+# ability.cc Ability_list
+idealise
+
+Idealise
+%%%%
+# ability.cc Ability_list
+ancestor life: knight
+
+Ancestor Life: Knight
+%%%%
+# ability.cc Ability_list
+ancestor life: elementalist
+
+Ancestor Life: Elementalist
+%%%%
+# ability.cc Ability_list
+ancestor life: hexer
+
+Ancestor Life: Hexer
+%%%%
+# ability.cc Ability_list
+ancestor identity
+
+Ancestor Identity
+%%%%
+# ability.cc Ability_list
+serpent's lash
+
+Serpent's Lash
+%%%%
+# ability.cc Ability_list
+heavenly storm
+
+Heavenly Storm
+%%%%
+# ability.cc Ability_list
+wall jump
+
+Wall Jump
+%%%%
+# ability.cc Ability_list
+fiery armour
+
+Fiery Armour
+%%%%
+# ability.cc Ability_list
+foxfire swarm
+
+Foxfire Swarm
+%%%%
+# ability.cc Ability_list
+rising flame
+
+Rising Flame
+%%%%
+# ability.cc Ability_list
+chaos eisegesis
+
+Chaos Eisegesis
+%%%%
+# ability.cc Ability_list
+renounce religion
+
+Renounce Religion
+%%%%
+# ability.cc Ability_list
+convert to beogh
+
+Convert to Beogh
+%%%%
+# ability.cc Ability_list
+build terrain
+
+Build terrain
+%%%%
+# ability.cc Ability_list
+set terrain to build
+
+Set terrain to build
+%%%%
+# ability.cc Ability_list
+clear terrain to floor
+
+Clear terrain to floor
+%%%%

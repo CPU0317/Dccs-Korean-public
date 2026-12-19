@@ -1,0 +1,672 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/nouns-abilities.txt
+%%%%
+#ko-verified: 0.35.0
+no ability
+
+능력 없음
+%%%%
+#ko-verified: 0.35.0
+breathe poison gas
+
+독가스 내뿜기
+%%%%
+#ko-verified: 0.35.0
+word of chaos
+
+혼돈의 말
+%%%%
+#ko-verified: 0.35.0
+shaft self
+
+스스로 갱도 뚫기
+%%%%
+#ko-verified: 0.35.0
+hop
+
+뛰어오르기
+%%%%
+#ko-verified: 0.35.0
+imbue servitor
+
+하수인 부여
+%%%%
+#ko-verified: 0.35.0
+imprint weapon
+
+무기 각인
+%%%%
+#ko-verified: 0.35.0
+end transformation
+
+변신 끝내기
+%%%%
+#ko-verified: 0.35.0
+invent gizmo
+
+기계 장치 발명
+%%%%
+#ko-verified: 0.35.0
+cacophony
+
+불협화음
+%%%%
+#ko-verified: 0.35.0
+bat swarm
+
+박쥐 떼
+%%%%
+#ko-verified: 0.35.0
+enkindle
+
+점화
+%%%%
+#ko-verified: 0.35.0
+jump
+
+도약
+%%%%
+#ko-verified: 0.35.0
+watery grave
+
+물의 무덤
+%%%%
+#ko-verified: 0.35.0
+bestial takedown
+
+야수의 일격
+%%%%
+#ko-verified: 0.35.0
+breathe rust
+
+녹 내뿜기
+%%%%
+#ko-verified: 0.35.0
+evoke blink
+
+순간 이동 발동
+%%%%
+#ko-verified: 0.35.0
+evoke invisibility
+
+투명화 발동
+%%%%
+#ko-verified: 0.35.0
+evoke damnation
+
+저주 발동
+%%%%
+#ko-verified: 0.35.0
+evoke the staff of olgreb
+
+올그렙의 지팡이 발동
+%%%%
+#ko-verified: 0.35.0
+recite
+
+낭송
+%%%%
+#ko-verified: 0.35.0
+vitalisation
+
+활력
+%%%%
+#ko-verified: 0.35.0
+imprison
+
+투옥
+%%%%
+#ko-verified: 0.35.0
+sanctuary
+
+성역
+%%%%
+#ko-verified: 0.35.0
+donate gold
+
+금화 헌납
+%%%%
+#ko-verified: 0.35.0
+divine shield
+
+신성한 방패
+%%%%
+#ko-verified: 0.35.0
+summon divine warrior
+
+신성한 전사 소환
+%%%%
+#ko-verified: 0.35.0
+brand weapon with holy wrath
+
+무기에 신성한 분노 부여
+%%%%
+#ko-verified: 0.35.0
+unearth wretches
+
+비참한 자 불러내기
+%%%%
+#ko-verified: 0.35.0
+receive forbidden knowledge
+
+금지된 지식 받기
+%%%%
+#ko-verified: 0.35.0
+brand weapon with pain
+
+무기에 고통 부여
+%%%%
+#ko-verified: 0.35.0
+light the black torch
+
+검은 횃불 밝히기
+%%%%
+#ko-verified: 0.35.0
+recall undead harvest
+
+거둔 언데드 불러들이기
+%%%%
+#ko-verified: 0.35.0
+bind soul
+
+영혼 속박
+%%%%
+#ko-verified: 0.35.0
+fathomless shackles
+
+끝없는 족쇄
+%%%%
+#ko-verified: 0.35.0
+heroism
+
+영웅심
+%%%%
+#ko-verified: 0.35.0
+finesse
+
+기교
+%%%%
+#ko-verified: 0.35.0
+duel
+
+결투
+%%%%
+#ko-verified: 0.35.0
+receive weapon
+
+무기 받기
+%%%%
+#ko-verified: 0.35.0
+receive armour
+
+방어구 받기
+%%%%
+#ko-verified: 0.35.0
+infernal legion
+
+지옥 군단
+%%%%
+#ko-verified: 0.35.0
+brand self #1
+
+자기 낙인 #1
+%%%%
+#ko-verified: 0.35.0
+brand self #2
+
+자기 낙인 #2
+%%%%
+#ko-verified: 0.35.0
+brand self #3
+
+자기 낙인 #3
+%%%%
+#ko-verified: 0.35.0
+vessel of slaughter
+
+살육의 그릇
+%%%%
+#ko-verified: 0.35.0
+channel magic
+
+마력 흡수
+%%%%
+#ko-verified: 0.35.0
+forget spell
+
+주문 잊기
+%%%%
+#ko-verified: 0.35.0
+divine exegesis
+
+신성한 주해
+%%%%
+#ko-verified: 0.35.0
+repeat exegesis
+
+주해 반복
+%%%%
+#ko-verified: 0.35.0
+purification
+
+정화
+%%%%
+#ko-verified: 0.35.0
+pacify
+
+진정
+%%%%
+#ko-verified: 0.35.0
+heal self
+
+자기 치유
+%%%%
+#ko-verified: 0.35.0
+divine alms
+
+신성한 자선
+%%%%
+#ko-verified: 0.35.0
+aura of vigour
+
+활력의 기운
+%%%%
+#ko-verified: 0.35.0
+banish
+
+추방
+%%%%
+#ko-verified: 0.35.0
+enter the abyss
+
+어비스 들어가기
+%%%%
+#ko-verified: 0.35.0
+brand weapon with distortion
+
+무기에 왜곡 부여
+%%%%
+#ko-verified: 0.35.0
+draw destruction
+
+파괴 카드 뽑기
+%%%%
+#ko-verified: 0.35.0
+draw escape
+
+탈출 카드 뽑기
+%%%%
+#ko-verified: 0.35.0
+draw summoning
+
+소환 카드 뽑기
+%%%%
+#ko-verified: 0.35.0
+draw stack
+
+쌓은 카드 뽑기
+%%%%
+#ko-verified: 0.35.0
+triple draw
+
+세 장 뽑기
+%%%%
+#ko-verified: 0.35.0
+deal four
+
+네 장 돌리기
+%%%%
+#ko-verified: 0.35.0
+stack five
+
+다섯 장 쌓기
+%%%%
+#ko-verified: 0.35.0
+dismiss apostle #1
+
+사도 해산 #1
+%%%%
+#ko-verified: 0.35.0
+dismiss apostle #2
+
+사도 해산 #2
+%%%%
+#ko-verified: 0.35.0
+dismiss apostle #3
+
+사도 해산 #3
+%%%%
+#ko-verified: 0.35.0
+recall apostles
+
+사도 불러들이기
+%%%%
+#ko-verified: 0.35.0
+recruit apostle
+
+사도 영입
+%%%%
+#ko-verified: 0.35.0
+blood for blood
+
+피에는 피
+%%%%
+#ko-verified: 0.35.0
+oozemancy
+
+점액술
+%%%%
+#ko-verified: 0.35.0
+slimify
+
+점액화
+%%%%
+#ko-verified: 0.35.0
+wall of briars
+
+가시덤불 벽
+%%%%
+#ko-verified: 0.35.0
+grow ballistomycete
+
+발리스토미세테 키우기
+%%%%
+#ko-verified: 0.35.0
+overgrow
+
+무성하게 하기
+%%%%
+#ko-verified: 0.35.0
+grow oklob
+
+오클롭 키우기
+%%%%
+#ko-verified: 0.35.0
+bend time
+
+시간 굽히기
+%%%%
+#ko-verified: 0.35.0
+temporal distortion
+
+시간 왜곡
+%%%%
+#ko-verified: 0.35.0
+slouch
+
+늘어지기
+%%%%
+#ko-verified: 0.35.0
+step from time
+
+시간에서 벗어나기
+%%%%
+#ko-verified: 0.35.0
+ritual of binding
+
+속박의 의식
+%%%%
+#ko-verified: 0.35.0
+shatter the chains
+
+사슬 끊기
+%%%%
+#ko-verified: 0.35.0
+shadowslip
+
+그림자 빠지기
+%%%%
+#ko-verified: 0.35.0
+aphotic marionette
+
+어둠의 꼭두각시
+%%%%
+#ko-verified: 0.35.0
+primordial nightfall
+
+태초의 밤
+%%%%
+#ko-verified: 0.35.0
+draw out power
+
+힘 끌어내기
+%%%%
+#ko-verified: 0.35.0
+power leap
+
+강력한 도약
+%%%%
+#ko-verified: 0.35.0
+apocalypse
+
+종말
+%%%%
+#ko-verified: 0.35.0
+sacrifice purity
+
+순수 희생
+%%%%
+#ko-verified: 0.35.0
+sacrifice words
+
+말 희생
+%%%%
+#ko-verified: 0.35.0
+sacrifice drink
+
+음료 희생
+%%%%
+#ko-verified: 0.35.0
+sacrifice essence
+
+정수 희생
+%%%%
+#ko-verified: 0.35.0
+sacrifice health
+
+체력 희생
+%%%%
+#ko-verified: 0.35.0
+sacrifice stealth
+
+은신 희생
+%%%%
+#ko-verified: 0.35.0
+sacrifice artifice
+
+마도구 희생
+%%%%
+#ko-verified: 0.35.0
+sacrifice love
+
+사랑 희생
+%%%%
+#ko-verified: 0.35.0
+sacrifice courage
+
+용기 희생
+%%%%
+#ko-verified: 0.35.0
+sacrifice arcana
+
+비전 희생
+%%%%
+#ko-verified: 0.35.0
+sacrifice nimbleness
+
+민첩함 희생
+%%%%
+#ko-verified: 0.35.0
+sacrifice durability
+
+내구 희생
+%%%%
+#ko-verified: 0.35.0
+sacrifice a hand
+
+한 손 희생
+%%%%
+#ko-verified: 0.35.0
+sacrifice experience
+
+경험 희생
+%%%%
+#ko-verified: 0.35.0
+sacrifice skill
+
+기술 희생
+%%%%
+#ko-verified: 0.35.0
+sacrifice an eye
+
+한 눈 희생
+%%%%
+#ko-verified: 0.35.0
+sacrifice resistance
+
+저항 희생
+%%%%
+#ko-verified: 0.35.0
+sacrifice forms
+
+변신 희생
+%%%%
+#ko-verified: 0.35.0
+reject sacrifices
+
+희생 거절
+%%%%
+#ko-verified: 0.35.0
+purchase blessing
+
+축복 구매
+%%%%
+#ko-verified: 0.35.0
+call merchant
+
+상인 부르기
+%%%%
+#ko-verified: 0.35.0
+bribe branch
+
+지역 매수
+%%%%
+#ko-verified: 0.35.0
+elemental force
+
+원소의 힘
+%%%%
+#ko-verified: 0.35.0
+disaster area
+
+재해 지역
+%%%%
+#ko-verified: 0.35.0
+stomp
+
+발 구르기
+%%%%
+#ko-verified: 0.35.0
+line pass
+
+줄 통과
+%%%%
+#ko-verified: 0.35.0
+grand finale
+
+대단원
+%%%%
+#ko-verified: 0.35.0
+recall ancestor
+
+조상 불러들이기
+%%%%
+#ko-verified: 0.35.0
+transference
+
+전이
+%%%%
+#ko-verified: 0.35.0
+idealise
+
+이상화
+%%%%
+#ko-verified: 0.35.0
+ancestor life: knight
+
+조상의 삶: 기사
+%%%%
+#ko-verified: 0.35.0
+ancestor life: elementalist
+
+조상의 삶: 정령술사
+%%%%
+#ko-verified: 0.35.0
+ancestor life: hexer
+
+조상의 삶: 저주술사
+%%%%
+#ko-verified: 0.35.0
+ancestor identity
+
+조상의 정체
+%%%%
+#ko-verified: 0.35.0
+serpent's lash
+
+뱀의 채찍
+%%%%
+#ko-verified: 0.35.0
+heavenly storm
+
+천상의 폭풍
+%%%%
+#ko-verified: 0.35.0
+wall jump
+
+벽 도약
+%%%%
+#ko-verified: 0.35.0
+fiery armour
+
+불꽃 갑옷
+%%%%
+#ko-verified: 0.35.0
+foxfire swarm
+
+여우불 떼
+%%%%
+#ko-verified: 0.35.0
+rising flame
+
+솟구치는 불꽃
+%%%%
+#ko-verified: 0.35.0
+chaos eisegesis
+
+혼돈의 자의 해석
+%%%%
+#ko-verified: 0.35.0
+renounce religion
+
+신앙 포기
+%%%%
+#ko-verified: 0.35.0
+convert to beogh
+
+베오그로 개종
+%%%%
+#ko-verified: 0.35.0
+build terrain
+
+지형 만들기
+%%%%
+#ko-verified: 0.35.0
+set terrain to build
+
+만들 지형 정하기
+%%%%
+#ko-verified: 0.35.0
+clear terrain to floor
+
+지형을 바닥으로 지우기
+%%%%
