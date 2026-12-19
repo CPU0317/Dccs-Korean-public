@@ -169,3 +169,7 @@ database/wpnnoise.txt:_real_song_low-high_tension_
 database/wpnnoise.txt:_real_song_high_tension_
 database/wpnnoise.txt:zonguldrok hat hat of the bear spirit
 database/help.txt:wiz-monster
+strings/messages-player.txt:marshalled monster #{0} {1}
+strings/messages-player.txt:marshalled monster #{0} {1} out of bounds at ({2}, {3})
+strings/messages-player.txt:unmarshalled monster #{0} {1}
+strings/messages-player.txt:unmarshalled monster #{0} {1} out of bounds at ({2}, {3})

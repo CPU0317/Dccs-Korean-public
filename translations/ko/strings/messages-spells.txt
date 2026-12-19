@@ -36,6 +36,11 @@ The haze blurs your vision!
 아지랑이에 시야가 흐려졌다!
 %%%%
 #ko-verified: 0.35.0
+{0} {1} in the rain.
+
+빗속에서 {0:이} 지글거렸다.
+%%%%
+#ko-verified: 0.35.0
 The air resumes its normal movements.
 
 공기가 다시 평소처럼 움직인다.
@@ -74,6 +79,11 @@ You open the lid...
 ...but nothing happens.
 
 ...하지만 아무 일도 일어나지 않았다.
+%%%%
+#ko-verified: 0.35.0
+...and {0} {1} out!
+
+...그리고 {0:이} 튀어나왔다!
 %%%%
 #ko-verified: 0.35.0
 You reach into the sack...
@@ -301,6 +311,16 @@ Stolen life floods into an unseen void!
 {0:이} 걸음을 재촉했다!
 %%%%
 #ko-verified: 0.35.0
+{0} {1} go into a battle-frenzy!
+
+{0} {1:이} 전투 광란에 빠졌다!
+%%%%
+#ko-verified: 0.35.0
+{0} {1} pick up the pace!
+
+{0} {1:이} 걸음을 재촉했다!
+%%%%
+#ko-verified: 0.35.0
 Chaos surges forth from {0} of flesh, awakening new unlife!
 
 {0} 살덩이에서 혼돈이 솟구쳐 새로운 언데드를 깨웠다!
@@ -401,6 +421,11 @@ Send 'em back where they came from!
 왔던 곳으로 돌려보내라!
 %%%%
 #ko-verified: 0.35.0
+{0} {1} frozen{2}
+
+{0:이} 얼어붙었다{2}
+%%%%
+#ko-verified: 0.35.0
 {0} starts stampeding towards {1}.
 
 {0:이} {1}에게 돌진하기 시작했다.
@@ -456,6 +481,11 @@ Terrible wounds open up all over {0} body!
 끔찍한 상처가 {0} 온몸에 벌어졌다!
 %%%%
 #ko-verified: 0.35.0
+A blast of power from the earth{0} strikes {1}!
+
+대지에서 솟은 힘의 폭발이 {1:을} 강타했다!
+%%%%
+#ko-verified: 0.35.0
 Motes of dream dust float from an unseen source.{0}
 
 보이지 않는 곳에서 꿈의 가루가 떠다닌다.{0}
@@ -471,6 +501,16 @@ As motes of dream dust float from an unseen source, {0} falls asleep.
 보이지 않는 곳에서 꿈의 가루가 떠다니자 {0:이} 잠들었다.
 %%%%
 #ko-verified: 0.35.0
+As the sheep sparkle{0} and sway{1}, {2} falls asleep.
+
+양이 반짝이며 몸을 흔들자 {2:이} 잠들었다.
+%%%%
+#ko-verified: 0.35.0
+The dream sheep attempt{0} to lull {1} to sleep.
+
+꿈 양이 {1:을} 재우려 했다.
+%%%%
+#ko-verified: 0.35.0
 A freezing vortex appears out of thin air!
 
 허공에서 얼어붙는 소용돌이가 나타났다!
@@ -484,6 +524,11 @@ A freezing vortex appears out of thin air!
 {0} is compelled to serve!
 
 {0:이} 억지로 섬기게 되었다!
+%%%%
+#ko-verified: 0.35.0
+The water {0} and strikes {1}{2}
+
+물이 솟구쳐 {1:을} 강타했다{2}
 %%%%
 #ko-verified: 0.35.0
 The long-dead rise up around you.
@@ -581,6 +626,11 @@ Your library has no spells.
 서고에 주문이 없다.
 %%%%
 #ko-verified: 0.35.0
+You add the spell{0} {1} to your library.
+
+주문 서고에 {1:을} 추가했다.
+%%%%
+#ko-verified: 0.35.0
 Sorry, the spell '{0}' is gone!
 
 주문 '{0}'이 사라졌다!
@@ -624,6 +674,11 @@ You don't know of any spells!
 You don't know any spells that your servitor could cast!
 
 종복이 시전할 수 있는 주문을 모른다!
+%%%%
+#ko-verified: 0.35.0
+You feel a {0}surge of power{1}
+
+힘이 약간 솟구치는 것이 느껴진다{1}
 %%%%
 #ko-verified: 0.35.0
 You are unable to access your magic!
@@ -891,6 +946,11 @@ Beogh will not strike down an ally of the cause.
 {0:이} 우렁차게 말했다: 이것은 필멸자의 기량을 시험하는 자리다. 너 자신의 힘으로 싸워라!
 %%%%
 #ko-verified: 0.35.0
+You smite {0}{1}
+
+{0:을} 내리쳤다{1}
+%%%%
+#ko-verified: 0.35.0
 You are blasted by holy energy!
 
 신성한 에너지에 강타당했다!
@@ -899,6 +959,11 @@ You are blasted by holy energy!
 {0} is blasted by Zin's holy word!
 
 {0:이} 진의 성스러운 말씀에 강타당했다!
+%%%%
+#ko-verified: 0.35.0
+{0} {1} a Word of immense power!
+
+{0:이} 엄청난 힘이 담긴 말씀을 외쳤다!
 %%%%
 #ko-verified: 0.35.0
 {0} shields you from torment!
@@ -1096,6 +1161,11 @@ You move over the binding sigil and are bound in place!
 {0:이} 결박의 인장 위를 지나다 그 자리에 묶였다!
 %%%%
 #ko-verified: 0.35.0
+{0} shape{1} a spike launcher from a nearby wall.
+
+{0:이} 가까운 벽으로 가시 발사대를 빚어냈다.
+%%%%
+#ko-verified: 0.35.0
 You cannot tap into any power from your present location.
 
 지금 위치에서는 아무 힘도 끌어낼 수 없다.
@@ -1291,6 +1361,11 @@ You are momentarily dazzled by a brilliant light.
 {0:은} 이미 춤추고 있다.
 %%%%
 #ko-verified: 0.35.0
+{0} vibrate{1} crazily for a second.
+
+{0:이} 잠시 미친 듯이 떨렸다.
+%%%%
+#ko-verified: 0.35.0
 {0} forbids you from animating such a foul weapon!
 
 {0:이} 그런 더러운 무기에 생명을 불어넣는 것을 금한다!
@@ -1376,6 +1451,11 @@ You call forth a shade to shield your allies.
 {0:이} 자신을 지킬 그림자를 불러냈다.
 %%%%
 #ko-verified: 0.35.0
+{0} {1} a servant imbued with {2} destructive magic!
+
+{0:이} 파괴 마법이 깃든 하수인을 벼려 냈다!
+%%%%
+#ko-verified: 0.35.0
 {0} appears!
 
 {0:이} 나타났다!
@@ -1439,6 +1519,11 @@ You can't conjure that within a solid object!
 You can't place the prism on a creature.
 
 생물 위에는 프리즘을 놓을 수 없다.
+%%%%
+#ko-verified: 0.35.0
+{0} {1} a prism of {2} energy!
+
+{0:이} 에너지 프리즘을 불러냈다!
 %%%%
 #ko-verified: 0.35.0
 A prism of {0} energy appears from nowhere!
@@ -1531,6 +1616,11 @@ There is not enough space to conjure foxfire!
 여우불을 만들어 낼 공간이 부족하다!
 %%%%
 #ko-verified: 0.35.0
+{0} conjure{1} some {2}!
+
+{0:이} {2:을} 불러냈다!
+%%%%
+#ko-verified: 0.35.0
 Flames leap up around you!
 
 당신 주위로 불꽃이 솟구친다!
@@ -1551,9 +1641,24 @@ Something unseen is already there!
 보이지 않는 무언가가 이미 그곳에 있다!
 %%%%
 #ko-verified: 0.35.0
+{0} send{1} a boulder barrelling forward!
+
+{0:이} 바위를 앞으로 굴려 보냈다!
+%%%%
+#ko-verified: 0.35.0
 You sublimate a sliver of {0} essence and reconstitute it in ice.
 
 {0} 정수 한 조각을 승화시켜 얼음으로 다시 빚었다.
+%%%%
+#ko-verified: 0.35.0
+{0} sculpt{1} a pair of cannons out of ice!
+
+{0:이} 얼음으로 대포 한 쌍을 깎아 냈다!
+%%%%
+#ko-verified: 0.35.0
+{0} sculpt{1} a cannon out of ice!
+
+{0:이} 얼음으로 대포를 깎아 냈다!
 %%%%
 #ko-verified: 0.35.0
 {0} is in the way!
@@ -1646,6 +1751,11 @@ You lack sufficient magical power to recharge your bee.
 벌을 재충전할 마력이 부족하다.
 %%%%
 #ko-verified: 0.35.0
+{0} wind{1} {2} clockwork bee back up and it locks its sights upon {3}!
+
+{0:이} 태엽 벌의 태엽을 다시 감자, 벌이 {3:을} 조준했다!
+%%%%
+#ko-verified: 0.35.0
 {0} clockwork bee locks its sights upon {1}.
 
 {0} 태엽 벌이 {1:을} 겨냥했다.
@@ -1674,6 +1784,11 @@ Something unseen prevents your spell from working!
 A crocodile bursts forth beneath {0} and grabs {1} in its jaws!
 
 {0} 밑에서 크로커다일이 튀어나와 {1:을} 아가리로 물었다!
+%%%%
+#ko-verified: 0.35.0
+{0} dismount{1} {2} crocodile.
+
+{0:이} 악어에서 내렸다.
 %%%%
 #ko-verified: 0.35.0
 Your paragon expends all of its energy in an overwhelming flurry of blows!
@@ -1721,6 +1836,11 @@ Mmmm... tastes like {0}.
 음... {0} 맛이 난다.
 %%%%
 #ko-verified: 0.35.0
+You extract {0}magical energy from the potion.
+
+물약에서 마법 에너지를 더 많이 뽑아냈다.
+%%%%
+#ko-verified: 0.35.0
 {0} finishes brewing potions and dispenses them!
 
 {0:이} 물약 빚기를 마치고 나눠 주었다!
@@ -1736,9 +1856,19 @@ But you're too far away!
 {0:이} 덜그럭거리며 무너졌다.
 %%%%
 #ko-verified: 0.35.0
+{0} construct{1} an explosive harbinger and set it loose.
+
+{0:이} 폭발하는 전령을 만들어 풀어놓았다.
+%%%%
+#ko-verified: 0.35.0
 {0} deploys a bomblet.
 
 {0:이} 소형 폭탄을 내려놓았다.
+%%%%
+#ko-verified: 0.35.0
+{0} command{1} {2} explosives to detonate!
+
+{0:이} 폭발물에 폭발하라고 명령했다!
 %%%%
 #ko-verified: 0.35.0
 You construct a shell of ice in front of yourself.
@@ -1791,6 +1921,26 @@ Cancelling {0} due to HUP.
 HUP 때문에 {0:을} 취소한다.
 %%%%
 #ko-verified: 0.35.0
+You cannot {0} away from {1}!
+
+{1}에게서 멀어질 수 없다!
+%%%%
+#ko-verified: 0.35.0
+You cannot {0} closer to {1}!
+
+{1}에게 더 다가갈 수 없다!
+%%%%
+#ko-verified: 0.35.0
+You can't {0} into that!
+
+그곳으로는 갈 수 없다!
+%%%%
+#ko-verified: 0.35.0
+You can't {0} onto {1}!
+
+{1} 위로는 갈 수 없다!
+%%%%
+#ko-verified: 0.35.0
 Please don't blink into the map border.
 
 지도 경계로는 순간이동하지 마세요.
@@ -1836,6 +1986,11 @@ You charge forward with an electric crackle!
 전기가 지직거리며 앞으로 돌진했다!
 %%%%
 #ko-verified: 0.35.0
+...but somehow remain{0} in the same place.
+
+...하지만 어째서인지 같은 자리에 그대로 있다.
+%%%%
+#ko-verified: 0.35.0
 You feel the Orb interfering with your translocation!
 
 오브가 순간이동을 방해하는 것이 느껴진다!
@@ -1859,6 +2014,11 @@ You feel a distressing malevolence running through your instability!
 You feel strangely unstable.
 
 묘하게 불안정한 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+You feel the power of the Abyss delaying your translocation{0}!
+
+심연의 힘이 전송을 늦추고 룬에서 멀리 빗나가게 하는 것이 느껴진다!
 %%%%
 #ko-verified: 0.35.0
 You feel the Orb delaying your translocation!
@@ -1889,6 +2049,11 @@ HUP 신호로 조종된 순간이동이 중단되어 순간이동을 취소한�
 Even you can't go there right now. Sorry!
 
 당신이라도 지금은 그곳에 갈 수 없다!
+%%%%
+#ko-verified: 0.35.0
+You are hurled through space towards {0} monster{1}!
+
+공간을 가로질러 몬스터들 쪽으로 내던져졌다!
 %%%%
 #ko-verified: 0.35.0
 {0} tunnels through space-time and arrives with you!
@@ -1971,6 +2136,11 @@ You rattle the tambourine.
 {0:이} 중력에 짓눌렸다.
 %%%%
 #ko-verified: 0.35.0
+{0} {1} suddenly forward!
+
+{0:이} 갑자기 앞으로 내던져졌다!
+%%%%
+#ko-verified: 0.35.0
 {0} is attracted toward you.
 
 {0:이} 당신 쪽으로 끌려왔다.
@@ -2034,6 +2204,11 @@ Spell assigned to '{0}'.
 Your memory of {0} unravels.
 
 {0}에 대한 기억이 풀려 사라졌다.
+%%%%
+#ko-verified: 0.35.0
+A great freezing vortex {0}.
+
+거대한 얼음 소용돌이가 나타났다.
 %%%%
 #ko-verified: 0.35.0
 A tree falls to the furious winds!

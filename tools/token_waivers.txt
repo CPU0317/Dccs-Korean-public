@@ -96,3 +96,126 @@ strings/messages-spells.txt:{0} cannot be bound by the sigil due to {1} high mom
 strings/messages-spells.txt:a fragment of {0} soul is dislodged from {1} body.
 strings/messages-spells.txt:{0} constructs a shell of ice in front of {1}.
 strings/messages-spells.txt:{0} forges a skittering defender to stand by {1} side.
+strings/messages-combat.txt:{0} {1} {2} vigour!
+strings/messages-combat.txt:you {0} {1} from behind!
+strings/messages-combat.txt:{0} {1} shatters into small pieces.
+strings/messages-combat.txt:{0} {1} healed.
+strings/messages-combat.txt:{0} {1} life force from {2}{3}
+strings/messages-combat.txt:you feel {0}firmly anchored in space.
+strings/messages-combat.txt:your magic feels {0}tainted.
+strings/messages-combat.txt:{0} {1} yanked forward by the {2}.
+strings/messages-combat.txt:{0} mind{1} blasted{2}
+strings/messages-combat.txt:{0} turn{1} aside {2} attack!
+strings/messages-combat.txt:you sink your fangs into {0} and drink {1} {2}.
+strings/messages-combat.txt:{0} crush{1} {2} against the {3}{4}
+strings/messages-combat.txt:{0} {1} {2} but {3} no damage.
+strings/messages-combat.txt:you spit out {0} as {1} {2} & {3} in your maw!
+strings/messages-combat.txt:your {0} flash{1} viciously!
+strings/messages-combat.txt:you drain {0} {1}.
+strings/messages-combat.txt:{0} {1} {2} last head off!
+strings/messages-combat.txt:{0} {1} one of {2} heads off!
+strings/messages-combat.txt:{0} {1} engulfed in flames{2}
+strings/messages-combat.txt:{0} {1} vitality from {2} injuries!
+strings/messages-combat.txt:{0} {1} engulfed in a cloud of dizzying spores!
+strings/messages-combat.txt:{0} {1} afflicted by dizzying energies!
+strings/messages-combat.txt:{0} {1} skewered by barbed spikes.
+strings/messages-combat.txt:{0} drains {1} {2}.
+strings/messages-combat.txt:{0} {1} engulfed in a cloud of soporific spores!
+strings/messages-combat.txt:{0} {1} struck by {2} {3}.
+strings/messages-combat.txt:{0} riposte{1}.
+strings/messages-combat.txt:{0} {1} held in place!
+strings/messages-combat.txt:{0} {1} {2} ground!
+strings/messages-combat.txt:{0} {1} backwards!
+strings/messages-combat.txt:{0} {1} intact enough to wear.
+strings/messages-combat.txt:you feel {0}drained.
+strings/messages-combat.txt:{0} {1} blasted with magical radiation{2}
+strings/messages-combat.txt:{0} {1} the poison in {2} surroundings!
+strings/messages-combat.txt:{0} blue arc{1} ground{2} harmlessly.
+strings/messages-combat.txt:{0} {1} no magical effects to unravel.
+strings/messages-combat.txt:{0} {1} a mighty blast of ice!
+strings/messages-player.txt:you can no longer {0} {1}!
+strings/messages-player.txt:{0} is forced from your body{1}!
+strings/messages-player.txt:{0} falls away{1}!
+strings/messages-player.txt:your {0} meld{1} into your body.
+strings/messages-player.txt:your {0} unmeld{1} from your body.
+strings/messages-player.txt:your {0} briefly {1} through it before you manage to get a firm grip on it.
+strings/messages-player.txt:your athame gleams mockingly in your nearly-{0} state.
+strings/messages-player.txt:your athame demands its blood price!{0}
+strings/messages-player.txt:your {0} feel{1} oddly empty.
+strings/messages-player.txt:the {0} feel{1} cold and inert.
+strings/messages-player.txt:the {0} throb{1} to your{2} body.
+strings/messages-player.txt:the {0} cannot attune {1} to your{2} body.
+strings/messages-player.txt:you feel a {0}surge of divine interest.
+strings/messages-player.txt:{0} slides away as you move {1} it!
+strings/messages-player.txt:you {0} the toxic bog.
+strings/messages-player.txt:you {0} the {1} water.
+strings/messages-player.txt:you are {0}confused.
+strings/messages-player.txt:you are {0}poisoned.
+strings/messages-player.txt:you feel {0}sick.
+strings/messages-player.txt:you are even more covered in {0}liquid fire!
+strings/messages-player.txt:you are covered in {0}liquid fire! move or burn!
+strings/messages-player.txt:you feel {0} buoyant.
+strings/messages-player.txt:your boots keep you from {0}.
+strings/messages-player.txt:you feel {0}agile all of a sudden.
+strings/messages-player.txt:{0}raining target {1}.{2} for {3} reached!
+strings/messages-player.txt:you have finished your manual of {0} and {1}toss it away.
+strings/messages-player.txt:clearing the {0}skill training target for {1}.
+strings/messages-player.txt:setting a {0}skill training target for {1} at {2}.{3}.
+strings/messages-player.txt:you hear {0} splatter{1}.
+strings/messages-player.txt:the walls disappear{0}!
+strings/messages-player.txt:{0} spike launcher falls apart as {1} grow{2} too distant to maintain it.
+strings/messages-player.txt:{0} right now would cause you to {1}!
+strings/messages-player.txt:{0} right now would shatter {1}!
+strings/messages-spells.txt:{0} {1} in the rain.
+strings/messages-spells.txt:...and {0} {1} out!
+strings/messages-spells.txt:{0} {1} frozen{2}
+strings/messages-spells.txt:a blast of power from the earth{0} strikes {1}!
+strings/messages-spells.txt:as the sheep sparkle{0} and sway{1}, {2} falls asleep.
+strings/messages-spells.txt:the dream sheep attempt{0} to lull {1} to sleep.
+strings/messages-spells.txt:the water {0} and strikes {1}{2}
+strings/messages-spells.txt:you add the spell{0} {1} to your library.
+strings/messages-spells.txt:you feel a {0}surge of power{1}
+strings/messages-spells.txt:{0} {1} a word of immense power!
+strings/messages-spells.txt:{0} shape{1} a spike launcher from a nearby wall.
+strings/messages-spells.txt:{0} vibrate{1} crazily for a second.
+strings/messages-spells.txt:{0} {1} a servant imbued with {2} destructive magic!
+strings/messages-spells.txt:{0} {1} a prism of {2} energy!
+strings/messages-spells.txt:{0} conjure{1} some {2}!
+strings/messages-spells.txt:{0} send{1} a boulder barrelling forward!
+strings/messages-spells.txt:{0} sculpt{1} a pair of cannons out of ice!
+strings/messages-spells.txt:{0} sculpt{1} a cannon out of ice!
+strings/messages-spells.txt:{0} wind{1} {2} clockwork bee back up and it locks its sights upon {3}!
+strings/messages-spells.txt:{0} dismount{1} {2} crocodile.
+strings/messages-spells.txt:you extract {0}magical energy from the potion.
+strings/messages-spells.txt:{0} construct{1} an explosive harbinger and set it loose.
+strings/messages-spells.txt:{0} command{1} {2} explosives to detonate!
+strings/messages-spells.txt:you cannot {0} away from {1}!
+strings/messages-spells.txt:you cannot {0} closer to {1}!
+strings/messages-spells.txt:you can't {0} into that!
+strings/messages-spells.txt:you can't {0} onto {1}!
+strings/messages-spells.txt:...but somehow remain{0} in the same place.
+strings/messages-spells.txt:you feel the power of the abyss delaying your translocation{0}!
+strings/messages-spells.txt:you are hurled through space towards {0} monster{1}!
+strings/messages-spells.txt:{0} {1} suddenly forward!
+strings/messages-spells.txt:a great freezing vortex {0}.
+strings/messages-monsters.txt:{0} assumes the form of {1}{2}!
+strings/messages-monsters.txt:you {0}detect the {1} {2}.
+strings/messages-monsters.txt:as {0} {1}, the sound returns.
+strings/messages-monsters.txt:{0} is no longer {1}.
+strings/messages-monsters.txt:you can {0} detect {1}.
+strings/messages-monsters.txt:{0} finishes expelling the {1} from {2} {3}.
+strings/messages-monsters.txt:{0} {1} a mimic!
+strings/messages-monsters.txt:{0} floods into {1} {2}!
+strings/messages-monsters.txt:{0} steals {1} gold piece{2}!
+strings/messages-monsters.txt:you now have {0} gold piece{1}.
+strings/messages-religion.txt:{0} soul {1}.
+strings/messages-religion.txt:{0} swap{1} with {2}!
+strings/messages-religion.txt:you feel {0}protected from {1}.
+strings/messages-religion.txt:you lunge{0} at {1}{2}.
+strings/messages-religion.txt:you offer a {0}prayer to {1}.
+strings/messages-religion.txt:{0} {1} shrouded in protective flame, covering ground quickly, and attacking fiercely!
+strings/messages-religion.txt:you feel{0}guilty.
+strings/messages-religion.txt:you {0} the altar of {1}.
+strings/messages-religion.txt:ashenzari invites you to chain yourself with knowledge{0}.
+strings/messages-travel.txt:{0} {1} the alarm!
+strings/messages.txt:{0} {1} discharges{2}, shocking {3}{4}

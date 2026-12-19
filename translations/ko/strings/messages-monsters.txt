@@ -491,6 +491,11 @@ There is a horrible, sudden wrenching feeling in your soul!
 {0:이} 복제되었다!
 %%%%
 #ko-verified: 0.35.0
+You {0}detect the {1} {2}.
+
+{2:을} 더 이상 감지할 수 없다.
+%%%%
+#ko-verified: 0.35.0
 {0} is no longer in a wild frenzy.
 
 {0:은} 더 이상 광란에 빠져 있지 않다.
@@ -526,6 +531,11 @@ There is a horrible, sudden wrenching feeling in your soul!
 {0}의 소리가 다시 들린다.
 %%%%
 #ko-verified: 0.35.0
+As {0} {1}, the sound returns.
+
+{0:이} 쓰러지자 소리가 돌아왔다.
+%%%%
+#ko-verified: 0.35.0
 {0} no longer looks unusually strong.
 
 {0:은} 더 이상 유난히 강해 보이지 않는다.
@@ -559,6 +569,16 @@ There is a horrible, sudden wrenching feeling in your soul!
 {0} appears from thin air!
 
 {0:이} 허공에서 나타났다!
+%%%%
+#ko-verified: 0.35.0
+{0} is no longer {1}.
+
+{0:은} 더 이상 당신에게 매여 있지 않다.
+%%%%
+#ko-verified: 0.35.0
+You can {0} detect {1}.
+
+{1:을} 감지하는 상태가 바뀌었다.
 %%%%
 #ko-verified: 0.35.0
 {0} stops glowing.
@@ -719,6 +739,11 @@ The zombie hands constricting {0} return to the earth.
 The roots constricting {0} sink back into the ground.
 
 {0:을} 조이던 뿌리가 다시 땅속으로 가라앉았다.
+%%%%
+#ko-verified: 0.35.0
+{0} finishes expelling the {1} from {2} {3}.
+
+{0:이} 몸속의 {1:을} 다 뱉어 냈다.
 %%%%
 #ko-verified: 0.35.0
 {0} stops rolling and uncurls.
@@ -1216,6 +1241,11 @@ Tentacles burst from the starspawn's body!
 {0:이} 추격을 포기했다.
 %%%%
 #ko-verified: 0.35.0
+{0} {1} a mimic!
+
+{0:은} 의태 괴물이다!
+%%%%
+#ko-verified: 0.35.0
 {0} is hit by a flying piece of {1}!
 
 {0:이} 날아온 {1} 조각에 맞았다!
@@ -1386,6 +1416,11 @@ You hear a splashing noise.
 {0:이} 더 오래 부식될 것 같다.
 %%%%
 #ko-verified: 0.35.0
+{0} is splashed with acid{1}
+
+{0:이} 산을 뒤집어썼다{1}
+%%%%
+#ko-verified: 0.35.0
 {0} is warded from harm.
 
 {0:이} 해로움으로부터 보호된다.
@@ -1471,6 +1506,11 @@ The bloodstain on {0} disappears!
 {0:이} 유리처럼 깨지기 쉬워졌다!
 %%%%
 #ko-verified: 0.35.0
+{0} floods into {1} {2}!
+
+{0:이} {1} 몸속으로 밀려들었다!
+%%%%
+#ko-verified: 0.35.0
 Your spectral weapon shares its damage with you!
 
 유령 무기가 받은 피해를 당신과 나눴다!
@@ -1504,6 +1544,16 @@ As {0} mount dies, {1} plunges down into {2}!
 {0} blaze of memory is extinguished!
 
 {0} 기억의 불꽃이 꺼졌다!
+%%%%
+#ko-verified: 0.35.0
+{0} steals {1} gold piece{2}!
+
+{0:이} 금화 {1}개를 훔쳤다!
+%%%%
+#ko-verified: 0.35.0
+You now have {0} gold piece{1}.
+
+이제 금화 {0}개를 가지고 있다.
 %%%%
 #ko-verified: 0.35.0
 {0} steals {1} of {2}!

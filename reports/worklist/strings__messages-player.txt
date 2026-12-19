@@ -1,37 +1,13 @@
 missing	You stop {0} your {1}.
 missing	You start {0} your {1}.
 missing	You finish {0} {1}.
-missing	You can no longer {0} {1}!
-missing	{0} is forced from your body{1}!
-missing	{0} falls away{1}!
 missing	You feel {0}.
 missing	You are stricken with the {0}{1}.
-missing	Your {0} meld{1} into your body.
-missing	Your {0} unmeld{1} from your body.
-missing	Your {0} briefly {1} through it before you manage to get a firm grip on it.
-missing	Your athame gleams mockingly in your nearly-{0} state.
-missing	Your athame demands its blood price!{0}
-missing	Your {0} feel{1} oddly empty.
-missing	The {0} feel{1} cold and inert.
-missing	The {0} throb{1} to your{2} body.
-missing	The {0} cannot attune {1} to your{2} body.
-missing	You feel a {0}surge of divine interest.
 missing	You turn to {0}{1}.
 missing	Your {0} attune{1} to your body, and you begin to {2}.
-missing	{0} slides away as you move {1} it!
-missing	There is no room for {0} to move out of your way! (Try telling them to retreat with <w>{1}r</w> instead.)
-missing	You {0} the toxic bog.
-missing	You {0} the {1} water.
 missing	You learn {0} {1}{2}.
 missing	Your attack delay is about {0}{1}{2}.
-missing	You are {0}confused.
-missing	You are {0}poisoned.
-missing	You feel {0}sick.
-missing	You are even more covered in {0}liquid fire!
-missing	You are covered in {0}liquid fire! Move or burn!
 missing	The liquid fire burns you{0}{1}
-missing	You feel {0} buoyant.
-missing	Your boots keep you from {0}.
 missing	You are splashed with acid{0}{1}
 missing	You {0}
 missing	The {0}{1} flies open!
@@ -42,23 +18,9 @@ missing	You slam the {0}{1} shut with a bang{2}!
 missing	As you close the {0}{1}{2}, it creaks loudly!
 missing	You reach down and close the {0}{1}{2}.
 missing	You close the {0}{1}{2}.
-missing	You feel {0}agile all of a sudden.
 missing	Your {0}{1} skill {2} to level {3}!
 missing	Your {0}{1} skill {2} {3} levels and is now at level {4}!
-missing	{0}raining target {1}.{2} for {3} reached!
-missing	You have finished your manual of {0} and {1}toss it away.
-missing	Clearing the {0}skill training target for {1}.
-missing	Setting a {0}skill training target for {1} at {2}.{3}.
-missing	Marshalled monster #{0} {1}
-missing	Marshalled monster #{0} {1} out of bounds at ({2}, {3})
-missing	Unmarshalled monster #{0} {1}
-missing	Unmarshalled monster #{0} {1} out of bounds at ({2}, {3})
 untranslated	Reading tile_names[{0}] = {1}
 untranslated	Index out of bounds: idx = {0} - 1, size(tile_names) = {1}
-missing	You hear {0} splatter{1}.
-missing	The walls disappear{0}!
 missing	Zin {0} {1} {2}.
-missing	{0} spike launcher falls apart as {1} grow{2} too distant to maintain it.
-missing	{0} right now would cause you to {1}!
-missing	{0} right now would shatter {1}!
 missing	{0} loses {1} in your eye{2}.

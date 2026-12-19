@@ -390,7 +390,8 @@ void Catalog::reindex()
     }
 }
 
-// Backtracking match of literal/hole sequence; holes are non-empty.
+// Backtracking match of literal/hole sequence; holes are non-empty except
+// for glued suffix holes (see may_be_empty).
 bool Catalog::match_from(const Pattern &p, const std::string &s, size_t pos,
                          size_t hole, std::vector<std::string> &caps) const
 {
@@ -398,10 +399,18 @@ bool Catalog::match_from(const Pattern &p, const std::string &s, size_t pos,
         return pos == s.size();
     const std::string &next = p.literals[hole + 1];
     const bool last = hole + 1 == p.holes.size();
+    // DCSS-Korean: a hole glued to the end of a word and followed by a
+    // space or punctuation ("meld{1} into", "riposte{1}.") is an English
+    // verb/plural suffix that the source leaves empty for the player
+    // ("You riposte." / "The orc ripostes."). Only such holes may be empty.
+    const std::string &prev = p.literals[hole];
+    const bool may_be_empty = !prev.empty()
+        && isalpha(static_cast<unsigned char>(prev.back()))
+        && !next.empty() && !isalnum(static_cast<unsigned char>(next[0]));
     if (last)
     {
         // final literal must be a suffix
-        if (s.size() < pos + 1 + next.size())
+        if (s.size() < pos + (may_be_empty ? 0 : 1) + next.size())
             return false;
         if (s.compare(s.size() - next.size(), next.size(), next) != 0)
             return false;
@@ -417,6 +426,8 @@ bool Catalog::match_from(const Pattern &p, const std::string &s, size_t pos,
                                || (next == " " && hole == 0
                                    && p.literals[0].empty());
     std::vector<size_t> cands;
+    if (may_be_empty && s.compare(pos, next.size(), next) == 0)
+        cands.push_back(pos);
     for (size_t at = pos + 1; (at = s.find(next, at)) != std::string::npos;
          ++at)
     {
@@ -555,6 +566,12 @@ std::string Catalog::translate_fragment(const std::string &frag, int depth) cons
     auto n = nouns_.find(lower(frag));
     if (n != nouns_.end())
         return n->second;
+    // DCSS-Korean: the player as a slot value ("you", "your" from
+    // name(DESC_THE) / name(DESC_ITS)).
+    if (frag == "you" || frag == "You")
+        return "당신";
+    if (frag == "your" || frag == "Your")
+        return "당신의";
     // A fragment may itself be a composed phrase ("{0} of {1}").
     std::string r = translate_impl(frag, depth);
     if (r != frag)

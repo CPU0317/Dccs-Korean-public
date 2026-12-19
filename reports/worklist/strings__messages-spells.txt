@@ -1,44 +1,9 @@
-missing	{0} {1} in the rain.
-missing	...and {0} {1} out!
 missing	{0} shreds {1}{2}
-missing	{0} {1} go into a battle-frenzy!
-missing	{0} {1} pick up the pace!
-missing	{0} {1} frozen{2}
-missing	A blast of power from the earth{0} strikes {1}!
-missing	As the sheep sparkle{0} and sway{1}, {2} falls asleep.
-missing	The dream sheep attempt{0} to lull {1} to sleep.
 missing	A freezing vortex appears {0}{1}{2}!
-missing	The water {0} and strikes {1}{2}
 missing	{0} throws {1} {2}!
 missing	{0} unleashes a {1} howl, {2}
 missing	You hear {0}.
-missing	You add the spell{0} {1} to your library.
 missing	This spell is {0} to cast{1}
 missing	You feel {0} {1}
-missing	You feel a {0}surge of power{1}
-missing	You smite {0}{1}
-missing	{0} {1} a Word of immense power!
-missing	{0} shape{1} a spike launcher from a nearby wall.
-missing	{0} vibrate{1} crazily for a second.
-missing	{0} {1} a servant imbued with {2} destructive magic!
-missing	{0} {1} a prism of {2} energy!
-missing	{0} conjure{1} some {2}!
-missing	{0} send{1} a boulder barrelling forward!
-missing	{0} sculpt{1} a pair of cannons out of ice!
-missing	{0} sculpt{1} a cannon out of ice!
-missing	{0} wind{1} {2} clockwork bee back up and it locks its sights upon {3}!
-missing	{0} dismount{1} {2} crocodile.
-missing	You extract {0}magical energy from the potion.
-missing	{0} construct{1} an explosive harbinger and set it loose.
-missing	{0} command{1} {2} explosives to detonate!
-missing	You cannot {0} away from {1}!
-missing	You cannot {0} closer to {1}!
-missing	You can't {0} into that!
-missing	You can't {0} onto {1}!
-missing	...but somehow remain{0} in the same place.
-missing	You feel the power of the Abyss delaying your translocation{0}!
-missing	You are hurled through space towards {0} monster{1}!
 missing	Yoink! You pull the item{0} {1}towards yourself.
 missing	Waves of gravity draw inward{0}{1}.
-missing	{0} {1} suddenly forward!
-missing	A great freezing vortex {0}.

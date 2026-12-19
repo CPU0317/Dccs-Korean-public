@@ -1,0 +1,16 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/database/monflee.txt
+%%%%
+#ko-verified: 0.35.0
+dream sheep flee
+
+w:30
+@The_monster@{이} 겁에 질려 매애 운다.
+
+VISUAL:@The_monster@{이} 공황에 빠진다!
+
+VISUAL:@The_monster@{이} 공황에 빠져 달아나기 시작한다.
+
+VISUAL:겁먹은 @monster@{이} 펄쩍 뛰어 달아난다.
+
+VISUAL:@The_monster@{이} 우르르 달아난다.
+%%%%

@@ -1,9 +1,19 @@
 # DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/messages-combat.txt
 %%%%
 #ko-verified: 0.35.0
+{0} {1} {2} vigour!
+
+{0:이} {2} 활력을 빼앗았다!
+%%%%
+#ko-verified: 0.35.0
 You catch {0} completely off-guard!
 
 {0:을} 완전히 허를 찔렀다!
+%%%%
+#ko-verified: 0.35.0
+You {0} {1} from behind!
+
+{1:을} 뒤에서 덮쳤다!
 %%%%
 #ko-verified: 0.35.0
 You pounce on the unaware {0}!
@@ -69,6 +79,11 @@ You hear a grinding noise.
 The damaged grate falls apart.
 
 부서진 쇠창살이 무너져 내렸다.
+%%%%
+#ko-verified: 0.35.0
+{0} {1} shatters into small pieces.
+
+{1:이} 잘게 산산조각 났다.
 %%%%
 #ko-verified: 0.35.0
 {0} begins to grow on the wall!
@@ -186,6 +201,16 @@ You have difficulty breathing.
 {0} 생명력이 바쳐졌다.
 %%%%
 #ko-verified: 0.35.0
+{0} {1} healed.
+
+{0:이} 치유되었다.
+%%%%
+#ko-verified: 0.35.0
+{0} {1} life force from {2}{3}
+
+{0:이} {2}에게서 생명력을 빨아들였다{3}
+%%%%
+#ko-verified: 0.35.0
 ...but it dissipates before reaching you.
 
 ...하지만 당신에게 닿기 전에 흩어졌다.
@@ -194,6 +219,11 @@ You have difficulty breathing.
 {0} is healed by the life force!
 
 {0:이} 생명력으로 치료되었다!
+%%%%
+#ko-verified: 0.35.0
+You feel life coursing into your body{0}
+
+몸속으로 생명력이 흘러드는 것이 느껴진다{0}
 %%%%
 #ko-verified: 0.35.0
 Your projectile teleports!
@@ -236,6 +266,11 @@ Something tries to affect you, but you {0}.
 무언가가 당신에게 영향을 주려 했지만, {0}.
 %%%%
 #ko-verified: 0.35.0
+Your will lashes out at {0}{1}
+
+당신의 의지가 {0:을} 후려쳤다{1}
+%%%%
+#ko-verified: 0.35.0
 Strange energies course through your body.
 
 이상한 에너지가 온몸을 타고 흐른다.
@@ -266,6 +301,11 @@ You feel a momentary urge to oink.
 잠시 꿀꿀거리고 싶은 충동이 든다.
 %%%%
 #ko-verified: 0.35.0
+You feel {0}firmly anchored in space.
+
+공간에 더욱 단단히 고정된 느낌이 든다.
+%%%%
+#ko-verified: 0.35.0
 Your teleport is interrupted.
 
 순간이동이 중단되었다.
@@ -274,6 +314,11 @@ Your teleport is interrupted.
 You feel yourself grow more vulnerable to poison.
 
 독에 더 취약해진 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+Your magic feels {0}tainted.
+
+마력이 더욱 오염된 느낌이 든다.
 %%%%
 #ko-verified: 0.35.0
 You feel an ill-omen....
@@ -396,6 +441,11 @@ A part of your body evaporates into steam!
 {0:이} 금빛에 한눈을 팔았다.
 %%%%
 #ko-verified: 0.35.0
+{0} {1} yanked forward by the {2}.
+
+{0:이} {2}에 앞으로 끌려갔다.
+%%%%
+#ko-verified: 0.35.0
 {0} absorbs the {1} as it strikes your slime.
 
 {1:이} 당신의 점액에 닿자 {0:이} 그것을 흡수했다.
@@ -406,9 +456,29 @@ The {0} passes through {1}.
 {0:이} {1:을} 통과했다.
 %%%%
 #ko-verified: 0.35.0
+{0} is dispelled{1}
+
+{0:이} 마법이 풀려 흩어졌다{1}
+%%%%
+#ko-verified: 0.35.0
+{0} writhes in agony{1}
+
+{0:이} 고통에 몸부림쳤다{1}
+%%%%
+#ko-verified: 0.35.0
 {0} is cursed with the promise of agony.
 
 {0:이} 고뇌의 약속이 담긴 저주에 걸렸다.
+%%%%
+#ko-verified: 0.35.0
+{0} is blasted smooth{1}
+
+{0:이} 매끈하게 펴져 버렸다{1}
+%%%%
+#ko-verified: 0.35.0
+{0} mind{1} blasted{2}
+
+{0} 정신이 강타당했다{2}
 %%%%
 #ko-verified: 0.35.0
 {0} looks drowsy...
@@ -531,6 +601,11 @@ The grapnel guides your strike.
 갈고리가 공격을 이끌었다.
 %%%%
 #ko-verified: 0.35.0
+{0} turn{1} aside {2} attack!
+
+{0:이} {2} 공격을 받아넘겼다!
+%%%%
+#ko-verified: 0.35.0
 {0} is struck blind by the light.
 
 {0:이} 빛에 눈이 멀었다.
@@ -556,9 +631,19 @@ You knock {0} out of {1} grip!
 {1} 손에서 {0:을} 쳐 냈다!
 %%%%
 #ko-verified: 0.35.0
+You sink your fangs into {0} and drink {1} {2}.
+
+{0}에게 송곳니를 박고 피를 마셨다.
+%%%%
+#ko-verified: 0.35.0
 You sink your fangs into {0} and drain {1} dry!
 
 {0}에게 송곳니를 박아 피를 남김없이 빨아들였다!
+%%%%
+#ko-verified: 0.35.0
+{0} crush{1} {2} against the {3}{4}
+
+{0:이} {2:을} {3}에 짓눌렀다{4}
 %%%%
 #ko-verified: 0.35.0
 {0} begins to glow.
@@ -596,6 +681,11 @@ A bog forms beneath {0}!
 {0} 아래에 늪이 생겼다!
 %%%%
 #ko-verified: 0.35.0
+{0} {1} {2} but {3} no damage.
+
+{0:이} {2:을} 공격했지만 피해를 주지 못했다.
+%%%%
+#ko-verified: 0.35.0
 {0} is engulfed in spores.
 
 {0:이} 포자에 뒤덮였다.
@@ -611,6 +701,11 @@ Your {0} shimmers with wild colours.
 {0:이} 썩었다.
 %%%%
 #ko-verified: 0.35.0
+your slimy shroud breaks as it bends {0} attack away{1}
+
+점액 장막이 {0} 공격을 흘려 내며 부서졌다{1}
+%%%%
+#ko-verified: 0.35.0
 It tastes like {0}.
 
 {0} 맛이 난다.
@@ -619,6 +714,11 @@ It tastes like {0}.
 Spicy!
 
 맵다!
+%%%%
+#ko-verified: 0.35.0
+You spit out {0} as {1} {2} & {3} in your maw!
+
+{0:이} 입속에서 뒤틀리며 변해 버려 뱉어 냈다!
 %%%%
 #ko-verified: 0.35.0
 You revel in your kill!
@@ -651,6 +751,16 @@ You attempt to attack {0}, but flinch away in fear!
 {0:을} 공격하려 했지만, 겁에 질려 움찔 물러섰다!
 %%%%
 #ko-verified: 0.35.0
+Your {0} flash{1} viciously!
+
+당신의 {0:이} 사납게 번쩍였다!
+%%%%
+#ko-verified: 0.35.0
+{0} {1} flashes viciously!
+
+{0} {1:이} 사납게 번쩍였다!
+%%%%
+#ko-verified: 0.35.0
 Your {0} misses {1}.
 
 당신의 {0:이} {1:을} 빗나갔다.
@@ -659,6 +769,11 @@ Your {0} misses {1}.
 You sap {0} willpower!
 
 {0} 의지력을 빼앗았다!
+%%%%
+#ko-verified: 0.35.0
+You drain {0} {1}.
+
+마력을 빼앗았다.
 %%%%
 #ko-verified: 0.35.0
 You feel invigorated.
@@ -686,6 +801,16 @@ The flame cauterises the wound!
 {0:이} 두 개 더 자라났다!
 %%%%
 #ko-verified: 0.35.0
+{0} {1} {2} last head off!
+
+{0:이} {2} 마지막 머리를 베어 냈다!
+%%%%
+#ko-verified: 0.35.0
+{0} {1} one of {2} heads off!
+
+{0:이} {2} 머리 하나를 베어 냈다!
+%%%%
+#ko-verified: 0.35.0
 {0} is burned by acid!
 
 {0:이} 산에 데었다!
@@ -701,9 +826,39 @@ You draw in some of the released energy.
 {0:이} {1}에게 독을 걸었다!
 %%%%
 #ko-verified: 0.35.0
+{0} {1} engulfed in flames{2}
+
+{0:이} 화염에 휩싸였다{2}
+%%%%
+#ko-verified: 0.35.0
+{0} {1} vitality from {2} injuries!
+
+{0:이} {2} 상처에서 활력을 빨아들였다!
+%%%%
+#ko-verified: 0.35.0
+{0} {1} engulfed in a cloud of dizzying spores!
+
+{0:이} 어지럼증을 일으키는 포자 구름에 휩싸였다!
+%%%%
+#ko-verified: 0.35.0
+{0} {1} afflicted by dizzying energies!
+
+{0:이} 어지러운 기운에 사로잡혔다!
+%%%%
+#ko-verified: 0.35.0
+{0} {1} skewered by barbed spikes.
+
+{0:이} 미늘 가시에 꿰뚫렸다.
+%%%%
+#ko-verified: 0.35.0
 Your divine stamina protects you from poison!
 
 신성한 체력이 독으로부터 당신을 지켰다!
+%%%%
+#ko-verified: 0.35.0
+{0} drains {1} {2}.
+
+{0:이} 마력을 빼앗았다.
 %%%%
 #ko-verified: 0.35.0
 A spider bursts forth from the wound!
@@ -724,6 +879,11 @@ Faint brimstone surges around {0}!
 {0} tastes blood and grows stronger!
 
 {0:이} 피 맛을 보고 더 강해졌다!
+%%%%
+#ko-verified: 0.35.0
+{0} {1} engulfed in a cloud of soporific spores!
+
+{0:이} 잠을 부르는 포자 구름에 휩싸였다!
 %%%%
 #ko-verified: 0.35.0
 {0} protects your body from unnatural transformation!
@@ -756,6 +916,11 @@ The eyeballs on your body gaze at {0}.
 몸에 붙은 눈알들이 {0:을} 응시한다.
 %%%%
 #ko-verified: 0.35.0
+Your tendrils lash around {0} {1} and pull it to the ground!
+
+당신의 덩굴손이 {0} {1:을} 휘감아 땅으로 끌어내렸다!
+%%%%
+#ko-verified: 0.35.0
 {0} is struck by your spines.
 
 {0:이} 당신의 가시에 찔렸다.
@@ -766,9 +931,39 @@ The eyeballs on your body gaze at {0}.
 {0:이} 당신의 깃가시에 찔렸다.
 %%%%
 #ko-verified: 0.35.0
+{0} {1} struck by {2} {3}.
+
+{0:이} {2} 가시에 찔렸다.
+%%%%
+#ko-verified: 0.35.0
+{0} is seared by the foul flame within you{1}
+
+{0:이} 당신 안의 더러운 불꽃에 그을렸다{1}
+%%%%
+#ko-verified: 0.35.0
 You emit a cloud of foul miasma!
 
 더러운 독기 구름을 내뿜었다!
+%%%%
+#ko-verified: 0.35.0
+{0} riposte{1}.
+
+{0:이} 반격했다.
+%%%%
+#ko-verified: 0.35.0
+{0} {1} held in place!
+
+{0:이} 그 자리에 붙들렸다!
+%%%%
+#ko-verified: 0.35.0
+{0} {1} {2} ground!
+
+{0:이} 버티고 물러서지 않았다!
+%%%%
+#ko-verified: 0.35.0
+{0} {1} backwards!
+
+{0:이} 뒤로 밀려났다!
 %%%%
 #ko-verified: 0.35.0
 {0} drags {1} backwards!
@@ -794,6 +989,11 @@ Error, exp for monster with no damage: {0}
 You feel a bit more experienced.
 
 경험이 조금 더 쌓인 느낌이다.
+%%%%
+#ko-verified: 0.35.0
+{0} {1} intact enough to wear.
+
+{0:은} 입을 수 있을 만큼 멀쩡하다.
 %%%%
 #ko-verified: 0.35.0
 {0} bone magically twists into {1}.
@@ -1166,6 +1366,11 @@ You are now level {0}!
 이제 {0}레벨이다!
 %%%%
 #ko-verified: 0.35.0
+You feel {0}drained.
+
+기운이 빠져나간 느낌이 든다.
+%%%%
+#ko-verified: 0.35.0
 {0} scurries out from under your cloak.
 
 {0:이} 당신의 망토 밑에서 허둥지둥 빠져나왔다.
@@ -1286,6 +1491,11 @@ You call forth a pillar of damnation!
 저주의 기둥을 불러냈다!
 %%%%
 #ko-verified: 0.35.0
+Lightning arcs from {0} {1}!
+
+{0} {1}에서 번개가 뻗어 나갔다!
+%%%%
+#ko-verified: 0.35.0
 The {0} grounds out.
 
 {0:이} 땅으로 흘러 사라졌다.
@@ -1329,6 +1539,16 @@ You can't deconstruct that!
 The {0} shatters!
 
 {0:이} 산산조각 났다!
+%%%%
+#ko-verified: 0.35.0
+You shatter{0}
+
+몸이 산산이 부서졌다{0}
+%%%%
+#ko-verified: 0.35.0
+{0} shatters{1}
+
+{0:이} 산산이 부서졌다{1}
 %%%%
 #ko-verified: 0.35.0
 A door shatters!
@@ -1381,6 +1601,11 @@ Your fire resistance burns away!
 화염 저항이 타서 없어졌다!
 %%%%
 #ko-verified: 0.35.0
+{0} {1} blasted with magical radiation{2}
+
+{0:이} 마력 방사선에 휩싸였다{2}
+%%%%
+#ko-verified: 0.35.0
 You erupt in a fountain of uncontrolled magic!
 
 통제되지 않는 마력이 당신에게서 분수처럼 터져 나왔다!
@@ -1389,6 +1614,11 @@ You erupt in a fountain of uncontrolled magic!
 {0} erupts in a fountain of uncontrolled magic!
 
 통제되지 않는 마력이 {0}에게서 분수처럼 터져 나왔다!
+%%%%
+#ko-verified: 0.35.0
+{0} seems to burn from within{1}
+
+{0:이} 안에서부터 타오르는 듯하다{1}
 %%%%
 #ko-verified: 0.35.0
 You feel like your blood is boiling!
@@ -1411,9 +1641,24 @@ You are no longer poisoned.
 더 이상 중독 상태가 아니다.
 %%%%
 #ko-verified: 0.35.0
+{0} {1} the poison in {2} surroundings!
+
+{0:이} 주변의 독에 불을 붙였다!
+%%%%
+#ko-verified: 0.35.0
 The air bursts into flame!
 
 공기가 불길로 터져 올랐다!
+%%%%
+#ko-verified: 0.35.0
+You are struck by an arc of lightning{0}
+
+번개 줄기에 맞았다{0}
+%%%%
+#ko-verified: 0.35.0
+{0} is struck by an arc of lightning{1}
+
+{0:이} 번개 줄기에 맞았다{1}
 %%%%
 #ko-verified: 0.35.0
 The lightning grounds out.
@@ -1424,6 +1669,21 @@ The lightning grounds out.
 The air crackles with electrical energy.
 
 공기가 전기 에너지로 지직거린다.
+%%%%
+#ko-verified: 0.35.0
+{0} blue arc{1} ground{2} harmlessly.
+
+푸른 전류가 아무 해 없이 땅으로 흘러들었다.
+%%%%
+#ko-verified: 0.35.0
+You are struck by an electric surge{0}
+
+전류의 급류에 맞았다{0}
+%%%%
+#ko-verified: 0.35.0
+{0} is struck by an electric surge{1}
+
+{0:이} 전류의 급류에 맞았다{1}
 %%%%
 #ko-verified: 0.35.0
 Electricity surges outward!
@@ -1466,6 +1726,11 @@ Your toxic radiance grows in intensity.
 {0:이} 독성 에너지를 내뿜기 시작했다.
 %%%%
 #ko-verified: 0.35.0
+{0} {1} no magical effects to unravel.
+
+{0:은} 풀어낼 마법 효과가 없다.
+%%%%
+#ko-verified: 0.35.0
 Poisonous fumes billow around {0}!
 
 {0} 주위로 독성 연기가 피어올랐다!
@@ -1501,6 +1766,11 @@ You finish channelling your searing ray.
 {0:이} 작열 광선 집중을 마쳤다.
 %%%%
 #ko-verified: 0.35.0
+{0} {1} a mighty blast of ice!
+
+{0:이} 강력한 얼음 폭발을 불러냈다!
+%%%%
+#ko-verified: 0.35.0
 A giggling sprite leaps out and {0}
 
 킥킥대는 요정이 튀어나와 {0}
@@ -1519,6 +1789,16 @@ A cannonade of hail descends around you!
 You erupt in a blast of force!
 
 당신에게서 힘의 폭발이 터져 나왔다!
+%%%%
+#ko-verified: 0.35.0
+You fester in the toxic bog{0}
+
+독성 늪에서 몸이 곪아 든다{0}
+%%%%
+#ko-verified: 0.35.0
+{0} festers in the toxic bog{1}
+
+{0:이} 독성 늪에서 곪아 든다{1}
 %%%%
 #ko-verified: 0.35.0
 There are no walls around you to affect.
@@ -1546,6 +1826,11 @@ Your charge dissipates without a target.
 대상이 없어 전하가 흩어졌다.
 %%%%
 #ko-verified: 0.35.0
+The electricity discharges through {0}{1}
+
+전기가 {0:을} 꿰뚫고 방전되었다{1}
+%%%%
+#ko-verified: 0.35.0
 {0} vaporises and condenses as gold!
 
 {0:이} 증발하더니 금으로 응결했다!
@@ -1569,6 +1854,11 @@ There are no places for you to create a bog.
 You spew toxic sludge!
 
 독성 진흙을 토해 냈다!
+%%%%
+#ko-verified: 0.35.0
+{0} barrels into {1}{2}
+
+{0:이} {1}에게 굴러와 들이받았다{2}
 %%%%
 #ko-verified: 0.35.0
 Your magnetic shrapnel fails to attach to any target and your spell fizzles.

@@ -1,75 +1,17 @@
-missing	{0} {1} {2} vigour!
-missing	You {0} {1} from behind!
-missing	{0} {1} shatters into small pieces.
-missing	{0} {1} healed.
-missing	{0} {1} life force from {2}{3}
-missing	You feel life coursing into your body{0}
 missing	You{0}
-missing	Your will lashes out at {0}{1}
-missing	You feel {0}firmly anchored in space.
-missing	Your magic feels {0}tainted.
 missing	The {0} {1} {2}!
 missing	The {0} {1} {2}{3}{4}{5}
-missing	{0} {1} yanked forward by the {2}.
 missing	The {0} {1} {2}.
-missing	{0} is dispelled{1}
-missing	{0} writhes in agony{1}
-missing	{0} is blasted smooth{1}
-missing	{0} mind{1} blasted{2}
-missing	{0} turn{1} aside {2} attack!
 missing	{0}{1} misses {2}.
-missing	You sink your fangs into {0} and drink {1} {2}.
-missing	{0} crush{1} {2} against the {3}{4}
-missing	{0} {1} {2} but {3} no damage.
 missing	{0} and strikes {1}{2}
-missing	your slimy shroud breaks as it bends {0} attack away{1}
 missing	You devour {0}{1}!
-missing	You spit out {0} as {1} {2} & {3} in your maw!
-missing	Your {0} flash{1} viciously!
-missing	{0} {1} flashes viciously!
 missing	You {0} {1}{2}.
-missing	You drain {0} {1}.
 missing	You{0} miss {1}{2}.
-missing	{0} {1} {2} last head off!
-missing	{0} {1} one of {2} heads off!
 missing	You {0} {1}{2}{3}{4}{5}{6}
-missing	{0} {1} engulfed in flames{2}
-missing	{0} {1} vitality from {2} injuries!
-missing	{0} {1} engulfed in a cloud of dizzying spores!
-missing	{0} {1} afflicted by dizzying energies!
-missing	{0} {1} skewered by barbed spikes.
-missing	{0} drains {1} {2}.
-missing	{0} {1} engulfed in a cloud of soporific spores!
 missing	You {0}!
-missing	Your tendrils lash around {0} {1} and pull it to the ground!
-missing	{0} {1} struck by {2} {3}.
-missing	{0} is seared by the foul flame within you{1}
-missing	{0} riposte{1}.
-missing	{0} {1} held in place!
-missing	{0} {1} {2} ground!
-missing	{0} {1} backwards!
-missing	{0} {1} intact enough to wear.
 missing	You {0} {1}!
-missing	You feel {0}drained.
 missing	The {0}{1} misses {2}.
 missing	The {0} {1} {2}{3} but does no damage.
-missing	Lightning arcs from {0} {1}!
 missing	You freeze {0}{1}{2}
 missing	{0} and strikes {1}{2}{3}
-missing	You shatter{0}
-missing	{0} shatters{1}
 missing	Flames lash {0}{1}.
-missing	{0} {1} blasted with magical radiation{2}
-missing	{0} seems to burn from within{1}
-missing	{0} {1} the poison in {2} surroundings!
-missing	You are struck by an arc of lightning{0}
-missing	{0} is struck by an arc of lightning{1}
-missing	{0} blue arc{1} ground{2} harmlessly.
-missing	You are struck by an electric surge{0}
-missing	{0} is struck by an electric surge{1}
-missing	{0} {1} no magical effects to unravel.
-missing	{0} {1} a mighty blast of ice!
-missing	You fester in the toxic bog{0}
-missing	{0} festers in the toxic bog{1}
-missing	The electricity discharges through {0}{1}
-missing	{0} barrels into {1}{2}

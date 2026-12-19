@@ -2,5 +2,4 @@ missing	You {0} towards {1}{2}!
 untranslated	swap_features(): No boring squares on level?
 missing	The wall freezes {0}{1}{2}
 missing	The frigid air chills {0}{1}{2}
-missing	{0} {1} the alarm!
 missing	Found {0} {1}.

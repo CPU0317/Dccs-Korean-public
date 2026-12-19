@@ -1,7 +1,6 @@
 missing	{0} {1} constricted{2}{3}
 missing	{0} {1} with {2}{3}
 missing	{0} {1} into {2}{3}
-missing	{0} {1} discharges{2}, shocking {3}{4}
 untranslated	OpenGL error {0}
 untranslated	Mipmap Setup: Disabled because OpenGL version: {0} does not provide glGenerateMipmap.
 untranslated	Mipmap Setup: Disabled because SDL_GL_LoadLibrary failed.

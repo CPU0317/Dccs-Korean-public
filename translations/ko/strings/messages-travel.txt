@@ -856,6 +856,11 @@ You set off the alarm!
 경보를 울렸다!
 %%%%
 #ko-verified: 0.35.0
+{0} {1} the alarm!
+
+{0:이} 경보를 울렸다!
+%%%%
+#ko-verified: 0.35.0
 The alarm trap vibrates slightly, failing to make a sound.
 
 경보 함정이 살짝 떨렸지만 소리는 나지 않았다.

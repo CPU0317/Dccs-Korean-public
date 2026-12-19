@@ -163,6 +163,29 @@ int main()
     EXPECT_EQ(resolve_inline_josa(m.localise_mixed("The orc{이} you{을} 노려본다.")),
               "오크가 당신을 노려본다.");
 
+    // --- the player as a slot value ("you" / "your") ------------------
+    Catalog y;
+    y.load("%%%%\norc\n\n오크\n%%%%\n", Catalog::table::nouns);
+    y.load("%%%%\n{0} {1} healed.\n\n{0:이} 치유되었다.\n"
+           "%%%%\n{0} turn{1} aside {2} attack!\n\n{0:이} {2} 공격을 받아넘겼다!\n%%%%\n");
+    EXPECT_EQ(resolve_inline_josa(y.translate("You are healed.")), "당신이 치유되었다.");
+    EXPECT_EQ(resolve_inline_josa(y.translate("The orc turns aside your attack!")),
+              "오크가 당신의 공격을 받아넘겼다!");
+
+    // --- glued suffix holes may be empty for the player ----------------
+    Catalog e;
+    e.load("%%%%\norc\n\n오크\n%%%%\n", Catalog::table::nouns);
+    e.load("%%%%\n{0} riposte{1}.\n\n{0:이} 반격했다.\n"
+           "%%%%\nYour {0} meld{1} into your body.\n\n당신의 {0:이} 몸에 녹아들었다.\n"
+           "%%%%\n{0} shape{1} a spike launcher from a nearby wall.\n\n"
+           "{0:이} 가까운 벽으로 가시 발사대를 빚어냈다.\n%%%%\n");
+    EXPECT_EQ(resolve_inline_josa(e.translate("You riposte.")), "당신이 반격했다.");
+    EXPECT_EQ(resolve_inline_josa(e.translate("The orc ripostes.")), "오크가 반격했다.");
+    EXPECT_EQ(resolve_inline_josa(e.translate("You shape a spike launcher from a nearby wall.")),
+              "당신이 가까운 벽으로 가시 발사대를 빚어냈다.");
+    // a hole that is not a glued suffix still cannot be empty
+    EXPECT_EQ(e.translate("Your  meld into your body."), "Your  meld into your body.");
+
     std::printf("%d/%d checks passed\n", checks - failures, checks);
     return failures ? 1 : 0;
 }

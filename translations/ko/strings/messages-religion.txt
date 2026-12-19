@@ -191,6 +191,11 @@ The black torch howls with new intensity!
 검은 횃불이 새로운 기세로 울부짖는다!
 %%%%
 #ko-verified: 0.35.0
+{0} soul {1}.
+
+{0} 영혼의 운명이 정해졌다.
+%%%%
+#ko-verified: 0.35.0
 {0} has no more spells that you can make use of!
 
 {0:은} 당신이 쓸 수 있는 주문이 더 없다!
@@ -224,6 +229,11 @@ You step out of the flow of time.
 You return to the normal time flow.
 
 평범한 시간의 흐름으로 돌아왔다.
+%%%%
+#ko-verified: 0.35.0
+Ashenzari invites you to chain yourself with knowledge{0}.
+
+아셴자리가 지식의 사슬로 스스로를 묶으라고 권한다.
 %%%%
 #ko-verified: 0.35.0
 You bind {0} in chains and feel the brush of Ashenzari's sight against your mind.
@@ -386,6 +396,11 @@ You can't bribe {0}.
 {0}에게는 뇌물을 줄 수 없다.
 %%%%
 #ko-verified: 0.35.0
+There is {0} there.
+
+그곳에는 {0:이} 있다.
+%%%%
+#ko-verified: 0.35.0
 Clouds arounds you coalesce and take form!
 
 주위의 구름이 뭉쳐 형체를 이루었다!
@@ -404,6 +419,11 @@ Nature churns violently around you!
 {0} believes you are ready to make a new sacrifice.
 
 {0:은} 당신이 새로운 희생을 할 준비가 되었다고 여긴다.
+%%%%
+#ko-verified: 0.35.0
+Ru asks you to {0}.
+
+루가 희생을 요구한다: {0}.
 %%%%
 #ko-verified: 0.35.0
 {0} indicates that your awakening is complete.
@@ -566,6 +586,11 @@ You cannot occupy {0}.
 {0} 자리에 들어갈 수 없다.
 %%%%
 #ko-verified: 0.35.0
+{0} explodes violently{1}
+
+{0:이} 격렬하게 폭발했다{1}
+%%%%
+#ko-verified: 0.35.0
 You spring back to your original position.
 
 원래 자리로 튀어 돌아왔다.
@@ -589,6 +614,11 @@ It is so.
 {0} is drained by nostalgia.
 
 {0:이} 향수에 젖어 기운이 빠졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} swap{1} with {2}!
+
+{0:이} {2:과} 자리를 맞바꿨다!
 %%%%
 #ko-verified: 0.35.0
 Yes, {0} is definitely a better name.
@@ -876,6 +906,11 @@ Your resistance to physical damage fades away.
 물리 피해 저항이 사라졌다.
 %%%%
 #ko-verified: 0.35.0
+You feel {0}protected from {1}.
+
+{1}에게서 더욱 보호받는 느낌이 든다.
+%%%%
+#ko-verified: 0.35.0
 Your supernatural speed expires.
 
 초자연적인 속도가 끝났다.
@@ -924,6 +959,11 @@ A whirlwind of blades manifests around you!
 A being of your status worships no god.
 
 당신 같은 신분의 존재는 신을 섬기지 않는다.
+%%%%
+#ko-verified: 0.35.0
+You offer a {0}prayer to {1}.
+
+{1}에게 소리 없는 기도를 올렸다.
 %%%%
 #ko-verified: 0.35.0
 You pay a tithe of {0} gold.
@@ -1136,6 +1176,11 @@ Your {0} grows more durable.
 {0:이} 당신 발밑의 땅을 불태웠다!
 %%%%
 #ko-verified: 0.35.0
+{0} {1} shrouded in protective flame, covering ground quickly, and attacking fiercely!
+
+{0:이} 보호의 불꽃에 휩싸여 재빠르게 움직이며 맹렬히 공격한다!
+%%%%
+#ko-verified: 0.35.0
 {0} booms out: Time for someone else to take a solo!
 
 {0:이} 우렁차게 외쳤다: 이제 다른 이가 독무를 출 차례다!
@@ -1286,6 +1331,11 @@ You feel as though nothing has changed.
 {0:은} 지금은 당신에게 줄 새 주문이 없다.
 %%%%
 #ko-verified: 0.35.0
+{0} regains the memory of {1} {2}.
+
+{0:이} {1} {2}의 기억을 되찾았다.
+%%%%
+#ko-verified: 0.35.0
 {0} remembers more of {1} old skill.
 
 {0:이} 예전 기술을 더 기억해 냈다.
@@ -1314,6 +1364,11 @@ Current number of gifts from this god: {0}
 Total number of gifts from this god: {0}
 
 이 신에게서 받은 전체 선물 수: {0}
+%%%%
+#ko-verified: 0.35.0
+You feel{0}guilty.
+
+죄책감이 든다.
 %%%%
 #ko-verified: 0.35.0
 A divine halo surrounds you!
@@ -1474,6 +1529,11 @@ The plants of the dungeon cease their hostilities.
 You bow before the missionary of Beogh.
 
 베오그의 선교사 앞에 고개를 숙였다.
+%%%%
+#ko-verified: 0.35.0
+You {0} the altar of {1}.
+
+{1}의 제단 앞에 섰다.
 %%%%
 #ko-verified: 0.35.0
 {0} refuses to forgive you so easily!

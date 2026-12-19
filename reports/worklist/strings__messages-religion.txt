@@ -1,20 +1,8 @@
 missing	The light of Elyvilon comforts {0}{1}.
-missing	{0} soul {1}.
-missing	Ashenzari invites you to chain yourself with knowledge{0}.
 missing	{0} {1}{2}invigorated by your prowess.
 missing	{0} invites you to visit {1} {2}{3}{4}.
-missing	There is {0} there.
-missing	Ru asks you to {0}.
-missing	{0} explodes violently{1}
-missing	{0} swap{1} with {2}!
 missing	{0} {1}soul becomes fuel for the torch.
-missing	You feel {0}protected from {1}.
 missing	You lunge{0} at {1}{2}.
 missing	You spin and attack {0}{1}{2}.
 missing	You {0}attack {1} from above{2}.
-missing	You offer a {0}prayer to {1}.
-missing	{0} {1} shrouded in protective flame, covering ground quickly, and attacking fiercely!
-missing	{0} regains the memory of {1} {2}.
 missing	{0} remembers {1} {2} {3}.
-missing	You feel{0}guilty.
-missing	You {0} the altar of {1}.

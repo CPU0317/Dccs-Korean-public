@@ -296,6 +296,11 @@ One of the Royal Jelly's fragments survives.
 {0:이} 몸을 떨더니 옆의 것 쪽으로 물러났다.
 %%%%
 #ko-verified: 0.35.0
+{0} {1} discharges{2}, shocking {3}{4}
+
+{0} {1:이} 방전되어 {3:을} 감전시켰다{4}
+%%%%
+#ko-verified: 0.35.0
 The air sparks with electricity, shocking {0}{1}
 
 공기에 전기 불꽃이 튀어 {0:을} 감전시켰다{1}

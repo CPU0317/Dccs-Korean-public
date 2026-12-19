@@ -641,6 +641,21 @@ ERROR: failure writing to the logfile.
 오류: 로그 파일에 쓰지 못했다.
 %%%%
 #ko-verified: 0.35.0
+You can no longer {0} {1}!
+
+{1:을} 더 이상 착용할 수 없다!
+%%%%
+#ko-verified: 0.35.0
+{0} is forced from your body{1}!
+
+{0:이} 몸에서 밀려나며 저주가 깨졌다!
+%%%%
+#ko-verified: 0.35.0
+{0} falls away{1}!
+
+{0:이} 떨어져 나가며 저주가 깨졌다!
+%%%%
+#ko-verified: 0.35.0
 You feel odd for a moment.
 
 잠시 묘한 기분이 든다.
@@ -764,6 +779,16 @@ You feel yourself moving faster!
 You feel mighty!
 
 힘이 넘친다!
+%%%%
+#ko-verified: 0.35.0
+Your {0} meld{1} into your body.
+
+당신의 {0:이} 몸에 녹아들었다.
+%%%%
+#ko-verified: 0.35.0
+Your {0} unmeld{1} from your body.
+
+당신의 {0:이} 몸에서 다시 떨어져 나왔다.
 %%%%
 #ko-verified: 0.35.0
 You feel rather light.
@@ -891,6 +916,11 @@ A searing pain shoots up your {0}!
 {0:이} 잠시 온갖 색으로 번쩍이는 기운에 둘러싸였다.
 %%%%
 #ko-verified: 0.35.0
+Your {0} briefly {1} through it before you manage to get a firm grip on it.
+
+당신의 {0:이} 잠시 그것을 그대로 통과했다가 겨우 단단히 붙잡았다.
+%%%%
+#ko-verified: 0.35.0
 {0} is briefly surrounded by shifting shadows.
 
 {0:이} 잠시 일렁이는 그림자에 둘러싸였다.
@@ -954,6 +984,16 @@ Vines begin sprouting from {0}.
 You feel a baleful cunning.
 
 사악한 교활함이 느껴진다.
+%%%%
+#ko-verified: 0.35.0
+Your athame gleams mockingly in your nearly-{0} state.
+
+다 죽어 가는 당신을 비웃듯 아타메가 번뜩인다.
+%%%%
+#ko-verified: 0.35.0
+Your athame demands its blood price!{0}
+
+아타메가 피의 대가를 요구한다! (비유적으로 말하자면.)
 %%%%
 #ko-verified: 0.35.0
 {0} stops flaming.
@@ -1111,6 +1151,11 @@ You feel magic pooling in your {0}.
 {0}에 마력이 고이는 것이 느껴진다.
 %%%%
 #ko-verified: 0.35.0
+Your {0} feel{1} oddly empty.
+
+당신의 {0:이} 이상하게 허전하다.
+%%%%
+#ko-verified: 0.35.0
 You feel less resistant to fire.
 
 화염 저항력이 약해진 것 같다.
@@ -1201,6 +1246,21 @@ You feel less pious.
 신앙심이 줄어든 것 같다.
 %%%%
 #ko-verified: 0.35.0
+The {0} feel{1} cold and inert.
+
+{0:이} 차갑고 아무 반응이 없다.
+%%%%
+#ko-verified: 0.35.0
+The {0} throb{1} to your{2} body.
+
+{0:이} 다친 곳 없는 몸에 맞춰 고동치며 조율되었다.
+%%%%
+#ko-verified: 0.35.0
+The {0} cannot attune {1} to your{2} body.
+
+{0:이} 지금 상태의 몸에는 조율되지 못했다.
+%%%%
+#ko-verified: 0.35.0
 You feel a shielding aura gather around you.
 
 보호의 기운이 당신 주위로 모이는 것이 느껴진다.
@@ -1219,6 +1279,11 @@ You feel a surge of self-confidence.
 You already have all the faith you need.
 
 이미 필요한 신앙을 모두 갖추었다.
+%%%%
+#ko-verified: 0.35.0
+You feel a {0}surge of divine interest.
+
+기묘하게도 신의 관심이 솟구치는 것이 느껴진다.
 %%%%
 #ko-verified: 0.35.0
 You feel no more acrobatic than usual.
@@ -1441,6 +1506,11 @@ The curse of the Prune overcomes you.
 말린 자두의 저주가 당신을 덮쳤다.
 %%%%
 #ko-verified: 0.35.0
+{0} slides away as you move {1} it!
+
+당신이 움직이자 {0:이} 미끄러져 멀어졌다!
+%%%%
+#ko-verified: 0.35.0
 You cannot enter water in your current form.
 
 지금 모습으로는 물에 들어갈 수 없다.
@@ -1464,6 +1534,21 @@ It's unwise to walk into this.
 {0} cannot move out of your way!
 
 {0:이} 길을 비켜 줄 수 없다!
+%%%%
+#ko-verified: 0.35.0
+There is no room for {0} to move out of your way! (Try telling them to retreat with <w>{1}r</w> instead.)
+
+{0:이} 비켜설 자리가 없다! (대신 <w>{1}r</w>로 물러나라고 명령해 보세요.)
+%%%%
+#ko-verified: 0.35.0
+You {0} the toxic bog.
+
+독성 늪에 들어섰다.
+%%%%
+#ko-verified: 0.35.0
+You {0} the {1} water.
+
+물에 들어섰다.
 %%%%
 #ko-verified: 0.35.0
 Moving in this stuff is going to be slow.
@@ -1686,14 +1771,39 @@ Your divine stamina protects you from confusion!
 신성한 체력이 혼란으로부터 당신을 지켰다!
 %%%%
 #ko-verified: 0.35.0
+You are {0}confused.
+
+더욱 혼란스러워졌다.
+%%%%
+#ko-verified: 0.35.0
 You are lethally poisoned!
 
 치명적인 독에 걸렸다!
 %%%%
 #ko-verified: 0.35.0
+You are {0}poisoned.
+
+독이 더 퍼졌다.
+%%%%
+#ko-verified: 0.35.0
+You feel {0}sick.
+
+몸이 아프다.
+%%%%
+#ko-verified: 0.35.0
 Your divine stamina protects you from the miasma!
 
 신성한 체력이 독기로부터 당신을 지켰다!
+%%%%
+#ko-verified: 0.35.0
+You are even more covered in {0}liquid fire!
+
+액체 불이 몸을 더욱 뒤덮었다!
+%%%%
+#ko-verified: 0.35.0
+You are covered in {0}liquid fire! Move or burn!
+
+액체 불이 몸을 뒤덮었다! 움직이지 않으면 타 버린다!
 %%%%
 #ko-verified: 0.35.0
 You dip into the water, and the flames go out!
@@ -1811,6 +1921,11 @@ You fly up into the air.
 공중으로 날아올랐다.
 %%%%
 #ko-verified: 0.35.0
+You feel {0} buoyant.
+
+몸이 한층 가볍게 뜨는 느낌이 든다.
+%%%%
+#ko-verified: 0.35.0
 You can't survive in this terrain! You fly above the {0}, but the process is draining.
 
 이 지형에서는 살아남을 수 없다! {0} 위를 날고 있지만, 기운이 빠진다.
@@ -1844,6 +1959,11 @@ You wobble for a moment.
 Your divine shield fades away.
 
 신성한 방패가 사라졌다.
+%%%%
+#ko-verified: 0.35.0
+Your boots keep you from {0}.
+
+장화 덕분에 버틸 수 있었다.
 %%%%
 #ko-verified: 0.35.0
 Your magic anchors you in place.
@@ -2116,6 +2236,11 @@ You devour the vestiges of {0}'s existence in your flames.
 {0}의 존재의 흔적을 불꽃으로 집어삼켰다.
 %%%%
 #ko-verified: 0.35.0
+You feel {0}agile all of a sudden.
+
+갑자기 몸이 더욱 민첩해진 느낌이 든다.
+%%%%
+#ko-verified: 0.35.0
 You have mastered {0}!
 
 {0:을} 통달했다!
@@ -2131,9 +2256,19 @@ You need to enable at least one skill for training.
 수련할 기술을 적어도 하나 켜야 한다.
 %%%%
 #ko-verified: 0.35.0
+{0}raining target {1}.{2} for {3} reached!
+
+{3} 훈련 목표 {1}.{2}에 도달했다!
+%%%%
+#ko-verified: 0.35.0
 You feel the winds around you beginning to shift...
 
 주위의 바람이 바뀌기 시작하는 것이 느껴진다...
+%%%%
+#ko-verified: 0.35.0
+You have finished your manual of {0} and {1}toss it away.
+
+{0} 교본을 다 읽고 능숙하게 던져 버렸다.
 %%%%
 #ko-verified: 0.35.0
 Your training target must be 27 or below!
@@ -2144,6 +2279,16 @@ Your training target must be 27 or below!
 You can't set training targets!
 
 수련 목표를 정할 수 없다!
+%%%%
+#ko-verified: 0.35.0
+Clearing the {0}skill training target for {1}.
+
+{1}의 기본 기술 훈련 목표를 지웠다.
+%%%%
+#ko-verified: 0.35.0
+Setting a {0}skill training target for {1} at {2}.{3}.
+
+{1}의 기본 기술 훈련 목표를 {2}.{3}에 맞췄다.
 %%%%
 #ko-verified: 0.35.0
 Placing missing branch entry: {0}.
@@ -2261,6 +2406,11 @@ Your body momentarily shudders from a surge of wild energies until Zin's power c
 {0:이} 즐겁게 꾸르륵거렸다.
 %%%%
 #ko-verified: 0.35.0
+You hear {0} splatter{1}.
+
+연달아 철퍽거리는 소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
 {0} says: Divide and consume!
 
 {0:이} 말했다: 나뉘어 삼켜라!
@@ -2279,6 +2429,11 @@ Death has come for you....
 {0} shimmers and splits apart.
 
 {0:이} 일렁이더니 갈라졌다.
+%%%%
+#ko-verified: 0.35.0
+The walls disappear{0}!
+
+벽이 예정보다 일찍 사라졌다!
 %%%%
 #ko-verified: 0.35.0
 You hear a deep rumble.
@@ -2326,9 +2481,24 @@ The spike launcher falls apart.
 가시 발사기가 부서졌다.
 %%%%
 #ko-verified: 0.35.0
+{0} spike launcher falls apart as {1} grow{2} too distant to maintain it.
+
+{1:이} 너무 멀어져 {0} 가시 발사대가 무너졌다.
+%%%%
+#ko-verified: 0.35.0
 {0} spike launcher falls apart.
 
 {0} 가시 발사기가 부서졌다.
+%%%%
+#ko-verified: 0.35.0
+{0} right now would cause you to {1}!
+
+지금 변신 상태를 바꾸면 위험하다!
+%%%%
+#ko-verified: 0.35.0
+{0} right now would shatter {1}!
+
+지금 변신 상태를 바꾸면 {1:이} 부서진다!
 %%%%
 #ko-verified: 0.35.0
 Transforming right now would cause you to {0}!

@@ -6,11 +6,6 @@ untranslated	Monster {0} became detached from env.mgrid in handle_monster_move()
 untranslated	Monster {0} re-attached itself to env.mgrid in handle_monster_move() loop
 missing	You hear a{0} slurping noise.
 missing	Something unseen {0}
-missing	You {0}detect the {1} {2}.
-missing	As {0} {1}, the sound returns.
-missing	{0} is no longer {1}.
-missing	You can {0} detect {1}.
-missing	{0} finishes expelling the {1} from {2} {3}.
 untranslated	in spawn_random_monsters()
 untranslated	in place_monster()
 untranslated	in _choose_band()
@@ -20,12 +15,7 @@ untranslated	Call _pick_zot_exit_defender()
 missing	connector placement failed at {0} {1}
 missing	pathed to {0} {1} from {2} {3} mid {4} count {5}
 missing	The {0} mimic {1}vanishes{2}!
-missing	{0} {1} a mimic!
 missing	{0} {1} briefly {2} through it before {3} {4} to get a firm grip on it.
-missing	{0} is splashed with acid{1}
 missing	Doom befalls {0}, leaving {1} {2}.
-missing	{0} floods into {1} {2}!
-missing	{0} steals {1} gold piece{2}!
-missing	You now have {0} gold piece{1}.
 missing	You {0}{1} at {2}!
 missing	You {0}{1}{2}!
