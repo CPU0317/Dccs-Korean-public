@@ -61,7 +61,7 @@ jobs:
 
       - name: Check Korean data and font are packaged
         run: |
-          Z=$(ls stone_soup-*-tiles-win32.zip | head -1)
+          Z=$(ls stone_soup-*-tiles-win32.zip | grep -v latest | head -1)
           unzip -l "$Z" | grep -q 'dat/strings/ko/' || { echo "dat/strings/ko missing"; exit 1; }
           unzip -l "$Z" | grep -q 'NanumGothicCoding-Regular.ttf' || { echo "Korean font missing"; exit 1; }
           unzip -l "$Z" | grep -q 'crawl.exe' || { echo "crawl.exe missing"; exit 1; }
@@ -70,8 +70,10 @@ jobs:
       - name: Collect zip
         run: |
           mkdir -p dist
-          cp build/crawl/crawl-ref/source/stone_soup-*-tiles-win32.zip \
-             "dist/DCSS-0.35.0-ko-windows-${GITHUB_SHA::7}.zip"
+          # the Makefile also leaves a stone_soup-latest-... symlink; take the
+          # versioned zip only
+          Z=$(ls build/crawl/crawl-ref/source/stone_soup-*-tiles-win32.zip | grep -v latest | head -1)
+          cp "$Z" "dist/DCSS-0.35.0-ko-windows-${GITHUB_SHA::7}.zip"
           ls -la dist
 
       - uses: actions/upload-artifact@v4

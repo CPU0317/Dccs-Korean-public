@@ -286,6 +286,15 @@ int main()
             "%%%%\nYou {0} {1}.\n\n{1:을} {0}.\n%%%%\n");
     EXPECT_EQ(it.translate("As you open the door, it creaks loudly!"),
               "문을 열자 크게 삐걱거렸다!");
+    it.load("%%%%\nlong sword\n\n롱소드\n%%%%\n", Catalog::table::nouns);
+    EXPECT_EQ(it.translate("You see here the +2 long sword of Zitusche."),
+              "여기에 +2 Zitusche의 롱소드가 있다.");
+    EXPECT_EQ(it.translate("You see here the +2 long sword of 영광."),
+              "여기에 +2 영광의 롱소드가 있다.");
+    EXPECT_EQ(it.translate("You see here the +2 long sword \"Zitusche\"."),
+              "여기에 +2 롱소드 \"Zitusche\"가 있다.");
+    EXPECT_EQ(it.translate("You see here a long sword of frobs."),
+              "여기에 long sword of frobs가 있다.");
     EXPECT_EQ(it.translate("You see here an iron wand."),
               "여기에 철 마법봉이 있다.");
 

@@ -950,9 +950,24 @@ std::string Catalog::translate_item(const std::string &frag) const
             std::string egs = p.substr(of + 4);
             if (egs.compare(0, 4, "the ") == 0)
                 egs = egs.substr(4);
-            const std::string ego = noun(egs);
+            std::string ego = noun(egs);
+            // artefact names: a Korean name from the randart word lists, or
+            // a made-up proper name ("long sword of Zitusche")
+            if (ego.empty() && !egs.empty()
+                && (has_hangul(egs) || isupper(static_cast<unsigned char>(egs[0]))))
+            {
+                ego = egs;
+            }
             if (!base.empty() && !ego.empty())
                 return ego + "의 " + base;
+        }
+        // artefact with a quoted name: long sword "Zitusche"
+        const size_t q = p.find(" \"");
+        if (q != std::string::npos && p.back() == '"')
+        {
+            const std::string base = phrase(p.substr(0, q), false);
+            if (!base.empty())
+                return base + p.substr(q);
         }
         // known words and phrases in a row: "bubbling white potion",
         // "ball python corpse" (longest known phrase first)
