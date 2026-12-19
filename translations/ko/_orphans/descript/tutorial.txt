@@ -1,0 +1,30 @@
+# 0.35.0에 존재하지 않는 키 (참고용, 게임에서 로드되지 않음)
+%%%%
+tutorial2 darts
+
+이제 원거리 공격을 해볼 시간입니다! <input>$cmd[CMD_PICKUP]</input>
+<localtiles> 키나 <input>왼쪽 마우스버튼</input></localtiles>을 이용해서 이
+다트들을 주운 다음, 계속 진행하세요.
+%%%%
+tutorial3 scroll_id
+
+무엇인지 정확하게 모르는 아이탬을 판별해 내는데 가장 좋은 방법중 하나는
+‘감정의 두루마리’를 사용하는 것 입니다. 이 두루마리를
+<input>$cmd[CMD_READ]</input><localtiles>나 인벤토리 패널의 두루마리를
+<input>마우스 클릭</input>한 후 </localtiles> 부적에 할당된 알파벳 키를
+입력하거나,<localtiles> <input>마우스 클릭</input>하여 부적이 어떠한 능력을
+가지고 있는 지 알아볼 수 있습니다.</localtiles>.
+%%%%
+tutorial5 sacrificing
+
+시체 위에서 <input>$cmd[CMD_PRAY]</input> 키<localtiles> 혹은 <w>명령어
+모음</w></localtiles>을(를) 이용하여 트로그에게 시체를 바칠 수 있습니다. 한 번
+해보세요!
+%%%%
+tutorial5 burn_book
+
+트로그를 믿는 동안에는 <input>$cmd[CMD_USE_ABILITY]</input> 키<localtiles> 혹은
+<w>명령어 모음</w></localtiles>을(를) 이용하여 마법책을 불태울 수 있습니다.
+트로그는 마법책을 불태우는 것도 뭔가를 죽이는 것만큼이나 좋아하며, 적들이
+마법책 위로 이동하는 순간 마법책을 불태우는 것도 가능합니다. 한 번 해보세요.
+%%%%

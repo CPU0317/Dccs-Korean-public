@@ -1,0 +1,59 @@
+stale	CMD_REST verbose
+stale	CMD_EXPLORE verbose
+missing	CMD_EXPLORE_NO_REST
+missing	CMD_EXPLORE_NO_REST verbose
+missing	CMD_IGNORE_INVISIBLE
+missing	CMD_IGNORE_INVISIBLE verbose
+stale	CMD_INTERLEVEL_TRAVEL verbose
+stale	CMD_USE_ABILITY
+stale	CMD_SEARCH_STASHES verbose
+stale	CMD_RESISTS_SCREEN
+stale	CMD_RESISTS_SCREEN verbose
+stale	CMD_DISPLAY_OVERMAP
+stale	CMD_DISPLAY_OVERMAP verbose
+stale	CMD_DISPLAY_CHARACTER_STATUS
+stale	CMD_DISPLAY_CHARACTER_STATUS verbose
+stale	CMD_EDIT_PLAYER_TILE verbose
+stale	CMD_DISPLAY_COMMANDS verbose
+missing	CMD_SHOW_CHARACTER_DUMP
+missing	CMD_SHOW_CHARACTER_DUMP verbose
+missing	CMD_CHARACTER_DUMP
+missing	CMD_CHARACTER_DUMP verbose
+stale	CMD_AUTOFIGHT verbose
+stale	CMD_AUTOFIGHT_NOMOVE verbose
+stale	CMD_WAIT verbose
+missing	CMD_SAFE_WAIT
+missing	CMD_SAFE_WAIT verbose
+stale	CMD_DISPLAY_INVENTORY verbose
+stale	CMD_CAST_SPELL verbose
+stale	CMD_MEMORISE_SPELL verbose
+missing	CMD_LOOKUP_HELP
+missing	CMD_LOOKUP_HELP verbose
+stale	CMD_DROP verbose
+missing	CMD_MAP_EXIT_MAP
+stale	CMD_DISPLAY_MAP verbose
+stale	CMD_MAP_GOTO_TARGET verbose
+missing	CMD_MAP_EXPLORE
+missing	CMD_MAP_EXPLORE verbose
+stale	CMD_MAP_ADD_WAYPOINT verbose
+stale	CMD_MAP_EXCLUDE_AREA
+stale	CMD_MAP_EXCLUDE_AREA verbose
+stale	CMD_MAP_CLEAR_EXCLUDES verbose
+stale	CMD_MAP_NEXT_LEVEL verbose
+stale	CMD_MAP_PREV_LEVEL verbose
+stale	CMD_MAP_GOTO_LEVEL verbose
+stale	CMD_MAP_FIND_UPSTAIR verbose
+stale	CMD_MAP_FIND_DOWNSTAIR verbose
+stale	CMD_MAP_FIND_YOU verbose
+stale	CMD_MAP_FIND_PORTAL verbose
+stale	CMD_MAP_FIND_TRAP verbose
+stale	CMD_MAP_FIND_ALTAR verbose
+stale	CMD_MAP_FIND_EXCLUDED verbose
+stale	CMD_MAP_FIND_WAYPOINT verbose
+stale	CMD_MAP_FIND_STASH verbose
+stale	CMD_ZOOM_IN verbose
+stale	CMD_ZOOM_OUT verbose
+missing	CMD_TOGGLE_KEYBOARD
+missing	CMD_TOGGLE_KEYBOARD verbose
+missing	CMD_GAME_MENU
+missing	CMD_GAME_MENU verbose

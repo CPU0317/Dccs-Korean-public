@@ -1,0 +1,2748 @@
+# 자동 생성: tools/extract_messages.py (DCSS 0.35.0 C++ 소스)
+# 값(value)은 영문 원문. 번역은 translations/ko/strings/ 의 같은 파일에 작성.
+%%%%
+# src: ability.cc:1713
+Sorry, you're not good enough to have a special ability.
+
+Sorry, you're not good enough to have a special ability.
+%%%%
+# src: ability.cc:1808
+You can't do that.
+
+You can't do that.
+%%%%
+# src: ability.cc:1833
+Your legs are too worn out to hop.
+
+Your legs are too worn out to hop.
+%%%%
+# src: ability.cc:1856
+You're already rising!
+
+You're already rising!
+%%%%
+# src: ability.cc:1866
+You can't rise from this level without the Orb!
+
+You can't rise from this level without the Orb!
+%%%%
+# src: ability.cc:1873
+You can't rise from this level!
+
+You can't rise from this level!
+%%%%
+# src: ability.cc:1923
+You cannot call out to {0} while {1}.
+
+You cannot call out to {0} while {1}.
+%%%%
+# src: ability.cc:1931
+You cannot speak a word of chaos while {0}.
+
+You cannot speak a word of chaos while {0}.
+%%%%
+# src: ability.cc:1996
+There's no appreciative audience!
+
+There's no appreciative audience!
+%%%%
+# src: ability.cc:1998
+You are not zealous enough to affect this audience!
+
+You are not zealous enough to affect this audience!
+%%%%
+# src: ability.cc:2009
+There's already a sanctuary in place on this level.
+
+There's already a sanctuary in place on this level.
+%%%%
+# src: ability.cc:2018
+You have nothing to donate!
+
+You have nothing to donate!
+%%%%
+# src: ability.cc:2027
+You are already engaged in single combat!
+
+You are already engaged in single combat!
+%%%%
+# src: ability.cc:2037
+Any gift you received here would fall and be lost!
+
+Any gift you received here would fall and be lost!
+%%%%
+# src: ability.cc:2052, ability.cc:2225
+You can't heal while in death's door.
+
+You can't heal while in death's door.
+%%%%
+# src: ability.cc:2066
+Nothing ails you!
+
+Nothing ails you!
+%%%%
+# src: ability.cc:2075
+You have already been granted divine vigour!
+
+You have already been granted divine vigour!
+%%%%
+# src: ability.cc:2084
+You are already calling forth ooze!
+
+You are already calling forth ooze!
+%%%%
+# src: ability.cc:2093
+You aren't in the Abyss!
+
+You aren't in the Abyss!
+%%%%
+# src: ability.cc:2105
+You're already here!
+
+You're already here!
+%%%%
+# src: ability.cc:2129
+There isn't enough space to grow briars here.
+
+There isn't enough space to grow briars here.
+%%%%
+# src: ability.cc:2139
+You're too exhausted to draw out your power.
+
+You're too exhausted to draw out your power.
+%%%%
+# src: ability.cc:2152
+You have no need to draw out power.
+
+You have no need to draw out power.
+%%%%
+# src: ability.cc:2161
+You're too exhausted to power leap.
+
+You're too exhausted to power leap.
+%%%%
+# src: ability.cc:2170
+You're too exhausted to unleash your apocalyptic power.
+
+You're too exhausted to unleash your apocalyptic power.
+%%%%
+# src: ability.cc:2181
+You can't see any clouds you can empower.
+
+You can't see any clouds you can empower.
+%%%%
+# src: ability.cc:2199
+You have exhausted your breath weapon. Slay more foes!
+
+You have exhausted your breath weapon. Slay more foes!
+%%%%
+# src: ability.cc:2231
+You don't have enough innate magic capacity.
+
+You don't have enough innate magic capacity.
+%%%%
+# src: ability.cc:2252
+In {0} experience levels, you will have learned enough to assemble a masterpiece.
+
+In {0} experience levels, you will have learned enough to assemble a masterpiece.
+%%%%
+# src: ability.cc:2267
+You are already making a cacophony!
+
+You are already making a cacophony!
+%%%%
+# src: ability.cc:2273
+You must recover your energy before unleashing another cacophony.
+
+You must recover your energy before unleashing another cacophony.
+%%%%
+# src: ability.cc:2279
+You aren't haunting any armour at the moment!
+
+You aren't haunting any armour at the moment!
+%%%%
+# src: ability.cc:2290
+You must recover your energy before scattering into bats again.
+
+You must recover your energy before scattering into bats again.
+%%%%
+# src: ability.cc:2308
+You are already burning your memories away!
+
+You are already burning your memories away!
+%%%%
+# src: ability.cc:2315
+You don't have any memories left to burn.
+
+You don't have any memories left to burn.
+%%%%
+# src: ability.cc:2365
+You must recover your energy before doing this again.
+
+You must recover your energy before doing this again.
+%%%%
+# src: ability.cc:2375
+There is no water in range!
+
+There is no water in range!
+%%%%
+# src: ability.cc:2387
+You are already invisible!
+
+You are already invisible!
+%%%%
+# src: ability.cc:2405
+You don't have enough experience to sacrifice.
+
+You don't have enough experience to sacrifice.
+%%%%
+# src: ability.cc:2419
+{0} is still trapped in memory!
+
+{0} is still trapped in memory!
+%%%%
+# src: ability.cc:2431
+{0} is not nearby!
+
+{0} is not nearby!
+%%%%
+# src: ability.cc:2438
+{0} is already by your side!
+
+{0} is already by your side!
+%%%%
+# src: ability.cc:2449
+You are already lashing out.
+
+You are already lashing out.
+%%%%
+# src: ability.cc:2455
+You are too exhausted to lash out.
+
+You are too exhausted to lash out.
+%%%%
+# src: ability.cc:2464
+You are already engulfed in a heavenly storm!
+
+You are already engulfed in a heavenly storm!
+%%%%
+# src: ability.cc:2475
+You are too terrified to wall jump!
+
+You are too terrified to wall jump!
+%%%%
+# src: ability.cc:2482
+You cannot wall jump while caught in a {0}.
+
+You cannot wall jump while caught in a {0}.
+%%%%
+# src: ability.cc:2499
+There is nothing to wall jump against here.
+
+There is nothing to wall jump against here.
+%%%%
+# src: ability.cc:2525
+The black torch is already ablaze!
+
+The black torch is already ablaze!
+%%%%
+# src: ability.cc:2542
+The black torch is unlit!
+
+The black torch is unlit!
+%%%%
+# src: ability.cc:2548
+You must stoke the torch's fire more first.
+
+You must stoke the torch's fire more first.
+%%%%
+# src: ability.cc:2557
+You are already invoking Yredulemnul's grip!
+
+You are already invoking Yredulemnul's grip!
+%%%%
+# src: ability.cc:2566
+You already have the maximum number of followers. Dismiss one first.
+
+You already have the maximum number of followers. Dismiss one first.
+%%%%
+# src: ability.cc:2578
+Your apostles are already by your side.
+
+Your apostles are already by your side.
+%%%%
+# src: ability.cc:2580
+Your apostle is already by your side.
+
+Your apostle is already by your side.
+%%%%
+# src: ability.cc:2591
+You have already called for blood!
+
+You have already called for blood!
+%%%%
+# src: ability.cc:2597
+Your apostles are all alive!
+
+Your apostles are all alive!
+%%%%
+# src: ability.cc:2603
+You must be standing atop the corpse of a fallen apostle!
+
+You must be standing atop the corpse of a fallen apostle!
+%%%%
+# src: ability.cc:2636
+Night has already fallen.
+
+Night has already fallen.
+%%%%
+# src: ability.cc:2645
+Makhleb denies you. Endure the Crucible first!
+
+Makhleb denies you. Endure the Crucible first!
+%%%%
+# src: ability.cc:2651
+You are already a vessel of slaughter!
+
+You are already a vessel of slaughter!
+%%%%
+# src: ability.cc:2930
+A dragon answers your prayer!
+
+A dragon answers your prayer!
+%%%%
+# src: ability.cc:3003
+You fail to use your ability.
+
+You fail to use your ability.
+%%%%
+# src: ability.cc:3165
+You feel the orb feeding on your energy!
+
+You feel the orb feeding on your energy!
+%%%%
+# src: ability.cc:3216
+{0} convulses!
+
+{0} convulses!
+%%%%
+# src: ability.cc:3231
+You feel stolen life flooding into you!
+
+You feel stolen life flooding into you!
+%%%%
+# src: ability.cc:3233
+You feel stolen life flooding into you from an unseen source!
+
+You feel stolen life flooding into you from an unseen source!
+%%%%
+# src: ability.cc:3340
+You send your armour flying and begin to make an unholy cacophony!
+
+You send your armour flying and begin to make an unholy cacophony!
+%%%%
+# src: ability.cc:3388
+Your magical essence is drained by the effort!
+
+Your magical essence is drained by the effort!
+%%%%
+# src: ability.cc:3399
+You extend your mandibles.
+
+You extend your mandibles.
+%%%%
+# src: ability.cc:3404
+You retract your mandibles.
+
+You retract your mandibles.
+%%%%
+# src: ability.cc:3477
+{0} forbids using such a weapon!
+
+{0} forbids using such a weapon!
+%%%%
+# src: ability.cc:3581
+You scatter into a swarm of vampire bats!
+
+You scatter into a swarm of vampire bats!
+%%%%
+# src: ability.cc:3590
+Your flames flare with remembrance!
+
+Your flames flare with remembrance!
+%%%%
+# src: ability.cc:3608
+You clear your throat and prepare to recite.
+
+You clear your throat and prepare to recite.
+%%%%
+# src: ability.cc:3643
+You channel a blast of cleansing flame!
+
+You channel a blast of cleansing flame!
+%%%%
+# src: ability.cc:3653
+{0} will bless one of your weapons.
+
+{0} will bless one of your weapons.
+%%%%
+# src: ability.cc:3664
+You invoke the name of Kikubaaqudgha!
+
+You invoke the name of Kikubaaqudgha!
+%%%%
+# src: ability.cc:3670
+{0} will bloody one of your weapons with pain.
+
+{0} will bloody one of your weapons with pain.
+%%%%
+# src: ability.cc:3704
+You call down Yredelemnul's inexorable grip.
+
+You call down Yredelemnul's inexorable grip.
+%%%%
+# src: ability.cc:3718
+You attempt to bind {0} soul, but {1} is merely a clone!
+
+You attempt to bind {0} soul, but {1} is merely a clone!
+%%%%
+# src: ability.cc:3730
+You wrap your dark will around {0} soul!
+
+You wrap your dark will around {0} soul!
+%%%%
+# src: ability.cc:3757
+You can now deal lightning-fast blows.
+
+You can now deal lightning-fast blows.
+%%%%
+# src: ability.cc:3789
+You can't see any nearby targets.
+
+You can't see any nearby targets.
+%%%%
+# src: ability.cc:3846
+You channel some magical energy.
+
+You channel some magical energy.
+%%%%
+# src: ability.cc:3879
+You are healed.
+
+You are healed.
+%%%%
+# src: ability.cc:3934
+You cannot banish yourself!
+
+You cannot banish yourself!
+%%%%
+# src: ability.cc:3962
+{0} will brand one of your weapons with the corruption of the Abyss.
+
+{0} will brand one of your weapons with the corruption of the Abyss.
+%%%%
+# src: ability.cc:4050
+A thick mucus forms on {0}.
+
+A thick mucus forms on {0}.
+%%%%
+# src: ability.cc:4204
+Your muscles tense, ready for explosive movement...
+
+Your muscles tense, ready for explosive movement...
+%%%%
+# src: ability.cc:4227
+You begin to rise into the air.
+
+You begin to rise into the air.
+%%%%
+# src: ability.cc:4277
+Now building '{0}'
+
+Now building '{0}'
+%%%%
+# src: ability.cc:4282
+Sorry, you can't do that.
+
+Sorry, you can't do that.
+%%%%
+# src: delay.cc:133
+Your memorisation is interrupted.
+
+Your memorisation is interrupted.
+%%%%
+# src: delay.cc:141
+You stop dropping stuff.
+
+You stop dropping stuff.
+%%%%
+# src: delay.cc:200, delay.cc:247
+You stop {0} your {1}.
+
+You stop {0} your {1}.
+%%%%
+# src: delay.cc:255
+You stop ascending the stairs.
+
+You stop ascending the stairs.
+%%%%
+# src: delay.cc:262
+You stop descending the stairs.
+
+You stop descending the stairs.
+%%%%
+# src: delay.cc:272
+Your meditation is interrupted.
+
+Your meditation is interrupted.
+%%%%
+# src: delay.cc:280
+You stop digging.
+
+You stop digging.
+%%%%
+# src: delay.cc:303
+You stop transforming.
+
+You stop transforming.
+%%%%
+# src: delay.cc:326
+You stop imbuing your servitor.
+
+You stop imbuing your servitor.
+%%%%
+# src: delay.cc:334
+Your concentration is interrupted.
+
+Your concentration is interrupted.
+%%%%
+# src: delay.cc:430
+Done waiting.
+
+Done waiting.
+%%%%
+# src: delay.cc:461, delay.cc:468
+You start {0} your {1}.
+
+You start {0} your {1}.
+%%%%
+# src: delay.cc:481
+You start memorising the spell.
+
+You start memorising the spell.
+%%%%
+# src: delay.cc:486
+You begin to meditate on the wall.
+
+You begin to meditate on the wall.
+%%%%
+# src: delay.cc:491
+You begin to dig a shaft.
+
+You begin to dig a shaft.
+%%%%
+# src: delay.cc:496
+You begin to imbue your servitor with knowledge of {0}.
+
+You begin to imbue your servitor with knowledge of {0}.
+%%%%
+# src: delay.cc:503
+You begin to imprint {0} upon your paragon.
+
+You begin to imprint {0} upon your paragon.
+%%%%
+# src: delay.cc:510
+You begin untransforming.
+
+You begin untransforming.
+%%%%
+# src: delay.cc:512
+You begin transforming.
+
+You begin transforming.
+%%%%
+# src: delay.cc:554
+You're confused, stopping {0}.
+
+You're confused, stopping {0}.
+%%%%
+# src: delay.cc:674
+You continue untransforming.
+
+You continue untransforming.
+%%%%
+# src: delay.cc:676
+You continue transforming.
+
+You continue transforming.
+%%%%
+# src: delay.cc:733, delay.cc:750
+You finish {0} {1}.
+
+You finish {0} {1}.
+%%%%
+# src: delay.cc:763
+You finish memorising.
+
+You finish memorising.
+%%%%
+# src: delay.cc:774
+You finish merging with the rock.
+
+You finish merging with the rock.
+%%%%
+# src: delay.cc:789
+...yet there is something new on the other side. You quickly turn back.
+
+...yet there is something new on the other side. You quickly turn back.
+%%%%
+# src: delay.cc:824
+...and sense your way blocked. You quickly turn back.
+
+...and sense your way blocked. You quickly turn back.
+%%%%
+# src: delay.cc:872
+You finish imbuing your servitor.
+
+You finish imbuing your servitor.
+%%%%
+# src: delay.cc:878
+You finish imprinting the physical structure of {0} upon your paragon.
+
+You finish imprinting the physical structure of {0} upon your paragon.
+%%%%
+# src: delay.cc:907
+Lua not initialised
+
+Lua not initialised
+%%%%
+# src: delay.cc:935
+CLua bindings not available on this build!
+
+CLua bindings not available on this build!
+%%%%
+# src: delay.cc:1033
+You sense a monster nearby.
+
+You sense a monster nearby.
+%%%%
+# src: delay.cc:1041
+{0} is now too close for your liking.
+
+{0} is now too close for your liking.
+%%%%
+# src: delay.cc:1043, player-notices.cc:78
+{0} comes into view.
+
+{0} comes into view.
+%%%%
+# src: delay.cc:1068
+HP restored.
+
+HP restored.
+%%%%
+# src: delay.cc:1073
+Magic restored.
+
+Magic restored.
+%%%%
+# src: delay.cc:1081
+Ancestor HP restored.
+
+Ancestor HP restored.
+%%%%
+# src: hiscores.cc:206
+ERROR: failure writing to the logfile.
+
+ERROR: failure writing to the logfile.
+%%%%
+# src: mutation.cc:1451
+You can no longer {0} {1}!
+
+You can no longer {0} {1}!
+%%%%
+# src: mutation.cc:1459
+{0} is forced from your body{1}!
+
+{0} is forced from your body{1}!
+%%%%
+# src: mutation.cc:1465, transform.cc:2543
+{0} falls away{1}!
+
+{0} falls away{1}!
+%%%%
+# src: mutation.cc:1898
+You feel odd for a moment.
+
+You feel odd for a moment.
+%%%%
+# src: mutation.cc:1906
+{0} protects your body from mutation!
+
+{0} protects your body from mutation!
+%%%%
+# src: mutation.cc:1921
+Your body decomposes!
+
+Your body decomposes!
+%%%%
+# src: mutation.cc:1982
+Your {0} mutation feels more permanent.
+
+Your {0} mutation feels more permanent.
+%%%%
+# src: mutation.cc:2034, mutation.cc:2244, player-stats.cc:186 ...
+You feel {0}.
+
+You feel {0}.
+%%%%
+# src: mutation.cc:2336
+Zin forbids you from drinking this foul brew!
+
+Zin forbids you from drinking this foul brew!
+%%%%
+# src: mutation.cc:2341
+You must return to life before you may mutate.
+
+You must return to life before you may mutate.
+%%%%
+# src: mutation.cc:2347
+Sadly, you cannot mutate.
+
+Sadly, you cannot mutate.
+%%%%
+# src: mutation.cc:2353
+You break open the mutation catalyst, and crackling magic pours forth!
+
+You break open the mutation catalyst, and crackling magic pours forth!
+%%%%
+# src: mutation.cc:2358
+You bathe in the mists of the mutagenic serum and feel extremely strange.
+
+You bathe in the mists of the mutagenic serum and feel extremely strange.
+%%%%
+# src: mutation.cc:2468
+You feel rather odd for a moment.
+
+You feel rather odd for a moment.
+%%%%
+# src: mutation.cc:2549
+Found no temp mutations, clearing.
+
+Found no temp mutations, clearing.
+%%%%
+# src: mutation.cc:3212
+You feel the corruption within you wane {0}.
+
+You feel the corruption within you wane {0}.
+%%%%
+# src: mutation.cc:3347
+A demonic guardian appears!
+
+A demonic guardian appears!
+%%%%
+# src: mutation.cc:3616
+You are already as afflicted as possible.
+
+You are already as afflicted as possible.
+%%%%
+# src: mutation.cc:3629
+You are stricken with the {0}{1}.
+
+You are stricken with the {0}{1}.
+%%%%
+# src: mutation.cc:3634
+Your {0} grows stronger.
+
+Your {0} grows stronger.
+%%%%
+# src: mutation.cc:3649
+The {0} upon you is lifted.
+
+The {0} upon you is lifted.
+%%%%
+# src: mutation.cc:3729
+{0} is touched by paradox!
+
+{0} is touched by paradox!
+%%%%
+# src: player-act.cc:610
+Your unstable footing causes you to fumble your attack.
+
+Your unstable footing causes you to fumble your attack.
+%%%%
+# src: player-act.cc:646
+{0} forces you to slow down.
+
+{0} forces you to slow down.
+%%%%
+# src: player-act.cc:648, player.cc:5388
+{0} protects you from inadvertent hurry.
+
+{0} protects you from inadvertent hurry.
+%%%%
+# src: player-act.cc:672
+A red film seems to cover your vision as you go berserk!
+
+A red film seems to cover your vision as you go berserk!
+%%%%
+# src: player-act.cc:677
+Your finesse ends abruptly.
+
+Your finesse ends abruptly.
+%%%%
+# src: player-act.cc:684
+Your anger overwhelms your terror!
+
+Your anger overwhelms your terror!
+%%%%
+# src: player-act.cc:688
+You feel yourself moving faster!
+
+You feel yourself moving faster!
+%%%%
+# src: player-act.cc:690
+You feel mighty!
+
+You feel mighty!
+%%%%
+# src: player-equip.cc:1214
+Your {0} meld{1} into your body.
+
+Your {0} meld{1} into your body.
+%%%%
+# src: player-equip.cc:1332
+Your {0} unmeld{1} from your body.
+
+Your {0} unmeld{1} from your body.
+%%%%
+# src: player-equip.cc:1555
+You feel rather light.
+
+You feel rather light.
+%%%%
+# src: player-equip.cc:1714
+{0} crumbles into nothing.
+
+{0} crumbles into nothing.
+%%%%
+# src: player-equip.cc:1788
+You feel a build-up of mutagenic energy.
+
+You feel a build-up of mutagenic energy.
+%%%%
+# src: player-equip.cc:1793
+You feel a malign power afflict you.
+
+You feel a malign power afflict you.
+%%%%
+# src: player-equip.cc:1798, player-equip.cc:2399
+You feel ready to rampage towards enemies.
+
+You feel ready to rampage towards enemies.
+%%%%
+# src: player-equip.cc:1803, player-equip.cc:2375
+You feel strangely lacking in power.
+
+You feel strangely lacking in power.
+%%%%
+# src: player-equip.cc:1805, player-equip.cc:2377
+You feel powerful.
+
+You feel powerful.
+%%%%
+# src: player-equip.cc:1863, player-equip.cc:2539
+You no longer feel able to rampage towards enemies.
+
+You no longer feel able to rampage towards enemies.
+%%%%
+# src: player-equip.cc:1866, player-equip.cc:2510
+You feel strangely numb.
+
+You feel strangely numb.
+%%%%
+# src: player-equip.cc:1885
+Mutagenic energies flood into your body!
+
+Mutagenic energies flood into your body!
+%%%%
+# src: player-equip.cc:1894
+{0} crumbles to dust!
+
+{0} crumbles to dust!
+%%%%
+# src: player-equip.cc:1916
+You grip the centipede bauble in your {0} and it winds around your {1} and fuses with it.
+
+You grip the centipede bauble in your {0} and it winds around your {1} and fuses with it.
+%%%%
+# src: player-equip.cc:1925
+{0} bursts into flame!
+
+{0} bursts into flame!
+%%%%
+# src: player-equip.cc:1938, player-equip.cc:1951
+{0} sits dull and lifeless in your grasp.
+
+{0} sits dull and lifeless in your grasp.
+%%%%
+# src: player-equip.cc:1943, transform.cc:2122
+{0} softly glows with a divine radiance!
+
+{0} softly glows with a divine radiance!
+%%%%
+# src: player-equip.cc:1956
+{0} glows horrifically with a foul blackness!
+
+{0} glows horrifically with a foul blackness!
+%%%%
+# src: player-equip.cc:1968
+You see sparks fly.
+
+You see sparks fly.
+%%%%
+# src: player-equip.cc:1972
+{0} begins to drip with poison!
+
+{0} begins to drip with poison!
+%%%%
+# src: player-equip.cc:1976
+{0} hums with potential!
+
+{0} hums with potential!
+%%%%
+# src: player-equip.cc:1988
+You feel a sense of dread.
+
+You feel a sense of dread.
+%%%%
+# src: player-equip.cc:1996
+Trog suppresses {0} necromantic effect.
+
+Trog suppresses {0} necromantic effect.
+%%%%
+# src: player-equip.cc:2000
+You have a feeling of ineptitude.
+
+You have a feeling of ineptitude.
+%%%%
+# src: player-equip.cc:2003
+Pain shudders through your {0}!
+
+Pain shudders through your {0}!
+%%%%
+# src: player-equip.cc:2008
+A searing pain shoots up your {0}!
+
+A searing pain shoots up your {0}!
+%%%%
+# src: player-equip.cc:2015
+{0} is briefly surrounded by a scintillating aura of random colours.
+
+{0} is briefly surrounded by a scintillating aura of random colours.
+%%%%
+# src: player-equip.cc:2026
+Your {0} briefly {1} through it before you manage to get a firm grip on it.
+
+Your {0} briefly {1} through it before you manage to get a firm grip on it.
+%%%%
+# src: player-equip.cc:2033
+{0} is briefly surrounded by shifting shadows.
+
+{0} is briefly surrounded by shifting shadows.
+%%%%
+# src: player-equip.cc:2039
+You feel a force failing to suppress your magic.
+
+You feel a force failing to suppress your magic.
+%%%%
+# src: player-equip.cc:2043
+You feel magic leave you.
+
+You feel magic leave you.
+%%%%
+# src: player-equip.cc:2048
+Space warps around you for a moment!
+
+Space warps around you for a moment!
+%%%%
+# src: player-equip.cc:2052
+{0} begins to ooze corrosive slime!
+
+{0} begins to ooze corrosive slime!
+%%%%
+# src: player-equip.cc:2056
+You feel a bond with {0}.
+
+You feel a bond with {0}.
+%%%%
+# src: player-equip.cc:2060
+{0} quivers in your {1}.
+
+{0} quivers in your {1}.
+%%%%
+# src: player-equip.cc:2065
+Your weapon gleams with eagerness.
+
+Your weapon gleams with eagerness.
+%%%%
+# src: player-equip.cc:2067
+{0} feels dull in your {1}.
+
+{0} feels dull in your {1}.
+%%%%
+# src: player-equip.cc:2071
+Vines begin sprouting from {0}.
+
+Vines begin sprouting from {0}.
+%%%%
+# src: player-equip.cc:2075
+{0} gleams with a vicious edge.
+
+{0} gleams with a vicious edge.
+%%%%
+# src: player-equip.cc:2079
+{0} radiates an overwhelming force.
+
+{0} radiates an overwhelming force.
+%%%%
+# src: player-equip.cc:2083
+You feel a baleful cunning.
+
+You feel a baleful cunning.
+%%%%
+# src: player-equip.cc:2095
+Your athame gleams mockingly in your nearly-{0} state.
+
+Your athame gleams mockingly in your nearly-{0} state.
+%%%%
+# src: player-equip.cc:2101
+Your athame demands its blood price!{0}
+
+Your athame demands its blood price!{0}
+%%%%
+# src: player-equip.cc:2143
+{0} stops flaming.
+
+{0} stops flaming.
+%%%%
+# src: player-equip.cc:2163
+{0} stops crackling.
+
+{0} stops crackling.
+%%%%
+# src: player-equip.cc:2168
+{0} stops dripping with poison.
+
+{0} stops dripping with poison.
+%%%%
+# src: player-equip.cc:2173
+{0} goes still.
+
+{0} goes still.
+%%%%
+# src: player-equip.cc:2183
+You feel the dreadful sensation subside.
+
+You feel the dreadful sensation subside.
+%%%%
+# src: player-equip.cc:2195
+You feel magic returning to you.
+
+You feel magic returning to you.
+%%%%
+# src: player-equip.cc:2210
+{0} stops oozing corrosive slime.
+
+{0} stops oozing corrosive slime.
+%%%%
+# src: player-equip.cc:2215
+{0} stops quivering.
+
+{0} stops quivering.
+%%%%
+# src: player-equip.cc:2219
+You feel very meek.
+
+You feel very meek.
+%%%%
+# src: player-equip.cc:2224
+The vines retreat back into {0}.
+
+The vines retreat back into {0}.
+%%%%
+# src: player-equip.cc:2229
+{0} goes dull.
+
+{0} goes dull.
+%%%%
+# src: player-equip.cc:2234
+{0} stops radiating force.
+
+{0} stops radiating force.
+%%%%
+# src: player-equip.cc:2238
+You feel guileless.
+
+You feel guileless.
+%%%%
+# src: player-equip.cc:2251
+You feel your power drawn to a protective spirit.
+
+You feel your power drawn to a protective spirit.
+%%%%
+# src: player-equip.cc:2256
+Now linked to your health, your magic stops regenerating.
+
+Now linked to your health, your magic stops regenerating.
+%%%%
+# src: player-equip.cc:2263
+You feel the presence of a powerless spirit.
+
+You feel the presence of a powerless spirit.
+%%%%
+# src: player-equip.cc:2266
+You feel spirits watching over you.
+
+You feel spirits watching over you.
+%%%%
+# src: player-equip.cc:2310
+You feel resistant to fire.
+
+You feel resistant to fire.
+%%%%
+# src: player-equip.cc:2314
+You feel resistant to cold.
+
+You feel resistant to cold.
+%%%%
+# src: player-equip.cc:2319
+You feel resistant to poison.
+
+You feel resistant to poison.
+%%%%
+# src: player-equip.cc:2323
+You feel perceptive.
+
+You feel perceptive.
+%%%%
+# src: player-equip.cc:2329
+You become transparent for a moment.
+
+You become transparent for a moment.
+%%%%
+# src: player-equip.cc:2345
+You feel rather ponderous.
+
+You feel rather ponderous.
+%%%%
+# src: player-equip.cc:2353
+You feel strong-willed.
+
+You feel strong-willed.
+%%%%
+# src: player-equip.cc:2362
+You feel stealthy.
+
+You feel stealthy.
+%%%%
+# src: player-equip.cc:2366
+You feel resistant to extremes of temperature.
+
+You feel resistant to extremes of temperature.
+%%%%
+# src: player-equip.cc:2370
+You feel more protected from negative energy.
+
+You feel more protected from negative energy.
+%%%%
+# src: player-equip.cc:2385
+You feel that your aim is more steady.
+
+You feel that your aim is more steady.
+%%%%
+# src: player-equip.cc:2389
+You are surrounded by a repulsion field.
+
+You are surrounded by a repulsion field.
+%%%%
+# src: player-equip.cc:2393
+It gets dark.
+
+It gets dark.
+%%%%
+# src: player-equip.cc:2405
+You feel magic pooling in your {0}.
+
+You feel magic pooling in your {0}.
+%%%%
+# src: player-equip.cc:2412
+Your {0} feel{1} oddly empty.
+
+Your {0} feel{1} oddly empty.
+%%%%
+# src: player-equip.cc:2442
+You feel less resistant to fire.
+
+You feel less resistant to fire.
+%%%%
+# src: player-equip.cc:2446
+You feel less resistant to cold.
+
+You feel less resistant to cold.
+%%%%
+# src: player-equip.cc:2451
+You no longer feel resistant to poison.
+
+You no longer feel resistant to poison.
+%%%%
+# src: player-equip.cc:2457
+You feel less perceptive.
+
+You feel less perceptive.
+%%%%
+# src: player-equip.cc:2478
+That put a bit of spring back into your {0}.
+
+That put a bit of spring back into your {0}.
+%%%%
+# src: player-equip.cc:2489
+You feel less strong-willed.
+
+You feel less strong-willed.
+%%%%
+# src: player-equip.cc:2493
+You feel less protected.
+
+You feel less protected.
+%%%%
+# src: player-equip.cc:2498
+You feel less stealthy.
+
+You feel less stealthy.
+%%%%
+# src: player-equip.cc:2502
+You feel hot and cold all over.
+
+You feel hot and cold all over.
+%%%%
+# src: player-equip.cc:2506
+You feel less protected from negative energy.
+
+You feel less protected from negative energy.
+%%%%
+# src: player-equip.cc:2516
+You feel strangely alone.
+
+You feel strangely alone.
+%%%%
+# src: player-equip.cc:2519, player-equip.cc:2839
+Your magic begins regenerating once more.
+
+Your magic begins regenerating once more.
+%%%%
+# src: player-equip.cc:2525
+Your aim is not that steady anymore.
+
+Your aim is not that steady anymore.
+%%%%
+# src: player-equip.cc:2529
+The haze of the repulsion field disappears.
+
+The haze of the repulsion field disappears.
+%%%%
+# src: player-equip.cc:2533
+The dungeon's light returns to normal.
+
+The dungeon's light returns to normal.
+%%%%
+# src: player-equip.cc:2544
+You feel magic leave your {0}.
+
+You feel magic leave your {0}.
+%%%%
+# src: player-equip.cc:2572
+{0} seems less interested in you.
+
+{0} seems less interested in you.
+%%%%
+# src: player-equip.cc:2576
+You feel less pious.
+
+You feel less pious.
+%%%%
+# src: player-equip.cc:2610, player-equip.cc:2618
+The {0} feel{1} cold and inert.
+
+The {0} feel{1} cold and inert.
+%%%%
+# src: player-equip.cc:2629
+The {0} throb{1} to your{2} body.
+
+The {0} throb{1} to your{2} body.
+%%%%
+# src: player-equip.cc:2636
+The {0} cannot attune {1} to your{2} body.
+
+The {0} cannot attune {1} to your{2} body.
+%%%%
+# src: player-equip.cc:2658
+You feel a shielding aura gather around you.
+
+You feel a shielding aura gather around you.
+%%%%
+# src: player-equip.cc:2696
+You repel a surge of foreign magic.
+
+You repel a surge of foreign magic.
+%%%%
+# src: player-equip.cc:2707
+You feel a surge of self-confidence.
+
+You feel a surge of self-confidence.
+%%%%
+# src: player-equip.cc:2712
+You already have all the faith you need.
+
+You already have all the faith you need.
+%%%%
+# src: player-equip.cc:2721
+You feel a {0}surge of divine interest.
+
+You feel a {0}surge of divine interest.
+%%%%
+# src: player-equip.cc:2730
+You feel no more acrobatic than usual.
+
+You feel no more acrobatic than usual.
+%%%%
+# src: player-equip.cc:2732
+You feel ready to tumble and roll out of harm's way.
+
+You feel ready to tumble and roll out of harm's way.
+%%%%
+# src: player-equip.cc:2740
+You feel a wild power.
+
+You feel a wild power.
+%%%%
+# src: player-equip.cc:2745
+You feel a deeper understanding of alchemy.
+
+You feel a deeper understanding of alchemy.
+%%%%
+# src: player-equip.cc:2749
+You feel as though your troubles will go away faster.
+
+You feel as though your troubles will go away faster.
+%%%%
+# src: player-equip.cc:2878
+Space warps into you!
+
+Space warps into you!
+%%%%
+# src: player-notices.cc:653
+<green>Wyrmbane glows as a worthy foe approaches.</green>
+
+<green>Wyrmbane glows as a worthy foe approaches.</green>
+%%%%
+# src: player-notices.cc:695
+Gozag grants {0} a complimentary blessing in exchange for {1} services.
+
+Gozag grants {0} a complimentary blessing in exchange for {1} services.
+%%%%
+# src: player-reacts.cc:170
+Careful! {0}
+
+Careful! {0}
+%%%%
+# src: player-reacts.cc:201
+You turn to {0}{1}.
+
+You turn to {0}{1}.
+%%%%
+# src: player-reacts.cc:216
+Your limbs are stiffening.
+
+Your limbs are stiffening.
+%%%%
+# src: player-reacts.cc:242
+You feel less attractive to monsters.
+
+You feel less attractive to monsters.
+%%%%
+# src: player-reacts.cc:257
+You can act again.
+
+You can act again.
+%%%%
+# src: player-reacts.cc:274
+The heat melts your icy armour.
+
+The heat melts your icy armour.
+%%%%
+# src: player-reacts.cc:385
+Monsters! Monsters everywhere! You have to get out of here!
+
+Monsters! Monsters everywhere! You have to get out of here!
+%%%%
+# src: player-reacts.cc:387
+You reel with horror at the sight of these foes!
+
+You reel with horror at the sight of these foes!
+%%%%
+# src: player-reacts.cc:389
+You feel a twist of horror at the sight of this foe.
+
+You feel a twist of horror at the sight of this foe.
+%%%%
+# src: player-reacts.cc:533
+Some mannequins begin to dance....
+
+Some mannequins begin to dance....
+%%%%
+# src: player-reacts.cc:535
+A mannequin begins to dance....
+
+A mannequin begins to dance....
+%%%%
+# src: player-reacts.cc:567
+A chaotic battlecube coalesces beside you.
+
+A chaotic battlecube coalesces beside you.
+%%%%
+# src: player-reacts.cc:607
+The roots around you sink back into the ground.
+
+The roots around you sink back into the ground.
+%%%%
+# src: player-reacts.cc:609
+The zombie hands constricting you return to the earth.
+
+The zombie hands constricting you return to the earth.
+%%%%
+# src: player-reacts.cc:650
+Your orb has finished recharging its magic.
+
+Your orb has finished recharging its magic.
+%%%%
+# src: player-reacts.cc:735
+Your recitation is interrupted.
+
+Your recitation is interrupted.
+%%%%
+# src: player-reacts.cc:775
+You finish reciting {0}
+
+You finish reciting {0}
+%%%%
+# src: player-reacts.cc:789
+{0} emerges from the mists of memory!
+
+{0} emerges from the mists of memory!
+%%%%
+# src: player-reacts.cc:836
+You feel your existence waver again.
+
+You feel your existence waver again.
+%%%%
+# src: player-reacts.cc:942
+Piety increases by 1 due to piety pool.
+
+Piety increases by 1 due to piety pool.
+%%%%
+# src: player-reacts.cc:945
+Piety pool is now empty.
+
+Piety pool is now empty.
+%%%%
+# src: player-reacts.cc:967
+Your fortress blast dissipates harmlessly.
+
+Your fortress blast dissipates harmlessly.
+%%%%
+# src: player-reacts.cc:1033
+You finish coughing all the {0} out of your lungs.
+
+You finish coughing all the {0} out of your lungs.
+%%%%
+# src: player-reacts.cc:1039
+Your lungs strain for air.
+
+Your lungs strain for air.
+%%%%
+# src: player-reacts.cc:1155
+As the last of your armour is driven back to you, your cacophony ends.
+
+As the last of your armour is driven back to you, your cacophony ends.
+%%%%
+# src: player-reacts.cc:1178
+You are ready to perform a blood rite again.
+
+You are ready to perform a blood rite again.
+%%%%
+# src: player-reacts.cc:1187
+Your time-warped blood is ready to ripple again.
+
+Your time-warped blood is ready to ripple again.
+%%%%
+# src: player-reacts.cc:1194
+The buzzing within you returns to its normal rhythm.
+
+The buzzing within you returns to its normal rhythm.
+%%%%
+# src: player-reacts.cc:1200
+You feel your defences recover.
+
+You feel your defences recover.
+%%%%
+# src: player-reacts.cc:1209
+Your {0} have fully recharged.
+
+Your {0} have fully recharged.
+%%%%
+# src: player-reacts.cc:1308
+Your {0} attune{1} to your body, and you begin to {2}.
+
+Your {0} attune{1} to your body, and you begin to {2}.
+%%%%
+# src: player-reacts.cc:1384
+The wailing of tortured souls fills the air!
+
+The wailing of tortured souls fills the air!
+%%%%
+# src: player-stats.cc:91, player.cc:3891
+Your base attributes are Str {0}, Int {1}, Dex {2}.
+
+Your base attributes are Str {0}, Int {1}, Dex {2}.
+%%%%
+# src: player-stats.cc:155
+Uppercase letters only, please.
+
+Uppercase letters only, please.
+%%%%
+# src: player-stats.cc:398
+Bad stat: {0}
+
+Bad stat: {0}
+%%%%
+# src: player-stats.cc:413
+You have lost all your {0}. It will be difficult to act quickly in this state!
+
+You have lost all your {0}. It will be difficult to act quickly in this state!
+%%%%
+# src: player-stats.cc:420
+You have recovered your {0}.
+
+You have recovered your {0}.
+%%%%
+# src: player.cc:111
+The curse of the Prune overcomes you.
+
+The curse of the Prune overcomes you.
+%%%%
+# src: player.cc:141
+{0} slides away as you move {1} it!
+
+{0} slides away as you move {1} it!
+%%%%
+# src: player.cc:316
+You cannot enter water in your current form.
+
+You cannot enter water in your current form.
+%%%%
+# src: player.cc:594
+It's unwise to walk into this.
+
+It's unwise to walk into this.
+%%%%
+# src: player.cc:611
+{0} is being constricted!
+
+{0} is being constricted!
+%%%%
+# src: player.cc:623
+{0} cannot move out of your way! (Use ctrl+direction or * direction to deconstruct it instead.)
+
+{0} cannot move out of your way! (Use ctrl+direction or * direction to deconstruct it instead.)
+%%%%
+# src: player.cc:627
+{0} cannot move out of your way!
+
+{0} cannot move out of your way!
+%%%%
+# src: player.cc:665
+There is no room for {0} to move out of your way! (Try telling them to retreat with <w>{1}r</w> instead.)
+
+There is no room for {0} to move out of your way! (Try telling them to retreat with <w>{1}r</w> instead.)
+%%%%
+# src: player.cc:706
+You {0} the toxic bog.
+
+You {0} the toxic bog.
+%%%%
+# src: player.cc:709
+You {0} the {1} water.
+
+You {0} the {1} water.
+%%%%
+# src: player.cc:716
+Moving in this stuff is going to be slow.
+
+Moving in this stuff is going to be slow.
+%%%%
+# src: player.cc:718
+...and don't expect to remain undetected.
+
+...and don't expect to remain undetected.
+%%%%
+# src: player.cc:720
+Don't expect to remain undetected while in the water.
+
+Don't expect to remain undetected while in the water.
+%%%%
+# src: player.cc:782
+{0} is dragged along with you!
+
+{0} is dragged along with you!
+%%%%
+# src: player.cc:935
+Acid dripping from the walls corrodes you.
+
+Acid dripping from the walls corrodes you.
+%%%%
+# src: player.cc:2776
+Your life force feels restored.
+
+Your life force feels restored.
+%%%%
+# src: player.cc:2800
+You feel power welling in your lungs.
+
+You feel power welling in your lungs.
+%%%%
+# src: player.cc:2815
+You feel ready to make another cacophony.
+
+You feel ready to make another cacophony.
+%%%%
+# src: player.cc:2833
+You feel ready to scatter into bats once more.
+
+You feel ready to scatter into bats once more.
+%%%%
+# src: player.cc:2851
+You feel ready to drown your foes once more.
+
+You feel ready to drown your foes once more.
+%%%%
+# src: player.cc:2867
+You feel the doom around you dissipate.
+
+You feel the doom around you dissipate.
+%%%%
+# src: player.cc:3040
+Extra life!
+
+Extra life!
+%%%%
+# src: player.cc:3182
+Your capacity for spells is full, and you lose access to an earlier spell.
+
+Your capacity for spells is full, and you lose access to an earlier spell.
+%%%%
+# src: player.cc:3197
+The power to cast {0} wells up from within.
+
+The power to cast {0} wells up from within.
+%%%%
+# src: player.cc:3234
+You remember only oblivion.
+
+You remember only oblivion.
+%%%%
+# src: player.cc:3249
+You remember {0}.
+
+You remember {0}.
+%%%%
+# src: player.cc:3250
+(You can now cast {0}.)
+
+(You can now cast {0}.)
+%%%%
+# src: player.cc:3297
+Welcome back to level {0}!
+
+Welcome back to level {0}!
+%%%%
+# src: player.cc:3311
+You have reached level 27, the final one!
+
+You have reached level 27, the final one!
+%%%%
+# src: player.cc:3313
+You have reached level {0}, the highest you will ever reach!
+
+You have reached level {0}, the highest you will ever reach!
+%%%%
+# src: player.cc:3317
+You have reached level {0}!
+
+You have reached level {0}!
+%%%%
+# src: player.cc:3352
+Your skin feels tougher.
+
+Your skin feels tougher.
+%%%%
+# src: player.cc:3385
+Your scales start taking on {0} colour.
+
+Your scales start taking on {0} colour.
+%%%%
+# src: player.cc:3398
+You learn {0} {1}{2}.
+
+You learn {0} {1}{2}.
+%%%%
+# src: player.cc:3446
+You feel monstrous as your demonic heritage exerts itself.
+
+You feel monstrous as your demonic heritage exerts itself.
+%%%%
+# src: player.cc:3470
+Your demonic ancestry asserts itself...
+
+Your demonic ancestry asserts itself...
+%%%%
+# src: player.cc:3494
+You feel a burst of inspiration! You are finally ready to make a one-of-a-kind gizmo!
+
+You feel a burst of inspiration! You are finally ready to make a one-of-a-kind gizmo!
+%%%%
+# src: player.cc:3496
+(press <w>{0}</w> on the <w>{1}</w>bility menu to create your gizmo)
+
+(press <w>{0}</w> on the <w>{1}</w>bility menu to create your gizmo)
+%%%%
+# src: player.cc:3523
+Your scales feel tougher.
+
+Your scales feel tougher.
+%%%%
+# src: player.cc:3820
+Your attack delay is about {0}{1}{2}.
+
+Your attack delay is about {0}{1}{2}.
+%%%%
+# src: player.cc:3843
+Your damage rating with {0} is about {1}
+
+Your damage rating with {0} is about {1}
+%%%%
+# src: player.cc:3859
+You are illuminated by a large divine halo.
+
+You are illuminated by a large divine halo.
+%%%%
+# src: player.cc:3861
+You are illuminated by a divine halo.
+
+You are illuminated by a divine halo.
+%%%%
+# src: player.cc:3863
+You are illuminated by a small divine halo.
+
+You are illuminated by a small divine halo.
+%%%%
+# src: player.cc:3866
+An external divine halo illuminates you.
+
+An external divine halo illuminates you.
+%%%%
+# src: player.cc:4192
+* * * LOW MAGIC WARNING * * *
+
+* * * LOW MAGIC WARNING * * *
+%%%%
+# src: player.cc:4205
+* * * LOW HITPOINT WARNING * * *
+
+* * * LOW HITPOINT WARNING * * *
+%%%%
+# src: player.cc:4281
+You cannot pay life while functionally dead.
+
+You cannot pay life while functionally dead.
+%%%%
+# src: player.cc:4295
+You don't have enough health at the moment.
+
+You don't have enough health at the moment.
+%%%%
+# src: player.cc:4320
+You don't have enough magic capacity.
+
+You don't have enough magic capacity.
+%%%%
+# src: player.cc:4322
+You don't have enough magic at the moment.
+
+You don't have enough magic at the moment.
+%%%%
+# src: player.cc:4699
+Your magical contamination has faded to a safe level.
+
+Your magical contamination has faded to a safe level.
+%%%%
+# src: player.cc:4705
+You fade completely from view now that you are no longer glowing from magical contamination.
+
+You fade completely from view now that you are no longer glowing from magical contamination.
+%%%%
+# src: player.cc:4711
+Your magical contamination has completely faded away.
+
+Your magical contamination has completely faded away.
+%%%%
+# src: player.cc:4753
+You feel momentarily confused.
+
+You feel momentarily confused.
+%%%%
+# src: player.cc:4760
+Your divine stamina protects you from confusion!
+
+Your divine stamina protects you from confusion!
+%%%%
+# src: player.cc:4773
+You are {0}confused.
+
+You are {0}confused.
+%%%%
+# src: player.cc:4822
+You are lethally poisoned!
+
+You are lethally poisoned!
+%%%%
+# src: player.cc:4825
+You are {0}poisoned.
+
+You are {0}poisoned.
+%%%%
+# src: player.cc:4958
+You feel {0}sick.
+
+You feel {0}sick.
+%%%%
+# src: player.cc:5084
+Your divine stamina protects you from the miasma!
+
+Your divine stamina protects you from the miasma!
+%%%%
+# src: player.cc:5129
+You are even more covered in {0}liquid fire!
+
+You are even more covered in {0}liquid fire!
+%%%%
+# src: player.cc:5134
+You are covered in {0}liquid fire! Move or burn!
+
+You are covered in {0}liquid fire! Move or burn!
+%%%%
+# src: player.cc:5150
+You dip into the water, and the flames go out!
+
+You dip into the water, and the flames go out!
+%%%%
+# src: player.cc:5158
+The liquid fire burns you{0}{1}
+
+The liquid fire burns you{0}{1}
+%%%%
+# src: player.cc:5174
+The liquid fire finally exhausts itself.
+
+The liquid fire finally exhausts itself.
+%%%%
+# src: player.cc:5196
+You shake off the liquid fire.
+
+You shake off the liquid fire.
+%%%%
+# src: player.cc:5200
+You shake off some of the fire as you move.
+
+You shake off some of the fire as you move.
+%%%%
+# src: player.cc:5238
+Your stasis prevents you from being slowed.
+
+Your stasis prevents you from being slowed.
+%%%%
+# src: player.cc:5248
+You already are as slow as you could be.
+
+You already are as slow as you could be.
+%%%%
+# src: player.cc:5252, player.cc:5432
+You feel yourself slow down.
+
+You feel yourself slow down.
+%%%%
+# src: player.cc:5254
+You feel as though you will be slow longer.
+
+You feel as though you will be slow longer.
+%%%%
+# src: player.cc:5287, player.cc:5398
+You feel yourself speed up.
+
+You feel yourself speed up.
+%%%%
+# src: player.cc:5303
+Barbed spikes become lodged in your body.
+
+Barbed spikes become lodged in your body.
+%%%%
+# src: player.cc:5309
+More barbed spikes become lodged in your body.
+
+More barbed spikes become lodged in your body.
+%%%%
+# src: player.cc:5337
+You are blinded for an even longer time.
+
+You are blinded for an even longer time.
+%%%%
+# src: player.cc:5339
+You are blinded!
+
+You are blinded!
+%%%%
+# src: player.cc:5369
+You recover from your berserk rage.
+
+You recover from your berserk rage.
+%%%%
+# src: player.cc:5383
+Your stasis prevents you from being hasted.
+
+Your stasis prevents you from being hasted.
+%%%%
+# src: player.cc:5400
+You already have as much speed as you can handle.
+
+You already have as much speed as you can handle.
+%%%%
+# src: player.cc:5402
+You feel as though your hastened speed will last longer.
+
+You feel as though your hastened speed will last longer.
+%%%%
+# src: player.cc:5424
+Your extra speed is starting to run out.
+
+Your extra speed is starting to run out.
+%%%%
+# src: player.cc:5478, player.cc:5495
+You feel less invigorated.
+
+You feel less invigorated.
+%%%%
+# src: player.cc:5509
+The frozen ramparts melt away.
+
+The frozen ramparts melt away.
+%%%%
+# src: player.cc:5603
+Your tail turns into legs as you fly out of the water.
+
+Your tail turns into legs as you fly out of the water.
+%%%%
+# src: player.cc:5607
+You swoop lightly up into the air.
+
+You swoop lightly up into the air.
+%%%%
+# src: player.cc:5609
+You fly up into the air.
+
+You fly up into the air.
+%%%%
+# src: player.cc:5619
+You feel {0} buoyant.
+
+You feel {0} buoyant.
+%%%%
+# src: player.cc:5629
+You can't survive in this terrain! You fly above the {0}, but the process is draining.
+
+You can't survive in this terrain! You fly above the {0}, but the process is draining.
+%%%%
+# src: player.cc:5666
+You float gracefully downwards.
+
+You float gracefully downwards.
+%%%%
+# src: player.cc:6272
+{0} prevents your banishment from the Arena!
+
+{0} prevents your banishment from the Arena!
+%%%%
+# src: player.cc:6279
+{0} refuses to let the Abyss claim you during a challenge!
+
+{0} refuses to let the Abyss claim you during a challenge!
+%%%%
+# src: player.cc:6287
+You resist the pull of the Abyss.
+
+You resist the pull of the Abyss.
+%%%%
+# src: player.cc:6294
+You wobble for a moment.
+
+You wobble for a moment.
+%%%%
+# src: player.cc:6437
+Your divine shield fades away.
+
+Your divine shield fades away.
+%%%%
+# src: player.cc:7732
+Your boots keep you from {0}.
+
+Your boots keep you from {0}.
+%%%%
+# src: player.cc:7734
+Your magic anchors you in place.
+
+Your magic anchors you in place.
+%%%%
+# src: player.cc:7774
+You are splashed with acid{0}{1}
+
+You are splashed with acid{0}{1}
+%%%%
+# src: player.cc:7814
+Your stasis prevents you from being paralysed.
+
+Your stasis prevents you from being paralysed.
+%%%%
+# src: player.cc:7822, player.cc:7910
+You shrug off the repeated attempt to disable you.
+
+You shrug off the repeated attempt to disable you.
+%%%%
+# src: player.cc:7828
+You suddenly lose the ability to move!
+
+You suddenly lose the ability to move!
+%%%%
+# src: player.cc:7866
+Your divine stamina protects you from petrification!
+
+Your divine stamina protects you from petrification!
+%%%%
+# src: player.cc:7883
+You are slowing down.
+
+You are slowing down.
+%%%%
+# src: player.cc:7892
+You have turned to stone.
+
+You have turned to stone.
+%%%%
+# src: player.cc:7905
+Your clarity of mind shields you.
+
+Your clarity of mind shields you.
+%%%%
+# src: player.cc:7917
+You {0}
+
+You {0}
+%%%%
+# src: player.cc:7919
+You feel overwhelmed by frustration!
+
+You feel overwhelmed by frustration!
+%%%%
+# src: player.cc:8129
+Your divine stamina protects you from disease!
+
+Your divine stamina protects you from disease!
+%%%%
+# src: player.cc:8133
+You feel ill.
+
+You feel ill.
+%%%%
+# src: player.cc:8236
+You glow brighter.
+
+You glow brighter.
+%%%%
+# src: player.cc:8238
+You are outlined in light.
+
+You are outlined in light.
+%%%%
+# src: player.cc:8241
+You feel strangely conspicuous.
+
+You feel strangely conspicuous.
+%%%%
+# src: player.cc:8401
+Doom befalls you....
+
+Doom befalls you....
+%%%%
+# src: player.cc:8479
+You shrug off repeated attempt to disable you.
+
+You shrug off repeated attempt to disable you.
+%%%%
+# src: player.cc:8487
+You can't fall asleep in your current state!
+
+You can't fall asleep in your current state!
+%%%%
+# src: player.cc:8496
+You fall asleep.
+
+You fall asleep.
+%%%%
+# src: player.cc:8516
+You wake up.
+
+You wake up.
+%%%%
+# src: player.cc:8527
+You snap out of your daze.
+
+You snap out of your daze.
+%%%%
+# src: player.cc:8564
+Your tunneler's instincts keep you from falling into a shaft!
+
+Your tunneler's instincts keep you from falling into a shaft!
+%%%%
+# src: player.cc:8569
+Yredelemnul refuses to let your conquest be stopped by a trick of the earth!
+
+Yredelemnul refuses to let your conquest be stopped by a trick of the earth!
+%%%%
+# src: player.cc:8584
+You can't shaft yourself in your current form.
+
+You can't shaft yourself in your current form.
+%%%%
+# src: player.cc:8591
+You can't shaft yourself while {0}.
+
+You can't shaft yourself while {0}.
+%%%%
+# src: player.cc:8598
+You can't shaft yourself while unable to move.
+
+You can't shaft yourself while unable to move.
+%%%%
+# src: player.cc:8607
+You can't shaft yourself on this level.
+
+You can't shaft yourself on this level.
+%%%%
+# src: player.cc:8614
+You can't shaft yourself on this terrain.
+
+You can't shaft yourself on this terrain.
+%%%%
+# src: player.cc:8627
+A shaft appears beneath you!
+
+A shaft appears beneath you!
+%%%%
+# src: player.cc:8742
+You escape {0} grasp.
+
+You escape {0} grasp.
+%%%%
+# src: player.cc:8759
+{0} grasp on you weakens, but your attempt to escape fails.
+
+{0} grasp on you weakens, but your attempt to escape fails.
+%%%%
+# src: player.cc:8771
+The mark upon you grows brighter.
+
+The mark upon you grows brighter.
+%%%%
+# src: player.cc:8776
+A sentinel's mark forms upon you.
+
+A sentinel's mark forms upon you.
+%%%%
+# src: player.cc:8828
+You feel your attacks grow feeble.
+
+You feel your attacks grow feeble.
+%%%%
+# src: player.cc:8830
+You feel as though you will be weak longer.
+
+You feel as though you will be weak longer.
+%%%%
+# src: player.cc:8838
+You feel your spells grow feeble.
+
+You feel your spells grow feeble.
+%%%%
+# src: player.cc:8840
+You feel as though your spells will be weakened for longer.
+
+You feel as though your spells will be weakened for longer.
+%%%%
+# src: player.cc:8850
+Your willpower is stripped away!
+
+Your willpower is stripped away!
+%%%%
+# src: player.cc:8863
+You feel your power leaking away.
+
+You feel your power leaking away.
+%%%%
+# src: player.cc:8888
+Your body becomes as fragile as glass!
+
+Your body becomes as fragile as glass!
+%%%%
+# src: player.cc:8890
+You feel your fragility will last longer.
+
+You feel your fragility will last longer.
+%%%%
+# src: player.cc:8909
+{0} floods into your lungs!
+
+{0} floods into your lungs!
+%%%%
+# src: player.cc:9091
+{0} enhances the healing.
+
+{0} enhances the healing.
+%%%%
+# src: player.cc:9097
+The healing is enhanced.
+
+The healing is enhanced.
+%%%%
+# src: player.cc:9101
+Your system rejects the healing.
+
+Your system rejects the healing.
+%%%%
+# src: player.cc:9103
+Your system partially rejects the healing.
+
+Your system partially rejects the healing.
+%%%%
+# src: player.cc:9261
+The {0}{1} flies open!
+
+The {0}{1} flies open!
+%%%%
+# src: player.cc:9274
+The {0}{1} flies open with a bang!
+
+The {0}{1} flies open with a bang!
+%%%%
+# src: player.cc:9284
+As you open the {0}{1}, it creaks loudly!
+
+As you open the {0}{1}, it creaks loudly!
+%%%%
+# src: player.cc:9381
+Something is blocking the {0}!
+
+Something is blocking the {0}!
+%%%%
+# src: player.cc:9387
+There's a creature in the {0}!
+
+There's a creature in the {0}!
+%%%%
+# src: player.cc:9395
+There's something jamming the {0}.
+
+There's something jamming the {0}.
+%%%%
+# src: player.cc:9403
+There's a thick-headed creature in the {0}!
+
+There's a thick-headed creature in the {0}!
+%%%%
+# src: player.cc:9431
+You slam the {0}{1} shut{2}!
+
+You slam the {0}{1} shut{2}!
+%%%%
+# src: player.cc:9445
+You slam the {0}{1} shut with a bang{2}!
+
+You slam the {0}{1} shut with a bang{2}!
+%%%%
+# src: player.cc:9458
+As you close the {0}{1}{2}, it creaks loudly!
+
+As you close the {0}{1}{2}, it creaks loudly!
+%%%%
+# src: player.cc:9471
+You reach down and close the {0}{1}{2}.
+
+You reach down and close the {0}{1}{2}.
+%%%%
+# src: player.cc:9478
+You close the {0}{1}{2}.
+
+You close the {0}{1}{2}.
+%%%%
+# src: player.cc:9573
+You are exhausted.
+
+You are exhausted.
+%%%%
+# src: player.cc:9616
+Your blood congeals into armour.
+
+Your blood congeals into armour.
+%%%%
+# src: player.cc:9628
+Your weapon exudes an aura of protection.
+
+Your weapon exudes an aura of protection.
+%%%%
+# src: player.cc:9739
+You feel bolstered by spreading misfortune.
+
+You feel bolstered by spreading misfortune.
+%%%%
+# src: player.cc:9801
+You devour the vestiges of {0}'s existence in your flames.
+
+You devour the vestiges of {0}'s existence in your flames.
+%%%%
+# src: player.cc:9861
+You feel {0}agile all of a sudden.
+
+You feel {0}agile all of a sudden.
+%%%%
+# src: skills.cc:333
+You have mastered {0}!
+
+You have mastered {0}!
+%%%%
+# src: skills.cc:336
+Your {0}{1} skill {2} to level {3}!
+
+Your {0}{1} skill {2} to level {3}!
+%%%%
+# src: skills.cc:343
+Your {0}{1} skill {2} {3} levels and is now at level {4}!
+
+Your {0}{1} skill {2} {3} levels and is now at level {4}!
+%%%%
+# src: skills.cc:692
+You cannot train any new skills!
+
+You cannot train any new skills!
+%%%%
+# src: skills.cc:715
+You need to enable at least one skill for training.
+
+You need to enable at least one skill for training.
+%%%%
+# src: skills.cc:1203
+{0}raining target {1}.{2} for {3} reached!
+
+{0}raining target {1}.{2} for {3} reached!
+%%%%
+# src: skills.cc:1504
+You feel the winds around you beginning to shift...
+
+You feel the winds around you beginning to shift...
+%%%%
+# src: skills.cc:1623
+You have finished your manual of {0} and {1}toss it away.
+
+You have finished your manual of {0} and {1}toss it away.
+%%%%
+# src: skills.cc:1929
+Your training target must be 27 or below!
+
+Your training target must be 27 or below!
+%%%%
+# src: skills.cc:1936
+You can't set training targets!
+
+You can't set training targets!
+%%%%
+# src: skills.cc:1939
+Clearing the {0}skill training target for {1}.
+
+Clearing the {0}skill training target for {1}.
+%%%%
+# src: skills.cc:1944
+Setting a {0}skill training target for {1} at {2}.{3}.
+
+Setting a {0}skill training target for {1} at {2}.{3}.
+%%%%
+# src: tags.cc:1209
+Placing missing branch entry: {0}.
+
+Placing missing branch entry: {0}.
+%%%%
+# src: tags.cc:1237
+Placing missing branch exit: {0}.
+
+Placing missing branch exit: {0}.
+%%%%
+# src: tags.cc:1366
+Error: monster {0} in {1} at ({2},{3})
+
+Error: monster {0} in {1} at ({2},{3})
+%%%%
+# src: tags.cc:1604
+Placing emergency exit: {0}.
+
+Placing emergency exit: {0}.
+%%%%
+# src: tags.cc:2008
+Failed to save Lua data: {0}
+
+Failed to save Lua data: {0}
+%%%%
+# src: tags.cc:2381
+Dead monster {0} in transit list in saved game, ignoring.
+
+Dead monster {0} in transit list in saved game, ignoring.
+%%%%
+# src: tags.cc:3909
+Mutation #{0} out of sync, fixing up.
+
+Mutation #{0} out of sync, fixing up.
+%%%%
+# src: tags.cc:4548
+Timer {0} next trigger in the past [{1} < {2}]
+
+Timer {0} next trigger in the past [{1} < {2}]
+%%%%
+# src: tags.cc:4871
+Failed to load Lua persist table: {0}
+
+Failed to load Lua persist table: {0}
+%%%%
+# src: tags.cc:4955
+Fixing up incorrect heavenly storm key
+
+Fixing up incorrect heavenly storm key
+%%%%
+# src: tags.cc:5171
+Fixed bad positions for inventory slots {0}
+
+Fixed bad positions for inventory slots {0}
+%%%%
+# src: tags.cc:5730
+Save file has uninitialized PlaceInfo for branch {0}
+
+Save file has uninitialized PlaceInfo for branch {0}
+%%%%
+# src: tags.cc:7431
+Marshalled monster #{0} {1}
+
+Marshalled monster #{0} {1}
+%%%%
+# src: tags.cc:7436
+Marshalled monster #{0} {1} out of bounds at ({2}, {3})
+
+Marshalled monster #{0} {1} out of bounds at ({2}, {3})
+%%%%
+# src: tags.cc:7460
+Writing '{0}' into save.
+
+Writing '{0}' into save.
+%%%%
+# src: tags.cc:8520
+apostle "{0}" had incorrect damage tracking: {1} > {2}
+
+apostle "{0}" had incorrect damage tracking: {1} > {2}
+%%%%
+# src: tags.cc:8605
+Unmarshalled monster #{0} {1}
+
+Unmarshalled monster #{0} {1}
+%%%%
+# src: tags.cc:8610
+Unmarshalled monster #{0} {1} out of bounds at ({2}, {3})
+
+Unmarshalled monster #{0} {1} out of bounds at ({2}, {3})
+%%%%
+# src: tags.cc:8618
+({0}, {1}) for {2} already occupied by {3}
+
+({0}, {1}) for {2} already occupied by {3}
+%%%%
+# src: tags.cc:8647
+elsewhere companion has duplicate mid {0}: {1}
+
+elsewhere companion has duplicate mid {0}: {1}
+%%%%
+# src: tags.cc:8793
+Reading tile_names[{0}] = {1}
+
+Reading tile_names[{0}] = {1}
+%%%%
+# src: tags.cc:8852
+Index out of bounds: idx = {0} - 1, size(tile_names) = {1}
+
+Index out of bounds: idx = {0} - 1, size(tile_names) = {1}
+%%%%
+# src: tags.cc:8863
+tilename {0} (index {1}) not found
+
+tilename {0} (index {1}) not found
+%%%%
+# src: tags.cc:8869
+tilename {0} (index {1}) resolves to tile {2}
+
+tilename {0} (index {1}) resolves to tile {2}
+%%%%
+# src: timed-effects.cc:90
+Your body shudders with the violent release of wild energies!
+
+Your body shudders with the violent release of wild energies!
+%%%%
+# src: timed-effects.cc:140
+Your body momentarily shudders from a surge of wild energies until Zin's power calms it.
+
+Your body momentarily shudders from a surge of wild energies until Zin's power calms it.
+%%%%
+# src: timed-effects.cc:202
+{0} gurgles merrily.
+
+{0} gurgles merrily.
+%%%%
+# src: timed-effects.cc:205
+You hear {0} splatter{1}.
+
+You hear {0} splatter{1}.
+%%%%
+# src: timed-effects.cc:210
+{0} says: Divide and consume!
+
+{0} says: Divide and consume!
+%%%%
+# src: timed-effects.cc:233
+You feel a genetic drift.
+
+You feel a genetic drift.
+%%%%
+# src: timed-effects.cc:315
+Death has come for you....
+
+Death has come for you....
+%%%%
+# src: timed-effects.cc:365
+{0} shimmers and splits apart.
+
+{0} shimmers and splits apart.
+%%%%
+# src: timed-effects.cc:726
+The walls disappear{0}!
+
+The walls disappear{0}!
+%%%%
+# src: timed-effects.cc:729
+Zin {0} {1} {2}.
+
+Zin {0} {1} {2}.
+%%%%
+# src: timed-effects.cc:741
+You hear a deep rumble.
+
+You hear a deep rumble.
+%%%%
+# src: timed-effects.cc:743
+You feel the ground shudder.
+
+You feel the ground shudder.
+%%%%
+# src: timed-effects.cc:818
+The portal closes; {0} is severed.
+
+The portal closes; {0} is severed.
+%%%%
+# src: timed-effects.cc:901
+Your flames quiet as the last of your memories are burnt away.
+
+Your flames quiet as the last of your memories are burnt away.
+%%%%
+# src: timed-effects.cc:1007
+The runic seals fade away.
+
+The runic seals fade away.
+%%%%
+# src: timed-effects.cc:1009
+The runic seal fades away.
+
+The runic seal fades away.
+%%%%
+# src: timed-effects.cc:1012
+Your binding sigils disappear.
+
+Your binding sigils disappear.
+%%%%
+# src: timed-effects.cc:1014
+Your binding sigil disappears.
+
+Your binding sigil disappears.
+%%%%
+# src: timed-effects.cc:1213
+The spike launcher falls apart.
+
+The spike launcher falls apart.
+%%%%
+# src: timed-effects.cc:1216
+{0} spike launcher falls apart as {1} grow{2} too distant to maintain it.
+
+{0} spike launcher falls apart as {1} grow{2} too distant to maintain it.
+%%%%
+# src: timed-effects.cc:1265
+{0} spike launcher falls apart.
+
+{0} spike launcher falls apart.
+%%%%
+# src: transform.cc:1937
+{0} right now would cause you to {1}!
+
+{0} right now would cause you to {1}!
+%%%%
+# src: transform.cc:1969
+{0} right now would shatter {1}!
+
+{0} right now would shatter {1}!
+%%%%
+# src: transform.cc:2060
+Transforming right now would cause you to {0}!
+
+Transforming right now would cause you to {0}!
+%%%%
+# src: transform.cc:2117
+{0} goes dull and lifeless in your grasp.
+
+{0} goes dull and lifeless in your grasp.
+%%%%
+# src: transform.cc:2134
+Your roots penetrate the ground.
+
+Your roots penetrate the ground.
+%%%%
+# src: transform.cc:2138
+You feel strangely stable.
+
+You feel strangely stable.
+%%%%
+# src: transform.cc:2168
+Gozag's golden gift will leave your new mouth with nothing to eat.
+
+Gozag's golden gift will leave your new mouth with nothing to eat.
+%%%%
+# src: transform.cc:2185
+You can see so much more now....
+
+You can see so much more now....
+%%%%
+# src: transform.cc:2256
+Your mandibles meld away.
+
+Your mandibles meld away.
+%%%%
+# src: transform.cc:2478
+Your tiny sun winks out.
+
+Your tiny sun winks out.
+%%%%
+# src: transform.cc:2501
+Your vision is no longer so expansive.
+
+Your vision is no longer so expansive.
+%%%%
+# src: transform.cc:2520
+{0} evaporate!
+
+{0} evaporate!
+%%%%
+# src: transform.cc:2651
+Your legs become a tail as you dive into the water.
+
+Your legs become a tail as you dive into the water.
+%%%%
+# src: transform.cc:2654
+...but don't expect to remain undetected.
+
+...but don't expect to remain undetected.
+%%%%
+# src: transform.cc:2888
+Your maw growls hungrily at the sight of {0}.
+
+Your maw growls hungrily at the sight of {0}.
+%%%%
+# src: transform.cc:2893
+Your maw growls hungrily at the sight of {0}, but you resist your urges.
+
+Your maw growls hungrily at the sight of {0}, but you resist your urges.
+%%%%
+# src: transform.cc:2912
+{0} loses {1} in your eye{2}.
+
+{0} loses {1} in your eye{2}.
+%%%%
+# src: transform.cc:2920
+{0} is briefly mesmerised by your gaze.
+
+{0} is briefly mesmerised by your gaze.
+%%%%
+# src: transform.cc:2962
+{0} finishes recrystalising.
+
+{0} finishes recrystalising.
+%%%%
+# src: transform.cc:3085
+{0} surges with power!
+
+{0} surges with power!
+%%%%
+# src: transform.cc:3108
+Your mantle thrums with power.
+
+Your mantle thrums with power.
+%%%%
+# src: transform.cc:3178
+You condense the dungeon air into a potion of mist.
+
+You condense the dungeon air into a potion of mist.
+%%%%
+# src: transform.cc:3211
+The potion decomposes into {0} within you.
+
+The potion decomposes into {0} within you.
+%%%%
+# src: transform.cc:3264
+{0} billows from you!
+
+{0} billows from you!
+%%%%

@@ -1,0 +1,75 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [develop, main]
+  push:
+    branches: [develop, main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: validate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Translation files are normalised (run tools/normalize.py)
+        run: |
+          python3 tools/normalize.py
+          git diff --exit-code -- translations
+      - name: Validate translations
+        run: python3 tools/validate.py
+      - name: Coverage summary
+        run: |
+          python3 tools/coverage.py --md coverage.md
+          cat coverage.md >> "$GITHUB_STEP_SUMMARY"
+
+  engine-tests:
+    name: engine-tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: l10n core unit tests (C++11, ASan/UBSan)
+        run: |
+          g++ -std=c++11 -Wall -Wextra -pedantic -Werror \
+              -fsanitize=address,undefined -I engine \
+              engine/l10n-core.cc engine/tests/test_l10n_core.cc -o t_l10n
+          ./t_l10n
+
+  console-build:
+    name: console-build
+    needs: [validate, engine-tests]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Assemble source tree (original 0.35.0 + patches + Korean data)
+        run: scripts/prepare.sh "$PWD/build/crawl"
+      - name: Install build dependencies (upstream 0.35.0 CI script)
+        run: python3 scripts/ci-deps.py --compiler gcc
+      - uses: hendrikmuhs/ccache-action@v1.2
+        with:
+          key: console-debug
+      - name: Build (FULLDEBUG, console)
+        run: |
+          export PATH="/usr/lib/ccache:$PATH"
+          make -j"$(nproc)" FULLDEBUG=1
+        working-directory: build/crawl/crawl-ref/source
+      - name: In-game Korean output test
+        env:
+          TERM: dumb
+        run: |
+          cp "$GITHUB_WORKSPACE"/engine/tests/fixtures/*.txt dat/strings/ko/
+          cp "$GITHUB_WORKSPACE"/engine/tests/l10n_ko.lua test/
+          ./crawl -builddb
+          ./crawl -test l10n_ko
+        working-directory: build/crawl/crawl-ref/source

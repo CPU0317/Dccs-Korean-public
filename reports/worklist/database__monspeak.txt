@@ -1,0 +1,735 @@
+missing	_shouts_
+missing	_yells_
+missing	_wails_
+missing	_begs_
+missing	_mutters_
+missing	_pointless_
+missing	_high_priest_
+missing	_high_priest_common_
+missing	_high_priest_medium_
+missing	_high_priest_rare_
+missing	_mercenary_guard_
+missing	_mercenary_guard_common_
+missing	_mercenary_guard_medium_
+missing	_mercenary_guard_rare_
+missing	_wizard_
+missing	_wizard_common_spell_
+missing	_fake_spell_effect_
+missing	_wizard_medium_
+missing	_wizard_rare_
+missing	_friendly_imp_
+missing	_friendly_imp_common_
+missing	_friendly_imp_rare_
+missing	_friendly_imp_greeting
+missing	_cause_or_spread_
+missing	_mayhem_
+missing	_truckle_
+missing	_vassalage_
+missing	_suck_up_address_
+missing	_suck_up_adj1_
+missing	_suck_up_adj2_
+missing	_suck_up_noun_
+missing	_hostile_imp_
+missing	_hostile_imp_common_
+missing	_hostile_imp_rare_
+missing	_hell_lord_taunt_
+missing	_demon_taunt_
+missing	_says_imp_taunt_
+missing	default stupid friendly humanoid
+missing	default stupid fleeing humanoid
+missing	default stupid silenced humanoid
+missing	default stupid confused humanoid
+missing	default silenced confused humanoid
+missing	default fleeing silenced humanoid
+missing	_fleeing_silenced_common_
+missing	_fleeing_silenced_rare_
+missing	default friendly silenced humanoid
+missing	_friendly_silenced_common_
+missing	_friendly_silenced_rare_
+missing	default silenced humanoid
+missing	_silenced_humanoid_common_
+missing	_silenced_humanoid_rare_
+missing	default friendly confused humanoid
+missing	_friendly_confused_common_
+missing	_friendly_confused_medium_
+missing	_friendly_confused_rare_
+missing	default confused humanoid
+missing	_confused_humanoid_common_
+missing	_confused_humanoid_medium_
+missing	_confused_humanoid_rare_
+missing	default friendly fleeing humanoid
+missing	_friendly_fleeing_common_
+missing	_friendly_fleeing_rare_
+missing	default fleeing humanoid
+missing	_fleeing_humanoid_common_
+missing	_fleeing_humanoid_rare_
+missing	_friendly_family_
+missing	default friendly related humanoid
+missing	default friendly humanoid
+missing	_friendly_humanoid_common_
+missing	_friendly_humanoid_medium_
+missing	_friendly_humanoid_rare_
+missing	hound
+missing	friendly hound
+missing	friendly Shoals hound
+missing	default insect
+missing	default confused insect
+missing	default confused winged insect
+missing	default confused arachnid
+missing	centipede
+missing	default confused centipede
+missing	default confused 'b'
+missing	default 'cap-G'
+missing	default 'cap-J'
+missing	default 'j'
+missing	'l'
+missing	'r'
+missing	default confused 'r'
+missing	default confused 'y'
+missing	default silenced confused 'y'
+missing	elephant slug
+missing	default confused moth
+missing	'&'
+missing	'1'
+missing	'2'
+missing	'3'
+missing	'4'
+missing	default '&'
+missing	default '1'
+missing	default '2'
+missing	default '3'
+missing	default '4'
+missing	default '5'
+missing	friendly '5'
+missing	default player ghost
+missing	silenced player ghost
+missing	Fighting player ghost
+missing	Short Blades player ghost
+missing	Long Blades player ghost
+missing	Axes player ghost
+missing	Maces & Flails player ghost
+missing	Polearms player ghost
+missing	Staves player ghost
+missing	Slings player ghost
+missing	Ranged Weapons player ghost
+missing	Crossbows player ghost
+missing	Throwing player ghost
+missing	Armour player ghost
+missing	Dodging player ghost
+missing	Stealth player ghost
+missing	Shields player ghost
+missing	Unarmed Combat player ghost
+missing	Spellcasting player ghost
+missing	Conjurations player ghost
+missing	Hexes player ghost
+missing	Summonings player ghost
+missing	Necromancy player ghost
+missing	Translocations player ghost
+missing	Fire Magic player ghost
+missing	Ice Magic player ghost
+missing	Air Magic player ghost
+missing	Earth Magic player ghost
+missing	Alchemy player ghost
+missing	Invocations player ghost
+missing	Evocations player ghost
+missing	Shapeshifting player ghost
+missing	Forgecraft player ghost
+missing	Ashenzari player ghost
+missing	Beogh player ghost
+missing	Cheibriados player ghost
+missing	Dithmenos player ghost
+missing	Elyvilon player ghost
+missing	Fedhas player ghost
+missing	Gozag player ghost
+missing	Hepliaklqana player ghost
+missing	Ignis player ghost
+missing	Jiyva player ghost
+missing	Kikubaaqudgha player ghost
+missing	Lugonu player ghost
+missing	Makhleb player ghost
+missing	Nemelex Xobeh player ghost
+missing	Okawaru player ghost
+missing	Pakellas player ghost
+missing	Qazlal player ghost
+missing	Ru player ghost
+missing	Sif Muna player ghost
+missing	The Shining One player ghost
+missing	Trog player ghost
+missing	Uskayaw player ghost
+missing	Vehumet player ghost
+missing	Wu Jian player ghost
+missing	Xom player ghost
+missing	Yredelemnul player ghost
+missing	Zin player ghost
+missing	_generic_ranged_
+missing	_form_
+missing	_laughs_
+missing	player ghost
+missing	_player_ghost_common_
+missing	_player_ghost_medium_
+missing	_player_ghost_rare_
+missing	Aizul
+missing	_Aizul_common_
+missing	_Aizul_rare_
+missing	Agnes
+missing	_Agnes_common_
+missing	_Agnes_rare_
+missing	Agnes triumphant
+missing	Antaeus
+missing	Antaeus triumphant
+missing	Amaemon
+missing	_Amaemon_common_
+missing	_Amaemon_rare_
+missing	Arachne
+missing	Arachne triumphant
+missing	Asterion
+missing	_Asterion_common_
+missing	_Asterion_rare_
+missing	Asterion triumphant
+missing	Azrael
+missing	_Azrael_common_
+missing	_Azrael_rare_
+missing	_player_arms_
+missing	_Bai_Suzhen_common_
+missing	_Bai_Suzhen_rare_
+missing	Blorkula the Orcula
+missing	Blorkula the Orcula triumphant
+missing	_blorkula_colour_
+missing	_Blorkula_common_
+missing	_Blorkula_rare_
+missing	Blorkula the Orcula killed
+missing	Boreas
+missing	Boreas killed
+missing	Boris
+missing	_Boris_common_
+missing	_Boris_medium_
+missing	_Boris_rare_
+missing	Boris killed
+missing	_Boris_return_common_
+missing	_Boris_return_rare_
+missing	Boris timeout
+missing	friendly Boris timeout
+missing	Boris triumphant
+missing	Boris riddle
+missing	Cassandra
+missing	Cassandra triumphant
+missing	Cassandra killed
+missing	friendly Cassandra
+missing	_chuck_generic_
+missing	_chuck_rare_
+missing	Crazy Yiuf
+missing	Xom Crazy Yiuf
+missing	orb Crazy Yiuf
+missing	confused Crazy Yiuf
+missing	_crazy_yiuf_speech_
+missing	_crazy_yiuf_speech_verbs_
+missing	_crazy_yiuf_sentence_
+missing	_crazy_yiuf_wordlist1_
+missing	_crazy_yiuf_wordlist2_
+missing	Dissolution
+missing	_dissolution_common_
+missing	_dissolution_speech_
+missing	_dissolution_rare_
+missing	Temple Donald
+missing	Orc Donald
+missing	Elf Donald
+missing	Swamp Donald
+missing	Shoals Donald
+missing	Spider Donald
+missing	Slime Donald
+missing	Snake Donald
+missing	Vaults Donald
+missing	Crypt Donald
+missing	Abyss Donald
+missing	Zot Donald
+missing	orb Donald
+missing	Zin Donald
+missing	the Shining One Donald
+missing	Kikubaaqudgha Donald
+missing	friendly Yredelemnul Donald
+missing	Yredelemnul Donald
+missing	_yredelemnul_Donald_
+missing	Okawaru Donald
+missing	Makhleb Donald
+missing	Sif Muna Donald
+missing	Trog Donald
+missing	Nemelex Xobeh Donald
+missing	Elyvilon Donald
+missing	Lugonu Donald
+missing	Beogh Donald
+missing	Ignis Donald
+missing	Jiyva Donald
+missing	Fedhas Donald
+missing	Cheibriados Donald
+missing	Xom Donald
+missing	Vehumet Donald
+missing	Ashenzari Donald
+missing	Dithmenos Donald
+missing	Gozag Donald
+missing	Qazlal Donald
+missing	Ru Donald
+missing	Pakellas Donald
+missing	Hepliaklqana Donald
+missing	Uskayaw Donald
+missing	Wu Jian Donald
+missing	No God Donald
+missing	_generic_Donald_
+missing	friendly Donald
+missing	default hostile confused Donald
+missing	Donald marionette
+missing	Donald riddle
+missing	Donald killed
+missing	Donald banished
+missing	Donald triumphant
+missing	twin_died Dowan
+missing	twin_banished Dowan
+missing	twin_slimified Dowan
+missing	Dowan
+missing	fleeing Dowan
+missing	_Dowan_common_
+missing	_Dowan_rare_
+missing	Dowan_Duvessa_dies
+missing	Dowan_Duvessa_dies_invisible
+missing	Dowan_Duvessa_dies_distance
+missing	Dowan_Duvessa_dies_bytwin
+missing	Dowan_Duvessa_dies_invisible_bytwin
+missing	Dowan_Duvessa_dies_distance_bytwin
+missing	twin_died Duvessa
+missing	twin_ikilled Duvessa
+missing	twin_banished Duvessa
+missing	twin_ikilled Dowan
+missing	Duvessa
+missing	_Duvessa_common_
+missing	_Duvessa_rare_
+missing	Duvessa_Dowan_dies
+missing	Duvessa_Dowan_dies_invisible
+missing	Duvessa_Dowan_dies_distance
+missing	Duvessa_Dowan_dies_bytwin
+missing	Duvessa_Dowan_dies_invisible_bytwin
+missing	Duvessa_Dowan_dies_distance_bytwin
+missing	Edmund
+missing	_Edmund_common_
+missing	_Edmund_rare_
+missing	Edmund triumphant
+missing	Erica
+missing	_Erica_common_
+missing	_Erica_rare_
+missing	Erica triumphant
+missing	Erolcha
+missing	_Erolcha_common_
+missing	_Erolcha_rare_
+missing	Erolcha banished
+missing	Eustachio
+missing	_Eustachio_common_
+missing	_Eustachio_rare_
+missing	Eustachio triumphant
+missing	Frances
+missing	_Frances_common_
+missing	_Frances_rare_
+missing	Frederick
+missing	Beogh Frederick
+missing	Okawaru Frederick
+missing	_Frederick_common_
+missing	_Frederick_rare_
+missing	Frederick triumphant
+missing	Frederick riddle
+missing	Ashenzari Frederick triumphant
+missing	Beogh Frederick triumphant
+missing	Cheibriados Frederick triumphant
+missing	Dithmenos Frederick triumphant
+missing	Elyvilon Frederick triumphant
+missing	Fedhas Frederick triumphant
+missing	Gozag Frederick triumphant
+missing	Hepliaklqana Frederick triumphant
+missing	Ignis Frederick triumphant
+missing	Jivya Frederick triumphant
+missing	Kikubaaqudgha Frederick triumphant
+missing	Lugonu Frederick triumphant
+missing	Makhleb Frederick triumphant
+missing	Nemelex Xobeh Frederick triumphant
+missing	Okawaru Frederick triumphant
+missing	Qazlal Frederick triumphant
+missing	Ru Frederick triumphant
+missing	Sif Muna Frederick triumphant
+missing	Trog Frederick triumphant
+missing	Uskayaw Frederick triumphant
+missing	Vehumet Frederick triumphant
+missing	Wu Jian Frederick triumphant
+missing	Xom Frederick triumphant
+missing	Yredelemnul Frederick triumphant
+missing	Zin Frederick triumphant
+missing	the Shining One Frederick triumphant
+missing	Fannar
+missing	_Fannar_common_
+missing	_Fannar_rare_
+missing	Gastronok
+missing	_Gastronok_common_
+missing	_Gastronok_rare_
+missing	Gastronok triumphant
+missing	Goji
+missing	Goji killed
+missing	Goji triumphant
+missing	Grinder
+missing	_Grinder_common_
+missing	_Grinder_rare_
+missing	Grinder triumphant
+missing	Grum
+missing	_Grum_common_
+missing	_Grum_rare_
+missing	_Grum_verb_
+missing	_Grum_dog_name_
+missing	Grunn
+missing	_Grunn_common_
+missing	_Grunn_rare_
+missing	Harold
+missing	_Harold_common_
+missing	_Harold_rare_
+missing	fleeing Harold
+missing	Harold killed
+missing	Harold triumphant
+missing	_Harold_retirement_plan_
+missing	_Harold_ret_house_
+missing	_Harold_ret_place_
+missing	_Harold_ret_hobby_
+missing	Ignacio
+missing	_Ignacio_common_
+missing	_Ignacio_rare_
+missing	Ijyb
+missing	_Ijyb_common_
+missing	_Ijyb_rare_
+missing	confused Ijyb
+missing	ijyb triumphant
+missing	Ilsuiw
+missing	_Ilsuiw_common_
+missing	_Ilsuiw_rare_
+missing	Jessica
+missing	_Jessica_common_
+missing	_Jessica_rare_
+missing	Jeremiah
+missing	_Jeremiah_common_
+missing	_Jeremiah_rare_
+missing	Jeremiah triumphant
+missing	Jorgrun
+missing	_Jorgrun_common_
+missing	_Jorgrun_rare_
+missing	silenced Jory
+missing	Jory
+missing	_Jory_common_
+missing	_Jory_silent_
+missing	Jory killed
+missing	silent Jory killed
+missing	Jory triumphant
+missing	Joseph
+missing	_Joseph_common_
+missing	_Joseph_rare_
+missing	Josephina
+missing	_Josephina_common_
+missing	_Josephina_rare_
+missing	Josephine
+missing	Khufu
+missing	Kirke
+missing	Lodul
+missing	_Lodul_common_
+missing	_Lodul_rare_
+missing	Louise
+missing	_Louise_common_
+missing	_Louise_rare_
+missing	Louise banished
+missing	Maggie
+missing	_Maggie_common_
+missing	_Maggie_rare_
+missing	Mara
+missing	_Mara_common_
+missing	_Mara_rare_
+missing	Mara riddle
+missing	Margery
+missing	_spell_colour_
+missing	_Margery_spell_results_
+missing	_Margery_common_
+missing	_Margery_rare_
+missing	Maurice
+missing	_Maurice_common_
+missing	_Maurice_medium_
+missing	_Maurice_rare_
+missing	Maurice nonstealing
+missing	Maurice confused nonstealing
+missing	Menkaure
+missing	_Menkaure_common_
+missing	_Menkaure_rare_
+missing	_Menkaure_verb_
+missing	default Mennas
+missing	Murray
+missing	_Murray_common_
+missing	_Murray_rare_
+missing	silenced Murray
+missing	Natasha
+missing	_Natasha_common_
+missing	_Natasha_rare_
+missing	friendly Natasha
+missing	Natasha killed
+missing	_Natasha_death_common_
+missing	_Natasha_death_rare_
+missing	Natasha permanently killed
+missing	confused Natasha killed
+missing	confused Natasha permanently killed
+missing	Natasha triumphant
+missing	Robin
+missing	_Robin_common_
+missing	_Robin_rare_
+missing	Robin triumphant
+missing	Nellie
+missing	_Nellie_common_
+missing	_Nellie_rare_
+missing	Nergalle
+missing	confused Nergalle
+missing	Nessos
+missing	_Nessos_common_
+missing	_Nessos_rare_
+missing	Nikola
+missing	Nobody
+missing	Nobody triumph
+missing	Nobody killed
+missing	nobody_recollection fire
+missing	nobody_recollection cold
+missing	nobody_recollection xxx
+missing	nobody_recollection undead
+missing	nobody_recollection soldiers
+missing	nobody_recollection rockslide
+missing	nobody_recollection electricity
+missing	nobody_recollection poison
+missing	nobody_recollection fear
+missing	nobody_recollection vermin
+missing	nobody_recollection demons
+missing	Norris
+missing	_Norris_common_
+missing	_Norris_rare_
+missing	_Norris_verb_
+missing	Norris triumphant
+missing	Pikel
+missing	_Pikel_common_
+missing	_Pikel_rare_
+missing	Pikel triumphant
+missing	Polyphemus
+missing	_Polyphemus_common_
+missing	_Polyphemus_rare_
+missing	Polyphemus killed
+missing	Polyphemus triumphant
+missing	Prince Ribbit
+missing	_Prince_Ribbit_common_
+missing	_Prince_Ribbit_rare_
+missing	_frog_food_
+missing	Pargi
+missing	_Pargi_common_
+missing	_Pargi_rare_
+missing	Parghit
+missing	_Parghit_common_
+missing	_Parghit_rare_
+missing	Roxanne
+missing	_Roxanne_common_
+missing	_Roxanne_medium_
+missing	_Roxanne_rare_
+missing	Roxanne blink_other_closer
+missing	Rupert
+missing	_Rupert_common_
+missing	_Rupert_rare_
+missing	Rupert triumphant
+missing	Saint Roka
+missing	_Saint Roka generic_
+missing	related Saint Roka
+missing	_Saint Roka rival_
+missing	related beogh Saint Roka
+missing	Saint Roka triumphant
+missing	Sigmund
+missing	_Sigmund_common_
+missing	_Sigmund_rare_
+missing	Sigmund triumphant
+missing	_Snorg_common_
+missing	_Snorg_rare_
+missing	_Sojobo_common_
+missing	_Sojobo_rare_
+missing	_Sojobo_advice_
+missing	Sojobo triumphant
+missing	Sonja
+missing	_Sonja_common_
+missing	_Sonja_rare_
+missing	Sonja triumphant
+missing	Sprozz
+missing	_Sprozz_thief_
+missing	_Sprozz_common_
+missing	Sprozz triumphant
+missing	Terence
+missing	_Terence_common_
+missing	_Terence_rare_
+missing	Terence triumphant
+missing	Urug
+missing	_Urug_common_
+missing	_Urug_rare_
+missing	Urug triumphant
+missing	Vashnia
+missing	_Vashnia_common_
+missing	_Vashnia_rare_
+missing	_Vashnia_naga_
+missing	_Vashnia_nonnaga_
+missing	Vashnia triumphant
+missing	Wiglaf
+missing	related Wiglaf
+missing	_Wiglaf_common_
+missing	_Wiglaf_rare_
+missing	_Wiglaf_nondwarf_
+missing	Xak'krixis
+missing	_Xak'krixis_monster_thoughts_
+missing	Xak'krixis triumphant
+missing	Xtahua
+missing	_Xtahua_common_
+missing	_Xtahua_rare_
+missing	Xtahua triumphant
+missing	Xtahua riddle
+missing	Zenata
+missing	_Zenata_common_
+missing	_Zenata_rare_
+missing	Zenata triumphant
+missing	orb spider charge
+missing	alderking
+missing	alderking triumphant
+missing	bennu
+missing	Bennu killed
+missing	_Bennu_death_
+missing	Bennu permanently killed
+missing	confused Bennu killed
+missing	confused Bennu permanently killed
+missing	brain worm
+missing	Sewer brain worm
+missing	bullfrog
+missing	chaos spawn
+missing	catoblepas
+missing	cognitogaunt
+missing	silenced cognitogaunt
+missing	friendly cognitogaunt
+missing	confused cognitogaunt
+missing	crystal guardian
+missing	death cob
+missing	death yak
+missing	deep elf high priest
+missing	deep elf sorcerer
+missing	dream sheep
+missing	default electric golem
+missing	erythrospite
+missing	frilled lizard
+missing	hell lord
+missing	crimson imp
+missing	iron imp
+missing	shadow imp
+missing	white imp
+missing	default ice statue
+missing	kobold blastminer
+missing	Killer Klown
+missing	_Killer_Klown_common_
+missing	_Killer_Klown_rare_
+missing	Killer Klown triumphant
+missing	laughing skull
+missing	friendly laughing skull
+missing	laughing skull triumphant
+missing	moth of wrath
+missing	obsidian bat
+missing	default obsidian statue
+missing	default orange crystal statue
+missing	default hoarfrost cannon
+missing	nekomata
+missing	default profane servitor
+missing	protean progenitor
+missing	friendly protean progenitor
+missing	raven
+missing	reaper
+missing	silenced silent spectre
+missing	thermic dynamo
+missing	tormentor
+missing	_tormentor_
+missing	_tormentor_common_
+missing	_tormentor_rare_
+missing	weeping skull
+missing	_weeping_skull_common_
+missing	_weeping_skull_rare_
+missing	weeping skull triumphant
+missing	_weeps_
+missing	arcanist
+missing	occultist
+missing	yak
+missing	_good_god_
+missing	_holy_being_
+missing	neutral good god 'cap-A'
+missing	friendly good god 'cap-A'
+missing	default 'cap-A'
+missing	neutral good god 'Å'
+missing	friendly good god 'Å'
+missing	default 'Å'
+missing	holy_being_pacification
+missing	holy_being_pacification_humanoid
+missing	holy_being_pacification_speech
+missing	good god '&'
+missing	_orc_shouts_
+missing	_loudly_or_repeatedly_
+missing	_orc_modifier_
+missing	_generic_orc_speech_
+missing	_orc_heathen_
+missing	orc
+missing	friendly orc
+missing	friendly related orc
+missing	_orc_says_to_foe_
+missing	_orc_says_
+missing	_says_or_shouts_
+missing	related unbeliever orc
+missing	related beogh orc
+missing	_hostile_orc_beogh_believer_speech_
+missing	_hostile_orc_beogh_unbeliever_speech_
+missing	_hostile_orc_beogh_unbeliever_speech_common_
+missing	_hostile_orc_beogh_believer_speech_common_
+missing	_hostile_orc_beogh_unbeliever_speech_rare_
+missing	_hostile_orc_beogh_believer_speech_rare_
+missing	friendly related beogh orc
+missing	_friendly_beogh_speech_
+missing	_friendly_beogh_speech_common_
+missing	_friendly_beogh_speech_rare_
+missing	related beogh orc high priest
+missing	orc high priest
+missing	related beogh orc sorcerer
+missing	orc sorcerer
+missing	related beogh Blorkula the Orcula
+missing	related beogh Urug
+missing	beogh_converted_orc_reaction_sight
+missing	beogh_converted_orc_speech_sight
+missing	beogh_converted_orc_reaction_battle
+missing	beogh_converted_orc_speech_battle
+missing	beogh_converted_orc_speech_vengeance
+missing	beogh_converted_orc_resurrection
+missing	beogh_converted_orc_reaction_battle_follower
+missing	beogh_converted_orc_speech_battle_follower
+missing	beogh_converted_orc_speech_vengeance_follower
+missing	orc_priest_apostate
+missing	orc_priest_preaching
+missing	orc_apostle_yield
+missing	orc_apostle_dismissed
+missing	orc_apostle_unbanished
+missing	friendly bfb orc
+missing	cherub
+missing	zin angel
+missing	_recites_start_
+missing	_recite_what_
+missing	_lecture_modifier_
+missing	_axioms_of_law_
+missing	_important_subject_
+missing	_recite_subject_
+missing	confused zin angel
+missing	silenced zin angel
+missing	deformed humanoid
+missing	Gozag bribe
+missing	Gozag permabribe
+missing	spectator
+missing	_spectator_speech_
+missing	disguise success
+missing	goblin sharper
+missing	_deck_of_oddities_card_
+missing	_misplaced_card_
+missing	_deck_of_destruction_line_
+missing	_deck_of_escape_line_
+missing	_deck_of_summoning_line_
+missing	_deck_of_punishment_line_

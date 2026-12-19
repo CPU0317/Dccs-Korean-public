@@ -1,0 +1,3 @@
+missing	gizmo_adjective
+missing	gizmo_noun
+missing	gizmo_modifier

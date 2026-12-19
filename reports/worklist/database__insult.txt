@@ -1,0 +1,33 @@
+missing	imp_taunt
+missing	run_or_give_up
+missing	demon_taunt
+missing	demon_taunt_special
+missing	run_away
+missing	give_up
+missing	whilst_thou_can
+missing	thy_body_or_spiritual_part
+missing	will_or_shall
+missing	feast_or_devour
+missing	thine_important_body_part
+missing	thine_important_spiritual_part
+missing	meal
+missing	generic_insult
+missing	insult_adjective1
+missing	insult general adj1
+missing	insult elf adj1
+missing	insult felid adj1
+missing	insult_adjective2
+missing	insult general adj2
+missing	insult dwarf adj2
+missing	insult felid adj2
+missing	insult tengu adj2
+missing	insult mummy adj2
+missing	insult vampire adj2
+missing	insult undead adj2
+missing	insult_noun
+missing	insult general noun
+missing	small_food
+missing	insult felid noun
+missing	insult spriggan noun
+missing	insult minotaur noun
+missing	insult mummy noun

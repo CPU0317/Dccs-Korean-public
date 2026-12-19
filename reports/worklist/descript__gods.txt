@@ -1,0 +1,81 @@
+stale	Ashenzari
+stale	Beogh
+stale	Cheibriados
+stale	Dithmenos
+stale	Elyvilon
+stale	Fedhas
+stale	Gozag
+stale	Hepliaklqana
+stale	Ignis
+stale	Jiyva
+stale	Kikubaaqudgha
+stale	Lugonu
+stale	Makhleb
+stale	Nemelex Xobeh
+stale	Okawaru
+stale	Pakellas
+stale	Qazlal
+stale	Ru
+stale	Sif Muna
+stale	the Shining One
+stale	Trog
+stale	Uskayaw
+stale	Vehumet
+stale	Wu Jian
+stale	Xom
+stale	Yredelemnul
+stale	Zin
+stale	Ashenzari powers
+stale	Beogh powers
+stale	Cheibriados powers
+stale	Dithmenos powers
+stale	Elyvilon powers
+stale	Fedhas powers
+stale	Gozag powers
+stale	Hepliaklqana powers
+stale	Ignis powers
+stale	Jiyva powers
+stale	Kikubaaqudgha powers
+stale	Lugonu powers
+stale	Makhleb powers
+stale	Nemelex Xobeh powers
+stale	Okawaru powers
+stale	Pakellas powers
+stale	Qazlal powers
+stale	Ru powers
+stale	Sif Muna powers
+stale	the Shining One powers
+stale	Trog powers
+stale	Uskayaw powers
+stale	Wu Jian powers
+stale	Xom powers
+stale	Yredelemnul powers
+stale	Zin powers
+stale	Ashenzari wrath
+stale	Beogh wrath
+stale	Cheibriados wrath
+stale	Dithmenos wrath
+stale	Elyvilon wrath
+stale	Fedhas wrath
+stale	Hepliaklqana wrath
+stale	Gozag wrath
+stale	Ignis wrath
+stale	Jiyva wrath
+stale	Kikubaaqudgha wrath
+stale	Lugonu wrath
+stale	Makhleb wrath
+stale	Nemelex Xobeh wrath
+stale	Okawaru wrath
+stale	Pakellas wrath
+stale	Qazlal wrath
+stale	Ru wrath
+stale	Sif Muna wrath
+stale	the Shining One wrath
+stale	Trog wrath
+stale	Uskayaw wrath
+stale	Vehumet wrath
+stale	Wu Jian wrath
+stale	Xom wrath
+stale	Yredelemnul wrath
+stale	Zin wrath
+stale	Wu Jian extra

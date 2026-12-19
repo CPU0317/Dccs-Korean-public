@@ -1,0 +1,193 @@
+missing	The demon of the infinite void smiles upon you.
+missing	{0} snickers.
+missing	You assemble {0} and install it in your exoskeleton!
+missing	Lua error: {0}
+missing	{0} offers you a choice of weapons!
+missing	{0} offers you a choice of armour!
+missing	You don't have room to hold a gizmo! Drop something first.
+missing	Your brain swirls with designs for {0}. You just need some more time...
+missing	Ignoring fixed artefact property {0} with value {1} that's incompatible with the item {2}.
+missing	{0} goes to deal, but finds you have enough {1} cards.
+missing	You {0} a card...
+missing	That deck is empty!
+missing	You are out of cards!
+missing	There's only one card left!
+missing	You draw... (choose one card, ? for their descriptions)
+missing	You radiate a wave of entropy!
+missing	You reveal a symbol of torment!
+missing	You begin rapidly regenerating health and magic.
+missing	You somehow manage to escape divine attention...
+missing	You see a puff of smoke.
+missing	You sense the presence of something unfriendly.
+missing	Clouds appear around your foes!
+missing	You {0} {1}{2} peal{3} of thunder!
+missing	{0} is dazed by the mutagenic energy.
+missing	You feel a surge of magic.
+missing	You have {0} {1}.
+missing	You have {0} a buggy card!
+missing	{0} (<w>?</w> for menu, <w>Esc</w> to quit)
+missing	You don't have any such object.
+missing	That's the wrong kind of item!
+missing	Bad name for item name cache: {0}
+missing	You learned that {0} {1} actually {2}.
+missing	You can't wear anything.
+missing	You can't remove your {0}, sorry.
+missing	You can't {0} anything in your present form.
+missing	You can't {0} jewellery{1}.
+missing	You can't carry that many items.
+missing	To do this, you must remove one of the following items:
+missing	(<w>?</w> for menu, <w>Esc</w> to cancel)
+missing	Removing {0} right now would cause you to {1}!
+missing	A cursed item is preventing you from removing {0}.
+missing	You rip the centipede off your {0} and it falls limp.
+missing	You {0} {1}.
+missing	{0} is melded into your body!
+missing	{0} is chained to your body!
+missing	Your thirst for blood prevents you from unwielding your weapon!
+missing	It would be unfitting for someone so glorious to remove their crown in front of an audience.
+missing	You don't have anything to inscribe.
+missing	You take an eager swig of the potion and {0}. Strong stuff!
+missing	You take a swig of the potion and {0}.
+missing	Your mutated metabolism churns, savouring the {0}.
+missing	The energy of discovery flows from your fingertips!
+missing	{0} becomes incredibly heavy!
+missing	{0} projects an invisible shield of force!
+missing	{0} is engulfed in flames!
+missing	{0} is covered with a thin layer of ice!
+missing	{0} craves living souls!
+missing	{0} thirsts for the lives of mortals!
+missing	{0} drips with poison.
+missing	{0} crackles with electricity.
+missing	{0} erupts in a glittering mayhem of colour.
+missing	{0} oozes corrosive slime.
+missing	{0} acquires a faint afterimage.
+missing	{0} quivers with indignation.
+missing	{0} thrums with vital power.
+missing	{0} erupts in a tangle of vines.
+missing	{0} becomes viciously sharp.
+missing	{0} begins to exert an overwhelming pressure.
+missing	{0} glints wickedly in the shadows.
+missing	{0} glows red for a {1}.
+missing	{0} {1} green for a {2}.
+missing	A wave of despondency washes over your surroundings.
+missing	A flurry of pebbles and grit begins flying from you!
+missing	A final flurry of detritus flies from you.
+missing	This is a scroll of acquirement!
+missing	Anything you acquired here would fall and be lost!
+missing	You assume a fearsome visage.
+missing	The creatures around you are filled with an inner flame!
+missing	The air around you briefly surges with heat, but it dissipates.
+missing	It is a scroll of enchant weapon.
+missing	It is a scroll of brand weapon.
+missing	It is a scroll of identify.
+missing	It is a scroll of enchant armour.
+missing	This item has been removed, sorry!
+missing	It is a scroll of amnesia.
+missing	You feel forgetful for a moment.
+missing	Read a buggy scroll, please report this.
+missing	{0} responds to your shapeshifting skill and transforms into a {1}!
+missing	You can't pick that up.
+missing	Too many items on level, removing some.
+missing	Item {0} claims to be held by monster {1}, but it isn't in the monster's inventory.
+missing	BUG WARNING: Problems unlinking item '{0}', ({1}, {2})!!!
+missing	BUG WARNING: Item didn't seem to be linked at all.
+missing	Items here: {0}.
+missing	Things that are here:
+missing	There are no items here.
+missing	There are no objects that can be picked up here.
+missing	There are several objects here.
+missing	You now have {0} gold piece{1}{2}.
+missing	{0} burns to shimmering ash in your grasp.
+missing	You pick up {0} and begin reading...
+missing	Unfortunately, you learned nothing new or useful.
+missing	You pick up {0}. Unfortunately, it's quite useless to you.
+missing	You pick up {0}, but it has nothing more to teach you.
+missing	You pick up another {0} and continue studying.
+missing	You pick up {0} and begin studying.
+missing	You pick up the {0} rune and feel its power.
+missing	You have collected all the runes! Now go and win!
+missing	{0} runes! That's enough to enter the realm of Zot.
+missing	You've emptied out Pandemonium! Nothing left here but demons.
+missing	You now have {0} runes.
+missing	Press } to see all the runes you have collected.
+missing	You feel the abyssal rune guiding you out of this place.
+missing	You pick up {0} and feel its impossibly delicate weight in your {1}.
+missing	You've found all the gems! Together, they sparkle an otherworldly {0}!
+missing	Press } and ! to see all the gems you have collected.
+missing	You pick up the Orb of Zot!
+missing	Zot can harm you no longer.
+missing	{0}{1} (gained {2})
+missing	{0} cannot be improved any further.
+missing	{0} (improved by +1).
+missing	{0} (gained {1} charge{2})
+missing	You see here {0}.
+missing	You will have to take that off first.
+missing	Too many items on this level, not dropping the item.
+missing	You drop {0}.
+missing	No item to drop.
+missing	Autopickup disabled for {0}.
+missing	Autopickup disabled for {0} items.
+missing	ch_force_autopickup failed: {0}
+missing	weird detected item
+missing	undefined item
+missing	weird item subtype and no info
+missing	huge item subtype
+missing	unided item of a type that can't be
+missing	item color invalid
+missing	item has uninitialized rnd
+missing	Which rune (ESC to exit)?
+missing	Sorry, no books on that skill today.
+missing	That parchment doesn't seem to exist.
+missing	You have identified the last {0}.
+missing	You welcome {0}{1} into your grasp.
+missing	You whisper farewell to {0}.
+missing	<cyan>Lucky! {0} is actually {1}</cyan>!
+missing	Running generate_weapon_item tests.
+missing	Running generate_armour_item tests.
+missing	Running acquirement tests.
+missing	You feel queasy.
+missing	That felt strangely inert.
+missing	That seemed strangely inert.
+missing	You feel much better.
+missing	You feel {0} all of a sudden.
+missing	You feel {0}clever all of a sudden.
+missing	You feel {0}attractive to monsters.
+missing	You feel magically purged.
+missing	You feel slightly less contaminated with magical energies.
+missing	You feel{0} invigorated.
+missing	You feel briefly invigorated.
+missing	You become {0}transparent, but the glow from {1} {2} prevents you from becoming completely invisible.
+missing	{0} appreciates the memories.
+missing	You feel more experienced!
+missing	A flood of memories washes over you.
+missing	Magic washes over you without effect.
+missing	{0} enhances the restoration.
+missing	You savour every drop.
+missing	Magic courses through your body.
+missing	You feel slightly irritated.
+missing	You gain both the wisdom and the impatience of a great sage.
+missing	You feel protected.
+missing	You're too dead to put down roots!
+missing	You feel woody for a moment.
+missing	{0} cleanses your potion of mutation!
+missing	You feel extremely strange.
+missing	You feel tipsy.
+missing	You become very slightly more insubstantial.
+missing	Your body becomes insubstantial.
+missing	The liquid fire falls away from your body.
+missing	You body stops petrifying.
+missing	The spiked barbs fall from your body.
+missing	You feel in a tremendous hurry.
+missing	Your fungus emits {0} spores!
+missing	It was {0}.
+missing	You extract magical energy from the potion.
+missing	{0} magic is enhanced!
+missing	{0} is healed!
+missing	{0} is enlightened!
+missing	{0} becomes insubstantial!
+missing	Help! Non-existent shop.
+missing	{0} appears to be closed.
+missing	Thank you for shopping at {0}!
+missing	You can access your shopping list by pressing '$'.
+missing	Shopping list: removing {0}
+missing	Your shopping list is now empty.

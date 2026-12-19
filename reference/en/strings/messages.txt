@@ -1,0 +1,1083 @@
+# 자동 생성: tools/extract_messages.py (DCSS 0.35.0 C++ 소스)
+# 값(value)은 영문 원문. 번역은 translations/ko/strings/ 의 같은 파일에 작성.
+%%%%
+# src: actor.cc:484
+{0} {1} free of {2}!
+
+{0} {1} free of {2}!
+%%%%
+# src: actor.cc:491
+{0} {1} {2} grip on {3}.
+
+{0} {1} {2} grip on {3}.
+%%%%
+# src: actor.cc:821
+{0} {1} constricted{2}{3}
+
+{0} {1} constricted{2}{3}
+%%%%
+# src: actor.cc:984
+{0} {1} with {2}{3}
+
+{0} {1} with {2}{3}
+%%%%
+# src: actor.cc:1022
+{0} {1} into {2}{3}
+
+{0} {1} into {2}{3}
+%%%%
+# src: actor.cc:1032
+{0} violently {1} moving{2}
+
+{0} violently {1} moving{2}
+%%%%
+# src: actor.cc:1102
+{0} {1} knocked back{2}{3}.
+
+{0} {1} knocked back{2}{3}.
+%%%%
+# src: actor.cc:1161
+{0} sends you backwards.
+
+{0} sends you backwards.
+%%%%
+# src: actor.cc:1163
+{0} is knocked back by {1}.
+
+{0} is knocked back by {1}.
+%%%%
+# src: adjust.cc:30
+Adjust (g)ear, (s)pells, (a)bilities, (p)otions, sc(r)olls or e(v)ocables?
+
+Adjust (g)ear, (s)pells, (a)bilities, (p)otions, sc(r)olls or e(v)ocables?
+%%%%
+# src: adjust.cc:112
+Adjust which spell?
+
+Adjust which spell?
+%%%%
+# src: adjust.cc:138, adjust.cc:202
+Adjust to which letter?
+
+Adjust to which letter?
+%%%%
+# src: adjust.cc:182
+You don't currently have any abilities.
+
+You don't currently have any abilities.
+%%%%
+# src: adjust.cc:186
+Adjust which ability?
+
+Adjust which ability?
+%%%%
+# src: adjust.cc:192
+No such ability.
+
+No such ability.
+%%%%
+# src: areas.cc:270
+The sanctuary starts shrinking.
+
+The sanctuary starts shrinking.
+%%%%
+# src: areas.cc:289
+The sanctuary disappears.
+
+The sanctuary disappears.
+%%%%
+# src: areas.cc:387
+By Zin's power, the foul cloud within the sanctuary is swept away.
+
+By Zin's power, the foul cloud within the sanctuary is swept away.
+%%%%
+# src: areas.cc:392
+By Zin's power, all foul fumes within the sanctuary are swept away.
+
+By Zin's power, all foul fumes within the sanctuary are swept away.
+%%%%
+# src: areas.cc:397
+By Zin's power, all blood is cleared from the sanctuary.
+
+By Zin's power, all blood is cleared from the sanctuary.
+%%%%
+# src: areas.cc:400
+{0} turns to flee the light!
+
+{0} turns to flee the light!
+%%%%
+# src: areas.cc:402
+The monsters scatter in all directions!
+
+The monsters scatter in all directions!
+%%%%
+# src: ctest.cc:65
+Starting {0}: {1}
+
+Starting {0}: {1}
+%%%%
+# src: ctest.cc:75
+Test success: {0}
+
+Test success: {0}
+%%%%
+# src: ctest.cc:138
+Running {0} {1}: {2}
+
+Running {0} {1}: {2}
+%%%%
+# src: database.cc:291
+Regenerating db: {0} [{1}]
+
+Regenerating db: {0} [{1}]
+%%%%
+# src: database.cc:298
+Regenerating db: {0}
+
+Regenerating db: {0}
+%%%%
+# src: database.cc:446
+Unbalanced {{, bailing.
+
+Unbalanced {{, bailing.
+%%%%
+# src: database.cc:481
+Unbalanced [[, bailing.
+
+Unbalanced [[, bailing.
+%%%%
+# src: database.cc:678
+Too many nested replacements, bailing.
+
+Too many nested replacements, bailing.
+%%%%
+# src: database.cc:704
+Too many string replacements, bailing.
+
+Too many string replacements, bailing.
+%%%%
+# src: database.cc:711
+Unbalanced @, bailing.
+
+Unbalanced @, bailing.
+%%%%
+# src: death-curse.cc:236
+{0} averts the curse.
+
+{0} averts the curse.
+%%%%
+# src: death-curse.cc:241
+{0} partially averts the curse.
+
+{0} partially averts the curse.
+%%%%
+# src: dgl-message.cc:60
+Couldn't read {0}: {1}
+
+Couldn't read {0}: {1}
+%%%%
+# src: dgl-message.cc:71, dgl-message.cc:98
+Failed to lock {0}: {1}
+
+Failed to lock {0}: {1}
+%%%%
+# src: dgl-message.cc:89
+Your messages:
+
+Your messages:
+%%%%
+# src: dgl-message.cc:107
+Unable to write lock {0}: {1}
+
+Unable to write lock {0}: {1}
+%%%%
+# src: dgl-message.cc:128
+Beep! Your pager goes off! Use _ to check your messages.
+
+Beep! Your pager goes off! Use _ to check your messages.
+%%%%
+# src: dgn-overview.cc:767
+Sorry, you haven't seen any altar yet.
+
+Sorry, you haven't seen any altar yet.
+%%%%
+# src: dgn-overview.cc:773
+Sorry, you haven't seen any shop yet.
+
+Sorry, you haven't seen any shop yet.
+%%%%
+# src: dgn-overview.cc:1183
+Annotate which branch? (. - {0}, ? - help, ! - show branch list)
+
+Annotate which branch? (. - {0}, ? - help, ! - show branch list)
+%%%%
+# src: dgn-overview.cc:1245
+There is no level above you.
+
+There is no level above you.
+%%%%
+# src: dgn-overview.cc:1251
+There is no level below you in this branch.
+
+There is no level below you in this branch.
+%%%%
+# src: dgn-overview.cc:1277
+That's not a valid depth.
+
+That's not a valid depth.
+%%%%
+# src: dgn-overview.cc:1286
+Current level annotation: <lightgrey>{0}</lightgrey>
+
+Current level annotation: <lightgrey>{0}</lightgrey>
+%%%%
+# src: dgn-overview.cc:1302
+Cleared annotation.
+
+Cleared annotation.
+%%%%
+# src: dgn-shoals.cc:1180
+The tide is released from {0} call.
+
+The tide is released from {0} call.
+%%%%
+# src: dgn-shoals.cc:1216
+Not in Shoals or no heightmap; tide not available.
+
+Not in Shoals or no heightmap; tide not available.
+%%%%
+# src: dgn-shoals.cc:1223
+Tide inertia: {0}. New value (smaller = faster tide) or use +/- to change tide:
+
+Tide inertia: {0}. New value (smaller = faster tide) or use +/- to change tide:
+%%%%
+# src: fearmonger.cc:28
+You are terrified of {0}!
+
+You are terrified of {0}!
+%%%%
+# src: fearmonger.cc:150
+You are no longer terrified.
+
+You are no longer terrified.
+%%%%
+# src: fineff.cc:1115
+{0} reflects your damage back at you!
+
+{0} reflects your damage back at you!
+%%%%
+# src: fineff.cc:1119
+Your damage is reflected back at you!
+
+Your damage is reflected back at you!
+%%%%
+# src: fineff.cc:1124
+{0} suffers a backlash!
+
+{0} suffers a backlash!
+%%%%
+# src: fineff.cc:1243
+{0} shudders{1}.
+
+{0} shudders{1}.
+%%%%
+# src: fineff.cc:1249
+{0} spits out another jelly.
+
+{0} spits out another jelly.
+%%%%
+# src: fineff.cc:1252
+{0} spits out {1} more jellies.
+
+{0} spits out {1} more jellies.
+%%%%
+# src: fineff.cc:1258
+One of the Royal Jelly's fragments survives.
+
+One of the Royal Jelly's fragments survives.
+%%%%
+# src: fineff.cc:1261
+{0} of the Royal Jelly's fragments survive.
+
+{0} of the Royal Jelly's fragments survive.
+%%%%
+# src: fineff.cc:1336
+{0} shudders and is absorbed by its neighbour.
+
+{0} shudders and is absorbed by its neighbour.
+%%%%
+# src: fineff.cc:1380
+{0} shudders and withdraws towards its neighbour.
+
+{0} shudders and withdraws towards its neighbour.
+%%%%
+# src: fineff.cc:1407
+{0} {1} discharges{2}, shocking {3}{4}
+
+{0} {1} discharges{2}, shocking {3}{4}
+%%%%
+# src: fineff.cc:1416
+The air sparks with electricity, shocking {0}{1}
+
+The air sparks with electricity, shocking {0}{1}
+%%%%
+# src: fineff.cc:1480
+{0} {1} knocked back by the blast.
+
+{0} {1} knocked back by the blast.
+%%%%
+# src: fineff.cc:1524
+The injured {0} weaves a defensive illusion!
+
+The injured {0} weaves a defensive illusion!
+%%%%
+# src: fineff.cc:1574
+{0} bursts from {1}!
+
+{0} bursts from {1}!
+%%%%
+# src: fineff.cc:1661
+You feel extremely nervous for a moment...
+
+You feel extremely nervous for a moment...
+%%%%
+# src: fineff.cc:1664
+A malignant aura surrounds {0}.
+
+A malignant aura surrounds {0}.
+%%%%
+# src: fineff.cc:1812
+{0} breaks apart into shimmering stars!
+
+{0} breaks apart into shimmering stars!
+%%%%
+# src: fineff.cc:1814
+A flurry of magic pours from {0} injured body!
+
+A flurry of magic pours from {0} injured body!
+%%%%
+# src: fineff.cc:1817
+{0} {1} unleashes a flurry of shooting stars!
+
+{0} {1} unleashes a flurry of shooting stars!
+%%%%
+# src: fineff.cc:1874
+Your orb flickers with a hungry flame!
+
+Your orb flickers with a hungry flame!
+%%%%
+# src: fineff.cc:1893
+You consecrate your suffering and invoke the rites of blood!
+
+You consecrate your suffering and invoke the rites of blood!
+%%%%
+# src: fineff.cc:1955
+{0} unleashes a burst of psychic force!
+
+{0} unleashes a burst of psychic force!
+%%%%
+# src: fineff.cc:2111
+You shed your tail {0}to distract predators!
+
+You shed your tail {0}to distract predators!
+%%%%
+# src: fineff.cc:2147
+Your assassin centipede leaps free of your {0} with a hiss!
+
+Your assassin centipede leaps free of your {0} with a hiss!
+%%%%
+# src: fineff.cc:2150
+Your assassin centipede withers and dies.
+
+Your assassin centipede withers and dies.
+%%%%
+# src: glwrapper-ogl.cc:43
+Texture {0} is bigger than maximum driver texture size ({1},{2} vs. {3}). Sprites from this texture will not display properly.
+
+Texture {0} is bigger than maximum driver texture size ({1},{2} vs. {3}). Sprites from this texture will not display properly.
+%%%%
+# src: glwrapper-ogl.cc:98
+OpenGL error {0}
+
+OpenGL error {0}
+%%%%
+# src: glwrapper-ogl.cc:157
+Mipmap Setup: Failed to load OpenGL version.
+
+Mipmap Setup: Failed to load OpenGL version.
+%%%%
+# src: glwrapper-ogl.cc:172
+Mipmap Setup: Disabled because OpenGL version: {0} does not provide glGenerateMipmap.
+
+Mipmap Setup: Disabled because OpenGL version: {0} does not provide glGenerateMipmap.
+%%%%
+# src: glwrapper-ogl.cc:187
+Mipmap Setup: Disabled because SDL_GL_LoadLibrary failed.
+
+Mipmap Setup: Disabled because SDL_GL_LoadLibrary failed.
+%%%%
+# src: glwrapper-ogl.cc:197
+Mipmap Setup: Failed to load glGenerateMipmap function.
+
+Mipmap Setup: Failed to load glGenerateMipmap function.
+%%%%
+# src: glwrapper-ogl.cc:202
+Mipmap Setup: success, loaded with OpenGL version: {0}
+
+Mipmap Setup: success, loaded with OpenGL version: {0}
+%%%%
+# src: glwrapper-ogl.cc:206
+Mipmap Setup: skipped, not supported in this build configuration.
+
+Mipmap Setup: skipped, not supported in this build configuration.
+%%%%
+# src: l-crawl.cc:1466
+call_dlua: cannot pass non-scalars yet (TODO)
+
+call_dlua: cannot pass non-scalars yet (TODO)
+%%%%
+# src: l-debug.cc:209
+env.mons[] is full, dismissing non-near monsters
+
+env.mons[] is full, dismissing non-near monsters
+%%%%
+# src: l-debug.cc:335
+Bad unique tracking: {0} placed={1} was_set={2} is_set={3}
+
+Bad unique tracking: {0} placed={1} was_set={2} is_set={3}
+%%%%
+# src: l-dgnmon.cc:152
+dgn.set_random_mon_list() : colour for {0} being ignored.
+
+dgn.set_random_mon_list() : colour for {0} being ignored.
+%%%%
+# src: l-dgnmon.cc:159
+dgn.set_random_mon_list() : items for {0} being ignored.
+
+dgn.set_random_mon_list() : items for {0} being ignored.
+%%%%
+# src: l-item.cc:156
+Turn is over
+
+Turn is over
+%%%%
+# src: l-item.cc:164
+Bad item
+
+Bad item
+%%%%
+# src: l-item.cc:170
+Item is not equipped
+
+Item is not equipped
+%%%%
+# src: l-you.cc:1943
+That species isn't available.
+
+That species isn't available.
+%%%%
+# src: l-you.cc:1958
+Can't change to invalid xl {0}
+
+Can't change to invalid xl {0}
+%%%%
+# src: luaterp.cc:115
+[Hit ESC to exit interpreter.]
+
+[Hit ESC to exit interpreter.]
+%%%%
+# src: luaterp.cc:127
+error calling __echo ({0})
+
+error calling __echo ({0})
+%%%%
+# src: mapdef.cc:205
+adding {0} on index {1} ({2})
+
+adding {0} on index {1} ({2})
+%%%%
+# src: mapdef.cc:2097
+dgn_set_map failed for '{0}': {1}
+
+dgn_set_map failed for '{0}': {1}
+%%%%
+# src: mapdef.cc:2108
+dgn_set_map failed: {0}
+
+dgn_set_map failed: {0}
+%%%%
+# src: mapdef.cc:2431
+Error: testing weight of {0} deployed for vault {1}.
+
+Error: testing weight of {0} deployed for vault {1}.
+%%%%
+# src: mapdef.cc:2646
+Lua error copying hook ({0}) from '{1}' to '{2}': {3}
+
+Lua error copying hook ({0}) from '{1}' to '{2}': {3}
+%%%%
+# src: mapdef.cc:2671
+Lua error running hook '{0}' on map '{1}': {2}
+
+Lua error running hook '{0}' on map '{1}': {2}
+%%%%
+# src: mapdef.cc:4472
+Hydra spec wants {0} heads, clamping to 20.
+
+Hydra spec wants {0} heads, clamping to 20.
+%%%%
+# src: mapdef.cc:4500
+Slime spec wants invalid size '{0}'
+
+Slime spec wants invalid size '{0}'
+%%%%
+# src: mapmark.cc:212, mapmark.cc:227
+lua_marker exec error: {0}
+
+lua_marker exec error: {0}
+%%%%
+# src: mapmark.cc:225
+lua_marker load error: {0}
+
+lua_marker load error: {0}
+%%%%
+# src: mapmark.cc:233
+lua_marker_mapless exec error: {0}
+
+lua_marker_mapless exec error: {0}
+%%%%
+# src: mapmark.cc:257
+lua_marker: Expected table, didn't get it.
+
+lua_marker: Expected table, didn't get it.
+%%%%
+# src: mapmark.cc:286
+Couldn't find table.
+
+Couldn't find table.
+%%%%
+# src: mapmark.cc:363
+mlua error: {0}
+
+mlua error: {0}
+%%%%
+# src: mapmark.cc:389
+notify_dgn_event: Lua error: {0}
+
+notify_dgn_event: Lua error: {0}
+%%%%
+# src: mapmark.cc:429
+Lua marker property ({0}) error: {1}
+
+Lua marker property ({0}) error: {1}
+%%%%
+# src: maps.cc:199
+Fatal lua error{0}: {1}
+
+Fatal lua error{0}: {1}
+%%%%
+# src: maps.cc:603
+Skipping ({0},{1}): not safe to place map
+
+Skipping ({0},{1}): not safe to place map
+%%%%
+# src: maps.cc:613
+Skipping ({0},{1}): not a good minivault place (tags: {2})
+
+Skipping ({0},{1}): not a good minivault place (tags: {2})
+%%%%
+# src: maps.cc:1542
+Regenerating des: {0}
+
+Regenerating des: {0}
+%%%%
+# src: maps.cc:1644
+Lua error (map {0}){1}: {2}
+
+Lua error (map {0}){1}: {2}
+%%%%
+# src: misc.cc:41
+Your stasis prevents you from teleporting.
+
+Your stasis prevents you from teleporting.
+%%%%
+# src: misc.cc:48
+You spin around.
+
+You spin around.
+%%%%
+# src: nearby-danger.cc:504
+You are too frail to live.
+
+You are too frail to live.
+%%%%
+# src: nearby-danger.cc:510
+You rejoin the land of the living...
+
+You rejoin the land of the living...
+%%%%
+# src: ng-init.cc:158
+Chose main temple {0}, size {1}
+
+Chose main temple {0}, size {1}
+%%%%
+# src: ng-init.cc:177
+{0} overflow altars
+
+{0} overflow altars
+%%%%
+# src: ng-init.cc:241, ng-init.cc:254
+Malformed temple tag '{0}' in map {1}
+
+Malformed temple tag '{0}' in map {1}
+%%%%
+# src: ng-init.cc:264
+Map {0} has temple_overflow_god tags but no count tag
+
+Map {0} has temple_overflow_god tags but no count tag
+%%%%
+# src: orb.cc:67
+The Orb lets out an agonising shriek!
+
+The Orb lets out an agonising shriek!
+%%%%
+# src: orb.cc:74
+The Orb lets out a furious burst of light!
+
+The Orb lets out a furious burst of light!
+%%%%
+# src: orb.cc:93
+The lords of Pandemonium are not amused. Beware!
+
+The lords of Pandemonium are not amused. Beware!
+%%%%
+# src: orb.cc:95
+{0} tells them not to hurry.
+
+{0} tells them not to hurry.
+%%%%
+# src: show.cc:315
+monster {0} ({1}) at ({2}, {3}) was improperly placed. Updating env.mgrid.
+
+monster {0} ({1}) at ({2}, {3}) was improperly placed. Updating env.mgrid.
+%%%%
+# src: skill-menu.cc:1843
+You feel omnipotent.
+
+You feel omnipotent.
+%%%%
+# src: species.cc:761
+{0} falls away.
+
+{0} falls away.
+%%%%
+# src: stash.cc:1542
+Your search expression is invalid.
+
+Your search expression is invalid.
+%%%%
+# src: stash.cc:1557
+Can't find anything matching that.
+
+Can't find anything matching that.
+%%%%
+# src: stash.cc:1566
+Too many matches; use a more specific search.
+
+Too many matches; use a more specific search.
+%%%%
+# src: target-compass.cc:60
+Which direction?
+
+Which direction?
+%%%%
+# src: tiledgnbuf.cc:619
+unknown size for icon {0}
+
+unknown size for icon {0}
+%%%%
+# src: tilesdl.cc:467
+Couldn't find font '{0}', falling back on '{1}'
+
+Couldn't find font '{0}', falling back on '{1}'
+%%%%
+# src: tilesdl.cc:1045
+Zooming to {0}
+
+Zooming to {0}
+%%%%
+# src: windowmanager-sdl.cc:652
+Unable to find window icon '{0}'
+
+Unable to find window icon '{0}'
+%%%%
+# src: windowmanager-sdl.cc:663
+Failed to load icon '{0}': {1}
+
+Failed to load icon '{0}': {1}
+%%%%
+# src: wizard.cc:66
+You can only abyss_teleport() inside the Abyss.
+
+You can only abyss_teleport() inside the Abyss.
+%%%%
+# src: wizard.cc:109
+Running Jiyva off-level sacrifice.
+
+Running Jiyva off-level sacrifice.
+%%%%
+# src: wizard.cc:197
+Cost level: {0}  Skill experience spent: {1}  Next cost level: {2} Skill cost: {3}
+
+Cost level: {0}  Skill experience spent: {1}  Next cost level: {2} Skill cost: {3}
+%%%%
+# src: wizard.cc:209
+Failure to give mutation.
+
+Failure to give mutation.
+%%%%
+# src: wizard.cc:214
+Failure to toggle bane.
+
+Failure to toggle bane.
+%%%%
+# src: wizard.cc:284
+Re-activating wizard mode.
+
+Re-activating wizard mode.
+%%%%
+# src: wizard.cc:301
+WARNING: ABOUT TO ENTER WIZARD MODE!
+
+WARNING: ABOUT TO ENTER WIZARD MODE!
+%%%%
+# src: wizard.cc:305, wizard.cc:393
+If you continue, your game will not be scored!
+
+If you continue, your game will not be scored!
+%%%%
+# src: wizard.cc:338
+Enter Wizard Command (? - help):
+
+Enter Wizard Command (? - help):
+%%%%
+# src: wizard.cc:388
+WARNING: ABOUT TO ENTER EXPLORE MODE!
+
+WARNING: ABOUT TO ENTER EXPLORE MODE!
+%%%%
+# src: wizard.cc:389
+In explore mode, death is optional.
+
+In explore mode, death is optional.
+%%%%
+# src: wizard.cc:390
+Once you set a character to explore mode, you can't switch back.
+
+Once you set a character to explore mode, you can't switch back.
+%%%%
+# src: xom.cc:316
+Xom: tension: {0} -> tension bonus = {1}, eff. disposition: {2}
+
+Xom: tension: {0} -> tension bonus = {1}, eff. disposition: {2}
+%%%%
+# src: xom.cc:343
+Xom: maxinterestingness = {0}, interestingness = {1}
+
+Xom: maxinterestingness = {0}, interestingness = {1}
+%%%%
+# src: xom.cc:476
+_xom_makes_you_cast_random_spell(); spell: {0}
+
+_xom_makes_you_cast_random_spell(); spell: {0}
+%%%%
+# src: xom.cc:506
+You detect items, but no nearby creatures.
+
+You detect items, but no nearby creatures.
+%%%%
+# src: xom.cc:511
+You detect items and creatures!
+
+You detect items and creatures!
+%%%%
+# src: xom.cc:513
+You detect creatures, but no further items.
+
+You detect creatures, but no further items.
+%%%%
+# src: xom.cc:565, xom.cc:588
+"No, never mind."
+
+"No, never mind."
+%%%%
+# src: xom.cc:785
+{0} {1} erupts in a glittering mayhem of colour.
+
+{0} {1} erupts in a glittering mayhem of colour.
+%%%%
+# src: xom.cc:816
+Not even Xom can make wizards leave Sprint. Aborting Xom's Bazaar banishment.
+
+Not even Xom can make wizards leave Sprint. Aborting Xom's Bazaar banishment.
+%%%%
+# src: xom.cc:1045
+_xom_random_pal(); xl variance roll: {0}
+
+_xom_random_pal(); xl variance roll: {0}
+%%%%
+# src: xom.cc:1118
+{0} looks rather more confused.
+
+{0} looks rather more confused.
+%%%%
+# src: xom.cc:1402
+Some monsters swap places.
+
+Some monsters swap places.
+%%%%
+# src: xom.cc:1487
+{0} reforms as {1}.
+
+{0} reforms as {1}.
+%%%%
+# src: xom.cc:1543
+{0} {1} into flame!
+
+{0} {1} into flame!
+%%%%
+# src: xom.cc:1613
+{0} {1} dances into the air!
+
+{0} {1} dances into the air!
+%%%%
+# src: xom.cc:1662
+Demonic plants sprout up around you!
+
+Demonic plants sprout up around you!
+%%%%
+# src: xom.cc:1664
+Toadstools sprout up around you!
+
+Toadstools sprout up around you!
+%%%%
+# src: xom.cc:1725
+{0} is shoved forward by the hand of Xom!
+
+{0} is shoved forward by the hand of Xom!
+%%%%
+# src: xom.cc:1976
+The dungeon shakes... harmlessly?
+
+The dungeon shakes... harmlessly?
+%%%%
+# src: xom.cc:1980
+The dungeon rumbles... harmlessly?
+
+The dungeon rumbles... harmlessly?
+%%%%
+# src: xom.cc:2009
+Some rocks are dislodged from the ceiling.
+
+Some rocks are dislodged from the ceiling.
+%%%%
+# src: xom.cc:2054
+Your body is suffused with distortional energy.
+
+Your body is suffused with distortional energy.
+%%%%
+# src: xom.cc:2703
+{0} suddenly {1} {2}!
+
+{0} suddenly {1} {2}!
+%%%%
+# src: xom.cc:2863
+{0} suddenly {1}and looks braver for a moment!
+
+{0} suddenly {1}and looks braver for a moment!
+%%%%
+# src: xom.cc:2947
+Skeletons, inanimate yet cursed, drop down from the ceiling.
+
+Skeletons, inanimate yet cursed, drop down from the ceiling.
+%%%%
+# src: xom.cc:2950
+A draining tide of despair and horror washes over you and your surroundings!
+
+A draining tide of despair and horror washes over you and your surroundings!
+%%%%
+# src: xom.cc:2993
+{0} {1} blinded and untethered in space!
+
+{0} {1} blinded and untethered in space!
+%%%%
+# src: xom.cc:3060
+{0} {1} interlaced with infuriating chaos!
+
+{0} {1} interlaced with infuriating chaos!
+%%%%
+# src: xom.cc:3621
+You feel {0} and {1}confused.
+
+You feel {0} and {1}confused.
+%%%%
+# src: xom.cc:3719
+Couldn't find ray between player and stairs.
+
+Couldn't find ray between player and stairs.
+%%%%
+# src: xom.cc:3754
+Ray didn't cross stairs.
+
+Ray didn't cross stairs.
+%%%%
+# src: xom.cc:3781
+{0} slides {1} you!
+
+{0} slides {1} you!
+%%%%
+# src: xom.cc:3806
+_move_stair(): failed to move {0}
+
+_move_stair(): failed to move {0}
+%%%%
+# src: xom.cc:3876
+Nothing appears to happen... Ominous!
+
+Nothing appears to happen... Ominous!
+%%%%
+# src: xom.cc:3921
+{0} purifies the foul vapours!
+
+{0} purifies the foul vapours!
+%%%%
+# src: xom.cc:4231
+You feel nearly all of your power leaking away!
+
+You feel nearly all of your power leaking away!
+%%%%
+# src: xom.cc:4287
+{0} is forced to slowly start {1} a word of recall!
+
+{0} is forced to slowly start {1} a word of recall!
+%%%%
+# src: xom.cc:4441
+Your {0} grow incredibly long!
+
+Your {0} grow incredibly long!
+%%%%
+# src: xom.cc:4444
+Your {0} and {1} grow incredibly long!
+
+Your {0} and {1} grow incredibly long!
+%%%%
+# src: xom.cc:4612
+{0} shimmers and splits into {1}!
+
+{0} shimmers and splits into {1}!
+%%%%
+# src: xom.cc:5383
+Player is standing in deadly terrain, skipping Xom act.
+
+Player is standing in deadly terrain, skipping Xom act.
+%%%%
+# src: xom.cc:5385
+Player is already dead, skipping Xom act.
+
+Player is already dead, skipping Xom act.
+%%%%
+# src: xom.cc:5517
+xom_acts({0}, {1})
+
+xom_acts({0}, {1})
+%%%%
+# src: xom.cc:5534
+Xom tension: {0}
+
+Xom tension: {0}
+%%%%
+# src: xom.cc:5708
+Xom revives you!
+
+Xom revives you!
+%%%%
+# src: xom.cc:5842
+{0} dispatches reinforcements to the rest of the floor.
+
+{0} dispatches reinforcements to the rest of the floor.
+%%%%
+# src: xom.cc:5941
+Xom even heals you! (How generous.)
+
+Xom even heals you! (How generous.)
+%%%%
+# src: xom.cc:6067
+Xom locks all of the stairs on the floor! (Kill monsters to unlock them again.)
+
+Xom locks all of the stairs on the floor! (Kill monsters to unlock them again.)
+%%%%
+# src: xom.cc:6322
+Xom grants you chaotic knowledge of {0}.
+
+Xom grants you chaotic knowledge of {0}.
+%%%%
+# src: xom.cc:6415
+Xom grants you {0} devoted guardians.
+
+Xom grants you {0} devoted guardians.
+%%%%
+# src: xom.cc:6420
+Xom grants you a devoted guardian.
+
+Xom grants you a devoted guardian.
+%%%%
+# src: xom.cc:6455
+You manifest living {0} spells as you rampage.
+
+You manifest living {0} spells as you rampage.
+%%%%
+# src: xom.cc:6466
+Xom raises dopplegangers of enemies you slay.
+
+Xom raises dopplegangers of enemies you slay.
+%%%%
+# src: xom.cc:6477
+A polyhedron of chaotic magic now fights alongside you.
+
+A polyhedron of chaotic magic now fights alongside you.
+%%%%
+# src: xom.cc:6487
+Your body ripples with infinite possibility.
+
+Your body ripples with infinite possibility.
+%%%%
+# src: xom.cc:6497
+You feel like a master of disguise.
+
+You feel like a master of disguise.
+%%%%
+# src: xom.cc:6540
+{0} to avoid {1} notice.
+
+{0} to avoid {1} notice.
+%%%%
+# src: xom.cc:6644
+With no witnesses left, you stow your disguise for future use.
+
+With no witnesses left, you stow your disguise for future use.
+%%%%
+# src: xom.cc:6648
+Your disguise falls apart.
+
+Your disguise falls apart.
+%%%%
+# src: xom.cc:7007
+Can't write 'xom_debug.stat'. Aborting.
+
+Can't write 'xom_debug.stat'. Aborting.
+%%%%
+# src: xom.cc:7060
+Results written into 'xom_debug.stat'.
+
+Results written into 'xom_debug.stat'.
+%%%%

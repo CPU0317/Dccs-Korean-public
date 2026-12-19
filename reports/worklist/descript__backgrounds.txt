@@ -1,0 +1,25 @@
+stale	Air Elementalist
+stale	Artificer
+missing	Brigand
+missing	Cinder Acolyte
+stale	Conjurer
+missing	Delver
+stale	Earth Elementalist
+stale	Enchanter
+missing	Fighter
+stale	Fire Elementalist
+stale	Gladiator
+stale	Hedge Wizard
+stale	Hunter
+missing	Hexslinger
+stale	Ice Elementalist
+stale	Monk
+missing	Mystic
+stale	Necromancer
+missing	Reaver
+stale	Summoner
+missing	Forgewright
+missing	Shapeshifter
+missing	Stalker
+missing	Alchemist
+stale	Warper

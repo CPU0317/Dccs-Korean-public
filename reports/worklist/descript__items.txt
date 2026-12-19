@@ -1,0 +1,296 @@
+missing	acid dragon scales
+missing	amulet of chemistry
+missing	amulet of dissipation
+missing	amulet of faith
+missing	amulet of guardian spirit
+missing	amulet of magic regeneration
+missing	amulet of nothing
+missing	amulet of reflection
+missing	amulet of regeneration
+missing	amulet of the acrobat
+missing	amulet of wildshape
+missing	arbalest
+missing	assassin centipede
+missing	athame
+missing	azure gem
+missing	baked corpse
+missing	barding
+missing	battleaxe
+missing	blade talisman
+missing	book of air
+stale	book of annihilations
+missing	book of armaments
+missing	book of battle
+missing	book of beasts
+missing	book of blasting
+missing	book of blood
+missing	book of burglary
+missing	book of callings
+stale	book of cantrips
+missing	book of chaos
+stale	book of conjurations
+missing	book of contraptions
+missing	book of cryoformation
+missing	book of dangerous friends
+missing	book of death
+stale	book of debilitation
+missing	book of decay
+missing	book of displacement
+stale	book of dreams
+missing	book of duality
+missing	book of fire
+missing	book of flames
+missing	book of frost
+missing	book of the fortress
+missing	book of geomancy
+missing	book of the grave
+missing	book of hexes
+missing	book of ice
+missing	book of iron
+missing	book of lightning
+missing	book of maladies
+missing	book of metalworking
+missing	book of minor magic
+missing	book of misfortune
+missing	book of movement
+stale	book of necromancy
+missing	book of party tricks
+stale	book of power
+missing	book of scorching
+missing	book of sloth
+stale	book of spatial translocations
+missing	book of spectacle
+missing	book of spontaneous combustion
+missing	book of the spheres
+missing	book of storms
+missing	book of the dragon
+missing	book of the wilderness
+missing	book of the earth
+missing	book of the hunter
+missing	book of the moon
+missing	book of the senses
+missing	book of transmutation
+missing	book of the tundra
+stale	book of the warp
+missing	book of touch
+stale	book of unlife
+missing	book of vapours
+missing	book of weapons
+missing	book of wicked creation
+missing	book of winter
+missing	boomerang
+stale	box of beasts
+missing	broad axe
+stale	buckler
+missing	centipede bauble
+stale	chain mail
+missing	club
+missing	codex of conductivity
+missing	compendium of siegecraft
+missing	condenser vane
+stale	corpse
+missing	dagger
+missing	dart
+missing	deck of destruction
+missing	deck of escape
+missing	deck of punishment
+missing	deck of summoning
+stale	dire flail
+missing	double sword
+missing	dragon-coil talisman
+missing	earthy gem
+missing	eel talisman
+missing	eggplant
+stale	eudemon blade
+stale	eveningstar
+missing	everburning encyclopedia
+missing	executioner's axe
+missing	falchion
+missing	fen folio
+missing	figurine of a ziggurat
+stale	fire dragon scales
+missing	flail
+missing	flux bauble
+missing	fortress talisman
+missing	gell's gravitambourine
+missing	gecko talisman
+missing	gem
+missing	giant club
+stale	golden dragon scales
+missing	granite talisman
+missing	grand grimoire
+missing	great sword
+missing	great wizards, vol. ii
+missing	great wizards, vol. vii
+missing	halberd
+missing	hammer
+missing	hand axe
+missing	hand cannon
+missing	handbook of applied construction
+stale	hat
+missing	hive talisman
+missing	horn of Geryon
+stale	sling
+missing	ice dragon scales
+missing	inkwell talisman
+missing	ivory gem
+missing	jade gem
+missing	jade talisman
+stale	javelin
+stale	kite shield
+stale	lajatang
+stale	large rock
+stale	leather armour
+missing	lightning rod
+missing	long sword
+stale	longbow
+missing	lupine talisman
+missing	mace
+missing	manual
+missing	maxwell's memoranda
+missing	maw talisman
+missing	medusa talisman
+missing	midnight gem
+missing	milky-white gem
+missing	mist talisman
+missing	morningstar
+missing	mossy gem
+missing	my sojourns in swampland
+missing	necronomicon
+missing	orb
+stale	orb of zot
+missing	orcbow
+stale	pair of boots
+stale	pair of gloves
+missing	parchment
+missing	partisan
+stale	pearl dragon scales
+missing	phantom mirror
+stale	phial of floods
+missing	plate armour
+missing	potion of ambrosia
+stale	potion of berserk rage
+missing	potion of berserk sage
+stale	potion of blood
+stale	potion of brilliance
+missing	potion of cancellation
+missing	potion of curing
+stale	potion of enlightenment
+missing	potion of expedience
+stale	potion of experience
+missing	potion of haste
+missing	potion of heal wounds
+stale	potion of invisibility
+missing	player invis desc
+missing	potion of lignification
+missing	potion of magic
+stale	potion of might
+missing	potion of mist
+missing	potion of moonshine
+stale	potion of mutation
+stale	potion of resistance
+missing	potion of attraction
+missing	prismatic gem
+missing	protean talisman
+missing	quicksilver dragon scales
+missing	quick blade
+missing	quill talisman
+missing	rapier
+missing	riddle talisman
+missing	rimehorn talisman
+missing	ring mail
+stale	ring of dexterity
+stale	ring of evasion
+missing	ring of flight
+stale	ring of intelligence
+missing	ring of resist corrosion
+stale	ring of magical power
+stale	ring of poison resistance
+missing	ring of positive energy
+stale	ring of protection
+stale	ring of protection from cold
+missing	ring of protection from fire
+missing	ring of willpower
+stale	ring of see invisible
+stale	ring of slaying
+stale	ring of strength
+stale	ring of wizardry
+missing	robe
+stale	rune of zot
+missing	sack of spiders
+missing	sanguine talisman
+missing	sanguine gem
+missing	scarab talisman
+missing	scarf
+missing	scimitar
+stale	scroll of acquirement
+stale	scroll of amnesia
+stale	scroll of blinking
+stale	scroll of brand weapon
+missing	scroll of butterflies
+missing	scroll of enchant armour
+missing	scroll of enchant weapon
+stale	scroll of fear
+stale	scroll of fog
+missing	scroll of frog
+stale	scroll of identify
+stale	scroll of immolation
+missing	scroll of noise
+missing	scroll of plinking
+missing	scroll of poison
+stale	scroll of revelation
+missing	scroll of silence
+stale	scroll of summoning
+stale	scroll of teleportation
+missing	scroll of torment
+missing	scroll of vulnerability
+stale	scythe
+missing	serpent talisman
+missing	shining gem
+missing	shimmering gem
+missing	shop voucher
+missing	shortbow
+missing	short sword
+missing	smoky gem
+missing	spider talisman
+missing	spore talisman
+missing	staff of air
+missing	staff of alchemy
+missing	staff of cold
+stale	staff of conjuration
+missing	staff of necromancy
+missing	staff of earth
+missing	staff of fire
+missing	starry gem
+missing	steam dragon scales
+stale	stone
+missing	shadow dragon scales
+stale	storm dragon scales
+missing	storm talisman
+stale	swamp dragon scales
+missing	talisman of death
+missing	there-and-back book
+missing	throwing net
+missing	tower shield
+missing	tin of tremorstones
+missing	treatise on traps
+missing	trismegistus codex
+missing	triple crossbow
+missing	triple sword
+stale	troll leather armour
+missing	the unrestrained analects
+missing	vision talisman
+missing	wand of acid
+missing	wand of charming
+missing	wand of flame
+missing	wand of iceblast
+missing	wand of light
+missing	wand of mindburst
+missing	wand of paralysis
+missing	wand of quicksilver
+missing	wand of roots
+missing	wand of warping
+missing	war axe
+missing	wellspring talisman
+missing	young poisoner's handbook
+missing	detected item

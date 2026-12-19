@@ -1,0 +1,322 @@
+missing	Your {0} shines brightly!
+missing	{0} booms: Use this gift wisely!
+missing	A donation of ${0} amounts to an increase of piety by {1}.
+missing	{0} finds your generosity lacking.
+missing	You feel that you will soon be absolved of all your sins.
+missing	You feel that your burden of sins will soon be lighter.
+missing	Finish your current sermon first, please.
+missing	You're not ready to recite again yet.
+missing	{0} guffaws at your puny god.
+missing	{0} sneers at your recitation.
+missing	{0} is dazed by your recitation.
+missing	{0} is confused by your recitation.
+missing	{0} stumbles about in disarray.
+missing	{0} is smitten by the wrath of Zin.
+missing	{0} is blasted by the fury of Zin!
+missing	{0} is struck blind by the wrath of Zin!
+missing	{0} is limned with silver light.
+missing	{0} is struck mute by the wrath of Zin!
+missing	{0} is driven mad by the wrath of Zin!
+missing	{0} is left stupefied by the wrath of Zin!
+missing	{0} melts away into a sizzling puddle of chaotic flesh.
+missing	{0} is turned into a pillar of salt by the wrath of Zin!
+missing	{0} grants you divine stamina.
+missing	Your divine stamina fades away.
+missing	You can see no monster there to imprison!
+missing	You cannot imprison that!
+missing	You cannot imprison a law-abiding creature!
+missing	You hear a choir sing!
+missing	You are suddenly bathed in radiance!
+missing	A divine shield manifests in front of you!
+missing	Your divine shield is renewed.
+missing	You feel purified!
+missing	The light of Elyvilon comforts {0}{1}.
+missing	{0} grants you and your allies divine vigour.
+missing	Your divine vigour fades away.
+missing	Your skin stops crawling.
+missing	You lift the black torch aloft and begin your conquest of {0} in Yredelemnul's name!
+missing	Yredelemnul sends servants to aid you!
+missing	The black torch howls with new intensity!
+missing	{0} soul {1}.
+missing	{0} has no more spells that you can make use of!
+missing	{0} grants you forbidden knowledge!
+missing	The flow of time bends around you.
+missing	You can feel time thicken for a moment.
+missing	You warp the flow of time around you!
+missing	You step out of the flow of time.
+missing	You return to the normal time flow.
+missing	Ashenzari invites you to chain yourself with knowledge{0}.
+missing	You bind {0} in chains and feel the brush of Ashenzari's sight against your mind.
+missing	You cannot bind that!
+missing	You cannot unchain and destroy that!
+missing	You cannot shatter the chains on {0} while it is melded with your body!
+missing	You shatter the chains binding {0}!
+missing	{0} falls away from you.
+missing	{0} withdraws the invitation to bind yourself further.
+missing	(press <w>{0}</w> on the <w>{1}</w>bility menu to convert to Beogh)
+missing	The priest grants you succour and welcomes you into the fold.
+missing	The other orcs roar their approval!
+missing	You place your {0} atop {1}'s lifeless body and utter a vengeful prayer.
+missing	You reach the end of your prayer and your brethren are recalled.
+missing	{0} {1}{2}invigorated by your prowess.
+missing	Beogh appreciates your bravery.
+missing	Your orcish features manifest fully.
+missing	You swap places with your shadow and weave the vestiges of your form into it.
+missing	{0} turns {1} attention towards your shadow.
+missing	The world around you is engulfed in lightless night!
+missing	You grasp {0} shadow with your own and put on a performance!
+missing	Your performance comes to an abrupt end.
+missing	{0} shadow slips away and your performance ends.
+missing	You need at least {0} gold to purchase potions right now!
+missing	Purchase which blessing?
+missing	You don't have enough gold for that!
+missing	You currently need {0} gold to open negotiations with a merchant.
+missing	No merchants are willing to come to this location.
+missing	You need to be standing on open floor to call a merchant.
+missing	Fund which merchant?
+missing	You don't have enough gold to fund that merchant!
+missing	{0} invites you to visit {1} {2}{3}{4}.
+missing	Your bribe of {0} has been exhausted.
+missing	You need at least {0} gold to offer a bribe.
+missing	You can't bribe {0} or {1}.
+missing	You can't bribe {0}.
+missing	There is {0} there.
+missing	Clouds arounds you coalesce and take form!
+missing	There isn't enough space here!
+missing	Nature churns violently around you!
+missing	{0} believes you are ready to make a new sacrifice.
+missing	Ru asks you to {0}.
+missing	{0} indicates that your awakening is complete.
+missing	{0} will take longer to evaluate your readiness.
+missing	You focus your inner power and drain {0}'s magic in retribution!
+missing	You focus your inner power and paralyse {0} in retribution!
+missing	You focus your inner power and slow {0} in retribution!
+missing	You focus your inner power and blind {0} in retribution!
+missing	You focus your inner power and illuminate {0} in retribution!
+missing	You are restored by drawing out deep reserves of power within.
+missing	You burst free from the webs!
+missing	You burst free from the net!
+missing	You are too terrified to leap around!
+missing	Cancelling leap due to HUP.
+missing	You cannot leap away from {0}!
+missing	You cannot leap closer to {0}!
+missing	You can't leap on top of the monster!
+missing	You can't leap into the sea!
+missing	You can't leap into the sea of lava!
+missing	Something unexpectedly blocks you, preventing you from leaping!
+missing	You perform a powerful leap!
+missing	You reveal the great annihilating truth to your foes!
+missing	You stomp with the beat, sending a shockwave through the revellers around you!
+missing	Cancelling line pass due to HUP.
+missing	You cannot move away from {0}!
+missing	You cannot move closer to {0}!
+missing	You can't stand on top of the monster!
+missing	You can't line pass into the sea!
+missing	You can't line pass into the sea of lava!
+missing	You can't walk through walls!
+missing	Something unexpectedly blocks you, preventing you from passing!
+missing	Cancelling grand finale due to HUP.
+missing	You can't see a target there!
+missing	You cannot occupy {0}.
+missing	{0} explodes violently{1}
+missing	You spring back to your original position.
+missing	You can't make this choice while your ancestor is elsewhere.
+missing	It is so.
+missing	{0} is fully restored!
+missing	{0} is drained by nostalgia.
+missing	{0} swap{1} with {2}!
+missing	Yes, {0} is definitely a better name.
+missing	Was {0} a) male, b) female, or c) neither? (Currently {1}.)
+missing	{0} was always {1}, you're pretty sure.
+missing	Cancelling wall jump due to HUP.
+missing	The air is filled with shimmering golden clouds!
+missing	You can see no monster there to duel!
+missing	You cannot duel that!
+missing	{0} is not worthy to be dueled!
+missing	You challenge {0} to single combat, but {1} is merely a clone!
+missing	You enter into single combat with {0}!
+missing	You feel invigorated by the roar of the crowd!
+missing	You feel like a meek peon again.
+missing	Slime begins to ooze from the nearby walls!
+missing	Your accumulated destruction dissipates without a target.
+missing	Your destruction surges wildly!
+missing	{0} appears in a burst of {1}!
+missing	{0} answers its master's command!
+missing	{0} answers the call of your {1}!
+missing	A traitorous {0} dares provoke your wrath!
+missing	A jealous {0} pursues it!
+missing	A rebellious {0} escapes with it!
+missing	You utter a prayer to Makhleb and carve the {0} into yourself.
+missing	You are already unleashing the legions of chaos!
+missing	You carve a gateway into yourself and beckon forth the legions of chaos!
+missing	You offer yourself as an instrument of Makhleb's will and feel overwhelming power flowing through you!
+missing	{0} says: Flay and bleed and purify yourself, if you wish to be found worthy of leaving this place!
+missing	(Slaughtering mortal victims (and sometimes even demons) will eventually satisfy Makhleb and create an exit.)
+missing	{0} acknowledges your contrition and permits you to depart the Crucible.
+missing	{0} is freed.
+missing	{0} is recalled.
+missing	You have no companions.
+missing	Removing corrupted ex-follower from level: {0}.
+missing	Beogh sends your followers elsewhere.
+missing	Beogh is disappointed with your cowardice.
+missing	"Reflect upon your actions, mortal!"
+missing	{0} is recalled by Beogh.
+missing	{0} is recalled by the power of Beogh.
+missing	You release {0} from your service.
+missing	You swear to avenge {0} death!
+missing	You feel as though your fallen companions have been avenged.
+missing	{0} has fought their way back out of the Abyss!
+missing	Your apostles return to your side.
+missing	{0} is not enthusiastic about the mutagenic glow surrounding you.
+missing	{0} does not appreciate the extra mutagenic glow surrounding you!
+missing	<white>{0} is honoured by your kill.</white>
+missing	{0} accepts your kill.
+missing	{0} appreciates your contribution to the ecosystem.
+missing	With your torch unlit, {0} soul goes wasted...
+missing	{0} {1}soul becomes fuel for the torch.
+missing	{0} thoroughly appreciates the change of pace.
+missing	{0} appreciates the change of pace.
+missing	Your tail finishes growing back.
+missing	You have finished assembling a new disguise.
+missing	You hear a distant slurping noise.
+missing	Your resistance to fire fades away.
+missing	Your resistance to cold fades away.
+missing	Your resistance to electricity fades away.
+missing	Your resistance to physical damage fades away.
+missing	You feel {0}protected from {1}.
+missing	Your supernatural speed expires.
+missing	The heavenly storm settles.
+missing	You lunge{0} at {1}{2}.
+missing	You spin and attack {0}{1}{2}.
+missing	You {0}attack {1} from above{2}.
+missing	{0} prepares the audience for your solo!
+missing	{0} links your audience in an emotional bond!
+missing	{0} is spurred on by your onslaught.
+missing	A whirlwind of blades manifests around you!
+missing	{0} dispels your loathsome form.
+missing	{0} removes {1}.
+missing	{0} accepts your prayer!
+missing	A being of your status worships no god.
+missing	You offer a {0}prayer to {1}.
+missing	You pay a tithe of {0} gold.
+missing	{0} ignores your late donation.
+missing	{0} sends the divine host to punish you for your evil ways!
+missing	{0} divine host fails to appear.
+missing	{0} booms out: Take the path of righteousness! REPENT!
+missing	You feel the Shining One's silent rage upon you!
+missing	{0} draws some chaos from your body!
+missing	{0} rids your body of chaos!
+missing	{0} recites the Axioms of Law to you!
+missing	{0} booms out: Turn to the light! REPENT!
+missing	You lose track of time!
+missing	The world leaves you behind!
+missing	{0} strikes the hour, and time shudders.
+missing	{0} does not welcome meddling.
+missing	{0} rains destruction down upon you!
+missing	{0} has no time to deal with you just now.
+missing	{0} minions fail to arrive.
+missing	{0} servants fail to arrive.
+missing	{0} binds you in chains!
+missing	{0} tears away your strength and self-control!
+missing	{0} sends forces against you!
+missing	{0} forces are busy with other wars.
+missing	{0} wrath finds you.
+missing	{0} wrath scatters you!
+missing	{0} draws you home!
+missing	{0} sends minions to punish you.
+missing	{0} makes you draw from the deck of Punishment.
+missing	You feel Jiyva alter your body.
+missing	Mutagenic energy floods into your body!
+missing	Fedhas booms out: Become one with the cycle of life!
+missing	Plants grow around you in an ominous manner.
+missing	You feel lethargic.
+missing	You feel overwhelmed by the shadows around you.
+missing	{0} tears the darkness away from you.
+missing	{0} incites the elements against you!
+missing	{0} fails to incite the elements against you.
+missing	{0} strips away your elemental protection.
+missing	Your {0} grows more durable.
+missing	{0} causes a mighty clap of thunder!
+missing	{0} divine weapons fail to arrive.
+missing	{0} divine wrath fails to arrive.
+missing	{0} burns the ground from beneath your feet!
+missing	{0} {1} shrouded in protective flame, covering ground quickly, and attacking fiercely!
+missing	{0} booms out: Time for someone else to take a solo!
+missing	{0} booms out: Revellers, it's time to dance!
+missing	No retribution defined for {0}.
+missing	The divine experience confuses you!
+missing	The divine experience drains your vigour!
+missing	{0} blasts you with cleansing flame!
+missing	{0} smites you!
+missing	{0} spells are empowered.
+missing	Decreasing penance by {0}
+missing	{0}, with one final cry of rage, burns out of existence.
+missing	Your divine halo returns!
+missing	Your aura of darkness returns!
+missing	Your vision regains its divine sight.
+missing	{0} restores the support of your attributes.
+missing	A storm instantly forms around you!
+missing	Your full life essence returns.
+missing	Your water-walking will last only until you reach solid ground.
+missing	Your divine halo fades away.
+missing	Your aura of darkness fades away.
+missing	The storm surrounding you dissipates.
+missing	{0} deals you some cards!
+missing	You now have {0}.
+missing	{0} alters your body.
+missing	{0} grants you throwing weapons!
+missing	{0} grants you a weapon!
+missing	{0} grants you bugs!
+missing	...but nothing appears.
+missing	You feel as though nothing has changed.
+missing	{0} grants you a gift!
+missing	{0} has no new spells for you at this time.
+missing	{0} regains the memory of {1} {2}.
+missing	{0} remembers more of {1} old skill.
+missing	{0} remembers how to cast {1} spells more powerfully.
+missing	{0} remembers how to pin enemies in place with {1} attacks.
+missing	{0} remembers the full extent of {1} fortitude.
+missing	{0} remembers {1} {2} {3}.
+missing	Current number of gifts from this god: {0}
+missing	Total number of gifts from this god: {0}
+missing	You feel{0}guilty.
+missing	A divine halo surrounds you!
+missing	You are shrouded in an aura of darkness!
+missing	{0} begins accelerating your health and magic regeneration.
+missing	{0} will now unseal the treasures of the Slime Pits.
+missing	You may now remember your ancestor's life.
+missing	Your curses shatter.
+missing	{0} gift of slime is revoked.
+missing	You have lost your religion!
+missing	{0} blazes with a vengeful fury!
+missing	You sense decay.
+missing	{0} voice booms out: Traitor to your kin!
+missing	All of your followers decide to abandon you.
+missing	Your access to {0}'s decks is revoked.
+missing	All of your fellow slimes turn on you.
+missing	The plants of the dungeon turn on you.
+missing	Gozag exacts a cancellation fee of {0} gold.
+missing	Your funded stores close, unable to pay their debts without your funds.
+missing	Your storm instantly dissipates.
+missing	{0} continues to slow your movements.
+missing	{0} burns away your resistance to fire.
+missing	Your cloak of flame burns out.
+missing	Your rising flame fizzles out.
+missing	Your amulet flashes!
+missing	{0} removes the imprint of {1} from your paragon.
+missing	You pay a service fee of {0} gold.
+missing	{0} waives the service fee.
+missing	Your summoned allies are dismissed!
+missing	Zin cleanses your body of Beogh's taint.
+missing	{0} begins to support your attributes as your movement slows.
+missing	Your {0} burns with power once more.
+missing	The plants of the dungeon cease their hostilities.
+missing	You bow before the missionary of Beogh.
+missing	You {0} the altar of {1}.
+missing	{0} refuses to forgive you so easily!
+missing	You feel a momentary loss of self-confidence.
+missing	...but the rich have no need for faith.
+missing	...but you know Xom will still be watching.
+missing	...but the divine are already as distant as possible.
+missing	You feel the divine grow more distant.
+missing	You feel the divine notice you fully once more.

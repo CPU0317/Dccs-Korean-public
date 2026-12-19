@@ -1,0 +1,24 @@
+missing	Barachi
+missing	Coglin
+stale	Deep Elf
+stale	Demigod
+missing	Djinni
+missing	Formicid
+stale	Felid
+missing	Gale Centaur
+stale	Gargoyle
+missing	Gnoll
+stale	Human
+stale	Tengu
+missing	Kobold
+stale	Minotaur
+missing	Mountain Dwarf
+stale	Mummy
+stale	Naga
+stale	Octopode
+missing	Oni
+missing	Poltergeist
+missing	Revenant
+stale	Spriggan
+stale	Troll
+missing	Vine Stalker

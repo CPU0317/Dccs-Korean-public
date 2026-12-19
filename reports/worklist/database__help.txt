@@ -1,0 +1,13 @@
+missing	pick-up
+missing	known-menu
+missing	stash-search.prompt
+missing	level-map
+missing	interlevel-travel.branch.prompt
+missing	interlevel-travel.depth.prompt
+missing	interlevel-travel.altar.prompt
+missing	annotate.prompt
+missing	skill-menu
+missing	spell-library
+missing	wiz-monster
+missing	macro-menu
+missing	console-keycodes

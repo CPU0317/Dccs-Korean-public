@@ -1,0 +1,410 @@
+missing	{0} {1} {2} vigour!
+missing	You catch {0} completely off-guard!
+missing	You {0} {1} from behind!
+missing	You pounce on the unaware {0}!
+missing	{0} fails to defend {1}.
+missing	{0} draws vitality from your wounds!
+missing	{0} is healed.
+missing	{0} is completely immune to your confusing touch!
+missing	{0} becomes entangled by vines.
+missing	You feel devious.
+missing	The winds around you quicken.
+missing	Your autodazzler retaliates!
+missing	Your paragon deflects {0} attack away from you.
+missing	{0} appears from out of thin air!
+missing	You hear a grinding noise.
+missing	The damaged grate falls apart.
+missing	{0} {1} shatters into small pieces.
+missing	{0} begins to grow on the wall!
+missing	{0} appears from out of your range of vision.
+missing	{0} completely resists.
+missing	{0} resists.
+missing	{0} melts!
+missing	{0} is on fire!
+missing	{0} is burned terribly!
+missing	{0} is scalded terribly!
+missing	{0} is doused terribly!
+missing	{0} is chilled terribly!
+missing	{0} is electrocuted!
+missing	{0} partially resists.
+missing	The mercury splashes!
+missing	{0} is drained terribly!
+missing	The bolas passes through {0}!
+missing	The bolas wraps around {0} and binds {1} in place!
+missing	{0} is unaffected.
+missing	{0} becomes paralysed!
+missing	{0} begins to petrify.
+missing	{0} struggles to breathe.
+missing	{0} is covered in liquid fire!
+missing	You have difficulty breathing.
+missing	{0} life force is offered up.
+missing	{0} {1} healed.
+missing	{0} {1} life force from {2}{3}
+missing	...but it dissipates before reaching you.
+missing	{0} is healed by the life force!
+missing	You feel life coursing into your body{0}
+missing	Your projectile teleports!
+missing	The wave splashes down.
+missing	You hear a splash.
+missing	The mud splashes down.
+missing	You hear a sizzling sound!
+missing	The {0} is repelled.
+missing	The {0} misses you.
+missing	Something tries to affect you, but you {0}.
+missing	You{0}
+missing	Your will lashes out at {0}{1}
+missing	Strange energies course through your body.
+missing	This spell isn't strong enough to banish yourself.
+missing	Pain shoots through your body!
+missing	You convulse!
+missing	Your mind is blasted!
+missing	You feel a momentary urge to oink.
+missing	You feel {0}firmly anchored in space.
+missing	Your teleport is interrupted.
+missing	You feel yourself grow more vulnerable to poison.
+missing	Your magic feels {0}tainted.
+missing	You feel an ill-omen....
+missing	Your body is warped painfully!
+missing	Software bugs nibble your toes!
+missing	You feel your light-headedness will last longer.
+missing	You feel light-headed.
+missing	You feel your inability to drink will last longer.
+missing	You feel unable to drink.
+missing	You feel your silence will last longer.
+missing	An unnatural silence engulfs you.
+missing	{0} looks more vulnerable to fire.
+missing	You feel your vulnerability to fire will last longer.
+missing	Cherry-coloured flames burn away your fire resistance!
+missing	The {0} {1} {2}!
+missing	The {0} {1} {2}{3}{4}{5}
+missing	You are skewered in place!
+missing	You are encased in ice.
+missing	A part of your body evaporates into steam!
+missing	{0} shatters and turns to gold!
+missing	{0} is frozen into a solid block of ice!
+missing	{0} is flash-frozen.
+missing	{0} fire resistance burns away.
+missing	{0} is paralysed.
+missing	{0} is blinded.
+missing	{0} is empowered.
+missing	{0} is pinned in place!
+missing	{0} is distracted by the glint of gold.
+missing	{0} {1} yanked forward by the {2}.
+missing	{0} absorbs the {1} as it strikes your slime.
+missing	The {0} passes through {1}.
+missing	The {0} {1} {2}.
+missing	{0} is dispelled{1}
+missing	{0} writhes in agony{1}
+missing	{0} is cursed with the promise of agony.
+missing	{0} is blasted smooth{1}
+missing	{0} mind{1} blasted{2}
+missing	{0} looks drowsy...
+missing	{0} seems to speed up.
+missing	{0} seems to grow stronger.
+missing	{0} surges with doubled vitality!
+missing	{0} wounds heal themselves!
+missing	{0} is healed somewhat.
+missing	{0} appears confused.
+missing	{0} falls asleep!
+missing	{0} is charmed!
+missing	{0} is charmed.
+missing	{0} is firmly anchored in space.
+missing	{0} grows more vulnerable to poison.
+missing	{0} suddenly seems more agile.
+missing	{0} seems less certain of {1} magic.
+missing	{0} suddenly seems more resistant.
+missing	The magic binding {0} to this plane unravels!
+missing	{0} is infested!
+missing	{0} venom grows more potent.
+missing	A stygian plague fills {0} body.
+missing	{0} body is warped painfully!
+missing	By Zin's power, the {0} is contained.
+missing	{0} pins {1} in place with {2} attack.
+missing	{0} strikes at {1} from the darkness!
+missing	The grapnel guides your strike.
+missing	{0} turn{1} aside {2} attack!
+missing	{0} is struck blind by the light.
+missing	You are blinded by the light!
+missing	{0}{1} misses {2}.
+missing	You furiously retaliate!
+missing	{0} is struck blind.
+missing	You knock {0} out of {1} grip!
+missing	You sink your fangs into {0} and drink {1} {2}.
+missing	You sink your fangs into {0} and drain {1} dry!
+missing	{0} crush{1} {2} against the {3}{4}
+missing	{0} begins to glow.
+missing	{0} glows dangerously bright.
+missing	The last of your unstable energy dissipates and you return to your previous form.
+missing	You feel the transmutational energy in your body is nearly expended.
+missing	{0} orb emits a pulse of dizzying energy.
+missing	Mushrooms sprout behind {0}.
+missing	A bog forms beneath {0}!
+missing	{0} {1} {2} but {3} no damage.
+missing	{0} and strikes {1}{2}
+missing	{0} is engulfed in spores.
+missing	Your {0} shimmers with wild colours.
+missing	{0} decays.
+missing	your slimy shroud breaks as it bends {0} attack away{1}
+missing	You devour {0}{1}!
+missing	It tastes like {0}.
+missing	Spicy!
+missing	You spit out {0} as {1} {2} & {3} in your maw!
+missing	You revel in your kill!
+missing	You raise your head to howl, but no sound comes out.
+missing	You let out a blood-chilling howl!
+missing	{0} freezes in fear!
+missing	{0} prevents your attack.
+missing	You attempt to attack {0}, but flinch away in fear!
+missing	Your {0} flash{1} viciously!
+missing	{0} {1} flashes viciously!
+missing	Your {0} misses {1}.
+missing	You {0} {1}{2}.
+missing	You sap {0} willpower!
+missing	You drain {0} {1}.
+missing	You feel invigorated.
+missing	You{0} miss {1}{2}.
+missing	Your blow resonates through {0}.
+missing	{0} fire resistance is stripped away!
+missing	The flame cauterises the wound!
+missing	{0} grows two more!
+missing	{0} {1} {2} last head off!
+missing	{0} {1} one of {2} heads off!
+missing	{0} is burned by acid!
+missing	You draw in some of the released energy.
+missing	You {0} {1}{2}{3}{4}{5}{6}
+missing	{0} poisons {1}!
+missing	{0} {1} engulfed in flames{2}
+missing	{0} {1} vitality from {2} injuries!
+missing	{0} {1} engulfed in a cloud of dizzying spores!
+missing	{0} {1} afflicted by dizzying energies!
+missing	{0} {1} skewered by barbed spikes.
+missing	Your divine stamina protects you from poison!
+missing	{0} drains {1} {2}.
+missing	A spider bursts forth from the wound!
+missing	Faint brimstone surges around {0}!
+missing	{0} enters a blood-rage!
+missing	{0} tastes blood and grows stronger!
+missing	{0} {1} engulfed in a cloud of soporific spores!
+missing	{0} protects your body from unnatural transformation!
+missing	You {0}!
+missing	{0} vents fumes.
+missing	Your doom draws closer.
+missing	{0} is burned by your cloak of flames.
+missing	{0} is very cold.
+missing	The eyeballs on your body gaze at {0}.
+missing	Your tendrils lash around {0} {1} and pull it to the ground!
+missing	{0} is struck by your spines.
+missing	{0} is struck by your quills.
+missing	{0} {1} struck by {2} {3}.
+missing	{0} is seared by the foul flame within you{1}
+missing	You emit a cloud of foul miasma!
+missing	{0} riposte{1}.
+missing	{0} {1} held in place!
+missing	{0} {1} {2} ground!
+missing	{0} {1} backwards!
+missing	{0} drags {1} backwards!
+missing	Your spellmotor activates!
+missing	You rip the existence from {0} to re-knit yourself!
+missing	Error, exp for monster with no damage: {0}
+missing	You feel a bit more experienced.
+missing	{0} {1} intact enough to wear.
+missing	{0} bone magically twists into {1}.
+missing	{0} rises to serve you!
+missing	Death convert attempt on {0}, HD: {1}, your xl: {2}
+missing	{0} attempts to avoid another deathblow, but is too exhausted to transform.
+missing	{0} attempts to avoid the deathblow, but fails!
+missing	{0} avoids the killing blow by scattering into a rainbow of bats!
+missing	{0} pulls their child back from the Abyss.
+missing	With an infernal shudder, the power ruling this place vanishes!
+missing	With an infernal noise, the power ruling this place vanishes!
+missing	{0} binds the souls of nearby monsters.
+missing	With its final breath, {0} offers up its power to the beasts of the wild!
+missing	{0} seems to grow more fierce.
+missing	For just a moment, {0} begins to look like {1}, then it explodes!
+missing	{0} wails in agony as it relives its own death.
+missing	You feel as though you may have cheated fate.
+missing	You feel an ambush drawing close....
+missing	Lua death function for monster '{0}' didn't load: {1}
+missing	You siphon power from {0}'s fading {1}.
+missing	You feel the power of {0} in you as your rage grows.
+missing	The necklace of Bloodlust glows a violent red.
+missing	You feel the ancient rage of your axe.
+missing	The wailing of the fallen reaches a fever pitch!
+missing	{0} allies are healed!
+missing	{0} returns to where it belongs.
+missing	You feel your strength returning.
+missing	{0} falls apart, revealing its core!
+missing	{0} falls apart and the last of its fire goes out.
+missing	You feel your sun fade away.
+missing	Your magic returns to you!
+missing	{0} broadcasts a psychic alarm as it {1}.
+missing	You feel something broadcast a psychic alarm.
+missing	Tendrils of ice devour {0} body!
+missing	{0} detonates feebly.
+missing	{0} vaporises!
+missing	{0} is driven back to you.
+missing	{0} returns to the armoury!
+missing	{0} turns to gold and falls from the air.
+missing	{0} briefly glints gold and then vanishes.
+missing	{0} falls from the air.
+missing	You {0} {1}!
+missing	That felt strangely unrewarding.
+missing	A nearby {0} perishes wretchedly.
+missing	A nearby {0} withers and dies.
+missing	A wave of disorienting energy ripples outward as you feel the reach of Zot diminish.
+missing	{0} is cast back into {1} original reality.
+missing	The kraken's tentacles disappear.
+missing	The starspawn's tentacles wither and die.
+missing	Plague seeps from the dead {0}.
+missing	{0} has departed this plane of existence.
+missing	The terrible wounds on {0} body vanish.
+missing	{0} falls into the {1}!
+missing	{0} is incinerated.
+missing	{0} drowns.
+missing	{0} sinks to the bottom.
+missing	{0} falls apart.
+missing	{0} seems to find hidden reserves of power!
+missing	{0} likewise turns neutral.
+missing	{0} gets angry again!
+missing	Your icy defences dissipate!
+missing	Your condensation shield dissipates!
+missing	You shrug off the wave.
+missing	The steam scalds you terribly!
+missing	The fire burns you terribly!
+missing	The cold chills you terribly!
+missing	The ice freezes you terribly!
+missing	The lava burns you terribly!
+missing	You writhe in agony!
+missing	The bolas passes through you!
+missing	You slip free of the bolas.
+missing	The heat overwhelms you.
+missing	The cold chills your senses.
+missing	The electricity makes your body seize.
+missing	The flames go out!
+missing	Your body starts to freeze solid!
+missing	You are now level {0}!
+missing	You feel {0}drained.
+missing	{0} scurries out from under your cloak.
+missing	Your atemporal blood churns to no real effect.
+missing	The spilling of your atemporal blood hastes your allies!
+missing	A shower of butterflies erupts from you!
+missing	You shudder from the {0} and a {1}!
+missing	Protean flesh bursts from your body and begins taking on the form of {0}!
+missing	You focus on the pain.
+missing	You emit a cloud of colourful smoke!
+missing	You splash onto the ground.
+missing	Angry insects swarm out of your body to defend their hive!
+missing	Your pain echoes through the poison around you!
+missing	Your spilled blood starts moving with violent intent!
+missing	You feel a bracing wind giving you strength to keep fighting!
+missing	Your shape twists and changes as you die.
+missing	Your body crumbles into a pile of gold.
+missing	{0} protects you from harm!
+missing	Ouch! That really hurt!
+missing	Thought so.
+missing	The {0}{1} misses {2}.
+missing	Your attached jelly eats the {0}!
+missing	The {0} {1} {2}{3} but does no damage.
+missing	You become untethered in space!
+missing	{0} becomes untethered in space!
+missing	That is beyond the maximum range.
+missing	You can't place the storm on {0}.
+missing	You call forth a pillar of damnation!
+missing	Lightning arcs from {0} {1}!
+missing	The {0} grounds out.
+missing	A swirling arc of seething chaos appears!
+missing	The {0} arcs out of your line of sight!
+missing	The {0} suddenly appears!
+missing	You freeze {0}{1}{2}
+missing	{0} and strikes {1}{2}{3}
+missing	The momentum dissipates harmlessly.
+missing	You can't see anything to fire at!
+missing	Bitter cold erupts, blasting rock from the ceiling!
+missing	You can't deconstruct that!
+missing	The {0} shatters!
+missing	You shatter{0}
+missing	{0} shatters{1}
+missing	A door shatters!
+missing	An iron grate is ripped into pieces!
+missing	The dungeon shakes!
+missing	The dungeon rumbles!
+missing	Ka-crash!
+missing	The dungeon shakes around {0}!
+missing	The dungeon rumbles around {0}!
+missing	There is a shattering impact!
+missing	You can't see anything to scorch!
+missing	Flames lash {0}{1}.
+missing	Your fire resistance burns away!
+missing	{0} {1} blasted with magical radiation{2}
+missing	You erupt in a fountain of uncontrolled magic!
+missing	{0} erupts in a fountain of uncontrolled magic!
+missing	{0} seems to burn from within{1}
+missing	You feel like your blood is boiling!
+missing	The poison in your system burns terribly!
+missing	The poison in your system burns!
+missing	You are no longer poisoned.
+missing	{0} {1} the poison in {2} surroundings!
+missing	The air bursts into flame!
+missing	You are struck by an arc of lightning{0}
+missing	{0} is struck by an arc of lightning{1}
+missing	The lightning grounds out.
+missing	The air crackles with electrical energy.
+missing	{0} blue arc{1} ground{2} harmlessly.
+missing	You are struck by an electric surge{0}
+missing	{0} is struck by an electric surge{1}
+missing	Electricity surges outward!
+missing	{0} emits a burst of electricity!
+missing	Your {0} violently discharge electricity!
+missing	You reach out to the water around you and turn it against your foes!
+missing	You exhale a blast of multi-hued devastation!
+missing	You begin to radiate toxic energy.
+missing	Your toxic radiance grows in intensity.
+missing	{0} begins to radiate toxic energy.
+missing	{0} {1} no magical effects to unravel.
+missing	Poisonous fumes billow around {0}!
+missing	Poisonous fumes billow in the air!
+missing	Your wave of flame reaches its maximum intensity and dissipates.
+missing	You focus your ray upon {0}.
+missing	{0} stops channelling.
+missing	You finish channelling your searing ray.
+missing	{0} finishes channelling their searing ray.
+missing	{0} {1} a mighty blast of ice!
+missing	A giggling sprite leaps out and {0}
+missing	A giggling sprite leaps out and plays with {0}.
+missing	A cannonade of hail descends around you!
+missing	You erupt in a blast of force!
+missing	You fester in the toxic bog{0}
+missing	{0} festers in the toxic bog{1}
+missing	There are no walls around you to affect.
+missing	The walls around you are covered in ice.
+missing	You can't see anything to vaporise!
+missing	You begin accumulating electric charge.
+missing	Your charge dissipates without a target.
+missing	The electricity discharges through {0}{1}
+missing	{0} vaporises and condenses as gold!
+missing	{0} vaporises in an electric haze!
+missing	You feel charge building up...
+missing	There are no places for you to create a bog.
+missing	You spew toxic sludge!
+missing	{0} barrels into {1}{2}
+missing	Your magnetic shrapnel fails to attach to any target and your spell fizzles.
+missing	Magnetic shrapnel attaches itself to {0}.
+missing	Electricity arcs towards the magnetite!
+missing	You conjure up an array of volatile reagents!
+missing	Your magical reserves are too exhausted to conjure more reagents.
+missing	Flasks of reagents rain from above!
+missing	Your rain of reagents ends.
+missing	You unleash the spiteful dead!
+missing	The last of your harvested death is exhausted.
+missing	You have harvested as much death for Grave Claw as you can hold at once.
+missing	You have harvested enough death to cast Grave Claw an additional time.
+missing	You anchor yourself in place and focus your resilience into a mighty blast.
+missing	You unleash {0} concussive blast!
+missing	You can't tap into the dragon vein in your current state.
+missing	You don't have enough magical energy left to tap into this dragon vein.
+missing	You attempt to draw power from the ground, but there is nothing in range to harm.
+missing	You draw {0} magic from the ground and channel it!
+missing	{0} is staggered.
+missing	You have nothing you can fire or use right now.
+missing	You cannot throw/fire anything while {0}.
+missing	You cannot shoot with your {0} while {1}.

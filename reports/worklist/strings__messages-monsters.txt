@@ -1,0 +1,343 @@
+missing	{0} stares at you suspiciously for a moment, then relaxes.
+missing	{0} trembles before you.
+missing	You are mesmerised by {0}!
+missing	You can no longer hear {0} singing!
+missing	The silence clears your mind.
+missing	{0} stops singing.
+missing	{0} loses {1} grip on your mind.
+missing	You are no longer mesmerised.
+missing	{0} returns to the mists of memory.
+missing	{0} departs this earthly plane.
+missing	Pikel's spell is broken, but his former {0} can only feel hate for you!
+missing	With Pikel's spell broken, his former {0} freedom.
+missing	The hog vanishes!
+missing	Saving ghost: {0}
+missing	{0} is empowered by the presence of the orb!
+missing	{0} separates from {1}.
+missing	{0} splits.
+missing	Two slime creatures merge to form {0}.
+missing	Something merges into {0}, and it vanishes!
+missing	{0} merges with something you can't see.
+missing	A slime creature is ejected from {0} body as it begins to warp and change.
+missing	{0} slime creatures are ejected from {1} body as it begins to warp and change.
+missing	{0} writhes{1} as voices assail {2} {3}.
+missing	{0} sacrifices itself to reknit {1}!
+missing	{0} assumes the form of {1}{2}!
+missing	Jet-black ravens fly out from beneath {0} foliage!
+missing	Angry insects surge out from beneath {0} foliage!
+missing	{0} cracks slightly.
+missing	{0} shakes eagerly.
+missing	{0} hatches with a roar like a landslide!
+missing	{0} absorbs {1} nearby slime creatures and {2}.
+missing	{0} absorbs a nearby slime creature and {1}.
+missing	{0} flows with the water.
+missing	{0} flows through the trees.
+missing	{0} is distracted by {1}.
+missing	{0} ignites a memory of {1}{2}.
+missing	{0} glows brighter.
+missing	{0} blazes with a fierce heat.
+missing	The solar flare engulfs {0}{1}.
+missing	You feel the power of Zot begin to gather its forces!
+missing	{0} raises briars to defend itself!
+missing	{0} is stunned by your conviction and fails to attack.
+missing	You redirect {0}'s attack!
+missing	{0} swoops through the air toward {1}!
+missing	{0} slips past {1}!
+missing	{0} crumbles as it rolls away.
+missing	{0} slams into {1} and falls apart!
+missing	{0} crushes {1} against {2} and falls apart!
+missing	{0} crumbles against {1}.
+missing	{0} is abraded by the {1} and falls apart.
+missing	{0} sinks back into the magma.
+missing	sinks back into the magma.
+missing	{0} core grows cold and it stops moving.
+missing	{0} core flares to life once more.
+missing	{0} flashes!
+missing	{0} violently releases its spores.
+missing	{0} is dazed by the spores.
+missing	You are dazed by the spores!
+missing	{0} zaps a wand.
+missing	You hear a zap.
+missing	for monster '{0}' consumed no energy
+missing	Monster {0} became detached from env.mgrid in handle_monster_move() loop
+missing	Monster {0} re-attached itself to env.mgrid in handle_monster_move() loop
+missing	{0} crackles loudly.
+missing	You hear a loud crackle.
+missing	{0} returns to your side.
+missing	{0} searing ray is interrupted.
+missing	{0} is distracted by your dazzling golden aura.
+missing	Something you can't see is thrashing in a web.
+missing	{0} struggles to get unstuck from the web.
+missing	{0} tears free of the web.
+missing	Something wriggles in the net.
+missing	{0} struggles against the net.
+missing	The net rips apart, and {0} comes free!
+missing	All of a sudden the net rips apart!
+missing	You feel yourself growing ill in the presence of {0}.
+missing	{0} watery aura covers {1}.
+missing	{0} leaves your sight.
+missing	{0} splits in two!
+missing	You hear a squelching noise.
+missing	You hear a{0} slurping noise.
+missing	Something unseen {0}
+missing	{0} struggles to escape constriction.
+missing	The door bursts into shrapnel!
+missing	{0} bursts through the door, destroying it!
+missing	The door mysteriously vanishes.
+missing	{0} eats the door!
+missing	{0} rages.
+missing	{0} flops around on dry land!
+missing	{0} falters for a moment.
+missing	{0} knocks down a tree!
+missing	stealth: {0}
+missing	Being near {0} leaves you feeling lethargic.
+missing	{0} gaze reveals you to all!
+missing	It's been too long! Stop travelling.
+missing	{0} attack snaps {1} out of {2} fear.
+missing	{0} snaps out of {1} daze.
+missing	{0} passes through the gate.
+missing	The shaft crumbles and collapses.
+missing	{0} seems to step out of {1}!
+missing	{0} seems to draw {1} out of {2}!
+missing	Suddenly you stand beside yourself.
+missing	There is a horrible, sudden wrenching feeling in your soul!
+missing	{0} is duplicated!
+missing	You {0}detect the {1} {2}.
+missing	{0} is no longer in a wild frenzy.
+missing	{0} is no longer berserk.
+missing	{0} looks more energetic.
+missing	{0} divine vigour fades away.
+missing	{0} is no longer moving quickly.
+missing	{0} slows down.
+missing	{0} becomes audible again.
+missing	As {0} {1}, the sound returns.
+missing	{0} no longer looks unusually strong.
+missing	{0} is no longer moving slowly.
+missing	{0} is no longer overcome with frustration.
+missing	{0} is no longer paralysed.
+missing	{0} is no longer petrified.
+missing	{0} seems less confused.
+missing	{0} appears from thin air!
+missing	{0} is no longer {1}.
+missing	You can {0} detect {1}.
+missing	{0} stops glowing.
+missing	{0} stops glowing and disappears.
+missing	{0} stops burning.
+missing	{0} looks more healthy.
+missing	You lose your grip on {0} soul.
+missing	{0} is no longer liquefying the ground.
+missing	{0} is no longer dazed.
+missing	{0} inner flame fades away.
+missing	{0} is no longer mute.
+missing	{0} is no longer blind.
+missing	{0} is no longer stupefied.
+missing	{0} is no longer mad.
+missing	{0} is no longer regenerating.
+missing	{0} is no longer strong-willed.
+missing	{0} is no longer weakened.
+missing	{0} toxic aura wanes.
+missing	{0} is no longer more vulnerable to fire.
+missing	{0} is no longer more vulnerable to poison.
+missing	{0} is no longer unusually agile.
+missing	{0} is no longer encased in ice.
+missing	{0} sign of ruin fades away.
+missing	{0} is no longer being sapped.
+missing	{0} is no longer corroded.
+missing	{0} seems less drained.
+missing	{0} is no longer deflecting missiles.
+missing	{0} is no longer unusually resistant.
+missing	{0} seems less brilliant.
+missing	{0} loses the glow of perfection.
+missing	{0} soul is no longer bound.
+missing	{0} is no longer infested.
+missing	The zombie hands constricting {0} return to the earth.
+missing	The roots constricting {0} sink back into the ground.
+missing	{0} finishes expelling the {1} from {2} {3}.
+missing	{0} stops rolling and uncurls.
+missing	{0} no longer looks unusually toxic.
+missing	{0} lost momentum returns!
+missing	{0} shapes itself into a furious {1}!
+missing	{0} is freed from {1} curse.
+missing	{0} turns {1} attention back to you.
+missing	The grapnel comes loose from {0}.
+missing	{0} looks more stable.
+missing	{0} is no longer laced with chaos.
+missing	{0} wakes up again.
+missing	{0} memory burns away to nothing.
+missing	{0} is no longer touched by paradox.
+missing	The ward upon {0} fades away.
+missing	{0} spells are no longer diminished.
+missing	{0} magic is no longer disrupted.
+missing	{0} dark mirror aura disappears.
+missing	{0} is no longer exposed.
+missing	{0} stops stampeding.
+missing	{0} divine shield fades away.
+missing	{0} is no longer glowing with power.
+missing	{0} is no longer insubstantial
+missing	The pull of {0} song draws you forwards.
+missing	The shadowy forms in the deep grow still as others approach.
+missing	Shadowy forms rise from the deep at {0} song!
+missing	The flames covering {0} go out.
+missing	{0} suddenly becomes enraged!
+missing	You hear a distant and violent thrashing sound.
+missing	{0} writhes!
+missing	The winds around {0} start to calm down.
+missing	{0} is seared!
+missing	{0} chant is interrupted.
+missing	{0} stops winding {1} clockwork bee.
+missing	{0} continues winding {1} clockwork bee....
+missing	{0} gasps for air!
+missing	The winds around {0} calm down.
+missing	{0} song is interrupted.
+missing	{0} is no longer haunted by guilt.
+missing	Your grip on {0} soul is slipping...
+missing	{0} recovers from rimeblight.
+missing	No path found!
+missing	{0}: Target out of reach! What now?
+missing	Need to calculate a path... (dist = {0})
+missing	Distance too great, don't attempt pathfinding! ({0})
+missing	Need a path for {0} from ({1}, {2}) to ({3}, {4}), max. dist = {5}
+missing	merfolk avatar target is ({0}, {1}), dist = {2}
+missing	Found a path to ({0}, {1}) with {2} surrounding water squares
+missing	Monster {0} reached target ({1}, {2})
+missing	Arrived at first waypoint.
+missing	We reached the end of our path: stop travelling.
+missing	Next waypoint: ({0}, {1})
+missing	Can't see waypoint grid.
+missing	Need to erase {0} of {1} waypoints.
+missing	Monster {0} (pp: {1}, {2}) is now patrolling to ({3}, {4})
+missing	The monster is already there!
+missing	Couldn't find a path from ({0},{1}) to ({2},{3}).
+missing	Looking at neighbour ({0},{1})
+missing	old dist: {0}, new dist: {1}, infinite: {2}
+missing	Adding ({0},{1}) to hash (total dist = {2})
+missing	Improving ({0},{1}) to total dist {2}
+missing	Arrived at target.
+missing	Returning ({0}, {1}) as best pos with total dist {2}.
+missing	No positions for path length {0}.
+missing	Backtracking...
+missing	prev: ({0}, {1}), pos: ({2}, {3})
+missing	Waypoints:
+missing	waypoint: ({0}, {1})
+missing	in spawn_random_monsters()
+missing	in place_monster()
+missing	Choose band members...
+missing	Monster {0} is patrolling around ({1}, {2}).
+missing	Warning: monster '{0}' is not yet fully coded.
+missing	in _choose_band()
+missing	in mons_place()
+missing	Set class RANDOM_MONSTER
+missing	Call _pick_zot_exit_defender()
+missing	{0} feels only hate for you!
+missing	{0} form twists and warps, and jellies spill out!
+missing	{0} appearance momentarily alters.
+missing	{0} shudders.
+missing	{0} looks momentarily different.
+missing	{0} appears out of thin air!
+missing	{0} quivers momentarily.
+missing	Failed to spawn projectile.
+missing	{0} dissipates.
+missing	{0} detonates violently!
+missing	{0} hits {1}.
+missing	The orb fizzles.
+missing	The orbs collide in a blinding explosion!
+missing	You hear a loud magical explosion!
+missing	Error! failed to place monster in tentacle connect change
+missing	connector placement failed at {0} {1}
+missing	link information corruption!!! tentacle in chain doesn't match mindex
+missing	The vine drags {0} backwards!
+missing	tentacle connect failed! What the heck!  severed status {0}
+missing	pathed to {0} {1} from {2} {3} mid {4} count {5}
+missing	The tentacle pulls {0} backwards!
+missing	A tentacle reaches out from the kraken!
+missing	Tentacles reach out from the kraken!
+missing	A tentacle flies out from the starspawn's body!
+missing	Tentacles burst from the starspawn's body!
+missing	{0} abandons {1} pursuit.
+missing	The {0} mimic {1}vanishes{2}!
+missing	{0} {1} a mimic!
+missing	{0} is hit by a flying piece of {1}!
+missing	{0} regains {1} memory of {2}.
+missing	{0} avoids your attack.
+missing	Your guardian avoids your attack.
+missing	{0} protects your slime from harm.
+missing	It bursts into flame!
+missing	It softly glows with a divine radiance!
+missing	It glows horrifically with a foul blackness!
+missing	You hear the crackle of electricity.
+missing	It begins to drip with poison!
+missing	You sense an unholy aura.
+missing	Its appearance distorts for a moment.
+missing	It is briefly surrounded by a scintillating aura of random colours.
+missing	{0} {1} briefly {2} through it before {3} {4} to get a firm grip on it.
+missing	It is briefly surrounded by shifting shadows.
+missing	It begins to drip corrosive slime!
+missing	It stops flaming.
+missing	It stops glowing.
+missing	It stops crackling.
+missing	It stops dripping with poison.
+missing	{0} picks up {1}.
+missing	Monster {0} already holding item {1}.
+missing	Item {0} thinks it's already held by monster {1}.
+missing	Item {0}, held by dead monster, being picked up by monster {1}.
+missing	Item {0}, held by monster {1}, being picked up by monster {2}.
+missing	{0} drops {1}.
+missing	You hear a splashing noise.
+missing	{0} flies into a frenzy!
+missing	{0} goes berserk!
+missing	{0} wobbles for a moment.
+missing	{0} wobbles defiantly for a moment.
+missing	{0} is devoured by a tear in reality.
+missing	{0} is drained!
+missing	{0} corrodes {1}!
+missing	{0} seems to be corroded for longer.
+missing	{0} is splashed with acid{1}
+missing	{0} is warded from harm.
+missing	{0} begins to crumble.
+missing	{0} begins to collapse.
+missing	{0} begins to die.
+missing	{0} is overwhelmed by frustration!
+missing	{0} looks sick.
+missing	{0} twists and deforms.
+missing	Doom befalls {0}, leaving {1} {2}.
+missing	{0} dives back into the {1}!
+missing	The bloodstain on {0} disappears!
+missing	{0} looks weaker.
+missing	{0} looks even weaker.
+missing	{0} spells grow weaker.
+missing	{0} spells grow weaker yet longer.
+missing	{0} willpower is stripped away!
+missing	{0} magic leaks into the air.
+missing	{0} looks even more glass-like.
+missing	{0} becomes as fragile as glass!
+missing	{0} floods into {1} {2}!
+missing	Your spectral weapon shares its damage with you!
+missing	Flame seeps out of {0}.
+missing	A bracing wind gives {0} the strength to keep fighting!
+missing	As {0} mount dies, {1} plunges down into {2}!
+missing	{0} falls from {1} now dead mount.
+missing	{0} roars in fury and transforms into a fierce dragon!
+missing	{0} blaze of memory is extinguished!
+missing	{0} steals {1} gold piece{2}!
+missing	You now have {0} gold piece{1}.
+missing	{0} steals {1} of {2}!
+missing	{0} steals {1}!
+missing	What are your orders?
+missing	Orders for allies: a - Attack new target.
+missing	r - Retreat!             s - Stop attacking.
+missing	g - Guard the area.      f - Follow me.
+missing	Anything else - Cancel.
+missing	Follow me!
+missing	Stop fighting!
+missing	Guard this area!
+missing	{0} is invisible, and you have no allies that can see {1}.
+missing	Fall back!
+missing	{0} is invisible, and {1} can't see {2}.
+missing	You're too berserk to give orders, and you can't shout!
+missing	Attack!
+missing	You feel {0} rip itself from your throat, but you make no sound!
+missing	You feel a strong urge to {0}, but you are unable to make a sound!
+missing	You are unable to make a sound!
+missing	You {0}{1} at {2}!
+missing	You {0}{1}{2}!
+missing	Writing noise grid with {0} noise sources

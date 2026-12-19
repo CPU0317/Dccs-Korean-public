@@ -1,0 +1,265 @@
+missing	tough skin mutation
+missing	shaggy fur mutation
+missing	repulsion field mutation
+missing	icy blue scales mutation
+missing	molten scales mutation
+missing	slimy green scales mutation
+missing	yellow scales mutation
+missing	thin metallic scales mutation
+missing	rugged brown scales mutation
+missing	sharp scales mutation
+missing	iridescent scales mutation
+missing	large bone plates mutation
+missing	thin skeletal structure mutation
+missing	strong mutation
+missing	clever mutation
+missing	agile mutation
+missing	weak mutation
+missing	dopey mutation
+missing	clumsy mutation
+missing	high mp mutation
+missing	low mp mutation
+missing	efficient magic mutation
+missing	ephemeral shield mutation
+missing	camouflage mutation
+missing	passive freeze mutation
+missing	time-warped blood mutation
+missing	efficient metabolism mutation
+missing	protean grace mutation
+missing	feed off suffering mutation
+missing	lucky mutation
+missing	reckless mutation
+missing	spark swarm mutation
+missing	horns mutation
+missing	beak mutation
+missing	fangs mutation
+missing	acidic bite mutation
+missing	antimagic bite mutation
+missing	claws mutation
+missing	demonic touch mutation
+missing	hooves mutation
+missing	talons mutation
+missing	antennae mutation
+missing	tentacle spike mutation
+missing	naga tail mutation
+missing	stinger mutation
+missing	weakness stinger mutation
+missing	armoured tail mutation
+missing	pseudopods mutation
+missing	steam resistance mutation
+missing	mutation resistance mutation
+missing	torment resistance mutation
+missing	poison resistance mutation
+missing	fire resistance mutation
+missing	cold resistance mutation
+missing	electricity resistance mutation
+missing	acid resistance mutation
+missing	negative energy resistance mutation
+missing	heat vulnerability mutation
+missing	cold vulnerability mutation
+missing	temperature sensitive mutation
+missing	electricity vulnerability mutation
+missing	strong-willed mutation
+missing	weak-willed mutation
+missing	see invisible mutation
+missing	clarity mutation
+missing	sense surroundings mutation
+missing	MP-powered wands mutation
+missing	regeneration mutation
+missing	inhibited regeneration mutation
+missing	speed mutation
+missing	slowness mutation
+missing	robust mutation
+missing	frail mutation
+missing	evolution mutation
+missing	devolution mutation
+missing	wild magic mutation
+missing	subdued magic mutation
+missing	teleportitis mutation
+missing	deformed body mutation
+missing	screaming mutation
+missing	poor constitution mutation
+missing	no potion heal mutation
+missing	persistent drain mutation
+missing	contamination susceptible mutation
+missing	initially attractive mutation
+missing	booming voice mutation
+missing	potion fungus mutation
+missing	spiteful blood mutation
+missing	spatial entanglement mutation
+missing	meek mutation
+missing	demonic guardian mutation
+missing	powered by pain mutation
+missing	foul stench mutation
+missing	spiny mutation
+missing	augmentation mutation
+missing	magic shield mutation
+missing	magic regeneration mutation
+missing	magic link mutation
+missing	demonic magic mutation
+missing	icemail mutation
+missing	condensation shield mutation
+missing	powered by death mutation
+missing	sturdy frame mutation
+missing	sanguine armour mutation
+missing	big brain mutation
+missing	ignite blood mutation
+missing	corrupting presence mutation
+missing	black mark mutation
+missing	aura of silence mutation
+missing	bedevilling mutation
+missing	demonic willpower mutation
+missing	hurl damnation mutation
+missing	word of chaos mutation
+missing	freezing cloud immunity mutation
+missing	flame cloud immunity mutation
+missing	spit poison mutation
+missing	in touch with death mutation
+missing	acrobatic mutation
+missing	evasive flight mutation
+missing	big wings mutation
+missing	float mutation
+missing	innate caster mutation
+missing	hp casting mutation
+missing	extra vitality mutation
+missing	frog-like legs mutation
+missing	forlorn mutation
+missing	nightstalker mutation
+missing	stone body mutation
+missing	cold-blooded mutation
+missing	stealthy paws mutation
+missing	four strong arms mutation
+missing	retaliatory headbutt mutation
+missing	multi-lived mutation
+missing	distributed training mutation
+missing	nimble swimmer mutation
+missing	divine attributes mutation
+missing	tentacles mutation
+missing	mertail mutation
+missing	+LOS mutation
+missing	no regeneration mutation
+missing	treasure sense mutation
+missing	gelatinous body mutation
+missing	eyeballs mutation
+missing	translucent skin mutation
+missing	slime shroud mutation
+missing	tendrils mutation
+missing	jelly sensing items mutation
+missing	jelly absorbing missiles mutation
+missing	ooze flood mutation
+missing	otherworldly mutation
+missing	foul shadow mutation
+missing	explore regen mutation
+missing	faith mutation
+missing	devour on kill mutation
+missing	rollpage mutation
+missing	double potion healing mutation
+missing	drunken brawling mutation
+missing	artefact enchanting mutation
+missing	runic magic mutation
+missing	off-hand wielding mutation
+missing	slow wielding mutation
+missing	warmup strikes mutation
+missing	no rings mutation
+missing	iron-fused scales mutation
+missing	inviolate magic mutation
+missing	formless mutation
+missing	trickster mutation
+missing	mnemnophage mutation
+missing	spellclaws mutation
+missing	accursed mutation
+missing	stampede mutation
+missing	North Wind's embodiment mutation
+missing	West Wind's embodiment mutation
+missing	East Wind's embodiment mutation
+missing	South Wind's embodiment mutation
+missing	fleshless physiology mutation
+missing	plant physiology mutation
+missing	undead mutation
+missing	vampire fangs mutation
+missing	bloodcurse mutation
+missing	insubstantial mutation
+missing	frigid aura mutation
+missing	hive swarm mutation
+missing	water reaching mutation
+missing	water splatter mutation
+missing	freeze response mutation
+missing	steam response mutation
+missing	airstrike attack mutation
+missing	hex mastery mutation
+missing	riddle compulsion mutation
+missing	werefury mutation
+missing	werehowl mutation
+missing	stinger hair mutation
+missing	lithotoxin mutation
+missing	contaminating mutation
+missing	maw attack mutation
+missing	devouring maw mutation
+missing	growling stomach mutation
+missing	eel punch mutation
+missing	eeljolt mutation
+missing	blade parry mutation
+missing	sporulate mutation
+missing	armoured shell mutation
+missing	hypnotic gaze mutation
+missing	glimmercast mutation
+missing	elemental crystals mutation
+missing	autotomy mutation
+missing	gather mist mutation
+missing	potion clouds mutation
+missing	Gehenna destruction mutation
+missing	Cocytus destruction mutation
+missing	Tartarus destruction mutation
+missing	Dis destruction mutation
+missing	Mark of the Tyrant mutation
+missing	Mark of Carnage mutation
+missing	Mark of the Legion mutation
+missing	Mark of Annihilation mutation
+missing	Mark of Haemoclasm mutation
+missing	Mark of the Celebrant mutation
+missing	Mark of Execution mutation
+missing	Mark of Atrocity mutation
+missing	Mark of the Fanatic mutation
+missing	renounce potions mutation
+missing	renounce scrolls mutation
+missing	missing a hand mutation
+missing	no stealth mutation
+missing	no forms mutation
+missing	inability to use devices mutation
+missing	hated by all mutation
+missing	cowardly mutation
+missing	disrupted magic mutation
+missing	unskilled mutation
+missing	reduced AC mutation
+missing	reduced EV mutation
+missing	inexperienced mutation
+missing	missing an eye mutation
+missing	no potions mutation
+missing	no weapons or thrown items mutation
+missing	no armour mutation
+missing	inability to train dodging mutation
+missing	inability to train armour mutation
+missing	no air magic mutation
+missing	no conjurations magic mutation
+missing	no earth magic mutation
+missing	no fire magic mutation
+missing	no hexes magic mutation
+missing	no ice magic mutation
+missing	no necromancy magic mutation
+missing	no alchemy magic mutation
+missing	no summoning magic mutation
+missing	no translocations magic mutation
+missing	no forgecraft magic mutation
+missing	lethargy bane
+missing	heatstroke bane
+missing	snow-blindness bane
+missing	electrospasm bane
+missing	claustrophobia bane
+missing	stumbling bane
+missing	succour bane
+missing	multiplicity bane
+missing	dilettante bane
+missing	paradox bane
+missing	warding bane
+missing	hunted bane
+missing	mortality bane

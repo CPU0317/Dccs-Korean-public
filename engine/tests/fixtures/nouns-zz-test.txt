@@ -1,0 +1,10 @@
+# CI-only fixture for engine/tests/l10n_ko.lua. Never shipped in the APK.
+%%%%
+orc
+
+오크
+%%%%
+goblin
+
+고블린
+%%%%

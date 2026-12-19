@@ -1,0 +1,148 @@
+missing	__BUGGY
+missing	__BUGGY says
+missing	__BUGGY speaking
+missing	__SILENT says
+missing	__SILENT speaking
+missing	__SHOUT
+missing	__SHOUT seen
+missing	__SHOUT says
+missing	__SHOUT speaking
+missing	__BARK unseen
+missing	__BARK seen
+missing	__BARK says
+missing	__BARK speaking
+missing	__HOWL unseen
+missing	__HOWL seen
+missing	__HOWL says
+missing	__HOWL speaking
+missing	__TWO_SHOUTS unseen
+missing	__TWO_SHOUTS seen
+missing	__TWO_SHOUTS says
+missing	__TWO_SHOUTS speaking
+missing	__ROAR unseen
+missing	__ROAR seen
+missing	__ROAR says
+missing	__ROAR speaking
+missing	__SCREAM unseen
+missing	__SCREAM seen
+missing	__SCREAM says
+missing	__SCREAM speaking
+missing	__BELLOW unseen
+missing	__BELLOW seen
+missing	__BELLOW says
+missing	__BELLOW speaking
+missing	__BLEAT unseen
+missing	__BLEAT seen
+missing	__BLEAT says
+missing	__BLEAT speaking
+missing	__TRUMPET unseen
+missing	__TRUMPET seen
+missing	__TRUMPET says
+missing	__TRUMPET speaking
+missing	__SCREECH unseen
+missing	__SCREECH seen
+missing	__SCREECH says
+missing	__SCREECH speaking
+missing	__BUZZ unseen
+missing	__BUZZ seen
+missing	__BUZZ says
+missing	__BUZZ speaking
+missing	__MOAN unseen
+missing	__MOAN seen
+missing	__MOAN says
+missing	__MOAN speaking
+missing	__GURGLE unseen
+missing	__GURGLE seen
+missing	__GURGLE says
+missing	__GURGLE speaking
+missing	__CROAK unseen
+missing	__CROAK seen
+missing	__CROAK says
+missing	__CROAK speaking
+missing	__GROWL unseen
+missing	__GROWL seen
+missing	__GROWL says
+missing	__GROWL speaking
+missing	__HISS unseen
+missing	__HISS seen
+missing	__HISS says
+missing	__HISS speaking
+missing	__SKITTER unseen
+missing	__SKITTER seen
+missing	__SKITTER says
+missing	__SKITTER speaking
+missing	__FAINT_SKITTER unseen
+missing	__FAINT_SKITTER seen
+missing	__FAINT_SKITTER says
+missing	__FAINT_SKITTER speaking
+missing	__DEMON_TAUNT
+missing	__DEMON_TAUNT says
+missing	__DEMON_TAUNT speaking
+missing	__CHERUB unseen
+missing	__CHERUB seen
+missing	__CHERUB says
+missing	__CHERUB speaking
+missing	__SQUEAL unseen
+missing	__SQUEAL seen
+missing	__SQUEAL says
+missing	__SQUEAL speaking
+missing	__LOUD_ROAR unseen
+missing	__LOUD_ROAR seen
+missing	__LOUD_ROAR says
+missing	__LOUD ROAR speaking
+missing	__RUSTLE unseen
+missing	__RUSTLE seen
+missing	__RUSTLE says
+missing	__RUSTLE speaking
+missing	__SQUEAK unseen
+missing	__SQUEAK seen
+missing	__SQUEAK says
+missing	__SQUEAK speaking
+missing	__CAW unseen
+missing	__CAW seen
+missing	__CAW says
+missing	__CAW speaking
+missing	__LAUGH unseen
+missing	__LAUGH seen
+missing	__LAUGH says
+missing	__LAUGH speaking
+missing	player ghost
+missing	Fighter player ghost
+missing	Hedge Wizard player ghost
+missing	Gladiator player ghost
+missing	Necromancer player ghost
+missing	Brigand player ghost
+missing	Berserker player ghost
+missing	Hunter player ghost
+missing	Conjurer player ghost
+missing	Enchanter player ghost
+missing	Fire Elementalist player ghost
+missing	Ice Elementalist player ghost
+missing	Summoner player ghost
+missing	Air Elementalist player ghost
+missing	Earth Elementalist player ghost
+missing	Alchemist player ghost
+missing	Chaos Knight player ghost
+missing	Shapeshifter player ghost
+missing	Monk player ghost
+missing	Warper player ghost
+missing	Wanderer player ghost
+missing	'&'
+missing	'cap-G'
+missing	'cap-J'
+missing	giant slug
+missing	ballistomycete spore
+missing	glowing orange brain
+missing	imp
+missing	moth of wrath
+missing	iron imp
+missing	shadow imp
+missing	white imp
+missing	Polyphemus
+missing	_riddle_adj_
+missing	_riddle_fail_acknowledged_
+missing	_riddle_fail_general_
+missing	_riddle_prefix_
+missing	Sphinx riddle success
+missing	Sphinx riddle failure
+missing	Sphinx riddle failure acknowledged

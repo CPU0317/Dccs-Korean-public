@@ -1,0 +1,506 @@
+/**
+ * @file
+ * @brief DCSS-Korean: output-side message localisation core.
+ */
+#include "l10n-core.h"
+
+#include <algorithm>
+#include <cctype>
+
+namespace l10n
+{
+
+namespace
+{
+
+// --------------------------------------------------------------------------
+// UTF-8 helpers
+
+// Decode the code point that ends at s[end-1]; sets *start to its first byte.
+char32_t last_codepoint(const std::string &s, size_t end, size_t *start)
+{
+    size_t i = end;
+    while (i > 0)
+    {
+        --i;
+        if ((static_cast<unsigned char>(s[i]) & 0xC0) != 0x80)
+            break;
+    }
+    *start = i;
+    const unsigned char c0 = s[i];
+    char32_t cp;
+    int extra;
+    if (c0 < 0x80) { cp = c0; extra = 0; }
+    else if ((c0 & 0xE0) == 0xC0) { cp = c0 & 0x1F; extra = 1; }
+    else if ((c0 & 0xF0) == 0xE0) { cp = c0 & 0x0F; extra = 2; }
+    else { cp = c0 & 0x07; extra = 3; }
+    for (int k = 1; k <= extra && i + k < end; ++k)
+        cp = (cp << 6) | (static_cast<unsigned char>(s[i + k]) & 0x3F);
+    return cp;
+}
+
+bool is_trailing_noise(char32_t c)
+{
+    switch (c)
+    {
+    case ' ': case '.': case ',': case '!': case '?': case ')': case ']':
+    case '"': case '\'': case ':': case ';': case 0x2019: case 0x201D:
+        return true;
+    default:
+        return false;
+    }
+}
+
+enum class final_kind { none, batchim, rieul, unknown };
+
+final_kind classify(const std::string &word)
+{
+    size_t end = word.size();
+    while (end > 0)
+    {
+        // skip a trailing <tag>
+        if (word[end - 1] == '>')
+        {
+            const size_t lt = word.rfind('<', end - 1);
+            if (lt != std::string::npos)
+            {
+                end = lt;
+                continue;
+            }
+        }
+        size_t start;
+        const char32_t c = last_codepoint(word, end, &start);
+        if (is_trailing_noise(c))
+        {
+            end = start;
+            continue;
+        }
+        if (c >= 0xAC00 && c <= 0xD7A3)
+        {
+            const int jong = (c - 0xAC00) % 28;
+            if (jong == 0)
+                return final_kind::none;
+            return jong == 8 ? final_kind::rieul : final_kind::batchim;
+        }
+        if (c >= '0' && c <= '9')
+        {
+            // 영 일 이 삼 사 오 육 칠 팔 구
+            static const final_kind digit[10] = {
+                final_kind::batchim, final_kind::rieul, final_kind::none,
+                final_kind::batchim, final_kind::none, final_kind::none,
+                final_kind::batchim, final_kind::rieul, final_kind::rieul,
+                final_kind::none };
+            return digit[c - '0'];
+        }
+        if (c < 0x80 && isalpha(static_cast<int>(c)))
+        {
+            switch (tolower(static_cast<int>(c)))
+            {
+            case 'l': case 'r': return final_kind::rieul;   // 엘, 알
+            case 'm': case 'n': return final_kind::batchim; // 엠, 엔
+            default:  return final_kind::none;
+            }
+        }
+        return final_kind::unknown;
+    }
+    return final_kind::unknown;
+}
+
+struct josa_pair
+{
+    const char *with;    // after a final consonant
+    const char *without; // after a vowel
+    bool rieul_as_vowel; // 으로/로: ㄹ takes the vowel form
+};
+
+const josa_pair JOSA[] = {
+    { "을", "를", false },
+    { "이", "가", false },
+    { "은", "는", false },
+    { "과", "와", false },
+    { "으로", "로", true },
+    { "아", "야", false },
+    { "이랑", "랑", false },
+    { "이나", "나", false },
+    { "이다", "다", false },
+    { "이여", "여", false },
+    { "이라고", "라고", false },
+    { "이라", "라", false },
+    { "이란", "란", false },
+};
+
+const josa_pair *find_josa(const std::string &p)
+{
+    for (const josa_pair &j : JOSA)
+        if (p == j.with || p == j.without)
+            return &j;
+    return nullptr;
+}
+
+std::string lower(std::string s)
+{
+    for (char &c : s)
+        c = static_cast<char>(tolower(static_cast<unsigned char>(c)));
+    return s;
+}
+
+// Parse "{N}" / "{N:josa}" at s[i] ('{'). On success sets idx, particle,
+// and returns the index after '}'; otherwise returns npos.
+size_t parse_hole(const std::string &s, size_t i, int *idx, std::string *particle)
+{
+    size_t j = i + 1;
+    if (j >= s.size() || !isdigit(static_cast<unsigned char>(s[j])))
+        return std::string::npos;
+    int n = 0;
+    while (j < s.size() && isdigit(static_cast<unsigned char>(s[j])))
+        n = n * 10 + (s[j++] - '0');
+    particle->clear();
+    if (j < s.size() && s[j] == ':')
+    {
+        const size_t close = s.find('}', j);
+        if (close == std::string::npos)
+            return std::string::npos;
+        *particle = s.substr(j + 1, close - j - 1);
+        j = close;
+    }
+    if (j >= s.size() || s[j] != '}')
+        return std::string::npos;
+    *idx = n;
+    return j + 1;
+}
+
+// Shared container parser for "%%%%" catalogs (matches database.cc rules).
+template <class F>
+int parse_catalog(const std::string &text, F add)
+{
+    int added = 0;
+    std::string key, value;
+    bool in_entry = false, have_key = false;
+    auto flush = [&]() {
+        if (have_key && !key.empty())
+        {
+            size_t b = value.find_first_not_of('\n');
+            std::string v = b == std::string::npos ? "" : value.substr(b);
+            while (!v.empty() && v.back() == '\n')
+                v.pop_back();
+            if (!v.empty())
+            {
+                add(key, v);
+                ++added;
+            }
+        }
+        key.clear();
+        value.clear();
+        have_key = false;
+    };
+    size_t pos = 0;
+    while (pos <= text.size())
+    {
+        size_t nl = text.find('\n', pos);
+        if (nl == std::string::npos)
+            nl = text.size();
+        std::string line = text.substr(pos, nl - pos);
+        pos = nl + 1;
+        if (!line.empty() && line.back() == '\r')
+            line.pop_back();
+        if (!line.empty() && line[0] == '#')
+            continue;
+        if (line.compare(0, 4, "%%%%") == 0)
+        {
+            flush();
+            in_entry = true;
+            continue;
+        }
+        if (!in_entry)
+            continue;
+        if (!have_key)
+        {
+            const size_t a = line.find_first_not_of(" \t");
+            const size_t b = line.find_last_not_of(" \t");
+            key = a == std::string::npos ? "" : line.substr(a, b - a + 1);
+            have_key = true;
+        }
+        else
+        {
+            const size_t b = line.find_last_not_of(" \t");
+            value += (b == std::string::npos ? "" : line.substr(0, b + 1)) + "\n";
+        }
+        if (nl == text.size())
+            break;
+    }
+    flush();
+    return added;
+}
+
+} // anonymous namespace
+
+// --------------------------------------------------------------------------
+
+bool has_batchim(const std::string &word, bool *rieul)
+{
+    const final_kind k = classify(word);
+    if (rieul)
+        *rieul = k == final_kind::rieul;
+    return k == final_kind::batchim || k == final_kind::rieul;
+}
+
+std::string attach_josa(const std::string &word, const std::string &particle)
+{
+    const josa_pair *j = find_josa(particle);
+    if (!j)
+        return word + particle;
+    const final_kind k = classify(word);
+    if (k == final_kind::unknown)   // e.g. a symbol: use "을(를)" form
+        return word + j->with + "(" + j->without + ")";
+    const bool vowel_form = k == final_kind::none
+                      || (k == final_kind::rieul && j->rieul_as_vowel);
+    return word + (vowel_form ? j->without : j->with);
+}
+
+std::string resolve_inline_josa(const std::string &text)
+{
+    std::string out;
+    out.reserve(text.size());
+    size_t i = 0;
+    while (i < text.size())
+    {
+        if (text[i] == '{')
+        {
+            const size_t close = text.find('}', i);
+            if (close != std::string::npos)
+            {
+                const std::string p = text.substr(i + 1, close - i - 1);
+                if (find_josa(p))
+                {
+                    out = attach_josa(out, p);
+                    i = close + 1;
+                    continue;
+                }
+            }
+        }
+        out += text[i++];
+    }
+    return out;
+}
+
+void Catalog::clear()
+{
+    exact.clear();
+    patterns.clear();
+    by_first.clear();
+    leading.clear();
+    nouns_.clear();
+}
+
+int Catalog::load(const std::string &text, bool nouns)
+{
+    const int n = parse_catalog(text, [&](const std::string &k,
+                                          const std::string &v) {
+        if (nouns)
+        {
+            nouns_[lower(k)] = v;
+            return;
+        }
+        if (k.find('{') == std::string::npos)
+        {
+            exact[k] = v;
+            return;
+        }
+        Pattern p;
+        std::string lit;
+        for (size_t i = 0; i < k.size();)
+        {
+            int idx;
+            std::string part;
+            const size_t after = k[i] == '{' ? parse_hole(k, i, &idx, &part)
+                                             : std::string::npos;
+            if (after != std::string::npos)
+            {
+                p.literals.push_back(lit);
+                p.holes.push_back(idx);
+                p.specificity += static_cast<int>(lit.size());
+                lit.clear();
+                i = after;
+            }
+            else
+                lit += k[i++];
+        }
+        p.literals.push_back(lit);
+        p.specificity += static_cast<int>(lit.size());
+        p.tmpl = v;
+        if (p.holes.empty())
+            exact[k] = v;
+        else
+            patterns.push_back(std::move(p));
+    });
+    reindex();
+    return n;
+}
+
+void Catalog::reindex()
+{
+    // More specific (more literal text) patterns win.
+    std::stable_sort(patterns.begin(), patterns.end(),
+                     [](const Pattern &a, const Pattern &b) {
+                         return a.specificity > b.specificity;
+                     });
+    by_first.clear();
+    leading.clear();
+    for (size_t i = 0; i < patterns.size(); ++i)
+    {
+        const std::string &first = patterns[i].literals[0];
+        if (first.empty())
+            leading.push_back(i);
+        else
+        {
+            const unsigned char c = first[0];
+            by_first[static_cast<unsigned char>(tolower(c))].push_back(i);
+        }
+    }
+}
+
+// Backtracking match of literal/hole sequence; holes are non-empty.
+static bool match_from(const Pattern &p, const std::string &s, size_t pos,
+                       size_t hole, std::vector<std::string> &caps)
+{
+    if (hole == p.holes.size())
+        return pos == s.size();
+    const std::string &next = p.literals[hole + 1];
+    const bool last = hole + 1 == p.holes.size();
+    if (last)
+    {
+        // final literal must be a suffix
+        if (s.size() < pos + 1 + next.size())
+            return false;
+        if (s.compare(s.size() - next.size(), next.size(), next) != 0)
+            return false;
+        caps[p.holes[hole]] = s.substr(pos, s.size() - next.size() - pos);
+        return true;
+    }
+    size_t at = pos + 1;
+    while ((at = s.find(next, at)) != std::string::npos)
+    {
+        caps[p.holes[hole]] = s.substr(pos, at - pos);
+        if (match_from(p, s, at + next.size(), hole + 1, caps))
+            return true;
+        ++at;
+    }
+    return false;
+}
+
+bool Catalog::match(const Pattern &p, const std::string &s,
+                    std::vector<std::string> &caps) const
+{
+    const std::string &first = p.literals[0];
+    if (s.compare(0, first.size(), first) != 0)
+        return false;
+    int maxidx = 0;
+    for (int h : p.holes)
+        maxidx = std::max(maxidx, h);
+    caps.assign(maxidx + 1, std::string());
+    return match_from(p, s, first.size(), 0, caps);
+}
+
+std::string Catalog::expand(const Pattern &p,
+                            const std::vector<std::string> &caps,
+                            int depth) const
+{
+    std::string out;
+    const std::string &t = p.tmpl;
+    for (size_t i = 0; i < t.size();)
+    {
+        int idx;
+        std::string particle;
+        const size_t after = t[i] == '{' ? parse_hole(t, i, &idx, &particle)
+                                         : std::string::npos;
+        if (after == std::string::npos)
+        {
+            out += t[i++];
+            continue;
+        }
+        std::string val = idx < static_cast<int>(caps.size())
+                          ? translate_fragment(caps[idx], depth + 1) : "";
+        out += particle.empty() ? val : attach_josa(val, particle);
+        i = after;
+    }
+    return out;
+}
+
+std::string Catalog::translate_impl(const std::string &msg, int depth) const
+{
+    if (msg.empty() || depth > 4)
+        return msg;
+    auto it = exact.find(msg);
+    if (it != exact.end())
+        return it->second;
+
+    std::vector<std::string> caps;
+    auto try_list = [&](const std::vector<size_t> &list, std::string &out) {
+        for (size_t i : list)
+            if (match(patterns[i], msg, caps))
+            {
+                out = expand(patterns[i], caps, depth);
+                return true;
+            }
+        return false;
+    };
+    std::string out;
+    auto bf = by_first.find(
+        static_cast<unsigned char>(tolower(static_cast<unsigned char>(msg[0]))));
+    // Both buckets are specificity-sorted; check the literal-prefixed one
+    // first since its patterns are anchored.
+    if (bf != by_first.end() && try_list(bf->second, out))
+        return out;
+    if (try_list(leading, out))
+        return out;
+    return msg;
+}
+
+std::string Catalog::translate(const std::string &msg) const
+{
+    std::string r = translate_impl(msg, 0);
+    if (r != msg || msg.empty())
+        return r;
+    // The engine capitalises messages after our hook; accept either case
+    // of the first letter.
+    if (isalpha(static_cast<unsigned char>(msg[0])))
+    {
+        std::string alt = msg;
+        alt[0] = static_cast<char>(isupper(static_cast<unsigned char>(alt[0]))
+                                   ? tolower(alt[0]) : toupper(alt[0]));
+        r = translate_impl(alt, 0);
+        if (r != alt)
+            return r;
+    }
+    return msg;
+}
+
+std::string Catalog::translate_fragment(const std::string &frag, int depth) const
+{
+    if (frag.empty() || depth > 4)
+        return frag;
+    auto n = nouns_.find(lower(frag));
+    if (n != nouns_.end())
+        return n->second;
+    // A fragment may itself be a composed phrase ("{0} of {1}").
+    std::string r = translate_impl(frag, depth);
+    if (r != frag)
+        return r;
+    static const char *const articles[] = { "the ", "a ", "an ", "The ",
+                                            "A ", "An " };
+    for (const char *a : articles)
+    {
+        const std::string art(a);
+        if (frag.compare(0, art.size(), art) == 0 && frag.size() > art.size())
+            return translate_fragment(frag.substr(art.size()), depth + 1);
+    }
+    if (frag.compare(0, 5, "your ") == 0 || frag.compare(0, 5, "Your ") == 0)
+    {
+        const std::string rest = translate_fragment(frag.substr(5), depth + 1);
+        if (rest != frag.substr(5))
+            return "당신의 " + rest;
+    }
+    return frag;
+}
+
+} // namespace l10n

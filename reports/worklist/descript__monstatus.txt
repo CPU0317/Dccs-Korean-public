@@ -1,0 +1,145 @@
+missing	ablaze with memories monstatus
+missing	about to teleport monstatus
+missing	afflicted by rimeblight monstatus
+missing	ally target monstatus
+missing	anguished monstatus
+missing	asleep monstatus
+missing	berserk monstatus
+missing	blind monstatus
+missing	bound in place monstatus
+missing	called by a tesseract monstatus
+missing	catching its breath monstatus
+missing	catching his breath monstatus
+missing	catching her breath monstatus
+missing	catching their breath monstatus
+missing	chanting recall monstatus
+missing	charmed monstatus
+missing	concentrated venom monstatus
+missing	confused monstatus
+missing	contaminated monstatus
+missing	constricted by roots monstatus
+missing	constricted by zombie hands monstatus
+missing	control wrested from you monstatus
+missing	corroded monstatus
+missing	covered in liquid flames monstatus
+missing	covered in magnetic dust monstatus
+missing	covered in terrible wounds monstatus
+missing	covering ground quickly monstatus
+missing	covering ground slowly monstatus
+missing	crumbling away monstatus
+missing	cursed with the promise of agony monstatus
+missing	dazed monstatus
+missing	deflecting missiles monstatus
+missing	diminished spells monstatus
+missing	divinely shielded monstatus
+missing	dormant monstatus
+missing	doubled in vigour monstatus
+missing	empowered by the touch of Beogh monstatus
+missing	encased in ice monstatus
+missing	entangled in a net monstatus
+missing	entangled in a web monstatus
+missing	exposed monstatus
+missing	extremely poisoned monstatus
+missing	fast monstatus
+missing	feeble figment monstatus
+missing	flame-wreathed monstatus
+missing	fleeing monstatus
+missing	fragile as glass monstatus
+missing	frenzied and wild monstatus
+missing	fully charged monstatus
+missing	grapneled monstatus
+missing	heavily contaminated monstatus
+missing	heavily drained monstatus
+missing	idealised monstatus
+missing	incited by Gozag monstatus
+missing	indifferent monstatus
+missing	infested monstatus
+missing	inner flame monstatus
+missing	inspiring fear monstatus
+missing	interlaced with chaos monstatus
+missing	lashing out in frustration monstatus
+missing	lightly drained monstatus
+missing	lost in madness monstatus
+missing	magic disrupted monstatus
+missing	magic-sapped monstatus
+missing	marked with the sign of ruin monstatus
+missing	maybe fake monstatus
+missing	mesmerising monstatus
+missing	minion monstatus
+missing	missing a shadow monstatus
+missing	misshapen and mutated monstatus
+missing	more vulnerable to fire monstatus
+missing	more vulnerable to poison monstatus
+missing	mute monstatus
+missing	not watching you monstatus
+missing	out of phase monstatus
+missing	paralysed monstatus
+missing	paralysed with fear monstatus
+missing	partially charged monstatus
+missing	peaceful monstatus
+missing	petrifying slowly monstatus
+missing	petrified monstatus
+missing	poisoned monstatus
+missing	radiating silence monstatus
+missing	radiating toxic energy monstatus
+missing	ready to become your apostle monstatus
+missing	ready to howl monstatus
+missing	ready to sunder monstatus
+missing	reflecting blocked projectiles monstatus
+missing	reflecting injuries monstatus
+missing	regenerating monstatus
+missing	retreating monstatus
+missing	rolling monstatus
+missing	sharing its pain monstatus
+missing	sharing his pain monstatus
+missing	sharing her pain monstatus
+missing	sharing their pain monstatus
+missing	sheltered from injuries monstatus
+missing	sick monstatus
+missing	silenced monstatus
+missing	skewered by barbs monstatus
+missing	slightly transparent monstatus
+missing	slow monstatus
+missing	softly glowing monstatus
+missing	soul bound monstatus
+missing	soul-gripped monstatus
+missing	soul-splintered monstatus
+missing	spells empowered monstatus
+missing	spells diminished monstatus
+missing	stilling the winds monstatus
+missing	stampeding monstatus
+missing	strong monstatus
+missing	strong-willed monstatus
+missing	stupefied monstatus
+missing	surrounded by a freezing vortex monstatus
+missing	surrounded by acidic fog monstatus
+missing	surrounded by chaotic energy monstatus
+missing	surrounded by flames monstatus
+missing	surrounded by fog monstatus
+missing	surrounded by foul miasma monstatus
+missing	surrounded by freezing clouds monstatus
+missing	surrounded by mutagenic energy monstatus
+missing	surrounded by negative energy monstatus
+missing	surrounded by restless winds monstatus
+missing	surrounded by thunder monstatus
+missing	target of orcish vengeance monstatus
+missing	targeted by your dimensional bullseye monstatus
+missing	tempered monstatus
+missing	touched by paradox monstatus
+missing	unable to see you monstatus
+missing	unable to translocate monstatus
+missing	unaffected by silence monstatus
+missing	unrewarding monstatus
+missing	untethered in space monstatus
+missing	unusually agile monstatus
+missing	unusually resistant monstatus
+missing	very poisoned monstatus
+missing	unable to breathe monstatus
+missing	damage-immune at range monstatus
+missing	weak monstatus
+missing	weak-willed monstatus
+missing	winding a clockwork bee monstatus
+missing	withering away monstatus
+missing	your guardian monstatus
+missing	low-tier stab monstatus
+missing	high-tier stab monstatus
