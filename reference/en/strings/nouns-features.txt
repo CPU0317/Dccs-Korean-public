@@ -1,0 +1,868 @@
+# 자동 생성: tools/extract_nouns.py (DCSS 0.35.0 원본 소스)
+# 키 = 관사 없는 영문 소문자 명사. 번역은 translations/ko/strings/ 의 같은 파일에 작성.
+%%%%
+# feature-data.h
+explore horizon
+
+explore horizon
+%%%%
+# feature-data.h
+travel trail
+
+travel trail
+%%%%
+# feature-data.h
+closed door
+
+closed door
+%%%%
+# feature-data.h
+runed door
+
+runed door
+%%%%
+# feature-data.h
+sealed door
+
+sealed door
+%%%%
+# feature-data.h
+sealed translucent door
+
+sealed translucent door
+%%%%
+# feature-data.h
+closed translucent door
+
+closed translucent door
+%%%%
+# feature-data.h
+runed translucent door
+
+runed translucent door
+%%%%
+# feature-data.h
+tree
+
+tree
+%%%%
+# feature-data.h
+mangrove
+
+mangrove
+%%%%
+# feature-data.h
+demonic tree
+
+demonic tree
+%%%%
+# feature-data.h
+petrified tree
+
+petrified tree
+%%%%
+# feature-data.h
+metal wall
+
+metal wall
+%%%%
+# feature-data.h
+crystal wall
+
+crystal wall
+%%%%
+# feature-data.h
+rock wall
+
+rock wall
+%%%%
+# feature-data.h
+slime covered rock wall
+
+slime covered rock wall
+%%%%
+# feature-data.h
+stone wall
+
+stone wall
+%%%%
+# feature-data.h
+unnaturally hard rock wall
+
+unnaturally hard rock wall
+%%%%
+# feature-data.h
+translucent rock wall
+
+translucent rock wall
+%%%%
+# feature-data.h
+translucent stone wall
+
+translucent stone wall
+%%%%
+# feature-data.h
+translucent unnaturally hard rock wall
+
+translucent unnaturally hard rock wall
+%%%%
+# feature-data.h
+iron grate
+
+iron grate
+%%%%
+# feature-data.h
+open sea
+
+the open sea
+%%%%
+# feature-data.h
+endless lava
+
+the endless lava
+%%%%
+# feature-data.h
+endless expanse of salt
+
+endless expanse of salt
+%%%%
+# feature-data.h
+orcish idol
+
+orcish idol
+%%%%
+# feature-data.h
+metal statue
+
+metal statue
+%%%%
+# feature-data.h
+granite statue
+
+granite statue
+%%%%
+# feature-data.h
+zot statue
+
+zot statue
+%%%%
+# feature-data.h
+portal to somewhere
+
+portal to somewhere
+%%%%
+# feature-data.h
+some lava
+
+some lava
+%%%%
+# feature-data.h
+some deep water
+
+some deep water
+%%%%
+# feature-data.h
+some shallow water
+
+some shallow water
+%%%%
+# feature-data.h
+toxic bog
+
+a toxic bog
+%%%%
+# feature-data.h
+some mud
+
+some mud
+%%%%
+# feature-data.h
+airy dragon vein
+
+an airy dragon vein
+%%%%
+# feature-data.h
+earthen dragon vein
+
+an earthen dragon vein
+%%%%
+# feature-data.h
+fiery dragon vein
+
+a fiery dragon vein
+%%%%
+# feature-data.h
+icy dragon vein
+
+an icy dragon vein
+%%%%
+# feature-data.h
+patch of ice thorns
+
+a patch of ice thorns
+%%%%
+# feature-data.h
+patch of mould
+
+a patch of mould
+%%%%
+# feature-data.h
+floor
+
+floor
+%%%%
+# feature-data.h
+orb dais
+
+the orb dais
+%%%%
+# feature-data.h
+collapsed entrance
+
+collapsed entrance
+%%%%
+# feature-data.h
+broken door
+
+broken door
+%%%%
+# feature-data.h
+broken translucent door
+
+broken translucent door
+%%%%
+# feature-data.h
+open door
+
+open door
+%%%%
+# feature-data.h
+open translucent door
+
+open translucent door
+%%%%
+# feature-data.h
+net trap
+
+net trap
+%%%%
+# feature-data.h
+pressure plate
+
+pressure plate
+%%%%
+# feature-data.h
+dispersal trap
+
+dispersal trap
+%%%%
+# feature-data.h
+teleport trap
+
+teleport trap
+%%%%
+# feature-data.h
+permanent teleport trap
+
+permanent teleport trap
+%%%%
+# feature-data.h
+tyrant's trap
+
+tyrant's trap
+%%%%
+# feature-data.h
+archmage's trap
+
+archmage's trap
+%%%%
+# feature-data.h
+harlequin's trap
+
+harlequin's trap
+%%%%
+# feature-data.h
+devourer's trap
+
+devourer's trap
+%%%%
+# feature-data.h
+alarm trap
+
+alarm trap
+%%%%
+# feature-data.h
+zot trap
+
+Zot trap
+%%%%
+# feature-data.h
+passage of golubria
+
+passage of Golubria
+%%%%
+# feature-data.h
+shaft
+
+shaft
+%%%%
+# feature-data.h
+web
+
+web
+%%%%
+# feature-data.h
+dispersal trap (recharging)
+
+dispersal trap (recharging)
+%%%%
+# feature-data.h
+shop
+
+shop
+%%%%
+# feature-data.h
+abandoned shop
+
+abandoned shop
+%%%%
+# feature-data.h
+empty arch of ancient stone
+
+empty arch of ancient stone
+%%%%
+# feature-data.h
+detected shop or portal
+
+detected shop or portal
+%%%%
+# feature-data.h
+escape hatch in the floor
+
+escape hatch in the floor
+%%%%
+# feature-data.h
+escape hatch in the ceiling
+
+escape hatch in the ceiling
+%%%%
+# feature-data.h
+gateway to the iron city of dis
+
+gateway to the Iron City of Dis
+%%%%
+# feature-data.h
+gateway leading out of dis
+
+gateway leading out of Dis
+%%%%
+# feature-data.h
+gateway to the ashen valley of gehenna
+
+gateway to the ashen valley of Gehenna
+%%%%
+# feature-data.h
+gateway leading out of gehenna
+
+gateway leading out of Gehenna
+%%%%
+# feature-data.h
+gateway to the freezing wastes of cocytus
+
+gateway to the freezing wastes of Cocytus
+%%%%
+# feature-data.h
+gateway leading out of cocytus
+
+gateway leading out of Cocytus
+%%%%
+# feature-data.h
+gateway to the decaying netherworld of tartarus
+
+gateway to the decaying netherworld of Tartarus
+%%%%
+# feature-data.h
+gateway leading out of tartarus
+
+gateway leading out of Tartarus
+%%%%
+# feature-data.h
+gateway to hell
+
+gateway to Hell
+%%%%
+# feature-data.h
+gateway back to the dungeon
+
+gateway back to the Dungeon
+%%%%
+# feature-data.h
+one-way gate to the infinite horrors of the abyss
+
+one-way gate to the infinite horrors of the Abyss
+%%%%
+# feature-data.h
+exit through the horrors of the abyss
+
+exit through the horrors of the Abyss
+%%%%
+# feature-data.h
+gateway leading out of the abyss
+
+gateway leading out of the Abyss
+%%%%
+# feature-data.h
+one-way gate leading to the halls of pandemonium
+
+one-way gate leading to the halls of Pandemonium
+%%%%
+# feature-data.h
+gate leading to another region of pandemonium
+
+gate leading to another region of Pandemonium
+%%%%
+# feature-data.h
+gate leading out of pandemonium
+
+gate leading out of Pandemonium
+%%%%
+# feature-data.h
+gate to the vaults
+
+gate to the Vaults
+%%%%
+# feature-data.h
+gate leading back out of this place
+
+gate leading back out of this place
+%%%%
+# feature-data.h
+gate to the realm of zot
+
+gate to the Realm of Zot
+%%%%
+# feature-data.h
+one-way gateway to a ziggurat
+
+one-way gateway to a ziggurat
+%%%%
+# feature-data.h
+gateway to a bazaar
+
+gateway to a bazaar
+%%%%
+# feature-data.h
+portal to a secret trove of treasure
+
+portal to a secret trove of treasure
+%%%%
+# feature-data.h
+phantasmal passage
+
+phantasmal passage
+%%%%
+# feature-data.h
+glowing drain
+
+glowing drain
+%%%%
+# feature-data.h
+sand-covered staircase
+
+sand-covered staircase
+%%%%
+# feature-data.h
+flagged portal
+
+flagged portal
+%%%%
+# feature-data.h
+gate leading to a gauntlet
+
+gate leading to a gauntlet
+%%%%
+# feature-data.h
+frozen archway
+
+frozen archway
+%%%%
+# feature-data.h
+dark tunnel
+
+dark tunnel
+%%%%
+# feature-data.h
+mutagenic drain
+
+mutagenic drain
+%%%%
+# feature-data.h
+magical portal
+
+magical portal
+%%%%
+# feature-data.h
+crumbling gateway
+
+crumbling gateway
+%%%%
+# feature-data.h
+gate leading to okawaru's arena
+
+gate leading to Okawaru's Arena
+%%%%
+# feature-data.h
+gate leading to the crucible of flesh
+
+gate leading to the Crucible of Flesh
+%%%%
+# feature-data.h
+gate leading to xom's arena
+
+gate leading to Xom's Arena
+%%%%
+# feature-data.h
+ice covered gate leading back out of this place
+
+ice covered gate leading back out of this place
+%%%%
+# feature-data.h
+rocky tunnel leading out of this place
+
+rocky tunnel leading out of this place
+%%%%
+# feature-data.h
+portal leading out of this place
+
+portal leading out of this place
+%%%%
+# feature-data.h
+staircase leading out of the dungeon
+
+staircase leading out of the dungeon
+%%%%
+# feature-data.h
+staircase to the slime pits
+
+staircase to the Slime Pits
+%%%%
+# feature-data.h
+staircase back to the lair
+
+staircase back to the Lair
+%%%%
+# feature-data.h
+staircase to the orcish mines
+
+staircase to the Orcish Mines
+%%%%
+# feature-data.h
+staircase back to the dungeon
+
+staircase back to the Dungeon
+%%%%
+# feature-data.h
+staircase to the lair
+
+staircase to the Lair
+%%%%
+# feature-data.h
+staircase to the crypt
+
+staircase to the Crypt
+%%%%
+# feature-data.h
+staircase back to the vaults
+
+staircase back to the Vaults
+%%%%
+# feature-data.h
+staircase to the ecumenical temple
+
+staircase to the Ecumenical Temple
+%%%%
+# feature-data.h
+staircase to the snake pit
+
+staircase to the Snake Pit
+%%%%
+# feature-data.h
+staircase to the elven halls
+
+staircase to the Elven Halls
+%%%%
+# feature-data.h
+staircase back to the mines
+
+staircase back to the Mines
+%%%%
+# feature-data.h
+staircase to the tomb
+
+staircase to the Tomb
+%%%%
+# feature-data.h
+staircase back to the crypt
+
+staircase back to the Crypt
+%%%%
+# feature-data.h
+staircase to the swamp
+
+staircase to the Swamp
+%%%%
+# feature-data.h
+staircase to the shoals
+
+staircase to the Shoals
+%%%%
+# feature-data.h
+hole to the spider nest
+
+hole to the Spider Nest
+%%%%
+# feature-data.h
+crawl-hole back to the lair
+
+crawl-hole back to the Lair
+%%%%
+# feature-data.h
+staircase to the depths
+
+staircase to the Depths
+%%%%
+# feature-data.h
+detected altar
+
+detected altar
+%%%%
+# feature-data.h
+glowing silver altar of zin
+
+glowing silver altar of Zin
+%%%%
+# feature-data.h
+glowing golden altar of the shining one
+
+glowing golden altar of the Shining One
+%%%%
+# feature-data.h
+ancient bone altar of kikubaaqudgha
+
+ancient bone altar of Kikubaaqudgha
+%%%%
+# feature-data.h
+basalt altar of yredelemnul
+
+basalt altar of Yredelemnul
+%%%%
+# feature-data.h
+shimmering altar of xom
+
+shimmering altar of Xom
+%%%%
+# feature-data.h
+radiant altar of vehumet
+
+radiant altar of Vehumet
+%%%%
+# feature-data.h
+iron altar of okawaru
+
+iron altar of Okawaru
+%%%%
+# feature-data.h
+burning altar of makhleb
+
+burning altar of Makhleb
+%%%%
+# feature-data.h
+shimmering blue altar of sif muna
+
+shimmering blue altar of Sif Muna
+%%%%
+# feature-data.h
+bloodstained altar of trog
+
+bloodstained altar of Trog
+%%%%
+# feature-data.h
+sparkling altar of nemelex xobeh
+
+sparkling altar of Nemelex Xobeh
+%%%%
+# feature-data.h
+white marble altar of elyvilon
+
+white marble altar of Elyvilon
+%%%%
+# feature-data.h
+corrupted altar of lugonu
+
+corrupted altar of Lugonu
+%%%%
+# feature-data.h
+roughly hewn altar of beogh
+
+roughly hewn altar of Beogh
+%%%%
+# feature-data.h
+viscous altar of jiyva
+
+viscous altar of Jiyva
+%%%%
+# feature-data.h
+blossoming altar of fedhas
+
+blossoming altar of Fedhas
+%%%%
+# feature-data.h
+snail-covered altar of cheibriados
+
+snail-covered altar of Cheibriados
+%%%%
+# feature-data.h
+broken altar of ashenzari
+
+broken altar of Ashenzari
+%%%%
+# feature-data.h
+shadowy altar of dithmenos
+
+shadowy altar of Dithmenos
+%%%%
+# feature-data.h
+opulent altar of gozag
+
+opulent altar of Gozag
+%%%%
+# feature-data.h
+stormy altar of qazlal
+
+stormy altar of Qazlal
+%%%%
+# feature-data.h
+sacrificial altar of ru
+
+sacrificial altar of Ru
+%%%%
+# feature-data.h
+faded altar of an unknown god
+
+faded altar of an unknown god
+%%%%
+# feature-data.h
+hide-covered altar of uskayaw
+
+hide-covered altar of Uskayaw
+%%%%
+# feature-data.h
+hazy altar of hepliaklqana
+
+hazy altar of Hepliaklqana
+%%%%
+# feature-data.h
+ornate altar of the wu jian council
+
+ornate altar of the Wu Jian Council
+%%%%
+# feature-data.h
+candlelit altar of ignis
+
+candlelit altar of Ignis
+%%%%
+# feature-data.h
+fountain of clear blue water
+
+fountain of clear blue water
+%%%%
+# feature-data.h
+fountain of sparkling water
+
+fountain of sparkling water
+%%%%
+# feature-data.h
+fountain of blood
+
+fountain of blood
+%%%%
+# feature-data.h
+fountain of eyes
+
+fountain of eyes
+%%%%
+# feature-data.h
+dry fountain
+
+dry fountain
+%%%%
+# feature-data.h
+decorative floor
+
+decorative floor
+%%%%
+# feature-data.h
+runelight
+
+runelight
+%%%%
+# feature-data.h
+purified mutation catalyst
+
+purified mutation catalyst
+%%%%
+# feature-data.h
+cache of baked goods
+
+cache of baked goods
+%%%%
+# feature-data.h
+cache of fruit
+
+cache of fruit
+%%%%
+# feature-data.h
+cache of meat
+
+cache of meat
+%%%%
+# feature-data.h
+transporter
+
+transporter
+%%%%
+# feature-data.h
+transporter landing site
+
+transporter landing site
+%%%%
+# feature-data.h
+sealed passage leading up
+
+sealed passage leading up
+%%%%
+# feature-data.h
+sealed passage leading down
+
+sealed passage leading down
+%%%%
+# feature-data.h
+gateway leading deeper into the abyss
+
+gateway leading deeper into the Abyss
+%%%%
+# feature-data.h
+binding sigil
+
+a binding sigil
+%%%%
+# feature-data.h
+spike launcher
+
+spike launcher
+%%%%
+# feature-data.h
+frigid wall
+
+frigid wall
+%%%%

@@ -1,0 +1,2068 @@
+# 자동 생성: tools/extract_nouns.py (DCSS 0.35.0 원본 소스)
+# 키 = 관사 없는 영문 소문자 명사. 번역은 translations/ko/strings/ 의 같은 파일에 작성.
+%%%%
+# spl-data.h
+cause fear
+
+Cause Fear
+%%%%
+# spl-data.h
+magic dart
+
+Magic Dart
+%%%%
+# spl-data.h
+fireball
+
+Fireball
+%%%%
+# spl-data.h
+apportation
+
+Apportation
+%%%%
+# spl-data.h
+volatile blastmotes
+
+Volatile Blastmotes
+%%%%
+# spl-data.h
+dig
+
+Dig
+%%%%
+# spl-data.h
+bolt of fire
+
+Bolt of Fire
+%%%%
+# spl-data.h
+bolt of cold
+
+Bolt of Cold
+%%%%
+# spl-data.h
+lightning bolt
+
+Lightning Bolt
+%%%%
+# spl-data.h
+arcjolt
+
+Arcjolt
+%%%%
+# spl-data.h
+plasma beam
+
+Plasma Beam
+%%%%
+# spl-data.h
+permafrost eruption
+
+Permafrost Eruption
+%%%%
+# spl-data.h
+blinkbolt
+
+Blinkbolt
+%%%%
+# spl-data.h
+vhi's electric charge
+
+Vhi's Electric Charge
+%%%%
+# spl-data.h
+vhi's electrolunge
+
+Vhi's Electrolunge
+%%%%
+# spl-data.h
+bolt of magma
+
+Bolt of Magma
+%%%%
+# spl-data.h
+polymorph
+
+Polymorph
+%%%%
+# spl-data.h
+slow
+
+Slow
+%%%%
+# spl-data.h
+haste
+
+Haste
+%%%%
+# spl-data.h
+petrify
+
+Petrify
+%%%%
+# spl-data.h
+confuse
+
+Confuse
+%%%%
+# spl-data.h
+invisibility
+
+Invisibility
+%%%%
+# spl-data.h
+throw flame
+
+Throw Flame
+%%%%
+# spl-data.h
+throw frost
+
+Throw Frost
+%%%%
+# spl-data.h
+disjunction
+
+Disjunction
+%%%%
+# spl-data.h
+freezing cloud
+
+Freezing Cloud
+%%%%
+# spl-data.h
+freezing gust
+
+Freezing Gust
+%%%%
+# spl-data.h
+mephitic cloud
+
+Mephitic Cloud
+%%%%
+# spl-data.h
+venom bolt
+
+Venom Bolt
+%%%%
+# spl-data.h
+olgreb's toxic radiance
+
+Olgreb's Toxic Radiance
+%%%%
+# spl-data.h
+teleport other
+
+Teleport Other
+%%%%
+# spl-data.h
+death's door
+
+Death's Door
+%%%%
+# spl-data.h
+mass confusion
+
+Mass Confusion
+%%%%
+# spl-data.h
+smiting
+
+Smiting
+%%%%
+# spl-data.h
+summon small mammal
+
+Summon Small Mammal
+%%%%
+# spl-data.h
+abjuration
+
+Abjuration
+%%%%
+# spl-data.h
+bolt of draining
+
+Bolt of Draining
+%%%%
+# spl-data.h
+lehudib's crystal spear
+
+Lehudib's Crystal Spear
+%%%%
+# spl-data.h
+polar vortex
+
+Polar Vortex
+%%%%
+# spl-data.h
+poisonous cloud
+
+Poisonous Cloud
+%%%%
+# spl-data.h
+fire storm
+
+Fire Storm
+%%%%
+# spl-data.h
+call down damnation
+
+Call Down Damnation
+%%%%
+# spl-data.h
+call down lightning
+
+Call Down Lightning
+%%%%
+# spl-data.h
+blink
+
+Blink
+%%%%
+# spl-data.h
+blink range
+
+Blink Range
+%%%%
+# spl-data.h
+blink away
+
+Blink Away
+%%%%
+# spl-data.h
+blink close
+
+Blink Close
+%%%%
+# spl-data.h
+iskenderun's mystic blast
+
+Iskenderun's Mystic Blast
+%%%%
+# spl-data.h
+summon horrible things
+
+Summon Horrible Things
+%%%%
+# spl-data.h
+malign gateway
+
+Malign Gateway
+%%%%
+# spl-data.h
+charm
+
+Charm
+%%%%
+# spl-data.h
+animate dead
+
+Animate Dead
+%%%%
+# spl-data.h
+pain
+
+Pain
+%%%%
+# spl-data.h
+soul splinter
+
+Soul Splinter
+%%%%
+# spl-data.h
+vampiric draining
+
+Vampiric Draining
+%%%%
+# spl-data.h
+haunt
+
+Haunt
+%%%%
+# spl-data.h
+martyr's knell
+
+Martyr's Knell
+%%%%
+# spl-data.h
+borgnjor's revivification
+
+Borgnjor's Revivification
+%%%%
+# spl-data.h
+freeze
+
+Freeze
+%%%%
+# spl-data.h
+ozocubu's refrigeration
+
+Ozocubu's Refrigeration
+%%%%
+# spl-data.h
+sticky flame
+
+Sticky Flame
+%%%%
+# spl-data.h
+summon ice beast
+
+Summon Ice Beast
+%%%%
+# spl-data.h
+ozocubu's armour
+
+Ozocubu's Armour
+%%%%
+# spl-data.h
+call imp
+
+Call Imp
+%%%%
+# spl-data.h
+deflect missiles
+
+Deflect Missiles
+%%%%
+# spl-data.h
+berserker rage
+
+Berserker Rage
+%%%%
+# spl-data.h
+dispel undead
+
+Dispel Undead
+%%%%
+# spl-data.h
+poison arrow
+
+Poison Arrow
+%%%%
+# spl-data.h
+banishment
+
+Banishment
+%%%%
+# spl-data.h
+sting
+
+Sting
+%%%%
+# spl-data.h
+sublimation of blood
+
+Sublimation of Blood
+%%%%
+# spl-data.h
+tukima's dance
+
+Tukima's Dance
+%%%%
+# spl-data.h
+summon demon
+
+Summon Demon
+%%%%
+# spl-data.h
+summon greater demon
+
+Summon Greater Demon
+%%%%
+# spl-data.h
+cigotuvi's putrefaction
+
+Cigotuvi's Putrefaction
+%%%%
+# spl-data.h
+iron shot
+
+Iron Shot
+%%%%
+# spl-data.h
+bombard
+
+Bombard
+%%%%
+# spl-data.h
+stone arrow
+
+Stone Arrow
+%%%%
+# spl-data.h
+shock
+
+Shock
+%%%%
+# spl-data.h
+swiftness
+
+Swiftness
+%%%%
+# spl-data.h
+debugging ray
+
+Debugging Ray
+%%%%
+# spl-data.h
+agonising touch
+
+Agonising Touch
+%%%%
+# spl-data.h
+curse of agony
+
+Curse of Agony
+%%%%
+# spl-data.h
+mindburst
+
+Mindburst
+%%%%
+# spl-data.h
+death channel
+
+Death Channel
+%%%%
+# spl-data.h
+symbol of torment
+
+Symbol of Torment
+%%%%
+# spl-data.h
+siphon essence
+
+Siphon Essence
+%%%%
+# spl-data.h
+throw icicle
+
+Throw Icicle
+%%%%
+# spl-data.h
+airstrike
+
+Airstrike
+%%%%
+# spl-data.h
+momentum strike
+
+Momentum Strike
+%%%%
+# spl-data.h
+shadow creatures
+
+Shadow Creatures
+%%%%
+# spl-data.h
+confusing touch
+
+Confusing Touch
+%%%%
+# spl-data.h
+passwall
+
+Passwall
+%%%%
+# spl-data.h
+ignite poison
+
+Ignite Poison
+%%%%
+# spl-data.h
+call canine familiar
+
+Call Canine Familiar
+%%%%
+# spl-data.h
+summon dragon
+
+Summon Dragon
+%%%%
+# spl-data.h
+ensorcelled hibernation
+
+Ensorcelled Hibernation
+%%%%
+# spl-data.h
+metabolic englaciation
+
+Metabolic Englaciation
+%%%%
+# spl-data.h
+silence
+
+Silence
+%%%%
+# spl-data.h
+shatter
+
+Shatter
+%%%%
+# spl-data.h
+dispersal
+
+Dispersal
+%%%%
+# spl-data.h
+static discharge
+
+Static Discharge
+%%%%
+# spl-data.h
+corona
+
+Corona
+%%%%
+# spl-data.h
+alistair's intoxication
+
+Alistair's Intoxication
+%%%%
+# spl-data.h
+lee's rapid deconstruction
+
+Lee's Rapid Deconstruction
+%%%%
+# spl-data.h
+sandblast
+
+Sandblast
+%%%%
+# spl-data.h
+sculpt simulacrum
+
+Sculpt Simulacrum
+%%%%
+# spl-data.h
+conjure ball lightning
+
+Conjure Ball Lightning
+%%%%
+# spl-data.h
+chain lightning
+
+Chain Lightning
+%%%%
+# spl-data.h
+portal projectile
+
+Portal Projectile
+%%%%
+# spl-data.h
+monstrous menagerie
+
+Monstrous Menagerie
+%%%%
+# spl-data.h
+paralyse
+
+Paralyse
+%%%%
+# spl-data.h
+minor healing
+
+Minor Healing
+%%%%
+# spl-data.h
+major healing
+
+Major Healing
+%%%%
+# spl-data.h
+woodweal
+
+Woodweal
+%%%%
+# spl-data.h
+hurl damnation
+
+Hurl Damnation
+%%%%
+# spl-data.h
+brain bite
+
+Brain Bite
+%%%%
+# spl-data.h
+noxious cloud
+
+Noxious Cloud
+%%%%
+# spl-data.h
+steam ball
+
+Steam Ball
+%%%%
+# spl-data.h
+ufetubi swarm
+
+Ufetubi Swarm
+%%%%
+# spl-data.h
+summon sin beast
+
+Summon Sin Beast
+%%%%
+# spl-data.h
+bolt of devastation
+
+Bolt of Devastation
+%%%%
+# spl-data.h
+spit poison
+
+Spit Poison
+%%%%
+# spl-data.h
+summon undead
+
+Summon Undead
+%%%%
+# spl-data.h
+cantrip
+
+Cantrip
+%%%%
+# spl-data.h
+quicksilver bolt
+
+Quicksilver Bolt
+%%%%
+# spl-data.h
+metal splinters
+
+Metal Splinters
+%%%%
+# spl-data.h
+splinterspray
+
+Splinterspray
+%%%%
+# spl-data.h
+miasma breath
+
+Miasma Breath
+%%%%
+# spl-data.h
+summon drakes
+
+Summon Drakes
+%%%%
+# spl-data.h
+blink other
+
+Blink Other
+%%%%
+# spl-data.h
+blink other close
+
+Blink Other Close
+%%%%
+# spl-data.h
+summon mushrooms
+
+Summon Mushrooms
+%%%%
+# spl-data.h
+spit acid
+
+Spit Acid
+%%%%
+# spl-data.h
+caustic breath
+
+Caustic Breath
+%%%%
+# spl-data.h
+pyre arrow
+
+Pyre Arrow
+%%%%
+# spl-data.h
+fire breath
+
+Fire Breath
+%%%%
+# spl-data.h
+searing breath
+
+Searing Breath
+%%%%
+# spl-data.h
+chaos breath
+
+Chaos Breath
+%%%%
+# spl-data.h
+cold breath
+
+Cold Breath
+%%%%
+# spl-data.h
+glacial breath
+
+Glacial Breath
+%%%%
+# spl-data.h
+summon water elementals
+
+Summon Water Elementals
+%%%%
+# spl-data.h
+porkalator
+
+Porkalator
+%%%%
+# spl-data.h
+spawn tentacles
+
+Spawn Tentacles
+%%%%
+# spl-data.h
+summon eyeballs
+
+Summon Eyeballs
+%%%%
+# spl-data.h
+haste other
+
+Haste Other
+%%%%
+# spl-data.h
+touch of paradox
+
+Touch of Paradox
+%%%%
+# spl-data.h
+summon earth elementals
+
+Summon Earth Elementals
+%%%%
+# spl-data.h
+summon air elementals
+
+Summon Air Elementals
+%%%%
+# spl-data.h
+summon fire elementals
+
+Summon Fire Elementals
+%%%%
+# spl-data.h
+sleep
+
+Sleep
+%%%%
+# spl-data.h
+mara summon
+
+Mara Summon
+%%%%
+# spl-data.h
+summon illusion
+
+Summon Illusion
+%%%%
+# spl-data.h
+primal wave
+
+Primal Wave
+%%%%
+# spl-data.h
+call tide
+
+Call Tide
+%%%%
+# spl-data.h
+ink cloud
+
+Ink Cloud
+%%%%
+# spl-data.h
+might
+
+Might
+%%%%
+# spl-data.h
+might other
+
+Might Other
+%%%%
+# spl-data.h
+awaken forest
+
+Awaken Forest
+%%%%
+# spl-data.h
+druid's call
+
+Druid's Call
+%%%%
+# spl-data.h
+brothers in arms
+
+Brothers in Arms
+%%%%
+# spl-data.h
+trog's hand
+
+Trog's Hand
+%%%%
+# spl-data.h
+summon mortal champion
+
+Summon Mortal Champion
+%%%%
+# spl-data.h
+vanquished vanguard
+
+Vanquished Vanguard
+%%%%
+# spl-data.h
+summon holies
+
+Summon Holies
+%%%%
+# spl-data.h
+heal other
+
+Heal Other
+%%%%
+# spl-data.h
+holy flames
+
+Holy Flames
+%%%%
+# spl-data.h
+holy breath
+
+Holy Breath
+%%%%
+# spl-data.h
+injury mirror
+
+Injury Mirror
+%%%%
+# spl-data.h
+drain life
+
+Drain Life
+%%%%
+# spl-data.h
+leda's liquefaction
+
+Leda's Liquefaction
+%%%%
+# spl-data.h
+summon hydra
+
+Summon Hydra
+%%%%
+# spl-data.h
+mesmerise
+
+Mesmerise
+%%%%
+# spl-data.h
+hellfire court
+
+Hellfire Court
+%%%%
+# spl-data.h
+petrifying cloud
+
+Petrifying Cloud
+%%%%
+# spl-data.h
+inner flame
+
+Inner Flame
+%%%%
+# spl-data.h
+ensnare
+
+Ensnare
+%%%%
+# spl-data.h
+greater ensnare
+
+Greater Ensnare
+%%%%
+# spl-data.h
+thunderbolt
+
+Thunderbolt
+%%%%
+# spl-data.h
+iskenderun's battlesphere
+
+Iskenderun's Battlesphere
+%%%%
+# spl-data.h
+summon minor demon
+
+Summon Minor Demon
+%%%%
+# spl-data.h
+sticks to snakes
+
+Sticks to Snakes
+%%%%
+# spl-data.h
+malmutate
+
+Malmutate
+%%%%
+# spl-data.h
+gloom
+
+Gloom
+%%%%
+# spl-data.h
+beckoning gale
+
+Beckoning Gale
+%%%%
+# spl-data.h
+force lance
+
+Force Lance
+%%%%
+# spl-data.h
+sentinel's mark
+
+Sentinel's Mark
+%%%%
+# spl-data.h
+word of recall
+
+Word of Recall
+%%%%
+# spl-data.h
+injury bond
+
+Injury Bond
+%%%%
+# spl-data.h
+spectral cloud
+
+Spectral Cloud
+%%%%
+# spl-data.h
+ghostly fireball
+
+Ghostly Fireball
+%%%%
+# spl-data.h
+call lost souls
+
+Call Lost Souls
+%%%%
+# spl-data.h
+dimension anchor
+
+Dimension Anchor
+%%%%
+# spl-data.h
+blink allies encircling
+
+Blink Allies Encircling
+%%%%
+# spl-data.h
+awaken vines
+
+Awaken Vines
+%%%%
+# spl-data.h
+volley of thorns
+
+Volley of Thorns
+%%%%
+# spl-data.h
+cage of brambles
+
+Cage of Brambles
+%%%%
+# spl-data.h
+waterstrike
+
+Waterstrike
+%%%%
+# spl-data.h
+wind blast
+
+Wind Blast
+%%%%
+# spl-data.h
+strip willpower
+
+Strip Willpower
+%%%%
+# spl-data.h
+fugue of the fallen
+
+Fugue of the Fallen
+%%%%
+# spl-data.h
+summon vermin
+
+Summon Vermin
+%%%%
+# spl-data.h
+malign offering
+
+Malign Offering
+%%%%
+# spl-data.h
+searing ray
+
+Searing Ray
+%%%%
+# spl-data.h
+discord
+
+Discord
+%%%%
+# spl-data.h
+invisibility other
+
+Invisibility Other
+%%%%
+# spl-data.h
+virulence
+
+Virulence
+%%%%
+# spl-data.h
+orb of electricity
+
+Orb of Electricity
+%%%%
+# spl-data.h
+flash freeze
+
+Flash Freeze
+%%%%
+# spl-data.h
+creeping frost
+
+Creeping Frost
+%%%%
+# spl-data.h
+legendary destruction
+
+Legendary Destruction
+%%%%
+# spl-data.h
+forceful invitation
+
+Forceful Invitation
+%%%%
+# spl-data.h
+plane rend
+
+Plane Rend
+%%%%
+# spl-data.h
+chain of chaos
+
+Chain of Chaos
+%%%%
+# spl-data.h
+call of chaos
+
+Call of Chaos
+%%%%
+# spl-data.h
+sign of ruin
+
+Sign of Ruin
+%%%%
+# spl-data.h
+sap magic
+
+Sap Magic
+%%%%
+# spl-data.h
+major destruction
+
+Major Destruction
+%%%%
+# spl-data.h
+blink allies away
+
+Blink Allies Away
+%%%%
+# spl-data.h
+summon forest
+
+Summon Forest
+%%%%
+# spl-data.h
+forge lightning spire
+
+Forge Lightning Spire
+%%%%
+# spl-data.h
+forge blazeheart golem
+
+Forge Blazeheart Golem
+%%%%
+# spl-data.h
+rebounding blaze
+
+Rebounding Blaze
+%%%%
+# spl-data.h
+rebounding chill
+
+Rebounding Chill
+%%%%
+# spl-data.h
+glaciate
+
+Glaciate
+%%%%
+# spl-data.h
+dragon's call
+
+Dragon's Call
+%%%%
+# spl-data.h
+summon mana viper
+
+Summon Mana Viper
+%%%%
+# spl-data.h
+diminish spells
+
+Diminish Spells
+%%%%
+# spl-data.h
+corrosive bolt
+
+Corrosive Bolt
+%%%%
+# spl-data.h
+bolt of light
+
+Bolt of Light
+%%%%
+# spl-data.h
+bolt of antimagic
+
+Bolt of Antimagic
+%%%%
+# spl-data.h
+bolt of flesh
+
+Bolt of Flesh
+%%%%
+# spl-data.h
+awaken flesh
+
+Awaken Flesh
+%%%%
+# spl-data.h
+gehenna serpent of hell breath
+
+gehenna serpent of hell breath
+%%%%
+# spl-data.h
+cocytus serpent of hell breath
+
+cocytus serpent of hell breath
+%%%%
+# spl-data.h
+dis serpent of hell breath
+
+dis serpent of hell breath
+%%%%
+# spl-data.h
+tartarus serpent of hell breath
+
+tartarus serpent of hell breath
+%%%%
+# spl-data.h
+summon emperor scorpions
+
+Summon Emperor Scorpions
+%%%%
+# spl-data.h
+irradiate
+
+Irradiate
+%%%%
+# spl-data.h
+spit lava
+
+Spit Lava
+%%%%
+# spl-data.h
+electrical bolt
+
+Electrical Bolt
+%%%%
+# spl-data.h
+flaming cloud
+
+Flaming Cloud
+%%%%
+# spl-data.h
+throw barbs
+
+Throw Barbs
+%%%%
+# spl-data.h
+battlecry
+
+Battlecry
+%%%%
+# spl-data.h
+warning cry
+
+Warning Cry
+%%%%
+# spl-data.h
+hunting call
+
+Hunting Call
+%%%%
+# spl-data.h
+funeral dirge
+
+Funeral Dirge
+%%%%
+# spl-data.h
+seal doors
+
+Seal Doors
+%%%%
+# spl-data.h
+flay
+
+Flay
+%%%%
+# spl-data.h
+berserk other
+
+Berserk Other
+%%%%
+# spl-data.h
+corrupting pulse
+
+Corrupting Pulse
+%%%%
+# spl-data.h
+siren song
+
+Siren Song
+%%%%
+# spl-data.h
+avatar song
+
+Avatar Song
+%%%%
+# spl-data.h
+murky legion
+
+Murky Legion
+%%%%
+# spl-data.h
+paralysis gaze
+
+Paralysis Gaze
+%%%%
+# spl-data.h
+confusion gaze
+
+Confusion Gaze
+%%%%
+# spl-data.h
+antimagic gaze
+
+Antimagic Gaze
+%%%%
+# spl-data.h
+draining gaze
+
+Draining Gaze
+%%%%
+# spl-data.h
+weakening gaze
+
+Weakening Gaze
+%%%%
+# spl-data.h
+mourning wail
+
+Mourning Wail
+%%%%
+# spl-data.h
+death rattle
+
+Death Rattle
+%%%%
+# spl-data.h
+march of sorrows
+
+March of Sorrows
+%%%%
+# spl-data.h
+summon scarabs
+
+Summon Scarabs
+%%%%
+# spl-data.h
+throw ally
+
+Throw Ally
+%%%%
+# spl-data.h
+cleansing flame
+
+Cleansing Flame
+%%%%
+# spl-data.h
+gell's gravitas
+
+Gell's Gravitas
+%%%%
+# spl-data.h
+yara's violent unravelling
+
+Yara's Violent Unravelling
+%%%%
+# spl-data.h
+entropic weave
+
+Entropic Weave
+%%%%
+# spl-data.h
+summon executioners
+
+Summon Executioners
+%%%%
+# spl-data.h
+oblivion howl
+
+Oblivion Howl
+%%%%
+# spl-data.h
+prayer of brilliance
+
+Prayer of Brilliance
+%%%%
+# spl-data.h
+iceblast
+
+Iceblast
+%%%%
+# spl-data.h
+slug dart
+
+Slug Dart
+%%%%
+# spl-data.h
+fleetfoot
+
+Fleetfoot
+%%%%
+# spl-data.h
+infernal servant
+
+Infernal Servant
+%%%%
+# spl-data.h
+bind souls
+
+Bind Souls
+%%%%
+# spl-data.h
+infestation
+
+Infestation
+%%%%
+# spl-data.h
+still winds
+
+Still Winds
+%%%%
+# spl-data.h
+resonance strike
+
+Resonance Strike
+%%%%
+# spl-data.h
+ghostly sacrifice
+
+Ghostly Sacrifice
+%%%%
+# spl-data.h
+dream dust
+
+Dream Dust
+%%%%
+# spl-data.h
+lesser beckoning
+
+Lesser Beckoning
+%%%%
+# spl-data.h
+upheaval
+
+Upheaval
+%%%%
+# spl-data.h
+mercury arrow
+
+Mercury Arrow
+%%%%
+# spl-data.h
+poisonous vapours
+
+Poisonous Vapours
+%%%%
+# spl-data.h
+ignition
+
+Ignition
+%%%%
+# spl-data.h
+borgnjor's vile clutch
+
+Borgnjor's Vile Clutch
+%%%%
+# spl-data.h
+fastroot
+
+Fastroot
+%%%%
+# spl-data.h
+warp space
+
+Warp Space
+%%%%
+# spl-data.h
+sojourning bolt
+
+Sojourning Bolt
+%%%%
+# spl-data.h
+harpoon shot
+
+Harpoon Shot
+%%%%
+# spl-data.h
+grasping roots
+
+Grasping Roots
+%%%%
+# spl-data.h
+throw bolas
+
+Throw Bolas
+%%%%
+# spl-data.h
+throw klown pie
+
+Throw Klown Pie
+%%%%
+# spl-data.h
+sporulate
+
+Sporulate
+%%%%
+# spl-data.h
+launch sporangium
+
+Launch Sporangium
+%%%%
+# spl-data.h
+starburst
+
+Starburst
+%%%%
+# spl-data.h
+marshlight
+
+Marshlight
+%%%%
+# spl-data.h
+hailstorm
+
+Hailstorm
+%%%%
+# spl-data.h
+eringya's noxious bog
+
+Eringya's Noxious Bog
+%%%%
+# spl-data.h
+agony
+
+Agony
+%%%%
+# spl-data.h
+dispel undead range
+
+Dispel Undead Range
+%%%%
+# spl-data.h
+frozen ramparts
+
+Frozen Ramparts
+%%%%
+# spl-data.h
+maxwell's capacitive coupling
+
+Maxwell's Capacitive Coupling
+%%%%
+# spl-data.h
+roll
+
+Roll
+%%%%
+# spl-data.h
+hurl sludge
+
+Hurl Sludge
+%%%%
+# spl-data.h
+summon tzitzimitl
+
+Summon Tzitzimitl
+%%%%
+# spl-data.h
+summon hell sentinel
+
+Summon Hell Sentinel
+%%%%
+# spl-data.h
+awaken armour
+
+Awaken Armour
+%%%%
+# spl-data.h
+manifold assault
+
+Manifold Assault
+%%%%
+# spl-data.h
+concentrate venom
+
+Concentrate Venom
+%%%%
+# spl-data.h
+eruption
+
+Eruption
+%%%%
+# spl-data.h
+pyroclastic surge
+
+Pyroclastic Surge
+%%%%
+# spl-data.h
+stunning burst
+
+Stunning Burst
+%%%%
+# spl-data.h
+corrupt
+
+Corrupt
+%%%%
+# spl-data.h
+conjure living spells
+
+Conjure Living Spells
+%%%%
+# spl-data.h
+summon cactus giant
+
+Summon Cactus Giant
+%%%%
+# spl-data.h
+stoke flames
+
+Stoke Flames
+%%%%
+# spl-data.h
+seracfall
+
+Seracfall
+%%%%
+# spl-data.h
+scorch
+
+Scorch
+%%%%
+# spl-data.h
+flame wave
+
+Flame Wave
+%%%%
+# spl-data.h
+enfeeble
+
+Enfeeble
+%%%%
+# spl-data.h
+summon spiders
+
+Summon Spiders
+%%%%
+# spl-data.h
+anguish
+
+Anguish
+%%%%
+# spl-data.h
+summon scorpions
+
+Summon Scorpions
+%%%%
+# spl-data.h
+sheza's dance
+
+Sheza's Dance
+%%%%
+# spl-data.h
+divine armament
+
+Divine Armament
+%%%%
+# spl-data.h
+kiss of death
+
+Kiss of Death
+%%%%
+# spl-data.h
+jinxbite
+
+Jinxbite
+%%%%
+# spl-data.h
+sigil of binding
+
+Sigil of Binding
+%%%%
+# spl-data.h
+dimensional bullseye
+
+Dimensional Bullseye
+%%%%
+# spl-data.h
+brom's barrelling boulder
+
+Brom's Barrelling Boulder
+%%%%
+# spl-data.h
+vitrify
+
+Vitrify
+%%%%
+# spl-data.h
+vitrifying gaze
+
+Vitrifying Gaze
+%%%%
+# spl-data.h
+crystallising shot
+
+Crystallising Shot
+%%%%
+# spl-data.h
+tremorstone
+
+Tremorstone
+%%%%
+# spl-data.h
+regenerate other
+
+Regenerate Other
+%%%%
+# spl-data.h
+mass regeneration
+
+Mass Regeneration
+%%%%
+# spl-data.h
+noxious breath
+
+Noxious Breath
+%%%%
+# spl-data.h
+unleash destruction
+
+Unleash Destruction
+%%%%
+# spl-data.h
+hurl torchlight
+
+Hurl Torchlight
+%%%%
+# spl-data.h
+combustion breath
+
+Combustion Breath
+%%%%
+# spl-data.h
+nullifying breath
+
+Nullifying Breath
+%%%%
+# spl-data.h
+steam breath
+
+Steam Breath
+%%%%
+# spl-data.h
+mud breath
+
+Mud Breath
+%%%%
+# spl-data.h
+galvanic breath
+
+Galvanic Breath
+%%%%
+# spl-data.h
+maxwell's portable piledriver
+
+Maxwell's Portable Piledriver
+%%%%
+# spl-data.h
+gell's gavotte
+
+Gell's Gavotte
+%%%%
+# spl-data.h
+magnavolt
+
+Magnavolt
+%%%%
+# spl-data.h
+fulsome fusillade
+
+Fulsome Fusillade
+%%%%
+# spl-data.h
+rimeblight
+
+Rimeblight
+%%%%
+# spl-data.h
+hoarfrost cannonade
+
+Hoarfrost Cannonade
+%%%%
+# spl-data.h
+seismic stomp
+
+Seismic Stomp
+%%%%
+# spl-data.h
+hoarfrost bullet
+
+Hoarfrost Bullet
+%%%%
+# spl-data.h
+flashing balestra
+
+Flashing Balestra
+%%%%
+# spl-data.h
+phantom blitz
+
+Phantom Blitz
+%%%%
+# spl-data.h
+bestow arms
+
+Bestow Arms
+%%%%
+# spl-data.h
+shadow shard
+
+Shadow Shard
+%%%%
+# spl-data.h
+shadow beam
+
+Shadow Beam
+%%%%
+# spl-data.h
+shadowball
+
+Shadowball
+%%%%
+# spl-data.h
+creeping shadow
+
+Creeping Shadow
+%%%%
+# spl-data.h
+shadow tempest
+
+Shadow Tempest
+%%%%
+# spl-data.h
+shadow shot
+
+Shadow Shot
+%%%%
+# spl-data.h
+shadow bind
+
+Shadow Bind
+%%%%
+# spl-data.h
+shadow torpor
+
+Shadow Torpor
+%%%%
+# spl-data.h
+shadow draining
+
+Shadow Draining
+%%%%
+# spl-data.h
+grave claw
+
+Grave Claw
+%%%%
+# spl-data.h
+launch clockwork bee
+
+Launch Clockwork Bee
+%%%%
+# spl-data.h
+construct spike launcher
+
+Construct Spike Launcher
+%%%%
+# spl-data.h
+kinetic grapnel
+
+Kinetic Grapnel
+%%%%
+# spl-data.h
+diamond sawblades
+
+Diamond Sawblades
+%%%%
+# spl-data.h
+shred
+
+Shred
+%%%%
+# spl-data.h
+eringya's surprising crocodile
+
+Eringya's Surprising Crocodile
+%%%%
+# spl-data.h
+alistair's walking alembic
+
+Alistair's Walking Alembic
+%%%%
+# spl-data.h
+forge monarch bomb
+
+Forge Monarch Bomb
+%%%%
+# spl-data.h
+launch bomblet
+
+Launch Bomblet
+%%%%
+# spl-data.h
+splinterfrost shell
+
+Splinterfrost Shell
+%%%%
+# spl-data.h
+nazja's percussive tempering
+
+Nazja's Percussive Tempering
+%%%%
+# spl-data.h
+nazja's all-purpose tempering
+
+Nazja's All-Purpose Tempering
+%%%%
+# spl-data.h
+fortress blast
+
+Fortress Blast
+%%%%
+# spl-data.h
+summon seismosaurus egg
+
+Summon Seismosaurus Egg
+%%%%
+# spl-data.h
+forge phalanx beetle
+
+Forge Phalanx Beetle
+%%%%
+# spl-data.h
+magma barrage
+
+Magma Barrage
+%%%%
+# spl-data.h
+vex
+
+Vex
+%%%%
+# spl-data.h
+ravenous swarm
+
+Ravenous Swarm
+%%%%
+# spl-data.h
+dominate undead
+
+Dominate Undead
+%%%%
+# spl-data.h
+detonation catalyst
+
+Detonation Catalyst
+%%%%
+# spl-data.h
+rust breath
+
+Rust Breath
+%%%%
+# spl-data.h
+golden breath
+
+Golden Breath
+%%%%
+# spl-data.h
+sphinx sisters
+
+Sphinx Sisters
+%%%%
+# spl-data.h
+ill omen
+
+Ill Omen
+%%%%
+# spl-data.h
+doom bolt
+
+Doom Bolt
+%%%%
+# spl-data.h
+warp body
+
+Warp Body
+%%%%
+# spl-data.h
+ostracise
+
+Ostracise
+%%%%
+# spl-data.h
+mutagenic gaze
+
+Mutagenic Gaze
+%%%%
+# spl-data.h
+acid ball
+
+Acid Ball
+%%%%
+# spl-data.h
+nonexistent spell
+
+nonexistent spell
+%%%%
+# spl-data.h
+pyrrhic recollection
+
+Pyrrhic Recollection
+%%%%
+# spl-data.h
+planar overlay
+
+Planar Overlay
+%%%%
+# spl-data.h
+doomsaying
+
+Doomsaying
+%%%%
+# spl-data.h
+sleetstrike
+
+Sleetstrike
+%%%%
+# spl-data.h
+landbreaker
+
+Landbreaker
+%%%%
+# spl-data.h
+stampede
+
+Stampede
+%%%%
+# spl-data.h
+bolster
+
+Bolster
+%%%%
+# spl-data.h
+phase shift
+
+Phase Shift
+%%%%
+# spl-data.h
+dragon veins
+
+Dragon Veins
+%%%%
+# spl-data.h
+dragon vein (fire)
+
+Dragon Vein (Fire)
+%%%%
+# spl-data.h
+dragon vein (ice)
+
+Dragon Vein (Ice)
+%%%%
+# spl-data.h
+dragon vein (air)
+
+Dragon Vein (Air)
+%%%%
+# spl-data.h
+dragon vein (earth)
+
+Dragon Vein (Earth)
+%%%%
+# spl-data.h
+ice thorns
+
+Ice Thorns
+%%%%
+# spl-data.h
+sirocco
+
+Sirocco
+%%%%
+# spl-data.h
+plinking
+
+Plinking
+%%%%

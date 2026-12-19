@@ -1,0 +1,3423 @@
+# 자동 생성: tools/extract_nouns.py (DCSS 0.35.0 원본 소스)
+# 키 = 관사 없는 영문 소문자 명사. 번역은 translations/ko/strings/ 의 같은 파일에 작성.
+%%%%
+# dat/mons/abomination-large.yaml
+large abomination
+
+large abomination
+%%%%
+# dat/mons/abomination-small.yaml
+small abomination
+
+small abomination
+%%%%
+# dat/mons/abyssal-acolyte.yaml
+abyssal acolyte
+
+abyssal acolyte
+%%%%
+# dat/mons/acid-blob.yaml
+acid blob
+
+acid blob
+%%%%
+# dat/mons/acid-dragon.yaml
+acid dragon
+
+acid dragon
+%%%%
+# dat/mons/adder.yaml
+adder
+
+adder
+%%%%
+# dat/mons/agnes.yaml
+agnes
+
+Agnes
+%%%%
+# dat/mons/air-elemental.yaml
+air elemental
+
+air elemental
+%%%%
+# dat/mons/aizul.yaml
+aizul
+
+Aizul
+%%%%
+# dat/mons/alderking.yaml
+alderking
+
+alderking
+%%%%
+# dat/mons/alligator-snapping-turtle.yaml
+alligator snapping turtle
+
+alligator snapping turtle
+%%%%
+# dat/mons/alligator.yaml
+alligator
+
+alligator
+%%%%
+# dat/mons/amaemon.yaml
+amaemon
+
+Amaemon
+%%%%
+# dat/mons/anaconda.yaml
+anaconda
+
+anaconda
+%%%%
+# dat/mons/ancestor-elementalist.yaml
+elementalist
+
+elementalist
+%%%%
+# dat/mons/ancestor-hexer.yaml
+hexer
+
+hexer
+%%%%
+# dat/mons/ancestor-knight.yaml
+knight
+
+knight
+%%%%
+# dat/mons/ancestor.yaml
+ancestor
+
+ancestor
+%%%%
+# dat/mons/ancient-champion.yaml
+ancient champion
+
+ancient champion
+%%%%
+# dat/mons/ancient-lich.yaml
+ancient lich
+
+ancient lich
+%%%%
+# dat/mons/ancient-zyme.yaml
+ancient zyme
+
+ancient zyme
+%%%%
+# dat/mons/angel.yaml
+angel
+
+angel
+%%%%
+# dat/mons/animated-tree.yaml
+animated tree
+
+animated tree
+%%%%
+# dat/mons/antaeus.yaml
+antaeus
+
+Antaeus
+%%%%
+# dat/mons/antique-champion.yaml
+antique champion
+
+antique champion
+%%%%
+# dat/mons/apis.yaml
+apis
+
+apis
+%%%%
+# dat/mons/apocalypse-crab.yaml
+apocalypse crab
+
+apocalypse crab
+%%%%
+# dat/mons/arachne.yaml
+arachne
+
+Arachne
+%%%%
+# dat/mons/arcanist.yaml
+arcanist
+
+arcanist
+%%%%
+# dat/mons/armour-echo.yaml
+armour echo
+
+armour echo
+%%%%
+# dat/mons/asmodeus.yaml
+asmodeus
+
+Asmodeus
+%%%%
+# dat/mons/aspiring-flesh.yaml
+aspiring flesh
+
+aspiring flesh
+%%%%
+# dat/mons/assassin-centipede.yaml
+assassin centipede
+
+assassin centipede
+%%%%
+# dat/mons/asterion.yaml
+asterion
+
+Asterion
+%%%%
+# dat/mons/azrael.yaml
+azrael
+
+Azrael
+%%%%
+# dat/mons/azure-jelly.yaml
+azure jelly
+
+azure jelly
+%%%%
+# dat/mons/bai-suzhen-dragon.yaml
+bai suzhen
+
+Bai Suzhen
+%%%%
+# dat/mons/ball-lightning.yaml
+ball lightning
+
+ball lightning
+%%%%
+# dat/mons/ball-python.yaml
+ball python
+
+ball python
+%%%%
+# dat/mons/ballistomycete-spore.yaml
+ballistomycete spore
+
+ballistomycete spore
+%%%%
+# dat/mons/ballistomycete.yaml
+ballistomycete
+
+ballistomycete
+%%%%
+# dat/mons/balrug.yaml
+balrug
+
+balrug
+%%%%
+# dat/mons/barachi.yaml
+barachi
+
+barachi
+%%%%
+# dat/mons/basilisk.yaml
+basilisk
+
+basilisk
+%%%%
+# dat/mons/bat.yaml
+bat
+
+bat
+%%%%
+# dat/mons/battlesphere.yaml
+battlesphere
+
+battlesphere
+%%%%
+# dat/mons/bear.yaml
+bear
+
+bear
+%%%%
+# dat/mons/bennu.yaml
+bennu
+
+bennu
+%%%%
+# dat/mons/bes_kemwar.yaml
+bes kemwar
+
+bes kemwar
+%%%%
+# dat/mons/black-bear.yaml
+black bear
+
+black bear
+%%%%
+# dat/mons/black-draconian.yaml
+black draconian
+
+black draconian
+%%%%
+# dat/mons/black-mamba.yaml
+black mamba
+
+black mamba
+%%%%
+# dat/mons/blazeheart-core.yaml
+blazeheart core
+
+blazeheart core
+%%%%
+# dat/mons/blazeheart-golem.yaml
+blazeheart golem
+
+blazeheart golem
+%%%%
+# dat/mons/blink-frog.yaml
+blink frog
+
+blink frog
+%%%%
+# dat/mons/blizzard-demon.yaml
+blizzard demon
+
+blizzard demon
+%%%%
+# dat/mons/bloated-husk.yaml
+bloated husk
+
+bloated husk
+%%%%
+# dat/mons/block-of-ice.yaml
+block of ice
+
+block of ice
+%%%%
+# dat/mons/blorkula-the-orcula.yaml
+blorkula the orcula
+
+Blorkula the Orcula
+%%%%
+# dat/mons/bog-body.yaml
+bog body
+
+bog body
+%%%%
+# dat/mons/boggart.yaml
+boggart
+
+boggart
+%%%%
+# dat/mons/bombardier-beetle.yaml
+bombardier beetle
+
+bombardier beetle
+%%%%
+# dat/mons/bomblet.yaml
+bomblet
+
+bomblet
+%%%%
+# dat/mons/bone-dragon.yaml
+bone dragon
+
+bone dragon
+%%%%
+# dat/mons/boreas.yaml
+boreas
+
+Boreas
+%%%%
+# dat/mons/boris.yaml
+boris
+
+Boris
+%%%%
+# dat/mons/boulder-beetle.yaml
+boulder beetle
+
+boulder beetle
+%%%%
+# dat/mons/boulder.yaml
+boulder
+
+boulder
+%%%%
+# dat/mons/bound-soul.yaml
+bound soul
+
+bound soul
+%%%%
+# dat/mons/boundless-tesseract.yaml
+boundless tesseract
+
+boundless tesseract
+%%%%
+# dat/mons/brain-worm.yaml
+brain worm
+
+brain worm
+%%%%
+# dat/mons/briar-patch.yaml
+briar patch
+
+briar patch
+%%%%
+# dat/mons/brimstone-fiend.yaml
+brimstone fiend
+
+Brimstone Fiend
+%%%%
+# dat/mons/broodmother.yaml
+broodmother
+
+broodmother
+%%%%
+# dat/mons/bullfrog.yaml
+bullfrog
+
+bullfrog
+%%%%
+# dat/mons/bunyip.yaml
+bunyip
+
+bunyip
+%%%%
+# dat/mons/burial-acolyte.yaml
+burial acolyte
+
+burial acolyte
+%%%%
+# dat/mons/burstshroom.yaml
+burstshroom
+
+burstshroom
+%%%%
+# dat/mons/bush.yaml
+bush
+
+bush
+%%%%
+# dat/mons/butterfly.yaml
+butterfly
+
+butterfly
+%%%%
+# dat/mons/cacodemon.yaml
+cacodemon
+
+cacodemon
+%%%%
+# dat/mons/cactus-giant.yaml
+cactus giant
+
+cactus giant
+%%%%
+# dat/mons/cane-toad.yaml
+cane toad
+
+cane toad
+%%%%
+# dat/mons/cassandra.yaml
+cassandra
+
+Cassandra
+%%%%
+# dat/mons/catoblepas.yaml
+catoblepas
+
+catoblepas
+%%%%
+# dat/mons/caustic-shrike.yaml
+caustic shrike
+
+caustic shrike
+%%%%
+# dat/mons/caustic-sporangium.yaml
+caustic sporangium
+
+caustic sporangium
+%%%%
+# dat/mons/centaur-warrior.yaml
+centaur warrior
+
+centaur warrior
+%%%%
+# dat/mons/centaur.yaml
+centaur
+
+centaur
+%%%%
+# dat/mons/cerebov.yaml
+cerebov
+
+Cerebov
+%%%%
+# dat/mons/cerulean-imp.yaml
+cerulean imp
+
+cerulean imp
+%%%%
+# dat/mons/chaos-battleshape.yaml
+chaos battleshape
+
+chaos battleshape
+%%%%
+# dat/mons/chaos-spawn.yaml
+chaos spawn
+
+chaos spawn
+%%%%
+# dat/mons/cherub.yaml
+cherub
+
+cherub
+%%%%
+# dat/mons/chonchon.yaml
+chonchon
+
+chonchon
+%%%%
+# dat/mons/chuck.yaml
+chuck
+
+Chuck
+%%%%
+# dat/mons/clockroach.yaml
+clockroach
+
+clockroach
+%%%%
+# dat/mons/clockwork-bee-inactive.yaml
+dormant clockwork bee
+
+dormant clockwork bee
+%%%%
+# dat/mons/clockwork-bee.yaml
+clockwork bee
+
+clockwork bee
+%%%%
+# dat/mons/cloud-mage.yaml
+cloud mage
+
+Cloud Mage
+%%%%
+# dat/mons/cognitogaunt.yaml
+cognitogaunt
+
+cognitogaunt
+%%%%
+# dat/mons/colossal-amoeba.yaml
+colossal amoeba
+
+colossal amoeba
+%%%%
+# dat/mons/crab.yaml
+crab
+
+crab
+%%%%
+# dat/mons/crawling-flesh-cage.yaml
+crawling flesh cage
+
+crawling flesh cage
+%%%%
+# dat/mons/crazy-yiuf.yaml
+crazy yiuf
+
+Crazy Yiuf
+%%%%
+# dat/mons/creeping-inferno.yaml
+creeping inferno
+
+creeping inferno
+%%%%
+# dat/mons/creeping-plasmodium.yaml
+creeping plasmodium
+
+creeping plasmodium
+%%%%
+# dat/mons/crimson-imp.yaml
+crimson imp
+
+crimson imp
+%%%%
+# dat/mons/crocodile.yaml
+crocodile
+
+crocodile
+%%%%
+# dat/mons/crystal-echidna.yaml
+crystal echidna
+
+crystal echidna
+%%%%
+# dat/mons/crystal-guardian.yaml
+crystal guardian
+
+crystal guardian
+%%%%
+# dat/mons/crystal-tome.yaml
+walking crystal tome
+
+walking crystal tome
+%%%%
+# dat/mons/culicivora.yaml
+culicivora
+
+culicivora
+%%%%
+# dat/mons/curse-skull.yaml
+curse skull
+
+curse skull
+%%%%
+# dat/mons/curse-toe.yaml
+curse toe
+
+curse toe
+%%%%
+# dat/mons/cyclops.yaml
+cyclops
+
+cyclops
+%%%%
+# dat/mons/daeva.yaml
+daeva
+
+daeva
+%%%%
+# dat/mons/dancing-weapon.yaml
+dancing weapon
+
+dancing weapon
+%%%%
+# dat/mons/dart-slug.yaml
+dart slug
+
+dart slug
+%%%%
+# dat/mons/death-cob.yaml
+death cob
+
+death cob
+%%%%
+# dat/mons/death-drake.yaml
+death drake
+
+death drake
+%%%%
+# dat/mons/death-knight.yaml
+death knight
+
+death knight
+%%%%
+# dat/mons/death-scarab.yaml
+death scarab
+
+death scarab
+%%%%
+# dat/mons/death-yak.yaml
+death yak
+
+death yak
+%%%%
+# dat/mons/deathcap.yaml
+deathcap
+
+deathcap
+%%%%
+# dat/mons/deep-elf-annihilator.yaml
+deep elf annihilator
+
+deep elf annihilator
+%%%%
+# dat/mons/deep-elf-archer.yaml
+deep elf archer
+
+deep elf archer
+%%%%
+# dat/mons/deep-elf-blademaster.yaml
+deep elf blademaster
+
+deep elf blademaster
+%%%%
+# dat/mons/deep-elf-death-mage.yaml
+deep elf death mage
+
+deep elf death mage
+%%%%
+# dat/mons/deep-elf-demonologist.yaml
+deep elf demonologist
+
+deep elf demonologist
+%%%%
+# dat/mons/deep-elf-elementalist.yaml
+deep elf elementalist
+
+deep elf elementalist
+%%%%
+# dat/mons/deep-elf-high-priest.yaml
+deep elf high priest
+
+deep elf high priest
+%%%%
+# dat/mons/deep-elf-knight.yaml
+deep elf knight
+
+deep elf knight
+%%%%
+# dat/mons/deep-elf-master-archer.yaml
+deep elf master archer
+
+deep elf master archer
+%%%%
+# dat/mons/deep-elf-pyromancer.yaml
+deep elf pyromancer
+
+deep elf pyromancer
+%%%%
+# dat/mons/deep-elf-sorcerer.yaml
+deep elf sorcerer
+
+deep elf sorcerer
+%%%%
+# dat/mons/deep-elf-zephyrmancer.yaml
+deep elf zephyrmancer
+
+deep elf zephyrmancer
+%%%%
+# dat/mons/deep-troll-earth-mage.yaml
+deep troll earth mage
+
+deep troll earth mage
+%%%%
+# dat/mons/deep-troll-shaman.yaml
+deep troll shaman
+
+deep troll shaman
+%%%%
+# dat/mons/deep-troll.yaml
+deep troll
+
+deep troll
+%%%%
+# dat/mons/demigod.yaml
+demigod
+
+demigod
+%%%%
+# dat/mons/demonic-crawler.yaml
+demonic crawler
+
+demonic crawler
+%%%%
+# dat/mons/demonic-plant.yaml
+demonic plant
+
+demonic plant
+%%%%
+# dat/mons/demonspawn-blood-saint.yaml
+demonspawn blood saint
+
+demonspawn blood saint
+%%%%
+# dat/mons/demonspawn-corrupter.yaml
+demonspawn corrupter
+
+demonspawn corrupter
+%%%%
+# dat/mons/demonspawn-soul-scholar.yaml
+demonspawn soul scholar
+
+demonspawn soul scholar
+%%%%
+# dat/mons/demonspawn-warmonger.yaml
+demonspawn warmonger
+
+demonspawn warmonger
+%%%%
+# dat/mons/demonspawn.yaml
+demonspawn
+
+demonspawn
+%%%%
+# dat/mons/diamond-obelisk.yaml
+diamond obelisk
+
+diamond obelisk
+%%%%
+# dat/mons/diamond-sawblade.yaml
+diamond sawblade
+
+diamond sawblade
+%%%%
+# dat/mons/dire-elephant.yaml
+dire elephant
+
+dire elephant
+%%%%
+# dat/mons/dispater.yaml
+dispater
+
+Dispater
+%%%%
+# dat/mons/dissolution.yaml
+dissolution
+
+Dissolution
+%%%%
+# dat/mons/divine-tome.yaml
+walking divine tome
+
+walking divine tome
+%%%%
+# dat/mons/djinni.yaml
+djinni
+
+djinni
+%%%%
+# dat/mons/donald.yaml
+donald
+
+Donald
+%%%%
+# dat/mons/dowan.yaml
+dowan
+
+Dowan
+%%%%
+# dat/mons/draconian-annihilator.yaml
+draconian annihilator
+
+draconian annihilator
+%%%%
+# dat/mons/draconian-knight.yaml
+draconian knight
+
+draconian knight
+%%%%
+# dat/mons/draconian-monk.yaml
+draconian monk
+
+draconian monk
+%%%%
+# dat/mons/draconian-scorcher.yaml
+draconian scorcher
+
+draconian scorcher
+%%%%
+# dat/mons/draconian-shifter.yaml
+draconian shifter
+
+draconian shifter
+%%%%
+# dat/mons/draconian-stormcaller.yaml
+draconian stormcaller
+
+draconian stormcaller
+%%%%
+# dat/mons/draconian.yaml
+draconian
+
+draconian
+%%%%
+# dat/mons/dragon.yaml
+dragon
+
+dragon
+%%%%
+# dat/mons/drake.yaml
+drake
+
+drake
+%%%%
+# dat/mons/draugr.yaml
+draugr
+
+draugr
+%%%%
+# dat/mons/dread-lich.yaml
+dread lich
+
+dread lich
+%%%%
+# dat/mons/dream-sheep.yaml
+dream sheep
+
+dream sheep
+%%%%
+# dat/mons/drowned-soul.yaml
+drowned soul
+
+drowned soul
+%%%%
+# dat/mons/drude.yaml
+drude
+
+drude
+%%%%
+# dat/mons/dryad.yaml
+dryad
+
+dryad
+%%%%
+# dat/mons/duvessa.yaml
+duvessa
+
+Duvessa
+%%%%
+# dat/mons/dwarf.yaml
+dwarf
+
+dwarf
+%%%%
+# dat/mons/earth-elemental.yaml
+earth elemental
+
+earth elemental
+%%%%
+# dat/mons/earthen-tome.yaml
+walking earthen tome
+
+walking earthen tome
+%%%%
+# dat/mons/edmund.yaml
+edmund
+
+Edmund
+%%%%
+# dat/mons/efreet.yaml
+efreet
+
+efreet
+%%%%
+# dat/mons/eidolon.yaml
+eidolon
+
+eidolon
+%%%%
+# dat/mons/eldritch-tentacle-segment.yaml
+eldritch tentacle segment
+
+eldritch tentacle segment
+%%%%
+# dat/mons/eldritch-tentacle.yaml
+eldritch tentacle
+
+eldritch tentacle
+%%%%
+# dat/mons/electric-eel.yaml
+electric eel
+
+electric eel
+%%%%
+# dat/mons/electric-golem.yaml
+electric golem
+
+electric golem
+%%%%
+# dat/mons/eleionoma.yaml
+eleionoma
+
+eleionoma
+%%%%
+# dat/mons/elemental-wellspring.yaml
+elemental wellspring
+
+elemental wellspring
+%%%%
+# dat/mons/elemental.yaml
+elemental
+
+elemental
+%%%%
+# dat/mons/elephant-slug.yaml
+elephant slug
+
+elephant slug
+%%%%
+# dat/mons/elephant.yaml
+elephant
+
+elephant
+%%%%
+# dat/mons/elf.yaml
+elf
+
+elf
+%%%%
+# dat/mons/emperor-scorpion.yaml
+emperor scorpion
+
+emperor scorpion
+%%%%
+# dat/mons/enchantress.yaml
+enchantress
+
+Enchantress
+%%%%
+# dat/mons/endoplasm.yaml
+endoplasm
+
+endoplasm
+%%%%
+# dat/mons/entropy-weaver.yaml
+entropy weaver
+
+entropy weaver
+%%%%
+# dat/mons/ereshkigal.yaml
+ereshkigal
+
+Ereshkigal
+%%%%
+# dat/mons/erica.yaml
+erica
+
+Erica
+%%%%
+# dat/mons/erolcha.yaml
+erolcha
+
+Erolcha
+%%%%
+# dat/mons/erythrospite.yaml
+erythrospite
+
+erythrospite
+%%%%
+# dat/mons/ettin.yaml
+ettin
+
+ettin
+%%%%
+# dat/mons/eustachio.yaml
+eustachio
+
+Eustachio
+%%%%
+# dat/mons/executioner.yaml
+executioner
+
+Executioner
+%%%%
+# dat/mons/eye-of-devastation.yaml
+eye of devastation
+
+eye of devastation
+%%%%
+# dat/mons/eye-of-draining.yaml
+eye of draining
+
+eye of draining
+%%%%
+# dat/mons/fannar.yaml
+fannar
+
+Fannar
+%%%%
+# dat/mons/faun.yaml
+faun
+
+faun
+%%%%
+# dat/mons/felid.yaml
+felid
+
+felid
+%%%%
+# dat/mons/fenstrider-witch.yaml
+fenstrider witch
+
+fenstrider witch
+%%%%
+# dat/mons/fire-bat.yaml
+fire bat
+
+fire bat
+%%%%
+# dat/mons/fire-crab.yaml
+fire crab
+
+fire crab
+%%%%
+# dat/mons/fire-dragon.yaml
+fire dragon
+
+fire dragon
+%%%%
+# dat/mons/fire-elemental.yaml
+fire elemental
+
+fire elemental
+%%%%
+# dat/mons/fire-giant.yaml
+fire giant
+
+fire giant
+%%%%
+# dat/mons/fire-vortex.yaml
+fire vortex
+
+fire vortex
+%%%%
+# dat/mons/flayed-ghost.yaml
+flayed ghost
+
+flayed ghost
+%%%%
+# dat/mons/floating-eye.yaml
+floating eye
+
+floating eye
+%%%%
+# dat/mons/formicid.yaml
+formicid
+
+formicid
+%%%%
+# dat/mons/formless-jellyfish.yaml
+formless jellyfish
+
+formless jellyfish
+%%%%
+# dat/mons/foxfire.yaml
+foxfire
+
+foxfire
+%%%%
+# dat/mons/frances.yaml
+frances
+
+Frances
+%%%%
+# dat/mons/fravashi.yaml
+fravashi
+
+fravashi
+%%%%
+# dat/mons/frederick.yaml
+frederick
+
+Frederick
+%%%%
+# dat/mons/freezing-wraith.yaml
+freezing wraith
+
+freezing wraith
+%%%%
+# dat/mons/frilled-lizard.yaml
+frilled lizard
+
+frilled lizard
+%%%%
+# dat/mons/frog.yaml
+giant frog
+
+giant frog
+%%%%
+# dat/mons/frost-giant.yaml
+frost giant
+
+frost giant
+%%%%
+# dat/mons/frostbound-tome.yaml
+walking frostbound tome
+
+walking frostbound tome
+%%%%
+# dat/mons/fulminant-prism.yaml
+fulminant prism
+
+fulminant prism
+%%%%
+# dat/mons/fungal-shambler.yaml
+fungal shambler
+
+fungal shambler
+%%%%
+# dat/mons/fungus.yaml
+fungus
+
+fungus
+%%%%
+# dat/mons/gargoyle.yaml
+gargoyle
+
+gargoyle
+%%%%
+# dat/mons/gastronok.yaml
+gastronok
+
+Gastronok
+%%%%
+# dat/mons/geryon.yaml
+geryon
+
+Geryon
+%%%%
+# dat/mons/ghost-crab.yaml
+ghost crab
+
+ghost crab
+%%%%
+# dat/mons/ghost-moth.yaml
+ghost moth
+
+ghost moth
+%%%%
+# dat/mons/ghost.yaml
+ghost
+
+ghost
+%%%%
+# dat/mons/ghoul.yaml
+ghoul
+
+ghoul
+%%%%
+# dat/mons/giant-lizard.yaml
+giant lizard
+
+giant lizard
+%%%%
+# dat/mons/giant.yaml
+giant
+
+giant
+%%%%
+# dat/mons/glass-eye.yaml
+glass eye
+
+glass eye
+%%%%
+# dat/mons/globe-of-annihilation.yaml
+globe of annihilation
+
+globe of annihilation
+%%%%
+# dat/mons/gloorx-vloq.yaml
+gloorx vloq
+
+Gloorx Vloq
+%%%%
+# dat/mons/glowing-orange-brain.yaml
+glowing orange brain
+
+glowing orange brain
+%%%%
+# dat/mons/glowing-shapeshifter.yaml
+glowing shapeshifter
+
+glowing shapeshifter
+%%%%
+# dat/mons/glowmurk-ghast.yaml
+glowmurk ghast
+
+glowmurk ghast
+%%%%
+# dat/mons/gnoll-bouda.yaml
+gnoll bouda
+
+gnoll bouda
+%%%%
+# dat/mons/gnoll-sergeant.yaml
+gnoll sergeant
+
+gnoll sergeant
+%%%%
+# dat/mons/gnoll.yaml
+gnoll
+
+gnoll
+%%%%
+# dat/mons/goblin-rider.yaml
+goblin rider
+
+goblin rider
+%%%%
+# dat/mons/goblin.yaml
+goblin
+
+goblin
+%%%%
+# dat/mons/god-wrath-avatar.yaml
+god wrath avatar
+
+god wrath avatar
+%%%%
+# dat/mons/goji.yaml
+goji
+
+Goji
+%%%%
+# dat/mons/golden-dragon.yaml
+golden dragon
+
+golden dragon
+%%%%
+# dat/mons/golden-eye.yaml
+golden eye
+
+golden eye
+%%%%
+# dat/mons/golem.yaml
+golem
+
+golem
+%%%%
+# dat/mons/goliath-frog.yaml
+goliath frog
+
+goliath frog
+%%%%
+# dat/mons/great-orb-of-eyes.yaml
+great orb of eyes
+
+great orb of eyes
+%%%%
+# dat/mons/green-death.yaml
+green death
+
+green death
+%%%%
+# dat/mons/green-draconian.yaml
+green draconian
+
+green draconian
+%%%%
+# dat/mons/grey-draconian.yaml
+grey draconian
+
+grey draconian
+%%%%
+# dat/mons/grinder.yaml
+grinder
+
+Grinder
+%%%%
+# dat/mons/grum.yaml
+grum
+
+Grum
+%%%%
+# dat/mons/grunn.yaml
+grunn
+
+Grunn
+%%%%
+# dat/mons/guardian-mummy.yaml
+guardian mummy
+
+guardian mummy
+%%%%
+# dat/mons/guardian-serpent.yaml
+guardian serpent
+
+guardian serpent
+%%%%
+# dat/mons/guardian-sphinx.yaml
+guardian sphinx
+
+guardian sphinx
+%%%%
+# dat/mons/halazid-warlock.yaml
+halazid warlock
+
+halazid warlock
+%%%%
+# dat/mons/halfling.yaml
+halfling
+
+halfling
+%%%%
+# dat/mons/harold.yaml
+harold
+
+Harold
+%%%%
+# dat/mons/harpy.yaml
+harpy
+
+harpy
+%%%%
+# dat/mons/haunted-armour.yaml
+haunted armour
+
+haunted armour
+%%%%
+# dat/mons/headmaster.yaml
+head instructor
+
+Head Instructor
+%%%%
+# dat/mons/hell-hog.yaml
+hell hog
+
+hell hog
+%%%%
+# dat/mons/hell-hound.yaml
+hell hound
+
+hell hound
+%%%%
+# dat/mons/hell-knight.yaml
+hell knight
+
+hell knight
+%%%%
+# dat/mons/hell-lord.yaml
+hell lord
+
+hell lord
+%%%%
+# dat/mons/hell-rat.yaml
+hell rat
+
+hell rat
+%%%%
+# dat/mons/hell-sentinel.yaml
+hell sentinel
+
+Hell Sentinel
+%%%%
+# dat/mons/hellbinder.yaml
+hellbinder
+
+Hellbinder
+%%%%
+# dat/mons/hellephant.yaml
+hellephant
+
+hellephant
+%%%%
+# dat/mons/hellfire-mortar.yaml
+hellfire mortar
+
+hellfire mortar
+%%%%
+# dat/mons/hellion.yaml
+hellion
+
+hellion
+%%%%
+# dat/mons/hellwing.yaml
+hellwing
+
+hellwing
+%%%%
+# dat/mons/herald-of-the-abyss.yaml
+herald of the abyss
+
+herald of the Abyss
+%%%%
+# dat/mons/hippogriff.yaml
+hippogriff
+
+hippogriff
+%%%%
+# dat/mons/hoarfrost-cannon.yaml
+hoarfrost cannon
+
+hoarfrost cannon
+%%%%
+# dat/mons/hobgoblin.yaml
+hobgoblin
+
+hobgoblin
+%%%%
+# dat/mons/hog.yaml
+hog
+
+hog
+%%%%
+# dat/mons/holy-swine.yaml
+holy swine
+
+holy swine
+%%%%
+# dat/mons/hornet.yaml
+hornet
+
+hornet
+%%%%
+# dat/mons/hound.yaml
+hound
+
+hound
+%%%%
+# dat/mons/howler-monkey.yaml
+howler monkey
+
+howler monkey
+%%%%
+# dat/mons/human.yaml
+human
+
+human
+%%%%
+# dat/mons/hydra.yaml
+hydra
+
+hydra
+%%%%
+# dat/mons/hypnotail.yaml
+hypnotail
+
+hypnotail
+%%%%
+# dat/mons/ice-beast.yaml
+ice beast
+
+ice beast
+%%%%
+# dat/mons/ice-devil.yaml
+ice devil
+
+ice devil
+%%%%
+# dat/mons/ice-dragon.yaml
+ice dragon
+
+ice dragon
+%%%%
+# dat/mons/ice-fiend.yaml
+ice fiend
+
+Ice Fiend
+%%%%
+# dat/mons/ice-statue.yaml
+ice statue
+
+ice statue
+%%%%
+# dat/mons/ignacio.yaml
+ignacio
+
+Ignacio
+%%%%
+# dat/mons/iguana.yaml
+iguana
+
+iguana
+%%%%
+# dat/mons/ijyb.yaml
+ijyb
+
+Ijyb
+%%%%
+# dat/mons/ilsuiw.yaml
+ilsuiw
+
+Ilsuiw
+%%%%
+# dat/mons/imperial-myrmidon.yaml
+imperial myrmidon
+
+imperial myrmidon
+%%%%
+# dat/mons/inugami.yaml
+inugami
+
+inugami
+%%%%
+# dat/mons/iron-dragon.yaml
+iron dragon
+
+iron dragon
+%%%%
+# dat/mons/iron-elemental.yaml
+iron elemental
+
+iron elemental
+%%%%
+# dat/mons/iron-giant.yaml
+iron giant
+
+iron giant
+%%%%
+# dat/mons/iron-golem.yaml
+iron golem
+
+iron golem
+%%%%
+# dat/mons/iron-imp.yaml
+iron imp
+
+iron imp
+%%%%
+# dat/mons/iron-troll.yaml
+iron troll
+
+iron troll
+%%%%
+# dat/mons/ironbound-beastmaster.yaml
+ironbound beastmaster
+
+ironbound beastmaster
+%%%%
+# dat/mons/ironbound-convoker.yaml
+ironbound convoker
+
+ironbound convoker
+%%%%
+# dat/mons/ironbound-frostheart.yaml
+ironbound frostheart
+
+ironbound frostheart
+%%%%
+# dat/mons/ironbound-mechanist.yaml
+ironbound mechanist
+
+ironbound mechanist
+%%%%
+# dat/mons/ironbound-preserver.yaml
+ironbound preserver
+
+ironbound preserver
+%%%%
+# dat/mons/ironbound-thunderhulk.yaml
+ironbound thunderhulk
+
+ironbound thunderhulk
+%%%%
+# dat/mons/jackal.yaml
+jackal
+
+jackal
+%%%%
+# dat/mons/jade-crystal-air.yaml
+airy jade
+
+airy jade
+%%%%
+# dat/mons/jade-crystal-earth.yaml
+earthen jade
+
+earthen jade
+%%%%
+# dat/mons/jade-crystal-fire.yaml
+fiery jade
+
+fiery jade
+%%%%
+# dat/mons/jade-crystal-ice.yaml
+icy jade
+
+icy jade
+%%%%
+# dat/mons/jelly.yaml
+jelly
+
+jelly
+%%%%
+# dat/mons/jeremiah.yaml
+jeremiah
+
+Jeremiah
+%%%%
+# dat/mons/jessica.yaml
+jessica
+
+Jessica
+%%%%
+# dat/mons/jiangshi.yaml
+jiangshi
+
+jiangshi
+%%%%
+# dat/mons/jorgrun.yaml
+jorgrun
+
+Jorgrun
+%%%%
+# dat/mons/jorogumo.yaml
+jorogumo
+
+jorogumo
+%%%%
+# dat/mons/jory.yaml
+jory
+
+Jory
+%%%%
+# dat/mons/joseph.yaml
+joseph
+
+Joseph
+%%%%
+# dat/mons/josephina.yaml
+josephina
+
+Josephina
+%%%%
+# dat/mons/josephine.yaml
+josephine
+
+Josephine
+%%%%
+# dat/mons/juggernaut.yaml
+juggernaut
+
+juggernaut
+%%%%
+# dat/mons/jumping-spider.yaml
+jumping spider
+
+jumping spider
+%%%%
+# dat/mons/khufu.yaml
+khufu
+
+Khufu
+%%%%
+# dat/mons/killer-bee.yaml
+killer bee
+
+killer bee
+%%%%
+# dat/mons/killer-klown.yaml
+killer klown
+
+Killer Klown
+%%%%
+# dat/mons/kirke.yaml
+kirke
+
+Kirke
+%%%%
+# dat/mons/kobold-blastminer.yaml
+kobold blastminer
+
+kobold blastminer
+%%%%
+# dat/mons/kobold-brigand.yaml
+kobold brigand
+
+kobold brigand
+%%%%
+# dat/mons/kobold-demonologist.yaml
+kobold demonologist
+
+kobold demonologist
+%%%%
+# dat/mons/kobold-fleshcrafter.yaml
+kobold fleshcrafter
+
+kobold fleshcrafter
+%%%%
+# dat/mons/kobold-geomancer.yaml
+kobold geomancer
+
+kobold geomancer
+%%%%
+# dat/mons/kobold.yaml
+kobold
+
+kobold
+%%%%
+# dat/mons/komodo-dragon.yaml
+komodo dragon
+
+komodo dragon
+%%%%
+# dat/mons/kraken-tentacle-segment.yaml
+tentacle segment
+
+tentacle segment
+%%%%
+# dat/mons/kraken-tentacle.yaml
+tentacle
+
+tentacle
+%%%%
+# dat/mons/kraken.yaml
+kraken
+
+kraken
+%%%%
+# dat/mons/laughing-skull.yaml
+laughing skull
+
+laughing skull
+%%%%
+# dat/mons/lava-snake.yaml
+lava snake
+
+lava snake
+%%%%
+# dat/mons/lemure.yaml
+lemure
+
+lemure
+%%%%
+# dat/mons/lernaean-hydra.yaml
+lernaean hydra
+
+Lernaean hydra
+%%%%
+# dat/mons/lich.yaml
+lich
+
+lich
+%%%%
+# dat/mons/lightning-spire.yaml
+lightning spire
+
+lightning spire
+%%%%
+# dat/mons/lindwurm.yaml
+lindwurm
+
+lindwurm
+%%%%
+# dat/mons/living-spell.yaml
+living spell
+
+living spell
+%%%%
+# dat/mons/lodul.yaml
+lodul
+
+Lodul
+%%%%
+# dat/mons/lom-lobon.yaml
+lom lobon
+
+Lom Lobon
+%%%%
+# dat/mons/lost-soul.yaml
+lost soul
+
+lost soul
+%%%%
+# dat/mons/louise.yaml
+louise
+
+Louise
+%%%%
+# dat/mons/lurking-horror.yaml
+lurking horror
+
+lurking horror
+%%%%
+# dat/mons/maggie.yaml
+maggie
+
+Maggie
+%%%%
+# dat/mons/malarious-merfolk-avatar.yaml
+malarious merfolk avatar
+
+malarious merfolk avatar
+%%%%
+# dat/mons/mana-viper.yaml
+mana viper
+
+mana viper
+%%%%
+# dat/mons/mannequin.yaml
+mannequin
+
+mannequin
+%%%%
+# dat/mons/manticore.yaml
+manticore
+
+manticore
+%%%%
+# dat/mons/mara.yaml
+mara
+
+Mara
+%%%%
+# dat/mons/margery.yaml
+margery
+
+Margery
+%%%%
+# dat/mons/marrowcuda.yaml
+marrowcuda
+
+marrowcuda
+%%%%
+# dat/mons/martyred-shade.yaml
+martyred shade
+
+martyred shade
+%%%%
+# dat/mons/maurice.yaml
+maurice
+
+Maurice
+%%%%
+# dat/mons/meliai.yaml
+meliai
+
+meliai
+%%%%
+# dat/mons/menkaure.yaml
+menkaure
+
+Menkaure
+%%%%
+# dat/mons/mennas.yaml
+mennas
+
+Mennas
+%%%%
+# dat/mons/merfolk-aquamancer.yaml
+merfolk aquamancer
+
+merfolk aquamancer
+%%%%
+# dat/mons/merfolk-avatar.yaml
+merfolk avatar
+
+merfolk avatar
+%%%%
+# dat/mons/merfolk-impaler.yaml
+merfolk impaler
+
+merfolk impaler
+%%%%
+# dat/mons/merfolk-javelineer.yaml
+merfolk javelineer
+
+merfolk javelineer
+%%%%
+# dat/mons/merfolk-siren.yaml
+merfolk siren
+
+merfolk siren
+%%%%
+# dat/mons/merfolk.yaml
+merfolk
+
+merfolk
+%%%%
+# dat/mons/meteoran.yaml
+meteoran
+
+meteoran
+%%%%
+# dat/mons/minotaur.yaml
+minotaur
+
+minotaur
+%%%%
+# dat/mons/mlioglotl.yaml
+mlioglotl
+
+Mlioglotl
+%%%%
+# dat/mons/mnoleg.yaml
+mnoleg
+
+Mnoleg
+%%%%
+# dat/mons/molten-gargoyle.yaml
+molten gargoyle
+
+molten gargoyle
+%%%%
+# dat/mons/monarch-bomb.yaml
+monarch bomb
+
+monarch bomb
+%%%%
+# dat/mons/mongrel-wurm.yaml
+mongrel wurm
+
+mongrel wurm
+%%%%
+# dat/mons/moon-troll.yaml
+moon troll
+
+moon troll
+%%%%
+# dat/mons/morphogenic-ooze.yaml
+morphogenic ooze
+
+morphogenic ooze
+%%%%
+# dat/mons/moth-of-wrath.yaml
+moth of wrath
+
+moth of wrath
+%%%%
+# dat/mons/moth.yaml
+moth
+
+moth
+%%%%
+# dat/mons/mountainshell.yaml
+mountainshell
+
+mountainshell
+%%%%
+# dat/mons/mummy-priest.yaml
+mummy priest
+
+mummy priest
+%%%%
+# dat/mons/mummy.yaml
+mummy
+
+mummy
+%%%%
+# dat/mons/murray.yaml
+murray
+
+Murray
+%%%%
+# dat/mons/mutant-beast.yaml
+mutant beast
+
+mutant beast
+%%%%
+# dat/mons/naga-mage.yaml
+naga mage
+
+naga mage
+%%%%
+# dat/mons/naga-ritualist.yaml
+naga ritualist
+
+naga ritualist
+%%%%
+# dat/mons/naga-sharpshooter.yaml
+naga sharpshooter
+
+naga sharpshooter
+%%%%
+# dat/mons/naga-warrior.yaml
+naga warrior
+
+naga warrior
+%%%%
+# dat/mons/naga.yaml
+naga
+
+naga
+%%%%
+# dat/mons/nagaraja.yaml
+nagaraja
+
+nagaraja
+%%%%
+# dat/mons/nameless.yaml
+nameless horror
+
+nameless horror
+%%%%
+# dat/mons/nargun.yaml
+nargun
+
+nargun
+%%%%
+# dat/mons/nascent-plasmodium.yaml
+nascent plasmodium
+
+nascent plasmodium
+%%%%
+# dat/mons/natasha.yaml
+natasha
+
+Natasha
+%%%%
+# dat/mons/necromancer.yaml
+necromancer
+
+necromancer
+%%%%
+# dat/mons/necrophage.yaml
+necrophage
+
+necrophage
+%%%%
+# dat/mons/nekomata.yaml
+nekomata
+
+nekomata
+%%%%
+# dat/mons/nellie.yaml
+nellie
+
+Nellie
+%%%%
+# dat/mons/neqoxec.yaml
+neqoxec
+
+neqoxec
+%%%%
+# dat/mons/nergalle.yaml
+nergalle
+
+Nergalle
+%%%%
+# dat/mons/nessos.yaml
+nessos
+
+Nessos
+%%%%
+# dat/mons/nikola.yaml
+nikola
+
+Nikola
+%%%%
+# dat/mons/nobody.yaml
+nobody
+
+Nobody
+%%%%
+# dat/mons/norris.yaml
+norris
+
+Norris
+%%%%
+# dat/mons/oblivion-hound.yaml
+oblivion hound
+
+oblivion hound
+%%%%
+# dat/mons/obsidian-bat.yaml
+obsidian bat
+
+obsidian bat
+%%%%
+# dat/mons/obsidian-statue.yaml
+obsidian statue
+
+obsidian statue
+%%%%
+# dat/mons/occultist.yaml
+occultist
+
+occultist
+%%%%
+# dat/mons/octopode.yaml
+octopode
+
+octopode
+%%%%
+# dat/mons/ogre-mage.yaml
+ogre mage
+
+ogre mage
+%%%%
+# dat/mons/ogre.yaml
+ogre
+
+ogre
+%%%%
+# dat/mons/oklob-plant.yaml
+oklob plant
+
+oklob plant
+%%%%
+# dat/mons/oklob-sapling.yaml
+oklob sapling
+
+oklob sapling
+%%%%
+# dat/mons/oni-incarcerator.yaml
+oni incarcerator
+
+oni incarcerator
+%%%%
+# dat/mons/oni.yaml
+oni
+
+oni
+%%%%
+# dat/mons/ophan.yaml
+ophan
+
+ophan
+%%%%
+# dat/mons/orange-demon.yaml
+orange demon
+
+orange demon
+%%%%
+# dat/mons/orange-statue.yaml
+orange crystal statue
+
+orange crystal statue
+%%%%
+# dat/mons/orb-guardian.yaml
+orb guardian
+
+Orb Guardian
+%%%%
+# dat/mons/orb-of-destruction.yaml
+orb of destruction
+
+orb of destruction
+%%%%
+# dat/mons/orb-of-entropy.yaml
+orb of entropy
+
+orb of entropy
+%%%%
+# dat/mons/orb-of-fire.yaml
+orb of fire
+
+orb of fire
+%%%%
+# dat/mons/orb-of-winter.yaml
+orb of winter
+
+orb of winter
+%%%%
+# dat/mons/orb-spider.yaml
+orb spider
+
+orb spider
+%%%%
+# dat/mons/orc-apostle.yaml
+orc apostle
+
+orc apostle
+%%%%
+# dat/mons/orc-high-priest.yaml
+orc high priest
+
+orc high priest
+%%%%
+# dat/mons/orc-knight.yaml
+orc knight
+
+orc knight
+%%%%
+# dat/mons/orc-priest.yaml
+orc priest
+
+orc priest
+%%%%
+# dat/mons/orc-sorcerer.yaml
+orc sorcerer
+
+orc sorcerer
+%%%%
+# dat/mons/orc-warlord.yaml
+orc warlord
+
+orc warlord
+%%%%
+# dat/mons/orc-warrior.yaml
+orc warrior
+
+orc warrior
+%%%%
+# dat/mons/orc-wizard.yaml
+orc wizard
+
+orc wizard
+%%%%
+# dat/mons/orc.yaml
+orc
+
+orc
+%%%%
+# dat/mons/pale-draconian.yaml
+pale draconian
+
+pale draconian
+%%%%
+# dat/mons/pandemonium-lord.yaml
+pandemonium lord
+
+pandemonium lord
+%%%%
+# dat/mons/parghit.yaml
+parghit
+
+Parghit
+%%%%
+# dat/mons/pargi.yaml
+pargi
+
+Pargi
+%%%%
+# dat/mons/peacekeeper.yaml
+peacekeeper
+
+peacekeeper
+%%%%
+# dat/mons/pearl-dragon.yaml
+pearl dragon
+
+pearl dragon
+%%%%
+# dat/mons/petrified-flower.yaml
+petrified flower
+
+petrified flower
+%%%%
+# dat/mons/phalanx-beetle.yaml
+phalanx beetle
+
+phalanx beetle
+%%%%
+# dat/mons/phantasmal-warrior.yaml
+phantasmal warrior
+
+phantasmal warrior
+%%%%
+# dat/mons/phantom.yaml
+phantom
+
+phantom
+%%%%
+# dat/mons/pharaoh-ant.yaml
+pharaoh ant
+
+pharaoh ant
+%%%%
+# dat/mons/pikel.yaml
+pikel
+
+Pikel
+%%%%
+# dat/mons/pile-of-debris.yaml
+pile of debris
+
+pile of debris
+%%%%
+# dat/mons/pile-of-flesh.yaml
+pile of flesh
+
+pile of flesh
+%%%%
+# dat/mons/pillar-of-rime.yaml
+pillar of rime
+
+pillar of rime
+%%%%
+# dat/mons/pillar-of-salt.yaml
+pillar of salt
+
+pillar of salt
+%%%%
+# dat/mons/plant.yaml
+plant
+
+plant
+%%%%
+# dat/mons/platinum-paragon.yaml
+platinum paragon
+
+platinum paragon
+%%%%
+# dat/mons/player-ghost.yaml
+player ghost
+
+player ghost
+%%%%
+# dat/mons/player-illusion.yaml
+player illusion
+
+player illusion
+%%%%
+# dat/mons/player-shadow.yaml
+shadow
+
+shadow
+%%%%
+# dat/mons/player.yaml
+player
+
+player
+%%%%
+# dat/mons/polar-bear.yaml
+polar bear
+
+polar bear
+%%%%
+# dat/mons/poltergeist.yaml
+poltergeist
+
+poltergeist
+%%%%
+# dat/mons/polterguardian.yaml
+polterguardian
+
+polterguardian
+%%%%
+# dat/mons/polyphemus.yaml
+polyphemus
+
+Polyphemus
+%%%%
+# dat/mons/prince-ribbit.yaml
+prince ribbit
+
+Prince Ribbit
+%%%%
+# dat/mons/profane-servitor.yaml
+profane servitor
+
+profane servitor
+%%%%
+# dat/mons/program-bug.yaml
+program bug
+
+program bug
+%%%%
+# dat/mons/protean-progenitor.yaml
+protean progenitor
+
+protean progenitor
+%%%%
+# dat/mons/purple-draconian.yaml
+purple draconian
+
+purple draconian
+%%%%
+# dat/mons/putrid-mouth.yaml
+putrid mouth
+
+putrid mouth
+%%%%
+# dat/mons/queen-bee.yaml
+queen bee
+
+queen bee
+%%%%
+# dat/mons/quicksilver-dragon.yaml
+quicksilver dragon
+
+quicksilver dragon
+%%%%
+# dat/mons/quicksilver-elemental.yaml
+quicksilver elemental
+
+quicksilver elemental
+%%%%
+# dat/mons/quokka.yaml
+quokka
+
+quokka
+%%%%
+# dat/mons/radroach.yaml
+radroach
+
+radroach
+%%%%
+# dat/mons/ragged-hierophant.yaml
+ragged hierophant
+
+ragged hierophant
+%%%%
+# dat/mons/raiju.yaml
+raiju
+
+raiju
+%%%%
+# dat/mons/rakshasa.yaml
+rakshasa
+
+rakshasa
+%%%%
+# dat/mons/rat.yaml
+rat
+
+rat
+%%%%
+# dat/mons/raven.yaml
+raven
+
+raven
+%%%%
+# dat/mons/reaper.yaml
+reaper
+
+reaper
+%%%%
+# dat/mons/red-devil.yaml
+red devil
+
+red devil
+%%%%
+# dat/mons/red-draconian.yaml
+red draconian
+
+red draconian
+%%%%
+# dat/mons/redback.yaml
+redback
+
+redback
+%%%%
+# dat/mons/rending-blade.yaml
+rending blade
+
+rending blade
+%%%%
+# dat/mons/revenant-soulmonger.yaml
+revenant soulmonger
+
+revenant soulmonger
+%%%%
+# dat/mons/revenant.yaml
+revenant
+
+revenant
+%%%%
+# dat/mons/ribbon-worm.yaml
+ribbon worm
+
+ribbon worm
+%%%%
+# dat/mons/rime-drake.yaml
+rime drake
+
+rime drake
+%%%%
+# dat/mons/river-rat.yaml
+river rat
+
+river rat
+%%%%
+# dat/mons/roaming-sludgefish.yaml
+roaming sludgefish
+
+roaming sludgefish
+%%%%
+# dat/mons/robin.yaml
+robin
+
+Robin
+%%%%
+# dat/mons/rock-fish.yaml
+rock fish
+
+rock fish
+%%%%
+# dat/mons/rockslime.yaml
+rockslime
+
+rockslime
+%%%%
+# dat/mons/roxanne.yaml
+roxanne
+
+Roxanne
+%%%%
+# dat/mons/royal-jelly.yaml
+royal jelly
+
+Royal Jelly
+%%%%
+# dat/mons/royal-mummy.yaml
+royal mummy
+
+royal mummy
+%%%%
+# dat/mons/rupert.yaml
+rupert
+
+Rupert
+%%%%
+# dat/mons/rust-devil.yaml
+rust devil
+
+rust devil
+%%%%
+# dat/mons/rusted-inspector.yaml
+rusted inspector
+
+rusted inspector
+%%%%
+# dat/mons/sacred-lotus.yaml
+sacred lotus
+
+sacred lotus
+%%%%
+# dat/mons/saint-roka.yaml
+saint roka
+
+Saint Roka
+%%%%
+# dat/mons/salamander-mystic.yaml
+salamander mystic
+
+salamander mystic
+%%%%
+# dat/mons/salamander-tyrant.yaml
+salamander tyrant
+
+salamander tyrant
+%%%%
+# dat/mons/salamander.yaml
+salamander
+
+salamander
+%%%%
+# dat/mons/saltling.yaml
+saltling
+
+saltling
+%%%%
+# dat/mons/satyr.yaml
+satyr
+
+satyr
+%%%%
+# dat/mons/scorpion.yaml
+scorpion
+
+scorpion
+%%%%
+# dat/mons/scrapshell-chimera.yaml
+scrapshell chimera
+
+scrapshell chimera
+%%%%
+# dat/mons/screaming-refraction.yaml
+screaming refraction
+
+screaming refraction
+%%%%
+# dat/mons/scrub-nettle.yaml
+scrub nettle
+
+scrub nettle
+%%%%
+# dat/mons/sea-snake.yaml
+sea snake
+
+sea snake
+%%%%
+# dat/mons/searing-wretch.yaml
+searing wretch
+
+searing wretch
+%%%%
+# dat/mons/seismosaurus-egg.yaml
+seismosaurus egg
+
+seismosaurus egg
+%%%%
+# dat/mons/seismosaurus.yaml
+seismosaurus
+
+seismosaurus
+%%%%
+# dat/mons/sensed-easy.yaml
+easy sensed monster
+
+easy sensed monster
+%%%%
+# dat/mons/sensed-friendly.yaml
+friendly sensed monster
+
+friendly sensed monster
+%%%%
+# dat/mons/sensed-nasty.yaml
+nasty sensed monster
+
+nasty sensed monster
+%%%%
+# dat/mons/sensed-tough.yaml
+tough sensed monster
+
+tough sensed monster
+%%%%
+# dat/mons/sensed-trivial.yaml
+trivial sensed monster
+
+trivial sensed monster
+%%%%
+# dat/mons/sensed.yaml
+sensed monster
+
+sensed monster
+%%%%
+# dat/mons/seraph.yaml
+seraph
+
+seraph
+%%%%
+# dat/mons/serpent-of-hell-cocytus.yaml
+serpent of hell
+
+Serpent of Hell
+%%%%
+# dat/mons/servant-of-whispers.yaml
+servant of whispers
+
+servant of whispers
+%%%%
+# dat/mons/sewage-sovereign.yaml
+sewage sovereign
+
+sewage sovereign
+%%%%
+# dat/mons/shadow-demon.yaml
+shadow demon
+
+shadow demon
+%%%%
+# dat/mons/shadow-dragon.yaml
+shadow dragon
+
+shadow dragon
+%%%%
+# dat/mons/shadow-imp.yaml
+shadow imp
+
+shadow imp
+%%%%
+# dat/mons/shadow-prism.yaml
+shadow prism
+
+shadow prism
+%%%%
+# dat/mons/shadow-puppet.yaml
+shadow puppet
+
+shadow puppet
+%%%%
+# dat/mons/shadow-turret.yaml
+shadow turret
+
+shadow turret
+%%%%
+# dat/mons/shadow-wraith.yaml
+shadow wraith
+
+shadow wraith
+%%%%
+# dat/mons/shadowghast.yaml
+shadowghast
+
+shadowghast
+%%%%
+# dat/mons/shambling-mangrove.yaml
+shambling mangrove
+
+shambling mangrove
+%%%%
+# dat/mons/shapeshifter.yaml
+shapeshifter
+
+shapeshifter
+%%%%
+# dat/mons/shard-shrike.yaml
+shard shrike
+
+shard shrike
+%%%%
+# dat/mons/shining-eye.yaml
+shining eye
+
+shining eye
+%%%%
+# dat/mons/shock-serpent.yaml
+shock serpent
+
+shock serpent
+%%%%
+# dat/mons/shooting-star.yaml
+shooting star
+
+shooting star
+%%%%
+# dat/mons/sickly-merfolk-siren.yaml
+sickly merfolk siren
+
+sickly merfolk siren
+%%%%
+# dat/mons/sigmund.yaml
+sigmund
+
+Sigmund
+%%%%
+# dat/mons/silent-spectre.yaml
+silent spectre
+
+silent spectre
+%%%%
+# dat/mons/simulacrum.yaml
+simulacrum
+
+simulacrum
+%%%%
+# dat/mons/sin-beast.yaml
+sin beast
+
+sin beast
+%%%%
+# dat/mons/sixfirhy.yaml
+sixfirhy
+
+sixfirhy
+%%%%
+# dat/mons/skeletal-warrior.yaml
+skeletal warrior
+
+skeletal warrior
+%%%%
+# dat/mons/sky-beast.yaml
+sky beast
+
+sky beast
+%%%%
+# dat/mons/skyshark.yaml
+skyshark
+
+skyshark
+%%%%
+# dat/mons/sleepcap.yaml
+sleepcap
+
+sleepcap
+%%%%
+# dat/mons/slime-creature.yaml
+slime creature
+
+slime creature
+%%%%
+# dat/mons/slymdra.yaml
+slymdra
+
+slymdra
+%%%%
+# dat/mons/smoke-demon.yaml
+smoke demon
+
+smoke demon
+%%%%
+# dat/mons/snake.yaml
+snake
+
+snake
+%%%%
+# dat/mons/snaplasher-vine-segment.yaml
+snaplasher vine segment
+
+snaplasher vine segment
+%%%%
+# dat/mons/snaplasher-vine.yaml
+snaplasher vine
+
+snaplasher vine
+%%%%
+# dat/mons/snapping-turtle.yaml
+snapping turtle
+
+snapping turtle
+%%%%
+# dat/mons/snorg.yaml
+snorg
+
+Snorg
+%%%%
+# dat/mons/sojobo.yaml
+sojobo
+
+Sojobo
+%%%%
+# dat/mons/solar-ember.yaml
+solar ember
+
+solar ember
+%%%%
+# dat/mons/sonja.yaml
+sonja
+
+Sonja
+%%%%
+# dat/mons/soul-eater.yaml
+soul eater
+
+soul eater
+%%%%
+# dat/mons/soul-wisp.yaml
+soul wisp
+
+soul wisp
+%%%%
+# dat/mons/spark-wasp.yaml
+spark wasp
+
+spark wasp
+%%%%
+# dat/mons/spatial-maelstrom.yaml
+spatial maelstrom
+
+spatial maelstrom
+%%%%
+# dat/mons/spatial-vortex.yaml
+spatial vortex
+
+spatial vortex
+%%%%
+# dat/mons/spectator.yaml
+spectator
+
+spectator
+%%%%
+# dat/mons/spectral-thing.yaml
+spectral thing
+
+spectral thing
+%%%%
+# dat/mons/spectral-weapon.yaml
+spectral weapon
+
+spectral weapon
+%%%%
+# dat/mons/spellspark-servitor.yaml
+spellspark servitor
+
+spellspark servitor
+%%%%
+# dat/mons/sphinx-marauder.yaml
+sphinx marauder
+
+sphinx marauder
+%%%%
+# dat/mons/sphinx.yaml
+sphinx
+
+sphinx
+%%%%
+# dat/mons/spider.yaml
+spider
+
+spider
+%%%%
+# dat/mons/splinterfrost-barricade.yaml
+splinterfrost barricade
+
+splinterfrost barricade
+%%%%
+# dat/mons/spriggan-air-mage.yaml
+spriggan air mage
+
+spriggan air mage
+%%%%
+# dat/mons/spriggan-berserker.yaml
+spriggan berserker
+
+spriggan berserker
+%%%%
+# dat/mons/spriggan-defender.yaml
+spriggan defender
+
+spriggan defender
+%%%%
+# dat/mons/spriggan-druid.yaml
+spriggan druid
+
+spriggan druid
+%%%%
+# dat/mons/spriggan-rider.yaml
+spriggan rider
+
+spriggan rider
+%%%%
+# dat/mons/spriggan.yaml
+spriggan
+
+spriggan
+%%%%
+# dat/mons/sprozz.yaml
+sprozz
+
+Sprozz
+%%%%
+# dat/mons/stack-of-scrap.yaml
+stack of scrap
+
+stack of scrap
+%%%%
+# dat/mons/star-jelly.yaml
+star jelly
+
+star jelly
+%%%%
+# dat/mons/starcursed-mass.yaml
+starcursed mass
+
+starcursed mass
+%%%%
+# dat/mons/starflower.yaml
+starflower
+
+starflower
+%%%%
+# dat/mons/starspawn-tentacle-segment.yaml
+starspawn tentacle segment
+
+starspawn tentacle segment
+%%%%
+# dat/mons/starspawn-tentacle.yaml
+starspawn tentacle
+
+starspawn tentacle
+%%%%
+# dat/mons/statue.yaml
+statue
+
+statue
+%%%%
+# dat/mons/steam-dragon.yaml
+steam dragon
+
+steam dragon
+%%%%
+# dat/mons/steelbarb-worm.yaml
+steelbarb worm
+
+steelbarb worm
+%%%%
+# dat/mons/stoker.yaml
+stoker
+
+stoker
+%%%%
+# dat/mons/stone-giant.yaml
+stone giant
+
+stone giant
+%%%%
+# dat/mons/storm-dragon.yaml
+storm dragon
+
+storm dragon
+%%%%
+# dat/mons/strange-machine.yaml
+strange machine
+
+strange machine
+%%%%
+# dat/mons/sun-demon.yaml
+sun demon
+
+sun demon
+%%%%
+# dat/mons/sun-moth.yaml
+sun moth
+
+sun moth
+%%%%
+# dat/mons/swamp-dragon.yaml
+swamp dragon
+
+swamp dragon
+%%%%
+# dat/mons/swamp-drake.yaml
+swamp drake
+
+swamp drake
+%%%%
+# dat/mons/swamp-worm.yaml
+swamp worm
+
+swamp worm
+%%%%
+# dat/mons/tainted-leviathan.yaml
+tainted leviathan
+
+tainted leviathan
+%%%%
+# dat/mons/tarantella.yaml
+tarantella
+
+tarantella
+%%%%
+# dat/mons/telencephalon.yaml
+telencephalon
+
+telencephalon
+%%%%
+# dat/mons/tengu-conjurer.yaml
+tengu conjurer
+
+tengu conjurer
+%%%%
+# dat/mons/tengu-reaver.yaml
+tengu reaver
+
+tengu reaver
+%%%%
+# dat/mons/tengu-warrior.yaml
+tengu warrior
+
+tengu warrior
+%%%%
+# dat/mons/tengu.yaml
+tengu
+
+tengu
+%%%%
+# dat/mons/tentacled-monstrosity.yaml
+tentacled monstrosity
+
+tentacled monstrosity
+%%%%
+# dat/mons/tentacled-starspawn.yaml
+tentacled starspawn
+
+tentacled starspawn
+%%%%
+# dat/mons/terence.yaml
+terence
+
+Terence
+%%%%
+# dat/mons/thermic-dynamo.yaml
+thermic dynamo
+
+thermic dynamo
+%%%%
+# dat/mons/thorn-hunter.yaml
+thorn hunter
+
+thorn hunter
+%%%%
+# dat/mons/thrashing-horror.yaml
+thrashing horror
+
+thrashing horror
+%%%%
+# dat/mons/tiamat.yaml
+tiamat
+
+Tiamat
+%%%%
+# dat/mons/titan.yaml
+titan
+
+titan
+%%%%
+# dat/mons/toadstool.yaml
+toadstool
+
+toadstool
+%%%%
+# dat/mons/toenail-golem.yaml
+toenail golem
+
+toenail golem
+%%%%
+# dat/mons/tormentor.yaml
+tormentor
+
+tormentor
+%%%%
+# dat/mons/torpor-snail.yaml
+torpor snail
+
+torpor snail
+%%%%
+# dat/mons/training-dummy.yaml
+training dummy
+
+training dummy
+%%%%
+# dat/mons/troll.yaml
+troll
+
+troll
+%%%%
+# dat/mons/twister.yaml
+twister
+
+twister
+%%%%
+# dat/mons/two-headed-ogre.yaml
+two-headed ogre
+
+two-headed ogre
+%%%%
+# dat/mons/tyrant-leech.yaml
+tyrant leech
+
+tyrant leech
+%%%%
+# dat/mons/tzitzimitl.yaml
+tzitzimitl
+
+Tzitzimitl
+%%%%
+# dat/mons/ufetubus.yaml
+ufetubus
+
+ufetubus
+%%%%
+# dat/mons/ugly-thing.yaml
+ugly thing
+
+ugly thing
+%%%%
+# dat/mons/undertaker.yaml
+undertaker
+
+undertaker
+%%%%
+# dat/mons/undying-armoury.yaml
+undying armoury
+
+undying armoury
+%%%%
+# dat/mons/unseen-horror.yaml
+unseen horror
+
+unseen horror
+%%%%
+# dat/mons/urug.yaml
+urug
+
+Urug
+%%%%
+# dat/mons/ushabti.yaml
+ushabti
+
+ushabti
+%%%%
+# dat/mons/vampire-bat.yaml
+vampire bat
+
+vampire bat
+%%%%
+# dat/mons/vampire-bloodprince.yaml
+vampire bloodprince
+
+vampire bloodprince
+%%%%
+# dat/mons/vampire-knight.yaml
+vampire knight
+
+vampire knight
+%%%%
+# dat/mons/vampire-mage.yaml
+vampire mage
+
+vampire mage
+%%%%
+# dat/mons/vampire-mosquito.yaml
+vampire mosquito
+
+vampire mosquito
+%%%%
+# dat/mons/vampire.yaml
+vampire
+
+vampire
+%%%%
+# dat/mons/vashnia.yaml
+vashnia
+
+Vashnia
+%%%%
+# dat/mons/vault-guard.yaml
+vault guard
+
+vault guard
+%%%%
+# dat/mons/vault-sentinel.yaml
+vault sentinel
+
+vault sentinel
+%%%%
+# dat/mons/vault-warden.yaml
+vault warden
+
+vault warden
+%%%%
+# dat/mons/very-ugly-thing.yaml
+very ugly thing
+
+very ugly thing
+%%%%
+# dat/mons/vine-stalker.yaml
+vine stalker
+
+vine stalker
+%%%%
+# dat/mons/void-ooze.yaml
+void ooze
+
+void ooze
+%%%%
+# dat/mons/vv.yaml
+vv
+
+Vv
+%%%%
+# dat/mons/walking-alembic.yaml
+walking alembic
+
+walking alembic
+%%%%
+# dat/mons/walking-tome.yaml
+walking tome
+
+walking tome
+%%%%
+# dat/mons/wandering-mushroom.yaml
+wandering mushroom
+
+wandering mushroom
+%%%%
+# dat/mons/war-gargoyle.yaml
+war gargoyle
+
+war gargoyle
+%%%%
+# dat/mons/warg.yaml
+warg
+
+warg
+%%%%
+# dat/mons/water-elemental.yaml
+water elemental
+
+water elemental
+%%%%
+# dat/mons/water-moccasin.yaml
+water moccasin
+
+water moccasin
+%%%%
+# dat/mons/water-nymph.yaml
+water nymph
+
+water nymph
+%%%%
+# dat/mons/weeping-skull.yaml
+weeping skull
+
+weeping skull
+%%%%
+# dat/mons/wendigo.yaml
+wendigo
+
+wendigo
+%%%%
+# dat/mons/white-draconian.yaml
+white draconian
+
+white draconian
+%%%%
+# dat/mons/white-imp.yaml
+white imp
+
+white imp
+%%%%
+# dat/mons/wight.yaml
+wight
+
+wight
+%%%%
+# dat/mons/wiglaf.yaml
+wiglaf
+
+Wiglaf
+%%%%
+# dat/mons/will-o-the-wisp.yaml
+will-o-the-wisp
+
+will-o-the-wisp
+%%%%
+# dat/mons/wind-drake.yaml
+wind drake
+
+wind drake
+%%%%
+# dat/mons/withered-plant.yaml
+withered plant
+
+withered plant
+%%%%
+# dat/mons/wolf-spider.yaml
+wolf spider
+
+wolf spider
+%%%%
+# dat/mons/wolf.yaml
+wolf
+
+wolf
+%%%%
+# dat/mons/worldbinder.yaml
+worldbinder
+
+worldbinder
+%%%%
+# dat/mons/wraith.yaml
+wraith
+
+wraith
+%%%%
+# dat/mons/wretched-star.yaml
+wretched star
+
+wretched star
+%%%%
+# dat/mons/wyrmhole.yaml
+wyrmhole
+
+wyrmhole
+%%%%
+# dat/mons/wyvern.yaml
+wyvern
+
+wyvern
+%%%%
+# dat/mons/xakkrixis.yaml
+xak'krixis
+
+Xak'krixis
+%%%%
+# dat/mons/xtahua.yaml
+xtahua
+
+Xtahua
+%%%%
+# dat/mons/yak.yaml
+yak
+
+yak
+%%%%
+# dat/mons/yaktaur-captain.yaml
+yaktaur captain
+
+yaktaur captain
+%%%%
+# dat/mons/yaktaur.yaml
+yaktaur
+
+yaktaur
+%%%%
+# dat/mons/yellow-draconian.yaml
+yellow draconian
+
+yellow draconian
+%%%%
+# dat/mons/ynoxinul.yaml
+ynoxinul
+
+ynoxinul
+%%%%
+# dat/mons/zenata.yaml
+zenata
+
+Zenata
+%%%%
+# dat/mons/zombie.yaml
+zombie
+
+zombie
+%%%%
+# dat/mons/zykzyl.yaml
+zykzyl
+
+zykzyl
+%%%%
