@@ -2111,3 +2111,303 @@ You can read descriptions of your current spells (<w>{0}</w>), skills (<w>{1}?</
 
 You can read descriptions of your current spells (<w>{0}</w>), skills (<w>{1}?</w>) and abilities (<w>{2}!</w>).
 %%%%
+# src: hiscores.cc oneline
+{0} blasted by {1:noun} ({2})
+
+{0} blasted by {1:noun} ({2})
+%%%%
+# src: hiscores.cc
+Blasted by {0:noun}
+
+Blasted by {0:noun}
+%%%%
+# src: hiscores.cc oneline
+{0} shot by {1:noun} ({2})
+
+{0} shot by {1:noun} ({2})
+%%%%
+# src: hiscores.cc
+Shot by {0:noun}
+
+Shot by {0:noun}
+%%%%
+# src: hiscores.cc oneline
+{0} hit from afar by {1:noun} ({2})
+
+{0} hit from afar by {1:noun} ({2})
+%%%%
+# src: hiscores.cc
+Hit from afar by {0:noun}
+
+Hit from afar by {0:noun}
+%%%%
+# src: hiscores.cc oneline
+{0} killed from afar by {1:noun} ({2})
+
+{0} killed from afar by {1:noun} ({2})
+%%%%
+# src: hiscores.cc
+Killed from afar by {0:noun}
+
+Killed from afar by {0:noun}
+%%%%
+# src: hiscores.cc oneline
+{0} headbutted by {1:noun} ({2})
+
+{0} headbutted by {1:noun} ({2})
+%%%%
+# src: hiscores.cc
+Headbutted by {0:noun}
+
+Headbutted by {0:noun}
+%%%%
+# src: hiscores.cc oneline
+{0} rolled over by {1:noun} ({2})
+
+{0} rolled over by {1:noun} ({2})
+%%%%
+# src: hiscores.cc
+Rolled over by {0:noun}
+
+Rolled over by {0:noun}
+%%%%
+# src: hiscores.cc oneline
+{0} incinerated by {1:noun} ({2})
+
+{0} incinerated by {1:noun} ({2})
+%%%%
+# src: hiscores.cc
+Incinerated by {0:noun}
+
+Incinerated by {0:noun}
+%%%%
+# src: hiscores.cc oneline
+{0} disjoined by {1:noun} ({2})
+
+{0} disjoined by {1:noun} ({2})
+%%%%
+# src: hiscores.cc
+Disjoined by {0:noun}
+
+Disjoined by {0:noun}
+%%%%
+# src: hiscores.cc oneline
+{0} frozen to death by {1:noun} ({2})
+
+{0} frozen to death by {1:noun} ({2})
+%%%%
+# src: hiscores.cc
+Frozen to death by {0:noun}
+
+Frozen to death by {0:noun}
+%%%%
+# src: hiscores.cc oneline
+{0} drowned by {1:noun} ({2})
+
+{0} drowned by {1:noun} ({2})
+%%%%
+# src: hiscores.cc
+Drowned by {0:noun}
+
+Drowned by {0:noun}
+%%%%
+# src: hiscores.cc oneline
+{0} blown up by {1:noun} ({2})
+
+{0} blown up by {1:noun} ({2})
+%%%%
+# src: hiscores.cc
+Blown up by {0:noun}
+
+Blown up by {0:noun}
+%%%%
+# src: hiscores.cc oneline
+{0} thrown by {1:noun} ({2})
+
+{0} thrown by {1:noun} ({2})
+%%%%
+# src: hiscores.cc
+Thrown by {0:noun}
+
+Thrown by {0:noun}
+%%%%
+# src: hiscores.cc oneline
+{0} constricted to death by {1:noun} ({2})
+
+{0} constricted to death by {1:noun} ({2})
+%%%%
+# src: hiscores.cc
+Constricted to death by {0:noun}
+
+Constricted to death by {0:noun}
+%%%%
+# src: hiscores.cc oneline
+{0} splashed by {1:noun} ({2})
+
+{0} splashed by {1:noun} ({2})
+%%%%
+# src: hiscores.cc
+Splashed by {0:noun}
+
+Splashed by {0:noun}
+%%%%
+# src: hiscores.cc oneline
+{0} mangled by {1:noun} ({2})
+
+{0} mangled by {1:noun} ({2})
+%%%%
+# src: hiscores.cc
+Mangled by {0:noun}
+
+Mangled by {0:noun}
+%%%%
+# src: hiscores.cc oneline
+{0} demolished by {1:noun} ({2})
+
+{0} demolished by {1:noun} ({2})
+%%%%
+# src: hiscores.cc
+Demolished by {0:noun}
+
+Demolished by {0:noun}
+%%%%
+# src: hiscores.cc oneline
+{0} annihilated by {1:noun} ({2})
+
+{0} annihilated by {1:noun} ({2})
+%%%%
+# src: hiscores.cc
+Annihilated by {0:noun}
+
+Annihilated by {0:noun}
+%%%%
+# src: hiscores.cc
+{0} frozen to death ({1})
+
+{0} frozen to death ({1})
+%%%%
+# src: hiscores.cc
+Frozen to death
+
+Frozen to death
+%%%%
+# src: hiscores.cc
+{0} starved to death ({1})
+
+{0} starved to death ({1})
+%%%%
+# src: hiscores.cc
+Starved to death
+
+Starved to death
+%%%%
+# src: hiscores.cc
+{0} burnt to a crisp ({1})
+
+{0} burnt to a crisp ({1})
+%%%%
+# src: hiscores.cc
+Burnt to a crisp
+
+Burnt to a crisp
+%%%%
+# src: hiscores.cc
+{0} drained of all life ({1})
+
+{0} drained of all life ({1})
+%%%%
+# src: hiscores.cc
+Drained of all life
+
+Drained of all life
+%%%%
+# src: hiscores.cc
+{0} got out of the dungeon alive
+
+{0} got out of the dungeon alive
+%%%%
+# src: hiscores.cc
+Got out of the dungeon alive
+
+Got out of the dungeon alive
+%%%%
+# src: hiscores.cc
+{0} got out of the dungeon
+
+{0} got out of the dungeon
+%%%%
+# src: hiscores.cc
+Got out of the dungeon
+
+Got out of the dungeon
+%%%%
+# src: hiscores.cc
+{0} safely got out of the dungeon
+
+{0} safely got out of the dungeon
+%%%%
+# src: hiscores.cc
+Safely got out of the dungeon
+
+Safely got out of the dungeon
+%%%%
+# src: hiscores.cc
+{0} quit the game ({1})
+
+{0} quit the game ({1})
+%%%%
+# src: hiscores.cc
+Quit the game
+
+Quit the game
+%%%%
+# src: hiscores.cc
+{0} splashed with acid ({1})
+
+{0} splashed with acid ({1})
+%%%%
+# src: hiscores.cc
+Splashed with acid
+
+Splashed with acid
+%%%%
+# src: hiscores.cc
+{0} turned to ash by lava ({1})
+
+{0} turned to ash by lava ({1})
+%%%%
+# src: hiscores.cc
+Turned to ash by lava
+
+Turned to ash by lava
+%%%%
+# src: hiscores.cc
+{0} took a swim in molten lava ({1})
+
+{0} took a swim in molten lava ({1})
+%%%%
+# src: hiscores.cc
+Took a swim in molten lava
+
+Took a swim in molten lava
+%%%%
+# src: hiscores.cc
+{0} forgot to breathe ({1})
+
+{0} forgot to breathe ({1})
+%%%%
+# src: hiscores.cc
+Forgot to breathe
+
+Forgot to breathe
+%%%%
+# src: hiscores.cc
+{0} blew themself up ({1})
+
+{0} blew themself up ({1})
+%%%%
+# src: hiscores.cc
+Blew themself up
+
+Blew themself up
+%%%%

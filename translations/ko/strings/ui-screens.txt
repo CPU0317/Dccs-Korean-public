@@ -2009,3 +2009,243 @@ You can read descriptions of your current spells (<w>{0}</w>), skills (<w>{1}?</
 
 지금 가진 주문(<w>{0}</w>), 기술(<w>{1}?</w>), 능력(<w>{2}!</w>)의 설명을 읽을 수 있다.
 %%%%
+{0} blasted by {1:noun} ({2})
+
+{0} {2}에서 {1}에게 마법으로 죽음
+%%%%
+Blasted by {0:noun}
+
+{0}에게 마법으로 죽음
+%%%%
+{0} shot by {1:noun} ({2})
+
+{0} {2}에서 {1}의 사격에 죽음
+%%%%
+Shot by {0:noun}
+
+{0}의 사격에 죽음
+%%%%
+{0} hit from afar by {1:noun} ({2})
+
+{0} {2}에서 {1}의 원거리 공격에 죽음
+%%%%
+Hit from afar by {0:noun}
+
+{0}의 원거리 공격에 죽음
+%%%%
+{0} killed from afar by {1:noun} ({2})
+
+{0} {2}에서 {1}의 원거리 공격에 죽음
+%%%%
+Killed from afar by {0:noun}
+
+{0}의 원거리 공격에 죽음
+%%%%
+{0} headbutted by {1:noun} ({2})
+
+{0} {2}에서 {1}의 박치기에 죽음
+%%%%
+Headbutted by {0:noun}
+
+{0}의 박치기에 죽음
+%%%%
+{0} rolled over by {1:noun} ({2})
+
+{0} {2}에서 {1}에게 깔려 죽음
+%%%%
+Rolled over by {0:noun}
+
+{0}에게 깔려 죽음
+%%%%
+{0} incinerated by {1:noun} ({2})
+
+{0} {2}에서 {1}에게 불타 죽음
+%%%%
+Incinerated by {0:noun}
+
+{0}에게 불타 죽음
+%%%%
+{0} disjoined by {1:noun} ({2})
+
+{0} {2}에서 {1}에게 분해되어 죽음
+%%%%
+Disjoined by {0:noun}
+
+{0}에게 분해되어 죽음
+%%%%
+{0} frozen to death by {1:noun} ({2})
+
+{0} {2}에서 {1}에게 얼어 죽음
+%%%%
+Frozen to death by {0:noun}
+
+{0}에게 얼어 죽음
+%%%%
+{0} drowned by {1:noun} ({2})
+
+{0} {2}에서 {1}에게 익사함
+%%%%
+Drowned by {0:noun}
+
+{0}에게 익사함
+%%%%
+{0} blown up by {1:noun} ({2})
+
+{0} {2}에서 {1}에게 폭파되어 죽음
+%%%%
+Blown up by {0:noun}
+
+{0}에게 폭파되어 죽음
+%%%%
+{0} thrown by {1:noun} ({2})
+
+{0} {2}에서 {1}에게 내던져져 죽음
+%%%%
+Thrown by {0:noun}
+
+{0}에게 내던져져 죽음
+%%%%
+{0} constricted to death by {1:noun} ({2})
+
+{0} {2}에서 {1}에게 조여 죽음
+%%%%
+Constricted to death by {0:noun}
+
+{0}에게 조여 죽음
+%%%%
+{0} splashed by {1:noun} ({2})
+
+{0} {2}에서 {1}의 산에 맞아 죽음
+%%%%
+Splashed by {0:noun}
+
+{0}의 산에 맞아 죽음
+%%%%
+{0} mangled by {1:noun} ({2})
+
+{0} {2}에서 {1}에게 난도질당함
+%%%%
+Mangled by {0:noun}
+
+{0}에게 난도질당함
+%%%%
+{0} demolished by {1:noun} ({2})
+
+{0} {2}에서 {1}에게 박살 남
+%%%%
+Demolished by {0:noun}
+
+{0}에게 박살 남
+%%%%
+{0} annihilated by {1:noun} ({2})
+
+{0} {2}에서 {1}에게 소멸당함
+%%%%
+Annihilated by {0:noun}
+
+{0}에게 소멸당함
+%%%%
+{0} frozen to death ({1})
+
+{0} {1}에서 얼어 죽음
+%%%%
+Frozen to death
+
+얼어 죽음
+%%%%
+{0} starved to death ({1})
+
+{0} {1}에서 굶어 죽음
+%%%%
+Starved to death
+
+굶어 죽음
+%%%%
+{0} burnt to a crisp ({1})
+
+{0} {1}에서 바싹 타 죽음
+%%%%
+Burnt to a crisp
+
+바싹 타 죽음
+%%%%
+{0} drained of all life ({1})
+
+{0} {1}에서 생명을 모두 빼앗김
+%%%%
+Drained of all life
+
+생명을 모두 빼앗김
+%%%%
+{0} got out of the dungeon alive
+
+{0} 살아서 던전을 빠져나옴
+%%%%
+Got out of the dungeon alive
+
+살아서 던전을 빠져나옴
+%%%%
+{0} got out of the dungeon
+
+{0} 던전을 빠져나옴
+%%%%
+Got out of the dungeon
+
+던전을 빠져나옴
+%%%%
+{0} safely got out of the dungeon
+
+{0} 무사히 던전을 빠져나옴
+%%%%
+Safely got out of the dungeon
+
+무사히 던전을 빠져나옴
+%%%%
+{0} quit the game ({1})
+
+{0} {1}에서 게임을 그만둠
+%%%%
+Quit the game
+
+게임을 그만둠
+%%%%
+{0} splashed with acid ({1})
+
+{0} {1}에서 산을 뒤집어씀
+%%%%
+Splashed with acid
+
+산을 뒤집어씀
+%%%%
+{0} turned to ash by lava ({1})
+
+{0} {1}에서 용암에 재가 됨
+%%%%
+Turned to ash by lava
+
+용암에 재가 됨
+%%%%
+{0} took a swim in molten lava ({1})
+
+{0} {1}에서 녹은 용암에 빠짐
+%%%%
+Took a swim in molten lava
+
+녹은 용암에 빠짐
+%%%%
+{0} forgot to breathe ({1})
+
+{0} {1}에서 숨 쉬는 걸 잊음
+%%%%
+Forgot to breathe
+
+숨 쉬는 걸 잊음
+%%%%
+{0} blew themself up ({1})
+
+{0} {1}에서 스스로 폭발함
+%%%%
+Blew themself up
+
+스스로 폭발함
+%%%%
