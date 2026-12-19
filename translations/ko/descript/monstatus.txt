@@ -1,0 +1,821 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/descript/monstatus.txt
+%%%%
+#ko-verified: 0.35.0
+ablaze with memories monstatus
+
+이 생물은 일시적으로 특정 주문을 시전할 수 있게 되었다. 충분히 다치면 다시 그 주문을 쓸 수 없게 된다.
+%%%%
+#ko-verified: 0.35.0
+about to teleport monstatus
+
+잠시 뒤 이 생물은 현재 층의 다른 곳으로 순간이동한다.
+%%%%
+#ko-verified: 0.35.0
+afflicted by rimeblight monstatus
+
+이 생물은 매 턴 AC를 무시하는 냉기 피해를 입으며, 이따금 얼음 폭발을 일으켜 근처의 아군에게 피해를 줄 수
+있다. 죽으면 근처의 다른 아군에게 서리병을 퍼뜨릴 수 있다.
+
+자연, 악마, 신성 속성 생물은 체력이 낮아지면 즉사하고 서리 기둥으로 바뀐다.
+%%%%
+#ko-verified: 0.35.0
+ally target monstatus
+
+당신의 아군 하나 이상이 이 생물을 노리고 있다.
+%%%%
+#ko-verified: 0.35.0
+anguished monstatus
+
+이 생물은 피해를 줄 때마다 준 피해만큼 자신도 피해를 입는다.
+%%%%
+#ko-verified: 0.35.0
+asleep monstatus
+
+이 생물은 움직이거나, 행동하거나, 막거나, 피할 수 없다. 적대적인 행동을 하면 깨어나지만, 이 생물에 대한
+근접 공격은 (다른 몬스터의 공격이라도) 피해가 늘어난다.
+
+[[high-tier stab monstatus]]
+%%%%
+#ko-verified: 0.35.0
+berserk monstatus
+
+이 생물은 체력이 50% 많고, 근접 공격 피해가 50% 늘며, 이동과 행동이 모두 50% 빨라진다. 이동과 공격 말고는
+아무 행동도 할 수 없다.
+
+광폭화가 끝나면 잠시 동안 느려지고 다시 광폭해질 수 없다.
+%%%%
+#ko-verified: 0.35.0
+blind monstatus
+
+이 생물은 제대로 보지 못한다. 명중률이 크게 떨어지고, 기회 공격을 할 수 없으며, 시전하는 주문이 이따금
+엉뚱한 곳을 겨냥할 수 있다.
+
+또한 비틀거리며 헤매다 결국 목표를 놓칠 수 있으며, 지능이 낮을수록 더 그렇다.
+
+[[low-tier stab monstatus]]
+%%%%
+#ko-verified: 0.35.0
+bound in place monstatus
+
+이 생물은 스스로 움직일 수 없지만, 공간 이동 마법을 쓰거나 다른 이에게 억지로 밀려날 수는 있다.
+%%%%
+#ko-verified: 0.35.0
+called by a tesseract monstatus
+
+이 몬스터는 평행 현실에서 불려 왔다. 죽여도 경험치를 얻지 못하며, 테서랙트가 파괴되는 즉시 원래 현실로
+되돌아간다.
+%%%%
+#ko-verified: 0.35.0
+catching its breath monstatus
+
+이 생물은 얼마 전 숨결 능력을 써서 잠시 동안 다시 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+catching his breath monstatus
+
+[[catching its breath monstatus]]
+%%%%
+#ko-verified: 0.35.0
+catching her breath monstatus
+
+[[catching its breath monstatus]]
+%%%%
+#ko-verified: 0.35.0
+catching their breath monstatus
+
+[[catching its breath monstatus]]
+%%%%
+#ko-verified: 0.35.0
+chanting recall monstatus
+
+이 생물은 소환의 말을 읊고 있다. 잠시 뒤 층 다른 곳에 있는 지능 있는 아군을 시전자 곁으로 불러들이지만,
+주문 시전을 막는 대부분의 효과로 방해할 수 있다.
+%%%%
+#ko-verified: 0.35.0
+charmed monstatus
+
+이 생물은 매혹되어 잠시 동안 당신을 위해 싸운다. 어떤 식으로든 해치려 하면 이 효과는 즉시 풀린다.
+%%%%
+#ko-verified: 0.35.0
+concentrated venom monstatus
+
+이 생물의 타고난 독이 강해져, 공격이나 숨결로 입히는 독이 취약한 대상을 느리게 하고 질식시킬 확률이 생겼다.
+%%%%
+#ko-verified: 0.35.0
+confused monstatus
+
+이 생물은 막거나 주문과 능력을 쓸 수 없고, 아무렇게나 비틀거리며 부딪힌 대상을 공격한다. 그 대상이 아군이든
+적이든, 때로는 자기 자신이라도.
+
+[[low-tier stab monstatus]]
+%%%%
+#ko-verified: 0.35.0
+contaminated monstatus
+
+이 생물은 변성 에너지에 오염되어, 그런 에너지를 세 번째로 받을 때마다 큰 피해를 입는다.
+%%%%
+#ko-verified: 0.35.0
+constricted by roots monstatus
+
+이 생물은 나무뿌리에 조여져 회피가 떨어지고 매 턴 약간의 피해를 입는다. 움직이지 못하게 될 수도 있지만,
+움직이려 할 때마다 이 효과를 완전히 끊을 확률이 있다.
+%%%%
+#ko-verified: 0.35.0
+constricted by zombie hands monstatus
+
+이 생물은 땅속 깊은 곳에서 붙잡는 시체들에게 조여져 회피가 떨어지고 매 턴 약간의 피해를 입는다. 움직이지
+못하게 될 수도 있지만, 움직이려 할 때마다 이 효과를 완전히 끊을 확률이 있다.
+%%%%
+#ko-verified: 0.35.0
+control wrested from you monstatus
+
+원래 아군이었던 이 생물은 다른 생물에게 매혹되어 그쪽 편이 되었다. 매혹의 근원을 죽이면 제정신을 되찾는다.
+%%%%
+#ko-verified: 0.35.0
+corroded monstatus
+
+이 생물의 AC가 8 줄었다.
+%%%%
+#ko-verified: 0.35.0
+covered in liquid flames monstatus
+
+이 생물은 끈적한 불에 뒤덮여 매 턴 AC를 무시하는 화염 피해를 입는다. 움직이면 불길이 떨어져 훨씬 빨리
+꺼지며, 물에 들어가면 완전히 꺼진다.
+%%%%
+#ko-verified: 0.35.0
+covered in magnetic dust monstatus
+
+이 생물은 공격을 피하거나 투명해질 수 없다. 죽으면 자화된 파편 구름을 남긴다.
+
+마그나볼트를 시전할 때마다 이 생물에게 전기 광선이 자동으로 발사된다.
+%%%%
+#ko-verified: 0.35.0
+covered in terrible wounds monstatus
+
+이 생물은 가죽 벗겨진 유령에게 환영의 상처를 입었다. 이 상처는 시간이 지나거나 그 유령이 파괴되면 사라진다.
+%%%%
+#ko-verified: 0.35.0
+covering ground quickly monstatus
+
+이 생물은 조금 더 빨리 움직인다.
+%%%%
+#ko-verified: 0.35.0
+covering ground slowly monstatus
+
+이 생물은 액화된 땅에 빠져 더 느리게 움직이며, 근접 공격의 25%를 헛친다.
+%%%%
+#ko-verified: 0.35.0
+crumbling away monstatus
+
+이 생물은 몇 턴 뒤 저절로 파괴된다.
+%%%%
+#ko-verified: 0.35.0
+cursed with the promise of agony monstatus
+
+이 생물은 저주에 걸려, 저주를 건 자가 다음에 근접 공격으로 맞히면 현재 체력의 절반을 잃는다.
+%%%%
+#ko-verified: 0.35.0
+dazed monstatus
+
+이 생물은 일시적으로 행동할 수 없지만, 적대적인 행동을 하면 즉시 정신을 차린다.
+%%%%
+#ko-verified: 0.35.0
+deflecting missiles monstatus
+
+이 생물은 물리적이든 마법이든 투사체를 피할 때 EV가 +24 된다.
+%%%%
+#ko-verified: 0.35.0
+diminished spells monstatus
+
+이 생물의 주문이 약해졌다. 피해가 줄고, 대상의 의지력을 꺾기 어려워지며, 이따금 다른 면에서도 약해진다.
+%%%%
+#ko-verified: 0.35.0
+divinely shielded monstatus
+
+이 생물은 신성한 방패의 보호를 받는다. 방패는 사라지기 전까지 막을 수 있는 공격 몇 번을 어김없이 막아 낸다.
+
+막힌 투사체는 모두 반사되며, 근접 공격자는 빛에 눈이 멀 수 있다.
+%%%%
+#ko-verified: 0.35.0
+dormant monstatus
+
+[[asleep monstatus]]
+%%%%
+#ko-verified: 0.35.0
+doubled in vigour monstatus
+
+이 몬스터의 현재 체력과 최대 체력이 일시적으로 두 배가 되었다.
+%%%%
+#ko-verified: 0.35.0
+empowered by the touch of Beogh monstatus
+
+이 생물은 당신에게 도전하도록 베오그에게 큰 힘을 받았다. 근접 공격과 원거리 공격 피해가 33% 늘고, 체력이
+늘었으며, 주문을 더 자주 시전한다. 또한 당신이 현재 층 어디로 달아나든 추적할 수 있다.
+
+도전이 끝나면 이 보너스를 잃는다.
+%%%%
+#ko-verified: 0.35.0
+encased in ice monstatus
+
+이 생물은 순식간에 얼어붙어 잠시 동안 이동 속도가 크게 줄었다.
+%%%%
+#ko-verified: 0.35.0
+entangled in a net monstatus
+
+이 생물은 그물에 걸려 회피가 크게 떨어지고 막을 수 없다. 움직이거나 공격하려 하면 대신 그물과 씨름하며,
+결국 그물을 망가뜨릴 수 있다. 주문 시전은 방해받지 않는다.
+
+[[low-tier stab monstatus]]
+%%%%
+#ko-verified: 0.35.0
+entangled in a web monstatus
+
+이 생물은 거미줄에 걸려 회피가 크게 떨어지고 막을 수 없다. 움직이거나 공격하려 하면 대신 거미줄과 씨름하며,
+결국 거미줄을 망가뜨릴 수 있다. 주문 시전은 방해받지 않는다.
+
+[[low-tier stab monstatus]]
+%%%%
+#ko-verified: 0.35.0
+exposed monstatus
+
+이 생물은 공격이 아닌 모든 출처(독 제외)에서 더 많은 피해를 받고, 공격이 아닌 투사체가 더 잘 맞으며,
+의지력이 약간 줄었다.
+%%%%
+#ko-verified: 0.35.0
+extremely poisoned monstatus
+
+이 생물은 매 턴 독 피해를 입으며, 더 이상 중독될 수 없다.
+%%%%
+#ko-verified: 0.35.0
+fast monstatus
+
+이 생물은 이동과 행동이 50% 빠르다.
+%%%%
+#ko-verified: 0.35.0
+feeble figment monstatus
+
+이 생물은 다른 생물의 연약한 복제품일 뿐이다. 체력이 66% 줄었고, 공격 피해가 33% 적으며, 주문이 크게
+약해졌다.
+%%%%
+#ko-verified: 0.35.0
+flame-wreathed monstatus
+
+이 생물은 이그니스의 불꽃으로 강화되었다. 근접 공격에 추가 화염 피해가 붙고, 33% 더 빨리 움직이며, AC와
+화염 저항이 늘었다.
+%%%%
+#ko-verified: 0.35.0
+fleeing monstatus
+
+이 생물은 겁에 질려 달아나며, 매 턴 공포의 근원에서 멀어지려 한다. 이동 말고는 단거리 순간이동처럼 도망에
+도움이 된다고 여기는 주문만 시전할 수 있다.
+
+직접 공격받거나 지형에 막혀 궁지에 몰리면 돌아서서 다시 싸운다.
+%%%%
+#ko-verified: 0.35.0
+fragile as glass monstatus
+
+이 생물은 모든 출처에서 50% 더 많은 피해를 받는다.
+%%%%
+#ko-verified: 0.35.0
+frenzied and wild monstatus
+
+이 생물은 근접 공격 피해가 50% 늘고, 이동과 공격이 모두 50% 빨라진다. 주문을 시전할 수 없으며, 매 턴 가장
+가까이 있는 다른 생물을 아군이든 적이든 먼저 공격한다.
+%%%%
+#ko-verified: 0.35.0
+fully charged monstatus
+
+이 생물은 주문을 시전하는 데 필요한 힘을 모두 모았다.
+%%%%
+#ko-verified: 0.35.0
+grapneled monstatus
+
+이 생물은 운동 갈고리에 맞았다. 갈고리를 쏜 자의 다음 근접 공격은 반드시 명중하며 피해가 약간 늘어난다.
+%%%%
+#ko-verified: 0.35.0
+heavily contaminated monstatus
+
+[[contaminated monstatus]]
+%%%%
+#ko-verified: 0.35.0
+heavily drained monstatus
+
+이 생물은 생명력을 심하게 흡수당해, 근접 공격 명중률과 주문 및 특수 공격 속성의 위력이 떨어지고 여러
+상태 이상에 더 취약해졌다.
+%%%%
+#ko-verified: 0.35.0
+idealised monstatus
+
+이 생물은 가장 완벽한 자신의 모습으로 빛나고 있다. 근접 공격 피해가 100% 늘고, AC가 추가로 오르며,
+주문을 훨씬 강력하게 시전한다.
+%%%%
+#ko-verified: 0.35.0
+incited by Gozag monstatus
+
+이 생물은 고자그 임 사고즈의 분노로 엄청난 속도와 힘을 받았다. 가속, 광폭화, 주문 강화 상태가 영구적이라,
+시간이 지나거나 마법으로 일부러 개입해도 풀리지 않는다.
+%%%%
+#ko-verified: 0.35.0
+indifferent monstatus
+
+이 생물은 적도 아군도 아니며, 마주치는 생물이라면 편을 가리지 않고 공격할 수 있다.
+%%%%
+#ko-verified: 0.35.0
+infested monstatus
+
+이 생물의 몸에 죽음 풍뎅이가 들끓고 있어, 죽으면 몸에서 풍뎅이가 나온다.
+%%%%
+#ko-verified: 0.35.0
+inner flame monstatus
+
+이 생물이 피해를 입을 때마다 잠시 발밑에 불꽃 구름이 생긴다. 죽으면 맹렬한 불꽃으로 폭발해 근처의 모든
+것에 피해를 주고 불꽃 구름을 더 남긴다.
+
+거대한 생물이 죽으면 더 큰 폭발이 일어난다.
+%%%%
+#ko-verified: 0.35.0
+inspiring fear monstatus
+
+당신은 지금 이 생물을 몹시 두려워해 일부러 가까이 다가갈 수 없으며, 이 생물에 대한 근접 공격의 33%가
+실패한다.
+
+이 생물이 시야에서 사라지면 이 효과는 풀린다.
+%%%%
+#ko-verified: 0.35.0
+interlaced with chaos monstatus
+
+이 생물의 근접 공격은 무작위 속성의 추가 피해를 주거나 저항할 수 없는 여러 상태 이상을 일으킬 수 있다.
+%%%%
+#ko-verified: 0.35.0
+lashing out in frustration monstatus
+
+이 생물은 마법으로 짜증이 나서, 다른 행동 대신 매 턴 무작위로 인접한 칸을 공격해야 한다. 빈 칸보다는 생물이
+있는 칸을 공격할 가능성이 높지만, 적과 똑같이 자기 아군도 공격한다.
+%%%%
+#ko-verified: 0.35.0
+lightly drained monstatus
+
+이 생물은 생명력을 조금 흡수당해, 근접 공격 명중률과 주문 및 특수 공격 속성의 위력이 다소 떨어지고 여러
+상태 이상에 약간 더 취약해졌다.
+%%%%
+#ko-verified: 0.35.0
+lost in madness monstatus
+
+이 생물은 진의 권능으로 미쳐 버렸다. 다시는 주문이나 능력을 쓰지 않으며, 아무렇게나 비틀거리며 부딪힌 대상을
+공격한다. 그 대상이 아군이든 적이든, 때로는 자기 자신이라도.
+%%%%
+#ko-verified: 0.35.0
+magic disrupted monstatus
+
+이 생물의 주문과 마법 능력이 교란되어 쓸 때 실패할 수 있다. 실패 확률은 이 효과의 남은 지속 시간에 따라
+달라진다.
+%%%%
+#ko-verified: 0.35.0
+magic-sapped monstatus
+
+이 생물은 마법을 다루는 힘이 오염되었다. 주문을 시전할 때마다 마법이 심하게 교란되어, 이어서 시전하는
+주문이 실패할 가능성이 높아진다.
+%%%%
+#ko-verified: 0.35.0
+marked with the sign of ruin monstatus
+
+이 생물은 피할 수 없는 쇠락과 파멸을 선고받았다. 근접 공격으로 피해를 입을 때마다 생명력을 심하게
+흡수당하고, 느려지거나 약해지거나 눈이 먼다.
+%%%%
+#ko-verified: 0.35.0
+maybe fake monstatus
+
+이 몬스터는 환영일 수 있으며, 그렇다면 체력이 크게 줄고 피해도 아주 적다. 진짜는 하나뿐이며, 원본을 죽이면
+복제품이 모두 사라진다.
+%%%%
+#ko-verified: 0.35.0
+mesmerising monstatus
+
+이 생물이 당신을 현혹해, 스스로 이 생물에게서 멀어질 수 없다.
+
+이 생물이 시야에서 사라지면 이 효과는 풀린다.
+%%%%
+#ko-verified: 0.35.0
+minion monstatus
+
+이 생물은 마법으로 만들어져, 만든 자가 죽으면 사라진다.
+%%%%
+#ko-verified: 0.35.0
+missing a shadow monstatus
+
+이 생물은 그림자가 뜯겨 나가 다시는 암흑 꼭두각시의 영향을 받지 않는다.
+%%%%
+#ko-verified: 0.35.0
+misshapen and mutated monstatus
+
+이 생물의 AC가 8 줄었고, 명중률, 주문 위력, 무기 속성 피해, 의지력이 어느 정도 줄었다.
+%%%%
+#ko-verified: 0.35.0
+more vulnerable to fire monstatus
+
+이 생물의 화염 저항이 한 단계 줄었다.
+%%%%
+#ko-verified: 0.35.0
+more vulnerable to poison monstatus
+
+이 생물의 독 저항이 한 단계 줄었다.
+%%%%
+#ko-verified: 0.35.0
+mute monstatus
+
+이 생물은 진의 권능으로 영원히 벙어리가 되었다. 그래서 어떤 소리도 낼 수 없으며, 대부분의 생물이 주문을
+시전하는 데 필요한 발성도 할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+not watching you monstatus
+
+이 생물은 잠시 다른 것에 정신이 팔렸다.
+
+[[low-tier stab monstatus]]
+%%%%
+#ko-verified: 0.35.0
+out of phase monstatus
+
+이 생물은 위상이 살짝 어긋나 있어, 투명한 생물을 볼 수 없는 상대에게 회피가 크게 높다. 다친 정도도 가려진다.
+%%%%
+#ko-verified: 0.35.0
+paralysed monstatus
+
+이 생물은 움직이거나, 행동하거나, 공격을 막거나 피할 수 없다.
+
+[[high-tier stab monstatus]]
+%%%%
+#ko-verified: 0.35.0
+paralysed with fear monstatus
+
+[[paralysed monstatus]]
+%%%%
+#ko-verified: 0.35.0
+partially charged monstatus
+
+이 생물은 주문을 시전하거나 능력을 쓰는 데 필요한 힘을 일부 모았다.
+%%%%
+#ko-verified: 0.35.0
+peaceful monstatus
+
+이 생물은 절대 당신을 공격하지 않으며 당신에게 적대적인 다른 생물을 공격할 수도 있지만, 당신을 따라오거나
+직접적인 지시를 따르지는 않는다.
+%%%%
+#ko-verified: 0.35.0
+petrifying slowly monstatus
+
+이 생물은 곧 완전히 석화된다. 이동과 행동이 50% 느리고 공격을 거의 피할 수 없지만, 받는 피해도 33% 줄었다.
+
+[[low-tier stab monstatus]]
+%%%%
+#ko-verified: 0.35.0
+petrified monstatus
+
+이 생물은 움직이거나, 행동하거나, 공격을 막거나 피할 수 없다. 돌로 되어 있어 받는 피해가 50% 줄고 음에너지와
+독에 면역이 되지만, 분해에는 취약해진다.
+
+[[high-tier stab monstatus]]
+%%%%
+#ko-verified: 0.35.0
+poisoned monstatus
+
+이 생물은 매 턴 독 피해를 입는다.
+%%%%
+#ko-verified: 0.35.0
+radiating silence monstatus
+
+이 생물은 부자연스러운 정적의 장에 둘러싸여 있다. 이 장 안에서 나는 소리는 모두 사라지며, (당신을 포함한)
+여러 생물이 두루마리를 읽거나, 주문을 시전하거나, 신의 도움을 청하는 데 필요한 발성도 막힌다.
+
+이 효과가 주문으로 생긴 것이라면 장의 반경이 시간이 지나며 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+radiating toxic energy monstatus
+
+이 생물은 올그렙의 독성 방사로 빛나며, 몇 턴 동안 시야 안의 모든 적에게 계속 독 피해를 준다.
+%%%%
+#ko-verified: 0.35.0
+ready to become your apostle monstatus
+
+이 생물은 명예로운 결투에서 패배했으며, 능력 메뉴에서 당신의 사도로 맞아들일 수 있다.
+%%%%
+#ko-verified: 0.35.0
+ready to howl monstatus
+
+이 생물은 아직 당신에게 망각의 울부짖음을 걸지 않았으며, 걸려고 할 수 있다.
+%%%%
+#ko-verified: 0.35.0
+ready to sunder monstatus
+
+이 생물의 분쇄 무기가 완전히 충전되어, 다음 공격은 명중률이 오르고 피해가 크게 늘며 더 넓은 범위를 베어
+낸다. 움직이면 이 효과는 사라진다.
+%%%%
+#ko-verified: 0.35.0
+reflecting blocked projectiles monstatus
+
+이 생물은 막아 낸 투사체를 모두 원래 쏜 자에게 되돌려 보낸다.
+%%%%
+#ko-verified: 0.35.0
+reflecting injuries monstatus
+
+이 생물은 피해를 입을 때마다, 피해를 준 대상에게 그 피해의 2/3만큼 되돌려 준다.
+%%%%
+#ko-verified: 0.35.0
+regenerating monstatus
+
+이 생물은 최대 체력에 비례해 체력이 훨씬 빠르게 재생된다.
+%%%%
+#ko-verified: 0.35.0
+retreating monstatus
+
+이 생물은 정해진 방향으로 달아나라는 명령을 받아, 새 지시를 받거나 충분한 거리를 이동하기 전까지는 공격하거나
+당신 곁으로 돌아오지 않는다.
+%%%%
+#ko-verified: 0.35.0
+rolling monstatus
+
+이 생물은 공처럼 몸을 말아, 다음에 무언가를 공격할 때까지(또는 움직일 수 없게 될 때까지) 이동 속도와
+근접 공격 피해가 100% 늘었다.
+%%%%
+#ko-verified: 0.35.0
+sharing its pain monstatus
+
+이 생물은 받는 모든 피해의 일부를 근처의 아군에게 나누며, 가까이 있을수록 더 많이 받는다.
+%%%%
+#ko-verified: 0.35.0
+sharing his pain monstatus
+
+[[sharing its pain monstatus]]
+%%%%
+#ko-verified: 0.35.0
+sharing her pain monstatus
+
+[[sharing its pain monstatus]]
+%%%%
+#ko-verified: 0.35.0
+sharing their pain monstatus
+
+[[sharing its pain monstatus]]
+%%%%
+#ko-verified: 0.35.0
+sheltered from injuries monstatus
+
+이 생물이 받는 피해의 절반은 대신 이 생물을 지키는 아군에게 돌아간다.
+%%%%
+#ko-verified: 0.35.0
+sick monstatus
+
+이 생물은 병에 걸려 자연적으로 재생할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+silenced monstatus
+
+이 생물은 부자연스러운 정적의 장에 휩싸여 어떤 소리도 낼 수 없으며, 여러 생물이 주문을 시전하는 데 필요한
+발성도 막힌다.
+%%%%
+#ko-verified: 0.35.0
+skewered by barbs monstatus
+
+이 생물은 움직일 때마다 약간의 피해를 입는다.
+%%%%
+#ko-verified: 0.35.0
+slightly transparent monstatus
+
+이 생물은 원래 투명하지만, 당신의 마법적 시야 덕분에 볼 수 있다. 당신에게는 아무 영향이 없지만, 당신의
+아군은 이 생물을 보지 못할 수 있다.
+%%%%
+#ko-verified: 0.35.0
+slow monstatus
+
+이 생물은 이동과 행동이 평소의 66% 속도다.
+%%%%
+#ko-verified: 0.35.0
+softly glowing monstatus
+
+이 생물은 빛의 후광에 둘러싸여 맞히기 쉬워졌고, 투명하더라도 모습이 드러난다.
+%%%%
+#ko-verified: 0.35.0
+soul bound monstatus
+
+이 생물의 영혼이 얼음에 묶였다. 죽으면 원래 모습을 본뜬 얼음 시뮬라크럼이 그 자리에서 일어난다.
+%%%%
+#ko-verified: 0.35.0
+soul-gripped monstatus
+
+이 생물은 죽으면 영혼이 당신을 섬기도록 묶인다. 하지만 잠깐이라도 시야에서 벗어나게 두면 영혼을 놓치게 된다.
+%%%%
+#ko-verified: 0.35.0
+soul-splintered monstatus
+
+이 생물의 영혼 한 조각이 영혼 도깨비불로 뽑혀 나왔다. 도깨비불이 다시 합쳐질 때까지 이 주문을 다시 쓸 수 없다.
+%%%%
+#ko-verified: 0.35.0
+spells empowered monstatus
+
+이 생물의 주문이 강해졌고, 더 자주 시전한다.
+%%%%
+#ko-verified: 0.35.0
+spells diminished monstatus
+
+이 생물의 주문이 크게 약해졌다.
+%%%%
+#ko-verified: 0.35.0
+stilling the winds monstatus
+
+이 생물이 현재 층에서 구름이 생기지 못하게 막고 있다.
+%%%%
+#ko-verified: 0.35.0
+stampeding monstatus
+
+이 생물은 엄청난 속도로 한 방향으로 돌진하고 있다. 부딪힌 적은 뒤로 밀려나며, 50% 추가 피해와 높아진
+명중률로 공격받는다.
+%%%%
+#ko-verified: 0.35.0
+strong monstatus
+
+이 생물의 근접 공격 피해가 50% 늘었다.
+%%%%
+#ko-verified: 0.35.0
+strong-willed monstatus
+
+이 생물의 의지력이 2칸 늘었다.
+%%%%
+#ko-verified: 0.35.0
+stupefied monstatus
+
+이 생물은 진의 권능으로 넋이 나가 행동할 수 없다.
+
+[[high-tier stab monstatus]]
+%%%%
+#ko-verified: 0.35.0
+surrounded by a freezing vortex monstatus
+
+이 생물은 파괴적인 극지 소용돌이의 근원이다.
+%%%%
+#ko-verified: 0.35.0
+surrounded by acidic fog monstatus
+
+이 생물은 주위에 산성 안개 구름을 고리 모양으로 끌고 다닌다.
+%%%%
+#ko-verified: 0.35.0
+surrounded by chaotic energy monstatus
+
+이 생물은 주위에 들끓는 혼돈 구름을 고리 모양으로 끌고 다닌다.
+%%%%
+#ko-verified: 0.35.0
+surrounded by flames monstatus
+
+이 생물은 주위에 불꽃 구름을 고리 모양으로 끌고 다닌다.
+%%%%
+#ko-verified: 0.35.0
+surrounded by fog monstatus
+
+이 생물은 주위에 보라색 연기를 고리 모양으로 끌고 다닌다.
+%%%%
+#ko-verified: 0.35.0
+surrounded by foul miasma monstatus
+
+이 생물은 주위에 역겨운 독기를 고리 모양으로 끌고 다닌다.
+%%%%
+#ko-verified: 0.35.0
+surrounded by freezing clouds monstatus
+
+이 생물은 주위에 얼어붙는 구름을 고리 모양으로 끌고 다닌다.
+%%%%
+#ko-verified: 0.35.0
+surrounded by mutagenic energy monstatus
+
+이 생물은 주위에 변이 안개를 고리 모양으로 끌고 다닌다.
+%%%%
+#ko-verified: 0.35.0
+surrounded by negative energy monstatus
+
+이 생물은 주위에 극심한 고통의 구름을 고리 모양으로 끌고 다닌다.
+%%%%
+#ko-verified: 0.35.0
+surrounded by restless winds monstatus
+
+이 생물은 얼마 전 극지 소용돌이를 시전해 잠시 동안 다시 시전할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+surrounded by thunder monstatus
+
+이 생물은 주위에 천둥 구름을 고리 모양으로 끌고 다닌다.
+%%%%
+#ko-verified: 0.35.0
+target of orcish vengeance monstatus
+
+이 생물은 당신의 사도 하나가 죽는 데 가담했다. 오크의 복수 대상을 모두 쓰러뜨리면 베오그가 사도를 되살리는
+시간이 크게 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+targeted by your dimensional bullseye monstatus
+
+당신이 다른 생물을 겨냥해 원거리 공격을 할 때마다, 투사체의 복제본이 비행을 마친 뒤 이 생물에게 순간이동한다.
+%%%%
+#ko-verified: 0.35.0
+tempered monstatus
+
+이 생물의 근접 공격 피해가 25% 늘고, 명중률이 약간 오르며, 주문과 능력이 조금 강해졌다.
+%%%%
+#ko-verified: 0.35.0
+touched by paradox monstatus
+
+이 생물은 공간에서 닻이 풀려, 다중 공격을 타고난 능력처럼 쓸 수 있다. 그렇게 할 때마다 33% 확률로 근처의
+무작위 위치로 단거리 순간이동도 한다.
+%%%%
+#ko-verified: 0.35.0
+unable to see you monstatus
+
+당신이 투명해서 이 생물은 당신을 볼 수 없다. 당신에 대한 명중률이 크게 떨어지고, 기회 공격을 할 수 없으며,
+시전하는 주문이 이따금 엉뚱한 곳을 겨냥할 수 있다.
+
+또한 비틀거리며 헤매다 결국 당신을 놓칠 수 있으며, 지능이 낮을수록 더 그렇다.
+
+[[low-tier stab monstatus]]
+%%%%
+#ko-verified: 0.35.0
+unable to translocate monstatus
+
+이 생물은 단거리 순간이동이나 순간이동을 할 수 없다.
+%%%%
+#ko-verified: 0.35.0
+unaffected by silence monstatus
+
+부자연스러운 정적에 휩싸여 있지만, 이 생물의 마법은 발성이 필요 없어 영향을 받지 않는다.
+%%%%
+#ko-verified: 0.35.0
+unrewarding monstatus
+
+이 생물을 죽여도 경험치나 신앙심을 얻지 못한다.
+%%%%
+#ko-verified: 0.35.0
+untethered in space monstatus
+
+이 생물은 매 턴 당신에게서 조금씩 더 멀리 단거리 순간이동하며, 약간의 피해를 입는다.
+%%%%
+#ko-verified: 0.35.0
+unusually agile monstatus
+
+이 생물의 회피가 약간 늘었다.
+%%%%
+#ko-verified: 0.35.0
+unusually resistant monstatus
+
+이 생물의 화염, 냉기, 독, 전기, 부식 저항이 모두 한 단계 늘었다.
+%%%%
+#ko-verified: 0.35.0
+very poisoned monstatus
+
+이 생물은 중독되어 매 턴 피해를 입는다.
+%%%%
+#ko-verified: 0.35.0
+unable to breathe monstatus
+
+이 생물은 숨을 쉴 수 없어 주문을 시전하거나 신의 도움을 청할 수 없다. 또한 매 턴 약간의 질식 피해를 입는다.
+%%%%
+#ko-verified: 0.35.0
+damage-immune at range monstatus
+
+이 생물은 피해의 원래 출처가 인접해 있지 않으면 어떤 수단으로도 피해를 입지 않는다. 피해 외의 부수 효과는
+평소대로 일어난다.
+
+(구름이나 여우불 같은 투사체형 몬스터가 주는 피해의 출처는 언제나 그것을 처음 만든 생물로 본다.)
+%%%%
+#ko-verified: 0.35.0
+weak monstatus
+
+이 생물의 근접 공격 피해가 33% 줄었다.
+%%%%
+#ko-verified: 0.35.0
+weak-willed monstatus
+
+이 생물의 의지력이 절반으로 줄었다.
+%%%%
+#ko-verified: 0.35.0
+winding a clockwork bee monstatus
+
+이 생물은 태엽 벌을 날려 보낼 준비를 하느라 몇 턴 동안 이 일에 집중해야 한다. 주문 시전을 막는 대부분의
+효과로 이 과정을 방해할 수 있다.
+%%%%
+#ko-verified: 0.35.0
+withering away monstatus
+
+이 생물은 몇 턴 뒤 죽는다.
+%%%%
+#ko-verified: 0.35.0
+your guardian monstatus
+
+이 몬스터와의 타고난 유대 덕분에 그 너머로 쏠 수 있으며, 당신이 주는 어떤 해도 입지 않는다.
+%%%%
+#ko-verified: 0.35.0
+low-tier stab monstatus
+
+<blue>이 생물에게 하는 근접 공격은 (은신과 무기 기술에 비례한) 확률로 허를 찔러 피해가 늘어나며, 단검류로
+공격하면 특히 그렇다.</blue>
+%%%%
+#ko-verified: 0.35.0
+high-tier stab monstatus
+
+<blue>이 생물에게 하는 근접 공격은 피해가 크게 늘어나며, 단검류로 공격하면 특히 그렇다.</blue>
+%%%%

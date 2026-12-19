@@ -117,7 +117,13 @@ def tokens(text: str) -> list[str]:
     for p in TOKEN_PATTERNS:
         if p.pattern.startswith("\\{\\{"):
             continue
-        found.extend(HOLE.sub(r"{\1}", t) for t in p.findall(outside))
+        for m in p.finditer(outside):
+            t = m.group(0)
+            # "50% faster" / "33% chance" are prose, not printf "% f" / "% c".
+            if (t.startswith("% ") and m.start() > 0
+                    and outside[m.start() - 1].isdigit()):
+                continue
+            found.append(HOLE.sub(r"{\1}", t))
     return sorted(found)
 
 
@@ -126,6 +132,8 @@ LATIN_WORD = re.compile(r"[A-Za-z]{3,}")
 
 
 REDIRECT = re.compile(r"^\s*<[^<>\n]+>\s*$")
+# "[[other entry]]" includes another entry's text (monstatus, status ...).
+INCLUDE = re.compile(r"\[\[[^\[\]\n]+\]\]")
 
 
 def hangul_ratio(text: str) -> float:
@@ -136,7 +144,7 @@ def hangul_ratio(text: str) -> float:
     """
     if REDIRECT.match(text):
         return 1.0
-    stripped = text
+    stripped = INCLUDE.sub("", text)
     for p in TOKEN_PATTERNS:
         stripped = p.sub("", stripped)
     h = len(HANGUL.findall(stripped))

@@ -3,8 +3,8 @@
 > 자동 생성 파일 — `tools/coverage.py`가 만든다. 직접 수정하지 말 것.
 
 - 대상 항목: **10787**개 / 영문 단어 수 **209,872**
-- 완료(ok): **6629** (61.5%) — 단어 기준 42.7%
-- 재번역 필요(stale): 15 / 미번역(missing): 4090 / 영문 잔존(untranslated): 53
+- 완료(ok): **7044** (65.3%) — 단어 기준 47.1%
+- 재번역 필요(stale): 15 / 미번역(missing): 3676 / 영문 잔존(untranslated): 52
 
 | 파일 | 항목 | ok | stale | missing | 영문잔존 | 고아 | 미완료 단어 |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -30,7 +30,7 @@
 | database/randbook.txt | 72 | 0 | 0 | 72 | 0 | 0 | 2,269 |
 | database/shout.txt | 148 | 0 | 0 | 148 | 0 | 0 | 475 |
 | database/wpnnoise.txt | 69 | 0 | 0 | 69 | 0 | 0 | 5,445 |
-| descript/ability.txt | 156 | 155 | 0 | 0 | 1 | 0 | 4 |
+| descript/ability.txt | 156 | 156 | 0 | 0 | 0 | 0 | 0 |
 | descript/backgrounds.txt | 28 | 17 | 0 | 11 | 0 | 0 | 224 |
 | descript/branches.txt | 38 | 4 | 0 | 34 | 0 | 0 | 1,949 |
 | descript/cards.txt | 24 | 3 | 0 | 21 | 0 | 0 | 615 |
@@ -41,7 +41,7 @@
 | descript/gods.txt | 82 | 82 | 0 | 0 | 0 | 0 | 0 |
 | descript/hints.txt | 217 | 21 | 0 | 196 | 0 | 0 | 7,308 |
 | descript/items.txt | 321 | 321 | 0 | 0 | 0 | 0 | 0 |
-| descript/monstatus.txt | 145 | 0 | 0 | 145 | 0 | 0 | 3,190 |
+| descript/monstatus.txt | 145 | 145 | 0 | 0 | 0 | 0 | 0 |
 | descript/monsters.txt | 743 | 743 | 0 | 0 | 0 | 0 | 0 |
 | descript/mutations.txt | 265 | 0 | 0 | 265 | 0 | 0 | 8,486 |
 | descript/passives.txt | 20 | 0 | 0 | 20 | 0 | 0 | 204 |
@@ -49,7 +49,7 @@
 | descript/skills.txt | 29 | 6 | 0 | 23 | 0 | 0 | 1,522 |
 | descript/species.txt | 27 | 15 | 0 | 12 | 0 | 0 | 265 |
 | descript/spells.txt | 411 | 411 | 0 | 0 | 0 | 0 | 0 |
-| descript/status.txt | 269 | 0 | 0 | 269 | 0 | 0 | 6,164 |
+| descript/status.txt | 269 | 269 | 0 | 0 | 0 | 0 | 0 |
 | descript/tutorial.txt | 88 | 79 | 0 | 7 | 2 | 0 | 429 |
 | descript/unident.txt | 7 | 7 | 0 | 0 | 0 | 0 | 0 |
 | descript/unrand.txt | 154 | 154 | 0 | 0 | 0 | 0 | 0 |
