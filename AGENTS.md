@@ -54,7 +54,7 @@ claude/<주제>    Claude 작업 브랜치
 2. 작업 브랜치에서 작업 → `develop` 대상 PR 생성. PR 제목 접두어: `[ChatGPT]` 또는 `[Claude]`.
 3. PR 라벨: 작성자가 `author:chatgpt` 또는 `author:claude`를 붙인다.
 4. **교차 리뷰**: 상대 AI가 검토 후 `approved:chatgpt` 또는 `approved:claude` 라벨을 붙인다. 수정 요청은 PR 코멘트로.
-5. **자동 병합 조건** (`.github/workflows/automerge.yml`):
+5. **자동 병합 조건** (`.github/workflows/ci.yml`의 `automerge` 작업 — 승인 라벨을 붙이면 CI가 다시 돌고 통과 시 병합):
    - 대상 브랜치가 `develop`
    - 작성자와 다른 AI의 `approved:*` 라벨 존재
    - 필수 CI(`validate`, `engine-tests`, `console-build`) 통과
