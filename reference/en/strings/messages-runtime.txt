@@ -976,3 +976,2213 @@ A malevolent force fills {0}...
 
 A malevolent force fills {0}...
 %%%%
+# src: actor.cc:942
+You barely resist.
+
+You barely resist.
+%%%%
+# src: actor.cc:942
+You struggle to resist.
+
+You struggle to resist.
+%%%%
+# src: actor.cc:942
+You resist with significant effort.
+
+You resist with significant effort.
+%%%%
+# src: actor.cc:942
+You resist with some effort.
+
+You resist with some effort.
+%%%%
+# src: actor.cc:942
+You easily resist.
+
+You easily resist.
+%%%%
+# src: actor.cc:942
+You resist with almost no effort.
+
+You resist with almost no effort.
+%%%%
+# src: actor.cc:942
+{0} barely resists.
+
+{0} barely resists.
+%%%%
+# src: actor.cc:942
+{0} struggles to resist.
+
+{0} struggles to resist.
+%%%%
+# src: actor.cc:942
+{0} resists with significant effort.
+
+{0} resists with significant effort.
+%%%%
+# src: actor.cc:942
+{0} resists with some effort.
+
+{0} resists with some effort.
+%%%%
+# src: actor.cc:942
+{0} easily resists.
+
+{0} easily resists.
+%%%%
+# src: actor.cc:942
+{0} resists with almost no effort.
+
+{0} resists with almost no effort.
+%%%%
+# src: mon-cast.cc:9570
+{0} unleashes a terrible howl, and it begins to echo in your mind!
+
+{0} unleashes a terrible howl, and it begins to echo in your mind!
+%%%%
+# src: mon-cast.cc:9570
+{0} unleashes a terrible howl, but you barely resist.
+
+{0} unleashes a terrible howl, but you barely resist.
+%%%%
+# src: mon-cast.cc:9570
+{0} unleashes a terrible howl, but you struggle to resist.
+
+{0} unleashes a terrible howl, but you struggle to resist.
+%%%%
+# src: mon-cast.cc:9570
+{0} unleashes a terrible howl, but you resist with significant effort.
+
+{0} unleashes a terrible howl, but you resist with significant effort.
+%%%%
+# src: mon-cast.cc:9570
+{0} unleashes a terrible howl, but you resist with some effort.
+
+{0} unleashes a terrible howl, but you resist with some effort.
+%%%%
+# src: mon-cast.cc:9570
+{0} unleashes a terrible howl, but you easily resist.
+
+{0} unleashes a terrible howl, but you easily resist.
+%%%%
+# src: mon-cast.cc:9570
+{0} unleashes a terrible howl, but you resist with almost no effort.
+
+{0} unleashes a terrible howl, but you resist with almost no effort.
+%%%%
+# src: mon-cast.cc:9570
+{0} unleashes a terrible howl, but you are unaffected.
+
+{0} unleashes a terrible howl, but you are unaffected.
+%%%%
+# src: mon-cast.cc:9570
+{0} unleashes a silent howl, and it begins to echo in your mind!
+
+{0} unleashes a silent howl, and it begins to echo in your mind!
+%%%%
+# src: mon-cast.cc:9570
+{0} unleashes a silent howl, but you barely resist.
+
+{0} unleashes a silent howl, but you barely resist.
+%%%%
+# src: mon-cast.cc:9570
+{0} unleashes a silent howl, but you struggle to resist.
+
+{0} unleashes a silent howl, but you struggle to resist.
+%%%%
+# src: mon-cast.cc:9570
+{0} unleashes a silent howl, but you resist with significant effort.
+
+{0} unleashes a silent howl, but you resist with significant effort.
+%%%%
+# src: mon-cast.cc:9570
+{0} unleashes a silent howl, but you resist with some effort.
+
+{0} unleashes a silent howl, but you resist with some effort.
+%%%%
+# src: mon-cast.cc:9570
+{0} unleashes a silent howl, but you easily resist.
+
+{0} unleashes a silent howl, but you easily resist.
+%%%%
+# src: mon-cast.cc:9570
+{0} unleashes a silent howl, but you resist with almost no effort.
+
+{0} unleashes a silent howl, but you resist with almost no effort.
+%%%%
+# src: mon-cast.cc:9570
+{0} unleashes a silent howl, but you are unaffected.
+
+{0} unleashes a silent howl, but you are unaffected.
+%%%%
+# src: melee-attack.cc:1221
+You devour {0}!
+
+You devour {0}!
+%%%%
+# src: melee-attack.cc:1221
+You devour half of {0}!
+
+You devour half of {0}!
+%%%%
+# src: melee-attack.cc:1221
+You devour a chunk of {0}!
+
+You devour a chunk of {0}!
+%%%%
+# src: melee-attack.cc:4534
+You start to liquefy!
+
+You start to liquefy!
+%%%%
+# src: melee-attack.cc:4534
+You liquefy further!
+
+You liquefy further!
+%%%%
+# src: spl-damage.cc:912
+You freeze {0}.
+
+You freeze {0}.
+%%%%
+# src: spl-damage.cc:912
+You freeze {0} but do no damage.
+
+You freeze {0} but do no damage.
+%%%%
+# src: decks.cc:1693
+You have drawn {0}.
+
+You have drawn {0}.
+%%%%
+# src: decks.cc:1693
+You have dealt {0}.
+
+You have dealt {0}.
+%%%%
+# src: mon-abil.cc:722
+{0} writhes in pain as voices assail {1} mind.
+
+{0} writhes in pain as voices assail {1} mind.
+%%%%
+# src: mon-abil.cc:722
+{0} writhes as voices assail {1} body.
+
+{0} writhes as voices assail {1} body.
+%%%%
+# src: mon-abil.cc:722
+{0} writhes in pain as voices assail {1} body.
+
+{0} writhes in pain as voices assail {1} body.
+%%%%
+# src: mon-abil.cc:722
+{0} writhes as voices assail {1} mind.
+
+{0} writhes as voices assail {1} mind.
+%%%%
+# src: mon-abil.cc:890
+{0} assumes the form of {1}!
+
+{0} assumes the form of {1}!
+%%%%
+# src: mon-abil.cc:890
+{0} assumes the form of {1} and becomes anchored to this world!
+
+{0} assumes the form of {1} and becomes anchored to this world!
+%%%%
+# src: mon-abil.cc:1440
+{0} ignites a memory of {1}.
+
+{0} ignites a memory of {1}.
+%%%%
+# src: mon-abil.cc:1440
+{0} ignites a memory of {1} to re-knit themselves.
+
+{0} ignites a memory of {1} to re-knit themselves.
+%%%%
+# src: mon-abil.cc:1540
+The solar flare engulfs {0} but does no damage.
+
+The solar flare engulfs {0} but does no damage.
+%%%%
+# src: mon-act.cc:2994
+You hear a slurping noise.
+
+You hear a slurping noise.
+%%%%
+# src: mon-act.cc:2994
+You hear a distant slurping noise.
+
+You hear a distant slurping noise.
+%%%%
+# src: mon-act.cc:3146
+Something unseen opens the {0}.
+
+Something unseen opens the {0}.
+%%%%
+# src: mon-act.cc:3146
+Something unseen breaks down the {0}.
+
+Something unseen breaks down the {0}.
+%%%%
+# src: mon-act.cc:3150
+{0} opens the {1}.
+
+{0} opens the {1}.
+%%%%
+# src: mon-act.cc:3150
+{0} breaks down the {1}.
+
+{0} breaks down the {1}.
+%%%%
+# src: mon-util.cc:1022
+The {0} mimic vanishes!
+
+The {0} mimic vanishes!
+%%%%
+# src: mon-util.cc:1022
+The {0} mimic {1} and vanishes!
+
+The {0} mimic {1} and vanishes!
+%%%%
+# src: mon-util.cc:1022
+The {0} mimic vanishes in a puff of smoke!
+
+The {0} mimic vanishes in a puff of smoke!
+%%%%
+# src: mon-util.cc:1022
+The {0} mimic {1} and vanishes in a puff of smoke!
+
+The {0} mimic {1} and vanishes in a puff of smoke!
+%%%%
+# src: monster.cc:5354
+Doom befalls {0}, leaving {1} deeply drained.
+
+Doom befalls {0}, leaving {1} deeply drained.
+%%%%
+# src: monster.cc:5354
+Doom befalls {0}, leaving {1} {2}.
+
+Doom befalls {0}, leaving {1} {2}.
+%%%%
+# src: shout.cc:792
+You shout at {0}!
+
+You shout at {0}!
+%%%%
+# src: shout.cc:792
+You shout your recitation at {0}!
+
+You shout your recitation at {0}!
+%%%%
+# src: shout.cc:792
+You shout at yourself!
+
+You shout at yourself!
+%%%%
+# src: shout.cc:802
+You shout for attention!
+
+You shout for attention!
+%%%%
+# src: shout.cc:802
+You shout wildly!
+
+You shout wildly!
+%%%%
+# src: shout.cc:802
+You shout for attention, and the damned howl along!
+
+You shout for attention, and the damned howl along!
+%%%%
+# src: shout.cc:802
+You shout wildly, and the damned howl along!
+
+You shout wildly, and the damned howl along!
+%%%%
+# src: shout.cc:792
+You yell at {0}!
+
+You yell at {0}!
+%%%%
+# src: shout.cc:792
+You yell your recitation at {0}!
+
+You yell your recitation at {0}!
+%%%%
+# src: shout.cc:792
+You yell at yourself!
+
+You yell at yourself!
+%%%%
+# src: shout.cc:802
+You yell for attention!
+
+You yell for attention!
+%%%%
+# src: shout.cc:802
+You yell wildly!
+
+You yell wildly!
+%%%%
+# src: shout.cc:802
+You yell for attention, and the damned howl along!
+
+You yell for attention, and the damned howl along!
+%%%%
+# src: shout.cc:802
+You yell wildly, and the damned howl along!
+
+You yell wildly, and the damned howl along!
+%%%%
+# src: shout.cc:792
+You scream at {0}!
+
+You scream at {0}!
+%%%%
+# src: shout.cc:792
+You scream your recitation at {0}!
+
+You scream your recitation at {0}!
+%%%%
+# src: shout.cc:792
+You scream at yourself!
+
+You scream at yourself!
+%%%%
+# src: shout.cc:802
+You scream for attention!
+
+You scream for attention!
+%%%%
+# src: shout.cc:802
+You scream wildly!
+
+You scream wildly!
+%%%%
+# src: shout.cc:802
+You scream for attention, and the damned howl along!
+
+You scream for attention, and the damned howl along!
+%%%%
+# src: shout.cc:802
+You scream wildly, and the damned howl along!
+
+You scream wildly, and the damned howl along!
+%%%%
+# src: shout.cc:792
+You meow at {0}!
+
+You meow at {0}!
+%%%%
+# src: shout.cc:792
+You meow your recitation at {0}!
+
+You meow your recitation at {0}!
+%%%%
+# src: shout.cc:792
+You meow at yourself!
+
+You meow at yourself!
+%%%%
+# src: shout.cc:802
+You meow for attention!
+
+You meow for attention!
+%%%%
+# src: shout.cc:802
+You meow wildly!
+
+You meow wildly!
+%%%%
+# src: shout.cc:802
+You meow for attention, and the damned howl along!
+
+You meow for attention, and the damned howl along!
+%%%%
+# src: shout.cc:802
+You meow wildly, and the damned howl along!
+
+You meow wildly, and the damned howl along!
+%%%%
+# src: shout.cc:792
+You yowl at {0}!
+
+You yowl at {0}!
+%%%%
+# src: shout.cc:792
+You yowl your recitation at {0}!
+
+You yowl your recitation at {0}!
+%%%%
+# src: shout.cc:792
+You yowl at yourself!
+
+You yowl at yourself!
+%%%%
+# src: shout.cc:802
+You yowl for attention!
+
+You yowl for attention!
+%%%%
+# src: shout.cc:802
+You yowl wildly!
+
+You yowl wildly!
+%%%%
+# src: shout.cc:802
+You yowl for attention, and the damned howl along!
+
+You yowl for attention, and the damned howl along!
+%%%%
+# src: shout.cc:802
+You yowl wildly, and the damned howl along!
+
+You yowl wildly, and the damned howl along!
+%%%%
+# src: shout.cc:792
+You caterwaul at {0}!
+
+You caterwaul at {0}!
+%%%%
+# src: shout.cc:792
+You caterwaul your recitation at {0}!
+
+You caterwaul your recitation at {0}!
+%%%%
+# src: shout.cc:792
+You caterwaul at yourself!
+
+You caterwaul at yourself!
+%%%%
+# src: shout.cc:802
+You caterwaul for attention!
+
+You caterwaul for attention!
+%%%%
+# src: shout.cc:802
+You caterwaul wildly!
+
+You caterwaul wildly!
+%%%%
+# src: shout.cc:802
+You caterwaul for attention, and the damned howl along!
+
+You caterwaul for attention, and the damned howl along!
+%%%%
+# src: shout.cc:802
+You caterwaul wildly, and the damned howl along!
+
+You caterwaul wildly, and the damned howl along!
+%%%%
+# src: shout.cc:792
+You croak at {0}!
+
+You croak at {0}!
+%%%%
+# src: shout.cc:792
+You croak your recitation at {0}!
+
+You croak your recitation at {0}!
+%%%%
+# src: shout.cc:792
+You croak at yourself!
+
+You croak at yourself!
+%%%%
+# src: shout.cc:802
+You croak for attention!
+
+You croak for attention!
+%%%%
+# src: shout.cc:802
+You croak wildly!
+
+You croak wildly!
+%%%%
+# src: shout.cc:802
+You croak for attention, and the damned howl along!
+
+You croak for attention, and the damned howl along!
+%%%%
+# src: shout.cc:802
+You croak wildly, and the damned howl along!
+
+You croak wildly, and the damned howl along!
+%%%%
+# src: shout.cc:792
+You ribbit at {0}!
+
+You ribbit at {0}!
+%%%%
+# src: shout.cc:792
+You ribbit your recitation at {0}!
+
+You ribbit your recitation at {0}!
+%%%%
+# src: shout.cc:792
+You ribbit at yourself!
+
+You ribbit at yourself!
+%%%%
+# src: shout.cc:802
+You ribbit for attention!
+
+You ribbit for attention!
+%%%%
+# src: shout.cc:802
+You ribbit wildly!
+
+You ribbit wildly!
+%%%%
+# src: shout.cc:802
+You ribbit for attention, and the damned howl along!
+
+You ribbit for attention, and the damned howl along!
+%%%%
+# src: shout.cc:802
+You ribbit wildly, and the damned howl along!
+
+You ribbit wildly, and the damned howl along!
+%%%%
+# src: shout.cc:792
+You bellow at {0}!
+
+You bellow at {0}!
+%%%%
+# src: shout.cc:792
+You bellow your recitation at {0}!
+
+You bellow your recitation at {0}!
+%%%%
+# src: shout.cc:792
+You bellow at yourself!
+
+You bellow at yourself!
+%%%%
+# src: shout.cc:802
+You bellow for attention!
+
+You bellow for attention!
+%%%%
+# src: shout.cc:802
+You bellow wildly!
+
+You bellow wildly!
+%%%%
+# src: shout.cc:802
+You bellow for attention, and the damned howl along!
+
+You bellow for attention, and the damned howl along!
+%%%%
+# src: shout.cc:802
+You bellow wildly, and the damned howl along!
+
+You bellow wildly, and the damned howl along!
+%%%%
+# src: shout.cc:792
+You bark at {0}!
+
+You bark at {0}!
+%%%%
+# src: shout.cc:792
+You bark your recitation at {0}!
+
+You bark your recitation at {0}!
+%%%%
+# src: shout.cc:792
+You bark at yourself!
+
+You bark at yourself!
+%%%%
+# src: shout.cc:802
+You bark for attention!
+
+You bark for attention!
+%%%%
+# src: shout.cc:802
+You bark wildly!
+
+You bark wildly!
+%%%%
+# src: shout.cc:802
+You bark for attention, and the damned howl along!
+
+You bark for attention, and the damned howl along!
+%%%%
+# src: shout.cc:802
+You bark wildly, and the damned howl along!
+
+You bark wildly, and the damned howl along!
+%%%%
+# src: shout.cc:792
+You howl at {0}!
+
+You howl at {0}!
+%%%%
+# src: shout.cc:792
+You howl your recitation at {0}!
+
+You howl your recitation at {0}!
+%%%%
+# src: shout.cc:792
+You howl at yourself!
+
+You howl at yourself!
+%%%%
+# src: shout.cc:802
+You howl for attention!
+
+You howl for attention!
+%%%%
+# src: shout.cc:802
+You howl wildly!
+
+You howl wildly!
+%%%%
+# src: shout.cc:802
+You howl for attention, and the damned howl along!
+
+You howl for attention, and the damned howl along!
+%%%%
+# src: shout.cc:802
+You howl wildly, and the damned howl along!
+
+You howl wildly, and the damned howl along!
+%%%%
+# src: shout.cc:792
+You screech at {0}!
+
+You screech at {0}!
+%%%%
+# src: shout.cc:792
+You screech your recitation at {0}!
+
+You screech your recitation at {0}!
+%%%%
+# src: shout.cc:792
+You screech at yourself!
+
+You screech at yourself!
+%%%%
+# src: shout.cc:802
+You screech for attention!
+
+You screech for attention!
+%%%%
+# src: shout.cc:802
+You screech wildly!
+
+You screech wildly!
+%%%%
+# src: shout.cc:802
+You screech for attention, and the damned howl along!
+
+You screech for attention, and the damned howl along!
+%%%%
+# src: shout.cc:802
+You screech wildly, and the damned howl along!
+
+You screech wildly, and the damned howl along!
+%%%%
+# src: shout.cc:792
+You wail at {0}!
+
+You wail at {0}!
+%%%%
+# src: shout.cc:792
+You wail your recitation at {0}!
+
+You wail your recitation at {0}!
+%%%%
+# src: shout.cc:792
+You wail at yourself!
+
+You wail at yourself!
+%%%%
+# src: shout.cc:802
+You wail for attention!
+
+You wail for attention!
+%%%%
+# src: shout.cc:802
+You wail wildly!
+
+You wail wildly!
+%%%%
+# src: shout.cc:802
+You wail for attention, and the damned howl along!
+
+You wail for attention, and the damned howl along!
+%%%%
+# src: shout.cc:802
+You wail wildly, and the damned howl along!
+
+You wail wildly, and the damned howl along!
+%%%%
+# src: shout.cc:792
+You shriek at {0}!
+
+You shriek at {0}!
+%%%%
+# src: shout.cc:792
+You shriek your recitation at {0}!
+
+You shriek your recitation at {0}!
+%%%%
+# src: shout.cc:792
+You shriek at yourself!
+
+You shriek at yourself!
+%%%%
+# src: shout.cc:802
+You shriek for attention!
+
+You shriek for attention!
+%%%%
+# src: shout.cc:802
+You shriek wildly!
+
+You shriek wildly!
+%%%%
+# src: shout.cc:802
+You shriek for attention, and the damned howl along!
+
+You shriek for attention, and the damned howl along!
+%%%%
+# src: shout.cc:802
+You shriek wildly, and the damned howl along!
+
+You shriek wildly, and the damned howl along!
+%%%%
+# src: shout.cc:792
+You growl at {0}!
+
+You growl at {0}!
+%%%%
+# src: shout.cc:792
+You growl your recitation at {0}!
+
+You growl your recitation at {0}!
+%%%%
+# src: shout.cc:792
+You growl at yourself!
+
+You growl at yourself!
+%%%%
+# src: shout.cc:802
+You growl for attention!
+
+You growl for attention!
+%%%%
+# src: shout.cc:802
+You growl wildly!
+
+You growl wildly!
+%%%%
+# src: shout.cc:802
+You growl for attention, and the damned howl along!
+
+You growl for attention, and the damned howl along!
+%%%%
+# src: shout.cc:802
+You growl wildly, and the damned howl along!
+
+You growl wildly, and the damned howl along!
+%%%%
+# src: shout.cc:792
+You hiss at {0}!
+
+You hiss at {0}!
+%%%%
+# src: shout.cc:792
+You hiss your recitation at {0}!
+
+You hiss your recitation at {0}!
+%%%%
+# src: shout.cc:792
+You hiss at yourself!
+
+You hiss at yourself!
+%%%%
+# src: shout.cc:802
+You hiss for attention!
+
+You hiss for attention!
+%%%%
+# src: shout.cc:802
+You hiss wildly!
+
+You hiss wildly!
+%%%%
+# src: shout.cc:802
+You hiss for attention, and the damned howl along!
+
+You hiss for attention, and the damned howl along!
+%%%%
+# src: shout.cc:802
+You hiss wildly, and the damned howl along!
+
+You hiss wildly, and the damned howl along!
+%%%%
+# src: shout.cc:792
+You roar at {0}!
+
+You roar at {0}!
+%%%%
+# src: shout.cc:792
+You roar your recitation at {0}!
+
+You roar your recitation at {0}!
+%%%%
+# src: shout.cc:792
+You roar at yourself!
+
+You roar at yourself!
+%%%%
+# src: shout.cc:802
+You roar for attention!
+
+You roar for attention!
+%%%%
+# src: shout.cc:802
+You roar wildly!
+
+You roar wildly!
+%%%%
+# src: shout.cc:802
+You roar for attention, and the damned howl along!
+
+You roar for attention, and the damned howl along!
+%%%%
+# src: shout.cc:802
+You roar wildly, and the damned howl along!
+
+You roar wildly, and the damned howl along!
+%%%%
+# src: delay.cc:200
+You stop attuning to your weapon.
+
+You stop attuning to your weapon.
+%%%%
+# src: delay.cc:468
+You start attuning to your weapon.
+
+You start attuning to your weapon.
+%%%%
+# src: delay.cc:200
+You stop attuning to your amulet.
+
+You stop attuning to your amulet.
+%%%%
+# src: delay.cc:468
+You start attuning to your amulet.
+
+You start attuning to your amulet.
+%%%%
+# src: delay.cc:200
+You stop attuning to your armour.
+
+You stop attuning to your armour.
+%%%%
+# src: delay.cc:468
+You start attuning to your armour.
+
+You start attuning to your armour.
+%%%%
+# src: delay.cc:200
+You stop wielding your weapon.
+
+You stop wielding your weapon.
+%%%%
+# src: delay.cc:468
+You start wielding your weapon.
+
+You start wielding your weapon.
+%%%%
+# src: delay.cc:200
+You stop wielding your amulet.
+
+You stop wielding your amulet.
+%%%%
+# src: delay.cc:468
+You start wielding your amulet.
+
+You start wielding your amulet.
+%%%%
+# src: delay.cc:200
+You stop wielding your armour.
+
+You stop wielding your armour.
+%%%%
+# src: delay.cc:468
+You start wielding your armour.
+
+You start wielding your armour.
+%%%%
+# src: delay.cc:200
+You stop haunting your weapon.
+
+You stop haunting your weapon.
+%%%%
+# src: delay.cc:468
+You start haunting your weapon.
+
+You start haunting your weapon.
+%%%%
+# src: delay.cc:200
+You stop haunting your amulet.
+
+You stop haunting your amulet.
+%%%%
+# src: delay.cc:468
+You start haunting your amulet.
+
+You start haunting your amulet.
+%%%%
+# src: delay.cc:200
+You stop haunting your armour.
+
+You stop haunting your armour.
+%%%%
+# src: delay.cc:468
+You start haunting your armour.
+
+You start haunting your armour.
+%%%%
+# src: delay.cc:200
+You stop fusing with your weapon.
+
+You stop fusing with your weapon.
+%%%%
+# src: delay.cc:468
+You start fusing with your weapon.
+
+You start fusing with your weapon.
+%%%%
+# src: delay.cc:200
+You stop fusing with your amulet.
+
+You stop fusing with your amulet.
+%%%%
+# src: delay.cc:468
+You start fusing with your amulet.
+
+You start fusing with your amulet.
+%%%%
+# src: delay.cc:200
+You stop fusing with your armour.
+
+You stop fusing with your armour.
+%%%%
+# src: delay.cc:468
+You start fusing with your armour.
+
+You start fusing with your armour.
+%%%%
+# src: delay.cc:200
+You stop putting on your weapon.
+
+You stop putting on your weapon.
+%%%%
+# src: delay.cc:468
+You start putting on your weapon.
+
+You start putting on your weapon.
+%%%%
+# src: delay.cc:200
+You stop putting on your amulet.
+
+You stop putting on your amulet.
+%%%%
+# src: delay.cc:468
+You start putting on your amulet.
+
+You start putting on your amulet.
+%%%%
+# src: delay.cc:200
+You stop putting on your armour.
+
+You stop putting on your armour.
+%%%%
+# src: delay.cc:468
+You start putting on your armour.
+
+You start putting on your armour.
+%%%%
+# src: delay.cc:200
+You stop parting from your weapon.
+
+You stop parting from your weapon.
+%%%%
+# src: delay.cc:468
+You start parting from your weapon.
+
+You start parting from your weapon.
+%%%%
+# src: delay.cc:200
+You stop parting from your amulet.
+
+You stop parting from your amulet.
+%%%%
+# src: delay.cc:468
+You start parting from your amulet.
+
+You start parting from your amulet.
+%%%%
+# src: delay.cc:200
+You stop parting from your armour.
+
+You stop parting from your armour.
+%%%%
+# src: delay.cc:468
+You start parting from your armour.
+
+You start parting from your armour.
+%%%%
+# src: delay.cc:200
+You stop unwielding your weapon.
+
+You stop unwielding your weapon.
+%%%%
+# src: delay.cc:468
+You start unwielding your weapon.
+
+You start unwielding your weapon.
+%%%%
+# src: delay.cc:200
+You stop unwielding your amulet.
+
+You stop unwielding your amulet.
+%%%%
+# src: delay.cc:468
+You start unwielding your amulet.
+
+You start unwielding your amulet.
+%%%%
+# src: delay.cc:200
+You stop unwielding your armour.
+
+You stop unwielding your armour.
+%%%%
+# src: delay.cc:468
+You start unwielding your armour.
+
+You start unwielding your armour.
+%%%%
+# src: delay.cc:200
+You stop removing yourself from your weapon.
+
+You stop removing yourself from your weapon.
+%%%%
+# src: delay.cc:468
+You start removing yourself from your weapon.
+
+You start removing yourself from your weapon.
+%%%%
+# src: delay.cc:200
+You stop removing yourself from your amulet.
+
+You stop removing yourself from your amulet.
+%%%%
+# src: delay.cc:468
+You start removing yourself from your amulet.
+
+You start removing yourself from your amulet.
+%%%%
+# src: delay.cc:200
+You stop removing yourself from your armour.
+
+You stop removing yourself from your armour.
+%%%%
+# src: delay.cc:468
+You start removing yourself from your armour.
+
+You start removing yourself from your armour.
+%%%%
+# src: delay.cc:200
+You stop unfusing your weapon.
+
+You stop unfusing your weapon.
+%%%%
+# src: delay.cc:468
+You start unfusing your weapon.
+
+You start unfusing your weapon.
+%%%%
+# src: delay.cc:200
+You stop unfusing your amulet.
+
+You stop unfusing your amulet.
+%%%%
+# src: delay.cc:468
+You start unfusing your amulet.
+
+You start unfusing your amulet.
+%%%%
+# src: delay.cc:200
+You stop unfusing your armour.
+
+You stop unfusing your armour.
+%%%%
+# src: delay.cc:468
+You start unfusing your armour.
+
+You start unfusing your armour.
+%%%%
+# src: delay.cc:200
+You stop removing your weapon.
+
+You stop removing your weapon.
+%%%%
+# src: delay.cc:468
+You start removing your weapon.
+
+You start removing your weapon.
+%%%%
+# src: delay.cc:200
+You stop removing your amulet.
+
+You stop removing your amulet.
+%%%%
+# src: delay.cc:468
+You start removing your amulet.
+
+You start removing your amulet.
+%%%%
+# src: delay.cc:200
+You stop removing your armour.
+
+You stop removing your armour.
+%%%%
+# src: delay.cc:468
+You start removing your armour.
+
+You start removing your armour.
+%%%%
+# src: delay.cc:733
+You finish attuning to {0}.
+
+You finish attuning to {0}.
+%%%%
+# src: delay.cc:733
+You finish wielding {0}.
+
+You finish wielding {0}.
+%%%%
+# src: delay.cc:733
+You finish haunting {0}.
+
+You finish haunting {0}.
+%%%%
+# src: delay.cc:733
+You finish fusing with {0}.
+
+You finish fusing with {0}.
+%%%%
+# src: delay.cc:733
+You finish putting on {0}.
+
+You finish putting on {0}.
+%%%%
+# src: delay.cc:733
+You finish parting from {0}.
+
+You finish parting from {0}.
+%%%%
+# src: delay.cc:733
+You finish unwielding {0}.
+
+You finish unwielding {0}.
+%%%%
+# src: delay.cc:733
+You finish removing yourself from {0}.
+
+You finish removing yourself from {0}.
+%%%%
+# src: delay.cc:733
+You finish unfusing {0}.
+
+You finish unfusing {0}.
+%%%%
+# src: delay.cc:733
+You finish removing {0}.
+
+You finish removing {0}.
+%%%%
+# src: item-use.cc:1656
+You remove {0}.
+
+You remove {0}.
+%%%%
+# src: item-use.cc:1656
+You take off {0}.
+
+You take off {0}.
+%%%%
+# src: item-use.cc:1656
+You unwield {0}.
+
+You unwield {0}.
+%%%%
+# src: mutation.cc:3629
+You are stricken with the {0}.
+
+You are stricken with the {0}.
+%%%%
+# src: mutation.cc:3629
+You are stricken with the {0} (...for a very short time).
+
+You are stricken with the {0} (...for a very short time).
+%%%%
+# src: player-reacts.cc:201
+You turn to {0} and can act again.
+
+You turn to {0} and can act again.
+%%%%
+# src: player-reacts.cc:201
+You turn to {0}.
+
+You turn to {0}.
+%%%%
+# src: player.cc:3398
+You learn {0} quicker.
+
+You learn {0} quicker.
+%%%%
+# src: player.cc:3398
+You learn {0} slower.
+
+You learn {0} slower.
+%%%%
+# src: player.cc:3398
+You learn {0} much quicker.
+
+You learn {0} much quicker.
+%%%%
+# src: player.cc:3398
+You learn {0} much slower.
+
+You learn {0} much slower.
+%%%%
+# src: player.cc:3820
+Your attack delay is about {0}.
+
+Your attack delay is about {0}.
+%%%%
+# src: player.cc:3820
+Your attack delay is about {0} (and cannot be improved with additional weapon skill).
+
+Your attack delay is about {0} (and cannot be improved with additional weapon skill).
+%%%%
+# src: player.cc:3820
+Your attack delay is about {0} (and is slowed by your shield).
+
+Your attack delay is about {0} (and is slowed by your shield).
+%%%%
+# src: player.cc:3820
+Your attack delay is about {0} (and cannot be improved with additional weapon skill) (and is slowed by your shield).
+
+Your attack delay is about {0} (and cannot be improved with additional weapon skill) (and is slowed by your shield).
+%%%%
+# src: player.cc:3820
+Your attack delay is about {0} (and is slowed by your armour).
+
+Your attack delay is about {0} (and is slowed by your armour).
+%%%%
+# src: player.cc:3820
+Your attack delay is about {0} (and cannot be improved with additional weapon skill) (and is slowed by your armour).
+
+Your attack delay is about {0} (and cannot be improved with additional weapon skill) (and is slowed by your armour).
+%%%%
+# src: player.cc:3820
+Your attack delay is about {0} (and is slowed by your shield and armour).
+
+Your attack delay is about {0} (and is slowed by your shield and armour).
+%%%%
+# src: player.cc:3820
+Your attack delay is about {0} (and cannot be improved with additional weapon skill) (and is slowed by your shield and armour).
+
+Your attack delay is about {0} (and cannot be improved with additional weapon skill) (and is slowed by your shield and armour).
+%%%%
+# src: player.cc:5158
+The liquid fire burns you!
+
+The liquid fire burns you!
+%%%%
+# src: player.cc:5158
+The liquid fire burns you terribly!
+
+The liquid fire burns you terribly!
+%%%%
+# src: player.cc:5158
+The liquid fire burns you.
+
+The liquid fire burns you.
+%%%%
+# src: player.cc:5158
+The liquid fire burns you terribly.
+
+The liquid fire burns you terribly.
+%%%%
+# src: player.cc:7774
+You are splashed with acid.
+
+You are splashed with acid.
+%%%%
+# src: player.cc:7774
+You are splashed with acid but take no damage.
+
+You are splashed with acid but take no damage.
+%%%%
+# src: skills.cc:343
+Your {0} skill increases {1} levels and is now at level {2}!
+
+Your {0} skill increases {1} levels and is now at level {2}!
+%%%%
+# src: skills.cc:343
+Your {0} skill decreases {1} levels and is now at level {2}!
+
+Your {0} skill decreases {1} levels and is now at level {2}!
+%%%%
+# src: skills.cc:343
+Your base {0} skill increases {1} levels and is now at level {2}!
+
+Your base {0} skill increases {1} levels and is now at level {2}!
+%%%%
+# src: skills.cc:343
+Your base {0} skill decreases {1} levels and is now at level {2}!
+
+Your base {0} skill decreases {1} levels and is now at level {2}!
+%%%%
+# src: skills.cc:336
+Your base {0} skill decreases to level {1}!
+
+Your base {0} skill decreases to level {1}!
+%%%%
+# src: timed-effects.cc:729
+Zin releases {0} from {1} prison.
+
+Zin releases {0} from {1} prison.
+%%%%
+# src: timed-effects.cc:729
+Zin dismisses the silver walls, freeing you.
+
+Zin dismisses the silver walls, freeing you.
+%%%%
+# src: transform.cc:2912
+{0} loses {1} in your eyes.
+
+{0} loses {1} in your eyes.
+%%%%
+# src: transform.cc:2912
+{0} loses {1} in your eye.
+
+{0} loses {1} in your eye.
+%%%%
+# src: god-abil.cc:1401
+The light of Elyvilon comforts {0}.
+
+The light of Elyvilon comforts {0}.
+%%%%
+# src: god-abil.cc:1401
+The light of Elyvilon comforts {0} and grants {1} more time in this world.
+
+The light of Elyvilon comforts {0} and grants {1} more time in this world.
+%%%%
+# src: god-abil.cc:2937
+{0} is invigorated by your prowess.
+
+{0} is invigorated by your prowess.
+%%%%
+# src: god-abil.cc:2937
+Your followers are invigorated by your prowess.
+
+Your followers are invigorated by your prowess.
+%%%%
+# src: god-passive.cc:1931
+You lunge at {0}.
+
+You lunge at {0}.
+%%%%
+# src: god-passive.cc:1931
+You lunge at {0}, in a flurry of attacks.
+
+You lunge at {0}, in a flurry of attacks.
+%%%%
+# src: god-passive.cc:1931
+You lunge with incredible momentum at {0}.
+
+You lunge with incredible momentum at {0}.
+%%%%
+# src: god-passive.cc:1931
+You lunge with incredible momentum at {0}, in a flurry of attacks.
+
+You lunge with incredible momentum at {0}, in a flurry of attacks.
+%%%%
+# src: god-passive.cc:1991
+You spin and attack {0}.
+
+You spin and attack {0}.
+%%%%
+# src: god-passive.cc:1991
+You spin and attack {0}, with incredible momentum.
+
+You spin and attack {0}, with incredible momentum.
+%%%%
+# src: god-passive.cc:1991
+You spin and attack {0} repeatedly.
+
+You spin and attack {0} repeatedly.
+%%%%
+# src: god-passive.cc:1991
+You spin and attack {0} repeatedly, with incredible momentum.
+
+You spin and attack {0} repeatedly, with incredible momentum.
+%%%%
+# src: god-passive.cc:2089
+You attack {0} from above.
+
+You attack {0} from above.
+%%%%
+# src: god-passive.cc:2089
+You attack {0} from above, with incredible momentum.
+
+You attack {0} from above, with incredible momentum.
+%%%%
+# src: god-passive.cc:2089
+You repeatedly attack {0} from above.
+
+You repeatedly attack {0} from above.
+%%%%
+# src: god-passive.cc:2089
+You repeatedly attack {0} from above, with incredible momentum.
+
+You repeatedly attack {0} from above, with incredible momentum.
+%%%%
+# src: mon-cast.cc:967
+{0} shreds {1} but does no damage.
+
+{0} shreds {1} but does no damage.
+%%%%
+# src: mon-cast.cc:967
+{0} shreds {1}.
+
+{0} shreds {1}.
+%%%%
+# src: mon-cast.cc:7237
+A freezing vortex appears around {0}!
+
+A freezing vortex appears around {0}!
+%%%%
+# src: mon-cast.cc:7237
+A freezing vortex appears and lifts {0} up!!
+
+A freezing vortex appears and lifts {0} up!!
+%%%%
+# src: mon-cast.cc:9611
+You hear a luring song.
+
+You hear a luring song.
+%%%%
+# src: mon-cast.cc:9611
+You hear a haunting song.
+
+You hear a haunting song.
+%%%%
+# src: mon-cast.cc:9611
+You hear an eerie melody.
+
+You hear an eerie melody.
+%%%%
+# src: spl-book.cc:1099
+This spell is safe to cast.
+
+This spell is safe to cast.
+%%%%
+# src: spl-book.cc:1099
+This spell is safe to cast!
+
+This spell is safe to cast!
+%%%%
+# src: spl-book.cc:1099
+This spell is mildly dangerous to cast.
+
+This spell is mildly dangerous to cast.
+%%%%
+# src: spl-book.cc:1099
+This spell is mildly dangerous to cast!
+
+This spell is mildly dangerous to cast!
+%%%%
+# src: spl-book.cc:1099
+This spell is dangerous to cast.
+
+This spell is dangerous to cast.
+%%%%
+# src: spl-book.cc:1099
+This spell is dangerous to cast!
+
+This spell is dangerous to cast!
+%%%%
+# src: spl-book.cc:1099
+This spell is quite dangerous to cast.
+
+This spell is quite dangerous to cast.
+%%%%
+# src: spl-book.cc:1099
+This spell is quite dangerous to cast!
+
+This spell is quite dangerous to cast!
+%%%%
+# src: spl-book.cc:1099
+This spell is extremely dangerous to cast.
+
+This spell is extremely dangerous to cast.
+%%%%
+# src: spl-book.cc:1099
+This spell is extremely dangerous to cast!
+
+This spell is extremely dangerous to cast!
+%%%%
+# src: spl-book.cc:1099
+This spell is astonishingly dangerous to cast.
+
+This spell is astonishingly dangerous to cast.
+%%%%
+# src: spl-book.cc:1099
+This spell is astonishingly dangerous to cast!
+
+This spell is astonishingly dangerous to cast!
+%%%%
+# src: spl-cast.cc:104
+You feel a numb sensation.
+
+You feel a numb sensation.
+%%%%
+# src: spl-cast.cc:104
+You feel a surge of power!
+
+You feel a surge of power!
+%%%%
+# src: spl-cast.cc:104
+You feel an extraordinarily numb sensation.
+
+You feel an extraordinarily numb sensation.
+%%%%
+# src: spl-cast.cc:104
+You feel an extraordinarily surge of power!
+
+You feel an extraordinarily surge of power!
+%%%%
+# src: spl-cast.cc:104
+You feel an extremely numb sensation.
+
+You feel an extremely numb sensation.
+%%%%
+# src: spl-cast.cc:104
+You feel an extremely surge of power!
+
+You feel an extremely surge of power!
+%%%%
+# src: spl-cast.cc:104
+You feel a strong numb sensation.
+
+You feel a strong numb sensation.
+%%%%
+# src: spl-cast.cc:104
+You feel a strong surge of power!
+
+You feel a strong surge of power!
+%%%%
+# src: spl-cast.cc:104
+You feel a huge numb sensation.
+
+You feel a huge numb sensation.
+%%%%
+# src: spl-cast.cc:104
+You feel a huge surge of power!
+
+You feel a huge surge of power!
+%%%%
+# src: spl-transloc.cc:1683
+Yoink! You pull the item towards yourself.
+
+Yoink! You pull the item towards yourself.
+%%%%
+# src: spl-transloc.cc:1683
+Yoink! You pull the item partway towards yourself.
+
+Yoink! You pull the item partway towards yourself.
+%%%%
+# src: spl-transloc.cc:1683
+Yoink! You pull the items towards yourself.
+
+Yoink! You pull the items towards yourself.
+%%%%
+# src: spl-transloc.cc:1683
+Yoink! You pull the items partway towards yourself.
+
+Yoink! You pull the items partway towards yourself.
+%%%%
+# src: spl-transloc.cc:1859
+Waves of gravity draw inward.
+
+Waves of gravity draw inward.
+%%%%
+# src: spl-transloc.cc:1859
+Waves of gravity draw inward around {0}.
+
+Waves of gravity draw inward around {0}.
+%%%%
+# src: terrain.cc:2597
+The wall freezes {0}.
+
+The wall freezes {0}.
+%%%%
+# src: terrain.cc:2597
+The wall freezes {0} but does no damage.
+
+The wall freezes {0} but does no damage.
+%%%%
+# src: terrain.cc:2597
+The frigid air chills {0}.
+
+The frigid air chills {0}.
+%%%%
+# src: terrain.cc:2597
+The frigid air chills {0} but does no damage.
+
+The frigid air chills {0} but does no damage.
+%%%%
+# src: xom.cc:2703
+{0} suddenly looks {1}!
+
+{0} suddenly looks {1}!
+%%%%
+# src: xom.cc:2703
+{0} suddenly starts {1}!
+
+{0} suddenly starts {1}!
+%%%%
+# src: xom.cc:1543
+One web bursts into flame!
+
+One web bursts into flame!
+%%%%
+# src: xom.cc:1543
+Two webs burst into flame!
+
+Two webs burst into flame!
+%%%%
+# src: xom.cc:1543
+Three webs burst into flame!
+
+Three webs burst into flame!
+%%%%
+# src: xom.cc:1543
+Four webs burst into flame!
+
+Four webs burst into flame!
+%%%%
+# src: xom.cc:1543
+Five webs burst into flame!
+
+Five webs burst into flame!
+%%%%
+# src: xom.cc:1543
+Six webs burst into flame!
+
+Six webs burst into flame!
+%%%%
+# src: xom.cc:1543
+Seven webs burst into flame!
+
+Seven webs burst into flame!
+%%%%
+# src: xom.cc:1543
+Eight webs burst into flame!
+
+Eight webs burst into flame!
+%%%%
+# src: xom.cc:1543
+Nine webs burst into flame!
+
+Nine webs burst into flame!
+%%%%
+# src: xom.cc:1543
+Ten webs burst into flame!
+
+Ten webs burst into flame!
+%%%%
+# src: xom.cc:1543
+Eleven webs burst into flame!
+
+Eleven webs burst into flame!
+%%%%
+# src: xom.cc:1543
+Twelve webs burst into flame!
+
+Twelve webs burst into flame!
+%%%%
+# src: xom.cc:1543
+Thirteen webs burst into flame!
+
+Thirteen webs burst into flame!
+%%%%
+# src: xom.cc:1543
+Fourteen webs burst into flame!
+
+Fourteen webs burst into flame!
+%%%%
+# src: xom.cc:1543
+Fifteen webs burst into flame!
+
+Fifteen webs burst into flame!
+%%%%
+# src: xom.cc:1543
+Sixteen webs burst into flame!
+
+Sixteen webs burst into flame!
+%%%%
+# src: xom.cc:1543
+Seventeen webs burst into flame!
+
+Seventeen webs burst into flame!
+%%%%
+# src: xom.cc:1543
+Eighteen webs burst into flame!
+
+Eighteen webs burst into flame!
+%%%%
+# src: xom.cc:1543
+Nineteen webs burst into flame!
+
+Nineteen webs burst into flame!
+%%%%
+# src: xom.cc:1543
+Twenty webs burst into flame!
+
+Twenty webs burst into flame!
+%%%%
+# src: movement.cc:1245
+You stride towards {0}!
+
+You stride towards {0}!
+%%%%
+# src: movement.cc:1245
+You stride towards {0} with incredible speed!
+
+You stride towards {0} with incredible speed!
+%%%%
+# src: movement.cc:1245
+You stampede towards {0}!
+
+You stampede towards {0}!
+%%%%
+# src: movement.cc:1245
+You stampede towards {0} with incredible speed!
+
+You stampede towards {0} with incredible speed!
+%%%%
+# src: movement.cc:1245
+You rampage towards {0}!
+
+You rampage towards {0}!
+%%%%
+# src: movement.cc:1245
+You rampage towards {0} with incredible speed!
+
+You rampage towards {0} with incredible speed!
+%%%%
+# src: mon-abil.cc:1540
+The solar flare engulfs {0}.
+
+The solar flare engulfs {0}.
+%%%%
+# src: travel.cc:5208
+Found {0} item.
+
+Found {0} item.
+%%%%
+# src: travel.cc:5208
+Found {0} shop.
+
+Found {0} shop.
+%%%%
+# src: travel.cc:5208
+Found {0} altar.
+
+Found {0} altar.
+%%%%
+# src: travel.cc:5208
+Found {0} portal.
+
+Found {0} portal.
+%%%%
+# src: travel.cc:5208
+Found {0} stair.
+
+Found {0} stair.
+%%%%
+# src: travel.cc:5208
+Found {0} hatch.
+
+Found {0} hatch.
+%%%%
+# src: travel.cc:5208
+Found {0} transporter.
+
+Found {0} transporter.
+%%%%
+# src: travel.cc:5208
+Found {0} runed door.
+
+Found {0} runed door.
+%%%%
+# src: travel.cc:5208
+Found {0} runelights.
+
+Found {0} runelights.
+%%%%
+# src: travel.cc:5208
+Found {0} mutation catalysts.
+
+Found {0} mutation catalysts.
+%%%%
+# src: player-stats.cc:186
+You feel stupid.
+
+You feel stupid.
+%%%%
+# src: player-stats.cc:186
+You feel clever.
+
+You feel clever.
+%%%%
+# src: player-stats.cc:186
+You feel weakened.
+
+You feel weakened.
+%%%%
+# src: spl-damage.cc:1014
+The confined air twists around weakly and strikes {0}.
+
+The confined air twists around weakly and strikes {0}.
+%%%%
+# src: spl-damage.cc:1014
+The confined air twists around weakly and strikes {0} but does no damage.
+
+The confined air twists around weakly and strikes {0} but does no damage.
+%%%%
+# src: spl-damage.cc:1014
+The air twists around and strikes {0}.
+
+The air twists around and strikes {0}.
+%%%%
+# src: spl-damage.cc:1014
+The air twists around and strikes {0} but does no damage.
+
+The air twists around and strikes {0} but does no damage.
+%%%%
+# src: spl-damage.cc:1014
+The open air twists around violently and strikes {0}.
+
+The open air twists around violently and strikes {0}.
+%%%%
+# src: spl-damage.cc:1014
+The open air twists around violently and strikes {0} but does no damage.
+
+The open air twists around violently and strikes {0} but does no damage.
+%%%%
+# src: actor.cc:821
+{0} is constricted.
+
+{0} is constricted.
+%%%%
+# src: actor.cc:821
+{0} are constricted.
+
+{0} are constricted.
+%%%%
+# src: actor.cc:821
+You are constricted.
+
+You are constricted.
+%%%%
+# src: actor.cc:984
+{0} collides with {1}.
+
+{0} collides with {1}.
+%%%%
+# src: actor.cc:984
+{0} collide with {1}.
+
+{0} collide with {1}.
+%%%%
+# src: actor.cc:984
+You collide with {0}.
+
+You collide with {0}.
+%%%%
+# src: actor.cc:1022
+{0} slams into {1}.
+
+{0} slams into {1}.
+%%%%
+# src: actor.cc:1022
+{0} slam into {1}.
+
+{0} slam into {1}.
+%%%%
+# src: actor.cc:1022
+You slam into {0}.
+
+You slam into {0}.
+%%%%
+# src: directn.cc:3012
+There is an entrance to {0} here.
+
+There is an entrance to {0} here.
+%%%%
+# src: player-reacts.cc:1308
+Your {0} attunes itself to your body, and you begin to {1}.
+
+Your {0} attunes itself to your body, and you begin to {1}.
+%%%%
+# src: player-reacts.cc:1308
+Your {0} attune themselves to your body, and you begin to {1}.
+
+Your {0} attune themselves to your body, and you begin to {1}.
+%%%%
+# src: player-reacts.cc:1300
+regenerate more quickly
+
+regenerate more quickly
+%%%%
+# src: player-reacts.cc:1300
+regenerate health and magic more quickly
+
+regenerate health and magic more quickly
+%%%%
+# src: player-reacts.cc:1300
+regenerate magic more quickly
+
+regenerate magic more quickly
+%%%%
+# src: player-reacts.cc:1300
+extract magic from the potions you drink
+
+extract magic from the potions you drink
+%%%%
+# src: god-abil.cc:3786
+{0} invites you to visit her {1}.
+
+{0} invites you to visit her {1}.
+%%%%
+# src: god-abil.cc:3786
+{0} invites you to visit his {1}.
+
+{0} invites you to visit his {1}.
+%%%%
+# src: god-abil.cc:3786
+{0} invites you to visit their {1}.
+
+{0} invites you to visit their {1}.
+%%%%
+# src: god-abil.cc:3786
+{0} invites you to visit its {1}.
+
+{0} invites you to visit its {1}.
+%%%%
+# src: religion.cc:1915
+{0} remembers her {1} {2}.
+
+{0} remembers her {1} {2}.
+%%%%
+# src: religion.cc:1915
+{0} remembers his {1} {2}.
+
+{0} remembers his {1} {2}.
+%%%%
+# src: religion.cc:1915
+{0} remembers their {1} {2}.
+
+{0} remembers their {1} {2}.
+%%%%
+# src: religion.cc:1915
+{0} remembers its {1} {2}.
+
+{0} remembers its {1} {2}.
+%%%%
+# src: monster.cc:779
+Its hand briefly passes through it before it manages to get a firm grip on it.
+
+Its hand briefly passes through it before it manages to get a firm grip on it.
+%%%%
+# src: monster.cc:779
+Its hands briefly pass through it before it manages to get a firm grip on it.
+
+Its hands briefly pass through it before it manages to get a firm grip on it.
+%%%%
+# src: monster.cc:779
+Its tentacle briefly passes through it before it manages to get a firm grip on it.
+
+Its tentacle briefly passes through it before it manages to get a firm grip on it.
+%%%%
+# src: monster.cc:779
+Its tentacles briefly pass through it before it manages to get a firm grip on it.
+
+Its tentacles briefly pass through it before it manages to get a firm grip on it.
+%%%%
+# src: monster.cc:779
+Its paw briefly passes through it before it manages to get a firm grip on it.
+
+Its paw briefly passes through it before it manages to get a firm grip on it.
+%%%%
+# src: monster.cc:779
+Its paws briefly pass through it before it manages to get a firm grip on it.
+
+Its paws briefly pass through it before it manages to get a firm grip on it.
+%%%%
+# src: monster.cc:779
+Its claw briefly passes through it before it manages to get a firm grip on it.
+
+Its claw briefly passes through it before it manages to get a firm grip on it.
+%%%%
+# src: monster.cc:779
+Its claws briefly pass through it before it manages to get a firm grip on it.
+
+Its claws briefly pass through it before it manages to get a firm grip on it.
+%%%%
+# src: monster.cc:779
+His hand briefly passes through it before he manages to get a firm grip on it.
+
+His hand briefly passes through it before he manages to get a firm grip on it.
+%%%%
+# src: monster.cc:779
+His hands briefly pass through it before he manages to get a firm grip on it.
+
+His hands briefly pass through it before he manages to get a firm grip on it.
+%%%%
+# src: monster.cc:779
+His tentacle briefly passes through it before he manages to get a firm grip on it.
+
+His tentacle briefly passes through it before he manages to get a firm grip on it.
+%%%%
+# src: monster.cc:779
+His tentacles briefly pass through it before he manages to get a firm grip on it.
+
+His tentacles briefly pass through it before he manages to get a firm grip on it.
+%%%%
+# src: monster.cc:779
+His paw briefly passes through it before he manages to get a firm grip on it.
+
+His paw briefly passes through it before he manages to get a firm grip on it.
+%%%%
+# src: monster.cc:779
+His paws briefly pass through it before he manages to get a firm grip on it.
+
+His paws briefly pass through it before he manages to get a firm grip on it.
+%%%%
+# src: monster.cc:779
+His claw briefly passes through it before he manages to get a firm grip on it.
+
+His claw briefly passes through it before he manages to get a firm grip on it.
+%%%%
+# src: monster.cc:779
+His claws briefly pass through it before he manages to get a firm grip on it.
+
+His claws briefly pass through it before he manages to get a firm grip on it.
+%%%%
+# src: monster.cc:779
+Her hand briefly passes through it before she manages to get a firm grip on it.
+
+Her hand briefly passes through it before she manages to get a firm grip on it.
+%%%%
+# src: monster.cc:779
+Her hands briefly pass through it before she manages to get a firm grip on it.
+
+Her hands briefly pass through it before she manages to get a firm grip on it.
+%%%%
+# src: monster.cc:779
+Her tentacle briefly passes through it before she manages to get a firm grip on it.
+
+Her tentacle briefly passes through it before she manages to get a firm grip on it.
+%%%%
+# src: monster.cc:779
+Her tentacles briefly pass through it before she manages to get a firm grip on it.
+
+Her tentacles briefly pass through it before she manages to get a firm grip on it.
+%%%%
+# src: monster.cc:779
+Her paw briefly passes through it before she manages to get a firm grip on it.
+
+Her paw briefly passes through it before she manages to get a firm grip on it.
+%%%%
+# src: monster.cc:779
+Her paws briefly pass through it before she manages to get a firm grip on it.
+
+Her paws briefly pass through it before she manages to get a firm grip on it.
+%%%%
+# src: monster.cc:779
+Her claw briefly passes through it before she manages to get a firm grip on it.
+
+Her claw briefly passes through it before she manages to get a firm grip on it.
+%%%%
+# src: monster.cc:779
+Her claws briefly pass through it before she manages to get a firm grip on it.
+
+Her claws briefly pass through it before she manages to get a firm grip on it.
+%%%%
+# src: monster.cc:779
+Their hand briefly passes through it before they manage to get a firm grip on it.
+
+Their hand briefly passes through it before they manage to get a firm grip on it.
+%%%%
+# src: monster.cc:779
+Their hands briefly pass through it before they manage to get a firm grip on it.
+
+Their hands briefly pass through it before they manage to get a firm grip on it.
+%%%%
+# src: monster.cc:779
+Their tentacle briefly passes through it before they manage to get a firm grip on it.
+
+Their tentacle briefly passes through it before they manage to get a firm grip on it.
+%%%%
+# src: monster.cc:779
+Their tentacles briefly pass through it before they manage to get a firm grip on it.
+
+Their tentacles briefly pass through it before they manage to get a firm grip on it.
+%%%%
+# src: monster.cc:779
+Their paw briefly passes through it before they manage to get a firm grip on it.
+
+Their paw briefly passes through it before they manage to get a firm grip on it.
+%%%%
+# src: monster.cc:779
+Their paws briefly pass through it before they manage to get a firm grip on it.
+
+Their paws briefly pass through it before they manage to get a firm grip on it.
+%%%%
+# src: monster.cc:779
+Their claw briefly passes through it before they manage to get a firm grip on it.
+
+Their claw briefly passes through it before they manage to get a firm grip on it.
+%%%%
+# src: monster.cc:779
+Their claws briefly pass through it before they manage to get a firm grip on it.
+
+Their claws briefly pass through it before they manage to get a firm grip on it.
+%%%%
+# src: beam.cc:3845
+You lash out against {0} attempt to control you!
+
+You lash out against {0} attempt to control you!
+%%%%
+# src: beam.cc:3845
+You lash out against the attempt to control you!
+
+You lash out against the attempt to control you!
+%%%%

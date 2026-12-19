@@ -1,8 +1,0 @@
-missing	The light of Elyvilon comforts {0}{1}.
-missing	{0} {1}{2}invigorated by your prowess.
-missing	{0} invites you to visit {1} {2}{3}{4}.
-missing	{0} {1}soul becomes fuel for the torch.
-missing	You lunge{0} at {1}{2}.
-missing	You spin and attack {0}{1}{2}.
-missing	You {0}attack {1} from above{2}.
-missing	{0} remembers {1} {2} {3}.

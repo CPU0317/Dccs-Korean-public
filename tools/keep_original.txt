@@ -173,3 +173,140 @@ strings/messages-player.txt:marshalled monster #{0} {1}
 strings/messages-player.txt:marshalled monster #{0} {1} out of bounds at ({2}, {3})
 strings/messages-player.txt:unmarshalled monster #{0} {1}
 strings/messages-player.txt:unmarshalled monster #{0} {1} out of bounds at ({2}, {3})
+# 개발자용 디버그·오류 메시지와 위저드 모드 전용 이름: 일반 플레이에서는 보이지 않아 원문 유지.
+strings/messages-items.txt:lua error: {0}
+strings/messages-items.txt:ch_force_autopickup failed: {0}
+strings/messages-items.txt:running generate_weapon_item tests.
+strings/messages-items.txt:running generate_armour_item tests.
+strings/messages-monsters.txt:monster {0} became detached from env.mgrid in handle_monster_move() loop
+strings/messages-monsters.txt:monster {0} re-attached itself to env.mgrid in handle_monster_move() loop
+strings/messages-monsters.txt:in spawn_random_monsters()
+strings/messages-monsters.txt:in place_monster()
+strings/messages-monsters.txt:in _choose_band()
+strings/messages-monsters.txt:in mons_place()
+strings/messages-monsters.txt:set class random_monster
+strings/messages-monsters.txt:call _pick_zot_exit_defender()
+strings/messages-monsters.txt:connector placement failed at {0} {1}
+strings/messages-monsters.txt:pathed to {0} {1} from {2} {3} mid {4} count {5}
+strings/messages-player.txt:reading tile_names[{0}] = {1}
+strings/messages-player.txt:index out of bounds: idx = {0} - 1, size(tile_names) = {1}
+strings/messages-travel.txt:swap_features(): no boring squares on level?
+strings/messages-ui.txt:global_info:: num_visits: {0}, levels_seen: {1}
+strings/messages-ui.txt:curr_placeinfo:: num_visits: {0}, levels_seen: {1}
+strings/messages-ui.txt:placed ghost is not mons_player_ghost, but {0}
+strings/messages-ui.txt:options error: bad monster_list_colour: '{0}'
+strings/messages-ui.txt:bad monster_list_colour key: {0}
+strings/messages-ui.txt:options error: bad custom_text_colours key: '{0}'
+strings/messages-ui.txt:bad custom_text_colours: {0}
+strings/messages-ui.txt:options error: missing colour in message_colour setting: '{0}'
+strings/messages-ui.txt:options error: bad colour '{0}' in message_colour setting: '{1}'
+strings/messages-ui.txt:setting crawl_dir to `{0}`.
+strings/messages.txt:opengl error {0}
+strings/messages.txt:mipmap setup: disabled because opengl version: {0} does not provide glgeneratemipmap.
+strings/messages.txt:mipmap setup: disabled because sdl_gl_loadlibrary failed.
+strings/messages.txt:mipmap setup: failed to load glgeneratemipmap function.
+strings/messages.txt:bad unique tracking: {0} placed={1} was_set={2} is_set={3}
+strings/messages.txt:dgn.set_random_mon_list() : colour for {0} being ignored.
+strings/messages.txt:dgn.set_random_mon_list() : items for {0} being ignored.
+strings/messages.txt:dgn_set_map failed for '{0}': {1}
+strings/messages.txt:dgn_set_map failed: {0}
+strings/messages.txt:lua_marker exec error: {0}
+strings/messages.txt:lua_marker load error: {0}
+strings/messages.txt:lua_marker_mapless exec error: {0}
+strings/messages.txt:mlua error: {0}
+strings/messages.txt:notify_dgn_event: lua error: {0}
+strings/messages.txt:map {0} has temple_overflow_god tags but no count tag
+strings/messages.txt:you can only abyss_teleport() inside the abyss.
+strings/messages.txt:_xom_makes_you_cast_random_spell(); spell: {0}
+strings/messages.txt:_xom_random_pal(); xl variance roll: {0}
+strings/messages.txt:_move_stair(): failed to move {0}
+strings/messages.txt:xom_acts({0}, {1})
+strings/messages.txt:can't write 'xom_debug.stat'. aborting.
+strings/messages.txt:results written into 'xom_debug.stat'.
+strings/nouns-items.txt:ring of rpois
+strings/nouns-items.txt:ring of sinv
+strings/nouns-items.txt:ring of rcorr
+# 범용 조립 틀(빈칸만 있는 원본 추출 키): 실제 문장은 strings/messages-runtime.txt 등의 구체적인 키가 번역한다.
+# 이 틀에 한국어를 넣으면 더 구체적인 키가 없는 문장을 잘못 조립하므로 비워 둔다.
+strings/messages-combat.txt:you{0}
+strings/messages-combat.txt:the {0} {1} {2}!
+strings/messages-combat.txt:the {0} {1} {2}{3}{4}{5}
+strings/messages-combat.txt:the {0} {1} {2}.
+strings/messages-combat.txt:{0}{1} misses {2}.
+strings/messages-combat.txt:{0} {1} {2} but {3} no damage.
+strings/messages-combat.txt:{0} and strikes {1}{2}
+strings/messages-combat.txt:you devour {0}{1}!
+strings/messages-combat.txt:you {0} {1}{2}.
+strings/messages-combat.txt:you{0} miss {1}{2}.
+strings/messages-combat.txt:you {0} {1}{2}{3}{4}{5}{6}
+strings/messages-combat.txt:you {0}!
+strings/messages-combat.txt:you {0} {1}!
+strings/messages-combat.txt:the {0}{1} misses {2}.
+strings/messages-combat.txt:the {0} {1} {2}{3} but does no damage.
+strings/messages-combat.txt:you freeze {0}{1}{2}
+strings/messages-combat.txt:{0} and strikes {1}{2}{3}
+strings/messages-combat.txt:flames lash {0}{1}.
+strings/messages-items.txt:you have {0} {1}.
+strings/messages-items.txt:you {0} {1}.
+strings/messages-monsters.txt:{0} writhes{1} as voices assail {2} {3}.
+strings/messages-monsters.txt:{0} assumes the form of {1}{2}!
+strings/messages-monsters.txt:{0} ignites a memory of {1}{2}.
+strings/messages-monsters.txt:the solar flare engulfs {0}{1}.
+strings/messages-monsters.txt:you hear a{0} slurping noise.
+strings/messages-monsters.txt:something unseen {0}
+strings/messages-monsters.txt:the {0} mimic {1}vanishes{2}!
+strings/messages-monsters.txt:{0} {1} briefly {2} through it before {3} {4} to get a firm grip on it.
+strings/messages-monsters.txt:doom befalls {0}, leaving {1} {2}.
+strings/messages-monsters.txt:you {0}{1} at {2}!
+strings/messages-monsters.txt:you {0}{1}{2}!
+strings/messages-player.txt:you stop {0} your {1}.
+strings/messages-player.txt:you start {0} your {1}.
+strings/messages-player.txt:you finish {0} {1}.
+strings/messages-player.txt:you feel {0}.
+strings/messages-player.txt:you are stricken with the {0}{1}.
+strings/messages-player.txt:you turn to {0}{1}.
+strings/messages-player.txt:your {0} attune{1} to your body, and you begin to {2}.
+strings/messages-player.txt:you learn {0} {1}{2}.
+strings/messages-player.txt:your attack delay is about {0}{1}{2}.
+strings/messages-player.txt:the liquid fire burns you{0}{1}
+strings/messages-player.txt:you are splashed with acid{0}{1}
+strings/messages-player.txt:you {0}
+strings/messages-player.txt:the {0}{1} flies open!
+strings/messages-player.txt:the {0}{1} flies open with a bang!
+strings/messages-player.txt:as you open the {0}{1}, it creaks loudly!
+strings/messages-player.txt:you slam the {0}{1} shut{2}!
+strings/messages-player.txt:you slam the {0}{1} shut with a bang{2}!
+strings/messages-player.txt:as you close the {0}{1}{2}, it creaks loudly!
+strings/messages-player.txt:you reach down and close the {0}{1}{2}.
+strings/messages-player.txt:you close the {0}{1}{2}.
+strings/messages-player.txt:your {0}{1} skill {2} to level {3}!
+strings/messages-player.txt:your {0}{1} skill {2} {3} levels and is now at level {4}!
+strings/messages-player.txt:zin {0} {1} {2}.
+strings/messages-player.txt:{0} loses {1} in your eye{2}.
+strings/messages-religion.txt:the light of elyvilon comforts {0}{1}.
+strings/messages-religion.txt:{0} {1}{2}invigorated by your prowess.
+strings/messages-religion.txt:{0} invites you to visit {1} {2}{3}{4}.
+strings/messages-religion.txt:{0} {1}soul becomes fuel for the torch.
+strings/messages-religion.txt:you lunge{0} at {1}{2}.
+strings/messages-religion.txt:you spin and attack {0}{1}{2}.
+strings/messages-religion.txt:you {0}attack {1} from above{2}.
+strings/messages-religion.txt:{0} remembers {1} {2} {3}.
+strings/messages-spells.txt:{0} shreds {1}{2}
+strings/messages-spells.txt:a freezing vortex appears {0}{1}{2}!
+strings/messages-spells.txt:{0} throws {1} {2}!
+strings/messages-spells.txt:{0} unleashes a {1} howl, {2}
+strings/messages-spells.txt:you hear {0}.
+strings/messages-spells.txt:this spell is {0} to cast{1}
+strings/messages-spells.txt:you feel {0} {1}
+strings/messages-spells.txt:yoink! you pull the item{0} {1}towards yourself.
+strings/messages-spells.txt:waves of gravity draw inward{0}{1}.
+strings/messages-travel.txt:you {0} towards {1}{2}!
+strings/messages-travel.txt:the wall freezes {0}{1}{2}
+strings/messages-travel.txt:the frigid air chills {0}{1}{2}
+strings/messages-travel.txt:found {0} {1}.
+strings/messages-ui.txt:{0}{1} here.
+strings/messages.txt:{0} {1} constricted{2}{3}
+strings/messages.txt:{0} {1} with {2}{3}
+strings/messages.txt:{0} {1} into {2}{3}
+strings/messages.txt:{0} {1} into flame!
+strings/messages.txt:{0} suddenly {1} {2}!

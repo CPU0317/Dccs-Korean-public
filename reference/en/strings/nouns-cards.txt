@@ -1,0 +1,83 @@
+# 자동 생성: tools/extract_nouns.py (DCSS 0.35.0 원본 소스)
+# 키 = 관사 없는 영문 소문자 명사. 번역은 translations/ko/strings/ 의 같은 파일에 작성.
+%%%%
+# decks.cc card_name
+velocity
+
+Velocity
+%%%%
+# decks.cc card_name
+exile
+
+Exile
+%%%%
+# decks.cc card_name
+elixir
+
+the Elixir
+%%%%
+# decks.cc card_name
+wild magic
+
+Wild Magic
+%%%%
+# decks.cc card_name
+elements
+
+the Elements
+%%%%
+# decks.cc card_name
+pentagram
+
+the Pentagram
+%%%%
+# decks.cc card_name
+dance
+
+the Dance
+%%%%
+# decks.cc card_name
+swarm
+
+the Swarm
+%%%%
+# decks.cc card_name
+rangers
+
+the Rangers
+%%%%
+# decks.cc card_name
+vitriol
+
+Vitriol
+%%%%
+# decks.cc card_name
+cloud
+
+the Cloud
+%%%%
+# decks.cc card_name
+storm
+
+the Storm
+%%%%
+# decks.cc card_name
+torment
+
+Torment
+%%%%
+# decks.cc card_name
+swine
+
+the Swine
+%%%%
+# decks.cc card_name
+illusion
+
+the Illusion
+%%%%
+# decks.cc card_name
+degeneration
+
+Degeneration
+%%%%

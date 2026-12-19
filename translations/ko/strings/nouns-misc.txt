@@ -46,6 +46,166 @@ something
 무언가
 %%%%
 #ko-verified: 0.35.0
+door
+
+문
+%%%%
+#ko-verified: 0.35.0
+gate
+
+관문
+%%%%
+#ko-verified: 0.35.0
+huge gate
+
+거대한 관문
+%%%%
+#ko-verified: 0.35.0
+zero
+
+0
+%%%%
+#ko-verified: 0.35.0
+one
+
+1
+%%%%
+#ko-verified: 0.35.0
+two
+
+2
+%%%%
+#ko-verified: 0.35.0
+three
+
+3
+%%%%
+#ko-verified: 0.35.0
+four
+
+4
+%%%%
+#ko-verified: 0.35.0
+five
+
+5
+%%%%
+#ko-verified: 0.35.0
+six
+
+6
+%%%%
+#ko-verified: 0.35.0
+seven
+
+7
+%%%%
+#ko-verified: 0.35.0
+eight
+
+8
+%%%%
+#ko-verified: 0.35.0
+nine
+
+9
+%%%%
+#ko-verified: 0.35.0
+ten
+
+10
+%%%%
+#ko-verified: 0.35.0
+eleven
+
+11
+%%%%
+#ko-verified: 0.35.0
+twelve
+
+12
+%%%%
+#ko-verified: 0.35.0
+thirteen
+
+13
+%%%%
+#ko-verified: 0.35.0
+fourteen
+
+14
+%%%%
+#ko-verified: 0.35.0
+fifteen
+
+15
+%%%%
+#ko-verified: 0.35.0
+sixteen
+
+16
+%%%%
+#ko-verified: 0.35.0
+seventeen
+
+17
+%%%%
+#ko-verified: 0.35.0
+eighteen
+
+18
+%%%%
+#ko-verified: 0.35.0
+nineteen
+
+19
+%%%%
+#ko-verified: 0.35.0
+twenty
+
+20
+%%%%
+#ko-verified: 0.35.0
+flesh
+
+살
+%%%%
+#ko-verified: 0.35.0
+fossilised flesh
+
+화석이 된 살
+%%%%
+#ko-verified: 0.35.0
+shell
+
+껍데기
+%%%%
+#ko-verified: 0.35.0
+icy fur
+
+얼음 털
+%%%%
+#ko-verified: 0.35.0
+carapace
+
+갑각
+%%%%
+#ko-verified: 0.35.0
+wood
+
+나무
+%%%%
+#ko-verified: 0.35.0
+vapour
+
+수증기
+%%%%
+#ko-verified: 0.35.0
+card
+
+카드
+%%%%
+#ko-verified: 0.35.0
 itself
 
 자신

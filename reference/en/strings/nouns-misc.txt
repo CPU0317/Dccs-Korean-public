@@ -46,6 +46,166 @@ something
 
 something
 %%%%
+# mon-act.cc door opening
+door
+
+door
+%%%%
+# mon-act.cc door opening
+gate
+
+gate
+%%%%
+# mon-act.cc door opening
+huge gate
+
+huge gate
+%%%%
+# english.cc number_in_words
+zero
+
+zero
+%%%%
+# english.cc number_in_words
+one
+
+one
+%%%%
+# english.cc number_in_words
+two
+
+two
+%%%%
+# english.cc number_in_words
+three
+
+three
+%%%%
+# english.cc number_in_words
+four
+
+four
+%%%%
+# english.cc number_in_words
+five
+
+five
+%%%%
+# english.cc number_in_words
+six
+
+six
+%%%%
+# english.cc number_in_words
+seven
+
+seven
+%%%%
+# english.cc number_in_words
+eight
+
+eight
+%%%%
+# english.cc number_in_words
+nine
+
+nine
+%%%%
+# english.cc number_in_words
+ten
+
+ten
+%%%%
+# english.cc number_in_words
+eleven
+
+eleven
+%%%%
+# english.cc number_in_words
+twelve
+
+twelve
+%%%%
+# english.cc number_in_words
+thirteen
+
+thirteen
+%%%%
+# english.cc number_in_words
+fourteen
+
+fourteen
+%%%%
+# english.cc number_in_words
+fifteen
+
+fifteen
+%%%%
+# english.cc number_in_words
+sixteen
+
+sixteen
+%%%%
+# english.cc number_in_words
+seventeen
+
+seventeen
+%%%%
+# english.cc number_in_words
+eighteen
+
+eighteen
+%%%%
+# english.cc number_in_words
+nineteen
+
+nineteen
+%%%%
+# english.cc number_in_words
+twenty
+
+twenty
+%%%%
+# dat/forms flesh_name
+flesh
+
+flesh
+%%%%
+# dat/forms flesh_name
+fossilised flesh
+
+fossilised flesh
+%%%%
+# dat/forms flesh_name
+shell
+
+shell
+%%%%
+# dat/forms flesh_name
+icy fur
+
+icy fur
+%%%%
+# dat/forms flesh_name
+carapace
+
+carapace
+%%%%
+# dat/forms flesh_name
+wood
+
+wood
+%%%%
+# dat/forms flesh_name
+vapour
+
+vapour
+%%%%
+# decks.cc
+card
+
+card
+%%%%
 # english.cc reflexive pronoun
 itself
 

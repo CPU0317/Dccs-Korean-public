@@ -222,3 +222,14 @@ strings/messages.txt:{0} {1} discharges{2}, shocking {3}{4}
 database/randbook.txt:starting level book
 database/randbook.txt:moderate level book
 database/randbook.txt:_difficult level book owner_
+# 대명사 빈칸(its/his/her)은 한국어에서 생략한다.
+strings/messages-runtime.txt:{0} writhes in pain as voices assail {1} mind.
+strings/messages-runtime.txt:{0} writhes as voices assail {1} body.
+strings/messages-runtime.txt:{0} writhes in pain as voices assail {1} body.
+strings/messages-runtime.txt:{0} writhes as voices assail {1} mind.
+strings/messages-runtime.txt:doom befalls {0}, leaving {1} deeply drained.
+strings/messages-runtime.txt:doom befalls {0}, leaving {1} {2}.
+strings/messages-runtime.txt:zin releases {0} from {1} prison.
+strings/messages-runtime.txt:{0} loses {1} in your eyes.
+strings/messages-runtime.txt:{0} loses {1} in your eye.
+strings/messages-runtime.txt:the light of elyvilon comforts {0} and grants {1} more time in this world.

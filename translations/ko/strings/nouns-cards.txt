@@ -1,0 +1,82 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/nouns-cards.txt
+%%%%
+#ko-verified: 0.35.0
+velocity
+
+속도
+%%%%
+#ko-verified: 0.35.0
+exile
+
+추방
+%%%%
+#ko-verified: 0.35.0
+elixir
+
+영약
+%%%%
+#ko-verified: 0.35.0
+wild magic
+
+야생 마법
+%%%%
+#ko-verified: 0.35.0
+elements
+
+원소
+%%%%
+#ko-verified: 0.35.0
+pentagram
+
+오망성
+%%%%
+#ko-verified: 0.35.0
+dance
+
+춤
+%%%%
+#ko-verified: 0.35.0
+swarm
+
+무리
+%%%%
+#ko-verified: 0.35.0
+rangers
+
+순찰자들
+%%%%
+#ko-verified: 0.35.0
+vitriol
+
+황산
+%%%%
+#ko-verified: 0.35.0
+cloud
+
+구름
+%%%%
+#ko-verified: 0.35.0
+storm
+
+폭풍
+%%%%
+#ko-verified: 0.35.0
+torment
+
+고문
+%%%%
+#ko-verified: 0.35.0
+swine
+
+돼지
+%%%%
+#ko-verified: 0.35.0
+illusion
+
+환영
+%%%%
+#ko-verified: 0.35.0
+degeneration
+
+퇴화
+%%%%

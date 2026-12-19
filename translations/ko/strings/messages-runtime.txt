@@ -872,3 +872,1771 @@ A malevolent force fills {0}...
 
 악의에 찬 힘이 {0}에 가득하다...
 %%%%
+You barely resist.
+
+간신히 저항했다.
+%%%%
+You struggle to resist.
+
+힘겹게 저항했다.
+%%%%
+You resist with significant effort.
+
+상당히 애써서 저항했다.
+%%%%
+You resist with some effort.
+
+조금 애써서 저항했다.
+%%%%
+You easily resist.
+
+쉽게 저항했다.
+%%%%
+You resist with almost no effort.
+
+거의 힘들이지 않고 저항했다.
+%%%%
+{0} barely resists.
+
+{0:이} 간신히 저항했다.
+%%%%
+{0} struggles to resist.
+
+{0:이} 힘겹게 저항했다.
+%%%%
+{0} resists with significant effort.
+
+{0:이} 상당히 애써서 저항했다.
+%%%%
+{0} resists with some effort.
+
+{0:이} 조금 애써서 저항했다.
+%%%%
+{0} easily resists.
+
+{0:이} 쉽게 저항했다.
+%%%%
+{0} resists with almost no effort.
+
+{0:이} 거의 힘들이지 않고 저항했다.
+%%%%
+{0} unleashes a terrible howl, and it begins to echo in your mind!
+
+{0:이} 끔찍한 울부짖음을 토해 냈다. 그 소리가 머릿속에서 울리기 시작했다!
+%%%%
+{0} unleashes a terrible howl, but you barely resist.
+
+{0:이} 끔찍한 울부짖음을 토해 냈지만, 당신은 간신히 저항했다.
+%%%%
+{0} unleashes a terrible howl, but you struggle to resist.
+
+{0:이} 끔찍한 울부짖음을 토해 냈지만, 당신은 힘겹게 저항했다.
+%%%%
+{0} unleashes a terrible howl, but you resist with significant effort.
+
+{0:이} 끔찍한 울부짖음을 토해 냈지만, 당신은 상당히 애써서 저항했다.
+%%%%
+{0} unleashes a terrible howl, but you resist with some effort.
+
+{0:이} 끔찍한 울부짖음을 토해 냈지만, 당신은 조금 애써서 저항했다.
+%%%%
+{0} unleashes a terrible howl, but you easily resist.
+
+{0:이} 끔찍한 울부짖음을 토해 냈지만, 당신은 쉽게 저항했다.
+%%%%
+{0} unleashes a terrible howl, but you resist with almost no effort.
+
+{0:이} 끔찍한 울부짖음을 토해 냈지만, 당신은 거의 힘들이지 않고 저항했다.
+%%%%
+{0} unleashes a terrible howl, but you are unaffected.
+
+{0:이} 끔찍한 울부짖음을 토해 냈지만, 당신은 영향을 받지 않았다.
+%%%%
+{0} unleashes a silent howl, and it begins to echo in your mind!
+
+{0:이} 소리 없는 울부짖음을 토해 냈다. 그 소리가 머릿속에서 울리기 시작했다!
+%%%%
+{0} unleashes a silent howl, but you barely resist.
+
+{0:이} 소리 없는 울부짖음을 토해 냈지만, 당신은 간신히 저항했다.
+%%%%
+{0} unleashes a silent howl, but you struggle to resist.
+
+{0:이} 소리 없는 울부짖음을 토해 냈지만, 당신은 힘겹게 저항했다.
+%%%%
+{0} unleashes a silent howl, but you resist with significant effort.
+
+{0:이} 소리 없는 울부짖음을 토해 냈지만, 당신은 상당히 애써서 저항했다.
+%%%%
+{0} unleashes a silent howl, but you resist with some effort.
+
+{0:이} 소리 없는 울부짖음을 토해 냈지만, 당신은 조금 애써서 저항했다.
+%%%%
+{0} unleashes a silent howl, but you easily resist.
+
+{0:이} 소리 없는 울부짖음을 토해 냈지만, 당신은 쉽게 저항했다.
+%%%%
+{0} unleashes a silent howl, but you resist with almost no effort.
+
+{0:이} 소리 없는 울부짖음을 토해 냈지만, 당신은 거의 힘들이지 않고 저항했다.
+%%%%
+{0} unleashes a silent howl, but you are unaffected.
+
+{0:이} 소리 없는 울부짖음을 토해 냈지만, 당신은 영향을 받지 않았다.
+%%%%
+You devour {0}!
+
+{0:을} 먹어 치웠다!
+%%%%
+You devour half of {0}!
+
+{0:을} 절반쯤 먹어 치웠다!
+%%%%
+You devour a chunk of {0}!
+
+{0:을} 한 덩어리 뜯어 먹었다!
+%%%%
+You start to liquefy!
+
+몸이 녹아내리기 시작했다!
+%%%%
+You liquefy further!
+
+몸이 더 녹아내렸다!
+%%%%
+You freeze {0}.
+
+{0:을} 얼렸다.
+%%%%
+You freeze {0} but do no damage.
+
+{0:을} 얼렸지만 피해를 주지 못했다.
+%%%%
+You have drawn {0}.
+
+{0} 카드를 뽑았다.
+%%%%
+You have dealt {0}.
+
+{0} 카드를 내놓았다.
+%%%%
+{0} writhes in pain as voices assail {1} mind.
+
+{0:이} 머릿속을 파고드는 목소리에 고통스럽게 몸부림쳤다.
+%%%%
+{0} writhes as voices assail {1} body.
+
+{0:이} 몸을 파고드는 목소리에 몸부림쳤다.
+%%%%
+{0} writhes in pain as voices assail {1} body.
+
+{0:이} 몸을 파고드는 목소리에 고통스럽게 몸부림쳤다.
+%%%%
+{0} writhes as voices assail {1} mind.
+
+{0:이} 머릿속을 파고드는 목소리에 몸부림쳤다.
+%%%%
+{0} assumes the form of {1}!
+
+{0:이} {1}의 모습이 되었다!
+%%%%
+{0} assumes the form of {1} and becomes anchored to this world!
+
+{0:이} {1}의 모습이 되어 이 세계에 묶였다!
+%%%%
+{0} ignites a memory of {1}.
+
+{0:이} {1}의 기억을 불러일으켰다.
+%%%%
+{0} ignites a memory of {1} to re-knit themselves.
+
+{0:이} {1}의 기억을 불러일으켜 몸을 다시 엮었다.
+%%%%
+The solar flare engulfs {0} but does no damage.
+
+태양 불꽃이 {0:을} 휘감았지만 피해를 주지 못했다.
+%%%%
+You hear a slurping noise.
+
+무언가를 후루룩 삼키는 소리가 들렸다.
+%%%%
+You hear a distant slurping noise.
+
+멀리서 무언가를 후루룩 삼키는 소리가 들렸다.
+%%%%
+Something unseen opens the {0}.
+
+보이지 않는 무언가가 {0:을} 열었다.
+%%%%
+Something unseen breaks down the {0}.
+
+보이지 않는 무언가가 {0:을} 부수었다.
+%%%%
+{0} opens the {1}.
+
+{0:이} {1:을} 열었다.
+%%%%
+{0} breaks down the {1}.
+
+{0:이} {1:을} 부수었다.
+%%%%
+The {0} mimic vanishes!
+
+{0} 미믹이 사라졌다!
+%%%%
+The {0} mimic {1} and vanishes!
+
+{0} 미믹이 {1} 뒤 사라졌다!
+%%%%
+The {0} mimic vanishes in a puff of smoke!
+
+{0} 미믹이 연기와 함께 사라졌다!
+%%%%
+The {0} mimic {1} and vanishes in a puff of smoke!
+
+{0} 미믹이 {1} 뒤 연기와 함께 사라졌다!
+%%%%
+Doom befalls {0}, leaving {1} deeply drained.
+
+{0}에게 파멸이 닥쳐 깊이 기력을 빼앗겼다.
+%%%%
+Doom befalls {0}, leaving {1} {2}.
+
+{0}에게 파멸이 닥쳐 {2} 상태가 되었다.
+%%%%
+You shout at {0}!
+
+{0:을} 향해 외쳤다!
+%%%%
+You shout your recitation at {0}!
+
+{0:을} 향해 낭송을 외쳤다!
+%%%%
+You shout at yourself!
+
+자신에게 외쳤다!
+%%%%
+You shout for attention!
+
+주의를 끌려고 외쳤다!
+%%%%
+You shout wildly!
+
+미친 듯이 외쳤다!
+%%%%
+You shout for attention, and the damned howl along!
+
+주의를 끌려고 외쳤다. 저주받은 자들이 함께 울부짖었다!
+%%%%
+You shout wildly, and the damned howl along!
+
+미친 듯이 외쳤다. 저주받은 자들이 함께 울부짖었다!
+%%%%
+You yell at {0}!
+
+{0:을} 향해 소리쳤다!
+%%%%
+You yell your recitation at {0}!
+
+{0:을} 향해 낭송을 소리쳤다!
+%%%%
+You yell at yourself!
+
+자신에게 소리쳤다!
+%%%%
+You yell for attention!
+
+주의를 끌려고 소리쳤다!
+%%%%
+You yell wildly!
+
+미친 듯이 소리쳤다!
+%%%%
+You yell for attention, and the damned howl along!
+
+주의를 끌려고 소리쳤다. 저주받은 자들이 함께 울부짖었다!
+%%%%
+You yell wildly, and the damned howl along!
+
+미친 듯이 소리쳤다. 저주받은 자들이 함께 울부짖었다!
+%%%%
+You scream at {0}!
+
+{0:을} 향해 비명을 질렀다!
+%%%%
+You scream your recitation at {0}!
+
+{0:을} 향해 낭송을 비명을 질렀다!
+%%%%
+You scream at yourself!
+
+자신에게 비명을 질렀다!
+%%%%
+You scream for attention!
+
+주의를 끌려고 비명을 질렀다!
+%%%%
+You scream wildly!
+
+미친 듯이 비명을 질렀다!
+%%%%
+You scream for attention, and the damned howl along!
+
+주의를 끌려고 비명을 질렀다. 저주받은 자들이 함께 울부짖었다!
+%%%%
+You scream wildly, and the damned howl along!
+
+미친 듯이 비명을 질렀다. 저주받은 자들이 함께 울부짖었다!
+%%%%
+You meow at {0}!
+
+{0:을} 향해 야옹 울었다!
+%%%%
+You meow your recitation at {0}!
+
+{0:을} 향해 낭송을 야옹 울었다!
+%%%%
+You meow at yourself!
+
+자신에게 야옹 울었다!
+%%%%
+You meow for attention!
+
+주의를 끌려고 야옹 울었다!
+%%%%
+You meow wildly!
+
+미친 듯이 야옹 울었다!
+%%%%
+You meow for attention, and the damned howl along!
+
+주의를 끌려고 야옹 울었다. 저주받은 자들이 함께 울부짖었다!
+%%%%
+You meow wildly, and the damned howl along!
+
+미친 듯이 야옹 울었다. 저주받은 자들이 함께 울부짖었다!
+%%%%
+You yowl at {0}!
+
+{0:을} 향해 울부짖었다!
+%%%%
+You yowl your recitation at {0}!
+
+{0:을} 향해 낭송을 울부짖었다!
+%%%%
+You yowl at yourself!
+
+자신에게 울부짖었다!
+%%%%
+You yowl for attention!
+
+주의를 끌려고 울부짖었다!
+%%%%
+You yowl wildly!
+
+미친 듯이 울부짖었다!
+%%%%
+You yowl for attention, and the damned howl along!
+
+주의를 끌려고 울부짖었다. 저주받은 자들이 함께 울부짖었다!
+%%%%
+You yowl wildly, and the damned howl along!
+
+미친 듯이 울부짖었다. 저주받은 자들이 함께 울부짖었다!
+%%%%
+You caterwaul at {0}!
+
+{0:을} 향해 날카롭게 울었다!
+%%%%
+You caterwaul your recitation at {0}!
+
+{0:을} 향해 낭송을 날카롭게 울었다!
+%%%%
+You caterwaul at yourself!
+
+자신에게 날카롭게 울었다!
+%%%%
+You caterwaul for attention!
+
+주의를 끌려고 날카롭게 울었다!
+%%%%
+You caterwaul wildly!
+
+미친 듯이 날카롭게 울었다!
+%%%%
+You caterwaul for attention, and the damned howl along!
+
+주의를 끌려고 날카롭게 울었다. 저주받은 자들이 함께 울부짖었다!
+%%%%
+You caterwaul wildly, and the damned howl along!
+
+미친 듯이 날카롭게 울었다. 저주받은 자들이 함께 울부짖었다!
+%%%%
+You croak at {0}!
+
+{0:을} 향해 개굴 울었다!
+%%%%
+You croak your recitation at {0}!
+
+{0:을} 향해 낭송을 개굴 울었다!
+%%%%
+You croak at yourself!
+
+자신에게 개굴 울었다!
+%%%%
+You croak for attention!
+
+주의를 끌려고 개굴 울었다!
+%%%%
+You croak wildly!
+
+미친 듯이 개굴 울었다!
+%%%%
+You croak for attention, and the damned howl along!
+
+주의를 끌려고 개굴 울었다. 저주받은 자들이 함께 울부짖었다!
+%%%%
+You croak wildly, and the damned howl along!
+
+미친 듯이 개굴 울었다. 저주받은 자들이 함께 울부짖었다!
+%%%%
+You ribbit at {0}!
+
+{0:을} 향해 개굴개굴 울었다!
+%%%%
+You ribbit your recitation at {0}!
+
+{0:을} 향해 낭송을 개굴개굴 울었다!
+%%%%
+You ribbit at yourself!
+
+자신에게 개굴개굴 울었다!
+%%%%
+You ribbit for attention!
+
+주의를 끌려고 개굴개굴 울었다!
+%%%%
+You ribbit wildly!
+
+미친 듯이 개굴개굴 울었다!
+%%%%
+You ribbit for attention, and the damned howl along!
+
+주의를 끌려고 개굴개굴 울었다. 저주받은 자들이 함께 울부짖었다!
+%%%%
+You ribbit wildly, and the damned howl along!
+
+미친 듯이 개굴개굴 울었다. 저주받은 자들이 함께 울부짖었다!
+%%%%
+You bellow at {0}!
+
+{0:을} 향해 우렁차게 울었다!
+%%%%
+You bellow your recitation at {0}!
+
+{0:을} 향해 낭송을 우렁차게 울었다!
+%%%%
+You bellow at yourself!
+
+자신에게 우렁차게 울었다!
+%%%%
+You bellow for attention!
+
+주의를 끌려고 우렁차게 울었다!
+%%%%
+You bellow wildly!
+
+미친 듯이 우렁차게 울었다!
+%%%%
+You bellow for attention, and the damned howl along!
+
+주의를 끌려고 우렁차게 울었다. 저주받은 자들이 함께 울부짖었다!
+%%%%
+You bellow wildly, and the damned howl along!
+
+미친 듯이 우렁차게 울었다. 저주받은 자들이 함께 울부짖었다!
+%%%%
+You bark at {0}!
+
+{0:을} 향해 짖었다!
+%%%%
+You bark your recitation at {0}!
+
+{0:을} 향해 낭송을 짖었다!
+%%%%
+You bark at yourself!
+
+자신에게 짖었다!
+%%%%
+You bark for attention!
+
+주의를 끌려고 짖었다!
+%%%%
+You bark wildly!
+
+미친 듯이 짖었다!
+%%%%
+You bark for attention, and the damned howl along!
+
+주의를 끌려고 짖었다. 저주받은 자들이 함께 울부짖었다!
+%%%%
+You bark wildly, and the damned howl along!
+
+미친 듯이 짖었다. 저주받은 자들이 함께 울부짖었다!
+%%%%
+You howl at {0}!
+
+{0:을} 향해 울부짖었다!
+%%%%
+You howl your recitation at {0}!
+
+{0:을} 향해 낭송을 울부짖었다!
+%%%%
+You howl at yourself!
+
+자신에게 울부짖었다!
+%%%%
+You howl for attention!
+
+주의를 끌려고 울부짖었다!
+%%%%
+You howl wildly!
+
+미친 듯이 울부짖었다!
+%%%%
+You howl for attention, and the damned howl along!
+
+주의를 끌려고 울부짖었다. 저주받은 자들이 함께 울부짖었다!
+%%%%
+You howl wildly, and the damned howl along!
+
+미친 듯이 울부짖었다. 저주받은 자들이 함께 울부짖었다!
+%%%%
+You screech at {0}!
+
+{0:을} 향해 끽끽거렸다!
+%%%%
+You screech your recitation at {0}!
+
+{0:을} 향해 낭송을 끽끽거렸다!
+%%%%
+You screech at yourself!
+
+자신에게 끽끽거렸다!
+%%%%
+You screech for attention!
+
+주의를 끌려고 끽끽거렸다!
+%%%%
+You screech wildly!
+
+미친 듯이 끽끽거렸다!
+%%%%
+You screech for attention, and the damned howl along!
+
+주의를 끌려고 끽끽거렸다. 저주받은 자들이 함께 울부짖었다!
+%%%%
+You screech wildly, and the damned howl along!
+
+미친 듯이 끽끽거렸다. 저주받은 자들이 함께 울부짖었다!
+%%%%
+You wail at {0}!
+
+{0:을} 향해 통곡했다!
+%%%%
+You wail your recitation at {0}!
+
+{0:을} 향해 낭송을 통곡했다!
+%%%%
+You wail at yourself!
+
+자신에게 통곡했다!
+%%%%
+You wail for attention!
+
+주의를 끌려고 통곡했다!
+%%%%
+You wail wildly!
+
+미친 듯이 통곡했다!
+%%%%
+You wail for attention, and the damned howl along!
+
+주의를 끌려고 통곡했다. 저주받은 자들이 함께 울부짖었다!
+%%%%
+You wail wildly, and the damned howl along!
+
+미친 듯이 통곡했다. 저주받은 자들이 함께 울부짖었다!
+%%%%
+You shriek at {0}!
+
+{0:을} 향해 새된 소리를 질렀다!
+%%%%
+You shriek your recitation at {0}!
+
+{0:을} 향해 낭송을 새된 소리를 질렀다!
+%%%%
+You shriek at yourself!
+
+자신에게 새된 소리를 질렀다!
+%%%%
+You shriek for attention!
+
+주의를 끌려고 새된 소리를 질렀다!
+%%%%
+You shriek wildly!
+
+미친 듯이 새된 소리를 질렀다!
+%%%%
+You shriek for attention, and the damned howl along!
+
+주의를 끌려고 새된 소리를 질렀다. 저주받은 자들이 함께 울부짖었다!
+%%%%
+You shriek wildly, and the damned howl along!
+
+미친 듯이 새된 소리를 질렀다. 저주받은 자들이 함께 울부짖었다!
+%%%%
+You growl at {0}!
+
+{0:을} 향해 으르렁거렸다!
+%%%%
+You growl your recitation at {0}!
+
+{0:을} 향해 낭송을 으르렁거렸다!
+%%%%
+You growl at yourself!
+
+자신에게 으르렁거렸다!
+%%%%
+You growl for attention!
+
+주의를 끌려고 으르렁거렸다!
+%%%%
+You growl wildly!
+
+미친 듯이 으르렁거렸다!
+%%%%
+You growl for attention, and the damned howl along!
+
+주의를 끌려고 으르렁거렸다. 저주받은 자들이 함께 울부짖었다!
+%%%%
+You growl wildly, and the damned howl along!
+
+미친 듯이 으르렁거렸다. 저주받은 자들이 함께 울부짖었다!
+%%%%
+You hiss at {0}!
+
+{0:을} 향해 쉭쉭거렸다!
+%%%%
+You hiss your recitation at {0}!
+
+{0:을} 향해 낭송을 쉭쉭거렸다!
+%%%%
+You hiss at yourself!
+
+자신에게 쉭쉭거렸다!
+%%%%
+You hiss for attention!
+
+주의를 끌려고 쉭쉭거렸다!
+%%%%
+You hiss wildly!
+
+미친 듯이 쉭쉭거렸다!
+%%%%
+You hiss for attention, and the damned howl along!
+
+주의를 끌려고 쉭쉭거렸다. 저주받은 자들이 함께 울부짖었다!
+%%%%
+You hiss wildly, and the damned howl along!
+
+미친 듯이 쉭쉭거렸다. 저주받은 자들이 함께 울부짖었다!
+%%%%
+You roar at {0}!
+
+{0:을} 향해 포효했다!
+%%%%
+You roar your recitation at {0}!
+
+{0:을} 향해 낭송을 포효했다!
+%%%%
+You roar at yourself!
+
+자신에게 포효했다!
+%%%%
+You roar for attention!
+
+주의를 끌려고 포효했다!
+%%%%
+You roar wildly!
+
+미친 듯이 포효했다!
+%%%%
+You roar for attention, and the damned howl along!
+
+주의를 끌려고 포효했다. 저주받은 자들이 함께 울부짖었다!
+%%%%
+You roar wildly, and the damned howl along!
+
+미친 듯이 포효했다. 저주받은 자들이 함께 울부짖었다!
+%%%%
+You stop attuning to your weapon.
+
+무기와의 동조를 멈췄다.
+%%%%
+You start attuning to your weapon.
+
+무기와의 동조를 시작했다.
+%%%%
+You stop attuning to your amulet.
+
+목걸이와의 동조를 멈췄다.
+%%%%
+You start attuning to your amulet.
+
+목걸이와의 동조를 시작했다.
+%%%%
+You stop attuning to your armour.
+
+갑옷과의 동조를 멈췄다.
+%%%%
+You start attuning to your armour.
+
+갑옷과의 동조를 시작했다.
+%%%%
+You stop wielding your weapon.
+
+무기 들기를 멈췄다.
+%%%%
+You start wielding your weapon.
+
+무기 들기를 시작했다.
+%%%%
+You stop wielding your amulet.
+
+목걸이 들기를 멈췄다.
+%%%%
+You start wielding your amulet.
+
+목걸이 들기를 시작했다.
+%%%%
+You stop wielding your armour.
+
+갑옷 들기를 멈췄다.
+%%%%
+You start wielding your armour.
+
+갑옷 들기를 시작했다.
+%%%%
+You stop haunting your weapon.
+
+무기에 깃들기를 멈췄다.
+%%%%
+You start haunting your weapon.
+
+무기에 깃들기를 시작했다.
+%%%%
+You stop haunting your amulet.
+
+목걸이에 깃들기를 멈췄다.
+%%%%
+You start haunting your amulet.
+
+목걸이에 깃들기를 시작했다.
+%%%%
+You stop haunting your armour.
+
+갑옷에 깃들기를 멈췄다.
+%%%%
+You start haunting your armour.
+
+갑옷에 깃들기를 시작했다.
+%%%%
+You stop fusing with your weapon.
+
+무기와의 융합을 멈췄다.
+%%%%
+You start fusing with your weapon.
+
+무기와의 융합을 시작했다.
+%%%%
+You stop fusing with your amulet.
+
+목걸이와의 융합을 멈췄다.
+%%%%
+You start fusing with your amulet.
+
+목걸이와의 융합을 시작했다.
+%%%%
+You stop fusing with your armour.
+
+갑옷과의 융합을 멈췄다.
+%%%%
+You start fusing with your armour.
+
+갑옷과의 융합을 시작했다.
+%%%%
+You stop putting on your weapon.
+
+무기 착용을 멈췄다.
+%%%%
+You start putting on your weapon.
+
+무기 착용을 시작했다.
+%%%%
+You stop putting on your amulet.
+
+목걸이 착용을 멈췄다.
+%%%%
+You start putting on your amulet.
+
+목걸이 착용을 시작했다.
+%%%%
+You stop putting on your armour.
+
+갑옷 착용을 멈췄다.
+%%%%
+You start putting on your armour.
+
+갑옷 착용을 시작했다.
+%%%%
+You stop parting from your weapon.
+
+무기와의 분리를 멈췄다.
+%%%%
+You start parting from your weapon.
+
+무기와의 분리를 시작했다.
+%%%%
+You stop parting from your amulet.
+
+목걸이와의 분리를 멈췄다.
+%%%%
+You start parting from your amulet.
+
+목걸이와의 분리를 시작했다.
+%%%%
+You stop parting from your armour.
+
+갑옷과의 분리를 멈췄다.
+%%%%
+You start parting from your armour.
+
+갑옷과의 분리를 시작했다.
+%%%%
+You stop unwielding your weapon.
+
+무기 내려놓기를 멈췄다.
+%%%%
+You start unwielding your weapon.
+
+무기 내려놓기를 시작했다.
+%%%%
+You stop unwielding your amulet.
+
+목걸이 내려놓기를 멈췄다.
+%%%%
+You start unwielding your amulet.
+
+목걸이 내려놓기를 시작했다.
+%%%%
+You stop unwielding your armour.
+
+갑옷 내려놓기를 멈췄다.
+%%%%
+You start unwielding your armour.
+
+갑옷 내려놓기를 시작했다.
+%%%%
+You stop removing yourself from your weapon.
+
+무기에서 빠져나오기를 멈췄다.
+%%%%
+You start removing yourself from your weapon.
+
+무기에서 빠져나오기를 시작했다.
+%%%%
+You stop removing yourself from your amulet.
+
+목걸이에서 빠져나오기를 멈췄다.
+%%%%
+You start removing yourself from your amulet.
+
+목걸이에서 빠져나오기를 시작했다.
+%%%%
+You stop removing yourself from your armour.
+
+갑옷에서 빠져나오기를 멈췄다.
+%%%%
+You start removing yourself from your armour.
+
+갑옷에서 빠져나오기를 시작했다.
+%%%%
+You stop unfusing your weapon.
+
+무기와의 융합 해제를 멈췄다.
+%%%%
+You start unfusing your weapon.
+
+무기와의 융합 해제를 시작했다.
+%%%%
+You stop unfusing your amulet.
+
+목걸이와의 융합 해제를 멈췄다.
+%%%%
+You start unfusing your amulet.
+
+목걸이와의 융합 해제를 시작했다.
+%%%%
+You stop unfusing your armour.
+
+갑옷과의 융합 해제를 멈췄다.
+%%%%
+You start unfusing your armour.
+
+갑옷과의 융합 해제를 시작했다.
+%%%%
+You stop removing your weapon.
+
+무기 벗기를 멈췄다.
+%%%%
+You start removing your weapon.
+
+무기 벗기를 시작했다.
+%%%%
+You stop removing your amulet.
+
+목걸이 벗기를 멈췄다.
+%%%%
+You start removing your amulet.
+
+목걸이 벗기를 시작했다.
+%%%%
+You stop removing your armour.
+
+갑옷 벗기를 멈췄다.
+%%%%
+You start removing your armour.
+
+갑옷 벗기를 시작했다.
+%%%%
+You finish attuning to {0}.
+
+{0:과} 동조를 마쳤다.
+%%%%
+You finish wielding {0}.
+
+{0:을} 손에 들었다.
+%%%%
+You finish haunting {0}.
+
+{0}에 깃들었다.
+%%%%
+You finish fusing with {0}.
+
+{0:과} 융합을 마쳤다.
+%%%%
+You finish putting on {0}.
+
+{0:을} 다 착용했다.
+%%%%
+You finish parting from {0}.
+
+{0}에서 떨어졌다.
+%%%%
+You finish unwielding {0}.
+
+{0:을} 내려놓았다.
+%%%%
+You finish removing yourself from {0}.
+
+{0}에서 빠져나왔다.
+%%%%
+You finish unfusing {0}.
+
+{0}에서 융합을 풀었다.
+%%%%
+You finish removing {0}.
+
+{0:을} 다 벗었다.
+%%%%
+You remove {0}.
+
+{0:을} 벗었다.
+%%%%
+You take off {0}.
+
+{0:을} 벗었다.
+%%%%
+You unwield {0}.
+
+{0:을} 내려놓았다.
+%%%%
+You are stricken with the {0}.
+
+{0}에 걸렸다.
+%%%%
+You are stricken with the {0} (...for a very short time).
+
+{0}에 걸렸다 (...아주 잠깐 동안).
+%%%%
+You turn to {0} and can act again.
+
+몸이 다시 {0:으로} 돌아와 움직일 수 있게 되었다.
+%%%%
+You turn to {0}.
+
+몸이 다시 {0:으로} 돌아왔다.
+%%%%
+You learn {0} quicker.
+
+{0} 기술 습득이 빨라졌다.
+%%%%
+You learn {0} slower.
+
+{0} 기술 습득이 느려졌다.
+%%%%
+You learn {0} much quicker.
+
+{0} 기술 습득이 훨씬 빨라졌다.
+%%%%
+You learn {0} much slower.
+
+{0} 기술 습득이 훨씬 느려졌다.
+%%%%
+Your attack delay is about {0}.
+
+공격 지연은 약 {0}이다.
+%%%%
+Your attack delay is about {0} (and cannot be improved with additional weapon skill).
+
+공격 지연은 약 {0}이다 (무기 기술을 더 올려도 줄어들지 않음).
+%%%%
+Your attack delay is about {0} (and is slowed by your shield).
+
+공격 지연은 약 {0}이다 (방패 때문에 느려짐).
+%%%%
+Your attack delay is about {0} (and cannot be improved with additional weapon skill) (and is slowed by your shield).
+
+공격 지연은 약 {0}이다 (무기 기술을 더 올려도 줄어들지 않음) (방패 때문에 느려짐).
+%%%%
+Your attack delay is about {0} (and is slowed by your armour).
+
+공격 지연은 약 {0}이다 (갑옷 때문에 느려짐).
+%%%%
+Your attack delay is about {0} (and cannot be improved with additional weapon skill) (and is slowed by your armour).
+
+공격 지연은 약 {0}이다 (무기 기술을 더 올려도 줄어들지 않음) (갑옷 때문에 느려짐).
+%%%%
+Your attack delay is about {0} (and is slowed by your shield and armour).
+
+공격 지연은 약 {0}이다 (방패와 갑옷 때문에 느려짐).
+%%%%
+Your attack delay is about {0} (and cannot be improved with additional weapon skill) (and is slowed by your shield and armour).
+
+공격 지연은 약 {0}이다 (무기 기술을 더 올려도 줄어들지 않음) (방패와 갑옷 때문에 느려짐).
+%%%%
+The liquid fire burns you!
+
+타오르는 액체에 데었다!
+%%%%
+The liquid fire burns you terribly!
+
+타오르는 액체에 심하게 데었다!
+%%%%
+The liquid fire burns you.
+
+타오르는 액체에 데었다.
+%%%%
+The liquid fire burns you terribly.
+
+타오르는 액체에 심하게 데었다.
+%%%%
+You are splashed with acid.
+
+산을 뒤집어썼다.
+%%%%
+You are splashed with acid but take no damage.
+
+산을 뒤집어썼지만 피해는 없었다.
+%%%%
+Your {0} skill increases {1} levels and is now at level {2}!
+
+{0} 기술이 {1}레벨 올라 이제 {2}레벨이다!
+%%%%
+Your {0} skill decreases {1} levels and is now at level {2}!
+
+{0} 기술이 {1}레벨 내려가 이제 {2}레벨이다!
+%%%%
+Your base {0} skill increases {1} levels and is now at level {2}!
+
+기본 {0} 기술이 {1}레벨 올라 이제 {2}레벨이다!
+%%%%
+Your base {0} skill decreases {1} levels and is now at level {2}!
+
+기본 {0} 기술이 {1}레벨 내려가 이제 {2}레벨이다!
+%%%%
+Your base {0} skill decreases to level {1}!
+
+기본 {0} 기술이 {1}레벨로 내려갔다!
+%%%%
+Zin releases {0} from {1} prison.
+
+진이 {0:을} 감옥에서 풀어 주었다.
+%%%%
+Zin dismisses the silver walls, freeing you.
+
+진이 은빛 벽을 거두어 당신을 풀어 주었다.
+%%%%
+{0} loses {1} in your eyes.
+
+{0:이} 당신의 눈동자에 넋을 잃었다.
+%%%%
+{0} loses {1} in your eye.
+
+{0:이} 당신의 눈동자에 넋을 잃었다.
+%%%%
+The light of Elyvilon comforts {0}.
+
+엘리빌론의 빛이 {0:을} 위로했다.
+%%%%
+The light of Elyvilon comforts {0} and grants {1} more time in this world.
+
+엘리빌론의 빛이 {0:을} 위로하고 이 세계에 머무를 시간을 더 주었다.
+%%%%
+{0} is invigorated by your prowess.
+
+{0:이} 당신의 무용에 기운을 얻었다.
+%%%%
+Your followers are invigorated by your prowess.
+
+추종자들이 당신의 무용에 기운을 얻었다.
+%%%%
+You lunge at {0}.
+
+{0:을} 향해 돌진했다.
+%%%%
+You lunge at {0}, in a flurry of attacks.
+
+{0:을} 향해 연달아 공격하며 돌진했다.
+%%%%
+You lunge with incredible momentum at {0}.
+
+{0:을} 향해 엄청난 기세로 돌진했다.
+%%%%
+You lunge with incredible momentum at {0}, in a flurry of attacks.
+
+{0:을} 향해 엄청난 기세로 연달아 공격하며 돌진했다.
+%%%%
+You spin and attack {0}.
+
+몸을 돌려 {0:을} 공격했다.
+%%%%
+You spin and attack {0}, with incredible momentum.
+
+몸을 돌려 엄청난 기세로 {0:을} 공격했다.
+%%%%
+You spin and attack {0} repeatedly.
+
+몸을 돌려 {0:을} 거듭 공격했다.
+%%%%
+You spin and attack {0} repeatedly, with incredible momentum.
+
+몸을 돌려 엄청난 기세로 {0:을} 거듭 공격했다.
+%%%%
+You attack {0} from above.
+
+위에서 {0:을} 공격했다.
+%%%%
+You attack {0} from above, with incredible momentum.
+
+위에서 엄청난 기세로 {0:을} 공격했다.
+%%%%
+You repeatedly attack {0} from above.
+
+위에서 {0:을} 거듭 공격했다.
+%%%%
+You repeatedly attack {0} from above, with incredible momentum.
+
+위에서 엄청난 기세로 {0:을} 거듭 공격했다.
+%%%%
+{0} shreds {1} but does no damage.
+
+{0:이} {1:을} 갈가리 찢었지만 피해를 주지 못했다.
+%%%%
+{0} shreds {1}.
+
+{0:이} {1:을} 갈가리 찢었다.
+%%%%
+A freezing vortex appears around {0}!
+
+{0} 주위에 얼어붙는 소용돌이가 나타났다!
+%%%%
+A freezing vortex appears and lifts {0} up!!
+
+얼어붙는 소용돌이가 나타나 {0:을} 들어 올렸다!!
+%%%%
+You hear a luring song.
+
+유혹하는 노랫소리가 들렸다.
+%%%%
+You hear a haunting song.
+
+귓가에 맴도는 노랫소리가 들렸다.
+%%%%
+You hear an eerie melody.
+
+으스스한 선율이 들렸다.
+%%%%
+This spell is safe to cast.
+
+이 주문은 시전하기 안전하다.
+%%%%
+This spell is safe to cast!
+
+이 주문은 시전하기 안전하다!
+%%%%
+This spell is mildly dangerous to cast.
+
+이 주문은 시전하기 조금 위험하다.
+%%%%
+This spell is mildly dangerous to cast!
+
+이 주문은 시전하기 조금 위험하다!
+%%%%
+This spell is dangerous to cast.
+
+이 주문은 시전하기 위험하다.
+%%%%
+This spell is dangerous to cast!
+
+이 주문은 시전하기 위험하다!
+%%%%
+This spell is quite dangerous to cast.
+
+이 주문은 시전하기 꽤 위험하다.
+%%%%
+This spell is quite dangerous to cast!
+
+이 주문은 시전하기 꽤 위험하다!
+%%%%
+This spell is extremely dangerous to cast.
+
+이 주문은 시전하기 몹시 위험하다.
+%%%%
+This spell is extremely dangerous to cast!
+
+이 주문은 시전하기 몹시 위험하다!
+%%%%
+This spell is astonishingly dangerous to cast.
+
+이 주문은 시전하기 놀라울 만큼 위험하다.
+%%%%
+This spell is astonishingly dangerous to cast!
+
+이 주문은 시전하기 놀라울 만큼 위험하다!
+%%%%
+You feel a numb sensation.
+
+마비되는 감각이 느껴진다.
+%%%%
+You feel a surge of power!
+
+힘이 솟구치는 것이 느껴진다!
+%%%%
+You feel an extraordinarily numb sensation.
+
+엄청나게 마비되는 감각이 느껴진다.
+%%%%
+You feel an extraordinarily surge of power!
+
+엄청나게 힘이 솟구치는 것이 느껴진다!
+%%%%
+You feel an extremely numb sensation.
+
+극도로 마비되는 감각이 느껴진다.
+%%%%
+You feel an extremely surge of power!
+
+극도로 힘이 솟구치는 것이 느껴진다!
+%%%%
+You feel a strong numb sensation.
+
+강한 마비되는 감각이 느껴진다.
+%%%%
+You feel a strong surge of power!
+
+강한 힘이 솟구치는 것이 느껴진다!
+%%%%
+You feel a huge numb sensation.
+
+거대한 마비되는 감각이 느껴진다.
+%%%%
+You feel a huge surge of power!
+
+거대한 힘이 솟구치는 것이 느껴진다!
+%%%%
+Yoink! You pull the item towards yourself.
+
+휙! 아이템을 끌어당겼다.
+%%%%
+Yoink! You pull the item partway towards yourself.
+
+휙! 아이템을 중간까지 끌어당겼다.
+%%%%
+Yoink! You pull the items towards yourself.
+
+휙! 아이템들을 끌어당겼다.
+%%%%
+Yoink! You pull the items partway towards yourself.
+
+휙! 아이템들을 중간까지 끌어당겼다.
+%%%%
+Waves of gravity draw inward.
+
+중력의 물결이 안쪽으로 끌어당겼다.
+%%%%
+Waves of gravity draw inward around {0}.
+
+{0} 주위로 중력의 물결이 끌어당겼다.
+%%%%
+The wall freezes {0}.
+
+벽이 {0:을} 얼렸다.
+%%%%
+The wall freezes {0} but does no damage.
+
+벽이 {0:을} 얼렸지만 피해를 주지 못했다.
+%%%%
+The frigid air chills {0}.
+
+얼어붙은 공기가 {0:을} 식혔다.
+%%%%
+The frigid air chills {0} but does no damage.
+
+얼어붙은 공기가 {0:을} 식혔지만 피해를 주지 못했다.
+%%%%
+{0} suddenly looks {1}!
+
+{0:이} 갑자기 {1} 상태가 된 것 같다!
+%%%%
+{0} suddenly starts {1}!
+
+{0:이} 갑자기 {1} 상태가 되기 시작했다!
+%%%%
+One web bursts into flame!
+
+거미줄 1개가 불길에 휩싸였다!
+%%%%
+Two webs burst into flame!
+
+거미줄 2개가 불길에 휩싸였다!
+%%%%
+Three webs burst into flame!
+
+거미줄 3개가 불길에 휩싸였다!
+%%%%
+Four webs burst into flame!
+
+거미줄 4개가 불길에 휩싸였다!
+%%%%
+Five webs burst into flame!
+
+거미줄 5개가 불길에 휩싸였다!
+%%%%
+Six webs burst into flame!
+
+거미줄 6개가 불길에 휩싸였다!
+%%%%
+Seven webs burst into flame!
+
+거미줄 7개가 불길에 휩싸였다!
+%%%%
+Eight webs burst into flame!
+
+거미줄 8개가 불길에 휩싸였다!
+%%%%
+Nine webs burst into flame!
+
+거미줄 9개가 불길에 휩싸였다!
+%%%%
+Ten webs burst into flame!
+
+거미줄 10개가 불길에 휩싸였다!
+%%%%
+Eleven webs burst into flame!
+
+거미줄 11개가 불길에 휩싸였다!
+%%%%
+Twelve webs burst into flame!
+
+거미줄 12개가 불길에 휩싸였다!
+%%%%
+Thirteen webs burst into flame!
+
+거미줄 13개가 불길에 휩싸였다!
+%%%%
+Fourteen webs burst into flame!
+
+거미줄 14개가 불길에 휩싸였다!
+%%%%
+Fifteen webs burst into flame!
+
+거미줄 15개가 불길에 휩싸였다!
+%%%%
+Sixteen webs burst into flame!
+
+거미줄 16개가 불길에 휩싸였다!
+%%%%
+Seventeen webs burst into flame!
+
+거미줄 17개가 불길에 휩싸였다!
+%%%%
+Eighteen webs burst into flame!
+
+거미줄 18개가 불길에 휩싸였다!
+%%%%
+Nineteen webs burst into flame!
+
+거미줄 19개가 불길에 휩싸였다!
+%%%%
+Twenty webs burst into flame!
+
+거미줄 20개가 불길에 휩싸였다!
+%%%%
+You stride towards {0}!
+
+{0:을} 향해 성큼성큼 나아갔다!
+%%%%
+You stride towards {0} with incredible speed!
+
+엄청난 속도로 {0:을} 향해 성큼성큼 나아갔다!
+%%%%
+You stampede towards {0}!
+
+{0:을} 향해 돌진했다!
+%%%%
+You stampede towards {0} with incredible speed!
+
+엄청난 속도로 {0:을} 향해 돌진했다!
+%%%%
+You rampage towards {0}!
+
+{0:을} 향해 돌격했다!
+%%%%
+You rampage towards {0} with incredible speed!
+
+엄청난 속도로 {0:을} 향해 돌격했다!
+%%%%
+The solar flare engulfs {0}.
+
+태양 불꽃이 {0:을} 휘감았다.
+%%%%
+Found {0} item.
+
+아이템 {0}개를 찾았다.
+%%%%
+Found {0} shop.
+
+상점 {0}개를 찾았다.
+%%%%
+Found {0} altar.
+
+제단 {0}개를 찾았다.
+%%%%
+Found {0} portal.
+
+차원문 {0}개를 찾았다.
+%%%%
+Found {0} stair.
+
+계단 {0}개를 찾았다.
+%%%%
+Found {0} hatch.
+
+해치 {0}개를 찾았다.
+%%%%
+Found {0} transporter.
+
+전송 장치 {0}개를 찾았다.
+%%%%
+Found {0} runed door.
+
+룬 문 {0}개를 찾았다.
+%%%%
+Found {0} runelights.
+
+룬 등불 {0}개를 찾았다.
+%%%%
+Found {0} mutation catalysts.
+
+변이 촉매 {0}개를 찾았다.
+%%%%
+You feel stupid.
+
+어리석어진 느낌이 든다.
+%%%%
+You feel clever.
+
+영리해진 느낌이 든다.
+%%%%
+You feel weakened.
+
+약해진 느낌이 든다.
+%%%%
+The confined air twists around weakly and strikes {0}.
+
+좁은 곳의 공기가 약하게 뒤틀리며 {0:을} 후려쳤다.
+%%%%
+The confined air twists around weakly and strikes {0} but does no damage.
+
+좁은 곳의 공기가 약하게 뒤틀리며 {0:을} 후려쳤지만 피해를 주지 못했다.
+%%%%
+The air twists around and strikes {0}.
+
+공기가 뒤틀리며 {0:을} 후려쳤다.
+%%%%
+The air twists around and strikes {0} but does no damage.
+
+공기가 뒤틀리며 {0:을} 후려쳤지만 피해를 주지 못했다.
+%%%%
+The open air twists around violently and strikes {0}.
+
+탁 트인 공기가 격렬하게 뒤틀리며 {0:을} 후려쳤다.
+%%%%
+The open air twists around violently and strikes {0} but does no damage.
+
+탁 트인 공기가 격렬하게 뒤틀리며 {0:을} 후려쳤지만 피해를 주지 못했다.
+%%%%
+{0} is constricted.
+
+{0:이} 조여졌다.
+%%%%
+{0} are constricted.
+
+{0:이} 조여졌다.
+%%%%
+You are constricted.
+
+몸이 조여졌다.
+%%%%
+{0} collides with {1}.
+
+{0:이} {1:과} 부딪쳤다.
+%%%%
+{0} collide with {1}.
+
+{0:이} {1:과} 부딪쳤다.
+%%%%
+You collide with {0}.
+
+{0:과} 부딪쳤다.
+%%%%
+{0} slams into {1}.
+
+{0:이} {1}에 부딪쳤다.
+%%%%
+{0} slam into {1}.
+
+{0:이} {1}에 부딪쳤다.
+%%%%
+You slam into {0}.
+
+{0}에 부딪쳤다.
+%%%%
+There is an entrance to {0} here.
+
+여기에 {0} 입구가 있다.
+%%%%
+Your {0} attunes itself to your body, and you begin to {1}.
+
+{0:이} 몸에 동조하여, {1} 시작했다.
+%%%%
+Your {0} attune themselves to your body, and you begin to {1}.
+
+{0:이} 몸에 동조하여, {1} 시작했다.
+%%%%
+regenerate more quickly
+
+더 빨리 회복하기
+%%%%
+regenerate health and magic more quickly
+
+체력과 마력을 더 빨리 회복하기
+%%%%
+regenerate magic more quickly
+
+마력을 더 빨리 회복하기
+%%%%
+extract magic from the potions you drink
+
+마시는 물약에서 마력을 뽑아내기
+%%%%
+{0} invites you to visit her {1}.
+
+{0:이} 자신의 {1}에 당신을 초대했다.
+%%%%
+{0} invites you to visit his {1}.
+
+{0:이} 자신의 {1}에 당신을 초대했다.
+%%%%
+{0} invites you to visit their {1}.
+
+{0:이} 자신의 {1}에 당신을 초대했다.
+%%%%
+{0} invites you to visit its {1}.
+
+{0:이} 자신의 {1}에 당신을 초대했다.
+%%%%
+{0} remembers her {1} {2}.
+
+{0:이} {1} {2:을} 기억해 냈다.
+%%%%
+{0} remembers his {1} {2}.
+
+{0:이} {1} {2:을} 기억해 냈다.
+%%%%
+{0} remembers their {1} {2}.
+
+{0:이} {1} {2:을} 기억해 냈다.
+%%%%
+{0} remembers its {1} {2}.
+
+{0:이} {1} {2:을} 기억해 냈다.
+%%%%
+Its hand briefly passes through it before it manages to get a firm grip on it.
+
+손이 잠시 그것을 통과했지만, 결국 단단히 움켜쥐었다.
+%%%%
+Its hands briefly pass through it before it manages to get a firm grip on it.
+
+손이 잠시 그것을 통과했지만, 결국 단단히 움켜쥐었다.
+%%%%
+Its tentacle briefly passes through it before it manages to get a firm grip on it.
+
+손이 잠시 그것을 통과했지만, 결국 단단히 움켜쥐었다.
+%%%%
+Its tentacles briefly pass through it before it manages to get a firm grip on it.
+
+손이 잠시 그것을 통과했지만, 결국 단단히 움켜쥐었다.
+%%%%
+Its paw briefly passes through it before it manages to get a firm grip on it.
+
+손이 잠시 그것을 통과했지만, 결국 단단히 움켜쥐었다.
+%%%%
+Its paws briefly pass through it before it manages to get a firm grip on it.
+
+손이 잠시 그것을 통과했지만, 결국 단단히 움켜쥐었다.
+%%%%
+Its claw briefly passes through it before it manages to get a firm grip on it.
+
+손이 잠시 그것을 통과했지만, 결국 단단히 움켜쥐었다.
+%%%%
+Its claws briefly pass through it before it manages to get a firm grip on it.
+
+손이 잠시 그것을 통과했지만, 결국 단단히 움켜쥐었다.
+%%%%
+His hand briefly passes through it before he manages to get a firm grip on it.
+
+손이 잠시 그것을 통과했지만, 결국 단단히 움켜쥐었다.
+%%%%
+His hands briefly pass through it before he manages to get a firm grip on it.
+
+손이 잠시 그것을 통과했지만, 결국 단단히 움켜쥐었다.
+%%%%
+His tentacle briefly passes through it before he manages to get a firm grip on it.
+
+손이 잠시 그것을 통과했지만, 결국 단단히 움켜쥐었다.
+%%%%
+His tentacles briefly pass through it before he manages to get a firm grip on it.
+
+손이 잠시 그것을 통과했지만, 결국 단단히 움켜쥐었다.
+%%%%
+His paw briefly passes through it before he manages to get a firm grip on it.
+
+손이 잠시 그것을 통과했지만, 결국 단단히 움켜쥐었다.
+%%%%
+His paws briefly pass through it before he manages to get a firm grip on it.
+
+손이 잠시 그것을 통과했지만, 결국 단단히 움켜쥐었다.
+%%%%
+His claw briefly passes through it before he manages to get a firm grip on it.
+
+손이 잠시 그것을 통과했지만, 결국 단단히 움켜쥐었다.
+%%%%
+His claws briefly pass through it before he manages to get a firm grip on it.
+
+손이 잠시 그것을 통과했지만, 결국 단단히 움켜쥐었다.
+%%%%
+Her hand briefly passes through it before she manages to get a firm grip on it.
+
+손이 잠시 그것을 통과했지만, 결국 단단히 움켜쥐었다.
+%%%%
+Her hands briefly pass through it before she manages to get a firm grip on it.
+
+손이 잠시 그것을 통과했지만, 결국 단단히 움켜쥐었다.
+%%%%
+Her tentacle briefly passes through it before she manages to get a firm grip on it.
+
+손이 잠시 그것을 통과했지만, 결국 단단히 움켜쥐었다.
+%%%%
+Her tentacles briefly pass through it before she manages to get a firm grip on it.
+
+손이 잠시 그것을 통과했지만, 결국 단단히 움켜쥐었다.
+%%%%
+Her paw briefly passes through it before she manages to get a firm grip on it.
+
+손이 잠시 그것을 통과했지만, 결국 단단히 움켜쥐었다.
+%%%%
+Her paws briefly pass through it before she manages to get a firm grip on it.
+
+손이 잠시 그것을 통과했지만, 결국 단단히 움켜쥐었다.
+%%%%
+Her claw briefly passes through it before she manages to get a firm grip on it.
+
+손이 잠시 그것을 통과했지만, 결국 단단히 움켜쥐었다.
+%%%%
+Her claws briefly pass through it before she manages to get a firm grip on it.
+
+손이 잠시 그것을 통과했지만, 결국 단단히 움켜쥐었다.
+%%%%
+Their hand briefly passes through it before they manage to get a firm grip on it.
+
+손이 잠시 그것을 통과했지만, 결국 단단히 움켜쥐었다.
+%%%%
+Their hands briefly pass through it before they manage to get a firm grip on it.
+
+손이 잠시 그것을 통과했지만, 결국 단단히 움켜쥐었다.
+%%%%
+Their tentacle briefly passes through it before they manage to get a firm grip on it.
+
+손이 잠시 그것을 통과했지만, 결국 단단히 움켜쥐었다.
+%%%%
+Their tentacles briefly pass through it before they manage to get a firm grip on it.
+
+손이 잠시 그것을 통과했지만, 결국 단단히 움켜쥐었다.
+%%%%
+Their paw briefly passes through it before they manage to get a firm grip on it.
+
+손이 잠시 그것을 통과했지만, 결국 단단히 움켜쥐었다.
+%%%%
+Their paws briefly pass through it before they manage to get a firm grip on it.
+
+손이 잠시 그것을 통과했지만, 결국 단단히 움켜쥐었다.
+%%%%
+Their claw briefly passes through it before they manage to get a firm grip on it.
+
+손이 잠시 그것을 통과했지만, 결국 단단히 움켜쥐었다.
+%%%%
+Their claws briefly pass through it before they manage to get a firm grip on it.
+
+손이 잠시 그것을 통과했지만, 결국 단단히 움켜쥐었다.
+%%%%
+You lash out against {0} attempt to control you!
+
+당신을 조종하려는 {0} 시도에 격렬하게 맞섰다!
+%%%%
+You lash out against the attempt to control you!
+
+당신을 조종하려는 시도에 격렬하게 맞섰다!
+%%%%

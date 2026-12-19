@@ -244,6 +244,20 @@ def misc_nouns():
         add(d, w, "item-name.cc corpse")
     add(d, "unarmed", "newgame.cc weapon choice")
     add(d, "something", "mon-util.cc unseen monster")
+    # door words ("Something unseen opens the door."), mon-act.cc
+    for w in ("door", "gate", "huge gate"):
+        add(d, w, "mon-act.cc door opening")
+    # number_in_words() fills counts in a few messages ("Found three item.")
+    for w in ("zero", "one", "two", "three", "four", "five", "six", "seven",
+              "eight", "nine", "ten", "eleven", "twelve", "thirteen",
+              "fourteen", "fifteen", "sixteen", "seventeen", "eighteen",
+              "nineteen", "twenty"):
+        add(d, w, "english.cc number_in_words")
+    # form flesh names ("You turn to flesh and can act again."), dat/forms
+    for f in sorted((SRC / "dat" / "forms").glob("*.yaml")):
+        for m in re.finditer(r"^flesh_name:\s*(.+)$", f.read_text(encoding="utf-8"), re.M):
+            add(d, m.group(1).strip(), "dat/forms flesh_name")
+    add(d, "card", "decks.cc")
     # reflexive pronouns ("fails to defend itself"); english.cc
     for w in ("itself", "himself", "herself", "yourself", "themself",
               "themselves"):
@@ -350,6 +364,17 @@ def cloud_names():
     return d
 
 
+def card_names():
+    """Card names from decks.cc card_name() ("You have drawn Velocity.")."""
+    d = OrderedDict()
+    text = (SRC / "decks.cc").read_text(encoding="utf-8")
+    body = func_body(text, "const char* card_name(card_type card)")
+    for lit in re.findall(r'return "([^"]+)";', body):
+        if "buggy" not in lit:
+            add(d, lit, "decks.cc card_name")
+    return d
+
+
 def shop_types():
     """Shop names after the keeper's name ("Zitusche's Weapon Emporium"):
     shopping.cc shop_type_name + _shop_type_suffix."""
@@ -408,6 +433,7 @@ def main():
                      ("nouns-godtitles.txt", god_titles),
                      ("nouns-shops.txt", shop_types),
                      ("nouns-clouds.txt", cloud_names),
+                     ("nouns-cards.txt", card_names),
                      ("nouns-keyhelp.txt", keyhelp)):
         d = OrderedDict((k, v) for k, v in fn().items() if k not in seen)
         seen.update(d)

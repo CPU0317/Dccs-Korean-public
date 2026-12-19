@@ -1,9 +1,0 @@
-missing	{0} shreds {1}{2}
-missing	A freezing vortex appears {0}{1}{2}!
-missing	{0} throws {1} {2}!
-missing	{0} unleashes a {1} howl, {2}
-missing	You hear {0}.
-missing	This spell is {0} to cast{1}
-missing	You feel {0} {1}
-missing	Yoink! You pull the item{0} {1}towards yourself.
-missing	Waves of gravity draw inward{0}{1}.

@@ -1,3 +1,0 @@
-untranslated	ring of rpois
-untranslated	ring of sinv
-untranslated	ring of rcorr

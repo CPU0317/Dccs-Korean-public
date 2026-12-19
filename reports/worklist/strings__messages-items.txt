@@ -1,6 +1,0 @@
-untranslated	Lua error: {0}
-missing	You have {0} {1}.
-missing	You {0} {1}.
-untranslated	ch_force_autopickup failed: {0}
-untranslated	Running generate_weapon_item tests.
-untranslated	Running generate_armour_item tests.
