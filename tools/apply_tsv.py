@@ -2,6 +2,10 @@
 """Merge 'key<TAB>Korean' lines into a translation catalog.
 
     tools/apply_tsv.py strings/nouns-monsters.txt batch.tsv [more.tsv ...]
+    tools/apply_tsv.py descript/monsters.txt batch.txt      (%%%% format input)
+
+Input files ending in .txt are read in the game's own '%%%%' catalog
+format (key line, blank line, multi-line value); others as TSV.
 
 * the target is translations/ko/<section>/<file>; the English reference is
   reference/en/<section>/<file>
@@ -36,6 +40,22 @@ def main():
     errors = 0
     added = 0
     for tsv in sys.argv[2:]:
+        if tsv.endswith(".txt"):
+            src = parse_file(Path(tsv))
+            for k, e in src.entries.items():
+                if k not in ref.entries:
+                    print(f"{tsv}:{e.lineno}: key not in reference: {e.key!r}")
+                    errors += 1
+                    continue
+                val = e.value.rstrip("\n")
+                if not val.strip():
+                    print(f"{tsv}:{e.lineno}: empty value for {e.key!r}")
+                    errors += 1
+                    continue
+                values[k] = val
+                verified.add(k)
+                added += 1
+            continue
         for n, line in enumerate(Path(tsv).read_text(encoding="utf-8").splitlines(), 1):
             if not line.strip() or line.startswith("#"):
                 continue
