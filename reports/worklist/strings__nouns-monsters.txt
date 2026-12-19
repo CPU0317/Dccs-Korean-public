@@ -1,0 +1,684 @@
+missing	large abomination
+missing	small abomination
+missing	abyssal acolyte
+missing	acid blob
+missing	acid dragon
+missing	adder
+missing	agnes
+missing	air elemental
+missing	aizul
+missing	alderking
+missing	alligator snapping turtle
+missing	alligator
+missing	amaemon
+missing	anaconda
+missing	elementalist
+missing	hexer
+missing	knight
+missing	ancestor
+missing	ancient champion
+missing	ancient lich
+missing	ancient zyme
+missing	angel
+missing	animated tree
+missing	antaeus
+missing	antique champion
+missing	apis
+missing	apocalypse crab
+missing	arachne
+missing	arcanist
+missing	armour echo
+missing	asmodeus
+missing	aspiring flesh
+missing	assassin centipede
+missing	asterion
+missing	azrael
+missing	azure jelly
+missing	bai suzhen
+missing	ball lightning
+missing	ball python
+missing	ballistomycete spore
+missing	ballistomycete
+missing	balrug
+missing	barachi
+missing	basilisk
+missing	bat
+missing	battlesphere
+missing	bear
+missing	bennu
+missing	bes kemwar
+missing	black bear
+missing	black draconian
+missing	black mamba
+missing	blazeheart core
+missing	blazeheart golem
+missing	blink frog
+missing	blizzard demon
+missing	bloated husk
+missing	block of ice
+missing	blorkula the orcula
+missing	bog body
+missing	boggart
+missing	bombardier beetle
+missing	bomblet
+missing	bone dragon
+missing	boreas
+missing	boris
+missing	boulder beetle
+missing	boulder
+missing	bound soul
+missing	boundless tesseract
+missing	brain worm
+missing	briar patch
+missing	brimstone fiend
+missing	broodmother
+missing	bullfrog
+missing	bunyip
+missing	burial acolyte
+missing	burstshroom
+missing	bush
+missing	butterfly
+missing	cacodemon
+missing	cactus giant
+missing	cane toad
+missing	cassandra
+missing	catoblepas
+missing	caustic shrike
+missing	caustic sporangium
+missing	centaur warrior
+missing	centaur
+missing	cerebov
+missing	cerulean imp
+missing	chaos battleshape
+missing	chaos spawn
+missing	cherub
+missing	chonchon
+missing	chuck
+missing	clockroach
+missing	dormant clockwork bee
+missing	clockwork bee
+missing	cloud mage
+missing	cognitogaunt
+missing	colossal amoeba
+missing	crab
+missing	crawling flesh cage
+missing	crazy yiuf
+missing	creeping inferno
+missing	creeping plasmodium
+missing	crimson imp
+missing	crocodile
+missing	crystal echidna
+missing	crystal guardian
+missing	walking crystal tome
+missing	culicivora
+missing	curse skull
+missing	curse toe
+missing	cyclops
+missing	daeva
+missing	dancing weapon
+missing	dart slug
+missing	death cob
+missing	death drake
+missing	death knight
+missing	death scarab
+missing	death yak
+missing	deathcap
+missing	deep elf annihilator
+missing	deep elf archer
+missing	deep elf blademaster
+missing	deep elf death mage
+missing	deep elf demonologist
+missing	deep elf elementalist
+missing	deep elf high priest
+missing	deep elf knight
+missing	deep elf master archer
+missing	deep elf pyromancer
+missing	deep elf sorcerer
+missing	deep elf zephyrmancer
+missing	deep troll earth mage
+missing	deep troll shaman
+missing	deep troll
+missing	demigod
+missing	demonic crawler
+missing	demonic plant
+missing	demonspawn blood saint
+missing	demonspawn corrupter
+missing	demonspawn soul scholar
+missing	demonspawn warmonger
+missing	demonspawn
+missing	diamond obelisk
+missing	diamond sawblade
+missing	dire elephant
+missing	dispater
+missing	dissolution
+missing	walking divine tome
+missing	djinni
+missing	donald
+missing	dowan
+missing	draconian annihilator
+missing	draconian knight
+missing	draconian monk
+missing	draconian scorcher
+missing	draconian shifter
+missing	draconian stormcaller
+missing	draconian
+missing	dragon
+missing	drake
+missing	draugr
+missing	dread lich
+missing	dream sheep
+missing	drowned soul
+missing	drude
+missing	dryad
+missing	duvessa
+missing	dwarf
+missing	earth elemental
+missing	walking earthen tome
+missing	edmund
+missing	efreet
+missing	eidolon
+missing	eldritch tentacle segment
+missing	eldritch tentacle
+missing	electric eel
+missing	electric golem
+missing	eleionoma
+missing	elemental wellspring
+missing	elemental
+missing	elephant slug
+missing	elephant
+missing	elf
+missing	emperor scorpion
+missing	enchantress
+missing	endoplasm
+missing	entropy weaver
+missing	ereshkigal
+missing	erica
+missing	erolcha
+missing	erythrospite
+missing	ettin
+missing	eustachio
+missing	executioner
+missing	eye of devastation
+missing	eye of draining
+missing	fannar
+missing	faun
+missing	felid
+missing	fenstrider witch
+missing	fire bat
+missing	fire crab
+missing	fire dragon
+missing	fire elemental
+missing	fire giant
+missing	fire vortex
+missing	flayed ghost
+missing	floating eye
+missing	formicid
+missing	formless jellyfish
+missing	foxfire
+missing	frances
+missing	fravashi
+missing	frederick
+missing	freezing wraith
+missing	frilled lizard
+missing	giant frog
+missing	frost giant
+missing	walking frostbound tome
+missing	fulminant prism
+missing	fungal shambler
+missing	fungus
+missing	gargoyle
+missing	gastronok
+missing	geryon
+missing	ghost crab
+missing	ghost moth
+missing	ghost
+missing	ghoul
+missing	giant lizard
+missing	giant
+missing	glass eye
+missing	globe of annihilation
+missing	gloorx vloq
+missing	glowing orange brain
+missing	glowing shapeshifter
+missing	glowmurk ghast
+missing	gnoll bouda
+missing	gnoll sergeant
+missing	gnoll
+missing	goblin rider
+missing	goblin
+missing	god wrath avatar
+missing	goji
+missing	golden dragon
+missing	golden eye
+missing	golem
+missing	goliath frog
+missing	great orb of eyes
+missing	green death
+missing	green draconian
+missing	grey draconian
+missing	grinder
+missing	grum
+missing	grunn
+missing	guardian mummy
+missing	guardian serpent
+missing	guardian sphinx
+missing	halazid warlock
+missing	halfling
+missing	harold
+missing	harpy
+missing	haunted armour
+missing	head instructor
+missing	hell hog
+missing	hell hound
+missing	hell knight
+missing	hell lord
+missing	hell rat
+missing	hell sentinel
+missing	hellbinder
+missing	hellephant
+missing	hellfire mortar
+missing	hellion
+missing	hellwing
+missing	herald of the abyss
+missing	hippogriff
+missing	hoarfrost cannon
+missing	hobgoblin
+missing	hog
+missing	holy swine
+missing	hornet
+missing	hound
+missing	howler monkey
+missing	human
+missing	hydra
+missing	hypnotail
+missing	ice beast
+missing	ice devil
+missing	ice dragon
+missing	ice fiend
+missing	ice statue
+missing	ignacio
+missing	iguana
+missing	ijyb
+missing	ilsuiw
+missing	imperial myrmidon
+missing	inugami
+missing	iron dragon
+missing	iron elemental
+missing	iron giant
+missing	iron golem
+missing	iron imp
+missing	iron troll
+missing	ironbound beastmaster
+missing	ironbound convoker
+missing	ironbound frostheart
+missing	ironbound mechanist
+missing	ironbound preserver
+missing	ironbound thunderhulk
+missing	jackal
+missing	airy jade
+missing	earthen jade
+missing	fiery jade
+missing	icy jade
+missing	jelly
+missing	jeremiah
+missing	jessica
+missing	jiangshi
+missing	jorgrun
+missing	jorogumo
+missing	jory
+missing	joseph
+missing	josephina
+missing	josephine
+missing	juggernaut
+missing	jumping spider
+missing	khufu
+missing	killer bee
+missing	killer klown
+missing	kirke
+missing	kobold blastminer
+missing	kobold brigand
+missing	kobold demonologist
+missing	kobold fleshcrafter
+missing	kobold geomancer
+missing	kobold
+missing	komodo dragon
+missing	tentacle segment
+missing	tentacle
+missing	kraken
+missing	laughing skull
+missing	lava snake
+missing	lemure
+missing	lernaean hydra
+missing	lich
+missing	lightning spire
+missing	lindwurm
+missing	living spell
+missing	lodul
+missing	lom lobon
+missing	lost soul
+missing	louise
+missing	lurking horror
+missing	maggie
+missing	malarious merfolk avatar
+missing	mana viper
+missing	mannequin
+missing	manticore
+missing	mara
+missing	margery
+missing	marrowcuda
+missing	martyred shade
+missing	maurice
+missing	meliai
+missing	menkaure
+missing	mennas
+missing	merfolk aquamancer
+missing	merfolk avatar
+missing	merfolk impaler
+missing	merfolk javelineer
+missing	merfolk siren
+missing	merfolk
+missing	meteoran
+missing	minotaur
+missing	mlioglotl
+missing	mnoleg
+missing	molten gargoyle
+missing	monarch bomb
+missing	mongrel wurm
+missing	moon troll
+missing	morphogenic ooze
+missing	moth of wrath
+missing	moth
+missing	mountainshell
+missing	mummy priest
+missing	mummy
+missing	murray
+missing	mutant beast
+missing	naga mage
+missing	naga ritualist
+missing	naga sharpshooter
+missing	naga warrior
+missing	naga
+missing	nagaraja
+missing	nameless horror
+missing	nargun
+missing	nascent plasmodium
+missing	natasha
+missing	necromancer
+missing	necrophage
+missing	nekomata
+missing	nellie
+missing	neqoxec
+missing	nergalle
+missing	nessos
+missing	nikola
+missing	nobody
+missing	norris
+missing	oblivion hound
+missing	obsidian bat
+missing	obsidian statue
+missing	occultist
+missing	octopode
+missing	ogre mage
+missing	ogre
+missing	oklob plant
+missing	oklob sapling
+missing	oni incarcerator
+missing	oni
+missing	ophan
+missing	orange demon
+missing	orange crystal statue
+missing	orb guardian
+missing	orb of destruction
+missing	orb of entropy
+missing	orb of fire
+missing	orb of winter
+missing	orb spider
+missing	orc apostle
+missing	orc high priest
+missing	orc knight
+missing	orc priest
+missing	orc sorcerer
+missing	orc warlord
+missing	orc warrior
+missing	orc wizard
+missing	orc
+missing	pale draconian
+missing	pandemonium lord
+missing	parghit
+missing	pargi
+missing	peacekeeper
+missing	pearl dragon
+missing	petrified flower
+missing	phalanx beetle
+missing	phantasmal warrior
+missing	phantom
+missing	pharaoh ant
+missing	pikel
+missing	pile of debris
+missing	pile of flesh
+missing	pillar of rime
+missing	pillar of salt
+missing	plant
+missing	platinum paragon
+missing	player ghost
+missing	player illusion
+missing	shadow
+missing	player
+missing	polar bear
+missing	poltergeist
+missing	polterguardian
+missing	polyphemus
+missing	prince ribbit
+missing	profane servitor
+missing	program bug
+missing	protean progenitor
+missing	purple draconian
+missing	putrid mouth
+missing	queen bee
+missing	quicksilver dragon
+missing	quicksilver elemental
+missing	quokka
+missing	radroach
+missing	ragged hierophant
+missing	raiju
+missing	rakshasa
+missing	rat
+missing	raven
+missing	reaper
+missing	red devil
+missing	red draconian
+missing	redback
+missing	rending blade
+missing	revenant soulmonger
+missing	revenant
+missing	ribbon worm
+missing	rime drake
+missing	river rat
+missing	roaming sludgefish
+missing	robin
+missing	rock fish
+missing	rockslime
+missing	roxanne
+missing	royal jelly
+missing	royal mummy
+missing	rupert
+missing	rust devil
+missing	rusted inspector
+missing	sacred lotus
+missing	saint roka
+missing	salamander mystic
+missing	salamander tyrant
+missing	salamander
+missing	saltling
+missing	satyr
+missing	scorpion
+missing	scrapshell chimera
+missing	screaming refraction
+missing	scrub nettle
+missing	sea snake
+missing	searing wretch
+missing	seismosaurus egg
+missing	seismosaurus
+missing	easy sensed monster
+missing	friendly sensed monster
+missing	nasty sensed monster
+missing	tough sensed monster
+missing	trivial sensed monster
+missing	sensed monster
+missing	seraph
+missing	serpent of hell
+missing	servant of whispers
+missing	sewage sovereign
+missing	shadow demon
+missing	shadow dragon
+missing	shadow imp
+missing	shadow prism
+missing	shadow puppet
+missing	shadow turret
+missing	shadow wraith
+missing	shadowghast
+missing	shambling mangrove
+missing	shapeshifter
+missing	shard shrike
+missing	shining eye
+missing	shock serpent
+missing	shooting star
+missing	sickly merfolk siren
+missing	sigmund
+missing	silent spectre
+missing	simulacrum
+missing	sin beast
+missing	sixfirhy
+missing	skeletal warrior
+missing	sky beast
+missing	skyshark
+missing	sleepcap
+missing	slime creature
+missing	slymdra
+missing	smoke demon
+missing	snake
+missing	snaplasher vine segment
+missing	snaplasher vine
+missing	snapping turtle
+missing	snorg
+missing	sojobo
+missing	solar ember
+missing	sonja
+missing	soul eater
+missing	soul wisp
+missing	spark wasp
+missing	spatial maelstrom
+missing	spatial vortex
+missing	spectator
+missing	spectral thing
+missing	spectral weapon
+missing	spellspark servitor
+missing	sphinx marauder
+missing	sphinx
+missing	spider
+missing	splinterfrost barricade
+missing	spriggan air mage
+missing	spriggan berserker
+missing	spriggan defender
+missing	spriggan druid
+missing	spriggan rider
+missing	spriggan
+missing	sprozz
+missing	stack of scrap
+missing	star jelly
+missing	starcursed mass
+missing	starflower
+missing	starspawn tentacle segment
+missing	starspawn tentacle
+missing	statue
+missing	steam dragon
+missing	steelbarb worm
+missing	stoker
+missing	stone giant
+missing	storm dragon
+missing	strange machine
+missing	sun demon
+missing	sun moth
+missing	swamp dragon
+missing	swamp drake
+missing	swamp worm
+missing	tainted leviathan
+missing	tarantella
+missing	telencephalon
+missing	tengu conjurer
+missing	tengu reaver
+missing	tengu warrior
+missing	tengu
+missing	tentacled monstrosity
+missing	tentacled starspawn
+missing	terence
+missing	thermic dynamo
+missing	thorn hunter
+missing	thrashing horror
+missing	tiamat
+missing	titan
+missing	toadstool
+missing	toenail golem
+missing	tormentor
+missing	torpor snail
+missing	training dummy
+missing	troll
+missing	twister
+missing	two-headed ogre
+missing	tyrant leech
+missing	tzitzimitl
+missing	ufetubus
+missing	ugly thing
+missing	undertaker
+missing	undying armoury
+missing	unseen horror
+missing	urug
+missing	ushabti
+missing	vampire bat
+missing	vampire bloodprince
+missing	vampire knight
+missing	vampire mage
+missing	vampire mosquito
+missing	vampire
+missing	vashnia
+missing	vault guard
+missing	vault sentinel
+missing	vault warden
+missing	very ugly thing
+missing	vine stalker
+missing	void ooze
+missing	vv
+missing	walking alembic
+missing	walking tome
+missing	wandering mushroom
+missing	war gargoyle
+missing	warg
+missing	water elemental
+missing	water moccasin
+missing	water nymph
+missing	weeping skull
+missing	wendigo
+missing	white draconian
+missing	white imp
+missing	wight
+missing	wiglaf
+missing	will-o-the-wisp
+missing	wind drake
+missing	withered plant
+missing	wolf spider
+missing	wolf
+missing	worldbinder
+missing	wraith
+missing	wretched star
+missing	wyrmhole
+missing	wyvern
+missing	xak'krixis
+missing	xtahua
+missing	yak
+missing	yaktaur captain
+missing	yaktaur
+missing	yellow draconian
+missing	ynoxinul
+missing	zenata
+missing	zombie
+missing	zykzyl

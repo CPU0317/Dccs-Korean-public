@@ -1,0 +1,1248 @@
+# 자동 생성: tools/extract_nouns.py (DCSS 0.35.0 원본 소스)
+# 키 = 관사 없는 영문 소문자 명사. 번역은 translations/ko/strings/ 의 같은 파일에 작성.
+%%%%
+# weapon
+club
+
+club
+%%%%
+# weapon
+whip
+
+whip
+%%%%
+# weapon
+mace
+
+mace
+%%%%
+# weapon
+flail
+
+flail
+%%%%
+# weapon
+morningstar
+
+morningstar
+%%%%
+# weapon
+demon whip
+
+demon whip
+%%%%
+# weapon
+sacred scourge
+
+sacred scourge
+%%%%
+# weapon
+dire flail
+
+dire flail
+%%%%
+# weapon
+eveningstar
+
+eveningstar
+%%%%
+# weapon
+great mace
+
+great mace
+%%%%
+# weapon
+giant club
+
+giant club
+%%%%
+# weapon
+giant spiked club
+
+giant spiked club
+%%%%
+# weapon
+dagger
+
+dagger
+%%%%
+# weapon
+quick blade
+
+quick blade
+%%%%
+# weapon
+short sword
+
+short sword
+%%%%
+# weapon
+rapier
+
+rapier
+%%%%
+# weapon
+athame
+
+athame
+%%%%
+# weapon
+falchion
+
+falchion
+%%%%
+# weapon
+long sword
+
+long sword
+%%%%
+# weapon
+scimitar
+
+scimitar
+%%%%
+# weapon
+demon blade
+
+demon blade
+%%%%
+# weapon
+eudemon blade
+
+eudemon blade
+%%%%
+# weapon
+double sword
+
+double sword
+%%%%
+# weapon
+great sword
+
+great sword
+%%%%
+# weapon
+triple sword
+
+triple sword
+%%%%
+# weapon
+hand axe
+
+hand axe
+%%%%
+# weapon
+war axe
+
+war axe
+%%%%
+# weapon
+broad axe
+
+broad axe
+%%%%
+# weapon
+battleaxe
+
+battleaxe
+%%%%
+# weapon
+executioner's axe
+
+executioner's axe
+%%%%
+# weapon
+spear
+
+spear
+%%%%
+# weapon
+trident
+
+trident
+%%%%
+# weapon
+halberd
+
+halberd
+%%%%
+# weapon
+partisan
+
+partisan
+%%%%
+# weapon
+demon trident
+
+demon trident
+%%%%
+# weapon
+trishula
+
+trishula
+%%%%
+# weapon
+glaive
+
+glaive
+%%%%
+# weapon
+bardiche
+
+bardiche
+%%%%
+# weapon
+staff
+
+staff
+%%%%
+# weapon
+quarterstaff
+
+quarterstaff
+%%%%
+# weapon
+lajatang
+
+lajatang
+%%%%
+# weapon
+sling
+
+sling
+%%%%
+# weapon
+hand cannon
+
+hand cannon
+%%%%
+# weapon
+shortbow
+
+shortbow
+%%%%
+# weapon
+orcbow
+
+orcbow
+%%%%
+# weapon
+arbalest
+
+arbalest
+%%%%
+# weapon
+longbow
+
+longbow
+%%%%
+# weapon
+triple crossbow
+
+triple crossbow
+%%%%
+# armour
+animal skin
+
+animal skin
+%%%%
+# armour
+robe
+
+robe
+%%%%
+# armour
+leather armour
+
+leather armour
+%%%%
+# armour
+ring mail
+
+ring mail
+%%%%
+# armour
+scale mail
+
+scale mail
+%%%%
+# armour
+chain mail
+
+chain mail
+%%%%
+# armour
+plate armour
+
+plate armour
+%%%%
+# armour
+crystal plate armour
+
+crystal plate armour
+%%%%
+# armour
+troll leather armour
+
+troll leather armour
+%%%%
+# armour
+cloak
+
+cloak
+%%%%
+# armour
+scarf
+
+scarf
+%%%%
+# armour
+gloves
+
+gloves
+%%%%
+# armour
+helmet
+
+helmet
+%%%%
+# armour
+hat
+
+hat
+%%%%
+# armour
+boots
+
+boots
+%%%%
+# armour
+barding
+
+barding
+%%%%
+# armour
+orb
+
+orb
+%%%%
+# armour
+buckler
+
+buckler
+%%%%
+# armour
+kite shield
+
+kite shield
+%%%%
+# armour
+tower shield
+
+tower shield
+%%%%
+# missile
+dart
+
+dart
+%%%%
+# missile
+stone
+
+stone
+%%%%
+# missile
+large rock
+
+large rock
+%%%%
+# missile
+javelin
+
+javelin
+%%%%
+# missile
+throwing net
+
+throwing net
+%%%%
+# missile
+boomerang
+
+boomerang
+%%%%
+# potion_type_name
+potion of curing
+
+potion of curing
+%%%%
+# potion_type_name
+potion of heal wounds
+
+potion of heal wounds
+%%%%
+# potion_type_name
+potion of haste
+
+potion of haste
+%%%%
+# potion_type_name
+potion of might
+
+potion of might
+%%%%
+# potion_type_name
+potion of attraction
+
+potion of attraction
+%%%%
+# potion_type_name
+potion of brilliance
+
+potion of brilliance
+%%%%
+# potion_type_name
+potion of enlightenment
+
+potion of enlightenment
+%%%%
+# potion_type_name
+potion of cancellation
+
+potion of cancellation
+%%%%
+# potion_type_name
+potion of ambrosia
+
+potion of ambrosia
+%%%%
+# potion_type_name
+potion of invisibility
+
+potion of invisibility
+%%%%
+# potion_type_name
+potion of moonshine
+
+potion of moonshine
+%%%%
+# potion_type_name
+potion of experience
+
+potion of experience
+%%%%
+# potion_type_name
+potion of magic
+
+potion of magic
+%%%%
+# potion_type_name
+potion of berserk rage
+
+potion of berserk rage
+%%%%
+# potion_type_name
+potion of mutation
+
+potion of mutation
+%%%%
+# potion_type_name
+potion of resistance
+
+potion of resistance
+%%%%
+# potion_type_name
+potion of lignification
+
+potion of lignification
+%%%%
+# potion_type_name
+potion of mist
+
+potion of mist
+%%%%
+# potion_type_name
+potion of berserk sage
+
+potion of berserk sage
+%%%%
+# potion_type_name
+potion of expedience
+
+potion of expedience
+%%%%
+# scroll_type_name
+scroll of identify
+
+scroll of identify
+%%%%
+# scroll_type_name
+scroll of teleportation
+
+scroll of teleportation
+%%%%
+# scroll_type_name
+scroll of fear
+
+scroll of fear
+%%%%
+# scroll_type_name
+scroll of noise
+
+scroll of noise
+%%%%
+# scroll_type_name
+scroll of summoning
+
+scroll of summoning
+%%%%
+# scroll_type_name
+scroll of enchant weapon
+
+scroll of enchant weapon
+%%%%
+# scroll_type_name
+scroll of enchant armour
+
+scroll of enchant armour
+%%%%
+# scroll_type_name
+scroll of torment
+
+scroll of torment
+%%%%
+# scroll_type_name
+scroll of immolation
+
+scroll of immolation
+%%%%
+# scroll_type_name
+scroll of poison
+
+scroll of poison
+%%%%
+# scroll_type_name
+scroll of butterflies
+
+scroll of butterflies
+%%%%
+# scroll_type_name
+scroll of blinking
+
+scroll of blinking
+%%%%
+# scroll_type_name
+scroll of revelation
+
+scroll of revelation
+%%%%
+# scroll_type_name
+scroll of fog
+
+scroll of fog
+%%%%
+# scroll_type_name
+scroll of acquirement
+
+scroll of acquirement
+%%%%
+# scroll_type_name
+scroll of brand weapon
+
+scroll of brand weapon
+%%%%
+# scroll_type_name
+scroll of vulnerability
+
+scroll of vulnerability
+%%%%
+# scroll_type_name
+scroll of silence
+
+scroll of silence
+%%%%
+# scroll_type_name
+scroll of amnesia
+
+scroll of amnesia
+%%%%
+# scroll_type_name
+scroll of frog
+
+scroll of frog
+%%%%
+# scroll_type_name
+scroll of plinking
+
+scroll of plinking
+%%%%
+# _wand_type_name
+wand of flame
+
+wand of flame
+%%%%
+# _wand_type_name
+wand of paralysis
+
+wand of paralysis
+%%%%
+# _wand_type_name
+wand of digging
+
+wand of digging
+%%%%
+# _wand_type_name
+wand of iceblast
+
+wand of iceblast
+%%%%
+# _wand_type_name
+wand of polymorph
+
+wand of polymorph
+%%%%
+# _wand_type_name
+wand of charming
+
+wand of charming
+%%%%
+# _wand_type_name
+wand of acid
+
+wand of acid
+%%%%
+# _wand_type_name
+wand of mindburst
+
+wand of mindburst
+%%%%
+# _wand_type_name
+wand of light
+
+wand of light
+%%%%
+# _wand_type_name
+wand of quicksilver
+
+wand of quicksilver
+%%%%
+# _wand_type_name
+wand of roots
+
+wand of roots
+%%%%
+# _wand_type_name
+wand of warping
+
+wand of warping
+%%%%
+# misc_type_name
+box of beasts
+
+box of beasts
+%%%%
+# misc_type_name
+horn of geryon
+
+horn of Geryon
+%%%%
+# misc_type_name
+lightning rod
+
+lightning rod
+%%%%
+# misc_type_name
+quad damage
+
+quad damage
+%%%%
+# misc_type_name
+phial of floods
+
+phial of floods
+%%%%
+# misc_type_name
+sack of spiders
+
+sack of spiders
+%%%%
+# misc_type_name
+phantom mirror
+
+phantom mirror
+%%%%
+# misc_type_name
+figurine of a ziggurat
+
+figurine of a ziggurat
+%%%%
+# misc_type_name
+tin of tremorstones
+
+tin of tremorstones
+%%%%
+# misc_type_name
+condenser vane
+
+condenser vane
+%%%%
+# misc_type_name
+gell's gravitambourine
+
+Gell's gravitambourine
+%%%%
+# misc_type_name
+shop voucher
+
+shop voucher
+%%%%
+# _book_type_name
+minor magic
+
+Minor Magic
+%%%%
+# _book_type_name
+conjurations
+
+Conjurations
+%%%%
+# _book_type_name
+flames
+
+Flames
+%%%%
+# _book_type_name
+frost
+
+Frost
+%%%%
+# _book_type_name
+wilderness
+
+the Wilderness
+%%%%
+# _book_type_name
+fire
+
+Fire
+%%%%
+# _book_type_name
+ice
+
+Ice
+%%%%
+# _book_type_name
+spatial translocations
+
+Spatial Translocations
+%%%%
+# _book_type_name
+hexes
+
+Hexes
+%%%%
+# _book_type_name
+lightning
+
+Lightning
+%%%%
+# _book_type_name
+death
+
+Death
+%%%%
+# _book_type_name
+misfortune
+
+Misfortune
+%%%%
+# _book_type_name
+spontaneous combustion
+
+Spontaneous Combustion
+%%%%
+# _book_type_name
+battle
+
+Battle
+%%%%
+# _book_type_name
+necromancy
+
+Necromancy
+%%%%
+# _book_type_name
+callings
+
+Callings
+%%%%
+# _book_type_name
+air
+
+Air
+%%%%
+# _book_type_name
+warp
+
+the Warp
+%%%%
+# _book_type_name
+annihilations
+
+Annihilations
+%%%%
+# _book_type_name
+unlife
+
+Unlife
+%%%%
+# _book_type_name
+geomancy
+
+Geomancy
+%%%%
+# _book_type_name
+earth
+
+the Earth
+%%%%
+# _book_type_name
+power
+
+Power
+%%%%
+# _book_type_name
+cantrips
+
+Cantrips
+%%%%
+# _book_type_name
+party tricks
+
+Party Tricks
+%%%%
+# _book_type_name
+debilitation
+
+Debilitation
+%%%%
+# _book_type_name
+burglary
+
+Burglary
+%%%%
+# _book_type_name
+dreams
+
+Dreams
+%%%%
+# _book_type_name
+transmutation
+
+Transmutation
+%%%%
+# _book_type_name
+beasts
+
+Beasts
+%%%%
+# _book_type_name
+spectacle
+
+Spectacle
+%%%%
+# _book_type_name
+winter
+
+Winter
+%%%%
+# _book_type_name
+spheres
+
+the Spheres
+%%%%
+# _book_type_name
+armaments
+
+Armaments
+%%%%
+# _book_type_name
+decay
+
+Decay
+%%%%
+# _book_type_name
+displacement
+
+Displacement
+%%%%
+# _book_type_name
+senses
+
+the Senses
+%%%%
+# _book_type_name
+blasting
+
+Blasting
+%%%%
+# _book_type_name
+iron
+
+Iron
+%%%%
+# _book_type_name
+tundra
+
+the Tundra
+%%%%
+# _book_type_name
+moon
+
+the Moon
+%%%%
+# _book_type_name
+storms
+
+Storms
+%%%%
+# _book_type_name
+weapons
+
+Weapons
+%%%%
+# _book_type_name
+sloth
+
+Sloth
+%%%%
+# _book_type_name
+blood
+
+Blood
+%%%%
+# _book_type_name
+dangerous friends
+
+Dangerous Friends
+%%%%
+# _book_type_name
+touch
+
+Touch
+%%%%
+# _book_type_name
+chaos
+
+Chaos
+%%%%
+# _book_type_name
+hunter
+
+the Hunter
+%%%%
+# _book_type_name
+scorching
+
+Scorching
+%%%%
+# _book_type_name
+movement
+
+Movement
+%%%%
+# _book_type_name
+wicked creation
+
+Wicked Creation
+%%%%
+# _book_type_name
+maladies
+
+Maladies
+%%%%
+# _book_type_name
+fortress
+
+the Fortress
+%%%%
+# _book_type_name
+cryoformation
+
+Cryoformation
+%%%%
+# _book_type_name
+grave
+
+the Grave
+%%%%
+# _book_type_name
+metalworking
+
+Metalworking
+%%%%
+# _book_type_name
+duality
+
+Duality
+%%%%
+# _book_type_name
+contraptions
+
+Contraptions
+%%%%
+# _book_type_name
+fixed theme
+
+Fixed Theme
+%%%%
+# jewellery
+ring of protection
+
+ring of protection
+%%%%
+# jewellery
+ring of protection from fire
+
+ring of protection from fire
+%%%%
+# jewellery
+ring of poison resistance
+
+ring of poison resistance
+%%%%
+# jewellery
+ring of protection from cold
+
+ring of protection from cold
+%%%%
+# jewellery
+ring of slaying
+
+ring of slaying
+%%%%
+# jewellery
+ring of see invisible
+
+ring of see invisible
+%%%%
+# jewellery
+ring of resist corrosion
+
+ring of resist corrosion
+%%%%
+# jewellery
+ring of evasion
+
+ring of evasion
+%%%%
+# jewellery
+ring of stealth
+
+ring of stealth
+%%%%
+# jewellery
+ring of strength
+
+ring of strength
+%%%%
+# jewellery
+ring of dexterity
+
+ring of dexterity
+%%%%
+# jewellery
+ring of intelligence
+
+ring of intelligence
+%%%%
+# jewellery
+ring of wizardry
+
+ring of wizardry
+%%%%
+# jewellery
+ring of magical power
+
+ring of magical power
+%%%%
+# jewellery
+ring of flight
+
+ring of flight
+%%%%
+# jewellery
+ring of positive energy
+
+ring of positive energy
+%%%%
+# jewellery
+ring of willpower
+
+ring of willpower
+%%%%
+# jewellery
+amulet of magic regeneration
+
+amulet of magic regeneration
+%%%%
+# jewellery
+amulet of the acrobat
+
+amulet of the acrobat
+%%%%
+# jewellery
+amulet of guardian spirit
+
+amulet of guardian spirit
+%%%%
+# jewellery
+amulet of faith
+
+amulet of faith
+%%%%
+# jewellery
+amulet of reflection
+
+amulet of reflection
+%%%%
+# jewellery
+amulet of regeneration
+
+amulet of regeneration
+%%%%
+# jewellery
+amulet of wildshape
+
+amulet of wildshape
+%%%%
+# jewellery
+amulet of chemistry
+
+amulet of chemistry
+%%%%
+# jewellery
+amulet of dissipation
+
+amulet of dissipation
+%%%%
+# jewellery
+amulet of nothing
+
+amulet of nothing
+%%%%
+# jewellery
+ring of ac
+
+ring of AC
+%%%%
+# jewellery
+ring of rf+
+
+ring of rF+
+%%%%
+# jewellery
+ring of rpois
+
+ring of rPois
+%%%%
+# jewellery
+ring of rc+
+
+ring of rC+
+%%%%
+# jewellery
+ring of slay
+
+ring of Slay
+%%%%
+# jewellery
+ring of sinv
+
+ring of sInv
+%%%%
+# jewellery
+ring of rcorr
+
+ring of rCorr
+%%%%
+# jewellery
+ring of ev
+
+ring of EV
+%%%%
+# jewellery
+ring of stlth+
+
+ring of Stlth+
+%%%%
+# jewellery
+ring of str
+
+ring of Str
+%%%%
+# jewellery
+ring of dex
+
+ring of Dex
+%%%%
+# jewellery
+ring of int
+
+ring of Int
+%%%%
+# jewellery
+ring of wiz
+
+ring of Wiz
+%%%%
+# jewellery
+ring of mp+9
+
+ring of MP+9
+%%%%
+# jewellery
+ring of fly
+
+ring of Fly
+%%%%
+# jewellery
+ring of rn+
+
+ring of rN+
+%%%%
+# jewellery
+ring of will+
+
+ring of Will+
+%%%%
+# jewellery
+amulet of regenmp
+
+amulet of RegenMP
+%%%%
+# jewellery
+amulet of acrobat
+
+amulet of Acrobat
+%%%%
+# jewellery
+amulet of spirit
+
+amulet of Spirit
+%%%%
+# jewellery
+amulet of reflect
+
+amulet of Reflect
+%%%%
+# jewellery
+amulet of regen
+
+amulet of Regen
+%%%%
+# jewellery
+amulet of dissipate
+
+amulet of Dissipate
+%%%%

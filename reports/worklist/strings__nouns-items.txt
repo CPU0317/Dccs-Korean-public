@@ -1,0 +1,249 @@
+missing	club
+missing	whip
+missing	mace
+missing	flail
+missing	morningstar
+missing	demon whip
+missing	sacred scourge
+missing	dire flail
+missing	eveningstar
+missing	great mace
+missing	giant club
+missing	giant spiked club
+missing	dagger
+missing	quick blade
+missing	short sword
+missing	rapier
+missing	athame
+missing	falchion
+missing	long sword
+missing	scimitar
+missing	demon blade
+missing	eudemon blade
+missing	double sword
+missing	great sword
+missing	triple sword
+missing	hand axe
+missing	war axe
+missing	broad axe
+missing	battleaxe
+missing	executioner's axe
+missing	spear
+missing	trident
+missing	halberd
+missing	partisan
+missing	demon trident
+missing	trishula
+missing	glaive
+missing	bardiche
+missing	staff
+missing	quarterstaff
+missing	lajatang
+missing	sling
+missing	hand cannon
+missing	shortbow
+missing	orcbow
+missing	arbalest
+missing	longbow
+missing	triple crossbow
+missing	animal skin
+missing	robe
+missing	leather armour
+missing	ring mail
+missing	scale mail
+missing	chain mail
+missing	plate armour
+missing	crystal plate armour
+missing	troll leather armour
+missing	cloak
+missing	scarf
+missing	gloves
+missing	helmet
+missing	hat
+missing	boots
+missing	barding
+missing	orb
+missing	buckler
+missing	kite shield
+missing	tower shield
+missing	dart
+missing	stone
+missing	large rock
+missing	javelin
+missing	throwing net
+missing	boomerang
+missing	potion of curing
+missing	potion of heal wounds
+missing	potion of haste
+missing	potion of might
+missing	potion of attraction
+missing	potion of brilliance
+missing	potion of enlightenment
+missing	potion of cancellation
+missing	potion of ambrosia
+missing	potion of invisibility
+missing	potion of moonshine
+missing	potion of experience
+missing	potion of magic
+missing	potion of berserk rage
+missing	potion of mutation
+missing	potion of resistance
+missing	potion of lignification
+missing	potion of mist
+missing	potion of berserk sage
+missing	potion of expedience
+missing	scroll of identify
+missing	scroll of teleportation
+missing	scroll of fear
+missing	scroll of noise
+missing	scroll of summoning
+missing	scroll of enchant weapon
+missing	scroll of enchant armour
+missing	scroll of torment
+missing	scroll of immolation
+missing	scroll of poison
+missing	scroll of butterflies
+missing	scroll of blinking
+missing	scroll of revelation
+missing	scroll of fog
+missing	scroll of acquirement
+missing	scroll of brand weapon
+missing	scroll of vulnerability
+missing	scroll of silence
+missing	scroll of amnesia
+missing	scroll of frog
+missing	scroll of plinking
+missing	wand of flame
+missing	wand of paralysis
+missing	wand of digging
+missing	wand of iceblast
+missing	wand of polymorph
+missing	wand of charming
+missing	wand of acid
+missing	wand of mindburst
+missing	wand of light
+missing	wand of quicksilver
+missing	wand of roots
+missing	wand of warping
+missing	box of beasts
+missing	horn of geryon
+missing	lightning rod
+missing	quad damage
+missing	phial of floods
+missing	sack of spiders
+missing	phantom mirror
+missing	figurine of a ziggurat
+missing	tin of tremorstones
+missing	condenser vane
+missing	gell's gravitambourine
+missing	shop voucher
+missing	minor magic
+missing	conjurations
+missing	flames
+missing	frost
+missing	wilderness
+missing	fire
+missing	ice
+missing	spatial translocations
+missing	hexes
+missing	lightning
+missing	death
+missing	misfortune
+missing	spontaneous combustion
+missing	battle
+missing	necromancy
+missing	callings
+missing	air
+missing	warp
+missing	annihilations
+missing	unlife
+missing	geomancy
+missing	earth
+missing	power
+missing	cantrips
+missing	party tricks
+missing	debilitation
+missing	burglary
+missing	dreams
+missing	transmutation
+missing	beasts
+missing	spectacle
+missing	winter
+missing	spheres
+missing	armaments
+missing	decay
+missing	displacement
+missing	senses
+missing	blasting
+missing	iron
+missing	tundra
+missing	moon
+missing	storms
+missing	weapons
+missing	sloth
+missing	blood
+missing	dangerous friends
+missing	touch
+missing	chaos
+missing	hunter
+missing	scorching
+missing	movement
+missing	wicked creation
+missing	maladies
+missing	fortress
+missing	cryoformation
+missing	grave
+missing	metalworking
+missing	duality
+missing	contraptions
+missing	fixed theme
+missing	ring of protection
+missing	ring of protection from fire
+missing	ring of poison resistance
+missing	ring of protection from cold
+missing	ring of slaying
+missing	ring of see invisible
+missing	ring of resist corrosion
+missing	ring of evasion
+missing	ring of stealth
+missing	ring of strength
+missing	ring of dexterity
+missing	ring of intelligence
+missing	ring of wizardry
+missing	ring of magical power
+missing	ring of flight
+missing	ring of positive energy
+missing	ring of willpower
+missing	amulet of magic regeneration
+missing	amulet of the acrobat
+missing	amulet of guardian spirit
+missing	amulet of faith
+missing	amulet of reflection
+missing	amulet of regeneration
+missing	amulet of wildshape
+missing	amulet of chemistry
+missing	amulet of dissipation
+missing	amulet of nothing
+missing	ring of ac
+missing	ring of rf+
+missing	ring of rpois
+missing	ring of rc+
+missing	ring of slay
+missing	ring of sinv
+missing	ring of rcorr
+missing	ring of ev
+missing	ring of stlth+
+missing	ring of str
+missing	ring of dex
+missing	ring of int
+missing	ring of wiz
+missing	ring of mp+9
+missing	ring of fly
+missing	ring of rn+
+missing	ring of will+
+missing	amulet of regenmp
+missing	amulet of acrobat
+missing	amulet of spirit
+missing	amulet of reflect
+missing	amulet of regen
+missing	amulet of dissipate
