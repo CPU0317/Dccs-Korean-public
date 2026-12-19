@@ -136,7 +136,7 @@ REDIRECT = re.compile(r"^\s*<[^<>\n]+>\s*$")
 # continuation lines) stay in the original language by design.
 ATTRIBUTION = re.compile(r"(?m)^[ \t]*[-\u2014][ ]?[A-Za-z_\u201c\"'(].*(?:\n[ \t]*\S.*)*")
 # "[[other entry]]" includes another entry's text (monstatus, status ...).
-INCLUDE = re.compile(r"(?m)^[A-Z_]{3,}:|@[^@\n]+@|\[\[[^\[\]\n]+\]\]|\$cmd\[[A-Z_]+\]|\$item\[[^\]\n]+\]")
+INCLUDE = re.compile(r"(?m)^[A-Z_]{3,}:|^w:\d+$|\b__(?:NONE|NEXT)\b|@[^@\n]+@|\[\[[^\[\]\n]+\]\]|\$cmd\[[A-Z_]+\]|\$item\[[^\]\n]+\]")
 
 
 def hangul_ratio(text: str) -> float:
