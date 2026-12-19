@@ -206,6 +206,21 @@ int main()
     EXPECT_EQ(attach_josa("고대 석조 아치 (빈 곳)", "이"), "고대 석조 아치 (빈 곳)가");
     EXPECT_EQ(attach_josa("문 (열림)", "을"), "문 (열림)을");
 
+    // --- padding around a captured name is kept --------------------------
+    Catalog u;
+    u.load("%%%%\narmour\n\n방어구\n%%%%\n", Catalog::table::nouns);
+    u.load("%%%%\n{0}(go to first with\n\n{0}(첫 항목으로:\n%%%%\n");
+    EXPECT_EQ(u.translate("Armour         (go to first with"), "방어구         (첫 항목으로:");
+
+    // --- a lower-case first letter still finds the "You ..." key ---------
+    Catalog lc;
+    lc.load("%%%%\nslug\n\n민달팽이\n%%%%\n", Catalog::table::nouns);
+    lc.load("%%%%\nheadbutt\n\n{을} 들이받았다\n%%%%\n", Catalog::table::verbs);
+    lc.load("%%%%\n{0} {1:verb} {2}.\n\n{0:이} {2}{1}.\n"
+            "%%%%\nYou {0:verb} {1} but do no damage.\n\n{1}{0}. 하지만 피해를 주지 못했다.\n%%%%\n");
+    EXPECT_EQ(resolve_inline_josa(lc.translate("you headbutt the slug but do no damage.")),
+              "민달팽이를 들이받았다. 하지만 피해를 주지 못했다.");
+
     std::printf("%d/%d checks passed\n", checks - failures, checks);
     return failures ? 1 : 0;
 }

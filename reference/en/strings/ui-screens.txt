@@ -1,0 +1,773 @@
+# 수동 작성: 메시지 창 밖의 화면 글자(첫 화면·캐릭터 생성·상태창·메뉴).
+# 키는 화면에 그려지는 조각 그대로(앞뒤 공백 제외). DCSS_L10N_UI_LOG로 모은다.
+%%%%
+# src: startup.cc
+Hello, welcome to Dungeon Crawl Stone Soup {0}!
+
+Hello, welcome to Dungeon Crawl Stone Soup {0}!
+%%%%
+# src: startup.cc
+Enter your name:
+
+Enter your name:
+%%%%
+# src: startup.cc
+Choices:
+
+Choices:
+%%%%
+# src: startup.cc
+Dungeon Crawl
+
+Dungeon Crawl
+%%%%
+# src: startup.cc
+Dungeon Crawl: The main game: full of monsters, items, gods and danger!
+
+Dungeon Crawl: The main game: full of monsters, items, gods and danger!
+%%%%
+# src: startup.cc
+Choose Game Seed
+
+Choose Game Seed
+%%%%
+# src: startup.cc
+Play with a chosen custom dungeon seed.
+
+Play with a chosen custom dungeon seed.
+%%%%
+# src: startup.cc
+Tutorial for Dungeon Crawl
+
+Tutorial for Dungeon Crawl
+%%%%
+# src: startup.cc
+Tutorial that covers the basics of Dungeon Crawl survival.
+
+Tutorial that covers the basics of Dungeon Crawl survival.
+%%%%
+# src: startup.cc
+Hints Mode for Dungeon Crawl
+
+Hints Mode for Dungeon Crawl
+%%%%
+# src: startup.cc
+A mostly normal game that provides more advanced hints than the tutorial.
+
+A mostly normal game that provides more advanced hints than the tutorial.
+%%%%
+# src: startup.cc
+Dungeon Sprint
+
+Dungeon Sprint
+%%%%
+# src: startup.cc
+Hard, fixed single level game mode.
+
+Hard, fixed single level game mode.
+%%%%
+# src: startup.cc
+Instructions
+
+Instructions
+%%%%
+# src: startup.cc
+Help menu.
+
+Help menu.
+%%%%
+# src: startup.cc
+The Arena
+
+The Arena
+%%%%
+# src: startup.cc
+Pit computer controlled teams versus each other!
+
+Pit computer controlled teams versus each other!
+%%%%
+# src: startup.cc
+High Scores
+
+High Scores
+%%%%
+# src: startup.cc
+View the high score list.
+
+View the high score list.
+%%%%
+# src: startup.cc
+view rc file information and log
+
+view rc file information and log
+%%%%
+# src: startup.cc
+Loading databases...
+
+Loading databases...
+%%%%
+# src: startup.cc
+Loading spells and features...
+
+Loading spells and features...
+%%%%
+# src: startup.cc
+Loading maps...
+
+Loading maps...
+%%%%
+# src: newgame.cc
+Welcome.
+
+Welcome.
+%%%%
+# src: newgame.cc
+Please select your species.
+
+Please select your species.
+%%%%
+# src: newgame.cc
+Please select your background.
+
+Please select your background.
+%%%%
+# src: newgame.cc
+Simple
+
+Simple
+%%%%
+# src: newgame.cc
+Intermediate
+
+Intermediate
+%%%%
+# src: newgame.cc
+Advanced
+
+Advanced
+%%%%
+# src: newgame.cc
++ - Recommended species
+
++ - Recommended species
+%%%%
+# src: newgame.cc
+* - Random species
+
+* - Random species
+%%%%
+# src: newgame.cc
+{0} - Recommended character
+
+{0} - Recommended character
+%%%%
+# src: newgame.cc
+! - Random character
+
+! - Random character
+%%%%
+# src: newgame.cc
+% - List aptitudes
+
+% - List aptitudes
+%%%%
+# src: newgame.cc
+? - Help
+
+? - Help
+%%%%
+# src: newgame.cc
+Space - Pick background first
+
+Space - Pick background first
+%%%%
+# src: newgame.cc
+Space - Change species
+
+Space - Change species
+%%%%
+# src: newgame.cc
++ - Recommended background
+
++ - Recommended background
+%%%%
+# src: newgame.cc
+* - Random background
+
+* - Random background
+%%%%
+# src: newgame.cc
+Picks a random recommended background based on your current species choice.
+
+Picks a random recommended background based on your current species choice.
+%%%%
+# src: newgame.cc
+Picks a random recommended species based on your current background choice.
+
+Picks a random recommended species based on your current background choice.
+%%%%
+# src: newgame.cc
+Shuffles through random recommended character combinations until you accept one.
+
+Shuffles through random recommended character combinations until you accept one.
+%%%%
+# src: newgame.cc
+Shuffles through random character combinations until you accept one.
+
+Shuffles through random character combinations until you accept one.
+%%%%
+# src: newgame.cc
+Lists the numerical skill train aptitudes for all races.
+
+Lists the numerical skill train aptitudes for all races.
+%%%%
+# src: newgame.cc
+Opens the help screen.
+
+Opens the help screen.
+%%%%
+# src: newgame.cc
+Picks a random species.
+
+Picks a random species.
+%%%%
+# src: newgame.cc
+Picks a random background.
+
+Picks a random background.
+%%%%
+# src: newgame.cc
+Lets you pick your background first.
+
+Lets you pick your background first.
+%%%%
+# src: newgame.cc
+Lets you change your species choice.
+
+Lets you change your species choice.
+%%%%
+# src: newgame.cc
+Warrior
+
+Warrior
+%%%%
+# src: newgame.cc
+Warrior-mage
+
+Warrior-mage
+%%%%
+# src: newgame.cc
+Zealot
+
+Zealot
+%%%%
+# src: newgame.cc
+Adventurer
+
+Adventurer
+%%%%
+# src: newgame.cc
+Metamorph
+
+Metamorph
+%%%%
+# src: newgame.cc
+Mage
+
+Mage
+%%%%
+# src: newgame.cc
+You have a choice of weapons.
+
+You have a choice of weapons.
+%%%%
+# src: newgame.cc
+(+{0} apt)
+
+(+{0} apt)
+%%%%
+# src: newgame.cc
+({0} apt)
+
+({0} apt)
+%%%%
+# src: newgame.cc
++ - Recommended random choice
+
++ - Recommended random choice
+%%%%
+# src: newgame.cc
+* - Random weapon
+
+* - Random weapon
+%%%%
+# src: newgame.cc
+Bksp - Return to character menu
+
+Bksp - Return to character menu
+%%%%
+# src: newgame.cc
+Esc - Quit
+
+Esc - Quit
+%%%%
+# src: newgame.cc
+* - Random name
+
+* - Random name
+%%%%
+# src: newgame.cc
+Enter - Begin!
+
+Enter - Begin!
+%%%%
+# src: newgame.cc
+That's a silly name!
+
+That's a silly name!
+%%%%
+# src: newgame.cc
+What is your name today?
+
+What is your name today?
+%%%%
+# src: newgame.cc
+Welcome, unnamed {0}.
+
+Welcome, unnamed {0}.
+%%%%
+# src: newgame.cc
+Welcome, unnamed {0} {1}.
+
+Welcome, unnamed {0} {1}.
+%%%%
+# src: newgame.cc
+You are a {0} {1}.
+
+You are a {0} {1}.
+%%%%
+# src: output.cc
+Health:
+
+Health:
+%%%%
+# src: output.cc
+Magic:
+
+Magic:
+%%%%
+# src: output.cc
+Str:
+
+Str:
+%%%%
+# src: output.cc
+Int:
+
+Int:
+%%%%
+# src: output.cc
+Dex:
+
+Dex:
+%%%%
+# src: output.cc
+Place:
+
+Place:
+%%%%
+# src: output.cc
+Noise:
+
+Noise:
+%%%%
+# src: output.cc
+Time:
+
+Time:
+%%%%
+# src: output.cc
+Turn:
+
+Turn:
+%%%%
+# src: output.cc
+Gold:
+
+Gold:
+%%%%
+# src: output.cc
+Cast:
+
+Cast:
+%%%%
+# src: output.cc
+God:
+
+God:
+%%%%
+# src: output.cc
+Spells:
+
+Spells:
+%%%%
+# src: output.cc
+Nothing quivered
+
+Nothing quivered
+%%%%
+# src: output.cc
+{0} levels left
+
+{0} levels left
+%%%%
+# src: skill-menu.cc
+auto
+
+auto
+%%%%
+# src: skill-menu.cc
+manual
+
+manual
+%%%%
+# src: skill-menu.cc
+mode
+
+mode
+%%%%
+# src: skill-menu.cc
+useful
+
+useful
+%%%%
+# src: skill-menu.cc
+all
+
+all
+%%%%
+# src: skill-menu.cc
+skills
+
+skills
+%%%%
+# src: skill-menu.cc
+training
+
+training
+%%%%
+# src: skill-menu.cc
+cost
+
+cost
+%%%%
+# src: skill-menu.cc
+targets
+
+targets
+%%%%
+# src: skill-menu.cc
+Skill
+
+Skill
+%%%%
+# src: skill-menu.cc
+Level
+
+Level
+%%%%
+# src: skill-menu.cc
+Train
+
+Train
+%%%%
+# src: skill-menu.cc
+The percentage of incoming experience used to train each skill is in
+
+The percentage of incoming experience used to train each skill is in
+%%%%
+# src: skill-menu.cc
+The species aptitude is in
+
+The species aptitude is in
+%%%%
+# src: skill-menu.cc
+brown
+
+brown
+%%%%
+# src: skill-menu.cc
+white
+
+white
+%%%%
+# src: skill-menu.cc
+{0} + {1}
+
+{0} + {1}
+%%%%
+# src: skill-menu.cc
+{0} * {1}
+
+{0} * {1}
+%%%%
+# src: menu.cc
+{0} - {1}
+
+{0} - {1}
+%%%%
+# src: invent.cc
+Hand Weapons
+
+Hand Weapons
+%%%%
+# src: invent.cc
+Missiles
+
+Missiles
+%%%%
+# src: invent.cc
+Armour
+
+Armour
+%%%%
+# src: invent.cc
+Magical Staves
+
+Magical Staves
+%%%%
+# src: invent.cc
+Wands
+
+Wands
+%%%%
+# src: invent.cc
+Scrolls
+
+Scrolls
+%%%%
+# src: invent.cc
+Jewellery
+
+Jewellery
+%%%%
+# src: invent.cc
+Potions
+
+Potions
+%%%%
+# src: invent.cc
+Books
+
+Books
+%%%%
+# src: invent.cc
+Miscellaneous
+
+Miscellaneous
+%%%%
+# src: invent.cc
+Talismans
+
+Talismans
+%%%%
+# src: invent.cc
+Gems
+
+Gems
+%%%%
+# src: invent.cc
+Runes
+
+Runes
+%%%%
+# src: menu.cc
+exit
+
+exit
+%%%%
+# src: menu.cc
+Esc
+
+Esc
+%%%%
+# src: overview.cc
+Dungeon Overview and Level Annotations
+
+Dungeon Overview and Level Annotations
+%%%%
+# src: overview.cc
+Branches:
+
+Branches:
+%%%%
+# src: overview.cc
+Altars:
+
+Altars:
+%%%%
+# src: overview.cc
+(press
+
+(press
+%%%%
+# src: overview.cc
+to reach them and
+
+to reach them and
+%%%%
+# src: overview.cc
+for more information)
+
+for more information)
+%%%%
+# src: overview.cc
+for information about gods)
+
+for information about gods)
+%%%%
+# src: newgame.cc
+Welcome, {0}.
+
+Welcome, {0}.
+%%%%
+# src: newgame.cc
+Welcome, {0} the {1} {2}.
+
+Welcome, {0} the {1} {2}.
+%%%%
+# src: invent.cc
+Hand Weapons{0}(go to first with
+
+Hand Weapons{0}(go to first with
+%%%%
+# src: invent.cc
+Missiles{0}(go to first with
+
+Missiles{0}(go to first with
+%%%%
+# src: invent.cc
+Armour{0}(go to first with
+
+Armour{0}(go to first with
+%%%%
+# src: invent.cc
+Magical Staves{0}(go to first with
+
+Magical Staves{0}(go to first with
+%%%%
+# src: invent.cc
+Wands{0}(go to first with
+
+Wands{0}(go to first with
+%%%%
+# src: invent.cc
+Scrolls{0}(go to first with
+
+Scrolls{0}(go to first with
+%%%%
+# src: invent.cc
+Jewellery{0}(go to first with
+
+Jewellery{0}(go to first with
+%%%%
+# src: invent.cc
+Potions{0}(go to first with
+
+Potions{0}(go to first with
+%%%%
+# src: invent.cc
+Books{0}(go to first with
+
+Books{0}(go to first with
+%%%%
+# src: invent.cc
+Miscellaneous{0}(go to first with
+
+Miscellaneous{0}(go to first with
+%%%%
+# src: invent.cc
+Talismans{0}(go to first with
+
+Talismans{0}(go to first with
+%%%%
+# src: invent.cc
+Gems{0}(go to first with
+
+Gems{0}(go to first with
+%%%%
+# src: invent.cc
+Runes{0}(go to first with
+
+Runes{0}(go to first with
+%%%%
+# src: invent.cc
+Gear: {0}/{1} gear slots    (Left/Right/Tab to switch category)
+
+Gear: {0}/{1} gear slots    (Left/Right/Tab to switch category)
+%%%%
+# src: invent.cc
+Gear: {0}/{1} gear slots
+
+Gear: {0}/{1} gear slots
+%%%%
+# src: skill-menu.cc
+Skills enhanced by cross-training are in green.
+
+Skills enhanced by cross-training are in green.
+%%%%
+# src: skill-menu.cc
+Skills reduced by cross-training are in magenta.
+
+Skills reduced by cross-training are in magenta.
+%%%%
+# src: skill-menu.cc
+Help
+
+Help
+%%%%
+# src: skill-menu.cc
+set a skill target
+
+set a skill target
+%%%%
+# src: skill-menu.cc
+enhanced
+
+enhanced
+%%%%
+# src: skill-menu.cc
+base
+
+base
+%%%%
+# src: menu.cc
+select
+
+select
+%%%%
+# src: menu.cc
+page down
+
+page down
+%%%%
+# src: menu.cc
+page up
+
+page up
+%%%%
+# src: menu.cc
+top
+
+top
+%%%%
+# src: menu.cc
+Up
+
+Up
+%%%%
+# src: menu.cc
+Down
+
+Down
+%%%%

@@ -131,6 +131,25 @@ def skills():
     return d
 
 
+def _yaml_names(sub):
+    d = OrderedDict()
+    for f in sorted((SRC / "dat" / sub).glob("*.yaml")):
+        if f.name.startswith("deprecated-"):
+            continue
+        m = re.search(r'^name:\s*"?([^"\n]+)"?\s*$', f.read_text(encoding="utf-8"), re.M)
+        if m:
+            add(d, m.group(1).strip(), f"dat/{sub}/{f.name}")
+    return d
+
+
+def species():
+    return _yaml_names("species")
+
+
+def backgrounds():
+    return _yaml_names("jobs")
+
+
 def gods():
     d = OrderedDict()
     text = drop_tag34((SRC / "religion.cc").read_text(encoding="utf-8"))
@@ -156,7 +175,8 @@ def main():
     total = 0
     for name, fn in (("nouns-monsters.txt", monsters), ("nouns-items.txt", items),
                      ("nouns-features.txt", features), ("nouns-spells.txt", spells),
-                     ("nouns-gods.txt", gods), ("nouns-skills.txt", skills)):
+                     ("nouns-gods.txt", gods), ("nouns-skills.txt", skills),
+                     ("nouns-species.txt", species), ("nouns-backgrounds.txt", backgrounds)):
         d = OrderedDict((k, v) for k, v in fn().items() if k not in seen)
         seen.update(d)
         n = write(name, d)

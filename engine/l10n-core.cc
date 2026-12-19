@@ -466,8 +466,19 @@ bool Catalog::match(const Pattern &p, const std::string &s,
                     std::vector<std::string> &caps) const
 {
     const std::string &first = p.literals[0];
-    if (s.compare(0, first.size(), first) != 0)
-        return false;
+    // DCSS-Korean: the game capitalises the first letter after our hook,
+    // so "you hit ..." must still find the "You {0:verb} ..." key before a
+    // leading-hole key does.
+    if (!first.empty())
+    {
+        if (s.size() < first.size()
+            || tolower(static_cast<unsigned char>(s[0]))
+               != tolower(static_cast<unsigned char>(first[0]))
+            || s.compare(1, first.size() - 1, first, 1, first.size() - 1) != 0)
+        {
+            return false;
+        }
+    }
     int maxidx = 0;
     for (int h : p.holes)
         maxidx = std::max(maxidx, h);
@@ -496,8 +507,24 @@ std::string Catalog::expand(const Pattern &p,
         if (idx < static_cast<int>(caps.size()))
         {
             auto v = verbs_.find(caps[idx]);
-            val = v != verbs_.end() ? v->second
-                                    : translate_fragment(caps[idx], depth + 1);
+            if (v != verbs_.end())
+                val = v->second;
+            else
+            {
+                // DCSS-Korean: keep column padding around a captured name
+                // ("Armour         ") and translate the name inside it.
+                const std::string &c = caps[idx];
+                const size_t a = c.find_first_not_of(' ');
+                const size_t b = c.find_last_not_of(' ');
+                if (a == std::string::npos || (a == 0 && b + 1 == c.size()))
+                    val = translate_fragment(c, depth + 1);
+                else
+                {
+                    val = c.substr(0, a)
+                          + translate_fragment(c.substr(a, b - a + 1), depth + 1)
+                          + c.substr(b + 1);
+                }
+            }
         }
         out += particle.empty() ? val : attach_josa(val, particle);
         i = after;

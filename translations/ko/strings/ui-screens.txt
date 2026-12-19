@@ -1,0 +1,772 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/ui-screens.txt
+%%%%
+#ko-verified: 0.35.0
+Hello, welcome to Dungeon Crawl Stone Soup {0}!
+
+던전 크롤 스톤 수프 {0}에 오신 것을 환영합니다!
+%%%%
+#ko-verified: 0.35.0
+Enter your name:
+
+이름을 입력하세요:
+%%%%
+#ko-verified: 0.35.0
+Choices:
+
+선택:
+%%%%
+#ko-verified: 0.35.0
+Dungeon Crawl
+
+던전 크롤
+%%%%
+#ko-verified: 0.35.0
+Dungeon Crawl: The main game: full of monsters, items, gods and danger!
+
+던전 크롤: 본 게임. 몬스터, 아이템, 신, 그리고 위험으로 가득하다!
+%%%%
+#ko-verified: 0.35.0
+Choose Game Seed
+
+게임 시드 고르기
+%%%%
+#ko-verified: 0.35.0
+Play with a chosen custom dungeon seed.
+
+직접 고른 던전 시드로 플레이한다.
+%%%%
+#ko-verified: 0.35.0
+Tutorial for Dungeon Crawl
+
+던전 크롤 튜토리얼
+%%%%
+#ko-verified: 0.35.0
+Tutorial that covers the basics of Dungeon Crawl survival.
+
+던전 크롤에서 살아남는 기본을 알려 주는 튜토리얼.
+%%%%
+#ko-verified: 0.35.0
+Hints Mode for Dungeon Crawl
+
+던전 크롤 힌트 모드
+%%%%
+#ko-verified: 0.35.0
+A mostly normal game that provides more advanced hints than the tutorial.
+
+보통 게임과 거의 같지만 튜토리얼보다 깊은 힌트를 준다.
+%%%%
+#ko-verified: 0.35.0
+Dungeon Sprint
+
+던전 스프린트
+%%%%
+#ko-verified: 0.35.0
+Hard, fixed single level game mode.
+
+어렵고 고정된 단일 층 게임 모드.
+%%%%
+#ko-verified: 0.35.0
+Instructions
+
+설명서
+%%%%
+#ko-verified: 0.35.0
+Help menu.
+
+도움말 메뉴.
+%%%%
+#ko-verified: 0.35.0
+The Arena
+
+투기장
+%%%%
+#ko-verified: 0.35.0
+Pit computer controlled teams versus each other!
+
+컴퓨터가 조종하는 팀끼리 싸움을 붙인다!
+%%%%
+#ko-verified: 0.35.0
+High Scores
+
+최고 기록
+%%%%
+#ko-verified: 0.35.0
+View the high score list.
+
+최고 기록 목록을 본다.
+%%%%
+#ko-verified: 0.35.0
+view rc file information and log
+
+설정 파일 정보와 기록 보기
+%%%%
+#ko-verified: 0.35.0
+Loading databases...
+
+데이터베이스를 불러오는 중...
+%%%%
+#ko-verified: 0.35.0
+Loading spells and features...
+
+주문과 지형을 불러오는 중...
+%%%%
+#ko-verified: 0.35.0
+Loading maps...
+
+지도를 불러오는 중...
+%%%%
+#ko-verified: 0.35.0
+Welcome.
+
+환영합니다.
+%%%%
+#ko-verified: 0.35.0
+Please select your species.
+
+종족을 고르세요.
+%%%%
+#ko-verified: 0.35.0
+Please select your background.
+
+배경을 고르세요.
+%%%%
+#ko-verified: 0.35.0
+Simple
+
+쉬움
+%%%%
+#ko-verified: 0.35.0
+Intermediate
+
+보통
+%%%%
+#ko-verified: 0.35.0
+Advanced
+
+어려움
+%%%%
+#ko-verified: 0.35.0
++ - Recommended species
+
++ - 추천 종족
+%%%%
+#ko-verified: 0.35.0
+* - Random species
+
+* - 무작위 종족
+%%%%
+#ko-verified: 0.35.0
+{0} - Recommended character
+
+{0} - 추천 캐릭터
+%%%%
+#ko-verified: 0.35.0
+! - Random character
+
+! - 무작위 캐릭터
+%%%%
+#ko-verified: 0.35.0
+% - List aptitudes
+
+% - 적성 목록
+%%%%
+#ko-verified: 0.35.0
+? - Help
+
+? - 도움말
+%%%%
+#ko-verified: 0.35.0
+Space - Pick background first
+
+Space - 배경 먼저 고르기
+%%%%
+#ko-verified: 0.35.0
+Space - Change species
+
+Space - 종족 바꾸기
+%%%%
+#ko-verified: 0.35.0
++ - Recommended background
+
++ - 추천 배경
+%%%%
+#ko-verified: 0.35.0
+* - Random background
+
+* - 무작위 배경
+%%%%
+#ko-verified: 0.35.0
+Picks a random recommended background based on your current species choice.
+
+고른 종족에 맞는 추천 배경 중 하나를 무작위로 고른다.
+%%%%
+#ko-verified: 0.35.0
+Picks a random recommended species based on your current background choice.
+
+고른 배경에 맞는 추천 종족 중 하나를 무작위로 고른다.
+%%%%
+#ko-verified: 0.35.0
+Shuffles through random recommended character combinations until you accept one.
+
+마음에 드는 조합이 나올 때까지 추천 캐릭터 조합을 무작위로 보여 준다.
+%%%%
+#ko-verified: 0.35.0
+Shuffles through random character combinations until you accept one.
+
+마음에 드는 조합이 나올 때까지 캐릭터 조합을 무작위로 보여 준다.
+%%%%
+#ko-verified: 0.35.0
+Lists the numerical skill train aptitudes for all races.
+
+모든 종족의 기술 훈련 적성을 숫자로 보여 준다.
+%%%%
+#ko-verified: 0.35.0
+Opens the help screen.
+
+도움말 화면을 연다.
+%%%%
+#ko-verified: 0.35.0
+Picks a random species.
+
+종족을 무작위로 고른다.
+%%%%
+#ko-verified: 0.35.0
+Picks a random background.
+
+배경을 무작위로 고른다.
+%%%%
+#ko-verified: 0.35.0
+Lets you pick your background first.
+
+배경을 먼저 고를 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Lets you change your species choice.
+
+종족 선택을 바꿀 수 있다.
+%%%%
+#ko-verified: 0.35.0
+Warrior
+
+전사형
+%%%%
+#ko-verified: 0.35.0
+Warrior-mage
+
+전투 마법사형
+%%%%
+#ko-verified: 0.35.0
+Zealot
+
+신앙형
+%%%%
+#ko-verified: 0.35.0
+Adventurer
+
+모험가형
+%%%%
+#ko-verified: 0.35.0
+Metamorph
+
+변신형
+%%%%
+#ko-verified: 0.35.0
+Mage
+
+마법사형
+%%%%
+#ko-verified: 0.35.0
+You have a choice of weapons.
+
+무기를 고를 수 있다.
+%%%%
+#ko-verified: 0.35.0
+(+{0} apt)
+
+(적성 +{0})
+%%%%
+#ko-verified: 0.35.0
+({0} apt)
+
+(적성 {0})
+%%%%
+#ko-verified: 0.35.0
++ - Recommended random choice
+
++ - 추천 무작위 선택
+%%%%
+#ko-verified: 0.35.0
+* - Random weapon
+
+* - 무작위 무기
+%%%%
+#ko-verified: 0.35.0
+Bksp - Return to character menu
+
+Bksp - 캐릭터 메뉴로 돌아가기
+%%%%
+#ko-verified: 0.35.0
+Esc - Quit
+
+Esc - 종료
+%%%%
+#ko-verified: 0.35.0
+* - Random name
+
+* - 무작위 이름
+%%%%
+#ko-verified: 0.35.0
+Enter - Begin!
+
+Enter - 시작!
+%%%%
+#ko-verified: 0.35.0
+That's a silly name!
+
+이상한 이름이다!
+%%%%
+#ko-verified: 0.35.0
+What is your name today?
+
+오늘 당신의 이름은 무엇입니까?
+%%%%
+#ko-verified: 0.35.0
+Welcome, unnamed {0}.
+
+이름 없는 {0}, 환영합니다.
+%%%%
+#ko-verified: 0.35.0
+Welcome, unnamed {0} {1}.
+
+이름 없는 {0} {1}, 환영합니다.
+%%%%
+#ko-verified: 0.35.0
+You are a {0} {1}.
+
+당신은 {0} {1}이다.
+%%%%
+#ko-verified: 0.35.0
+Health:
+
+체력:
+%%%%
+#ko-verified: 0.35.0
+Magic:
+
+마력:
+%%%%
+#ko-verified: 0.35.0
+Str:
+
+힘
+%%%%
+#ko-verified: 0.35.0
+Int:
+
+지능
+%%%%
+#ko-verified: 0.35.0
+Dex:
+
+민첩
+%%%%
+#ko-verified: 0.35.0
+Place:
+
+장소:
+%%%%
+#ko-verified: 0.35.0
+Noise:
+
+소음:
+%%%%
+#ko-verified: 0.35.0
+Time:
+
+시간:
+%%%%
+#ko-verified: 0.35.0
+Turn:
+
+턴:
+%%%%
+#ko-verified: 0.35.0
+Gold:
+
+금화:
+%%%%
+#ko-verified: 0.35.0
+Cast:
+
+시전:
+%%%%
+#ko-verified: 0.35.0
+God:
+
+신:
+%%%%
+#ko-verified: 0.35.0
+Spells:
+
+주문:
+%%%%
+#ko-verified: 0.35.0
+Nothing quivered
+
+발사 준비 없음
+%%%%
+#ko-verified: 0.35.0
+{0} levels left
+
+{0} 레벨 남음
+%%%%
+#ko-verified: 0.35.0
+auto
+
+자동
+%%%%
+#ko-verified: 0.35.0
+manual
+
+수동
+%%%%
+#ko-verified: 0.35.0
+mode
+
+모드
+%%%%
+#ko-verified: 0.35.0
+useful
+
+유용한
+%%%%
+#ko-verified: 0.35.0
+all
+
+전체
+%%%%
+#ko-verified: 0.35.0
+skills
+
+기술
+%%%%
+#ko-verified: 0.35.0
+training
+
+훈련
+%%%%
+#ko-verified: 0.35.0
+cost
+
+비용
+%%%%
+#ko-verified: 0.35.0
+targets
+
+목표
+%%%%
+#ko-verified: 0.35.0
+Skill
+
+기술
+%%%%
+#ko-verified: 0.35.0
+Level
+
+레벨
+%%%%
+#ko-verified: 0.35.0
+Train
+
+훈련
+%%%%
+#ko-verified: 0.35.0
+The percentage of incoming experience used to train each skill is in
+
+각 기술 훈련에 쓰이는 경험치 비율의 표시 색:
+%%%%
+#ko-verified: 0.35.0
+The species aptitude is in
+
+종족 적성의 표시 색:
+%%%%
+#ko-verified: 0.35.0
+brown
+
+갈색
+%%%%
+#ko-verified: 0.35.0
+white
+
+흰색
+%%%%
+#ko-verified: 0.35.0
+{0} + {1}
+
+{0} + {1}
+%%%%
+#ko-verified: 0.35.0
+{0} * {1}
+
+{0} * {1}
+%%%%
+#ko-verified: 0.35.0
+{0} - {1}
+
+{0} - {1}
+%%%%
+#ko-verified: 0.35.0
+Hand Weapons
+
+손 무기
+%%%%
+#ko-verified: 0.35.0
+Missiles
+
+탄환
+%%%%
+#ko-verified: 0.35.0
+Armour
+
+방어구
+%%%%
+#ko-verified: 0.35.0
+Magical Staves
+
+마법 지팡이
+%%%%
+#ko-verified: 0.35.0
+Wands
+
+마법봉
+%%%%
+#ko-verified: 0.35.0
+Scrolls
+
+두루마리
+%%%%
+#ko-verified: 0.35.0
+Jewellery
+
+장신구
+%%%%
+#ko-verified: 0.35.0
+Potions
+
+물약
+%%%%
+#ko-verified: 0.35.0
+Books
+
+책
+%%%%
+#ko-verified: 0.35.0
+Miscellaneous
+
+기타
+%%%%
+#ko-verified: 0.35.0
+Talismans
+
+부적
+%%%%
+#ko-verified: 0.35.0
+Gems
+
+보석
+%%%%
+#ko-verified: 0.35.0
+Runes
+
+룬
+%%%%
+#ko-verified: 0.35.0
+exit
+
+나가기
+%%%%
+#ko-verified: 0.35.0
+Esc
+
+Esc
+%%%%
+#ko-verified: 0.35.0
+Dungeon Overview and Level Annotations
+
+던전 개요와 층 메모
+%%%%
+#ko-verified: 0.35.0
+Branches:
+
+갈림길:
+%%%%
+#ko-verified: 0.35.0
+Altars:
+
+제단:
+%%%%
+#ko-verified: 0.35.0
+(press
+
+(누르기:
+%%%%
+#ko-verified: 0.35.0
+to reach them and
+
+이동,
+%%%%
+#ko-verified: 0.35.0
+for more information)
+
+자세한 정보)
+%%%%
+#ko-verified: 0.35.0
+for information about gods)
+
+신에 대한 정보)
+%%%%
+#ko-verified: 0.35.0
+Welcome, {0}.
+
+{0}, 환영합니다.
+%%%%
+#ko-verified: 0.35.0
+Welcome, {0} the {1} {2}.
+
+{1} {2} {0}, 환영합니다.
+%%%%
+#ko-verified: 0.35.0
+Hand Weapons{0}(go to first with
+
+손 무기{0}(첫 항목으로:
+%%%%
+#ko-verified: 0.35.0
+Missiles{0}(go to first with
+
+탄환{0}(첫 항목으로:
+%%%%
+#ko-verified: 0.35.0
+Armour{0}(go to first with
+
+방어구{0}(첫 항목으로:
+%%%%
+#ko-verified: 0.35.0
+Magical Staves{0}(go to first with
+
+마법 지팡이{0}(첫 항목으로:
+%%%%
+#ko-verified: 0.35.0
+Wands{0}(go to first with
+
+마법봉{0}(첫 항목으로:
+%%%%
+#ko-verified: 0.35.0
+Scrolls{0}(go to first with
+
+두루마리{0}(첫 항목으로:
+%%%%
+#ko-verified: 0.35.0
+Jewellery{0}(go to first with
+
+장신구{0}(첫 항목으로:
+%%%%
+#ko-verified: 0.35.0
+Potions{0}(go to first with
+
+물약{0}(첫 항목으로:
+%%%%
+#ko-verified: 0.35.0
+Books{0}(go to first with
+
+책{0}(첫 항목으로:
+%%%%
+#ko-verified: 0.35.0
+Miscellaneous{0}(go to first with
+
+기타{0}(첫 항목으로:
+%%%%
+#ko-verified: 0.35.0
+Talismans{0}(go to first with
+
+부적{0}(첫 항목으로:
+%%%%
+#ko-verified: 0.35.0
+Gems{0}(go to first with
+
+보석{0}(첫 항목으로:
+%%%%
+#ko-verified: 0.35.0
+Runes{0}(go to first with
+
+룬{0}(첫 항목으로:
+%%%%
+#ko-verified: 0.35.0
+Gear: {0}/{1} gear slots    (Left/Right/Tab to switch category)
+
+장비: {0}/{1}칸    (왼쪽/오른쪽/Tab: 분류 바꾸기)
+%%%%
+#ko-verified: 0.35.0
+Gear: {0}/{1} gear slots
+
+장비: {0}/{1}칸
+%%%%
+#ko-verified: 0.35.0
+Skills enhanced by cross-training are in green.
+
+교차 훈련으로 오른 기술은 초록색이다.
+%%%%
+#ko-verified: 0.35.0
+Skills reduced by cross-training are in magenta.
+
+교차 훈련으로 내려간 기술은 자홍색이다.
+%%%%
+#ko-verified: 0.35.0
+Help
+
+도움말
+%%%%
+#ko-verified: 0.35.0
+set a skill target
+
+기술 목표 정하기
+%%%%
+#ko-verified: 0.35.0
+enhanced
+
+향상
+%%%%
+#ko-verified: 0.35.0
+base
+
+기본
+%%%%
+#ko-verified: 0.35.0
+select
+
+선택
+%%%%
+#ko-verified: 0.35.0
+page down
+
+다음 쪽
+%%%%
+#ko-verified: 0.35.0
+page up
+
+이전 쪽
+%%%%
+#ko-verified: 0.35.0
+top
+
+맨 위
+%%%%
+#ko-verified: 0.35.0
+Up
+
+위
+%%%%
+#ko-verified: 0.35.0
+Down
+
+아래
+%%%%

@@ -1,0 +1,128 @@
+# 자동 생성: tools/extract_nouns.py (DCSS 0.35.0 원본 소스)
+# 키 = 관사 없는 영문 소문자 명사. 번역은 translations/ko/strings/ 의 같은 파일에 작성.
+%%%%
+# dat/jobs/air-elementalist.yaml
+air elementalist
+
+Air Elementalist
+%%%%
+# dat/jobs/alchemist.yaml
+alchemist
+
+Alchemist
+%%%%
+# dat/jobs/artificer.yaml
+artificer
+
+Artificer
+%%%%
+# dat/jobs/berserker.yaml
+berserker
+
+Berserker
+%%%%
+# dat/jobs/brigand.yaml
+brigand
+
+Brigand
+%%%%
+# dat/jobs/chaos-knight.yaml
+chaos knight
+
+Chaos Knight
+%%%%
+# dat/jobs/cinder-acolyte.yaml
+cinder acolyte
+
+Cinder Acolyte
+%%%%
+# dat/jobs/conjurer.yaml
+conjurer
+
+Conjurer
+%%%%
+# dat/jobs/delver.yaml
+delver
+
+Delver
+%%%%
+# dat/jobs/earth-elementalist.yaml
+earth elementalist
+
+Earth Elementalist
+%%%%
+# dat/jobs/enchanter.yaml
+enchanter
+
+Enchanter
+%%%%
+# dat/jobs/fighter.yaml
+fighter
+
+Fighter
+%%%%
+# dat/jobs/fire-elementalist.yaml
+fire elementalist
+
+Fire Elementalist
+%%%%
+# dat/jobs/forgewright.yaml
+forgewright
+
+Forgewright
+%%%%
+# dat/jobs/gladiator.yaml
+gladiator
+
+Gladiator
+%%%%
+# dat/jobs/hedge-wizard.yaml
+hedge wizard
+
+Hedge Wizard
+%%%%
+# dat/jobs/hexslinger.yaml
+hexslinger
+
+Hexslinger
+%%%%
+# dat/jobs/ice-elementalist.yaml
+ice elementalist
+
+Ice Elementalist
+%%%%
+# dat/jobs/monk.yaml
+monk
+
+Monk
+%%%%
+# dat/jobs/mystic.yaml
+mystic
+
+Mystic
+%%%%
+# dat/jobs/reaver.yaml
+reaver
+
+Reaver
+%%%%
+# dat/jobs/stalker.yaml
+stalker
+
+Stalker
+%%%%
+# dat/jobs/summoner.yaml
+summoner
+
+Summoner
+%%%%
+# dat/jobs/wanderer.yaml
+wanderer
+
+Wanderer
+%%%%
+# dat/jobs/warper.yaml
+warper
+
+Warper
+%%%%

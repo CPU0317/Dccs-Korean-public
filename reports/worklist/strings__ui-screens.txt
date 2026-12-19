@@ -1,0 +1,3 @@
+untranslated	Esc - Quit
+untranslated	Enter - Begin!
+untranslated	Esc

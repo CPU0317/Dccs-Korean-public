@@ -1,0 +1,74 @@
+diff -ru a/crawl-ref/source/format.cc b/crawl-ref/source/format.cc
+--- a/crawl-ref/source/format.cc	2026-12-19 05:23:31.353968764 +0000
++++ b/crawl-ref/source/format.cc	2026-12-19 05:23:39.676306035 +0000
+@@ -6,6 +6,7 @@
+ 
+ #include "cio.h"
+ #include "colour.h"
++#include "l10n.h" // DCSS-Korean
+ #include "lang-fake.h"
+ #include "libutil.h"
+ #include "stringutil.h"
+@@ -85,7 +86,8 @@
+ 
+     formatted_string fs;
+ 
+-    parse_string1(s, fs, colour_stack, bg_stack);
++    // DCSS-Korean: screen text (menus, prompts, character creation).
++    parse_string1(l10n::localise_ui(s), fs, colour_stack, bg_stack);
+     if (colour_stack.back() != colour_stack.front())
+         fs.textcolour(colour_stack.front()); // XXX: this does nothing
+     // if the bg colours are unbalanced, reset to black
+@@ -566,7 +568,7 @@
+ 
+ void formatted_string::cprintf(const string &s)
+ {
+-    ops.push_back(s);
++    ops.push_back(l10n::localise_ui(s)); // DCSS-Korean
+ }
+ 
+ void formatted_string::fs_op::display() const
+diff -ru a/crawl-ref/source/libgui.cc b/crawl-ref/source/libgui.cc
+--- a/crawl-ref/source/libgui.cc	2026-12-19 05:23:31.350839992 +0000
++++ b/crawl-ref/source/libgui.cc	2026-12-19 05:23:39.676642981 +0000
+@@ -12,6 +12,7 @@
+ #include <cstring>
+ 
+ #include "cio.h"
++#include "l10n.h" // DCSS-Korean
+ #include "defines.h"
+ #include "env.h"
+ #include "message.h"
+@@ -95,7 +96,8 @@
+     vsnprintf(buffer, sizeof(buffer), format, argp);
+     va_end(argp);
+     // object's method
+-    TextRegion::text_mode->addstr(buffer);
++    // DCSS-Korean: status panel and other direct screen text.
++    TextRegion::text_mode->addstr(l10n::localise_ui(buffer).c_str());
+ }
+ 
+ void textcolour(int colour)
+diff -ru a/crawl-ref/source/libunix.cc b/crawl-ref/source/libunix.cc
+--- a/crawl-ref/source/libunix.cc	2026-12-19 05:23:31.347804039 +0000
++++ b/crawl-ref/source/libunix.cc	2026-12-19 05:23:39.676527463 +0000
+@@ -41,6 +41,7 @@
+ #include "version.h"
+ #include "view.h"
+ #include "ui.h"
++#include "l10n.h" // DCSS-Korean
+ 
+ static struct termios def_term;
+ static struct termios game_term;
+@@ -932,8 +933,10 @@
+     vsnprintf(buffer, sizeof(buffer), format, argp);
+     va_end(argp);
+ 
++    // DCSS-Korean: status panel and other direct screen text.
++    const string text = l10n::localise_ui(buffer);
+     char32_t c;
+-    char *bp = buffer;
++    const char *bp = text.c_str();
+     while (int s = utf8towc(&c, bp))
+     {
+         bp += s;

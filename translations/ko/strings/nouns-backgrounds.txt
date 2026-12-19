@@ -1,0 +1,127 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/nouns-backgrounds.txt
+%%%%
+#ko-verified: 0.35.0
+air elementalist
+
+대기 정령술사
+%%%%
+#ko-verified: 0.35.0
+alchemist
+
+연금술사
+%%%%
+#ko-verified: 0.35.0
+artificer
+
+마도구사
+%%%%
+#ko-verified: 0.35.0
+berserker
+
+광전사
+%%%%
+#ko-verified: 0.35.0
+brigand
+
+무법자
+%%%%
+#ko-verified: 0.35.0
+chaos knight
+
+혼돈의 기사
+%%%%
+#ko-verified: 0.35.0
+cinder acolyte
+
+잿불 수행자
+%%%%
+#ko-verified: 0.35.0
+conjurer
+
+파괴술사
+%%%%
+#ko-verified: 0.35.0
+delver
+
+심층 탐사자
+%%%%
+#ko-verified: 0.35.0
+earth elementalist
+
+대지 정령술사
+%%%%
+#ko-verified: 0.35.0
+enchanter
+
+현혹술사
+%%%%
+#ko-verified: 0.35.0
+fighter
+
+전사
+%%%%
+#ko-verified: 0.35.0
+fire elementalist
+
+화염 정령술사
+%%%%
+#ko-verified: 0.35.0
+forgewright
+
+주조술사
+%%%%
+#ko-verified: 0.35.0
+gladiator
+
+검투사
+%%%%
+#ko-verified: 0.35.0
+hedge wizard
+
+떠돌이 마법사
+%%%%
+#ko-verified: 0.35.0
+hexslinger
+
+저주 사수
+%%%%
+#ko-verified: 0.35.0
+ice elementalist
+
+냉기 정령술사
+%%%%
+#ko-verified: 0.35.0
+monk
+
+수도승
+%%%%
+#ko-verified: 0.35.0
+mystic
+
+신비술사
+%%%%
+#ko-verified: 0.35.0
+reaver
+
+약탈자
+%%%%
+#ko-verified: 0.35.0
+stalker
+
+추적자
+%%%%
+#ko-verified: 0.35.0
+summoner
+
+소환술사
+%%%%
+#ko-verified: 0.35.0
+wanderer
+
+방랑자
+%%%%
+#ko-verified: 0.35.0
+warper
+
+공간술사
+%%%%
