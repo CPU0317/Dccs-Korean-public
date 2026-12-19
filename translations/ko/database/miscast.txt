@@ -1,0 +1,494 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/database/miscast.txt
+%%%%
+#ko-verified: 0.35.0
+conjuration miscast player
+
+손에서 불꽃이 튄다
+
+어디선가 기묘한 에너지가 솟구쳐 당신을 때린다
+
+격렬한 에너지의 물결이 몸을 휩쓸고 지나간다
+
+에너지가 몸을 찢고 지나간다
+
+당신은 격렬한 폭발에 휘말린다
+
+마법 에너지가 당신을 강타한다
+%%%%
+#ko-verified: 0.35.0
+conjuration miscast monster
+
+@the_monster_possessive@ 손에서 불꽃이 튄다
+
+@The_monster@{이} 섬광을 내뿜는다
+
+@The_monster@{이} 격렬하게 휘청인다
+
+@The_monster@{이} 격렬하게 움찔한다
+
+@The_monster@{이} 격렬한 폭발에 휘말린다
+
+마법 에너지가 @the_monster@{을} 강타한다
+%%%%
+#ko-verified: 0.35.0
+conjuration miscast unseen
+
+허공에서 격렬한 폭발이 일어난다
+
+갑자기 마법 에너지가 폭발한다
+%%%%
+#ko-verified: 0.35.0
+hexes miscast player
+
+눈앞에서 여러 색의 빛이 춤춘다
+
+조금 피곤해진다
+
+주변의 빛이 잠시 어두워진다
+
+머릿속에서 알 수 없는 불협화음이 속삭이는 소리가 들린다
+
+기묘한 에너지가 솟구치는 것을 느낀다
+
+@any_colour@ 빛의 물결이 몸 위로 일렁인다
+
+기운이 빠진다
+
+몸에서 마력이 쏟아져 나온다
+%%%%
+#ko-verified: 0.35.0
+hexes miscast monster
+
+@the_monster@ 주위에서 여러 색의 빛이 춤춘다
+
+@The_monster@{이} 잠깐 졸린 듯 보인다
+
+@the_monster@ 주변의 빛이 잠시 어두워진다
+
+@The_monster@{이} 움찔거린다
+
+@the_monster_possessive@ 몸이 잠시 빛난다
+
+@any_colour@ 빛의 물결이 @the_monster_possessive@ 몸 위로 일렁인다
+
+@the_monster@에게서 마력이 쏟아져 나온다
+%%%%
+#ko-verified: 0.35.0
+hexes miscast unseen
+
+허공에서 여러 색의 빛이 춤춘다
+
+한 줄기 빛이 잠시 어두워진다
+
+허공에서 마력이 쏟아져 나온다
+%%%%
+#ko-verified: 0.35.0
+summoning miscast player
+
+한 움큼의 눈알이 눈앞을 스쳐 지나간다
+
+머릿속에서 먼 목소리들이 부른다
+
+허공에서 무언가가 모습을 갖춘다
+
+머릿속에서 신음 소리가 합창처럼 울린다
+
+필사적인 손들이 당신을 할퀴려 뻗어 나온다
+%%%%
+#ko-verified: 0.35.0
+summoning miscast monster
+
+필사적인 손들이 @the_monster@{을} 할퀴려 뻗어 나온다
+%%%%
+#ko-verified: 0.35.0
+summoning miscast unseen
+
+필사적인 손들이 아무 데나 할퀴려 뻗어 나온다
+%%%%
+#ko-verified: 0.35.0
+necromancy miscast player
+
+기묘하고 아득한 목소리가 들린다
+
+주위 세상이 잠시 어두워지는 듯하다
+
+누군가 당신의 무덤 위를 걸어간 듯한 기분이 든다
+
+사악한 기운이 느껴진다
+
+몹시 불편한 기분이 든다
+
+고통이 몸을 꿰뚫는다
+
+끔찍하게 무기력해진다
+
+살이 썩어 문드러진다
+
+일렁이는 그림자가 당신을 둘러싼다
+
+음의 에너지가 당신을 집어삼킨다
+
+고통이 몸을 찢어발겨 속수무책으로 경련한다
+%%%%
+#ko-verified: 0.35.0
+necromancy miscast monster
+
+@The_monster@{이} 격렬하게 경련한다
+
+@The_monster@{이} 눈에 띄게 동요하며 멈칫한다
+
+@The_monster@{이} 잠시 어두워지는 듯하다
+
+@The_monster@{은} 누군가 자기 무덤 위를 걸어간 듯한 표정이다
+
+@The_monster@{이} 잠시 검게 물든다
+
+@The_monster@{이} 끔찍하게 얼굴을 찡그린다
+
+@The_monster@{이} 고통으로 경련한다
+
+@The_monster@{이} 몹시 무기력해 보인다
+
+@The_monster@{이} 썩어 문드러진다
+
+일렁이는 그림자가 @the_monster@{을} 둘러싼다
+
+음의 에너지가 @the_monster@{을} 집어삼킨다
+
+@The_monster@{이} 고통에 속수무책으로 경련한다
+
+@The_monster@{이} 잠시 겁에 질린 듯하다
+%%%%
+#ko-verified: 0.35.0
+necromancy miscast unseen
+
+잠시 공기가 검게 물든다
+
+허공에서 그림자가 일렁인다
+%%%%
+#ko-verified: 0.35.0
+translocation miscast player
+
+자기 뒤통수가 언뜻 보인다
+
+몸이 비틀리는 감각이 느껴진다
+
+잠시 균형을 잃는다
+
+바닥과 천장이 잠깐 자리를 바꾼다
+
+몸이 빙글 돈다
+
+세상이 잠시 일그러져 보인다
+
+당신은 공간 왜곡장에 휘말린다
+
+공간이 스스로 뒤틀려 접힌다
+
+주위 공간이 [미친 듯이 |][휘어진다|뒤틀린다]
+%%%%
+#ko-verified: 0.35.0
+translocation miscast monster
+
+@The_monster@{이} 잠시 격렬하게 움찔한다
+
+@The_monster@{이} 잠시 균형을 잃은 듯 보인다
+
+@The_monster@{이} 빙글 돈다
+
+@The_monster@{이} 잠시 일그러져 보인다
+
+@the_monster_possessive@ 이목구비가 한동안 뒤섞인다
+
+@The_monster@{이} 공간 왜곡장에 휘말린다
+
+@the_monster@ 주위 공간이 [미친 듯이 |][휘어진다|뒤틀린다]
+%%%%
+#ko-verified: 0.35.0
+translocation miscast unseen
+
+무언가의 주위 공간이 불가능하게 뒤틀린다
+
+텅 빈 공간 한 조각이 비틀리고 일그러진다
+
+공간의 결에 잠시 균열이 열린다
+%%%%
+#ko-verified: 0.35.0
+fire miscast player
+
+손에서 [불티|재]{이} 날린다
+
+주위 공기가 에너지로 타오른다
+
+열기가 몸을 훑고 지나간다
+
+불편할 만큼 뜨겁다
+
+손에서 불길이 소용돌이쳐 나온다
+
+불길이 살을 지진다
+
+[타는 듯한 |][불|화염]{이} 당신을 강타한다
+
+당신은 불타는 폭발에 휘말린다
+
+갑자기 격렬한 화염 폭발이 일어난다
+%%%%
+#ko-verified: 0.35.0
+fire miscast monster
+
+@the_monster_possessive@ 손에서 [불티|재]{이} 날린다
+
+@the_monster@ 주위 공기가 에너지로 타오른다
+
+희미한 불꽃이 @the_monster_possessive@ 몸 위로 일렁인다
+
+@the_monster_possessive@ 손에서 불길이 소용돌이쳐 나온다
+
+불길이 @the_monster@{을} 지진다
+
+[타는 듯한 |][불|화염]{이} @the_monster@{을} 강타한다
+
+@The_monster@{이} 불타는 폭발에 휘말린다
+%%%%
+#ko-verified: 0.35.0
+fire miscast unseen
+
+어디선가 불길이 소용돌이쳐 나온다
+
+허공에서 불꽃이 잠깐 타오른다
+
+허공에서 불길이 폭발한다
+
+허공에서 커다란 불꽃이 잠시 뜨겁게 타오른다
+%%%%
+#ko-verified: 0.35.0
+ice miscast player
+
+추위에 몸이 떨린다
+
+몸에 한기가 스친다
+
+손이 추위로 감각이 없다
+
+[조금|불편할 만큼|지독하게] 춥다
+
+[얼음|서리]{이} 몸을 뒤덮는다
+
+당신은 [얼음|서리] 속에 갇힌다
+
+몸이 얇은 [얼음|서리] 층으로 덮인다
+
+몸에서 열기가 빠져나간다
+
+당신은 얼음과 서리의 폭발에 휘말린다
+%%%%
+#ko-verified: 0.35.0
+ice miscast monster
+
+@The_monster@{이} 추위에 몸을 떤다
+
+서리가 @the_monster_possessive@ 몸을 뒤덮는다
+
+@The_monster@{이} 몸을 떤다
+
+@The_monster@{이} 얇은 [얼음|서리] 층으로 덮인다
+
+@the_monster@에게서 열기가 빠져나간다
+
+@The_monster@{이} 얼음과 서리의 폭발에 휘말린다
+
+@The_monster@{이} [얼음|서리] 속에 갇힌다
+%%%%
+#ko-verified: 0.35.0
+ice miscast unseen
+
+공중에 김이 서려 떠다닌다
+
+허공에서 얼음과 서리가 폭발한다
+
+보이지 않는 형체가 [얼음|서리] 속에 갇힌다
+%%%%
+#ko-verified: 0.35.0
+air miscast player
+
+전기 불꽃이 주위에서 춤춘다
+
+주위 공기가 에너지로 지직거린다
+
+바람이 당신을 강타한다
+
+짧고 날카로운 불꽃이 쏟아진다
+
+바람이 당신 주위로 휘몰아친다
+
+갑자기 전기 충격이 느껴진다
+
+전류가 몸을 타고 흐른다
+
+당신은 방전 폭발에 휘말린다
+%%%%
+#ko-verified: 0.35.0
+air miscast monster
+
+@The_monster@{이} 잠시 공중에서 까딱인다
+
+전기 불꽃이 @the_monster_possessive@ 손 사이에서 춤춘다
+
+@the_monster@ 주위 공기가 에너지로 지직거린다
+
+바람이 @the_monster@{을} 강타한다
+
+@The_monster@ 위로 불꽃이 잠깐 쏟아진다
+
+바람이 @the_monster@ 주위로 휘몰아친다
+
+@The_monster@{이} 감전된다
+
+@The_monster@{이} 방전 폭발에 휘말린다
+
+뒤틀린 공기가 @the_monster@{을} 때린다
+%%%%
+#ko-verified: 0.35.0
+air miscast unseen
+
+어디선가 바람이 휘몰아친다
+
+보이지 않는 무언가가 전기로 번쩍인다
+
+무언가의 주위 공기가 에너지로 지직거린다
+
+허공에서 방전이 폭발한다
+
+한 지점 주위의 공기가 미친 듯이 뒤틀린다
+%%%%
+#ko-verified: 0.35.0
+earth miscast player
+
+손에서 [모래|자갈]{이} 쏟아진다
+
+땅에서 에너지가 솟구치는 것이 느껴진다
+
+발밑 바닥이 불안하게 [흔들린다|떨린다|요동친다|우르릉거린다]
+
+날아온 돌에 맞는다
+
+모래가 당신을 강타한다
+
+어디선가 돌이 당신 위로 떨어진다
+
+당신은 파편 폭발에 휘말린다
+%%%%
+#ko-verified: 0.35.0
+earth miscast monster
+
+@the_monster_possessive@ 손에서 [모래|자갈]{이} 쏟아진다
+
+날아온 돌이 @the_monster@{을} 맞힌다
+
+모래가 @the_monster@{을} 강타한다
+
+어디선가 돌이 @the_monster@ 위로 떨어진다
+
+@The_monster@{이} 파편 폭발에 휘말린다
+%%%%
+#ko-verified: 0.35.0
+earth miscast unseen
+
+허공에서 돌이 날아든다
+
+작은 모래 폭풍이 잠깐 일어난다
+
+어디선가 돌이 떨어진다
+
+허공에서 파편이 폭발한다
+%%%%
+#ko-verified: 0.35.0
+alchemy miscast player
+
+유독한 연기가 당신을 집어삼킨다
+
+진사색 섬광이 번쩍인다
+
+손에서 [수은|수은|가짜 금|초석|유황|액체 금속]{이} 흘러나온다
+
+몸 일부가 잠시 [금빛|은빛|금속성|납빛|수정빛]으로 변한다
+
+w:4
+@any_colour@ 연기구름에 숨이 막힌다
+
+w:4
+입안에서 잠시 @any_colour@ 맛이 난다
+
+w:2
+피부가 @any_colour_pattern@{으로} 변한다
+
+w:2
+@any_glowing_colour@ 먼지구름이 당신을 둘러싼다
+%%%%
+#ko-verified: 0.35.0
+alchemy miscast monster
+
+유독한 연기가 @the_monster@{을} 집어삼킨다
+
+[진사|유황] 가루가 @the_monster@{을} [강타한다|뒤덮는다]
+
+@The_monster@{이} 소금으로 뒤덮인다
+
+@The_monster@{이} 격렬하게 기침하기 시작한다
+
+@The_monster@{이} 몹시 아파 보인다
+
+w:5
+@The_monster@{이} @any_colour@ 연기구름에 숨이 막힌다
+
+w:5
+@the_monster_possessive@ 피부가 @any_colour_pattern@{으로} 변한다
+
+w:5
+@any_glowing_colour@ 먼지구름이 @the_monster@{을} 둘러싼다
+%%%%
+#ko-verified: 0.35.0
+alchemy miscast unseen
+
+잠시 공기가 초록빛을 띤다
+
+허공에서 유황 냄새 나는 열기가 폭발한다
+
+보이지 않는 형체가 소금으로 뒤덮인다
+%%%%
+#ko-verified: 0.35.0
+forgecraft miscast player
+
+구조적 안정성을 잃는다
+
+몸이 조금 분해되는 느낌이 든다
+
+머릿속에 [윙윙|철컹철컹|삐걱삐걱|위잉] 소리가 울린다
+
+어디선가 금속 잡동사니가 당신 위로 떨어진다
+
+당신은 금속 조각으로 뒤덮인다
+
+당신은 금속 파편 폭발에 휘말린다
+%%%%
+#ko-verified: 0.35.0
+forgecraft miscast monster
+
+@The_monster@{이} 구조적 안정성을 잃는다
+
+어디선가 금속 잡동사니가 @the_monster@ 위로 떨어진다
+
+@The_monster@{이} 금속 조각으로 뒤덮인다
+
+@The_monster@{이} 금속 파편 폭발에 휘말린다
+%%%%
+#ko-verified: 0.35.0
+forgecraft miscast unseen
+
+위에서 금속 잡동사니가 비처럼 쏟아진다
+
+보이지 않는 형체가 금속 조각으로 뒤덮인다
+
+허공에서 금속 파편이 폭발한다
+%%%%

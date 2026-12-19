@@ -1,0 +1,442 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/database/montitle.txt
+%%%%
+#ko-verified: 0.35.0
+Agnes title
+
+방랑자 아그네스
+%%%%
+#ko-verified: 0.35.0
+Aizul title
+
+태만한 수호자 아이줄
+%%%%
+#ko-verified: 0.35.0
+Amaemon title
+
+악마 같은 독살자 아마이몬
+%%%%
+#ko-verified: 0.35.0
+Antaeus title
+
+코키투스의 수호자 안타이오스
+%%%%
+#ko-verified: 0.35.0
+Arachne title
+
+추방자 아라크네
+%%%%
+#ko-verified: 0.35.0
+Asmodeus title
+
+게헨나의 군주 아스모데우스
+%%%%
+#ko-verified: 0.35.0
+Asterion title
+
+몰락한 왕 아스테리온
+%%%%
+#ko-verified: 0.35.0
+Azrael title
+
+끝없는 불꽃 아즈라엘
+%%%%
+#ko-verified: 0.35.0
+Bai Suzhen title
+
+백사부인 백소정
+%%%%
+#ko-verified: 0.35.0
+Boreas title
+
+북풍의 후예 보레아스
+%%%%
+#ko-verified: 0.35.0
+Boris title
+
+삶과 죽음의 주인 보리스
+%%%%
+#ko-verified: 0.35.0
+Cassandra title
+
+저주받은 예언자 카산드라
+%%%%
+#ko-verified: 0.35.0
+Cerebov title
+
+불과 강철의 악마 군주 케레보프
+%%%%
+#ko-verified: 0.35.0
+Chuck title
+
+수집가 척
+%%%%
+#ko-verified: 0.35.0
+Crazy Yiuf title
+
+깨달은 자 미친 유프
+%%%%
+#ko-verified: 0.35.0
+Dispater title
+
+철의 도시의 군주 디스파테르
+%%%%
+#ko-verified: 0.35.0
+Dissolution title
+
+지바의 대사제 디솔루션
+%%%%
+#ko-verified: 0.35.0
+Donald title
+
+모험가 도널드
+%%%%
+#ko-verified: 0.35.0
+Dowan title
+
+두베사의 오빠 도완
+%%%%
+#ko-verified: 0.35.0
+Duvessa title
+
+도완의 여동생 두베사
+%%%%
+#ko-verified: 0.35.0
+Edmund title
+
+젊은 에드먼드
+%%%%
+#ko-verified: 0.35.0
+Ereshkigal title
+
+타르타로스의 여왕 에레슈키갈
+%%%%
+#ko-verified: 0.35.0
+Erica title
+
+불같은 성미의 에리카
+%%%%
+#ko-verified: 0.35.0
+Erolcha title
+
+교활한 에롤차
+%%%%
+#ko-verified: 0.35.0
+Eustachio title
+
+위풍당당한 에우스타키오
+%%%%
+#ko-verified: 0.35.0
+Fannar title
+
+냉혈한 판나르
+%%%%
+#ko-verified: 0.35.0
+Frances title
+
+판데모니움의 여공작 프랜시스
+%%%%
+#ko-verified: 0.35.0
+Frederick title
+
+흠 없는 프레더릭
+%%%%
+#ko-verified: 0.35.0
+Gastronok title
+
+굼뜬 가스트로노크
+%%%%
+#ko-verified: 0.35.0
+Geryon title
+
+지옥의 문지기 게리온
+%%%%
+#ko-verified: 0.35.0
+Gloorx Vloq title
+
+어둠의 악마 군주 글로륵스 블로크
+%%%%
+#ko-verified: 0.35.0
+Goji title
+
+보이지 않는 자 고지
+%%%%
+#ko-verified: 0.35.0
+Grum title
+
+사냥꾼 그럼
+%%%%
+#ko-verified: 0.35.0
+Grunn title
+
+벌받은 그룬
+%%%%
+#ko-verified: 0.35.0
+Harold title
+
+풍파에 닳은 해럴드
+%%%%
+#ko-verified: 0.35.0
+Ignacio title
+
+극한 고통의 주인 이그나시오
+%%%%
+#ko-verified: 0.35.0
+Ilsuiw title
+
+조수의 마녀 일스위
+%%%%
+#ko-verified: 0.35.0
+Ijyb title
+
+호기심 많은 이짚
+%%%%
+#ko-verified: 0.35.0
+Jessica title
+
+견습 마법사 제시카
+%%%%
+#ko-verified: 0.35.0
+Jeremiah title
+
+바라키 몽상가 제레마이아
+%%%%
+#ko-verified: 0.35.0
+Jorgrun title
+
+대지를 뒤흔드는 자 요르그룬
+%%%%
+#ko-verified: 0.35.0
+Jory title
+
+피 묻은 백작 조리
+%%%%
+#ko-verified: 0.35.0
+Joseph title
+
+용병 조지프
+%%%%
+#ko-verified: 0.35.0
+Josephina title
+
+얼음 리치 조세피나
+%%%%
+#ko-verified: 0.35.0
+Josephine title
+
+썩어 가는 강령술사 조세핀
+%%%%
+#ko-verified: 0.35.0
+Khufu title
+
+불사의 파라오 쿠푸
+%%%%
+#ko-verified: 0.35.0
+Kirke title
+
+신화를 엮는 자 키르케
+%%%%
+#ko-verified: 0.35.0
+Lodul title
+
+우레 같은 로둘
+%%%%
+#ko-verified: 0.35.0
+Lom Lobon title
+
+금지된 지식의 악마 군주 롬 로본
+%%%%
+#ko-verified: 0.35.0
+Louise title
+
+타락한 루이즈
+%%%%
+#ko-verified: 0.35.0
+Maggie title
+
+허영심 많은 매기
+%%%%
+#ko-verified: 0.35.0
+Mara title
+
+환영의 군주 마라
+%%%%
+#ko-verified: 0.35.0
+Margery title
+
+용 사냥꾼 마저리
+%%%%
+#ko-verified: 0.35.0
+Maurice title
+
+도둑 모리스
+%%%%
+#ko-verified: 0.35.0
+Menkaure title
+
+먼지의 왕자 멘카우레
+%%%%
+#ko-verified: 0.35.0
+Mennas title
+
+진의 목소리 메나스
+%%%%
+#ko-verified: 0.35.0
+Mlioglotl title
+
+형체 없는 공포 믈리오글로틀
+%%%%
+#ko-verified: 0.35.0
+Mnoleg title
+
+혼돈의 악마 군주 므놀레그
+%%%%
+#ko-verified: 0.35.0
+Murray title
+
+말하는 악마 해골 머리
+%%%%
+#ko-verified: 0.35.0
+Natasha title
+
+삶과 죽음의 종 나타샤
+%%%%
+#ko-verified: 0.35.0
+Nellie title
+
+쇼의 스타 넬리
+%%%%
+#ko-verified: 0.35.0
+Nergalle title
+
+몰락한 자들의 전승 수호자 네르갈레
+%%%%
+#ko-verified: 0.35.0
+Nessos title
+
+켄타우로스 명사수 네소스
+%%%%
+#ko-verified: 0.35.0
+Nikola title
+
+미치광이 발명가 니콜라
+%%%%
+#ko-verified: 0.35.0
+Nobody title
+
+애도받지 못한 자들의 원한, 아무도 아닌 자
+%%%%
+#ko-verified: 0.35.0
+Norris title
+
+철학자 노리스
+%%%%
+#ko-verified: 0.35.0
+Parghit title
+
+강력한 파르기트
+%%%%
+#ko-verified: 0.35.0
+Pargi title
+
+온순한 파르기
+%%%%
+#ko-verified: 0.35.0
+Pikel title
+
+영혼 상인 피켈
+%%%%
+#ko-verified: 0.35.0
+Polyphemus title
+
+경계하는 양치기 폴리페모스
+%%%%
+#ko-verified: 0.35.0
+Robin title
+
+강한 팔의 로빈
+%%%%
+#ko-verified: 0.35.0
+Roxanne title
+
+명예 지오맨서 록산느
+%%%%
+#ko-verified: 0.35.0
+Rupert title
+
+거친 루퍼트
+%%%%
+#ko-verified: 0.35.0
+Saint Roka title
+
+메시아 성 로카
+%%%%
+#ko-verified: 0.35.0
+Sigmund title
+
+공포의 지그문트
+%%%%
+#ko-verified: 0.35.0
+Snorg title
+
+채워지지 않는 스노르그
+%%%%
+#ko-verified: 0.35.0
+Sojobo title
+
+텐구의 여왕 소조보
+%%%%
+#ko-verified: 0.35.0
+Sonja title
+
+우아한 암살자 소냐
+%%%%
+#ko-verified: 0.35.0
+Sprozz title
+
+독창적인 양봉가 스프로즈
+%%%%
+#ko-verified: 0.35.0
+Terence title
+
+노련한 테런스
+%%%%
+#ko-verified: 0.35.0
+Tiamat title
+
+용왕의 화신 티아마트
+%%%%
+#ko-verified: 0.35.0
+Urug title
+
+오크 발리스타 우루그
+%%%%
+#ko-verified: 0.35.0
+Wiglaf title
+
+총잡이 드워프 위글라프
+%%%%
+#ko-verified: 0.35.0
+Vashnia title
+
+정예 나가 명사수 바슈니아
+%%%%
+#ko-verified: 0.35.0
+Vv title
+
+유배자 브브
+%%%%
+#ko-verified: 0.35.0
+Xak'krixis title
+
+왕실 원정 연금술사 작크릭시스
+%%%%
+#ko-verified: 0.35.0
+Xtahua title
+
+고대의 크타우아
+%%%%
+#ko-verified: 0.35.0
+Zenata title
+
+셰자를 찾는 자 제나타
+%%%%

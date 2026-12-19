@@ -37,7 +37,7 @@ TOKEN_WAIVERS = ROOT / "tools" / "token_waivers.txt"
 DROPPABLE_DB_TOKENS = {
     "@to_foe@", "@at_foe@", "@possessive@", "@Possessive@", "@subjective@",
     "@Subjective@", "@objective@", "@reflexive@", "@pronoun@", "@foe,@",
-    "@a_foe@", "@hands@", "@hand@", "@at_foe/around@", "@feet@", "@foot@",
+    "@a_foe@", "@hands@", "@hand@", "@hand_conj@", "@at_foe/around@", "@feet@", "@foot@",
     "@head@", "@at@", "@arms@", "@skin@",
 }
 
@@ -110,6 +110,12 @@ def main() -> int:
                     continue
                 a, b = Counter(tokens(src)), Counter(tokens(e.value))
                 if rel.startswith("database/"):
+                    # Korean has no capitalised article, so @The_x@ and
+                    # @the_x@ resolve to the same text: compare them as one.
+                    a = Counter(t[0] + t[1].lower() + t[2:] if t.startswith("@The_") else t
+                                for t in a.elements())
+                    b = Counter(t[0] + t[1].lower() + t[2:] if t.startswith("@The_") else t
+                                for t in b.elements())
                     # Korean drops English pronouns and "to/at <foe>" slots.
                     for t in DROPPABLE_DB_TOKENS:
                         if b[t] < a[t]:

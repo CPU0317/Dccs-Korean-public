@@ -1,0 +1,193 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/database/godname.txt
+%%%%
+#ko-verified: 0.35.0
+Zin lastname
+
+율법을 내리는 자 진
+%%%%
+#ko-verified: 0.35.0
+Yredelemnul lastname
+
+타락한 자 이레델렘눌
+%%%%
+#ko-verified: 0.35.0
+Okawaru lastname
+
+전쟁의 주인 오카와루
+%%%%
+#ko-verified: 0.35.0
+Makhleb lastname
+
+파괴자 마클렙
+%%%%
+#ko-verified: 0.35.0
+Sif Muna lastname
+
+지식을 지키는 자 시프 무나
+%%%%
+#ko-verified: 0.35.0
+Trog lastname
+
+분노한 자 트로그
+%%%%
+#ko-verified: 0.35.0
+Elyvilon lastname
+
+치유자 엘리빌론
+%%%%
+#ko-verified: 0.35.0
+Lugonu lastname
+
+형체 없는 자 루고누
+%%%%
+#ko-verified: 0.35.0
+Beogh lastname
+
+목자 베오그
+%%%%
+#ko-verified: 0.35.0
+Fedhas lastname
+
+페다스 마다쉬
+%%%%
+#ko-verified: 0.35.0
+Cheibriados lastname
+
+사색하는 자 체이브리아도스
+%%%%
+#ko-verified: 0.35.0
+Ashenzari lastname
+
+속박된 자 아셴자리
+%%%%
+#ko-verified: 0.35.0
+Dithmenos lastname
+
+장막에 싸인 자 디스메노스
+%%%%
+#ko-verified: 0.35.0
+Nemelex Xobeh lastname
+
+책략가 네멜렉스 조베
+%%%%
+#ko-verified: 0.35.0
+Gozag lastname
+
+탐욕스러운 자 고자그 임 사고즈
+%%%%
+#ko-verified: 0.35.0
+Qazlal lastname
+
+폭풍을 부르는 자 카즐랄
+%%%%
+#ko-verified: 0.35.0
+Ru lastname
+
+깨어난 자 루
+%%%%
+#ko-verified: 0.35.0
+Pakellas lastname
+
+창의적인 자 파켈라스
+%%%%
+#ko-verified: 0.35.0
+Uskayaw lastname
+
+흥청대는 자 우스카야우
+%%%%
+#ko-verified: 0.35.0
+Hepliaklqana lastname
+
+잊힌 자 헤플리아클카나
+%%%%
+#ko-verified: 0.35.0
+Ignis lastname
+
+꺼져 가는 불꽃, 이그니스
+%%%%
+#ko-verified: 0.35.0
+Wu Jian lastname
+
+우 지안 의회
+%%%%
+#ko-verified: 0.35.0
+Xom lastname
+
+w:280
+혼돈의 좀
+
+w:20
+혼돈스러운 좀
+
+w:5
+무작위의 좀
+
+w:5
+난수의 신 좀
+
+w:5
+혼돈의 고대신 좀
+
+교활한 좀
+
+w:5
+덜 예측 가능한 좀
+
+w:5
+예측 불가능한 좀
+
+수많은 문의 좀
+
+변덕스러운 좀
+
+w:5
+피 묻은 변덕의 좀
+
+w:5
+강요된 변덕의 좀
+
+바싹 마른 유머의 좀
+
+w:5
+악의 어린 킥킥거림의 좀
+
+w:5
+심술궂은 킥킥거림의 좀
+
+w:2
+수수께끼 같은 의도의 좀
+
+w:2
+형언할 수 없는 의도의 좀
+
+w:2
+변덕스러운 의도의 좀
+
+w:2
+순식간에 기우는 의도의 좀
+
+w:2
+알 수 없는 의도의 좀
+
+종잡을 수 없는 좀
+
+알 수 없는 의중의 좀
+
+w:4
+좀 마이스터
+
+w:2
+좀 마이스터, 좀-어-롬-어-딩-동
+
+w:2
+좀 마이스터, 좀-오-라마
+
+w:2
+좀 마이스터, 좀-좀-보-봄, 바나나-파나-포-폼
+
+w:5
+난류를 낳는 좀
+
+w:5
+불연속을 낳는 좀
+%%%%
