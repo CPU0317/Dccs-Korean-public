@@ -3,8 +3,8 @@
 > 자동 생성 파일 — `tools/coverage.py`가 만든다. 직접 수정하지 말 것.
 
 - 대상 항목: **10787**개 / 영문 단어 수 **209,872**
-- 완료(ok): **3082** (28.6%) — 단어 기준 22.2%
-- 재번역 필요(stale): 15 / 미번역(missing): 7685 / 영문 잔존(untranslated): 5
+- 완료(ok): **3308** (30.7%) — 단어 기준 26.0%
+- 재번역 필요(stale): 15 / 미번역(missing): 7459 / 영문 잔존(untranslated): 5
 
 | 파일 | 항목 | ok | stale | missing | 영문잔존 | 고아 | 미완료 단어 |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -40,7 +40,7 @@
 | descript/features.txt | 299 | 82 | 0 | 217 | 0 | 0 | 4,336 |
 | descript/gods.txt | 82 | 82 | 0 | 0 | 0 | 0 | 0 |
 | descript/hints.txt | 217 | 21 | 0 | 196 | 0 | 0 | 7,308 |
-| descript/items.txt | 321 | 95 | 0 | 226 | 0 | 0 | 7,947 |
+| descript/items.txt | 321 | 321 | 0 | 0 | 0 | 0 | 0 |
 | descript/monstatus.txt | 145 | 0 | 0 | 145 | 0 | 0 | 3,190 |
 | descript/monsters.txt | 743 | 743 | 0 | 0 | 0 | 0 | 0 |
 | descript/mutations.txt | 265 | 0 | 0 | 265 | 0 | 0 | 8,486 |
