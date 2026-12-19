@@ -3,8 +3,8 @@
 > 자동 생성 파일 — `tools/coverage.py`가 만든다. 직접 수정하지 말 것.
 
 - 대상 항목: **10787**개 / 영문 단어 수 **209,872**
-- 완료(ok): **3395** (31.5%) — 단어 기준 27.6%
-- 재번역 필요(stale): 15 / 미번역(missing): 7372 / 영문 잔존(untranslated): 5
+- 완료(ok): **3479** (32.3%) — 단어 기준 29.4%
+- 재번역 필요(stale): 15 / 미번역(missing): 7287 / 영문 잔존(untranslated): 6
 
 | 파일 | 항목 | ok | stale | missing | 영문잔존 | 고아 | 미완료 단어 |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -30,7 +30,7 @@
 | database/randbook.txt | 72 | 0 | 0 | 72 | 0 | 0 | 2,269 |
 | database/shout.txt | 148 | 0 | 0 | 148 | 0 | 0 | 475 |
 | database/wpnnoise.txt | 69 | 0 | 0 | 69 | 0 | 0 | 5,445 |
-| descript/ability.txt | 156 | 71 | 0 | 85 | 0 | 0 | 3,912 |
+| descript/ability.txt | 156 | 155 | 0 | 0 | 1 | 0 | 4 |
 | descript/backgrounds.txt | 28 | 17 | 0 | 11 | 0 | 0 | 224 |
 | descript/branches.txt | 38 | 4 | 0 | 34 | 0 | 0 | 1,949 |
 | descript/cards.txt | 24 | 3 | 0 | 21 | 0 | 0 | 615 |

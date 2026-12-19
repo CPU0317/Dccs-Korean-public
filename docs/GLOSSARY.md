@@ -70,6 +70,8 @@ DCSS 0.35.0 한글화의 표기 기준. 번역·검수는 이 표를 따른다. 
 | poison | 독 | | |
 | resistance (rF+ 등) | 저항 | | 기호 rF+는 그대로 |
 | contamination | 마력 오염 | | |
+| damnation | 저주 | | 지옥의 부정한 힘(피해 종류). 몬스터 설명 관례. 저주 마법(Hexes)과 문맥으로 구분 |
+| negative energy | 음에너지 | | |
 | status effect | 상태 효과 | | |
 | summon | 소환하다 | | |
 | ally | 아군 | | |
