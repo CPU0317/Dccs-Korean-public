@@ -129,6 +129,8 @@ claude/<주제>   작업 브랜치
   인자가 아니라 데이터 표(`mutation-data.h`, `duration-data.h`, `art-data.txt` 등)나 C++ 변수에 든 문장.
   메시지로도 화면 글자로도 나오므로 `shared-` 접두사로 두 카탈로그에 함께 읽힌다.
   긴 문장은 `patches/0003-korean-wrap-before-translate.patch`가 줄바꿈(`linebreak_string`) 전에 번역한다.
+- **안드로이드 앱** (`patches/0004-korean-android-app-id.patch`): 앱 ID를 `org.develz.crawl.ko`로 바꿔 원래 게임 앱 옆에
+  따로 설치되게 하고, 앱 이름과 시작 화면·설정 화면 글자(`strings.xml`)를 한국어로 바꾼다(사용자 결정, 2026-12-20).
 - **설명서** (`translations/ko/docs/`): 문단을 한 줄로 쓰고 `tools/wrap_rst_ko.py`로 74칸에 맞춰 줄을 나눈다.
   `scripts/prepare.sh`가 `tools/unrest_ko.py --ko`로 `crawl_manual.txt`를 만든다(원본 `unrest.pl`은 바이트 단위로
   줄을 나눠 한글을 깨뜨린다). 장 제목 줄(`A. 개요` 등)과 절 구조는 원문과 같게 유지한다.
