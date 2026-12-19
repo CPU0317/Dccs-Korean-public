@@ -1,3 +1,4 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/descript/ability.txt
 %%%%
 No ability ability
 
@@ -363,13 +364,14 @@ Sacrifice Durability ability
 당신이 가지고 있는 모든 등급의 갑옷 기술을 제거한다.
 이 희생은 당신이 회피를 수련하지 못할 때, 더 값지다.
 %%%%
+#ko-verified: 0.35.0
 Sacrifice a Hand ability
 
-한손을 희생합니다. 이 효과로는 방패를 쓸 수 없게 됩니다.{{
-    if you.race() ~= ""Formicid"" then
-        return "" 그리고 양손무기를 낄 수 없게 됩니다.""
+손 하나를 희생하여 방패{{
+    if you.race() ~= "Formicid" then
+        return "와 양손 무기"
     end
-}}, 또, 반지 1개를 착용 못하게 합니다.
+}}를 쓸 수 없게 되고, 반지도 하나 덜 낄 수 있게 된다.
 %%%%
 Sacrifice Experience ability
 

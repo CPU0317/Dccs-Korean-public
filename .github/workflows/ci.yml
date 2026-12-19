@@ -75,6 +75,13 @@ jobs:
           ./crawl -builddb
           ./crawl -test l10n_ko
         working-directory: build/crawl/crawl-ref/source
+      - name: Every translated Lua block compiles
+        env:
+          TERM: dumb
+        run: |
+          python3 "$GITHUB_WORKSPACE"/tools/gen_lua_check.py > test/l10n_lua_blocks.lua
+          ./crawl -test l10n_lua_blocks
+        working-directory: build/crawl/crawl-ref/source
 
   # Merge into develop when the PR passed Claude's self-review (approved:claude)
   # and all checks above passed. Sole developer: Claude (AGENTS.md, 2026-12-19).

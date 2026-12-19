@@ -1,3 +1,4 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/descript/features.txt
 %%%%
 A glowing golden altar of the Shining One
 
@@ -268,16 +269,12 @@ A staircase back to the Vaults
 
 보물창고로 돌아갈 수 있는 계단이다.
 %%%%
+#ko-verified: 0.35.0
 An open door
 
-평범한 나무 문이다. 문 근처에서{{
-    if crawl.is_tiles() then
-        return " 'C' 키를 누르거나, '컨트롤+마우스 왼쪽 버튼' 을 이용해서 문을
-닫을 수 있다."
-    else
-        return " 'C' 키를 눌러 문을 닫을 수 있다."
-    end
-}}
+열린 나무 문이다. 다시 닫더라도 장비를 다룰 수 있는 몬스터는 모두, 그리고 그렇지 못한
+몬스터 일부도 다시 열 수 있다. 문이 닫혔다가 당신을 알아챈 몬스터에 의해 다시 열리면,
+부서질 가능성이 있다.
 %%%%
 A closed door
 

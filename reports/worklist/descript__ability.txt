@@ -118,7 +118,6 @@ stale	Sacrifice Courage ability
 stale	Sacrifice Arcana ability
 stale	Sacrifice Nimbleness ability
 stale	Sacrifice Durability ability
-stale	Sacrifice a Hand ability
 stale	Sacrifice Experience ability
 stale	Sacrifice Skill ability
 stale	Sacrifice an Eye ability

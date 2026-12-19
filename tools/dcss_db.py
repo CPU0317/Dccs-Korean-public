@@ -125,8 +125,17 @@ HANGUL = re.compile(r"[\uac00-\ud7a3]")
 LATIN_WORD = re.compile(r"[A-Za-z]{3,}")
 
 
+REDIRECT = re.compile(r"^\s*<[^<>\n]+>\s*$")
+
+
 def hangul_ratio(text: str) -> float:
-    """Share of letters that are Hangul (ignores tokens)."""
+    """Share of letters that are Hangul (ignores tokens).
+
+    A value that is only a redirect to another entry ("<wolf spider>") is
+    language-neutral and counts as fully translated.
+    """
+    if REDIRECT.match(text):
+        return 1.0
     stripped = text
     for p in TOKEN_PATTERNS:
         stripped = p.sub("", stripped)
