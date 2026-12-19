@@ -283,6 +283,25 @@ std::string resolve_inline_josa(const std::string &text)
     return out;
 }
 
+bool has_hangul(const std::string &text)
+{
+    // U+AC00..U+D7A3 is EA B0 80 .. ED 9E A3 in UTF-8.
+    for (size_t i = 0; i + 2 < text.size(); i++)
+    {
+        const unsigned char c = static_cast<unsigned char>(text[i]);
+        if (c >= 0xEA && c <= 0xED)
+        {
+            const unsigned char d = static_cast<unsigned char>(text[i + 1]);
+            if ((c == 0xEA && d >= 0xB0) || (c > 0xEA && c < 0xED)
+                || (c == 0xED && d <= 0x9E))
+            {
+                return true;
+            }
+        }
+    }
+    return false;
+}
+
 void Catalog::clear()
 {
     exact.clear();
@@ -563,6 +582,38 @@ std::string Catalog::translate_fragment(const std::string &frag, int depth) cons
             return "당신의 " + rest;
     }
     return frag;
+}
+
+// DCSS-Korean: see the header.
+std::string Catalog::localise_mixed(const std::string &msg) const
+{
+    auto is_word = [](char c) {
+        return isalnum(static_cast<unsigned char>(c)) || c == '\''
+               || c == '-' || c == ' ';
+    };
+    std::string out;
+    out.reserve(msg.size());
+    size_t i = 0;
+    while (i < msg.size())
+    {
+        const unsigned char c = static_cast<unsigned char>(msg[i]);
+        if (!(c < 0x80 && isalpha(c)))
+        {
+            out += msg[i++];
+            continue;
+        }
+        size_t j = i;
+        while (j < msg.size() && is_word(msg[j]))
+            j++;
+        size_t end = j;
+        while (end > i && msg[end - 1] == ' ')
+            end--;
+        const std::string run = msg.substr(i, end - i);
+        out += translate_fragment(run);
+        out += msg.substr(end, j - end);
+        i = j;
+    }
+    return out;
 }
 
 } // namespace l10n

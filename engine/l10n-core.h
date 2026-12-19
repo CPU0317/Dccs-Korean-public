@@ -59,6 +59,9 @@ std::string attach_josa(const std::string &word, const std::string &particle);
 //   "오크{을} 공격했다" -> "오크를 공격했다"
 std::string resolve_inline_josa(const std::string &text);
 
+// True if the text holds at least one Hangul syllable. DCSS-Korean
+bool has_hangul(const std::string &text);
+
 struct Pattern
 {
     std::vector<std::string> literals; // n+1 literal pieces around n holes
@@ -86,6 +89,12 @@ public:
     // Translate a fragment captured from a pattern (a noun phrase such as
     // "the orc" or "a +0 dagger"). Returns the input unchanged on no match.
     std::string translate_fragment(const std::string &frag, int depth = 0) const;
+    // DCSS-Korean: a message that is already Korean (from the translated
+    // speech database) but still holds English names substituted at run time
+    // ("The orc{이} 외친다!"): each run of ASCII words is replaced by its
+    // translation when translate_fragment knows it. Inline josa markers are
+    // resolved by the caller.
+    std::string localise_mixed(const std::string &msg) const;
 
     size_t size() const { return exact.size() + patterns.size(); }
     size_t noun_count() const { return nouns_.size(); }

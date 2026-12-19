@@ -119,9 +119,15 @@ std::string localise_message(const std::string &msg)
     const size_t head = _leading_tags(msg);
     const size_t tail = _trailing_tags(msg, head);
     const std::string body = msg.substr(head, msg.size() - head - tail);
-    const std::string translated = cat->translate(body);
+    std::string translated = cat->translate(body);
     if (translated == body)
-        return msg;
+    {
+        // DCSS-Korean: Korean text from the speech database with English
+        // names substituted into it.
+        if (!has_hangul(body))
+            return msg;
+        translated = cat->localise_mixed(body);
+    }
     return msg.substr(0, head) + resolve_inline_josa(translated)
            + msg.substr(msg.size() - tail);
 }

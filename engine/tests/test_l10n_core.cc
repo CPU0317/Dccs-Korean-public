@@ -146,6 +146,20 @@ int main()
     EXPECT_EQ(resolve_inline_josa(a.translate("You remove your ring.")),
               "당신의 반지를 벗었다.");
 
+    // --- Korean speech with English names substituted (database) -------
+    Catalog m;
+    m.load("%%%%\norc\n\n오크\n%%%%\norc priest\n\n오크 사제\n%%%%\nbeogh\n\n베오그\n%%%%\n",
+           Catalog::table::nouns);
+    EXPECT_EQ(has_hangul("The orc shouts!") ? "yes" : "no", "no");
+    EXPECT_EQ(has_hangul("오크") ? "yes" : "no", "yes");
+    EXPECT_EQ(resolve_inline_josa(m.localise_mixed("The orc priest{이} 외친다. \"베오그를 위하여!\"")),
+              "오크 사제가 외친다. \"베오그를 위하여!\"");
+    EXPECT_EQ(resolve_inline_josa(m.localise_mixed("your orc{은} Beogh{을} 찬양한다.")),
+              "당신의 오크는 베오그를 찬양한다.");
+    // unknown names stay as they were (josa follows the Latin spelling)
+    EXPECT_EQ(resolve_inline_josa(m.localise_mixed("Sigmund{이} 웃는다.")),
+              "Sigmund가 웃는다.");
+
     std::printf("%d/%d checks passed\n", checks - failures, checks);
     return failures ? 1 : 0;
 }

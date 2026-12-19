@@ -12,7 +12,7 @@
 - [x] **#3 용어집 확정** (기술 29·종족 28·직업 28·지역 37·신 26 등)
 - [x] **#4~#6 명사 표 1,548개 번역·검수** (몬스터 684·아이템 249·지형 173·주문 413·신 29)
 - [x] **2014 구 번역 전수 재검수·재번역** (PR #18·#20·#21·이번 PR): descript 961개를 0.35.0 원문과 대조해 다시 번역
-  - 예외: `quotes.txt` 인용문 20개(1929년 이후 저작물·노래 가사 — Dante 치아르디 영역, 테일러 스위프트, 주다스 프리스트, 머펫 쇼, 샬롯의 거미줄, 브레히트, 몽키 아일랜드, MTG 등)는 새로 번역하지 않고 구 번역/원문 유지. 처리 방침은 사용자 결정 필요
+  - 인용문 방침(사용자 결정, 2026-12-19): 노래 가사는 번역하지 않고 원문 그대로 인용. 1929년 이후 저작물·현대 번역본 인용문도 원문 유지. 목록은 `tools/keep_original.txt`(159개)
 
 ## 진행 순서 (남은 작업)
 1. [x] #7 설명 DB: 몬스터 `descript/monsters.txt` — 743/743 완료 (구 번역 172개 재검수 포함)
@@ -20,7 +20,10 @@
 3. [x] #9 설명 DB: 주문·능력·신 — `spells` 411/411, `ability` 156/156, `gods` 82/82
 4. [x] 전투: `strings/verbs-combat.txt` 121/121 → `messages-combat-core.txt` 54/54
 5. [x] #10 첫 화면·이동 메시지 — `messages-ui` 219/219, `messages-travel` 254/254 (+엔진: 소유격 "X's" → "X의")
-6. [ ] #11 나머지 메시지(`messages-*`) — `messages` 210/216·`messages-items` 191/193·`messages-combat` 335/410·`messages-player` 487/549·`messages-monsters` 320/343·`messages-religion` 302/322·`messages-spells` 412/454 완료(너무 일반적인 키 8개는 의도적으로 비움), 설명 DB 나머지(status·monstatus·mutations·features·…), 대사·도움말 DB(`database/*`)
+6. [ ] #11 나머지 메시지·설명·대사
+   - [x] 설명 DB 전부 (`status`·`monstatus`·`mutations`·`features`·`hints`·`quotes`·`egos`·`clouds`·`branches`·`skills`·`cards`·`passives`·`commands`·`species`·`backgrounds`·`tutorial`) — PR #32~#36
+   - [x] 메시지 대부분 — `messages` 210/216·`messages-items` 191/193·`messages-combat` 335/410·`messages-player` 487/549·`messages-monsters` 320/343·`messages-religion` 302/322·`messages-spells` 412/454 (너무 일반적인 키는 의도적으로 비움)
+   - [ ] 대사·도움말 DB(`database/*`, 약 2,100항목). 엔진은 준비됨: 한국어 대사 안에 들어간 영어 이름(`@The_monster@`)을 명사 표로 바꾸고 `{이}`·`{을}` 같은 조사 표시를 처리한다(`localise_mixed`)
 7. [ ] UI 문자열 훅: 메뉴 제목·프롬프트·상태창·캐릭터 생성 화면 (`menu.cc`, `output.cc`, `newgame.cc`)
 8. [ ] 아이템·몬스터 이름 조합 한글화 (`item-name.cc`: "+2 단검", 복수형 등)
 9. [ ] 영문 잔존 자동 탐지 (게임 메시지 덤프 기반)
