@@ -1,0 +1,799 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/database/shout.txt
+%%%%
+#ko-verified: 0.35.0
+__BUGGY
+
+SOUND:이중으로 버그 난 동작이 들린다!
+%%%%
+#ko-verified: 0.35.0
+__BUGGY says
+
+이중으로 버그 난 듯 말한다
+%%%%
+#ko-verified: 0.35.0
+__BUGGY speaking
+
+이중으로 버그 난 듯 말하며
+%%%%
+#ko-verified: 0.35.0
+__SILENT says
+
+말한다
+%%%%
+#ko-verified: 0.35.0
+__SILENT speaking
+
+극적으로 읊조리며
+%%%%
+#ko-verified: 0.35.0
+__SHOUT
+
+SOUND:외치는 소리가 들린다!
+%%%%
+#ko-verified: 0.35.0
+__SHOUT seen
+
+SOUND:@The_monster@{이} 외친다!
+%%%%
+#ko-verified: 0.35.0
+__SHOUT says
+
+외친다
+%%%%
+#ko-verified: 0.35.0
+__SHOUT speaking
+
+외치며
+%%%%
+#ko-verified: 0.35.0
+__BARK unseen
+
+SOUND:짖는 소리가 들린다!
+%%%%
+#ko-verified: 0.35.0
+__BARK seen
+
+SOUND:@The_monster@{이} 짖는다!
+%%%%
+#ko-verified: 0.35.0
+__BARK says
+
+짖는다
+%%%%
+#ko-verified: 0.35.0
+__BARK speaking
+
+짖으며
+%%%%
+#ko-verified: 0.35.0
+__HOWL unseen
+
+SOUND:울부짖는 소리가 들린다!
+%%%%
+#ko-verified: 0.35.0
+__HOWL seen
+
+SOUND:@The_monster@{이} 울부짖는다!
+%%%%
+#ko-verified: 0.35.0
+__HOWL says
+
+울부짖는다
+%%%%
+#ko-verified: 0.35.0
+__HOWL speaking
+
+울부짖으며
+%%%%
+#ko-verified: 0.35.0
+__TWO_SHOUTS unseen
+
+SOUND:두 사람이 외치는 소리가 들린다!
+%%%%
+#ko-verified: 0.35.0
+__TWO_SHOUTS seen
+
+SOUND:@The_monster@{이} 두 목소리로 외친다!
+%%%%
+#ko-verified: 0.35.0
+__TWO_SHOUTS says
+
+외친다
+%%%%
+#ko-verified: 0.35.0
+__TWO_SHOUTS speaking
+
+두 번씩 외치며
+%%%%
+#ko-verified: 0.35.0
+__ROAR unseen
+
+SOUND:포효하는 소리가 들린다!
+%%%%
+#ko-verified: 0.35.0
+__ROAR seen
+
+SOUND:@The_monster@{이} 포효한다!
+%%%%
+#ko-verified: 0.35.0
+__ROAR says
+
+포효한다
+%%%%
+#ko-verified: 0.35.0
+__ROAR speaking
+
+포효하며
+%%%%
+#ko-verified: 0.35.0
+__SCREAM unseen
+
+SOUND:끔찍한 비명이 들린다!
+%%%%
+#ko-verified: 0.35.0
+__SCREAM seen
+
+SOUND:@The_monster@{이} 끔찍한 비명을 지른다!
+%%%%
+#ko-verified: 0.35.0
+__SCREAM says
+
+비명을 지른다
+%%%%
+#ko-verified: 0.35.0
+__SCREAM speaking
+
+비명을 지르며
+%%%%
+#ko-verified: 0.35.0
+__BELLOW unseen
+
+SOUND:우렁찬 고함이 들린다!
+%%%%
+#ko-verified: 0.35.0
+__BELLOW seen
+
+SOUND:@The_monster@{이} 우렁차게 고함친다!
+%%%%
+#ko-verified: 0.35.0
+__BELLOW says
+
+고함친다
+%%%%
+#ko-verified: 0.35.0
+__BELLOW speaking
+
+고함치며
+%%%%
+#ko-verified: 0.35.0
+__BLEAT unseen
+
+SOUND:매애 하는 울음소리가 들린다!
+%%%%
+#ko-verified: 0.35.0
+__BLEAT seen
+
+SOUND:@The_monster@{이} 매애 하고 운다!
+%%%%
+#ko-verified: 0.35.0
+__BLEAT says
+
+매애 하고 운다
+%%%%
+#ko-verified: 0.35.0
+__BLEAT speaking
+
+매애 하고 울며
+%%%%
+#ko-verified: 0.35.0
+__TRUMPET unseen
+
+SOUND:나팔 같은 울음소리가 들린다!
+%%%%
+#ko-verified: 0.35.0
+__TRUMPET seen
+
+SOUND:@The_monster@{이} 나팔 같은 소리로 운다!
+%%%%
+#ko-verified: 0.35.0
+__TRUMPET says
+
+나팔 같은 소리로 운다
+%%%%
+#ko-verified: 0.35.0
+__TRUMPET speaking
+
+나팔 같은 소리로 울며
+%%%%
+#ko-verified: 0.35.0
+__SCREECH unseen
+
+SOUND:날카로운 울음소리가 들린다!
+%%%%
+#ko-verified: 0.35.0
+__SCREECH seen
+
+SOUND:@The_monster@{이} 날카롭게 운다!
+%%%%
+#ko-verified: 0.35.0
+__SCREECH says
+
+날카롭게 운다
+%%%%
+#ko-verified: 0.35.0
+__SCREECH speaking
+
+날카롭게 울며
+%%%%
+#ko-verified: 0.35.0
+__BUZZ unseen
+
+SOUND:성난 윙윙 소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+__BUZZ seen
+
+SOUND:@The_monster@{이} 성나서 윙윙거린다.
+%%%%
+#ko-verified: 0.35.0
+__BUZZ says
+
+윙윙거린다
+%%%%
+#ko-verified: 0.35.0
+__BUZZ speaking
+
+윙윙거리며
+%%%%
+#ko-verified: 0.35.0
+__MOAN unseen
+
+SOUND:소름 끼치는 신음 소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+__MOAN seen
+
+SOUND:@The_monster@{이} 소름 끼치는 신음을 낸다.
+%%%%
+#ko-verified: 0.35.0
+__MOAN says
+
+신음한다
+%%%%
+#ko-verified: 0.35.0
+__MOAN speaking
+
+소름 끼치게 신음하며
+%%%%
+#ko-verified: 0.35.0
+__GURGLE unseen
+
+SOUND:끔찍하게 꾸르륵거리는 소리가 들린다!
+%%%%
+#ko-verified: 0.35.0
+__GURGLE seen
+
+SOUND:@The_monster@{이} 끔찍하게 꾸르륵거린다!
+%%%%
+#ko-verified: 0.35.0
+__GURGLE says
+
+꾸르륵거린다
+%%%%
+#ko-verified: 0.35.0
+__GURGLE speaking
+
+꾸르륵거리며
+%%%%
+#ko-verified: 0.35.0
+__CROAK unseen
+
+SOUND:크고 낮게 개굴거리는 소리가 들린다!
+
+SOUND:개굴 하는 소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+__CROAK seen
+
+SOUND:@The_monster@{이} 크고 낮게 개굴거린다!
+
+SOUND:@The_monster@{이} 개굴 하고 운다.
+%%%%
+#ko-verified: 0.35.0
+__CROAK says
+
+개굴거린다
+%%%%
+#ko-verified: 0.35.0
+__CROAK speaking
+
+개굴거리며
+%%%%
+#ko-verified: 0.35.0
+__GROWL unseen
+
+SOUND:성난 으르렁 소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+__GROWL seen
+
+SOUND:@The_monster@{이} 성나서 으르렁거린다.
+%%%%
+#ko-verified: 0.35.0
+__GROWL says
+
+으르렁거린다
+%%%%
+#ko-verified: 0.35.0
+__GROWL speaking
+
+으르렁거리며
+%%%%
+#ko-verified: 0.35.0
+__HISS unseen
+
+SOUND:성난 쉿 소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+__HISS seen
+
+SOUND:@The_monster@{이} 성나서 쉭쉭거린다.
+%%%%
+#ko-verified: 0.35.0
+__HISS says
+
+쉭쉭거린다
+%%%%
+#ko-verified: 0.35.0
+__HISS speaking
+
+쉭쉭거리며
+%%%%
+#ko-verified: 0.35.0
+__SKITTER unseen
+
+SOUND:바스락거리며 기어가는 소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+__SKITTER seen
+
+SOUND:@The_monster_possessive@ 많은 다리가 바스락거린다.
+%%%%
+#ko-verified: 0.35.0
+__SKITTER says
+
+바스락거린다
+%%%%
+#ko-verified: 0.35.0
+__SKITTER speaking
+
+실을 자으며
+%%%%
+#ko-verified: 0.35.0
+__FAINT_SKITTER unseen
+
+SOUND:희미하게 바스락거리며 기어가는 소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+__FAINT_SKITTER seen
+
+SOUND:@The_monster_possessive@ 많은 다리가 희미하게 바스락거린다.
+%%%%
+#ko-verified: 0.35.0
+__FAINT_SKITTER says
+
+희미하게 바스락거린다
+%%%%
+#ko-verified: 0.35.0
+__FAINT_SKITTER speaking
+
+희미하게 실을 자으며
+%%%%
+#ko-verified: 0.35.0
+__DEMON_TAUNT
+
+@The_monster@{이} @says@: "@demon_taunt@"
+%%%%
+#ko-verified: 0.35.0
+__DEMON_TAUNT says
+
+비웃는다
+%%%%
+#ko-verified: 0.35.0
+__DEMON_TAUNT speaking
+
+비웃으며
+%%%%
+#ko-verified: 0.35.0
+__CHERUB unseen
+
+SOUND:외치는 소리가 들린다.
+
+SOUND:날카로운 울음소리가 들린다.
+
+SOUND:포효하는 소리가 들린다.
+
+SOUND:음매 하는 소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+__CHERUB seen
+
+SOUND:@The_monster_possessive@ 독수리 머리가 날카롭게 운다!
+
+SOUND:@The_monster_possessive@ 사자 머리가 포효한다!
+
+SOUND:@The_monster_possessive@ 황소 머리가 음매 하고 운다!
+
+SOUND:@The_monster_possessive@ 사람 머리가 외친다!
+%%%%
+#ko-verified: 0.35.0
+__CHERUB says
+
+말한다
+%%%%
+#ko-verified: 0.35.0
+__CHERUB speaking
+
+말하며
+%%%%
+#ko-verified: 0.35.0
+__SQUEAL unseen
+
+SOUND:성난 꽥꽥 소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+__SQUEAL seen
+
+SOUND:@The_monster@{이} 성나서 꽥꽥거린다.
+%%%%
+#ko-verified: 0.35.0
+__SQUEAL says
+
+꽥꽥거린다
+%%%%
+#ko-verified: 0.35.0
+__SQUEAL speaking
+
+꽥꽥거리며
+%%%%
+#ko-verified: 0.35.0
+__LOUD_ROAR unseen
+
+SOUND:귀청이 터질 듯한 포효가 들린다!
+%%%%
+#ko-verified: 0.35.0
+__LOUD_ROAR seen
+
+SOUND:@The_monster@{이} 귀청이 터질 듯 포효한다!
+%%%%
+#ko-verified: 0.35.0
+__LOUD_ROAR says
+
+포효한다
+%%%%
+#ko-verified: 0.35.0
+__LOUD ROAR speaking
+
+포효하며
+%%%%
+#ko-verified: 0.35.0
+__RUSTLE unseen
+
+SOUND:크게 바스락거리는 소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+__RUSTLE seen
+
+SOUND:@The_monster_possessive@ 책장이 크게 바스락거린다.
+%%%%
+#ko-verified: 0.35.0
+__RUSTLE says
+
+바스락거린다
+%%%%
+#ko-verified: 0.35.0
+__RUSTLE speaking
+
+글을 적으며
+%%%%
+#ko-verified: 0.35.0
+__SQUEAK unseen
+
+SOUND:크게 찍찍거리는 소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+__SQUEAK seen
+
+SOUND:@The_monster@{이} 크게 찍찍거린다.
+%%%%
+#ko-verified: 0.35.0
+__SQUEAK says
+
+찍찍거린다
+%%%%
+#ko-verified: 0.35.0
+__SQUEAK speaking
+
+찍찍거리며
+%%%%
+#ko-verified: 0.35.0
+__CAW unseen
+
+SOUND:크게 까악 하는 소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+__CAW seen
+
+SOUND:@The_monster@{이} 까악 하고 운다.
+%%%%
+#ko-verified: 0.35.0
+__CAW says
+
+까악 하고 운다
+%%%%
+#ko-verified: 0.35.0
+__CAW speaking
+
+까악거리며
+%%%%
+#ko-verified: 0.35.0
+__LAUGH unseen
+
+SOUND:미친 듯한 웃음소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+__LAUGH seen
+
+SOUND:@The_monster@{이} 미친 듯이 웃는다.
+%%%%
+#ko-verified: 0.35.0
+__LAUGH says
+
+웃는다
+%%%%
+#ko-verified: 0.35.0
+__LAUGH speaking
+
+미친 듯이 웃으며
+%%%%
+#ko-verified: 0.35.0
+player ghost
+
+VISUAL:@The_monster@{이} 사악한 시선을 당신 쪽으로 돌린다.
+%%%%
+#ko-verified: 0.35.0
+Fighter player ghost
+
+@player ghost@
+%%%%
+#ko-verified: 0.35.0
+Hedge Wizard player ghost
+
+@player ghost@
+%%%%
+#ko-verified: 0.35.0
+Gladiator player ghost
+
+@player ghost@
+%%%%
+#ko-verified: 0.35.0
+Necromancer player ghost
+
+@player ghost@
+%%%%
+#ko-verified: 0.35.0
+Brigand player ghost
+
+@player ghost@
+%%%%
+#ko-verified: 0.35.0
+Berserker player ghost
+
+@player ghost@
+%%%%
+#ko-verified: 0.35.0
+Hunter player ghost
+
+@player ghost@
+%%%%
+#ko-verified: 0.35.0
+Conjurer player ghost
+
+@player ghost@
+%%%%
+#ko-verified: 0.35.0
+Enchanter player ghost
+
+@player ghost@
+%%%%
+#ko-verified: 0.35.0
+Fire Elementalist player ghost
+
+@player ghost@
+%%%%
+#ko-verified: 0.35.0
+Ice Elementalist player ghost
+
+@player ghost@
+%%%%
+#ko-verified: 0.35.0
+Summoner player ghost
+
+@player ghost@
+%%%%
+#ko-verified: 0.35.0
+Air Elementalist player ghost
+
+@player ghost@
+%%%%
+#ko-verified: 0.35.0
+Earth Elementalist player ghost
+
+@player ghost@
+%%%%
+#ko-verified: 0.35.0
+Alchemist player ghost
+
+@player ghost@
+%%%%
+#ko-verified: 0.35.0
+Chaos Knight player ghost
+
+@player ghost@
+%%%%
+#ko-verified: 0.35.0
+Shapeshifter player ghost
+
+@player ghost@
+%%%%
+#ko-verified: 0.35.0
+Monk player ghost
+
+@player ghost@
+%%%%
+#ko-verified: 0.35.0
+Warper player ghost
+
+@player ghost@
+%%%%
+#ko-verified: 0.35.0
+Wanderer player ghost
+
+@player ghost@
+%%%%
+#ko-verified: 0.35.0
+'&'
+
+@__DEMON_TAUNT@
+%%%%
+#ko-verified: 0.35.0
+'cap-G'
+
+VISUAL:@The_monster@{이} 시선을 당신 쪽으로 돌린다.
+%%%%
+#ko-verified: 0.35.0
+'cap-J'
+
+VISUAL:@The_monster@{이} 몸을 떤다.
+%%%%
+#ko-verified: 0.35.0
+giant slug
+
+VISUAL:@The_monster@{이} 눈자루를 당신 쪽으로 돌린다.
+%%%%
+#ko-verified: 0.35.0
+ballistomycete spore
+
+VISUAL:@The_monster@{이} 뿌리줄기를 흔든다.
+%%%%
+#ko-verified: 0.35.0
+glowing orange brain
+
+VISUAL:@The_monster@{이} 당신 쪽으로 주의를 돌린다.
+%%%%
+#ko-verified: 0.35.0
+imp
+
+@__SHOUT@
+
+SOUND:@The_monster@{이} @says@: "@imp_taunt@"
+%%%%
+#ko-verified: 0.35.0
+moth of wrath
+
+VISUAL:@The_monster_possessive@ 털이 당신을 알아채고 분노로 곤두선다.
+%%%%
+#ko-verified: 0.35.0
+iron imp
+
+@imp@
+%%%%
+#ko-verified: 0.35.0
+shadow imp
+
+@imp@
+%%%%
+#ko-verified: 0.35.0
+white imp
+
+@imp@
+%%%%
+#ko-verified: 0.35.0
+Polyphemus
+
+SOUND:@The_monster@{이} 외친다. "공격해라, 내 애완동물들아! 공격!"
+%%%%
+#ko-verified: 0.35.0
+_riddle_adj_
+
+당혹스러운
+
+기막힌
+
+w:20
+교묘한
+
+헷갈리는
+
+w:20
+교활한
+
+불가능한
+
+기발한
+
+능수능란한
+
+머리가 뒤틀리는
+
+아리송한
+
+짜증 나는
+%%%%
+#ko-verified: 0.35.0
+_riddle_fail_acknowledged_
+
+, 하지만 신경 쓰지 않는다.
+
+, 하지만 감명받지 않는다.
+
+, 하지만 코웃음 친다.
+%%%%
+#ko-verified: 0.35.0
+_riddle_fail_general_
+
+, 하지만 당신을 무시한다.
+
+, 하지만 알아듣지 못한다.
+
+, 하지만 못 본 척한다.
+
+, 하지만 당신을 무시한다.
+
+w:40
+@_riddle_fail_acknowledged_@
+%%%%
+#ko-verified: 0.35.0
+_riddle_prefix_
+
+@the_monster@에게 @_riddle_adj_@ 수수께끼를 냈다
+
+@the_monster@에게 @_riddle_adj_@ 수수께끼를 물었다
+
+@the_monster@에게 @_riddle_adj_@ 수수께끼로 도전했다
+%%%%
+#ko-verified: 0.35.0
+Sphinx riddle success
+
+@_riddle_prefix_@.
+%%%%
+#ko-verified: 0.35.0
+Sphinx riddle failure
+
+@_riddle_prefix_@@_riddle_fail_general_@
+%%%%
+#ko-verified: 0.35.0
+Sphinx riddle failure acknowledged
+
+@_riddle_prefix_@@_riddle_fail_acknowledged_@
+%%%%

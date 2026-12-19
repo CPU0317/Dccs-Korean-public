@@ -159,6 +159,9 @@ int main()
     // unknown names stay as they were (josa follows the Latin spelling)
     EXPECT_EQ(resolve_inline_josa(m.localise_mixed("Sigmund{이} 웃는다.")),
               "Sigmund가 웃는다.");
+    // @foe@ becomes "you" when the player is the target
+    EXPECT_EQ(resolve_inline_josa(m.localise_mixed("The orc{이} you{을} 노려본다.")),
+              "오크가 당신을 노려본다.");
 
     std::printf("%d/%d checks passed\n", checks - failures, checks);
     return failures ? 1 : 0;

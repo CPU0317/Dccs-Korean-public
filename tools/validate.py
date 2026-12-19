@@ -32,6 +32,13 @@ GLOSSARY = ROOT / "docs" / "GLOSSARY.md"
 # Some upstream entries legitimately drop or reorder tokens when the
 # sentence is restructured; list "<section>/<file>:<key>" here to waive E4.
 TOKEN_WAIVERS = ROOT / "tools" / "token_waivers.txt"
+# Speech-database slots that Korean sentences may leave out: English
+# pronouns and the " to <foe>" / " at <foe>" phrases (see AGENTS.md 4.2).
+DROPPABLE_DB_TOKENS = {
+    "@to_foe@", "@at_foe@", "@possessive@", "@Possessive@", "@subjective@",
+    "@Subjective@", "@objective@", "@reflexive@", "@pronoun@", "@foe,@",
+    "@a_foe@", "@hands@", "@hand@",
+}
 
 
 def load_forbidden():
@@ -100,8 +107,13 @@ def main() -> int:
                 if src.strip() and not e.value.strip():
                     errors.append(f"E5 {where}: empty translation")
                     continue
-                if tokens(src) != tokens(e.value) and f"{rel}:{k}" not in waivers:
-                    a, b = Counter(tokens(src)), Counter(tokens(e.value))
+                a, b = Counter(tokens(src)), Counter(tokens(e.value))
+                if rel.startswith("database/"):
+                    # Korean drops English pronouns and "to/at <foe>" slots.
+                    for t in DROPPABLE_DB_TOKENS:
+                        if b[t] < a[t]:
+                            a[t] = b[t]
+                if a != b and f"{rel}:{k}" not in waivers:
                     miss = sorted((a - b).elements())
                     extra = sorted((b - a).elements())
                     msg = f"{where}: tokens differ missing={miss} extra={extra}"

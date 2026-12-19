@@ -1,0 +1,1704 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/database/monspeak.txt
+%%%%
+#ko-verified: 0.35.0
+_shouts_
+
+외친다
+
+고함친다
+
+포효한다
+%%%%
+#ko-verified: 0.35.0
+_yells_
+
+고함친다
+
+울부짖는다
+
+소리친다
+
+비명을 지른다
+
+울부짖는다
+%%%%
+#ko-verified: 0.35.0
+_wails_
+
+통곡한다
+
+외친다
+
+말한다
+
+비명을 지른다
+
+날카롭게 소리친다
+%%%%
+#ko-verified: 0.35.0
+_begs_
+
+빈다
+
+애원한다
+
+w:3
+간청한다
+
+w:1
+비굴하게 간청한다
+%%%%
+#ko-verified: 0.35.0
+_mutters_
+
+중얼거린다
+
+웅얼거린다
+
+w:2
+속삭인다
+%%%%
+#ko-verified: 0.35.0
+_pointless_
+
+쓸데없는
+
+무의미한
+
+헛된
+%%%%
+#ko-verified: 0.35.0
+_high_priest_
+
+@_high_priest_common_@
+
+w:5
+@_high_priest_medium_@
+
+w:1
+@_high_priest_rare_@
+%%%%
+#ko-verified: 0.35.0
+_high_priest_common_
+
+@The_monster@{이} 기도한다.
+
+@The_monster@{이} 이상한 기도문을 웅얼거린다.
+
+@The_monster@{이} 무시무시한 기도문을 읊는다.
+
+@The_monster@{이} 기도문을 노래하기 시작한다.
+%%%%
+#ko-verified: 0.35.0
+_high_priest_medium_
+
+VISUAL:@The_monster@{이} 이상한 몸짓을 한다.
+
+@The_monster@{이} 외친다. "너는 이단자다, 멸해야 한다!"
+
+@The_monster@{이} 말한다. "너는 훌륭한 제물이 되겠구나."
+
+@The_monster@{이} 외친다. "너는 벌을 받아야 한다!"
+
+@The_monster@{이} 말한다. "모든 죄인은 죽어야 한다."
+
+@The_monster@{이} 말한다. "믿지 않는 자에게 망각을."
+%%%%
+#ko-verified: 0.35.0
+_high_priest_rare_
+
+@The_monster@{이} 말한다. "하필 설교하는 중에 오다니."
+
+@The_monster@{이} 말한다. "죄의 삯은 사망이니라, 알지?"
+
+@The_monster@{이} 속삭인다. "내 일을 맡아 준다면 살려 주마."
+
+@The_monster@{이} 속삭인다. "마음 깊은 곳은 가끔 너무 공허하단다."
+
+@The_monster@{이} 말한다. "@my_God@의 진노가 네게 내리리라."
+
+@The_monster@{이} 말한다. "신성한 힘을 맛보아라, 바보야."
+
+@The_monster@{이} 말한다. "고통이 너의 이단을 씻어 주리라."
+%%%%
+#ko-verified: 0.35.0
+_mercenary_guard_
+
+@_mercenary_guard_common_@
+
+w:5
+@_mercenary_guard_medium_@
+
+w:1
+@_mercenary_guard_rare_@
+%%%%
+#ko-verified: 0.35.0
+_mercenary_guard_common_
+
+VISUAL:@The_monster@{이} 몹시 험악해 보인다.
+
+VISUAL:@The_monster@{이} 사악하게 히죽 웃는다.
+
+@The_monster@{이} 소리친다. "한 발짝만 잘못 디디면 죽여 버리겠다."
+
+@The_monster@{이} 소리친다. "널 죽여 버리겠다! 지금 당장!"
+
+@The_monster@{이} 외친다. "오브는 절대 못 가져간다!" @player_only@
+
+@The_monster@{이} 말한다. "여기는 출입 금지다."
+
+@The_monster@{이} 말한다. "여기서 찾은 건 다 내려놓고 집으로 돌아가라."
+
+@The_monster@{이} 말한다. "훔친 물건을 전부 돌려놔라!"
+
+@The_monster@{이} 외친다. "침입자다!"
+
+@The_monster@{이} 소리친다. "너는 벌을 받아야 한다!"
+%%%%
+#ko-verified: 0.35.0
+_mercenary_guard_medium_
+
+@The_monster@{이} 말한다. "네 여정은 여기서 끝이다."
+
+@The_monster@{이} 말한다. "개인적인 감정은 없다."
+
+@The_monster@{이} 말한다. "여기 온 게 네 마지막 실수다."
+
+@The_monster@{이} 말한다. "최선의 공격은 좋은 공격이지."
+
+@The_monster@{이} 외친다. "당장 돌아가라, 안 그러면 죽인다!"
+%%%%
+#ko-verified: 0.35.0
+_mercenary_guard_rare_
+
+@The_monster@{이} 말한다. "죽은 모험가가 좋은 모험가지." @player_only@
+
+@The_monster@{이} 외친다. "파티는 끝났다!"
+
+@The_monster@{이} 외친다. "항복하고 죽어라!"
+%%%%
+#ko-verified: 0.35.0
+_wizard_
+
+@_wizard_common_spell_@
+@_fake_spell_effect_@
+
+w:8
+@_wizard_medium_@
+
+w:1
+@_wizard_rare_@
+%%%%
+#ko-verified: 0.35.0
+_wizard_common_spell_
+
+@The_monster@{이} 미친 듯이 손짓한다.
+
+@The_monster@{이} 이상한 말을 웅얼거린다.
+
+@The_monster@{이} 주문을 울부짖듯 외운다.
+%%%%
+#ko-verified: 0.35.0
+_fake_spell_effect_
+
+VISUAL:@The_monster@{이} 격렬하게 일렁인다.
+
+VISUAL:@The_monster@{이} 잠시 밝게 빛난다.
+
+VISUAL:@The_monster_possessive@ 손이 빛나기 시작한다.
+
+VISUAL:방향 감각이 흐려지는 느낌이 든다. @player_only@
+
+VISUAL:불안한 느낌이 든다. @player_only@
+%%%%
+#ko-verified: 0.35.0
+_wizard_medium_
+
+VISUAL:@The_monster@{이} 잠시 커진다.
+
+VISUAL:@The_monster_possessive@ 눈이 빛나기 시작한다.
+
+@The_monster@{이} 외친다. "내 힘을 견딜 수 없을 거다!"
+
+@The_monster@{이} 외친다. "넌 이제 끝이야!"
+%%%%
+#ko-verified: 0.35.0
+_wizard_rare_
+
+@The_monster@{이} 말한다. "아르가탁스 네트라노크 데르텍스."
+
+@The_monster@{이} 말한다. "도그르 누테우 베르그."
+
+@The_monster@{이} 외친다. "엔트람 모스 데그 울라그!"
+%%%%
+#ko-verified: 0.35.0
+_friendly_imp_
+
+@_friendly_imp_common_@
+
+w:6
+@_friendly_imp_rare_@
+%%%%
+#ko-verified: 0.35.0
+_friendly_imp_common_
+
+VISUAL:@The_monster@{이} 신나서 팔짝팔짝 뛴다.
+
+VISUAL:@The_monster@{이} 당신에게 장난스럽게 히죽 웃는다.
+
+VISUAL:@The_monster@{이} @surface@에서 딱정벌레 몇 마리를 주워 당신에게 내민다.
+
+VISUAL:@The_monster@{이} 연기 고리를 뿜는다.
+
+@The_monster@{이} 말한다. "알겠어요, 대장!"
+
+@The_monster@{이} 말한다. "오브는 전부 당신 거예요."
+
+@The_monster@{이} 말한다. "친구랑 같이하니까 더 재밌지 않아요?"
+%%%%
+#ko-verified: 0.35.0
+_friendly_imp_rare_
+
+@The_monster@{이} 말한다. "어어! 잠깐. 됐어요."
+
+@The_monster@{이} 말한다. "전 주인보다 훨씬 친절하시네요."
+
+@The_monster@{이} 외친다. "물러서요! [계략|속임수|술수|함정]일지도 몰라요!"
+
+@The_monster@{이} 외친다. "여기요! 찾았어요!"
+
+@The_monster@{이} 말한다. "누구를 죽이지 말아야 하는지만 알려 줘요."
+%%%%
+#ko-verified: 0.35.0
+_friendly_imp_greeting
+
+@The_monster@{이} 말한다. "저 왔어요!"
+
+@The_monster@{이} 말한다. "부르셨어요?"
+
+@The_monster@{이} 말한다. "@_mayhem_@{을} @_cause_or_spread_@!"
+
+@The_monster@{이} 말한다. "@_suck_up_address_@ @_suck_up_adj1_@ @_suck_up_adj2_@ @_suck_up_noun_@{이여}, 당신을 @_vassalage_@ @_truckle_@!"
+
+w:300
+__NONE
+%%%%
+#ko-verified: 0.35.0
+_cause_or_spread_
+
+일으켜 봐요
+
+퍼뜨려 봐요
+
+뿌려 봐요
+
+불러일으켜 봐요
+%%%%
+#ko-verified: 0.35.0
+_mayhem_
+
+난장판
+
+파괴
+
+대혼란
+
+소동
+%%%%
+#ko-verified: 0.35.0
+_truckle_
+
+엎드리옵니다
+
+따르옵니다
+
+굴복하옵니다
+
+절하옵니다
+
+복종하옵니다
+%%%%
+#ko-verified: 0.35.0
+_vassalage_
+
+신하로서
+
+받들어
+
+종으로서
+
+충성으로
+%%%%
+#ko-verified: 0.35.0
+_suck_up_address_
+
+오
+
+나의
+%%%%
+#ko-verified: 0.35.0
+_suck_up_adj1_
+
+말씀도 웅장하신
+
+빛나는
+
+장엄하신
+%%%%
+#ko-verified: 0.35.0
+_suck_up_adj2_
+
+{{
+if you.race() == "Mummy" then
+    return "벨벳에 싸인"
+elseif you.mutation('beak') > 0 then
+    return "진주 부리의"
+elseif you.transform() == "death" then
+    return "보존 상태가 훌륭한"
+elseif you.transform() == "statue" then
+    return "대리석 발가락의"
+elseif you.transform() == "dragon" then
+    return "오팔 비늘의"
+elseif you.race() == "Felid" then
+    return "말랑한 발바닥의"
+elseif you.race() == "Octopode" then
+    return "보드라운 촉수의"
+elseif you.race() == "Formicid" then
+    return "거대한 턱의"
+elseif you.race() == "Poltergeist" then
+    return "기운찬"
+elseif you.race() == "Revenant" then
+    return "상아빛 뼈의"
+else
+    return "장밋빛 입술의"
+end
+}}
+
+굉장하신
+
+가장 위대하신
+
+신과 같으신
+%%%%
+#ko-verified: 0.35.0
+_suck_up_noun_
+
+보이보드
+
+주인님
+
+통치자
+
+영주님
+
+거물
+
+고귀하신 {{ return you.genus() }}
+%%%%
+#ko-verified: 0.35.0
+_hostile_imp_
+
+@_hostile_imp_common_@
+
+w:7
+@_hostile_imp_rare_@
+%%%%
+#ko-verified: 0.35.0
+_hostile_imp_common_
+
+@The_monster@{이} 미친 듯이 웃는다.
+
+VISUAL:@The_monster@{이} 사악하게 히죽 웃는다.
+
+VISUAL:@The_monster@{이} 꼬리를 휘두른다.
+
+VISUAL:@The_monster@{이} 이를 간다.
+
+VISUAL:@The_monster@{이} @foe@에게 안개를 훅 뿜는다.
+%%%%
+#ko-verified: 0.35.0
+_hostile_imp_rare_
+
+VISUAL:@The_monster@{이} @foe@에게 침을 뱉는다.
+
+VISUAL:@The_monster@{이} 딱정벌레를 집어 먹는다.
+
+@The_monster@{이} 침을 튀기며 씩씩댄다.
+
+VISUAL:@The_monster@{이} 잠시 사라진다.
+
+VISUAL:@The_monster@{이} 파리 떼를 불러낸다.
+%%%%
+#ko-verified: 0.35.0
+_hell_lord_taunt_
+
+@The_monster@{이} @says@: "@demon_taunt@"
+%%%%
+#ko-verified: 0.35.0
+_demon_taunt_
+
+@The_monster@{이} @says@: "@demon_taunt@"
+%%%%
+#ko-verified: 0.35.0
+_says_imp_taunt_
+
+@The_monster@{이} @says@: "@imp_taunt@"
+%%%%
+#ko-verified: 0.35.0
+default stupid friendly humanoid
+
+__NONE
+%%%%
+#ko-verified: 0.35.0
+default stupid fleeing humanoid
+
+__NONE
+%%%%
+#ko-verified: 0.35.0
+default stupid silenced humanoid
+
+__NONE
+%%%%
+#ko-verified: 0.35.0
+default stupid confused humanoid
+
+__NONE
+%%%%
+#ko-verified: 0.35.0
+default silenced confused humanoid
+
+w:40
+VISUAL:@The_monster@{이} 미친 듯이 손짓한다.
+
+w:20
+VISUAL:@The_monster@{이} 무언가 말하지만 아무 소리도 들리지 않는다.
+
+VISUAL:@The_monster@{이} 혼란스러워 보인다.
+
+VISUAL:@The_monster@{이} 사악하게 히죽 웃는다.
+
+VISUAL:@The_monster@{이} 행복하게 웃는다.
+
+VISUAL:@The_monster@{이} 운다.
+%%%%
+#ko-verified: 0.35.0
+default fleeing silenced humanoid
+
+@_fleeing_silenced_common_@
+
+w:5
+@_fleeing_silenced_rare_@
+%%%%
+#ko-verified: 0.35.0
+_fleeing_silenced_common_
+
+VISUAL:@The_monster@{이} 주위를 슬금슬금 살핀다.
+
+VISUAL:@The_monster@{이} 무언가 말하는 것 같다.
+%%%%
+#ko-verified: 0.35.0
+_fleeing_silenced_rare_
+
+VISUAL:@The_monster@{이} 소리치듯 입을 벌린다.
+
+VISUAL:@The_monster@{이} 미친 듯이 주위를 둘러본다.
+
+VISUAL:@The_monster@{이} 상황을 곰곰이 따져 본다.
+%%%%
+#ko-verified: 0.35.0
+default friendly silenced humanoid
+
+w:6
+@_friendly_silenced_common_@
+
+w:4
+@_friendly_silenced_rare_@
+%%%%
+#ko-verified: 0.35.0
+_friendly_silenced_common_
+
+VISUAL:@The_monster@{이} 당신에게 엄지를 치켜세운다.
+
+VISUAL:@The_monster@{이} 들리지 않는 무언가를 말한다.
+%%%%
+#ko-verified: 0.35.0
+_friendly_silenced_rare_
+
+VISUAL:@The_monster@{이} 당신을 쳐다본다.
+
+VISUAL:@The_monster@{이} 당신에게 손을 흔든다.
+
+VISUAL:@The_monster@{이} 행복하게 웃는다.
+
+VISUAL:@The_monster@{이} 당신의 주의를 끌려고 팔짝팔짝 뛴다.
+
+VISUAL:@The_monster@{이} 당신에게 윙크한다.
+%%%%
+#ko-verified: 0.35.0
+default silenced humanoid
+
+w:6
+@_silenced_humanoid_common_@
+
+w:4
+@_silenced_humanoid_rare_@
+
+@The_monster@{이} 답답해서 발을 구른다.
+%%%%
+#ko-verified: 0.35.0
+_silenced_humanoid_common_
+
+VISUAL:@The_monster@{이} 무언가 말하지만 아무 소리도 들리지 않는다.
+
+VISUAL:@The_monster@{이} 손짓한다.
+%%%%
+#ko-verified: 0.35.0
+_silenced_humanoid_rare_
+
+VISUAL:@The_monster@{이} 상스러운 손짓을 한다.
+
+VISUAL:@The_monster@{이} 히죽 웃는다.
+
+VISUAL:@The_monster@{이} 화가 나 보인다.
+
+VISUAL:@The_monster@{이} 귀를 기울이는 것 같다.
+%%%%
+#ko-verified: 0.35.0
+default friendly confused humanoid
+
+@_friendly_confused_common_@
+
+w:5
+@_friendly_confused_medium_@
+
+w:1
+@_friendly_confused_rare_@
+%%%%
+#ko-verified: 0.35.0
+_friendly_confused_common_
+
+@The_monster@{이} 소리친다. "도와줘!"
+
+@The_monster@{이} 외친다. "무슨 일이야?!"
+
+@The_monster@{이} 무언가 웅얼거린다.
+
+@The_monster@{이} 미친 듯이 웃는다.
+
+VISUAL:@The_monster@{이} 운다.
+
+VISUAL:@The_monster@{이} 몹시 혼란스러워 보인다.
+%%%%
+#ko-verified: 0.35.0
+_friendly_confused_medium_
+
+@The_monster@{이} 미친 듯이 킬킬거린다.
+
+@The_monster@{이} 소리친다. "@player_name@! 무슨 일이야?!"
+
+@The_monster@{이} 도와 달라고 기도한다.
+
+@The_monster@{이} 허공에 대고 비웃으며 말한다. "날 잡을 수 없지!"
+
+VISUAL:@The_monster@{이} 미친 듯이 히죽 웃는다.
+
+VISUAL:@The_monster@{이} 상황을 곰곰이 따져 본다.
+
+VISUAL:@The_monster@{이} 쿵쿵거리며 왔다 갔다 한다.
+%%%%
+#ko-verified: 0.35.0
+_friendly_confused_rare_
+
+@The_monster@{이} 외친다. "정신을 못 차리겠어!"
+
+@The_monster@{이} 외친다. "좋아!"
+
+@The_monster@{이} 노래한다.
+
+@The_monster@{이} 소리친다. "@player_name@! 도와줘!"
+
+@The_monster@{이} 말한다. "@player_name@, 나 좀 헷갈려!"
+
+VISUAL:@The_monster@{이} @foe@에게 홀딱 반한 것 같다.
+%%%%
+#ko-verified: 0.35.0
+default confused humanoid
+
+@_confused_humanoid_common_@
+
+w:5
+@_confused_humanoid_medium_@
+
+w:1
+@_confused_humanoid_rare_@
+%%%%
+#ko-verified: 0.35.0
+_confused_humanoid_common_
+
+w:20
+VISUAL:@The_monster@{이} 미친 듯이 손짓한다.
+
+@The_monster@{이} 외친다. "무슨 일이야?!"
+
+VISUAL:@The_monster@{이} 운다.
+
+@The_monster@{이} 미친 듯이 웃는다.
+
+VISUAL:@The_monster@{이} 미친 듯이 히죽 웃는다.
+
+VISUAL:@The_monster@{이} 아무것도 없는 데를 보고 웃는다.
+
+VISUAL:@The_monster@{이} 킬킬대며 허공을 응시한다.
+
+VISUAL:@The_monster@{이} 몹시 혼란스러워 보인다.
+
+@The_monster@{이} 무언가 웅얼거린다.
+%%%%
+#ko-verified: 0.35.0
+_confused_humanoid_medium_
+
+VISUAL:@The_monster@{이} 상황을 곰곰이 따져 본다.
+
+@The_monster@{이} 말한다. "좀 헷갈리는군."
+
+@The_monster@{이} 묻는다. "여기가 어디지?"
+
+@The_monster@{이} 의아해한다. "내가 여기서 뭘 하고 있지?"
+
+@The_monster@{이} 말한다. "왜 모든 게 빙빙 돌지?"
+
+@The_monster@{이} 소리친다. "어쨌든 널 죽이겠다!"
+%%%%
+#ko-verified: 0.35.0
+_confused_humanoid_rare_
+
+@The_monster@{이} 고함친다. "이것들 좀 떼어 줘!"
+
+@The_monster@{이} 외친다. "안 돼!"
+
+@The_monster@{이} 울부짖는다. "내 콧구멍!"
+
+@The_monster@{이} 외친다. "좋아!"
+
+VISUAL:@The_monster@{이} 몸을 떤다.
+
+VISUAL:@The_monster@{이} 갑자기 던전에 몹시 화가 난 것 같다.
+
+@The_monster@{이} 묻는다. "넌 누구냐?"
+
+@The_monster@{이} 묻는다. "우리 여기서 대체 뭘 하는 거지? 흠, 알겠군..."
+
+@The_monster@{이} 울부짖는다. "내 머리! 내 머리!!!"
+
+@The_monster@{이} 소리친다. "안 돼! 이렇게 시끄러운 건 못 참아."
+%%%%
+#ko-verified: 0.35.0
+default friendly fleeing humanoid
+
+@_friendly_fleeing_common_@
+
+w:1
+@_friendly_fleeing_rare_@
+%%%%
+#ko-verified: 0.35.0
+_friendly_fleeing_common_
+
+w:20
+VISUAL:@The_monster@{이} 어딘가에 숨으려 한다.
+
+@The_monster@{이} 소리친다. "도와줘!"
+
+@The_monster@{이} 외친다. "엄호해 줘!"
+
+@The_monster@{이} 소리친다. "@player_name@! 도와줘!"
+
+@The_monster@{이} 도와 달라고 기도한다.
+%%%%
+#ko-verified: 0.35.0
+_friendly_fleeing_rare_
+
+@The_monster@{이} @_shouts_@. "기다려, @player_name@! 좀 도와줄래?"
+
+@The_monster@{이} 울부짖는다. "친구를 잊지 마!"
+
+@The_monster@{이} 외친다. "제발 날 지켜 줘!"
+%%%%
+#ko-verified: 0.35.0
+default fleeing humanoid
+
+@_fleeing_humanoid_common_@
+
+w:3
+@_fleeing_humanoid_rare_@
+%%%%
+#ko-verified: 0.35.0
+_fleeing_humanoid_common_
+
+w:20
+VISUAL:@The_monster@{이} 포기한다.
+
+w:20
+@The_monster@{이} @_yells_@. "살려 줘!"
+
+VISUAL:@The_monster@{이} 달아나려다 [거의|하마터면] 넘어질 뻔한다.
+
+@The_monster@{이} 도와 달라고 기도한다.
+
+@The_monster@{이} 움츠러들더니 쏜살같이 달아난다.
+
+@The_monster@{이} 울기 시작한다.
+
+@The_monster@{이} 당신에게 고함친다. "저리 가!"
+
+@The_monster@{이} 의미 없는 소리를 지껄인다.
+
+@The_monster@{이} 겁에 질려 울부짖는다.
+
+@The_monster@{이} [신음한다|통곡한다|운다]. "아이고! 아이고!"
+
+@The_monster@{이} @_begs_@. "제발 죽이지 마!"
+
+@The_monster@{이} 자비를 구걸한다.
+
+@The_monster@{이} 울부짖는다. "자비를!"
+%%%%
+#ko-verified: 0.35.0
+_fleeing_humanoid_rare_
+
+@The_monster@{이} @_begs_@. "우리 그냥 사이좋게 지내면 안 될까?"
+
+@The_monster@{이} @_mutters_@. "젠장, 망할!"
+
+@The_monster@{이} 외친다. "안 돼! 다시는 안 그럴게!"
+
+@The_monster@{이} [엉엉 운다|운다]. "[엄마아아|아빠아아|미이이잎|살려 줘어어어|으아아아악|안 돼애애애|와아아앙]!"
+
+@The_monster@{이} @_begs_@. "제발! 나한테는 애들이 많아!"
+
+VISUAL:@The_monster@{이} [당황한|겁에 질려 굳은|얼어붙은] 것 같다.
+
+@The_monster@{이} 조용히 흐느낀다.
+
+VISUAL:@The_monster@{이} 필사적으로 도망칠 길을 찾는다.
+
+@The_monster@{이} 침착하려고 필사적으로 혼자 흥얼거린다.
+
+VISUAL:@The_monster@{이} 평정을 되찾으려 애쓴다.
+
+@The_monster@{이} @_mutters_@. "하필이면 이런 지독한 운이라니!"
+
+VISUAL:@The_monster@{이} 잃어버린 용기를 되찾으려 애쓴다.
+%%%%
+#ko-verified: 0.35.0
+_friendly_family_
+
+@The_monster@{이} 말한다. "네가 좋아, 사촌!"
+
+@The_monster@{이} 말한다. "가족은 늘 함께하는 거야, @player_name@!"
+
+@The_monster@{이} 말한다. "@player_genus@ 족속은 뭉쳐야지!"
+
+@The_monster@{이} 외친다. "@player_genus_plural@{이} 최고야!"
+
+@The_monster@{이} 기뻐하며 말한다. "너랑 나, 우린 가족이야."
+%%%%
+#ko-verified: 0.35.0
+default friendly related humanoid
+
+w:2
+@_friendly_family_@
+
+@default friendly humanoid@
+%%%%
+#ko-verified: 0.35.0
+default friendly humanoid
+
+w:4
+__NONE
+
+@_friendly_humanoid_common_@
+
+w:4
+@_friendly_humanoid_medium_@
+
+w:1
+@_friendly_humanoid_rare_@
+%%%%
+#ko-verified: 0.35.0
+_friendly_humanoid_common_
+
+@The_monster@{이} 고함친다. "도망쳐! 내가 엄호할게!"
+
+@The_monster@{이} 외친다. "죽어라, 괴물!"
+
+VISUAL:@The_monster@{이} 당신을 쳐다본다.
+
+VISUAL:@The_monster@{이} 당신에게 미소 짓는다.
+
+@The_monster@{이} 말한다. "@player_name@, 난 네가 좋아."
+
+VISUAL:@The_monster@{이} 당신에게 손을 흔든다.
+
+@The_monster@{이} 말한다. "조심해!"
+
+@The_monster@{이} 말한다. "절대 널 떠나지 않을 거야."
+%%%%
+#ko-verified: 0.35.0
+_friendly_humanoid_medium_
+
+@The_monster@{이} 말한다. "친구가 있다는 건 좋은 일이야."
+
+@The_monster@{이} 말한다. "@player_name@, 넌 내 유일한 친구야."
+
+@The_monster@{이} 외친다. "자비는 없다! 모조리 죽여!"
+
+@The_monster@{이} 말한다. "걱정 마. 내가 곁에 있잖아."
+
+VISUAL:@The_monster@{이} 행복하게 웃는다.
+
+@The_monster@{이} 외친다. "괴물을 조심해!"
+%%%%
+#ko-verified: 0.35.0
+_friendly_humanoid_rare_
+
+VISUAL:@The_monster@{이} 친근해 보인다.
+%%%%
+#ko-verified: 0.35.0
+hound
+
+VISUAL:@The_monster@{이} 걸음을 [멈추고|세우고] @surface@ 냄새를 킁킁 맡는다.
+%%%%
+#ko-verified: 0.35.0
+friendly hound
+
+VISUAL:@The_monster@{이} 꼬리를 흔든다.
+
+VISUAL:@The_monster@{이} [신나게|들떠서] 짖는다!
+
+VISUAL:@The_monster@{이} 바보같이 빙글빙글 뛰어다닌다!
+
+VISUAL:@The_monster@{이} 기대에 찬 눈으로 당신을 {{
+  if you.race() == "Felid" then
+      return "내려다본다"
+  else
+     return "올려다본다"
+  end
+}}.
+
+VISUAL:@The_monster@{이} 귀를 긁는다.
+
+VISUAL:@The_monster@{이} 당신을 보며 고개를 갸웃한다.
+
+VISUAL:@The_monster@{이} 벼룩을 긁는다.
+
+w:1
+VISUAL:@The_monster@{이} 뼈를 갉작인다. 저건 어디서 난 거지?
+
+@hound@
+%%%%
+#ko-verified: 0.35.0
+friendly Shoals hound
+
+w:50
+@friendly hound@
+
+VISUAL:@The_monster@{이} 파도 속에서 [논다|뛰논다]!
+
+{{
+if you.can_smell() then
+    return "VISUAL:@the_monster@에게서 젖은 개 냄새가 뚜렷하게 풍긴다."
+else
+    return "VISUAL:@The_monster@{이} 당신에게 몸을 비벼 물기를 털려는 시늉을 한다."
+end
+}}
+
+w:1
+VISUAL:@The_monster@{이} 기대에 차서 유목 한 조각을 물고 당신을 쳐다본다.
+%%%%
+#ko-verified: 0.35.0
+default insect
+
+VISUAL:@The_monster@{이} 더듬이를 흔든다.
+%%%%
+#ko-verified: 0.35.0
+default confused insect
+
+VISUAL:@The_monster@{이} 더듬이를 마구 흔든다.
+
+VISUAL:@The_monster@{이} 다리 여섯 개를 맞춰 움직이는 데 애를 먹는 것 같다.
+%%%%
+#ko-verified: 0.35.0
+default confused winged insect
+
+VISUAL:@The_monster@{이} 이리저리 원을 그리며 파닥거린다.
+
+VISUAL:@The_monster@{이} 더듬이를 마구 흔든다.
+
+VISUAL:@The_monster@{이} 비틀비틀 날아다닌다.
+%%%%
+#ko-verified: 0.35.0
+default confused arachnid
+
+VISUAL:@The_monster@{이} 다리 여덟 개를 맞춰 움직이는 데 애를 먹는 것 같다.
+%%%%
+#ko-verified: 0.35.0
+centipede
+
+VISUAL:@The_monster@{이} 더듬이를 흔든다.
+%%%%
+#ko-verified: 0.35.0
+default confused centipede
+
+VISUAL:@The_monster@{이} 많은 다리를 맞춰 움직이는 데 애를 먹는 것 같다.
+
+VISUAL:@The_monster@{이} 더듬이를 마구 흔든다.
+%%%%
+#ko-verified: 0.35.0
+default confused 'b'
+
+VISUAL:@The_monster@{이} 이리저리 원을 그리며 파닥거린다.
+%%%%
+#ko-verified: 0.35.0
+default 'cap-G'
+
+VISUAL:@The_monster@{이} 불길하게 고동친다.
+%%%%
+#ko-verified: 0.35.0
+default 'cap-J'
+
+VISUAL:@The_monster@{이} 출렁거린다.
+%%%%
+#ko-verified: 0.35.0
+default 'j'
+
+VISUAL:@The_monster@{이} 출렁거린다.
+%%%%
+#ko-verified: 0.35.0
+'l'
+
+@The_monster@{이} 위협적으로 쉭쉭거린다.
+%%%%
+#ko-verified: 0.35.0
+'r'
+
+VISUAL:@The_monster@{이} 수염을 씰룩인다.
+%%%%
+#ko-verified: 0.35.0
+default confused 'r'
+
+VISUAL:@The_monster@{이} 빙글빙글 뛰어다닌다.
+%%%%
+#ko-verified: 0.35.0
+default confused 'y'
+
+SOUND:@The_monster@{이} 좁게 원을 그리며 윙윙거린다.
+%%%%
+#ko-verified: 0.35.0
+default silenced confused 'y'
+
+VISUAL:@The_monster@{이} 좁게 원을 그리며 날아다닌다.
+%%%%
+#ko-verified: 0.35.0
+elephant slug
+
+VISUAL:@The_monster@{이} 잠시 눈자루를 뻗는다.
+%%%%
+#ko-verified: 0.35.0
+default confused moth
+
+@default confused winged insect@
+%%%%
+#ko-verified: 0.35.0
+'&'
+
+@_demon_taunt_@
+%%%%
+#ko-verified: 0.35.0
+'1'
+
+@_demon_taunt_@
+%%%%
+#ko-verified: 0.35.0
+'2'
+
+@_demon_taunt_@
+%%%%
+#ko-verified: 0.35.0
+'3'
+
+@_demon_taunt_@
+%%%%
+#ko-verified: 0.35.0
+'4'
+
+@_demon_taunt_@
+%%%%
+#ko-verified: 0.35.0
+default '&'
+
+__NONE
+%%%%
+#ko-verified: 0.35.0
+default '1'
+
+__NONE
+%%%%
+#ko-verified: 0.35.0
+default '2'
+
+__NONE
+%%%%
+#ko-verified: 0.35.0
+default '3'
+
+__NONE
+%%%%
+#ko-verified: 0.35.0
+default '4'
+
+__NONE
+%%%%
+#ko-verified: 0.35.0
+default '5'
+
+__NONE
+%%%%
+#ko-verified: 0.35.0
+friendly '5'
+
+w:9
+__NONE
+
+w:1
+@_friendly_imp_@
+%%%%
+#ko-verified: 0.35.0
+default player ghost
+
+__NONE
+%%%%
+#ko-verified: 0.35.0
+silenced player ghost
+
+VISUAL:@The_monster@{이} @foe@{을} 노려본다.
+
+w:5
+VISUAL:@The_monster@{이} 위협적으로 @foe@{을} 가리킨다.
+
+w:5
+VISUAL:@The_monster@{이} @foe@{을} 노려보며 손가락으로 천천히 목을 긋는다.
+%%%%
+#ko-verified: 0.35.0
+Fighting player ghost
+
+@The_monster@{이} 뽐낸다. "난 네가 본 적도 없는 괴물들을 쓰러뜨렸다."
+
+VISUAL:@The_monster@{이} 싸울 자세를 취한다.
+
+@The_monster@{이} 말한다. "넘을 수 없는 내 전술이 너의 패배를 보장한다."
+
+@The_monster@{이} 말한다. "싸우다 죽을 각오가 됐나? 난 그랬다!"
+
+@The_monster@{이} 비웃는다. "그걸 싸움이라고 하나?"
+
+@The_monster@{이} 웃는다. "그래서 네가 오브를 찾을 수 있을 것 같나? 난 손에 넣었었다고. 그러고 다시 훔치려고 남한테 줘 버렸지."
+%%%%
+#ko-verified: 0.35.0
+Short Blades player ghost
+
+@The_monster@{이} 말한다. "중요한 건 칼날의 크기가 아니라 쓰는 법이지."
+
+@The_monster@{이} 말한다. "네가 내 짧은 칼을 비웃는다면, 난 네 차가운 시체를 비웃어 주마."
+
+VISUAL:@The_monster@{이} 눈으로 따라갈 수 없을 만큼 빠르게 칼날을 이 손 저 손으로 옮긴다.
+%%%%
+#ko-verified: 0.35.0
+Long Blades player ghost
+
+VISUAL:@The_monster@{이} 칼날을 겨누고 대기한다.
+
+@The_monster@{이} 말한다. "칼로 사는 자 칼로 죽는다."
+%%%%
+#ko-verified: 0.35.0
+Axes player ghost
+
+@The_monster@{이} 말한다. "두 동강 내 주마!"
+
+@The_monster@{이} 중얼거린다. "다들 베갯잇처럼 보이는군..."
+
+@The_monster@{이} 말한다. "피는 너무 많이 흘리지 말라고."
+%%%%
+#ko-verified: 0.35.0
+Maces & Flails player ghost
+
+@The_monster@{이} 말한다. "내가 끝내고 나면 바닥에서 널 쓸어 담아야 할 거다!"
+
+VISUAL:@The_monster@{이} 근처의 벌레를 짓이기고 웃는다.
+
+@The_monster@{이} 말한다. "곤죽이 되도록 맞는 건 몹시 아플 거다. 그 뒤엔? 아무렇지도 않지! 약속하마!"
+%%%%
+#ko-verified: 0.35.0
+Polearms player ghost
+
+@The_monster@{이} 말한다. "@foe_genus@ 꼬치 하나, 곧 대령입니다."
+
+@The_monster@{이} 말한다. "네 머리를 창에 꽂아 두면 이 바닥과 잘 어울리겠군."
+
+@The_monster@{이} 말한다. "네 머리가 내 창과 잘 어울리겠어."
+%%%%
+#ko-verified: 0.35.0
+Staves player ghost
+
+@The_monster@{이} 말한다. "약한 모험가를 쫓아내는 데는 내가 최고지."
+
+VISUAL:@The_monster@{이} 육척봉을 빙글빙글 돌린다.
+
+@The_monster@{이} 당신의 머리통을 깨 버리겠다고 위협한다. @player_only@
+%%%%
+#ko-verified: 0.35.0
+Slings player ghost
+
+@The_monster@{이} 말한다. "덩치가 클수록 더 세게 넘어지는 법!"
+
+VISUAL:@The_monster@{이} 머리 위로 유령 투석구를 빙빙 돌린다.
+
+@_generic_ranged_@
+%%%%
+#ko-verified: 0.35.0
+Ranged Weapons player ghost
+
+@_generic_ranged_@
+
+@The_monster@{이} 말한다. "사과 있어? 시험해 보고 싶은 사격이 있거든."
+
+VISUAL:@The_monster@{이} 머리 위로 유령 투석구를 빙빙 돌린다.
+
+VISUAL:@The_monster@{이} 무기를 [힘겹게 다시 장전한다|가볍게 다시 장전한다].
+%%%%
+#ko-verified: 0.35.0
+Crossbows player ghost
+
+@_generic_ranged_@
+
+VISUAL:@The_monster@{이} 무기를 [힘겹게 다시 장전한다|가볍게 다시 장전한다].
+%%%%
+#ko-verified: 0.35.0
+Throwing player ghost
+
+VISUAL:@The_monster@{이} 던질 만한 것을 찾아 두리번거린다.
+
+@The_monster@{이} 당신에게 능숙하게 욕설을 던진다. @player_only@
+
+@_generic_ranged_@
+%%%%
+#ko-verified: 0.35.0
+Armour player ghost
+
+@The_monster@{이} 말한다. "넌 날 다치게 할 수 없다!"
+
+@The_monster@{이} 말한다. "난 무적이다!"
+
+@The_monster@{이} 말한다. "난 강철로 만들어졌다!"
+%%%%
+#ko-verified: 0.35.0
+Dodging player ghost
+
+@The_monster@{이} 말한다. "빗나갔지!"
+
+@The_monster@{이} 몸을 숙이며 말한다. "너무 높아!"
+
+@The_monster@{이} 피하며 말한다. "너무 느려!"
+%%%%
+#ko-verified: 0.35.0
+Stealth player ghost
+
+VISUAL:@The_monster@{이} 몰래 빠져나가려 한다.
+
+VISUAL:@The_monster@{이} 주위에 녹아들려 한다.
+
+VISUAL:@The_monster@{이} 무언가 속삭이지만 너무 조용해서 들리지 않는다.
+
+VISUAL:잠시 @the_monster@{을} 놓친다.
+
+@The_monster@{이} 속삭인다. "쉿, 조용히. 지금 @player_genus_plural@{을} 사냥하는 중이니까." @player_only@
+
+VISUAL:잠시 @the_monster@{이} 그림자 속에 녹아든다.
+%%%%
+#ko-verified: 0.35.0
+Shields player ghost
+
+@The_monster@{이} 말한다. "날 칠 수는 있어도 다치게 할 수는 없지."
+%%%%
+#ko-verified: 0.35.0
+Unarmed Combat player ghost
+
+@The_monster@{이} 비웃는다. "무기는 약한 자들이나 쓰는 거다."
+
+VISUAL:@The_monster@{이} [왼쪽|오른쪽]으로 페인트를 건다.
+
+VISUAL:@The_monster@{이} 레슬링 자세를 취한다.
+
+@The_monster@{이} 말한다. "난 뼈를 부수고 두개골을 깨지... 맨손으로."
+
+VISUAL:@The_monster@{이} 당신에게 주먹을 휘두른다. @player_only@
+
+VISUAL:@The_monster@{이} 손가락을 꺾어 푼다.
+%%%%
+#ko-verified: 0.35.0
+Spellcasting player ghost
+
+@The_monster@{이} 말한다. "난 어떤 상황에도 맞는 주문이 있지."
+
+@The_monster@{이} 말한다. "아는 것이 힘이라는 증거가 바로 나다."
+
+@The_monster@{이} 말한다. "잘 보고 놀라라!"
+
+@The_monster@{이} 말한다. "죽은 뒤로 연습을 많이 했지."
+
+VISUAL:@The_monster_possessive@ 손끝이 빛나기 시작한다.
+
+VISUAL:@The_monster@{이} 정신을 집중하며 얼굴을 찡그린다.
+
+@The_monster@{이} 말한다. "내가 너보다 똑똑하다!"
+%%%%
+#ko-verified: 0.35.0
+Conjurations player ghost
+
+VISUAL:@The_monster@{이} 조준한다.
+
+@The_monster@{이} 말한다. "산산조각 내 주마."
+
+@The_monster@{이} 입에 담기도 힘든 주문을 [능숙하게 읊는다|잘못 발음한다].
+
+VISUAL:@The_monster@{이} 이스켄데룬의 찬란한 빛에 휩싸인다.
+
+VISUAL:@the_monster@ 앞에 에너지가 응축되지만 금세 흩어진다.
+%%%%
+#ko-verified: 0.35.0
+Hexes player ghost
+
+@The_monster@{이} 말한다. "곧 넌 내 힘에 꼼짝도 못 하게 될 거다."
+
+@The_monster@{이} 말한다. "내가 손가락을 튕기면 넌 네가 닭이라고 생각하게 될 거다."
+%%%%
+#ko-verified: 0.35.0
+Summonings player ghost
+
+@The_monster@{이} 말한다. "혼자 모험하는 건 위험해."
+
+VISUAL:@The_monster@{이} 모자에서 쿼카를 꺼낸다.
+
+@The_monster@{이} 손가락질하며 외친다. "공격!"
+
+@The_monster@{이} 말한다. "친구가 있다는 건 좋은 일이지."
+%%%%
+#ko-verified: 0.35.0
+Necromancy player ghost
+
+@The_monster@{이} 말한다. "죽음이 네 고통을 끝내 줄 거다."
+
+@The_monster@{이} 말한다. "걱정 마, 네 시체를 헛되이 버리진 않을 테니."
+
+@The_monster@{이} 말한다. "널 죽인 다음, 한 번 더 죽여 주마."
+
+@The_monster@{이} 말한다. "내 주문에 네 뼈가 필요하다."
+%%%%
+#ko-verified: 0.35.0
+Translocations player ghost
+
+VISUAL:@The_monster@{이} 현실 속에서 깜박이며 나타났다 사라진다.
+
+VISUAL:@The_monster@{이} 전이 에너지 구름에 휩싸인다.
+
+VISUAL:@The_monster@{이} 순간이동한다.
+%%%%
+#ko-verified: 0.35.0
+Fire Magic player ghost
+
+@The_monster@{이} 말한다. "살 타는 냄새가 참 좋아."
+
+@The_monster@{이} 말한다. "화장해 줄까?"
+
+@The_monster@{이} 말한다. "걱정 마, 곧 따뜻해질 테니."
+%%%%
+#ko-verified: 0.35.0
+Ice Magic player ghost
+
+VISUAL:등골이 오싹해진다. @player_only@
+
+@The_monster@{이} 말한다. "다음에 널 만날 괴물이 냉동식품을 좋아했으면 좋겠군!"
+
+@The_monster@{이} 말한다. "네 얼음 조각상이 여기 있으면 아주 근사하겠어."
+%%%%
+#ko-verified: 0.35.0
+Air Magic player ghost
+
+VISUAL:@The_monster@{이} 불꽃 소나기에 둘러싸인다.
+
+@The_monster@{이} 말한다. "이번 싸움에 아주 짜릿하게 충전됐다고."
+
+@The_monster@{이} 말한다. "저항은 무의미하다!"
+%%%%
+#ko-verified: 0.35.0
+Earth Magic player ghost
+
+@The_monster@{이} 말한다. "구르는 돌에는 @foe_name@{이} 잔뜩 깔린다."
+
+@The_monster@{이} 말한다. "온 대지가 내 명령을 따른다."
+
+VISUAL:잠시 땅이 흔들린다.
+%%%%
+#ko-verified: 0.35.0
+Alchemy player ghost
+
+@The_monster@{이} 말한다. "그 정도 생채기야 분명 아무렇지도 않겠지."
+
+@The_monster@{이} 말한다. "어서 도망쳐 봐."
+
+@The_monster@{이} 말한다. "날 죽여도 상관없다. 어차피 넌 죽을 테니까."
+
+@The_monster@{이} 말한다. "움직이지 마. 독이 더 빨리 퍼질 테니."
+
+@The_monster@{이} 말한다. "난 이제 숨 쉴 필요가 없지만 넌 아니잖아!"
+%%%%
+#ko-verified: 0.35.0
+Invocations player ghost
+
+@The_monster@{이} 신들을 저주한다.
+
+@The_monster@{이} 말한다. "신에게 기댄 결과가 이 꼴이다."
+
+@The_monster@{이} 비웃는다. "이제 네 신은 어디 있지?"
+
+@The_monster@{이} 말한다. "흥, 신 따위는 쓸모없어!"
+
+@The_monster@{이} 중얼거린다. "약속받은 내세는 개뿔."
+
+VISUAL:@The_monster@{이} 기도한다.
+%%%%
+#ko-verified: 0.35.0
+Evocations player ghost
+
+@The_monster@{이} 말한다. "그 마법봉, 방향은 제대로 겨눈 거 맞아?"
+%%%%
+#ko-verified: 0.35.0
+Shapeshifting player ghost
+
+@The_monster@{이} 말한다. "색즉시공 공즉시색."
+
+VISUAL:@The_monster@{이} 잠시 영문 모르게 @_form_@처럼 보인다.
+
+VISUAL:@The_monster@{이} 잠시 @_form_@{으로} 변했다가 돌아온다.
+%%%%
+#ko-verified: 0.35.0
+Forgecraft player ghost
+
+@The_monster@{이} 말한다. "내 업적을 보고 절망하라!"
+
+@The_monster@{이} 말한다. "내 구조물은 너보다 오래 남을 거다."
+%%%%
+#ko-verified: 0.35.0
+Ashenzari player ghost
+
+@The_monster@{이} 말한다. "삶은 저주다. 곧 알게 될 거다."
+
+@The_monster@{이} 말한다. "네 미래는 암울하지조차 않다."
+
+@The_monster@{이} 말한다. "넌 영원히 바닥에 못 박히게 될 거다."
+
+@The_monster@{이} 속삭인다. "죽음을 통해 내 실수를, 그리고 다른 많은 이들의 실수를 보았다..."
+
+@The_monster@{이} 웃으며 말한다. "그래도 결국 이렇게 될 줄은 알고 있었지..."
+
+@The_monster@{이} 약속한다. "네 내장으로 네 미래를 읽어 주마."
+%%%%
+#ko-verified: 0.35.0
+Beogh player ghost
+
+@The_monster@{이} 말한다. "죽은 메시아를 따르려는 자는 없지!"
+
+@The_monster@{이} 말한다. "예전엔 물 위를 걸었지. 이젠 그냥 날아서 건너."
+
+@The_monster@{이} 말한다. "널 죽이는 데 군대 따윈 필요 없다!"
+%%%%
+#ko-verified: 0.35.0
+Cheibriados player ghost
+
+@The_monster@{이} 말한다. "뭘 그리 서둘러? 어차피 죽을 텐데."
+
+@The_monster@{이} 말한다. "도망칠 순 있어도 숨을 순 없다!"
+%%%%
+#ko-verified: 0.35.0
+Dithmenos player ghost
+
+@The_monster@{이} 말한다. "널 그림자 속으로 보내 주마!"
+
+@The_monster@{이} 말한다. "그냥 어둠에 삼켜지도록 해."
+
+@The_monster@{이} 말한다. "난 그림자 속을 걷는다. 곧 너도 그렇게 되겠지."
+%%%%
+#ko-verified: 0.35.0
+Elyvilon player ghost
+
+@The_monster@{이} 말한다. "살아 있을 땐 오히려 널 치료해 줬을지도 모르지."
+
+@The_monster@{이} 말한다. "폭력으로는 아무것도 해결할 수 없다고 생각했는데, 나를 해결해 버리더군."
+
+@The_monster@{이} 곰곰이 말한다. "죽이는 게 생각보다 훨씬 재밌군."
+%%%%
+#ko-verified: 0.35.0
+Fedhas player ghost
+
+@The_monster@{이} 신음한다. "왜 내 목숨을 식물한테 맡겼을까?"
+
+@The_monster@{이} 말한다. "이젠 생명을 퍼뜨릴 순 없어도 네게 죽음은 줄 수 있다!"
+
+@The_monster@{이} 말한다. "넌 아주 훌륭한 거름이 될 거다."
+
+@The_monster@{이} 말한다. "생명은 순환하는 법. 조금 있으면 넌 촌충으로 다시 태어날 거다."
+%%%%
+#ko-verified: 0.35.0
+Gozag player ghost
+
+VISUAL:@The_monster@{이} 불룩한 돈주머니를 당신에게 흔들어 보인다.
+
+@The_monster@{이} 말한다. "넌 금덩이만큼이나 확실하지."
+
+@The_monster@{이} 말한다. "좋은 내세는 돈으로 살 수 없나 보군."
+%%%%
+#ko-verified: 0.35.0
+Hepliaklqana player ghost
+
+@The_monster@{이} 말한다. "지금 널 못 죽이면, 나중에 내 후손이 죽이도록 도와주지."
+
+@The_monster@{이} 말한다. "결코 잊지 못할 싸움을 선사해 주마!"
+
+@The_monster@{이} 말한다. "네 공격을 하나하나 기억해 두고 있다."
+%%%%
+#ko-verified: 0.35.0
+Ignis player ghost
+
+@The_monster@{이} 말한다. "두 배로 밝게 타올랐더니, 이 꼴이 됐군..."
+
+VISUAL:@The_monster@{이} 녹은 양초처럼 축 늘어진다.
+
+@The_monster@{이} 말한다. "재는 재로... 나도 그랬고, 다음은 너다!"
+%%%%
+#ko-verified: 0.35.0
+Jiyva player ghost
+
+@The_monster@{이} 말한다. "아직도 반짝이는 물건에 집착하나?"
+
+@The_monster@{이} 말한다. "어리석은 자들, 전리품에 눈이 멀어서는."
+
+@The_monster@{이} 말한다. "살아서도 장신구는 필요 없었고, 지금도 필요 없다."
+%%%%
+#ko-verified: 0.35.0
+Kikubaaqudgha player ghost
+
+@The_monster@{이} 말한다. "리치가 되려 했는데, 이것도 거의 그만큼 좋군."
+
+@The_monster@{이} @foe@에게 비명을 지른다. "네게 닥칠 고통과 괴로움은 상상도 못 할 거다!"
+
+@The_monster@{이} @foe@에게 비명을 지른다. "진정한 파멸과 절망은 아직 보지도 못했다!"
+
+@The_monster@{이} 말한다. "죽음은 언제나 삶을 정복한다."
+
+@The_monster@{이} 말한다. "넌 훌륭한 좀비가 될 거다."
+%%%%
+#ko-verified: 0.35.0
+Lugonu player ghost
+
+@The_monster@{이} 아쉬운 듯 말한다. "이곳을 전부 타락시켰어야 했는데!"
+
+@The_monster@{이} 말한다. "참 황량한 곳이군. 넌 어비스에 가 볼 기회도 없을 테니 안됐어!"
+
+@The_monster@{이} 자랑스럽게 주장한다. "배신자 신에겐 배신자 유령이 어울리지."
+%%%%
+#ko-verified: 0.35.0
+Makhleb player ghost
+
+@The_monster@{이} 말한다. "너 따위에겐 악마의 도움도 필요 없다."
+
+@The_monster@{이} 말한다. "너 같은 놈들을 재미로 부수려고 죽었다."
+
+@The_monster@{이} 말한다. "파괴는 삶을 넘어서는 일이다."
+
+@The_monster@{이} 말한다. "먼저 고통받고, 그다음 죽게 될 거다."
+
+@The_monster@{이} 뽐낸다. "난 살덩이의 도가니에서 살아남았다! 이제 두려울 게 없어!"
+%%%%
+#ko-verified: 0.35.0
+Nemelex Xobeh player ghost
+
+@The_monster@{이} 당신에게 말한다. "카드는 네게 좋은 미래를 보여 주지 않는군."
+
+@The_monster@{이} 말한다. "네 죽음을 나눠 주마!"
+%%%%
+#ko-verified: 0.35.0
+Okawaru player ghost
+
+@The_monster@{이} 말한다. "난 한때 위대한 전사였고, 지금도 그렇다!"
+
+@The_monster@{이} 말한다. "아, 전장에서 날 증명할 두 번째 기회로군!"
+%%%%
+#ko-verified: 0.35.0
+Pakellas player ghost
+
+@The_monster@{이} 말한다. "넌 그저 풀어야 할 문제 하나일 뿐이다."
+
+@The_monster@{이} 말한다. "이건 정말 짜릿하게 충전될 거야."
+
+@The_monster@{이} 말한다. "주문? 하! 진짜 마법이 뭔지 내 장치들이 보여 줄 거다!"
+%%%%
+#ko-verified: 0.35.0
+Qazlal player ghost
+
+@The_monster@{이} 말한다. "폭풍이 다가온다..."
+
+@The_monster@{이} 말한다. "자연의 섭리가 너를 덮치게 하라!"
+
+@The_monster@{이} 말한다. "대지가 널 멸하리라!"
+%%%%
+#ko-verified: 0.35.0
+Ru player ghost
+
+@The_monster@{이} 말한다. "궁극의 힘을 위해 내 몸을 바쳤다!"
+
+@The_monster@{이} 말한다. "모든 것을 소멸시키는 위대한 진리를 보여 주마!"
+
+@The_monster@{이} 당신에게 말한다. "이건 아무 의미 없어. 전부 진짜가 아니야!"
+
+@The_monster@{이} 말한다. "먼저 고통받고, 그다음 죽게 될 거다."
+%%%%
+#ko-verified: 0.35.0
+Sif Muna player ghost
+
+@The_monster@{이} 말한다. "죽음은 지식의 길을 따라 내딛는 또 한 걸음일 뿐이다."
+
+@The_monster@{이} 말한다. "이제 공부할 시간은 넘쳐나지."
+%%%%
+#ko-verified: 0.35.0
+The Shining One player ghost
+
+@The_monster@{이} 말한다. "신성한 보호를 약속받았지. 그것도 다 헛소리였어."
+
+@The_monster@{이} 말한다. "살아서는 거대한 악과 싸웠지. 이젠 그냥 싸울 뿐이다."
+
+@The_monster@{이} 말한다. "기사도는 죽었다고들 하지. 뭐, 나도 죽었어."
+
+@The_monster@{이} 속삭인다. "나도 그들 중 하나가 되었다."
+
+@The_monster@{이} 웅얼거린다. "우린 악의 요새를 습격했지. 이젠 홀로 걷는다."
+
+@The_monster@{이} 내뱉는다. "이제 날 이끌어 줄 등불이 없다..."
+%%%%
+#ko-verified: 0.35.0
+Trog player ghost
+
+@The_monster@{이} 고함친다. "누가 알았겠어, 죽어서도 베는 건 즐겁군!"
+
+@The_monster@{이} 기뻐서 소리친다. "살아서나 죽어서나: 죽여라! 죽여라!! 죽여라!!!"
+%%%%
+#ko-verified: 0.35.0
+Uskayaw player ghost
+
+@The_monster@{이} 말한다. "네 마지막 춤이다!"
+
+@The_monster@{이} 말한다. "진짜 리듬이 뭔지 보여 주마."
+
+@The_monster@{이} 말한다. "박자에 맞춰 짓밟든가, 짓밟히든가."
+
+@The_monster@{이} 말한다. "춤추는 삶을 따라 떠돌곤 했지. 그 결과가 이거다."
+
+@The_monster@{이} 외친다. "드디어 제대로 된 관객이군!"
+%%%%
+#ko-verified: 0.35.0
+Vehumet player ghost
+
+@The_monster@{이} 위협한다. "지옥불은 바닥났지만, 그래도 넌 끝장이다."
+
+@The_monster@{이} 말한다. "완전한 파괴의 대리인은 죽음으로도 멈추지 않는다."
+
+@The_monster@{이} 뽐낸다. "널 처리하고 나면 세상을 삼키는 주문을 연구할 거다."
+
+@The_monster@{이} 위협한다. "날 실망시키지 마라, 오 이스켄데룬의 불길이여!"
+%%%%
+#ko-verified: 0.35.0
+Wu Jian player ghost
+
+@The_monster@{이} 말한다. "넌 날 이길 만한 수련이 부족하다."
+
+@The_monster@{이} 말한다. "얼마나 잘 움직이는지 보자."
+
+@The_monster@{이} 말한다. "살덩이에 얽매이지 않으니 훨씬 유연해졌지."
+%%%%
+#ko-verified: 0.35.0
+Xom player ghost
+
+@The_monster@{이} @_laughs_@. "난 죽일 때 웃지. 그러니 죽을 때 미소 지어. 웃어!"
+
+@The_monster@{이} 불평한다. "넌 죽이기는 쉬운데 재미가 없어."
+
+@The_monster@{이} 회상한다. "선물과 장난이 그립군."
+
+@The_monster@{이} 횡설수설한다. "살아서도 끝내주게 즐거웠고, 지금도 끝내주게 즐거워!"
+
+@The_monster@{이} 킥킥거린다. "이봐 멍청이, 네 머리통이 툭 떨어지는 걸 보면 얼마나 재밌을까!"
+
+@The_monster@{이} 말한다. "가위 좀! 어디선가 손톱이 깨진 것 같아..."
+
+@The_monster@{이} 웃긴 표정을 지어 보려 한다.
+%%%%
+#ko-verified: 0.35.0
+Yredelemnul player ghost
+
+@The_monster@{이} 말한다. "네 영혼이 쓸모 있을지도 모르겠군."
+
+@The_monster@{이} 말한다. "먼저 죽고, 그다음 고통받게 될 거다."
+%%%%
+#ko-verified: 0.35.0
+Zin player ghost
+
+@The_monster@{이} 말한다. "가난하고 헛되이 죽었지만, 괴물로 죽진 않았다."
+
+@The_monster@{이} 말한다. "십일조를 그렇게 바쳤으니 이것보단 영광스러운 내세를 기대했는데."
+%%%%
+#ko-verified: 0.35.0
+_generic_ranged_
+
+@The_monster@{이} 조준한다.
+
+무언가가 머리 바로 옆을 아슬아슬하게 스쳐 지나가는 느낌이 든다. @player_only@
+%%%%
+#ko-verified: 0.35.0
+_form_
+
+거미
+
+석상
+
+w:5
+용
+%%%%
+#ko-verified: 0.35.0
+_laughs_
+
+미친 듯이 낄낄댄다
+
+거칠게 껄껄 웃는다
+
+w:6
+음침하게 지껄이며 웃는다
+%%%%
+#ko-verified: 0.35.0
+player ghost
+
+@_player_ghost_common_@
+
+w:5
+@_player_ghost_medium_@
+
+w:2
+@_player_ghost_rare_@
+%%%%

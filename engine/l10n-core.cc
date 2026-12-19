@@ -609,7 +609,11 @@ std::string Catalog::localise_mixed(const std::string &msg) const
         while (end > i && msg[end - 1] == ' ')
             end--;
         const std::string run = msg.substr(i, end - i);
-        out += translate_fragment(run);
+        // The speech database turns @foe@ into "you" for the player.
+        if (run == "you" || run == "You")
+            out += "당신";
+        else
+            out += translate_fragment(run);
         out += msg.substr(end, j - end);
         i = j;
     }

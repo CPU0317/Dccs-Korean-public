@@ -3,8 +3,8 @@
 > 자동 생성 파일 — `tools/coverage.py`가 만든다. 직접 수정하지 말 것.
 
 - 대상 항목: **10787**개 / 영문 단어 수 **209,872**
-- 완료(ok): **8405** (77.9%) — 단어 기준 71.0%
-- 재번역 필요(stale): 0 / 미번역(missing): 2330 / 영문 잔존(untranslated): 52
+- 완료(ok): **8707** (80.7%) — 단어 기준 72.9%
+- 재번역 필요(stale): 0 / 미번역(missing): 2015 / 영문 잔존(untranslated): 65
 
 | 파일 | 항목 | ok | stale | missing | 영문잔존 | 고아 | 미완료 단어 |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -21,14 +21,14 @@
 | database/miscname.txt | 12 | 0 | 0 | 12 | 0 | 0 | 1,629 |
 | database/monflee.txt | 1 | 0 | 0 | 1 | 0 | 0 | 24 |
 | database/monname.txt | 52 | 0 | 0 | 52 | 0 | 0 | 921 |
-| database/monspeak.txt | 735 | 0 | 0 | 735 | 0 | 0 | 24,625 |
+| database/monspeak.txt | 735 | 154 | 0 | 568 | 13 | 0 | 21,064 |
 | database/monspell.txt | 283 | 0 | 0 | 283 | 0 | 0 | 2,439 |
 | database/montitle.txt | 88 | 0 | 0 | 88 | 0 | 0 | 343 |
 | database/rand_all.txt | 18 | 0 | 0 | 18 | 0 | 0 | 757 |
 | database/rand_arm.txt | 19 | 0 | 0 | 19 | 0 | 0 | 789 |
 | database/rand_wpn.txt | 38 | 0 | 0 | 38 | 0 | 0 | 1,060 |
 | database/randbook.txt | 72 | 0 | 0 | 72 | 0 | 0 | 2,269 |
-| database/shout.txt | 148 | 0 | 0 | 148 | 0 | 0 | 475 |
+| database/shout.txt | 148 | 148 | 0 | 0 | 0 | 0 | 0 |
 | database/wpnnoise.txt | 69 | 0 | 0 | 69 | 0 | 0 | 5,445 |
 | descript/ability.txt | 156 | 156 | 0 | 0 | 0 | 0 | 0 |
 | descript/backgrounds.txt | 28 | 28 | 0 | 0 | 0 | 0 | 0 |
