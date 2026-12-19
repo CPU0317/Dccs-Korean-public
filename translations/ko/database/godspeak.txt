@@ -1,0 +1,2089 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/database/godspeak.txt
+%%%%
+#ko-verified: 0.35.0
+Xom general effect
+
+좀이 킥킥거린다.
+
+"이건 어때?"
+
+"실험 하나 해 볼까, 응?"
+
+w:1
+"궁금하군... 이 버튼은 뭘 하는 걸까?"
+%%%%
+#ko-verified: 0.35.0
+Xom general gift
+
+좀이 당신에게 선물을 내린다!
+
+"여기."
+
+좀의 너그러운 본성이 드러난다.
+
+좀이 당신에게 무언가의 도구를 내린다.
+
+"이 무언가의 도구를 받아라!"
+
+"내 존경의 표시로 받아 두어라."
+
+좀이 당신에게 미소 짓는다.
+
+"받아!"
+
+"이거면 필멸자의 모든 문제가 해결될 거다."
+
+"넌 이걸 받을 자격이 있다, 필멸자여."
+
+좀이 당신에게 장신구 하나를 건넨다.
+
+좀이 당신에게 값을 매길 수 없는 보물을 내린다.
+
+잡동사니가 위에서 비처럼 쏟아진다.
+
+"깜짝 선물이다!"
+
+멀리 어느 다락방에서 뭔가 뒤지는 소리가 들린다.
+
+w:5
+"내가 제일 아끼는 장난감에게 어울리는 선물이지."
+
+w:5
+"제일 아끼는 장난감이 이걸 싫다고 해서, 대신 너한테 주마."
+%%%%
+#ko-verified: 0.35.0
+Xom orb gift
+
+"네가 원하던 오브가 이거냐?"
+
+"수많은 모험가들이 이 오브를 찾아 헤맸지."
+
+w:3
+"내 놀라운 오브를 숙고해 보아라!"
+%%%%
+#ko-verified: 0.35.0
+_xom_guardian_summon_generic_
+
+"말썽에 휘말리지 않으려면 도움이 좀 필요해 보이는구나."
+
+좀은 당신에게 보호가 좀 더 필요하다고 생각한다.
+%%%%
+#ko-verified: 0.35.0
+Xom guardian summon
+
+"이 녀석이 널 지켜 줄 거다."
+
+"장난감을 지켜라, 내 아이야."
+
+w:5
+"너희 둘은 분명 기막히게 잘 지낼 거다."
+
+w:1
+"급하게 구할 수 있는 보모가 이것뿐이었다."
+
+w:30
+@_xom_guardian_summon_generic_@
+%%%%
+#ko-verified: 0.35.0
+Xom guardian summon plural
+
+"이 녀석들이 널 지켜 줄 거다."
+
+"장난감을 지켜라, 내 아이들아."
+
+w:5
+"너희 모두 분명 기막히게 잘 지낼 거다."
+
+w:30
+@_xom_guardian_summon_generic_@
+%%%%
+#ko-verified: 0.35.0
+Xom single summon
+
+"필멸자를 섬겨라, 내 아이야!"
+
+"장난감을 섬겨라, 내 아이야!"
+
+좀이 관문을 연다.
+%%%%
+#ko-verified: 0.35.0
+Xom multiple summons
+
+"필멸자를 섬겨라, 내 아이들아!"
+
+좀이 당신에게 잠시 도움을 준다.
+
+좀이 잠깐 관문을 연다.
+%%%%
+#ko-verified: 0.35.0
+Xom animate monster weapon
+
+"재미 좀 볼 시간이다!"
+
+좀의 미친 웃음소리가 들린다.
+
+좀이 당신에게 작은 호의를 베푼다.
+
+좀이 당신에게 미소 짓는다.
+%%%%
+#ko-verified: 0.35.0
+Xom flora ring
+
+좀이 한 움큼의 초록 손가락을 자랑한다.
+
+좀이 죽음으로 가득한 이 던전에 생명을 퍼뜨린다.
+
+좀이 바로 옆 바닥 곰팡이에 극적인 진화를 일으킨다.
+
+"살아 있다! 살아 있어!"
+
+w:5
+좀이 이 던전 요리에 신선한 채소를 곁들인다.
+
+w:5
+좀이 땅에 마법 콩을 심는다.
+%%%%
+#ko-verified: 0.35.0
+Xom scenery generic
+
+좀이 당신 주변을 잠깐 건드린다.
+
+좀이 풍경이 마음에 안 든다고 불평한다.
+
+좀이 당신 주변의 던전을 바꾼다.
+%%%%
+#ko-verified: 0.35.0
+Xom scenery open_door
+
+@Xom scenery generic@
+%%%%
+#ko-verified: 0.35.0
+Xom scenery closed_door
+
+@Xom scenery generic@
+%%%%
+#ko-verified: 0.35.0
+Xom scenery altar_xom
+
+좀이 당신 주변에 개인적인 손길을 더한다.
+
+"자, 이게 더 낫군."
+
+"아주 약간 개선했을 뿐이야..."
+
+@Xom scenery generic@
+%%%%
+#ko-verified: 0.35.0
+Xom scenery cache_of_fruit
+
+좀이 실수로 간식을 떨어뜨린다.
+
+좀이 세상 어디에서도 볼 수 없는 최고급 과일 품종을 준비하더니, 떨어뜨린다.
+%%%%
+#ko-verified: 0.35.0
+Xom scenery cache_of_meat
+
+좀이 당신에게 간식을 [건넨다|가져다준다].
+
+좀이 당신이 던전에 남긴 학살의 흔적으로 연회를 차린다.
+%%%%
+#ko-verified: 0.35.0
+Xom scenery cache_of_baked_goods
+
+좀이 오븐에서 갓 나온 간식을 건넨다.
+%%%%
+#ko-verified: 0.35.0
+Xom scenery enter_abyss
+
+좀이 기분 전환을 권한다.
+
+좀이 현실에 작은 구멍을 몇 개 뚫는다.
+
+좀이 공간을 매듭지어 비튼다.
+%%%%
+#ko-verified: 0.35.0
+Xom scenery trap_teleport
+
+@Xom scenery enter_abyss@
+%%%%
+#ko-verified: 0.35.0
+Xom kind door ring
+
+당신 주변 조금 떨어진 곳이 묘하게 안전하고 단단해진 것 같다.
+
+좀이 안전한 모험가 우리를 만든다.
+
+"혼자만의 공간이 필요하니, 필멸자여?"
+%%%%
+#ko-verified: 0.35.0
+Xom mean door ring
+
+좀이 임시 [전쟁광|결투사] 투기장을 세워 끌어당긴다.
+
+좀이 연구할 전시품으로 당신을 가둔다.
+
+w:5
+좀이 또 하나의 @player_genus@ 동물원을 짓는다.
+%%%%
+#ko-verified: 0.35.0
+Xom bazaar trip
+
+좀이 당신을 헤아릴 수 없는 할인의 세계로 데려간다!
+
+좀이 당신을... 쇼핑 대잔치에 던져 넣는다고?
+
+좀이 당신에게 필요한 모든 것을 제공한다(좀을 즐겁게 하기 위해).
+
+w:5
+좀이 당신에게 필요한 모든 것을 제공한다(좀의 완벽한 신성한 판단에 따르면).
+
+좀의 쾌활한 웃음소리가 울리며 세상이 마구 빙빙 돈다.
+
+w:2
+"네 돈주머니가 그 작은 세계에 너무 안주했구나, 필멸자여!"
+%%%%
+#ko-verified: 0.35.0
+Xom zero miscast effect
+
+좀이 당신을 알아차릴 뻔한다.
+
+좀의 관심이 잠시 당신에게 향할 뻔한다.
+
+좀의 힘이 잠시 당신에게 닿을 뻔한다.
+
+좀의 미친 웃음소리가 들릴 뻔한다.
+%%%%
+#ko-verified: 0.35.0
+_xom_number_
+
+두
+
+세
+
+네
+
+다섯
+
+여섯
+%%%%
+#ko-verified: 0.35.0
+Xom feature lava
+
+@The_feature@{이} 불꽃을 튀긴다!
+
+@The_feature@{이} 잠시 굳는다.
+%%%%
+#ko-verified: 0.35.0
+Xom feature shallow water
+
+@The_feature@{이} 잠시 보글거린다.
+
+@The_feature@{이} 잠시 소용돌이친다.
+
+@The_feature@{이} 잠시 빛난다.
+
+@The_feature@{이} 잠시 @any_glowing_colour@{으로} 빛난다.
+
+@The_feature@{이} 잠시 @any_colour@{으로} 번쩍인다.
+
+@The_feature@{이} 잠시 끓어오른다.
+
+@The_feature@{이} 잠시 얼어붙는다.
+%%%%
+#ko-verified: 0.35.0
+Xom feature deep water
+
+@Xom feature shallow water@
+
+한쪽에서 @the_feature@ 속에 무언가 도사리고 있는 것이 보인다.
+%%%%
+#ko-verified: 0.35.0
+Xom feature blood
+
+@Xom feature shallow water@
+
+@The_feature@{이} 잠시 엉겨 붙는다.
+%%%%
+#ko-verified: 0.35.0
+Xom feature eyes
+
+@The_feature@{이} 호기심 어린 눈으로 당신을 바라본다.
+
+@The_feature@{이} 당신을 꿰뚫어 보듯 바라본다.
+%%%%
+#ko-verified: 0.35.0
+Xom feature dry
+
+@the_feature@에서 잠시 물이 뿜어져 나온다.
+
+@the_feature@에서 잠시 반짝이는 물이 뿜어져 나온다.
+
+@the_feature@에서 잠시 피가 뿜어져 나온다.
+
+@the_feature@에서 먼지가 훅 피어오른다.
+%%%%
+#ko-verified: 0.35.0
+Xom feature statuelike
+
+@The_feature@{이} 돌아서서 당신을 노려본다.
+
+@The_feature@{이} 돌아서서 당신을 응시한다.
+
+@The_feature@{이} 당신에게서 고개를 돌린다.
+
+@The_feature@{이} 제자리에서 빙글 돈다.
+%%%%
+#ko-verified: 0.35.0
+Xom feature tree
+
+@The_feature@{이} 당신 쪽으로 휜다.
+
+@The_feature@{이} 당신 반대쪽으로 휜다.
+
+@The_feature@{이} 제자리에서 흔들린다.
+%%%%
+#ko-verified: 0.35.0
+Xom feature translucent wall
+
+희미한 형체들이 @the_feature@ 속을 헤엄친다.
+
+희미한 @any_colour@ 불꽃이 @the_feature@ 위를 기어간다.
+
+@The_feature@{이} 잠시 @any_colour_pattern@{으로} 뒤덮인다.
+
+@The_feature@{이} 잠시 @any_glowing_colour_pattern@{으로} 뒤덮인다.
+
+@The_feature@{이} 잠시 @any_graffiti@{으로} 뒤덮인다.
+%%%%
+#ko-verified: 0.35.0
+Xom feature metal wall
+
+전기 덩굴손이 @the_feature@ 위를 기어간다.
+
+@The_feature@{이} 잠시 변색된 것처럼 보인다.
+%%%%
+#ko-verified: 0.35.0
+Xom feature stone arch
+
+@The_feature@ 너머로 잠시 햇살 가득한 초원이 보인다.
+
+@The_feature@ 너머로 잠시 생명 없는 황무지가 보인다.
+
+@The_feature@ 너머로 잠시 기묘하게 @glowing_adj@ 형체들이 보인다.
+
+@The_feature@ 너머로 잠시 기괴하게 @glowing_adj@ 건물들이 보인다.
+
+@The_feature@ 너머로 잠시 @any_colour_pattern@{으로} 뒤덮인 반투명한 벽이 보인다.
+
+@The_feature@ 너머로 잠시 @any_glowing_colour_pattern@{으로} 뒤덮인 반투명한 벽이 보인다.
+
+@The_feature@ 너머로 잠시 @any_graffiti@{으로} 뒤덮인 반투명한 벽이 보인다.
+%%%%
+#ko-verified: 0.35.0
+Xom underfoot general
+
+@The_feature@{이} 잠시 발밑에서 움직인다.
+
+보이지 않는 영혼이 당신 옆의 @the_feature@{을} 스치고 지나간다.
+%%%%
+#ko-verified: 0.35.0
+Xom underfoot water
+
+@The_feature@{이} 잠시 당신에게서 물러난다.
+
+보이지 않는 영혼이 당신 옆의 @the_feature@에 잔물결을 일으킨다.
+%%%%
+#ko-verified: 0.35.0
+Xom underfoot airborne general
+
+@The_feature@{이} 발밑에서 꺼져 내리는 것 같다!
+
+@The_feature@{이} 당신을 향해 솟구쳐 오르는 것 같다!
+%%%%
+#ko-verified: 0.35.0
+Xom underfoot airborne water
+
+@Xom underfoot airborne general@
+
+보이지 않는 영혼이 발밑의 @the_feature@ 속으로 흘러든다.
+%%%%
+#ko-verified: 0.35.0
+Xom inventory singular
+
+@Your_item@{이} 잠시 빛난다.
+
+@Your_item@{이} 잠시 @any_glowing_colour@{으로} 빛난다.
+
+@Your_item@{이} 잠시 진동한다.
+
+@Your_item@{이} 잠시 @any_colour@{으로} 번쩍인다.
+%%%%
+#ko-verified: 0.35.0
+Xom inventory plural
+
+@your_item@ 중 하나가 잠시 빛난다.
+
+@your_item@ 중 하나가 잠시 @any_glowing_colour@{으로} 빛난다.
+
+@your_item@ 중 하나가 잠시 진동한다.
+
+@your_item@ 중 하나가 잠시 @any_colour@{으로} 번쩍인다.
+
+@Your_item@{이} 잠시 빛난다.
+
+@Your_item@{이} 잠시 @any_glowing_colour@{으로} 빛난다.
+
+@Your_item@{이} 잠시 진동한다.
+
+@Your_item@{이} 잠시 @any_colour@{으로} 번쩍인다.
+%%%%
+#ko-verified: 0.35.0
+Xom floor inventory singular
+
+@Xom inventory singular@
+
+@Your_item@{이} 배낭에서 떨어지더니 곧바로 다시 뛰어 들어간다!
+%%%%
+#ko-verified: 0.35.0
+Xom floor inventory plural
+
+@Xom inventory plural@
+
+@your_item@ 중 하나가 배낭에서 떨어지더니 곧바로 다시 뛰어 들어간다!
+
+@Your_item@{이} 배낭에서 떨어지더니 곧바로 다시 뛰어 들어간다!
+%%%%
+#ko-verified: 0.35.0
+Xom bandages
+
+잠시 붕대에 몸이 엉킨다.
+%%%%
+#ko-verified: 0.35.0
+Xom floor bandages
+
+@Xom bandages@
+
+붕대에 걸려 넘어진다.
+%%%%
+#ko-verified: 0.35.0
+Xom one eye
+
+잠시 눈에 외알 안경이 나타난다.
+
+잠시 안대가 눈을 가린다.
+
+눈에서 @any_colour@ 빛줄기가 잠시 뿜어져 나온다!
+%%%%
+#ko-verified: 0.35.0
+Xom eyes
+
+잠시 한쪽 눈에 외알 안경이 나타난다.
+
+잠시 안대가 한쪽 눈을 가린다.
+
+두 눈에서 @any_colour@ 빛줄기가 잠시 뿜어져 나온다!
+%%%%
+#ko-verified: 0.35.0
+Xom ears
+
+귀가 마구 펄럭인다.
+
+귀가 씰룩거린다.
+
+귀에서 [연기|김]{이} 잠시 뿜어져 나온다!
+%%%%
+#ko-verified: 0.35.0
+Xom mouth
+
+입이 잠시 완전히 쪼그라들어 사라진다.
+
+입이 잠시 얼굴 전체로 찢어지듯 넓어진다.
+
+잠시 입이 하나 더 생긴다.
+
+입에서 [연기|김]{이} 잠시 쏟아져 나온다!
+%%%%
+#ko-verified: 0.35.0
+Xom hair
+
+잠시 눈썹이 엄청나게 덥수룩해진 느낌이 든다.
+
+눈썹이 꿈틀거린다.
+
+잠시 커다란 콧수염과 턱수염이 자라난다.
+%%%%
+#ko-verified: 0.35.0
+Xom impromptu dance
+
+즉흥적으로 @dance_name@{을} 춘다.
+
+즉흥적으로 @acrobatic_move_name@{을} 한다.
+
+자기도 모르게 발뒤꿈치를 @_xom_number_@ 번 맞부딪친다.
+
+자기도 모르게 발을 @_xom_number_@ 번 구른다.
+%%%%
+#ko-verified: 0.35.0
+dance_name
+
+발레
+
+차차차
+
+판당고
+
+지그
+
+라인 댄스
+
+마카레나
+
+탱고
+
+탭댄스
+
+왈츠
+%%%%
+#ko-verified: 0.35.0
+acrobatic_move_name
+
+물구나무서기
+
+옆돌기
+
+피루엣
+
+공중제비
+%%%%
+#ko-verified: 0.35.0
+Xom tail
+
+꼬리가 잠시 몸속으로 쏙 들어간다.
+
+꼬리가 잠시 엄청나게 길어진다.
+
+잠시 꼬리가 하나 더 생긴다.
+%%%%
+#ko-verified: 0.35.0
+Xom random body part singular
+
+당신의 @random_body_part_internal_singular@{이} 잠시 몸 밖으로 나와 돌아다니다가 다시 몸에 붙는다!
+
+당신의 @random_body_part_external_singular@{이} 잠시 몸에서 뛰쳐나갔다가 다시 붙는다!
+%%%%
+#ko-verified: 0.35.0
+Xom random body part plural
+
+당신의 @random_body_part_internal_plural@{이} 잠시 몸 밖으로 나와 돌아다니다가 다시 몸에 붙는다!
+
+당신의 @random_body_part_external_plural@{이} 잠시 몸에서 뛰쳐나갔다가 다시 붙는다!
+%%%%
+#ko-verified: 0.35.0
+Xom unarmed one hand
+
+멋들어진 지팡이가 잠시 손에 나타난다.
+
+자기도 모르게 허공에 주먹을 날린다.
+%%%%
+#ko-verified: 0.35.0
+Xom unarmed two hands
+
+@Xom unarmed one hand@
+
+멋들어진 지팡이 두 개가 잠시 양손에 나타난다.
+
+자기도 모르게 손뼉을 @_xom_number_@ 번 친다.
+%%%%
+#ko-verified: 0.35.0
+Xom cloak slot
+
+@Your_item@{이} 느껴지지 않는 바람에 부풀어 오른다.
+
+@Your_item@{이} 잠시 머리를 휘감는다!
+
+@Your_item@{이} 잠시 @any_glowing_colour_pattern@{으로} 뒤덮인다!
+%%%%
+#ko-verified: 0.35.0
+Xom helmet slot
+
+@Your_item@{이} 공중으로 뛰어올라 잠시 빙글 돌더니 다시 머리 위에 내려앉는다!
+%%%%
+#ko-verified: 0.35.0
+Xom offhand slot
+
+@Your_item@{이} 빙글빙글 돈다!
+
+@Your_item@{이} 잠시 @any_glowing_colour@{으로} 번쩍인다!
+%%%%
+#ko-verified: 0.35.0
+Xom gloves slot
+
+@Your_item@에 잠시 손가락이 @_xom_number_@ 개 더 돋아난다!
+%%%%
+#ko-verified: 0.35.0
+Xom boots slot
+
+@Your_item@{이} 거대하게 커졌다가 다시 줄어든다!
+%%%%
+#ko-verified: 0.35.0
+Xom amulet slot
+
+@Your_item@{이} 고동친다!
+
+@Your_item@{이} @any_glowing_colour@{으로} 타오르더니 원래대로 돌아온다.
+
+@Your_item@{이} 잠시 날아올라 머리 위를 맴돈다!
+%%%%
+#ko-verified: 0.35.0
+Xom gizmo slot
+
+@Your_item@{이} 흔들거린다!
+
+@Your_item@에서 @rainbow_colour@ 연기가 새어 나온다!
+%%%%
+#ko-verified: 0.35.0
+Xom ring slot
+
+@Your_item@{이} 움찔거린다!
+
+@Your_item@{이} 잠시 흐려졌다가 다시 밝아진다!
+
+@Your_item@{이} 잠시 밝아졌다가 다시 흐려진다!
+%%%%
+#ko-verified: 0.35.0
+Xom dragon armour
+
+@your_item@의 비늘이 잠시 꿈틀거린다.
+%%%%
+#ko-verified: 0.35.0
+Xom animal skin
+
+@your_item@의 털이 무서운 속도로 길게 자라더니 다시 원래대로 줄어든다.
+%%%%
+#ko-verified: 0.35.0
+Xom leather armour
+
+@Your_item@에 잠시 털이 났다가 원래대로 돌아온다.
+%%%%
+#ko-verified: 0.35.0
+Xom robe
+
+잠시 @your_item@에 몸이 엉킨다.
+%%%%
+#ko-verified: 0.35.0
+Xom metal armour
+
+@Your_item@{이} 잠시 녹슨 것처럼 보인다.
+%%%%
+#ko-verified: 0.35.0
+Xom rearrange the pieces
+
+좀이 말들을 다시 배치하기로 한다.
+
+"처음엔 여기, 이번엔 저기."
+
+"이게 더 나을지도!"
+
+"난 이게 좋아!"
+%%%%
+#ko-verified: 0.35.0
+Xom teleportation journey
+
+"우와아!"
+
+"한 바퀴 돌아 볼까!"
+
+"어디서 멈출지는 아무도 모르지!"
+
+좀이 당신 주변의 공간을 비튼다.
+%%%%
+#ko-verified: 0.35.0
+Xom confusion
+
+"헤헤헤..."
+
+좀의 힘이 잠시 당신의 정신에 닿는다.
+
+좀이 키득거린다.
+%%%%
+#ko-verified: 0.35.0
+Xom drinkless confusion
+
+"잘 비틀거려 보거라, 내 애완동물아!"
+
+좀의 힘이 잠시 당신의 몸과 정신에 닿는다.
+%%%%
+#ko-verified: 0.35.0
+Xom suffering
+
+"넌 나를 불쾌하게 했다, 필멸자여."
+
+"보잘것없는 주제에 너무 자신만만해졌구나."
+
+좀의 힘이 잠시 당신에게 닿는다.
+
+좀의 미친 웃음소리가 들린다.
+
+"고통받아라!"
+
+좀의 악의 어린 관심이 잠시 당신에게 향한다.
+
+"분수를 알아라, 필멸자여."
+
+"지루한 장난감은 따끔한 교훈을 받아야지."
+
+좀이 당신의 믿음을 시험한다.
+
+"너의 신을 즐겁게 하라!"
+
+좀이 당신에게 칼날 같은 미소를 짓는다.
+
+좀의 무관심이 허리케인처럼 당신을 덮친다.
+
+"동기 부여가 좀 더 필요하겠구나, 필멸자여."
+
+"말썽은 정말 재밌지 않니?"
+%%%%
+#ko-verified: 0.35.0
+Xom torment all
+
+좀이 산 자들을 고문한다!
+
+좀이 고통과 어둠을 퍼뜨린다!
+
+좀이 고통의 파도를 풀어놓는다!
+
+좀의 악의 어린 관심이 잠시 당신의 상황으로 향한다.
+
+w:5
+좀의 손이 이곳에 있는 모든 영혼을 쿡 찌른다.
+%%%%
+#ko-verified: 0.35.0
+Xom hostile monster
+
+"재미 좀 볼 시간이다!"
+
+"살아남으려면 싸워라, 필멸자여."
+
+"이제 살아남을 만큼 강해졌는지 보자꾸나."
+
+좀의 미친 웃음소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+Xom send in the clones
+
+좀은 던전과 나눌 당신이 더 많아야 한다고 생각한다.
+
+좀이 당신의 [@random_body_part_external_singular@|@random_body_part_external_plural@] 위에서 거울을 살며시 깨뜨린다.
+
+"번성하여 나아가라!"
+%%%%
+#ko-verified: 0.35.0
+Xom brain drain
+
+w:20
+좀이 잠시 당신의 마력 대부분을 다른 곳으로 옮겨 놓는다.
+
+w:20
+좀이 마법의 위대하고도 끔찍한 비밀 하나를 당신에게 알려 준다.
+
+w:20
+좀이 호기심에 당신 몸에서 에너지를 뽑아낸다.
+
+좀이 당신의 정신을 집어 들었다가 실수로 떨어뜨린다.
+
+좀이 당신에게 지독한 두통을 준다.
+
+"이건 필요 없지, 그렇지?"
+%%%%
+#ko-verified: 0.35.0
+Xom drained brain
+
+w:20
+마력이 휘청이는 정신에서 미끄러져 빠져나간다!
+
+실체화한 마력 포식자들에게 당신의 힘과 생각이 압도당한다!
+
+마력이 당신의 [@random_body_part_internal_singular@|@random_body_part_internal_plural@]에서 억지로 뜯겨 나간다!
+
+마력이 당신의 [@random_body_part_external_singular@|@random_body_part_external_plural@]{을} 통해 흘러나간다!
+
+마력이 당신의 [@random_body_part_any_singular@|@random_body_part_any_plural@]{을} 찢고 빠져나간다!
+%%%%
+#ko-verified: 0.35.0
+Xom banishment
+
+"네 작은 세상에 너무 안주했구나, 필멸자여!"
+
+좀이 당신을 어비스로 던져 버린다!
+
+좀의 미친 웃음소리가 울리며 세상이 빙빙 도는 것 같다.
+%%%%
+#ko-verified: 0.35.0
+Xom revert own banishment
+
+w:30
+"농담이야!"
+
+"하지만 다시 생각해 보니..."
+
+"아니, 마음이 바뀌었다."
+
+좀이 당신을 비교적 고요한 던전으로 다시 끌어온다.
+%%%%
+#ko-verified: 0.35.0
+Xom revert other banishment
+
+"이리 돌아와!"
+
+"그렇게는 안 되지!"
+
+좀이 당신을 비교적 고요한 던전으로 다시 끌어온다.
+%%%%
+#ko-verified: 0.35.0
+Xom chaos upgrade
+
+좀의 힘이 근처의 무기에 닿는다.
+
+"혼돈의 맛을 보아라, 필멸자여."
+
+좀이 껄껄 웃는다.
+%%%%
+#ko-verified: 0.35.0
+Xom noise
+
+좀이 갑자기 소리를 낸다! @weapon_noise@
+
+w:1
+"왁!"
+
+w:1
+좀이 드럼을 두두두 울린다.
+%%%%
+#ko-verified: 0.35.0
+Xom fake shatter
+
+w:30
+"와장창!"
+
+"혼돈의 힘이 모든 것을 무너뜨리게 하라!"
+
+좀이 대지의 모양을 바꾼다.
+
+w:1
+좀이 던전의 벽들에게 모든 것을 소멸시키는 위대한 진리를 드러낸다!
+%%%%
+#ko-verified: 0.35.0
+Xom blink monsters
+
+"이번엔 저쪽으로!"
+
+"이리 와!"
+
+좀이 이것저것 조금 옮겨 보기로 한다.
+%%%%
+#ko-verified: 0.35.0
+Xom fast forward
+
+좀이 전투를 빨리 감는다.
+
+좀이 더 빠른 전개를 요구한다.
+
+"서둘러!"
+%%%%
+#ko-verified: 0.35.0
+Xom slow motion
+
+좀은 여기 있는 아무도 충분히 느긋하지 않다고 생각한다.
+
+좀이 시간을 매듭지어 비튼다.
+
+"너무 서두르지 마!"
+%%%%
+#ko-verified: 0.35.0
+Xom pause
+
+좀이 이 순간을 음미하려고 모든 것을 멈춘다.
+
+좀이 잠시 시간을 짓밟는다.
+
+w:1
+좀이 바닥의 독주를 위해 관객을 준비시킨다!
+%%%%
+#ko-verified: 0.35.0
+Xom grant word of recall
+
+좀은 이 초라한 파티에 손님이 더 필요하다고 생각한다.
+
+좀이 몹시 걱정스러운 초대장을 보낸다.
+%%%%
+#ko-verified: 0.35.0
+Xom grant voiceless word of recall
+
+좀이 극적인 대사를 요구한다!
+
+좀이 목소리 없는 자에게 끔찍한 목소리를 내린다.
+%%%%
+#ko-verified: 0.35.0
+Xom potion effect
+
+"나아가 파괴하라!"
+
+"나아가 대혼란을 일으켜라, 필멸자여!"
+
+좀이 당신에게 작은 호의를 베푼다.
+
+좀이 당신에게 미소 짓는다.
+%%%%
+#ko-verified: 0.35.0
+Xom cleaving
+
+@Xom potion effect@
+%%%%
+#ko-verified: 0.35.0
+Xom reaching
+
+"아주, 아주 길어지면 좋은 점을 생각해 본 적 있니?"
+
+"아니, 아니, 그건 너무 짧아."
+
+"얼마나 늘어나는지 보자꾸나!"
+
+좀이 당신의 신체 설계도에 간섭한다.
+
+{{if you.has_bones() then
+    return "좀이 당신의 뼈를 재배치한다."
+else
+    return "좀이 당신에게 있는 줄도 몰랐던 해부학적 구조를 재배치한다."
+end
+}}
+
+w:2
+"최상의 성능이란 이런 거다, 필멸자여."
+%%%%
+#ko-verified: 0.35.0
+Xom divination
+
+"내가 보는 것을 보아라, 내 아이야!"
+
+좀이 당신에게 통찰을 내린다.
+
+좀이 히죽거린다.
+%%%%
+#ko-verified: 0.35.0
+Xom spell effect
+
+좀의 힘이 당신을 관통하여 흐른다!
+
+좀이 잠시 현실을 가지고 논다.
+
+좀이 크게 웃음을 터뜨린다.
+%%%%
+#ko-verified: 0.35.0
+Xom cloud trail
+
+"나아가 실내 장식을 바꿔라, 내 아이야!"
+
+"이곳엔 분위기가 좀 더 필요해."
+%%%%
+#ko-verified: 0.35.0
+Xom good monster polymorph
+
+"이게 더 나을지도!"
+
+"흠-디-흠-디-흠..."
+
+좀의 힘이 당신 주변에 닿는다.
+
+좀의 다정한 아저씨 같은 웃음소리가 들린다.
+%%%%
+#ko-verified: 0.35.0
+Xom bad monster polymorph
+
+@Xom good monster polymorph@
+%%%%
+#ko-verified: 0.35.0
+Xom wave of despair
+
+좀이 순식간에 공포 이야기 한 편을 들려준다.
+
+w:2
+좀이 여러 던전 문명이 무너지던 때를 즐겁게 회상한다.
+%%%%
+#ko-verified: 0.35.0
+Xom shifts sight and space
+
+w:30
+좀이 시공간을 접어 눈부신 종이접기 [야크|야크|쿼카|쿼카|오리]{을} 만든다!
+
+좀이 이 근방의 공간 다양체를 이글거리는 백열광으로 채운다!
+
+좀이 양자 필라멘트 요요 묘기로 모두를 현혹한다!
+
+좀이 반짝이는 중력 전단을 찢어 연다!
+
+w:5
+좀의 왜곡의 손이 뻗어 나온다!
+%%%%
+#ko-verified: 0.35.0
+Xom chaos vex
+
+좀이 유혈의 팡파르를 울리라고 외친다!
+
+좀이 당신의 적들에게 순수한 혼돈을 불어넣는다!
+
+좀이 황홀한 죽음의 춤을 부추긴다!
+%%%%
+#ko-verified: 0.35.0
+Xom good mutations
+
+"약간 손을 봐야겠구나, 필멸자여!"
+
+"네 하찮은 몸을 바꿔 주마."
+
+좀의 힘이 잠시 당신에게 닿는다.
+
+좀의 미친 낄낄거림이 들린다.
+
+[@rainbow_colour@|@misc_colour@] 빛이 솟구치며 좀이 당신을 다시 만든다.
+%%%%
+#ko-verified: 0.35.0
+Xom random mutations
+
+"약간 개선을 해야겠구나, 필멸자여!"
+
+"네 몸을 바꿔 주마."
+
+좀의 힘이 잠시 당신을 스친다.
+
+좀의 다정한 아저씨 같은 웃음소리가 들린다.
+
+[@rainbow_colour@|@misc_colour@] 빛이 번쩍이며 좀이 당신을 다시 만든다.
+%%%%
+#ko-verified: 0.35.0
+Xom divine lightning
+
+신성한 번개가 주변을 가득 채운다!
+
+좀이 번개 줄기를 내던진다!
+
+"준비, 조준, 발사!"
+%%%%
+#ko-verified: 0.35.0
+Xom snakes to sticks
+
+좀이 당신 주위의 것들을 변신시킨다.
+
+"이 모습이 더 좋군."
+
+"이 꿈틀거리는 것들은 원래 마음에 안 들었어."
+
+좀이 당신 주변을 건드린다.
+
+@Xom good monster polymorph@
+%%%%
+#ko-verified: 0.35.0
+Xom lights up webs
+
+좀이 이 근방 거미들의 예술 작품을 [신나게|즐겁게] 망가뜨린다.
+
+좀의 빛이 당신 주변을 [스친다|휩쓴다].
+
+w:1
+@Xom fake destruction@
+%%%%
+#ko-verified: 0.35.0
+Xom destruction
+
+"불타라, 불타라!"
+
+"콰광!"
+
+좀이 강력한 폭발을 불러일으킨다.
+
+좀이 파멸을 비처럼 쏟아붓는다!
+
+w:5
+좀이 격렬하게 재채기를 한다.
+
+@Xom fake destruction@
+%%%%
+#ko-verified: 0.35.0
+Xom fake destruction
+
+"내 힘을 느껴라!"
+
+좀이 파괴적인 힘을 시연해 보인다.
+
+w:1
+"지옥불로 끝내라!"
+%%%%
+#ko-verified: 0.35.0
+Xom force lance fleet
+
+좀이 역장 대대를 떨어뜨린다!
+
+좀이 역장 기병대를 부른다!
+
+좀이 역장 불꽃놀이를 터뜨린다!
+
+w:1
+좀이 화염 수레 한 대 분량의 일제 사격을 퍼붓는다!
+
+w:1
+좀이 극적인 파이프 오르간 화음을 실체화한다!
+%%%%
+#ko-verified: 0.35.0
+Xom accidental homicide
+
+"이런, 그럴 생각은 아니었는데!"
+%%%%
+#ko-verified: 0.35.0
+Xom weird death
+
+"어떻게 된 거지? 이상하네."
+%%%%
+#ko-verified: 0.35.0
+Xom resurrection
+
+"네 몸을 고쳐 주마."
+
+좀이 죽음을 속여 당신을 내버려 두게 만든다.
+
+좀의 미친 웃음소리에 죽음이 겁을 먹고 달아난다.
+
+좀의 힘이 당신을 되살린다.
+
+좀이 당신을 다시 살려 낸다.
+
+좀이 당신에게 미소 짓는다.
+
+"장난감아, 아직 죽으면 안 돼!"
+
+좀이 모든 것이 @mono_colour@{으로} 변하기 전에 당신을 구해 낸다.
+
+w:1
+"한 번 더 [살아 봐|해 봐|가 봐]."
+%%%%
+#ko-verified: 0.35.0
+Xom repel stairs
+
+좀이 풍경을 바꾼다.
+
+좀이 근처의 @staircase@{을} 쿡 찌른다.
+
+좀이 근처의 @staircase@{을} 민다.
+
+좀이 근처의 @staircase@{을} 잡아당긴다.
+
+"잡았다, 이제 네가 술래야!"
+
+좀이 당신 주변의 던전을 바꾼다.
+%%%%
+#ko-verified: 0.35.0
+Xom good enchant monster
+
+@Xom good monster polymorph@
+%%%%
+#ko-verified: 0.35.0
+Xom bad enchant monster
+
+@Xom good enchant monster@
+%%%%
+#ko-verified: 0.35.0
+Xom good hyper enchant monster
+
+"진정한 [영웅|챔피언]의 탄생을 목격하라!"
+
+좀이 전투에서 위대한 영광을 요구한다!
+
+좀의 힘이 아주 잠깐 당신 주변에 닿는다.
+
+좀의 다정한 아저씨 같은 낄낄거림이 들린다.
+%%%%
+#ko-verified: 0.35.0
+Xom mass charm
+
+좀이 혼돈의 성전을 준비한다!
+
+좀이 꼭두각시 줄을 여러 가닥 움켜쥔다.
+
+"친구가 더 필요하니, 내 아이야?"
+
+w:5
+좀이 @_trout_species_@ 송어를 주겠다며 근처의 적들을 매수한다.
+
+w:5
+좀의 손이 이곳에 있는 정신들을 쿡 찌른다.
+%%%%
+#ko-verified: 0.35.0
+Xom stealth player
+
+좀이 대놓고 당신에게 쉿 한다.
+
+좀이 속삭인다: 쉬잇!
+%%%%
+#ko-verified: 0.35.0
+Xom cloud
+
+"이 근처 날씨가 좀 너무 지루했지."
+
+좀이 카즐랄에게 분위기를 좀 띄워 달라고 부탁한다.
+
+"일기 예보: 대체로 흐림."
+%%%%
+#ko-verified: 0.35.0
+Xom life saving general
+
+"뭐? 잠깐, 안 돼!"
+
+"이봐, 이제 막 재밌어지려던 참이었는데!"
+
+"안 돼애애애, 내 @_xom_plaything_@!"
+
+"여기서는 안 돼, 지금은 안 돼."
+
+"한 번만 더 해 보자."
+
+좀이 너그러운 기분이다.
+%%%%
+#ko-verified: 0.35.0
+Xom life saving actor
+
+w:20
+@Xom life saving general@
+
+"이봐, 그건 내 @_xom_plaything_@{이}야!"
+
+"오, 그렇게는 안 되지!"
+
+"그건 내 @_xom_plaything_@{이}야, 네 건 네가 구해!"
+
+"내 @_xom_plaything_@{을} 내버려 둬!"
+%%%%
+#ko-verified: 0.35.0
+Xom boring death
+
+좀이 크게 하품한다!
+
+"살아서도 지루하더니, 죽어서도 지루하군..."
+
+"뭐!? 이게 끝이야?"
+
+"이제 새 장난감이 필요하겠군."
+
+"응? 내가 뭘 놓쳤나?"
+
+"올 때가 됐지."
+
+"이 장난감은 고장 났어."
+
+"누구 눈 하나 빠지기 전까지는 다 재밌는 놀이지."
+
+w:1
+"누구 눈 하나는 빠져야 재밌는 놀이지."
+%%%%
+#ko-verified: 0.35.0
+Xom laughter
+
+좀이 크게 웃음을 터뜨린다!
+
+좀이 우렁차게 웃는다!
+
+좀은 이게 너무 웃기다고 생각한다!
+
+좀이 몹시 즐거워한다!
+
+좀이 미친 듯이 낄낄댄다!
+
+좀이 킥킥거린다!
+
+좀이 고약하게 웃는다!
+
+좀이 배꼽을 잡고 웃는다!
+
+좀이 웃음을 터뜨린다!
+
+좀이 미친 듯이 킥킥댄다!
+
+좀이 키득거린다!
+
+좀이 호탕하게 껄껄 웃는다!
+
+좀이 낄낄 웃는다!
+%%%%
+#ko-verified: 0.35.0
+_xom_plaything_
+
+{{
+if you.piety_rank() > 4 then
+    return "곰 인형"
+elseif you.piety_rank() > 2 then
+    return "장난감"
+else
+    return "노리개"
+end
+}}
+%%%%
+#ko-verified: 0.35.0
+Xom duel
+
+w:50
+좀이 전투에서 실력을 증명해 보라고 당신을 초대한다! (아니면 도망쳐도 된다. 그것도 괜찮다.)
+
+좀이 당신을 마법의 축제로 보낸다.
+
+좀이 당신에게 소개팅을 주선한다.
+
+좀이 당신을 멋진 다과회에 초대한다.
+
+"이거 재밌겠는걸."
+
+"너의 신을 즐겁게 하라!"
+
+"단 하나만 나갈 수 있다!"
+
+"춤춰라, 장난감들아, 춤춰라!"
+%%%%
+#ko-verified: 0.35.0
+Xom arena win
+
+w:30
+좀이 당신에게 승리의 관을 씌워 준다!
+
+좀이 당신에게 그럭저럭 재미있었다는 관을 씌워 준다.
+
+좀이 당신에게 최소한 봐줄 만했다는 관을 씌워 준다.
+
+당신 머리 위에 조그만 종이 왕관이 나타난다.
+
+좀은 당분간 충분히 놀았다고 생각한다.
+
+"봤지? 새 친구 사귀는 건 쉬워."
+
+좀이 당신을 원래 있던 곳으로 되돌려 놓는다.
+
+좀이 당신이 방을 더 망가뜨리기 전에 밖으로 안내한다.
+
+좀이 찬성의 환호성을 지른다!
+%%%%
+#ko-verified: 0.35.0
+Xom floor lock
+
+"이건 너를 지키기 위해서야."
+
+"장난감이 멋대로 돌아다니면 안 되지."
+
+좀이 멸종 위기종을 보호하기로 한다.
+
+"내가 제일 아끼는 장난감이 계단에서 굴러떨어지게 둘 순 없지!"
+
+w:5
+"계단에서 춤추는 건 건강에 해로워."
+%%%%
+#ko-verified: 0.35.0
+Xom congratulations
+
+"잘했다, 필멸자여."
+
+좀이 친절하게 문을 다시 열어 준다.
+
+"그 열쇠를 어디다 뒀더라...."
+
+"자유로워져라, 내 장난감아!"
+
+좀이 당신을 가둔 것을 다시 생각한다.
+%%%%
+#ko-verified: 0.35.0
+Xom sneaky congratulations
+
+"정말 영리한 장난감이구나!"
+
+"오, 그 생각을 했어야 했는데."
+%%%%
+#ko-verified: 0.35.0
+Xom floor lock rescue
+
+"거기서 외로워 보이길래 친구를 좀 데려왔다."
+
+좀이 당신에게 말동무를 옮겨다 준다.
+
+"내내 구석에 숨어 있는 건 건강에 좋지 않아."
+%%%%
+#ko-verified: 0.35.0
+Xom knowledge
+
+잠깐 동안 지식이 밀려드는 것을 느낀다.
+
+"다양성을 추구하라, 내 아이야."
+
+"대신 이걸 해 볼 생각은 해 봤니?"
+
+좀이 당신의 머릿속에 지식을 꽉꽉 채워 넣는다.
+
+"이제 수업을 시작하겠다."
+
+좀이 한순간에 한 해 분량의 경험을 당신에게 쏟아붓는다.
+
+좀의 끝없는 지혜(?)가 당신에게 살짝 닿는 것을 느낀다.
+%%%%
+#ko-verified: 0.35.0
+Xom eisegesis
+
+좀이 당신에게 미칠 듯한 비밀을 가르쳐 준다.
+
+압도적인 깨달음이 당신을 사로잡는다.
+
+"새 재주가 필요하겠구나."
+
+좀의 힘이 당신의 정신을 스치자 머리가 핑 돈다.
+
+"마음을 열어라, 내 아이야."
+
+좀이 당신에게 혼돈에 대한 통찰을 내린다.
+%%%%
+#ko-verified: 0.35.0
+Xom guardian revive
+
+"다시는 그런 일이 없도록 해라."
+
+"그렇게 멋대로 돌아다니지 마."
+
+좀이 못마땅해하며 얼굴을 찌푸리는 것이 느껴진다.
+
+w:20
+"오, 안 돼, @guardian_name@{은} 안 돼!"
+
+"너희 필멸자들은 정말 연약하구나."
+
+"우스꽝스럽게 죽었기를 바란다!"
+
+"이제 속편이다!"
+
+w:50
+"네 의무는 아직 끝나지 않았다."
+
+"이런 일은 일어나면 안 됐는데."
+
+"나를 좀 더 즐겁게 해라."
+
+"너의 신의 명령을 따르라, @guardian_name@."
+%%%%
+#ko-verified: 0.35.0
+Xom spellstride
+
+좀이 당신의 발을 @beam_type@{으로} 강화한다.
+
+w:5
+"손으로 주문을 쓰는 건 지루하지. 이제 더 잘할 수 있다, 내 아이야."
+
+"발걸음으로 파괴를 풀어놓아라!"
+
+"@beam_type@의 길을 내어라, 내 장난감아!"
+%%%%
+#ko-verified: 0.35.0
+Xom mannequin
+
+"멋진 공연을 보여 다오, 내 장난감아!"
+
+"새 장면의 막이 오른다."
+
+"이 세계가 본 적 없는 가장 강력한 군대를 보여 주어라!"
+
+"막을 수 있는 밀물처럼 이 세계를 휩쓸어라!"
+
+"적들을 몰아내고 반짝이는 물건을 빼앗아라!"
+
+좀이 당신을 단풍나무 장군으로 진급시킨다.
+
+좀이 당신에게 군대의 지휘권을 준다. (조립은 직접 해야 한다.)
+%%%%
+#ko-verified: 0.35.0
+Xom mannequin gift
+
+좀이 당신을 도울 (나무) 하인들을 보낸다!
+
+좀이 당신에게 군대를 선물한다! (말하자면 그렇다는 거다....)
+
+"자, 대역 배우를 몇 명 더 주마."
+
+좀의 장난감 상자에서 물건들이 굴러떨어진다.
+
+"이 녀석은 강력 추천을 받았지!"
+
+w:5
+"분발하지 않으면 이 녀석이 널 대신할지도 몰라!"
+%%%%
+#ko-verified: 0.35.0
+Xom battleshape
+
+좀이 혼돈을 빚어 물리적인 형체로 만든다.
+
+좀이 당신에게 애완 정육면체를 빌려준다.
+
+"기하학 수업 시간이다."
+
+"외로워 보이는구나. 이걸 받아라."
+
+w:5
+"무게 없는 동반자 십이면체를 즐기거라."
+%%%%
+#ko-verified: 0.35.0
+Xom protean
+
+좀이 당신에게 지나친 유전적 잠재력을 내린다.
+
+"네 장기는 좀 더 다양해질 필요가 있어."
+%%%%
+#ko-verified: 0.35.0
+Xom sneaky
+
+좀이 들키지 않는 것의 중요성을 가르쳐 준다.
+
+"숨바꼭질 하자."
+
+"아무도 술통은 의심하지 않지."
+
+"그들은 네가 오는 걸 절대 못 볼 거다."
+%%%%
+#ko-verified: 0.35.0
+Xom mirrors
+
+"어느 것을 고를까요, 알아맞혀 보세요...."
+
+"어느 것이 진짜고 어느 것이 환영일까?"
+
+"지각력을 시험해 보아라, 내 아이야!"
+%%%%
+#ko-verified: 0.35.0
+Xom make traps
+
+좀이 당신의 환경에 약간의 자극을 더한다.
+
+좀이 함정이 있음을 드러낸다!
+
+좀이 당신을 위한 장애물 코스를 만든다.
+
+"조심해! 여긴 위험하다고!"
+
+w:2
+좀이 지뢰밭 카드를 뽑는다.
+%%%%
+#ko-verified: 0.35.0
+recite_closure
+
+"아멘!"
+
+"진께 영광을!"
+
+"그리하여 그렇게 기록되었노라."
+
+"진께서 그리 말씀하셨노라."
+
+"모두에게 순결이 함께하기를."
+
+"피로 쓰이고, 너의 죽음으로 봉인되었노라."
+
+"진의 입에서, 진의 손으로."
+
+w:5
+"영원히 그러하리라."
+
+w:3
+"불 속에서! 고통 속에서!"
+%%%%
+#ko-verified: 0.35.0
+Ignis elemental wrath
+
+"공격하라, 나의 마지막 충직한 종들아!"
+
+이그니스가 분노로 울부짖으며 불타는 격노를 쏟아붓는다!
+
+이그니스가 너를 없애려고 불의 정령들을 불러낸다!
+
+"불타라! 아무것도 남지 않을 때까지 불타라!"
+
+"이들이 너에게 마땅한 벌을 내리는 법을 알리라!"
+
+"배신자! 배교자! 소멸하라!"
+
+w:5
+"천 개의 불로 도시들을 불태웠지만, 너에게는 이것으로 충분하다!"
+
+w:5
+"나의 손, 나의 이빨, 나의 불타는 눈물. 이들은 결코 나를 배신하지 않으리라!"
+%%%%
+#ko-verified: 0.35.0
+Makhleb executioner chatter
+
+w:40
+"죽여라. 죽여라. 죽여라!"
+
+"더. 더. 더!"
+
+"하나 더! 또 하나! 또 하나!"
+
+"모조리. 도륙해라!"
+
+w:5
+"모든 것은 죽어 마땅하다!"
+%%%%
+#ko-verified: 0.35.0
+Ashenzari welcome
+
+아셴자리가 말한다: 나의 시야를 나누어 가지라. 나의 저주를 나누어 가지라.
+%%%%
+#ko-verified: 0.35.0
+Beogh penance
+
+베오그가 말한다: 오크 형제들을 배신하지 말라!
+%%%%
+#ko-verified: 0.35.0
+Beogh welcome
+
+베오그가 말한다: 오크가 된다는 것이 무엇인지 세상에 보여 주어라!
+%%%%
+#ko-verified: 0.35.0
+Beogh apostle challenge
+
+도전자가 너와 싸우고자 찾아왔으니 조심하라. 나에 대한 헌신을 증명하라! 나의 모든 자녀를 하나의 깃발 아래 모으라!
+
+구도자여, 이제 전투에서 네 기개를 시험할 때가 왔다. 네가 오크임을 증명하라! 너의 진정한 백성과 하나가 되어라!
+
+용기를 끝까지 단단히 동여매고 도전에 맞서라. 살아남기 위해 싸워라! 위대한 전쟁에서 모두가 오크가 되리라!
+%%%%
+#ko-verified: 0.35.0
+Cheibriados penance
+
+체이브리아도스가 말한다: 그렇게 서두르지 마라!
+%%%%
+#ko-verified: 0.35.0
+Cheibriados welcome
+
+체이브리아도스가 말한다: 느긋하게 하거라.
+%%%%
+#ko-verified: 0.35.0
+Cheibriados death
+
+체이브리아도스는 죽음의 고요함을 높이 산다.
+%%%%
+#ko-verified: 0.35.0
+Dithmenos welcome
+
+디스메노스가 말한다: 어두운 곳을 걸어라.
+%%%%
+#ko-verified: 0.35.0
+Elyvilon penance
+
+엘리빌론이 말한다: 돌봄에 좀 더 성실하라.
+%%%%
+#ko-verified: 0.35.0
+Elyvilon welcome
+
+엘리빌론이 말한다: 나아가 약한 자를 도우라!
+%%%%
+#ko-verified: 0.35.0
+Fedhas penance
+
+페다스가 당신이 자연을 침범하는 것에 항의한다.
+%%%%
+#ko-verified: 0.35.0
+Fedhas welcome
+
+페다스가 말한다: 삶과 죽음을 퍼뜨려라.
+%%%%
+#ko-verified: 0.35.0
+Fedhas death
+
+페다스는 생태계에 대한 당신의 기여에 감사한다.
+%%%%
+#ko-verified: 0.35.0
+Gozag welcome
+
+고자그가 말한다: 탐욕은 선이다.
+%%%%
+#ko-verified: 0.35.0
+Hepliaklqana welcome
+
+헤플리아클카나가 말한다: 너의 과거가 너의 현재가 되리라!
+%%%%
+#ko-verified: 0.35.0
+Hepliaklqana death
+
+헤플리아클카나가 당신을 조상들 곁으로 데려간다.
+%%%%
+#ko-verified: 0.35.0
+Ignis welcome
+
+이그니스의 불꽃이 당신을 부드럽게 데운다.
+%%%%
+#ko-verified: 0.35.0
+Ignis death
+
+이그니스가 꺼지며 죽음 속에서 당신과 함께한다.
+%%%%
+#ko-verified: 0.35.0
+Jiyva welcome
+
+슬라임 신께 슬라임을!
+
+w:1
+새로운 살이여, 영원하라!
+%%%%
+#ko-verified: 0.35.0
+Jiyva death corpse
+
+지바가 당신의 유해를 소화하라고 젤리를 보낸다.
+%%%%
+#ko-verified: 0.35.0
+Jiyva death corpse undead
+
+@Jiyva death corpse@
+%%%%
+#ko-verified: 0.35.0
+Jiyva death corpse nonliving
+
+지바가 당신의 장비를 소화하라고 젤리를 보낸다.
+%%%%
+#ko-verified: 0.35.0
+Kikubaaqudgha welcome
+
+키쿠바쿠드하가 말한다: 끝없는 파멸과 절망을 퍼뜨려라!
+%%%%
+#ko-verified: 0.35.0
+Kikubaaqudgha death
+
+키쿠바쿠드하가 쉰 목소리로 말한다: 너는 나를 실망시켰다! 어서 오라... 죽음이여!
+%%%%
+#ko-verified: 0.35.0
+Kikubaaqudgha death corpse undead
+
+키쿠바쿠드하가 쉰 목소리로 말한다: 너는 나를 실망시켰다! 어서 오라... 망각이여!
+%%%%
+#ko-verified: 0.35.0
+Kikubaaqudgha death corpse nonliving
+
+@Kikubaaqudgha death corpse undead@
+%%%%
+#ko-verified: 0.35.0
+Kikubaaqudgha death undead
+
+@Kikubaaqudgha death corpse undead@
+%%%%
+#ko-verified: 0.35.0
+Kikubaaqudgha death nonliving
+
+@Kikubaaqudgha death corpse undead@
+%%%%
+#ko-verified: 0.35.0
+Lugonu welcome
+
+루고누가 말한다: 학살과 타락을 퍼뜨려라!
+%%%%
+#ko-verified: 0.35.0
+Lugonu newgame
+
+루고누가 말한다: 어비스를 떠나 타락을 퍼뜨려라, 나의 종이여!
+<lightgrey>(<w>a</w>: 능력 메뉴로 어비스를 빠져나갈 수 있다)</lightgrey>
+%%%%
+#ko-verified: 0.35.0
+Makhleb welcome
+
+마클렙에게 피와 영혼을!
+%%%%
+#ko-verified: 0.35.0
+Nemelex Xobeh welcome
+
+네멜렉스 조베가 말한다: 모든 것은 카드에 달렸다!
+%%%%
+#ko-verified: 0.35.0
+Okawaru penance
+
+오카와루가 말한다: 전투에서 명예를 되찾아라!
+%%%%
+#ko-verified: 0.35.0
+Okawaru welcome
+
+오카와루가 말한다: 전투에서 나에게 영광을 바쳐라!
+%%%%
+#ko-verified: 0.35.0
+Pakellas penance
+
+파켈라스가 말한다: 그 방법은 여기서 통하지 않는군.
+
+파켈라스가 말한다: 지금까지의 결과는 실망스럽다.
+
+파켈라스가 말한다: 이대로라면 실험을 중단해야 할지도 모르겠군.
+
+파켈라스가 말한다: 진보의 길을 막지 마라!
+%%%%
+#ko-verified: 0.35.0
+Pakellas welcome
+
+파켈라스가 말한다: 실험을 계속할 시간이다.
+
+파켈라스가 말한다: 실험 대상을 더 찾을 시간이다.
+
+파켈라스가 말한다: 장치를 더 시험해 볼 준비가 됐나?
+
+파켈라스가 말한다: 아주 흥미로운 결과가 나오고 있군.
+
+파켈라스가 말한다: 다음엔 어떤 해법을 내놓을 거지?
+
+파켈라스가 말한다: 진보하든가, 소멸하든가!
+
+w:5
+파켈라스가 말한다: 신에게 신 놀이를 하지 말라고 할 자는 없다!
+
+w:1
+파켈라스가 말한다: 다들 나를 미쳤다고 했지... 어디 두고 보라지!
+%%%%
+#ko-verified: 0.35.0
+Pakellas death
+
+파켈라스가 말한다: 처음부터 다시!
+
+파켈라스가 말한다: 요즘은 쓸 만한 조수를 구하기가 너무 힘들군!
+
+파켈라스가 말한다: 새 조수를 찾을 때가 됐군...
+
+파켈라스가 말한다: 가능한 방법이 하나 더 제외되었군.
+
+파켈라스가 말한다: 다음 실험을 시작할 시간이다...
+%%%%
+#ko-verified: 0.35.0
+Qazlal penance
+
+카즐랄이 우레같이 외친다: 자연의 질서에 간섭하지 마라!
+%%%%
+#ko-verified: 0.35.0
+Qazlal welcome
+
+카즐랄이 말한다: 자연의 힘이 모든 것을 무너뜨리게 하라!
+%%%%
+#ko-verified: 0.35.0
+Ru welcome
+
+루가 말한다: 거짓된 육신을 잘라 내라!
+%%%%
+#ko-verified: 0.35.0
+Ru death
+
+루는 당신의 궁극적인 희생을 존중한다.
+%%%%
+#ko-verified: 0.35.0
+Sif Muna penance
+
+시프 무나가 말한다: 더 많은 지식과 지혜를 구하라.
+%%%%
+#ko-verified: 0.35.0
+Sif Muna welcome
+
+시프 무나가 속삭인다: 나는 많은 비밀을 알고 있다...
+%%%%
+#ko-verified: 0.35.0
+the Shining One penance
+
+빛나는 자가 말한다: 순교하면 죄가 씻길지도 모른다!
+%%%%
+#ko-verified: 0.35.0
+the Shining One welcome
+
+빛나는 자가 말한다: 빛의 군대를 승리로 이끌어라!
+%%%%
+#ko-verified: 0.35.0
+Trog penance
+
+트로그가 분노한다: 모조리 죽여라!
+%%%%
+#ko-verified: 0.35.0
+Trog welcome
+
+트로그가 말한다: 모조리 죽여라!
+%%%%
+#ko-verified: 0.35.0
+Uskayaw welcome
+
+우스카야우가 말한다: 리듬에 몸을 맡겨라!
+%%%%
+#ko-verified: 0.35.0
+Uskayaw death corpse
+
+당신의 몸이 리듬에 완벽히 맞춰 쓰러진다.
+%%%%
+#ko-verified: 0.35.0
+Uskayaw death corpse undead
+
+@Uskayaw death corpse@
+%%%%
+#ko-verified: 0.35.0
+Uskayaw death corpse nonliving
+
+@Uskayaw death corpse@
+%%%%
+#ko-verified: 0.35.0
+Vehumet welcome
+
+베후멧이 말한다: 지옥불로 끝내라!
+%%%%
+#ko-verified: 0.35.0
+Wu Jian welcome
+
+의회가 말한다: 지혜와 전투의 길을 따르라!
+%%%%
+#ko-verified: 0.35.0
+Xom newgame
+
+좀이 말한다: 새 장난감이다!
+%%%%
+#ko-verified: 0.35.0
+Xom welcome
+
+좀이 킥킥거린다.
+
+좀이 키득거린다.
+
+w:3
+@_xom_welcome_rare_@
+%%%%
+#ko-verified: 0.35.0
+_xom_welcome_rare_
+
+좀이 말한다: 지켜보고 있다, 내 @_xom_child_@ 아이야.
+
+좀이 @_trout_species_@ 송어로 당신의 뺨을 철썩 때린다!
+%%%%
+#ko-verified: 0.35.0
+_xom_child_
+
+잘못 태어난
+
+천덕꾸러기
+
+못생긴
+
+빨간 머리 의붓
+
+어리석은
+
+쓸모없는
+
+방탕한
+
+미친
+
+말썽꾸러기
+%%%%
+#ko-verified: 0.35.0
+_trout_species_
+
+무지개
+
+넓적머리
+
+컷스로트
+
+황소
+
+은빛
+
+w:3
+@_trout_species_rare_@
+%%%%
+#ko-verified: 0.35.0
+_trout_species_rare_
+
+복잡한
+
+다각형
+
+허수
+
+역
+
+있을 법하지 않은
+
+쓰던
+
+중고
+
+금지된
+
+도전적인
+
+맛있는
+
+곰팡이 핀
+
+가짜
+
+촉촉한
+
+w:2
+킬고어
+%%%%
+#ko-verified: 0.35.0
+Yredelemnul penance
+
+이레델렘눌이 말한다: 죽음 앞에서는 모두가 평등하다! 성스러운 순교 따윈 아무 의미도 없다!
+%%%%
+#ko-verified: 0.35.0
+Yredelemnul welcome
+
+이레델렘눌이 말한다: 검은 횃불을 들어라! 잠든 망자를 깨워라!
+%%%%
+#ko-verified: 0.35.0
+Yredelemnul death corpse
+
+당신의 몸이 생각 없는 좀비가 되어 되살아난다.
+%%%%
+#ko-verified: 0.35.0
+Yredelemnul death corpse undead
+
+당신은 언데드 수확의 군단에 합류한다.
+%%%%
+#ko-verified: 0.35.0
+Yredelemnul death corpse nonliving
+
+당신의 몸이 그림자 불꽃에 휩싸여 사라진다.
+%%%%
+#ko-verified: 0.35.0
+Yredelemnul death undead
+
+@Yredelemnul death corpse undead@
+%%%%
+#ko-verified: 0.35.0
+Zin penance
+
+진이 율법을 따르지 않은 당신을 꾸짖는다.
+
+진이 @_important_subject_@의 중요성을 엄하게 설명한다.
+%%%%
+#ko-verified: 0.35.0
+Zin welcome
+
+진이 말한다: 빛을 퍼뜨려라, 내 아이야.
+%%%%
+#ko-verified: 0.35.0
+Zot death
+
+조트가 당신을 찾아냈다!
+
+조트가 당신을 없앤다!
+
+조트가 당신을 존재에서 도려낸다.
+
+조트가 단 한순간 당신에게 닿자, 당신은 존재하기를 멈춘다.
+
+w:5
+조트의 촉수가 당신 안에서 터져 나온다!
+
+w:3
+조트의 의지가 당신이 없는 새로운 현실을 벼려 낸다.
+
+w:3
+조트가 당신을 촛불처럼 꺼 버린다.
+
+w:3
+조트의 힘이 당신을 사로잡고, 당신은 어두운 안개로 흩어진다.
+%%%%

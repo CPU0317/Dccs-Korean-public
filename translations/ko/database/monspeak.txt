@@ -2162,7 +2162,7 @@ VISUAL:@The_monster@{이} 베오그의 신전을 @_blorkula_colour_@{으로} 칠
 
 @The_monster@{이} 말한다. "문제는, 넌 모든 걸 흑백으로만 본다는 거야."
 
-@The_monster@{이} 중얼거린다. "왜 갑자기 전부 @_blorkula_colour_@이지?"
+@The_monster@{이} 중얼거린다. "왜 갑자기 온통 @_blorkula_colour_@ 천지야?"
 
 @The_monster@{이} 말한다. "이제 세상은 회색이 아니야! 위대한 깨달음을 얻은 뒤로는!"
 %%%%
@@ -3852,7 +3852,7 @@ w:50
 
 @The_monster@{이} 말한다. "지옥불로 끝내라고? 왜 지옥불 주문은 하나뿐이야?"
 
-@The_monster@{이} 말한다. "베후메트는 질색이야."
+@The_monster@{이} 말한다. "베후멧은 질색이야."
 
 @The_monster@{이} 말한다. "지옥불은 질색이야."
 
@@ -8575,7 +8575,7 @@ _good_god_
 
 진
 
-샤이닝 원
+빛나는 자
 
 엘리빌론
 %%%%
@@ -9205,7 +9205,7 @@ friendly bfb orc
 #ko-verified: 0.35.0
 cherub
 
-@The_monster@{이} 4성부 화음으로 샤이닝 원을 찬양하는 노래를 부른다.
+@The_monster@{이} 4성부 화음으로 빛나는 자를 찬양하는 노래를 부른다.
 
 @The_monster_possessive@ 사자 머리가 포효한다!
 
@@ -9347,7 +9347,7 @@ w:80
 
 루고누의 배척
 
-진과 샤이닝 원의 동맹
+진과 빛나는 자의 동맹
 
 진과 엘리빌론의 동맹
 
