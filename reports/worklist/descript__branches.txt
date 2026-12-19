@@ -1,8 +1,6 @@
 missing	Dungeon
 missing	Temple
 missing	Orcish Mines
-stale	Elven Halls
-stale	Lair
 missing	Swamp
 missing	Shoals
 missing	Snake Pit
@@ -27,7 +25,6 @@ missing	Necropolis
 missing	Ossuary
 missing	Bailey
 missing	Ice Cave
-stale	Volcano
 missing	Gulch
 missing	Wizlab
 missing	Depths

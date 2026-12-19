@@ -1,4 +1,3 @@
-stale	Fighting
 missing	Short Blades
 missing	Long Blades
 missing	Axes
@@ -6,12 +5,7 @@ missing	Maces & Flails
 missing	Polearms
 missing	Staves
 missing	Ranged Weapons
-stale	Throwing
-stale	Armour
-stale	Dodging
 missing	Stealth
-stale	Shields
-stale	Unarmed Combat
 missing	Spellcasting
 missing	Conjurations
 missing	Hexes

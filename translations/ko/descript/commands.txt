@@ -1,328 +1,397 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/descript/commands.txt
 %%%%
+#ko-verified: 0.35.0
 CMD_REST
 
 휴식 및 회복
 %%%%
+#ko-verified: 0.35.0
 CMD_REST verbose
 
-100턴을 소비하여 생명력과 마력을 회복하고, 주변을 살펴본다. 적대적인 대상이
-나타나거나, 체력이 가득 차거나, 함정이나 비밀문을 찾는 등의 일이 발생하면
-휴식을 종료한다.
+체력과 마력이 재생되는 동안 휴식한다. 적대적인 몬스터가 시야에 들어오면 즉시 휴식이 중단된다. 체력과 마력이 모두 가득하면 100턴 동안 기다린다.
 %%%%
+#ko-verified: 0.35.0
 CMD_EXPLORE
 
 현재 층 자동 탐색
 %%%%
+#ko-verified: 0.35.0
 CMD_EXPLORE verbose
 
-현재 캐릭터가 위치한 층에서 가보지 않은 지역을 자동으로 탐사하고, 자동 줍기가
-설정된 아이템을 자동으로 줍는다. 적대적인 대상 혹은 흥미를 끌 만한 물건이
-발견되면 자동 탐색은 종료된다.
+현재 층을 자동으로 탐색하며 가는 길에 아이템을 줍는다. 적대적인 몬스터가 시야에 들어오거나 새로운 아이템 또는 지형을 발견하면 탐색이 멈춘다.
 %%%%
+#ko-verified: 0.35.0
 CMD_INTERLEVEL_TRAVEL
 
-층간 자동 이동
+먼 층으로 이동
 %%%%
+#ko-verified: 0.35.0
 CMD_INTERLEVEL_TRAVEL verbose
 
-다른 층 혹은 다른 던전으로 이동한다. 적대적인 대상을 만나면 자동 이동은
-종료된다.
+고른 층이나 지역으로 자동 이동한다. 몬스터가 시야에 들어오면 이동이 중단된다.
 %%%%
+#ko-verified: 0.35.0
 CMD_USE_ABILITY
 
-신의 권능 혹은 특수능력 발동
+신의 권능, 타고난 능력, 발동 능력 사용
 %%%%
+#ko-verified: 0.35.0
 CMD_SEARCH_STASHES
 
-아이템 및 지형지물 검색
+아이템·지형 검색
 %%%%
+#ko-verified: 0.35.0
 CMD_SEARCH_STASHES verbose
 
-다른 곳에서 발견했던 아이템 혹은 지형지물이 있는 곳을 검색하며, 그곳으로 이동할
-수 있다.
+다른 곳에서 본 아이템이나 지형을 검색하고, 그 위치로 이동할 수 있게 한다.
 %%%%
+#ko-verified: 0.35.0
 CMD_REPLAY_MESSAGES
 
-최근 메시지 일람
+최근 메시지 다시 읽기
 %%%%
+#ko-verified: 0.35.0
 CMD_RESISTS_SCREEN
 
-캐릭터 정보 표시
+캐릭터 개요 표시
 %%%%
+#ko-verified: 0.35.0
 CMD_RESISTS_SCREEN verbose
 
-캐릭터의 저항력, 특수 능력, 장비 등의 정보를 열람한다.
+현재 저항, 능력, 장비, 특성의 개요를 표시한다.
 %%%%
+#ko-verified: 0.35.0
 CMD_DISPLAY_OVERMAP
 
-던전의 구성도 표시
+던전 개요 표시
 %%%%
+#ko-verified: 0.35.0
 CMD_DISPLAY_OVERMAP verbose
 
-지금까지 발견한 서브 던전의 출입구나 상점 등, 주목할만한 곳의 위치를 표시한다.
+지역 입구 위치, 발견한 제단과 상점, 층 메모의 개요를 표시한다.
 %%%%
+#ko-verified: 0.35.0
 CMD_DISPLAY_RELIGION
 
-신앙 정보 표시
+신앙 상태 표시
 %%%%
+#ko-verified: 0.35.0
 CMD_DISPLAY_RELIGION verbose
 
-당신이 믿고 있는 신의 계율과 호불호, 현재 신앙도와 사용할 수 있는 권능 등을
-보여준다.
+신이 좋아하고 싫어하는 것, 계율, 현재 신앙 상태와 신의 권능을 표시한다.
 %%%%
+#ko-verified: 0.35.0
 CMD_DISPLAY_MUTATIONS
 
-돌연변이 정보 표시
+변이 표시
 %%%%
+#ko-verified: 0.35.0
 CMD_DISPLAY_SKILLS
 
 기술 관리
 %%%%
+#ko-verified: 0.35.0
 CMD_DISPLAY_CHARACTER_STATUS
 
-캐릭터의 능력치 표시
+캐릭터 상태 표시
 %%%%
+#ko-verified: 0.35.0
 CMD_DISPLAY_CHARACTER_STATUS verbose
 
-캐릭터에게 걸려있는 각종 주술과, 기타 사항을 확인한다.
+현재 이동 속도, 공격 속도, 은신, 마법 저항, 그리고 지금 걸려 있는 부여 마법이나 상태 효과를 자세히 표시한다.
 %%%%
+#ko-verified: 0.35.0
 CMD_DISPLAY_KNOWN_OBJECTS
 
-발견한 물건들의 목록 표시
+발견한 아이템 종류 목록
 %%%%
+#ko-verified: 0.35.0
 CMD_SAVE_GAME_NOW
 
 저장 후 종료
 %%%%
+#ko-verified: 0.35.0
 CMD_SAVE_GAME_NOW verbose
 
-현재 게임을 저장하고 종료한다. 게임을 재개하면, 저장해둔 파일은 다시 삭제된다.
+나중을 위해 게임을 저장하고 종료한다. 게임을 다시 시작하면 저장 파일은 다시 삭제된다.
 %%%%
+#ko-verified: 0.35.0
 CMD_EDIT_PLAYER_TILE
 
-캐릭터의 외모 변경
+플레이어 타일 변경
 %%%%
+#ko-verified: 0.35.0
 CMD_EDIT_PLAYER_TILE verbose
 
-캐릭터의 외모를 변경한다. 장비나 종족 등을 변화시킬 수 있다.
+플레이어 인형에 표시되는 장비와 종족 타일을 바꿀 수 있다.
 %%%%
+#ko-verified: 0.35.0
 CMD_DISPLAY_COMMANDS
 
-게임과 관련된 도움말
+게임 도움말
 %%%%
+#ko-verified: 0.35.0
 CMD_DISPLAY_COMMANDS verbose
 
-명령어 목록과 옵션, 기타 등등을 열람한다.
+명령어 목록을 표시한다.
 %%%%
+#ko-verified: 0.35.0
 CMD_AUTOFIGHT
 
-가장 가까이에 있는 적을 공격
+가장 가까운 몬스터 공격
 %%%%
+#ko-verified: 0.35.0
 CMD_AUTOFIGHT verbose
 
-가장 가까이에 있는 적 앞으로 이동한 뒤, 현재 장비하고 있는 무기로 공격한다.
+가장 가까운 적대적 몬스터에게 다가가거나, 바로 옆의 몬스터를 현재 무기로 공격한다.
 %%%%
+#ko-verified: 0.35.0
 CMD_AUTOFIGHT_NOMOVE
 
-근처에 있는 적을 공격
+바로 옆의 몬스터 공격
 %%%%
+#ko-verified: 0.35.0
 CMD_AUTOFIGHT_NOMOVE verbose
 
-근처에 있는 적을, 현재 장비하고 있는 무기로 공격한다.
+바로 옆의 몬스터를 현재 무기로 공격한다.
 %%%%
+#ko-verified: 0.35.0
 CMD_WAIT
 
-1턴간 대기
+한 턴 대기
 %%%%
+#ko-verified: 0.35.0
 CMD_WAIT verbose
 
-대기겸 휴식을 취하면서 한턴을 보낸다.
+한 턴 동안 기다리며 쉰다.
 %%%%
+#ko-verified: 0.35.0
 CMD_DISPLAY_INVENTORY
 
-현재 소지품 표시
+소지품 내용 표시
 %%%%
+#ko-verified: 0.35.0
 CMD_DISPLAY_INVENTORY verbose
 
-현재 소지품을 볼 수 있다.
+소지품 내용을 표시한다.
 %%%%
+#ko-verified: 0.35.0
 CMD_CAST_SPELL
 
 주문 시전
 %%%%
+#ko-verified: 0.35.0
 CMD_CAST_SPELL verbose
 
 주문을 시전한다.
 %%%%
+#ko-verified: 0.35.0
 CMD_MEMORISE_SPELL
 
 주문 암기
 %%%%
+#ko-verified: 0.35.0
 CMD_MEMORISE_SPELL verbose
 
-마법책에 적힌 주문을 외운다. 주문의 수준이 높을수록 더 많은 암기력이 필요하다.
+주문 목록에서 고른 주문을 암기한다.
 %%%%
+#ko-verified: 0.35.0
 CMD_DROP
 
-소지품 버리기
+아이템 내려놓기
 %%%%
+#ko-verified: 0.35.0
 CMD_DROP verbose
 
-하나 이상의 소지품을 버린다. 물론 다시 주울 수 있지만, 머리가 조금이라도
-돌아가는 적이라면 당신이 버린 물건을 가만히 보고만 있지는 않을 것이다.
+지금 가진 아이템을 하나 이상 내려놓는다.
 %%%%
+#ko-verified: 0.35.0
 CMD_DISPLAY_MAP
 
-지도 보기
+지도 모드로 전환
 %%%%
+#ko-verified: 0.35.0
 CMD_DISPLAY_MAP verbose
 
-지금까지 탐험한 곳을 둘러본다.
+현재 층의 지도를 표시한다.
 %%%%
+#ko-verified: 0.35.0
 CMD_MAP_GOTO_TARGET
 
-마우스로 이동
+커서 위치로 이동
 %%%%
+#ko-verified: 0.35.0
 CMD_MAP_GOTO_TARGET verbose
 
-마우스 커서가 있는 곳으로 이동한다.
+커서가 있는 위치로 이동을 시작한다.
 %%%%
+#ko-verified: 0.35.0
 CMD_MAP_ADD_WAYPOINT
 
-현재 위치 기록
+경유지 추가
 %%%%
+#ko-verified: 0.35.0
 CMD_MAP_ADD_WAYPOINT verbose
 
-현재 위치를 기록한다. 게임을 중간 저장하는 것이 아니라, 현재 위치를 기억해서
-나중에 편하게 올 수 있는 기능이다.
+현재 위치에 경유지를 설정한다.
 %%%%
+#ko-verified: 0.35.0
 CMD_MAP_EXCLUDE_AREA
 
-이동 금지지역 설정
+이동 금지 구역 설정
 %%%%
+#ko-verified: 0.35.0
 CMD_MAP_EXCLUDE_AREA verbose
 
-이동 금지지역을 설정한다. 해당 지역 ‘만’ 설정하거나, 해당 지역을 볼 수 있는
-곳 전체를 설정하거나, 금지를 해제할 수 있다.
+이동 금지 구역을 만들거나, 반경을 바꾸거나, 없앤다.
 %%%%
+#ko-verified: 0.35.0
 CMD_MAP_CLEAR_EXCLUDES
 
-이동 금지지역 초기화
+이동 금지 구역 모두 해제
 %%%%
+#ko-verified: 0.35.0
 CMD_MAP_CLEAR_EXCLUDES verbose
 
-현재 층계에 설정해놓은 모든 이동 금지지역을 해제한다.
+이 층의 이동 금지 구역을 모두 지운다.
 %%%%
+#ko-verified: 0.35.0
 CMD_MAP_NEXT_LEVEL
 
-아래층 지도 보기
+한 층 아래
 %%%%
+#ko-verified: 0.35.0
 CMD_MAP_NEXT_LEVEL verbose
 
-아래층의 지도를 본다.
+한 층 더 깊은 층을 표시한다.
 %%%%
+#ko-verified: 0.35.0
 CMD_MAP_PREV_LEVEL
 
-위층 지도 보기
+한 층 위
 %%%%
+#ko-verified: 0.35.0
 CMD_MAP_PREV_LEVEL verbose
 
-위층의 지도를 본다.
+한 층 더 얕은 층을 표시한다.
 %%%%
+#ko-verified: 0.35.0
 CMD_MAP_GOTO_LEVEL
 
-자동 여행 설정
+층으로 가기
 %%%%
+#ko-verified: 0.35.0
 CMD_MAP_GOTO_LEVEL verbose
 
-자동으로 원하는 지역과 층계까지 이동한다. 그곳으로 가는 길을 모르거나 이동 중에
-멈춰야 할 일이 있으면, 이동이 종료된다.
+지역과 깊이로 고른 다른 층을 표시한다.
 %%%%
+#ko-verified: 0.35.0
 CMD_MAP_FIND_UPSTAIR
 
-올라가는 계단 탐색
+올라가는 계단 찾기
 %%%%
+#ko-verified: 0.35.0
 CMD_MAP_FIND_UPSTAIR verbose
 
-올라가는 계단을 캐릭터와 가까운 순서대로 표시한다. 발견한 계단만 표시된다.
+올라가는 계단을 차례로 순환한다.
 %%%%
+#ko-verified: 0.35.0
 CMD_MAP_FIND_DOWNSTAIR
 
-내려가는 계단 탐색
+내려가는 계단 찾기
 %%%%
+#ko-verified: 0.35.0
 CMD_MAP_FIND_DOWNSTAIR verbose
 
-내려가는 계단을 캐릭터와 가까운 순서대로 표시한다. 발견한 계단만 표시된다.
+내려가는 계단을 차례로 순환한다.
 %%%%
+#ko-verified: 0.35.0
 CMD_MAP_FIND_YOU
 
-'나 자신' 탐색
+내 위치 찾기
 %%%%
+#ko-verified: 0.35.0
 CMD_MAP_FIND_YOU verbose
 
-캐릭터가 서 있는 곳을 표시한다.
+지도 커서를 현재 위치로 되돌린다.
 %%%%
+#ko-verified: 0.35.0
 CMD_MAP_FIND_PORTAL
 
-상점과 관문 탐색
+상점과 차원문 찾기
 %%%%
+#ko-verified: 0.35.0
 CMD_MAP_FIND_PORTAL verbose
 
-상점과 관문을 캐릭터와 가까운 순서대로 표시한다. 발견한 상점과 관문만 표시된다.
+현재 층의 상점과 차원문을 차례로 순환한다.
 %%%%
+#ko-verified: 0.35.0
 CMD_MAP_FIND_TRAP
 
-함정 탐색
+함정 찾기
 %%%%
+#ko-verified: 0.35.0
 CMD_MAP_FIND_TRAP verbose
 
-함정을 캐릭터와 가까운 순서대로 표시한다. 발견한 함정만 표시된다.
+현재 층의 함정을 차례로 순환한다.
 %%%%
+#ko-verified: 0.35.0
 CMD_MAP_FIND_ALTAR
 
-제단 탐색
+제단 찾기
 %%%%
+#ko-verified: 0.35.0
 CMD_MAP_FIND_ALTAR verbose
 
-제단을 캐릭터와 가까운 순서대로 표시한다. 발견한 제단만 표시된다.
+현재 층의 제단을 차례로 순환한다.
 %%%%
+#ko-verified: 0.35.0
 CMD_MAP_FIND_EXCLUDED
 
-이동 금지지역 탐색
+이동 금지 구역 찾기
 %%%%
+#ko-verified: 0.35.0
 CMD_MAP_FIND_EXCLUDED verbose
 
-이동 금지지역을 캐릭터와 가까운 순서대로 표시한다.
+현재 층의 이동 금지 구역을 차례로 순환한다.
 %%%%
+#ko-verified: 0.35.0
 CMD_MAP_FIND_WAYPOINT
 
-저장한 위치 탐색
+경유지 찾기
 %%%%
+#ko-verified: 0.35.0
 CMD_MAP_FIND_WAYPOINT verbose
 
-현재 층에서 저장한 위치를 캐릭터와 가까운 순서대로 표시한다.
+현재 층의 모든 경유지를 차례로 순환한다.
 %%%%
+#ko-verified: 0.35.0
 CMD_MAP_FIND_STASH
 
-뭐든지 탐색
+보관 지점 찾기
 %%%%
+#ko-verified: 0.35.0
 CMD_MAP_FIND_STASH verbose
 
-바닥과 벽을 제외한 모든 것을 캐릭터와 가까운 순서대로 표시한다.
+현재 층의 모든 보관 지점(아이템이 놓인 곳)을 차례로 순환한다.
 %%%%
+#ko-verified: 0.35.0
 CMD_ZOOM_IN
 
-줌 인
+확대
 %%%%
+#ko-verified: 0.35.0
 CMD_ZOOM_IN verbose
 
-던전 구역 줌 인
+던전 영역을 확대한다.
 %%%%
+#ko-verified: 0.35.0
 CMD_ZOOM_OUT
 
-줌 아웃
+축소
 %%%%
+#ko-verified: 0.35.0
 CMD_ZOOM_OUT verbose
 
-던전 구역 줌 아웃
+던전 영역을 축소한다.
 %%%%

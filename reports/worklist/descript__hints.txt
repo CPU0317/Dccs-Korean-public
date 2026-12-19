@@ -1,24 +1,10 @@
-stale	welcome
-stale	death berserker unberserked
-stale	death ranger melee
-stale	death random 2
-stale	death random 3
 missing	death random 4
-stale	finished
-stale	finished travel
-stale	finished stashes
-stale	finished random 0
-stale	finished random 1
-stale	finished random 3
 missing	HINT_CONVERT Ashenzari
 missing	HINT_CONVERT Gozag
 missing	HINT_CONVERT Ru
 missing	HINT_CONVERT Uskayaw
-stale	HINT_CONVERT Xom
-stale	HINT_CONVERT
 missing	HINT_REST_BETWEEN_FIGHTS
 missing	HINT_BERSERK_CONSERVES_HP
-stale	HINT_SEEN_FIRST_OBJECT
 missing	HINT_SEEN_POTION
 missing	HINT_SEEN_SCROLL
 missing	HINT_SEEN_WAND

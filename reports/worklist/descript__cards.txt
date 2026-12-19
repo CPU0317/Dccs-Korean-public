@@ -1,6 +1,5 @@
 missing	Velocity card
 missing	the Tomb card
-stale	Exile card
 missing	the Shaft card
 missing	the Elixir card
 missing	the Cloud card
@@ -20,5 +19,3 @@ missing	Wrath card
 missing	the Wraith card
 missing	the Swine card
 missing	Torment card
-stale	a buggy card
-stale	a very buggy card

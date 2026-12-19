@@ -1,88 +1,32 @@
-stale	Singing Sword
 missing	Sulking Sword
 missing	Screaming Sword
-stale	Wrath of Trog
-stale	mace of Variability
-stale	partisan of Prune
-stale	staff of Olgreb
 missing	crystal ball of Wucad Mu
 missing	Vampire's Tooth
-stale	scythe of Curses
-stale	sceptre of Torment
-stale	sword of Cerebov
 missing	orb of Dispater
 missing	sceptre of Asmodeus
-stale	faerie dragon scales
 missing	demon blade "Bloodbane"
-stale	scimitar of Flaming Death
 missing	eveningstar "Brilliance"
 missing	demon blade "Leech"
-stale	dagger of Chilly Death
 missing	dagger "Morg"
-stale	scythe "Finisher"
 missing	greatsling "Punk"
 missing	longbow "Zephyr"
-stale	giant club "Skullcrusher"
-stale	glaive of the Guard
-stale	zealot's sword
 missing	arbalest "Damnation"
-stale	sword of the Dread Knight
-stale	morningstar "Eos"
 missing	trident of the Octopus King
 missing	Elemental Staff
 missing	heavy crossbow "Sniper"
-stale	blowgun of the Assassin
-stale	lance "Wyrmbane"
 missing	Spriggan's Knife
-stale	plutonium sword
-stale	great mace "Undeadhunter"
 missing	whip "Snakebite"
-stale	captain's cutlass
-stale	storm bow
-stale	tower shield of Ignorance
-stale	robe of Augmentation
-stale	cloak of the Thief
-stale	tower shield "Bullseye"
-stale	crown of Dyrovepreva
-stale	hat of the Bear Spirit
-stale	robe of Misfortune
-stale	cloak of Flash
 missing	hood of the Assassin
-stale	skin of Zhor
-stale	salamander hide armour
-stale	gauntlets of War
-stale	shield of Resistance
-stale	robe of Folly
-stale	Maxwell's patent armour
-stale	mask of the Dragon
 missing	robe of Night
-stale	scales of the Dragon King
-stale	hat of the Alchemist
-stale	cloak of Starlight
-stale	ratskin cloak
 missing	shield of the Gong
-stale	amulet of the Air
 missing	ring of Shadows
-stale	amulet of Tranquillity
-stale	necklace of Bloodlust
 missing	ring of the Hare
 missing	ring of the Tortoise
-stale	brooch of Shielding
-stale	robe of Clouds
 missing	hat of Pondering
-stale	obsidian axe
 missing	consecrated labrys
-stale	lightning scales
 missing	Black Knight's barding
 missing	amulet of Vitality
-stale	autumn katana
-stale	shillelagh "Devastator"
-stale	dragonskin cloak
-stale	ring of the Octopus King
-stale	moon troll leather armour
-stale	macabre finger necklace
 missing	dark maul
-stale	hat of the High Council
 missing	arc blade
 missing	demon whip "Spellbinder"
 missing	lajatang of Order

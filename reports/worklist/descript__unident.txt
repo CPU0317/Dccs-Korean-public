@@ -1,3 +1,0 @@
-stale	amulet
-stale	ring
-stale	wand
