@@ -142,6 +142,7 @@ claude/<주제>   작업 브랜치
   Linux에서 `make ANDROID=1 android`로 데이터를 만든 뒤 macOS에서 `ios/build.sh`로 서명 없는 ipa를 만든다.
   사용자는 윈도우 PC의 Sideloadly와 무료 애플 ID로 설치한다(7일마다 다시 설치, 사용자 결정 2026-12-20).
   `ios/simulator-check.sh`가 시뮬레이터 화면을 작업 로그에 base64로 남긴다.
+  앱이 백그라운드로 가면 iOS가 언제든 끌 수 있어서, 창 닫기와 같은 종료 이벤트로 바꿔 게임을 저장하고 끝낸다.
 - **설명서** (`translations/ko/docs/`): 문단을 한 줄로 쓰고 `tools/wrap_rst_ko.py`로 74칸에 맞춰 줄을 나눈다.
   `scripts/prepare.sh`가 `tools/unrest_ko.py --ko`로 `crawl_manual.txt`를 만든다(원본 `unrest.pl`은 바이트 단위로
   줄을 나눠 한글을 깨뜨린다). 장 제목 줄(`A. 개요` 등)과 절 구조는 원문과 같게 유지한다.

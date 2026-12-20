@@ -33,9 +33,31 @@ static void _show_ctrl_state()
                                          : UIBarButtonItemStylePlain;
 }
 
+static UIBackgroundTaskIdentifier _save_task = UIBackgroundTaskInvalid;
+
 // Turns the next typed letter into Ctrl+letter while Ctrl is pending.
+// When the app goes to the background, iOS may end it without warning, so
+// the event is turned into a quit: the game then saves and exits the same
+// way it does when a desktop window is closed (the next start continues
+// the saved game). A background task gives the save time to finish.
 static int SDLCALL _ctrl_filter(void *, SDL_Event *ev)
 {
+    if (ev->type == SDL_APP_WILLENTERBACKGROUND)
+    {
+        if (_save_task == UIBackgroundTaskInvalid)
+        {
+            UIApplication *app = [UIApplication sharedApplication];
+            _save_task = [app beginBackgroundTaskWithExpirationHandler:^{
+                [app endBackgroundTask:_save_task];
+                _save_task = UIBackgroundTaskInvalid;
+            }];
+        }
+        SDL_Event quit;
+        SDL_zero(quit);
+        quit.type = SDL_QUIT;
+        *ev = quit;
+        return 1;
+    }
     if (!_ctrl_pending || ev->type != SDL_TEXTINPUT)
         return 1;
     const unsigned char c = (unsigned char) ev->text.text[0];
