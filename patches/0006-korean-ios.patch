@@ -152,6 +152,25 @@ diff --git a/crawl-ref/source/main.cc b/crawl-ref/source/main.cc
          break;
  #endif
  
+diff --git a/crawl-ref/source/platform.h b/crawl-ref/source/platform.h
+--- a/crawl-ref/source/platform.h
++++ b/crawl-ref/source/platform.h
+@@ -296,6 +296,15 @@
+ #endif
+ 
+ #if !defined (OS_DETECTED)
++// DCSS-Korean: iPhone/iPad builds are a plain Unix, not Mac OS X (no
++// AppKit, no system(), no ~/Library paths).
++#if defined(DCSS_IOS)
++#define OS_DETECTED
++#define TARGET_OS_UNKNOWN
++#endif
++#endif
++
++#if !defined (OS_DETECTED)
+ // possible TODO: instead use os x TARGET_ defines to set this
+ #if defined(__APPLE__)
+ #define OS_DETECTED
 diff --git a/crawl-ref/source/startup.cc b/crawl-ref/source/startup.cc
 --- a/crawl-ref/source/startup.cc
 +++ b/crawl-ref/source/startup.cc
