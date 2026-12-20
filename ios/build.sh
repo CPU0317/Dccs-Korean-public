@@ -62,10 +62,12 @@ lib() {  # lib NAME -> archive all objects in $W/obj-NAME
 
 # --- SDL2_image (PNG through stb_image) ---------------------------------------
 OBJDIR="$W/obj-img"
-compile "$OBJDIR" "$CC" "${BASE[@]}" -DLOAD_PNG -DUSE_STBIMAGE \
+compile "$OBJDIR" "$CC" "${BASE[@]}" -DLOAD_PNG -DUSE_STBIMAGE -DSDL_IMAGE_USE_COMMON_BACKEND \
     -I"$PREFIX/include/SDL2" -I"$IMG_SRC/include" -I"$IMG_SRC/src" -- \
     $(ls "$IMG_SRC"/src/IMG*.c | grep -v WIC)
 lib img
+ls "$W/obj-img" | head -30
+xcrun --sdk "$PLATFORM" nm "$PREFIX/lib/libimg.a" | grep -E " T _IMG_(Load|isPNG)$" || { echo "SDL2_image has no IMG_Load"; exit 1; }
 cp "$IMG_SRC/include/SDL_image.h" "$PREFIX/include/SDL2/"
 
 # --- freetype, lua, sqlite (same sources as the Android build) ---------------
@@ -109,7 +111,7 @@ APP="$OUT/$PLATFORM/crawl.app"
 rm -rf "$OUT/$PLATFORM"; mkdir -p "$APP"
 "$CXX" "${BASE[@]}" -o "$APP/crawl" "$OBJDIR"/*.o \
     "$PREFIX/lib/libSDL2main.a" "$PREFIX/lib/libSDL2.a" \
-    -L"$PREFIX/lib" -limg -lft -llua -lsqlite -lz -liconv -lc++ \
+    -L"$PREFIX/lib" -limg -lft -llua -lsqlite -lz -liconv \
     -framework UIKit -framework Foundation -framework CoreFoundation \
     -framework CoreGraphics -framework QuartzCore -framework OpenGLES \
     -framework AVFoundation -framework AudioToolbox -framework CoreAudio \
