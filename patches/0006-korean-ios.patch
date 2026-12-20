@@ -1,0 +1,392 @@
+diff --git a/crawl-ref/source/cmd-keys.h b/crawl-ref/source/cmd-keys.h
+--- a/crawl-ref/source/cmd-keys.h
++++ b/crawl-ref/source/cmd-keys.h
+@@ -116,7 +116,7 @@
+ {CONTROL('E'), CMD_MACRO_ADD},
+ {'~', CMD_GAME_MENU},
+ {CK_F1, CMD_GAME_MENU},
+-#ifdef __ANDROID__
++#if defined(__ANDROID__) || defined(DCSS_IOS) // DCSS-Korean: iOS too
+ {CK_F11, CMD_TOGGLE_TAB_ICONS},
+ {CK_F12, CMD_TOGGLE_KEYBOARD},
+ #endif
+diff --git a/crawl-ref/source/command-type.h b/crawl-ref/source/command-type.h
+--- a/crawl-ref/source/command-type.h
++++ b/crawl-ref/source/command-type.h
+@@ -147,7 +147,7 @@
+     CMD_MAX_TILE = CMD_EDIT_PLAYER_TILE,
+ #endif
+ 
+-#ifdef __ANDROID__
++#if defined(__ANDROID__) || defined(DCSS_IOS) // DCSS-Korean: iOS too
+     // toggle the tab icons visibility in the small layout
+     CMD_TOGGLE_TAB_ICONS,
+     // toggle the on-screen keyboard visibility
+diff --git a/crawl-ref/source/glwrapper-ogl.cc b/crawl-ref/source/glwrapper-ogl.cc
+--- a/crawl-ref/source/glwrapper-ogl.cc
++++ b/crawl-ref/source/glwrapper-ogl.cc
+@@ -12,11 +12,15 @@
+ # ifdef USE_GLES
+ #  ifdef __ANDROID__
+ #   include <SDL.h>
++#   include <GLES/gl.h>
++#  elif defined(DCSS_IOS) // DCSS-Korean
++#   include <SDL2/SDL.h>
++#   include <OpenGLES/ES1/gl.h>
+ #  else
+ #   include <SDL2/SDL.h>
+ #   include <SDL_gles.h>
++#   include <GLES/gl.h>
+ #  endif
+-#  include <GLES/gl.h>
+ # else
+ #  include <SDL_opengl.h>
+ #  include <SDL_video.h>
+@@ -62,7 +66,7 @@
+             return "GL_INVALID_VALUE";
+         case GL_INVALID_OPERATION:
+             return "GL_INVALID_OPERATION";
+-#ifndef __ANDROID__
++#if !defined(__ANDROID__) && !defined(DCSS_IOS) // DCSS-Korean: iOS too
+         case GL_INVALID_FRAMEBUFFER_OPERATION:
+             return "GL_INVALID_FRAMEBUFFER_OPERATION";
+ #endif
+@@ -383,7 +387,7 @@
+ 
+     // For ease, vertex positions are pixel positions.
+ #ifdef USE_GLES
+-# ifdef __ANDROID__
++# if defined(__ANDROID__) || defined(DCSS_IOS) // DCSS-Korean
+     glOrthof(0, m_windowsz.x, m_windowsz.y, 0, -1000, 1000);
+ # else
+     glOrthox(0, m_windowsz.x, m_windowsz.y, 0, -1000, 1000);
+@@ -423,7 +427,7 @@
+                                    int xoffset, int yoffset)
+ {
+     // Assumptions...
+-#ifdef __ANDROID__
++#if defined(__ANDROID__) || defined(DCSS_IOS) // DCSS-Korean: iOS too
+     const GLenum bpp = GL_RGBA;
+ #else
+     const unsigned int bpp = 4;
+diff --git a/crawl-ref/source/initfile.cc b/crawl-ref/source/initfile.cc
+--- a/crawl-ref/source/initfile.cc
++++ b/crawl-ref/source/initfile.cc
+@@ -868,7 +868,7 @@
+         new IntGameOption(SIMPLE_NAME(tile_font_lbl_size), 0, 0, INT_MAX),
+         new IntGameOption(SIMPLE_NAME(tile_cell_pixels), 32, 1, INT_MAX),
+         new IntGameOption(SIMPLE_NAME(tile_map_pixels), 0, 0, INT_MAX),
+-#ifndef __ANDROID__
++#if !defined(__ANDROID__) && !defined(DCSS_IOS) // DCSS-Korean: iOS too
+         new IntGameOption(SIMPLE_NAME(tile_tooltip_ms), 500, 0, INT_MAX),
+ #else
+         new IntGameOption(SIMPLE_NAME(tile_tooltip_ms), 0, 0, INT_MAX),
+@@ -916,7 +916,7 @@
+         new ListGameOption<colour_remapping>(SIMPLE_NAME(custom_text_colours), {}, false),
+ #endif
+ #ifdef USE_TILE_LOCAL
+-# ifndef __ANDROID__
++# if !defined(__ANDROID__) && !defined(DCSS_IOS) // DCSS-Korean
+         new IntGameOption(SIMPLE_NAME(game_scale), 1, 1, 8),
+ # else
+         // Android ignores this option and auto-sets the game_scale based on
+@@ -4781,6 +4781,20 @@
+     }
+ #endif
+ 
++#ifdef DCSS_IOS
++    // DCSS-Korean: the app bundle is read-only; saves, morgues and the init
++    // file live in the app's Documents folder (visible in the Files app).
++    if (SysEnv.crawl_dir.empty())
++    {
++        const char *home = getenv("HOME");
++        if (home && *home)
++        {
++            SysEnv.crawl_dir = string(home) + "/Documents/";
++            chdir(SysEnv.crawl_dir.c_str());
++        }
++    }
++#endif
++
+ #ifdef DGL_SIMPLE_MESSAGING
+     // Enable DGL_SIMPLE_MESSAGING only if SIMPLEMAIL and MAIL are set.
+     const char *simplemail = getenv("SIMPLEMAIL");
+diff --git a/crawl-ref/source/main.cc b/crawl-ref/source/main.cc
+--- a/crawl-ref/source/main.cc
++++ b/crawl-ref/source/main.cc
+@@ -152,6 +152,9 @@
+ #ifdef __ANDROID__
+ #include "syscalls.h"
+ #endif
++#ifdef DCSS_IOS // DCSS-Korean
++#include "ios-port.h"
++#endif
+ #include "wiz-you.h" // FREEZE_TIME_KEY
+ #include "wizard.h" // handle_wizard_command() and enter_explore_mode()
+ #include "xom.h" // XOM_CLOUD_TRAIL_TYPE_KEY
+@@ -2091,7 +2094,7 @@
+         add_entry(new CmdMenuEntry("Show options file in finder",
+             MEL_ITEM, 'O', CMD_REVEAL_OPTIONS));
+ #endif
+-#ifdef __ANDROID__
++#if defined(__ANDROID__) || defined(DCSS_IOS) // DCSS-Korean: iOS too
+         add_entry(new CmdMenuEntry("Toggle on-screen keyboard",
+             MEL_ITEM, CK_F12, CMD_TOGGLE_KEYBOARD));
+ #endif
+@@ -2496,13 +2499,17 @@
+         debug_terp_dlua(clua);
+         break;
+ 
+-#ifdef __ANDROID__
++#if defined(__ANDROID__) || defined(DCSS_IOS) // DCSS-Korean: iOS too
+     case CMD_TOGGLE_TAB_ICONS:
+         tiles.toggle_tab_icons();
+         break;
+ 
+     case CMD_TOGGLE_KEYBOARD:
++# ifdef DCSS_IOS
++        ios_keyboard_control(2);
++# else
+         jni_keyboard_control(2);
++# endif
+         break;
+ #endif
+ 
+diff --git a/crawl-ref/source/platform.h b/crawl-ref/source/platform.h
+--- a/crawl-ref/source/platform.h
++++ b/crawl-ref/source/platform.h
+@@ -296,6 +296,15 @@
+ #endif
+ 
+ #if !defined (OS_DETECTED)
++// DCSS-Korean: iPhone/iPad builds are a plain Unix, not Mac OS X (no
++// AppKit, no system(), no ~/Library paths).
++#if defined(DCSS_IOS)
++#define OS_DETECTED
++#define TARGET_OS_UNKNOWN
++#endif
++#endif
++
++#if !defined (OS_DETECTED)
+ // possible TODO: instead use os x TARGET_ defines to set this
+ #if defined(__APPLE__)
+ #define OS_DETECTED
+diff --git a/crawl-ref/source/startup.cc b/crawl-ref/source/startup.cc
+--- a/crawl-ref/source/startup.cc
++++ b/crawl-ref/source/startup.cc
+@@ -67,6 +67,9 @@
+ #ifdef __ANDROID__
+  #include "syscalls.h"
+ #endif
++#ifdef DCSS_IOS // DCSS-Korean
++ #include "ios-port.h"
++#endif
+ #include "version.h"
+ 
+ using namespace ui;
+@@ -1050,6 +1053,9 @@
+     jni_keyboard_control(1);
+     sleep(1);
+ #endif
++#ifdef DCSS_IOS
++    ios_keyboard_control(1); // DCSS-Korean
++#endif
+ 
+ #ifndef DGAMELAUNCH
+ 
+diff --git a/crawl-ref/source/tilepick.cc b/crawl-ref/source/tilepick.cc
+--- a/crawl-ref/source/tilepick.cc
++++ b/crawl-ref/source/tilepick.cc
+@@ -4548,7 +4548,7 @@
+         return TILEG_SYMBOL_OF_TORMENT;
+     case CMD_GAME_MENU:
+         return TILEG_CMD_GAME_MENU;
+-#ifdef __ANDROID__
++#if defined(__ANDROID__) || defined(DCSS_IOS) // DCSS-Korean: iOS too
+     case CMD_TOGGLE_KEYBOARD:
+         return TILEG_CMD_KEYBOARD;
+ #endif
+diff --git a/crawl-ref/source/tilereg-cmd.h b/crawl-ref/source/tilereg-cmd.h
+--- a/crawl-ref/source/tilereg-cmd.h
++++ b/crawl-ref/source/tilereg-cmd.h
+@@ -17,7 +17,7 @@
+     // meta commands
+     CMD_SAVE_GAME_NOW, CMD_DISPLAY_COMMANDS, CMD_GAME_MENU,
+     CMD_LOOKUP_HELP,
+-#ifdef __ANDROID__
++#if defined(__ANDROID__) || defined(DCSS_IOS) // DCSS-Korean: iOS too
+     CMD_TOGGLE_KEYBOARD,
+ #endif
+ };
+diff --git a/crawl-ref/source/tilereg-stat.cc b/crawl-ref/source/tilereg-stat.cc
+--- a/crawl-ref/source/tilereg-stat.cc
++++ b/crawl-ref/source/tilereg-stat.cc
+@@ -34,7 +34,7 @@
+     if (event.event != wm_mouse_event::PRESS || event.button != wm_mouse_event::LEFT)
+         return 0;
+ 
+-#ifdef __ANDROID__
++#if defined(__ANDROID__) || defined(DCSS_IOS) // DCSS-Korean: iOS too
+     if (tiles.is_using_small_layout())
+         return command_to_key(CMD_TOGGLE_TAB_ICONS);
+ #endif
+@@ -61,7 +61,7 @@
+         return true;
+     }
+ 
+-#ifdef __ANDROID__
++#if defined(__ANDROID__) || defined(DCSS_IOS) // DCSS-Korean: iOS too
+     if (tiles.is_using_small_layout())
+     {
+         tip = "[L-Click] Toggle tab icons";
+diff --git a/crawl-ref/source/tilereg-tab.cc b/crawl-ref/source/tilereg-tab.cc
+--- a/crawl-ref/source/tilereg-tab.cc
++++ b/crawl-ref/source/tilereg-tab.cc
+@@ -69,7 +69,7 @@
+     const tile_info &tinf = tile_gui_info(tile_tab);
+     _icon_width = max((int)tinf.width, ox);
+     ox = _icon_width;
+-#ifndef __ANDROID__
++#if !defined(__ANDROID__) && !defined(DCSS_IOS) // DCSS-Korean: iOS too
+     _show_tab_icons = true;
+ #else
+     _show_tab_icons = false;
+diff --git a/crawl-ref/source/tilesdl.cc b/crawl-ref/source/tilesdl.cc
+--- a/crawl-ref/source/tilesdl.cc
++++ b/crawl-ref/source/tilesdl.cc
+@@ -53,6 +53,9 @@
+ #ifdef __ANDROID__
+ # include "syscalls.h"
+ #endif
++#ifdef DCSS_IOS // DCSS-Korean
++# include "ios-port.h"
++#endif
+ 
+ #ifdef TARGET_OS_WINDOWS
+ # include <windows.h>
+@@ -60,7 +63,7 @@
+ 
+ // Default Screen Settings
+ // width, height, map, crt, stat, msg, tip, lbl
+-#ifndef __ANDROID__
++#if !defined(__ANDROID__) && !defined(DCSS_IOS) // DCSS-Korean: iOS too
+ static int _screen_sizes[4][8] =
+ {
+     // Default
+@@ -277,7 +280,7 @@
+     int num_screen_sizes = ARRAYSZ(_screen_sizes);
+     do
+     {
+-#ifndef __ANDROID__
++#if !defined(__ANDROID__) && !defined(DCSS_IOS) // DCSS-Korean: iOS too
+         if (m_windowsz.x >= _screen_sizes[auto_size][0]
+             && m_windowsz.y >= _screen_sizes[auto_size][1])
+ #else
+@@ -286,7 +289,11 @@
+         //     * game scale  => 2
+         //     * screen size => 540x540 (usually it can be rotated)
+         int adjust_scale = 1;
++#ifdef DCSS_IOS // DCSS-Korean
++        int ref_display_size = ios_ref_display_size();
++#else
+         int ref_display_size = jni_ref_display_size();
++#endif
+         if (Options.game_scale == ref_display_size/960+1)
+             adjust_scale = Options.game_scale;
+         if (ref_display_size >= (_screen_sizes[auto_size][0]*adjust_scale))
+@@ -307,7 +314,7 @@
+     AUTO(Options.tile_font_msg_size, 5);
+     AUTO(Options.tile_font_tip_size, 6);
+     AUTO(Options.tile_font_lbl_size, 7);
+-# ifdef __ANDROID__
++# if defined(__ANDROID__) || defined(DCSS_IOS) // DCSS-Korean
+     if (Options.tile_viewport_scale == 0)
+         Options.tile_viewport_scale = fixedp<int,100>::from_scaled(_screen_sizes[auto_size][8]);
+     if (Options.tile_map_scale == 0)
+diff --git a/crawl-ref/source/unicode.cc b/crawl-ref/source/unicode.cc
+--- a/crawl-ref/source/unicode.cc
++++ b/crawl-ref/source/unicode.cc
+@@ -170,7 +170,7 @@
+ 
+ string utf8_to_mb(const char *s)
+ {
+-#ifdef __ANDROID__
++#if defined(__ANDROID__) || defined(DCSS_IOS) // DCSS-Korean: iOS too
+     return s;
+ #else
+     string d;
+@@ -217,7 +217,7 @@
+ 
+ string mb_to_utf8(const char *s)
+ {
+-#ifdef __ANDROID__
++#if defined(__ANDROID__) || defined(DCSS_IOS) // DCSS-Korean: iOS too
+     // Paranoia; all consumers already use the same code so this won't do
+     // anything new.
+     return utf8_validate(s);
+diff --git a/crawl-ref/source/windowmanager-sdl.cc b/crawl-ref/source/windowmanager-sdl.cc
+--- a/crawl-ref/source/windowmanager-sdl.cc
++++ b/crawl-ref/source/windowmanager-sdl.cc
+@@ -33,6 +33,9 @@
+ #include "unicode.h"
+ #include "version.h"
+ #include "windowmanager.h"
++#ifdef DCSS_IOS // DCSS-Korean
++# include "ios-port.h"
++#endif
+ 
+ WindowManager *wm = nullptr;
+ 
+@@ -459,7 +462,7 @@
+     }
+ 
+     int cur_display;
+-#ifdef __ANDROID__
++#if defined(__ANDROID__) || defined(DCSS_IOS) // DCSS-Korean: iOS too
+     cur_display = 0;
+ #else
+     // find the current display, based on the mouse position
+@@ -497,6 +500,15 @@
+     SDL_SetHint(SDL_HINT_ANDROID_SEPARATE_MOUSE_AND_TOUCH, "1");
+     SDL_SetHint(SDL_HINT_TOUCH_MOUSE_EVENTS, "1");
+ #endif
++#ifdef DCSS_IOS
++    // DCSS-Korean: iPhone/iPad. Sizes are in points; HiDPI takes care of
++    // the retina pixels. OpenGL ES 1 like Android.
++    Options.game_scale = 1;
++    SDL_GL_SetAttribute(SDL_GL_CONTEXT_MAJOR_VERSION, 1);
++    SDL_GL_SetAttribute(SDL_GL_CONTEXT_MINOR_VERSION, 0);
++    SDL_SetHint(SDL_HINT_TOUCH_MOUSE_EVENTS, "1");
++    SDL_SetHint(SDL_HINT_IOS_HIDE_HOME_INDICATOR, "1");
++#endif
+ 
+     SDL_GL_SetAttribute(SDL_GL_DOUBLEBUFFER, 1);
+     glDebug("SDL_GL_DOUBLEBUFFER");
+@@ -527,6 +539,10 @@
+         flags |= SDL_WINDOW_FULLSCREEN;
+     }
+ 
++#ifdef DCSS_IOS
++    flags |= SDL_WINDOW_FULLSCREEN | SDL_WINDOW_BORDERLESS; // DCSS-Korean
++#endif
++
+     if (flags & SDL_WINDOW_FULLSCREEN)
+     {
+         const int x = Options.tile_window_width;
+@@ -606,11 +622,15 @@
+                                  MIN_SDL_WINDOW_SIZE_Y);
+     }
+ 
+-#ifndef __ANDROID__
++#if !defined(__ANDROID__) && !defined(DCSS_IOS) // DCSS-Korean: iOS too
+     SDL_EnableScreenSaver();
+ #else
+     SDL_DisableScreenSaver();
+ #endif
++#ifdef DCSS_IOS
++    // DCSS-Korean: keyboard on, with an Esc/Tab/Ctrl bar above it
++    ios_setup_keyboard(m_window);
++#endif
+ 
+     return true;
+ }

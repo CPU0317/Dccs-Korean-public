@@ -137,6 +137,11 @@ claude/<주제>   작업 브랜치
   (매크로 파일이 영어 키 이름을 쓴다).
 - **저작권 있는 인용문**: 1929년 이후 작품의 가사·인용문은 번역하지 않고, `descript/quotes.txt`에 내용 한 줄 요약과 출처만
   한글로 쓴다. 노래하는 검의 실제 노래(`wpnnoise.txt` `_real_song_*`)도 곡 이름만 한글로 쓴다(사용자 결정, 2026-12-20).
+- **아이폰·아이패드** (`patches/0006-korean-ios.patch`, `ios/`, `.github/workflows/ios.yml`): 원래 게임에 iOS판이 없어 새로 옮겼다.
+  `DCSS_IOS`로만 켜지고(안드로이드와 같은 터치 화면 처리, GLES1, 저장 위치는 앱 Documents), 다른 빌드에는 영향이 없다.
+  Linux에서 `make ANDROID=1 android`로 데이터를 만든 뒤 macOS에서 `ios/build.sh`로 서명 없는 ipa를 만든다.
+  사용자는 윈도우 PC의 Sideloadly와 무료 애플 ID로 설치한다(7일마다 다시 설치, 사용자 결정 2026-12-20).
+  `ios/simulator-check.sh`가 시뮬레이터 화면을 작업 로그에 base64로 남긴다.
 - **설명서** (`translations/ko/docs/`): 문단을 한 줄로 쓰고 `tools/wrap_rst_ko.py`로 74칸에 맞춰 줄을 나눈다.
   `scripts/prepare.sh`가 `tools/unrest_ko.py --ko`로 `crawl_manual.txt`를 만든다(원본 `unrest.pl`은 바이트 단위로
   줄을 나눠 한글을 깨뜨린다). 장 제목 줄(`A. 개요` 등)과 절 구조는 원문과 같게 유지한다.
