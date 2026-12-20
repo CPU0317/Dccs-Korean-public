@@ -19,6 +19,7 @@
 #include "files.h"
 #include "l10n-core.h"
 #include "options.h"
+#include "syscalls.h"
 
 namespace l10n
 {
@@ -27,14 +28,20 @@ static std::unique_ptr<Catalog> _catalog;
 static std::unique_ptr<Catalog> _ui_catalog;
 static std::string _loaded_lang;
 
+// DCSS-Korean: read through fopen_u() so Android packaged assets
+// ("ANDROID_ASSETS/dat/strings/ko/...") open too; std::ifstream only sees
+// real files, which left the Android build untranslated.
 static bool _read_file(const std::string &path, std::string &out)
 {
-    std::ifstream in(path, std::ios::binary);
-    if (!in)
+    FILE *f = fopen_u(path.c_str(), "rb");
+    if (!f)
         return false;
-    std::ostringstream ss;
-    ss << in.rdbuf();
-    out = ss.str();
+    out.clear();
+    char buf[8192];
+    size_t n;
+    while ((n = fread(buf, 1, sizeof(buf), f)) > 0)
+        out.append(buf, n);
+    fclose(f);
     return true;
 }
 
