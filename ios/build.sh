@@ -91,6 +91,9 @@ lib sqlite
 
 # --- crawl -------------------------------------------------------------------
 cp "$HERE/ios-port.h" "$HERE/ios-port.mm" "$SRC/"
+# config.h was made by the Linux compiler; redo it for iOS (no fdatasync)
+( cd "$SRC" && python3 util/configure.py "$CXX -target $TARGET -isysroot $SDK -std=c++11" \
+    && rm -f conftest.cc conftest.o && cat config.h )
 CRAWL_FLAGS=($(sed -e 's/-DUSE_SOUND//' -e 's/\\"/"/g' "$SRC/.android-cxxflags"))
 CRAWL_FLAGS+=(-DDCSS_IOS -Wno-deprecated-declarations
               -I"$SRC" -I"$SRC/rltiles" -I"$PREFIX/include" -I"$PREFIX/include/SDL2"
