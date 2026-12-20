@@ -132,3 +132,9 @@ jobs:
             } catch (e) {
               core.warning(`Windows build not dispatched: ${e.message}`);
             }
+            try {
+              await github.rest.actions.createWorkflowDispatch({ owner, repo,
+                workflow_id: 'ios.yml', ref: 'develop' });
+            } catch (e) {
+              core.warning(`iOS build not dispatched: ${e.message}`);
+            }
