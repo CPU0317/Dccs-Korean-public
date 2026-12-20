@@ -74,6 +74,32 @@ static int SDLCALL _ctrl_filter(void *, SDL_Event *ev)
 @end
 
 static DCSSKeyBar *_bar_target = nil;
+static UIViewController *_sdl_vc = nil;
+
+// Shrinks the game view so it ends at the top of the on-screen keyboard;
+// SDL then sends a resize and the game lays itself out above the keyboard.
+// Runs after SDL's own keyboard handler, which resets the frame.
+static void _fit_above_keyboard(NSNotification *note, bool hiding)
+{
+    UIViewController *vc = _sdl_vc;
+    if (!vc || !vc.view.window)
+        return;
+    UIWindow *win = vc.view.window;
+    CGFloat overlap = 0;
+    if (!hiding)
+    {
+        CGRect kb = [note.userInfo[UIKeyboardFrameEndUserInfoKey] CGRectValue];
+        kb = [win convertRect:kb fromWindow:nil];
+        overlap = MAX(0, CGRectGetMaxY(win.bounds) - CGRectGetMinY(kb));
+    }
+    dispatch_async(dispatch_get_main_queue(), ^{
+        CGRect full = win.bounds;
+        CGRect frame = CGRectMake(full.origin.x, full.origin.y, full.size.width,
+                                  MAX(200, full.size.height - overlap));
+        if (!CGRectEqualToRect(vc.view.frame, frame))
+            vc.view.frame = frame;
+    });
+}
 
 int ios_ref_display_size()
 {
@@ -142,4 +168,15 @@ void ios_setup_keyboard(SDL_Window *window)
     [bar sizeToFit];
     field.inputAccessoryView = bar;
     [field reloadInputViews];
+
+    _sdl_vc = vc;
+    NSNotificationCenter *nc = [NSNotificationCenter defaultCenter];
+    [nc addObserverForName:UIKeyboardWillChangeFrameNotification object:nil
+                     queue:nil usingBlock:^(NSNotification *n) {
+        _fit_above_keyboard(n, false);
+    }];
+    [nc addObserverForName:UIKeyboardWillHideNotification object:nil
+                     queue:nil usingBlock:^(NSNotification *n) {
+        _fit_above_keyboard(n, true);
+    }];
 }

@@ -22,7 +22,7 @@ for kind in iPhone iPad; do
     rm -f ~/Library/Logs/DiagnosticReports/crawl* 2>/dev/null
     xcrun simctl launch --console-pty "$udid" "$BUNDLE" > "$SHOTS/$kind-out.txt" 2>&1 &
     lpid=$!
-    sleep 40
+    sleep 100
     xcrun simctl io "$udid" screenshot "$SHOTS/$kind.png" || true
     if [ -f "$SHOTS/$kind.png" ]; then
         sips -s format jpeg -s formatOptions 60 -Z 900 "$SHOTS/$kind.png" \
