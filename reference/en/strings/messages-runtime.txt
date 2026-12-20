@@ -3186,3 +3186,13 @@ You lash out against the attempt to control you!
 
 You lash out against the attempt to control you!
 %%%%
+# src: mon-cast.cc
+{0} blinks!
+
+{0} blinks!
+%%%%
+# src: transform.cc
+You turn into a bat.
+
+You turn into a bat.
+%%%%

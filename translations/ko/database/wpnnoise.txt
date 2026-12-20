@@ -1059,271 +1059,86 @@ w:1
 #ko-verified: 0.35.0
 _real_song_no_tension_
 
-@The_weapon@{이} 노래한다. "I was forged under a slaughtering star..."
+@The_weapon@{이} 뮤지컬 「페인트 유어 웨건」의 노래를 흥얼거린다.
 
-w:1
-@The_weapon@{이} 노래한다. "Nobody knows the trouble I've seen... Nobody but Ashenzari."
+@The_weapon@{이} 옛 흑인 영가 한 소절을 구슬프게 부른다.
 
-@The_weapon@{이} 노래한다. "It's hip to be square!"
+@The_weapon@{이} 휴이 루이스 앤드 더 뉴스의 신나는 노래를 부른다.
 
-@The_weapon@{이} 노래한다. "It's a dead man's party! Who could ask for more?"
+@The_weapon@{이} 「맥 더 나이프」를 흥겹게 부른다.
 
-w:1
-@The_weapon@{이} 노래한다. "Oh, the shark, babe, has such teeth, dear, and it shows them pearly white..."
+@The_weapon@{이} 아바의 「땡큐 포 더 뮤직」을 부른다.
 
-@The_weapon@{이} 포효하듯 노래한다. "Silence is golden, golden..."
+@The_weapon@{이} 동요 「맥도널드 할아버지의 농장」을 부른다.
 
-@The_weapon@{이} 노래한다. "Where have all the monsters gone?"
+@The_weapon@{이} 비틀스의 「오블라디 오블라다」를 부른다.
 
-@The_weapon@{이} 노래한다. "Song sung blue, everybody knows one..."
+@The_weapon@{이} 카펜터스의 「싱」을 목청껏 부른다.
 
-@The_weapon@{이} 노래한다. "Thank you for the music..."
+@The_weapon@{이} 「사자는 오늘 밤 잠든다」를 던전 버전으로 바꿔 부른다.
 
-@The_weapon@{이} 울부짖듯 노래한다. "Look what they done to my song!"
-
-@The_weapon@{이} 노래한다. "Old McDonald has a farm..."
-
-@The_weapon@{이} 노래한다. "Pop! Goes the weasel."
-
-@The_weapon@{이} 노래한다. "Obladi oblada, life goes on..."
-
-@The_weapon@{이} 노래한다. "Ninety-nine potions of booze on the wall..."
-
-@The_weapon@{이} 노래한다. "Can you hear me through the dark night far away?"
-
-@The_weapon@{이} 노래한다. "Sing, sing a song, sing out loud, sing out strong..."
-
-@The_weapon@{이} 노래한다. "In the dungeon the dragon sleeps tonight."
-
-@The_weapon@{이} 노래한다. "Kill for the laughter, kill for the tears..."
-
-@The_weapon@{이} 노래한다. "Come roses or sage, come lovely mint, come balm..."
-
-@The_weapon@{이} 노래한다. "Orcs got the gold mine, I got the shaft..."
-
-@The_weapon@{이} 노래한다. "We had joy, we had fun, we slew demons in the sun..."
-
-@The_weapon@{이} 노래한다. "May the bird of paradise fly up your nose..."
+@The_weapon@{이} 스웨덴 민요 한 소절을 부른다.
 %%%%
 #ko-verified: 0.35.0
 _real_song_low_tension_
 
-@The_weapon@{이} 노래한다. "Let it be, let it be..."
+@The_weapon@{이} 비틀스의 「렛 잇 비」를 부른다.
 
-@The_weapon@{이} 노래한다. "What fun it is to ride and sing a slaying song tonight!"
+@The_weapon@{이} 「징글 벨」을 살벌한 가사로 바꿔 부른다.
 
-@The_weapon@{이} 노래한다. "Killing me softly with this song..."
+@The_weapon@{이} 퓨지스의 「킬링 미 소프틀리」를 부른다.
 
-@The_weapon@{이} [노래한다|휘파람을 분다]. "Always look on the bright side of death..."
+@The_weapon@{이} 몬티 파이선의 「언제나 밝은 면을 봐」를 [부른다|휘파람으로 분다].
 
-@The_weapon@{이} 노래한다. "This'll be the day that I die..."
+@The_weapon@{이} 보니 타일러의 「아이 니드 어 히어로」를 부른다.
 
-@The_weapon@{이} 쉰 목소리로 노래한다. "@player_name@, join me in death!"
+@The_weapon@{이} 조니 캐시의 「폴섬 교도소 블루스」를 던전 버전으로 부른다.
 
-@The_weapon@{이} 노래한다. "I need a hero!"
+@The_weapon@{이} 경쾌한 소프라노로 바그너의 「라인의 황금」 첫 장면을 부른다.
 
-@The_weapon@{이} 구슬프게 묻는다. "@player_name@, can I go out and kill tonight?"
+@The_weapon@{이} 우렁찬 베이스로 바그너의 「라인의 황금」에서 사랑을 저주하는 대목을 부른다.
 
-w:1
-@The_weapon@{이} 노래한다. "...and was not in a bit afraid to be killed in nasty ways, many, many nasty ways..."
+@The_weapon@{이} 천둥 같은 베이스로 바그너의 「라인의 황금」 한 대목을 부른다.
 
-@The_weapon@{이} 노래한다. "I am a fighter, not a lover."
+@The_weapon@{이} 비웃는 테너로 바그너의 「라인의 황금」 한 대목을 부른다.
 
-@The_weapon@{이} 노래한다. "I stabbed a man in the dungeon, just to watch him die."
-
-@The_weapon@{이} 경쾌한 소프라노로 노래한다. "[Heiajaheia! Heiajaheia!|Wagala weia! Wallala, weiala weia!|Wallala! Lalaleia! Leialala!|Heia! Heia! Hahei!]"
-
-w:1
-@The_weapon@{이} 경쾌한 소프라노로 노래한다. "Badly you guard... the sleeping gold; watch better o'er... the slumberer's bed!"
-
-w:1
-@The_weapon@{이} 우렁찬 베이스로 노래한다. "Damp fills my nostrils: curse this sneezing!"
-
-w:1
-@The_weapon@{이} 우렁찬 베이스로 노래한다. "...for hear me, ye waves: thus I curse love!"
-
-w:1
-@The_weapon@{이} 우렁찬 베이스로 노래한다. "Thank you, stupid! Your work has stood the test."
-
-w:1
-@The_weapon@{이} 우렁찬 베이스로 노래한다. "The whole world will I win... all for my own!"
-
-w:1
-@The_weapon@{이} 우렁찬 베이스로 노래한다. "All you gods I'll grip... in my golden grasp!"
-
-w:1
-@The_weapon@{이} 우렁찬 베이스로 노래한다. "As I renounced love, all living things... shall love renounce!"
-
-w:1
-@The_weapon@{이} 우렁찬 베이스로 노래한다. "Beware! Beware! For when once you men... serve my might..."
-
-w:1
-@The_weapon@{이} 우렁찬 베이스로 노래한다. "Beware the nocturnal host... when the Abyssal horde rises... from the silent depths... to the day's light!"
-
-w:1
-@The_weapon@{이} 우렁찬 베이스로 노래한다. "With wisdom the fool... is puffed up to bursting! Now may envy devour you!"
-
-w:1
-@The_weapon@{이} 우렁찬 베이스로 노래한다. "Take heed, haughty god! If I sinned, I sinned only 'gainst myself!"
-
-w:1
-@The_weapon@{이} 우렁찬 베이스로 노래한다. "But you, immortal one, sin against... all that was, is and shall be!""
-
-w:1
-@The_weapon@{이} 우렁찬 베이스로 노래한다. "It shall gladden... no happy man; its bright gleam... shall light on no one lucky!"
-
-w:1
-@The_weapon@{이} 천둥 같은 베이스로 노래한다. "Many a time have I paid... giants their due."
-
-w:1
-@The_weapon@{이} 천둥 같은 베이스로 노래한다. "A sultry haze... hangs in the air; its dull weight... oppresses me."
-
-@The_weapon@{이} 천둥 같은 베이스로 노래한다. "Heda! Heda! Hedo!"
-
-w:1
-@The_weapon@{이} 우르릉거리는 베이스로 노래한다. "...its glittering glow hides... runes of riches..."
-
-w:1
-@The_weapon@{이} 조롱하는 테너로 노래한다. "As you command, I will willingly lead you - steeply down: shall we journey to the Orb?"
-
-w:1
-@The_weapon@{이} 우르릉거리는 베이스로 노래한다. "But for all the world... I will not surrender the Orb!"
-
-w:1
-@The_weapon@{이} 조롱하는 테너로 노래한다. "Then shall we swing down... through the sulphurous cleft?"
-
-w:1
-@The_weapon@{이} 조롱하는 테너로 노래한다. "Oh! Oh! Terrible serpent, do not swallow me!"
-
-w:1
-@The_weapon@{이} 조롱하는 테너로 노래한다. "Slink off home! No knot holds you: go your way freely!"
-
-w:1
-@The_weapon@{이} 날카로운 소프라노로 노래한다. "Woe! Woe is me!"
-
-w:1
-@The_weapon@{이} 끽끽거리는 테너로 노래한다. "Oh, Oh! Ow! Ow! Ow!"
-
-w:1
-@The_weapon@{이} 녹아내릴 듯한 테너로 노래한다. "How soft the breeze... which breathes on us again!"
-
-w:1
-@The_weapon@{이} 조롱하는 테너로 노래한다. "Your power lends you... high-flying courage: grim and great... has grown your strength."
-
-w:1
-@The_weapon@{이} 조롱하는 테너로 노래한다. "For moon, stars and the radiant sun... may, too, do no other... than to serve you!"
-
-w:1
-@The_weapon@{이} 조롱하는 테너로 노래한다. "Take whatever shape you wish... with wonder strike me dumb!"
-
-w:1
-@The_weapon@{이} 동굴 같은 베이스로 노래한다. "Ah, her gaze... still gleams toward me; the stars of her eyes... still shine on me!"
-
-w:1
-@The_weapon@{이} 힘찬 소프라노로 노래한다. "Irredeemably... to dark destruction... its possession dooms you."
-
-w:1
-@The_weapon@{이} 힘찬 소프라노로 노래한다. "Hear me! Hear me! Hear me! All that is shall come to an end."
-
-w:1
-@The_weapon@{이} 힘찬 소프라노로 노래한다. "A dark day... dawns for the gods."
-
-w:1
-@The_weapon@{이} 힘찬 소프라노로 노래한다. "Whatever was - I know; whatever is, whatever shall be - I also see."
+@The_weapon@{이} 힘찬 소프라노로 바그너의 「라인의 황금」에서 신들의 몰락을 예언하는 대목을 부른다.
 %%%%
 #ko-verified: 0.35.0
 _real_song_low-high_tension_
 
-@The_weapon@{이} 노래한다. "Roll, roll, roll those heads, roll them all along. Merrily, merrily, merrily..."
+@The_weapon@{이} 「노를 저어라」를 머리가 굴러가는 가사로 바꿔 부른다.
 
-w:1
-@The_weapon@{이} 노래한다. "This blade is made for cutting, and that's just what I'll do..."
+@The_weapon@{이} 낸시 시나트라의 노래를 칼날 이야기로 바꿔 부른다.
 
-@The_weapon@{이} 노래한다. "We shall overcome..."
+@The_weapon@{이} 「우리 승리하리라」를 부른다.
 
-@The_weapon@{이} 노래한다. "Slicing up eyeballs, I want you to know!"
+@The_weapon@{이} 픽시스의 노래를 섬뜩하게 부른다.
 
-w:1
-@The_weapon@{이} 노래한다. "So knives out, cook him up, squash his head, put him in the pot."
+@The_weapon@{이} 모터헤드의 「에이스 오브 스페이즈」를 고함치듯 부른다.
 
-w:1
-@The_weapon@{이} 노래한다. "Straight outta Zot, crazy bloodletter named Singing Sword."
+@The_weapon@{이} 신나게 퀸의 「어나더 원 바이츠 더 더스트」를 부른다.
 
-@The_weapon@{이} 노래한다. "Gouge away, you can gouge away..."
+@The_weapon@{이} 글로리아 게이너의 「아이 윌 서바이브」를 부른다.
 
-w:1
-@The_weapon@{이} 포효하듯 노래한다. "The pleasure is to slay, it makes no difference what you say."
+@The_weapon@{이} 데드 오어 얼라이브의 「유 스핀 미 라운드」를 부른다.
 
-@The_weapon@{이} 노래한다. "Killing is my business... and business is good!"
+@The_weapon@{이} 우렁찬 베이스로 바그너의 「라인의 황금」에서 꾸짖는 대목을 부른다.
 
-@The_weapon@{이} 포효하듯 노래한다. "I want to gut you like an animal!"
-
-@The_weapon@{이} 신나게 노래한다. "...another one bites the dust!"
-
-@The_weapon@{이} 노래한다. "Die when you die!"
-
-@The_weapon@{이} 노래한다. "I will survive!"
-
-@The_weapon@{이} 노래한다. "As long as I know how to carve I know I'm still alive."
-
-@The_weapon@{이} 노래한다. "You spin me right round baby, right round..."
-
-w:1
-@The_weapon@{이} 우렁찬 베이스로 노래한다. "Despicable dogs, put down the jewellery!"
-
-w:1
-@The_weapon@{이} 우렁찬 베이스로 노래한다. "I have faith in your faithlessness, not your fidelity! But dauntlessly - I defy you all!"
-
-w:1
-@The_weapon@{이} 우렁찬 베이스로 노래한다. "Too hard for you... because you're too stupid!"
-
-w:1
-@The_weapon@{이} 우렁찬 베이스로 노래한다. "Bring it in there... as I command! Pile the hoard... into a heap!"
-
-w:1
-@The_weapon@{이} 천둥 같은 베이스로 노래한다. "Come here, you cur! If you want to measure, measure yourself against me!"
-
-w:1
-@The_weapon@{이} 우르릉거리는 베이스로 노래한다. "You slyly... evade the POINT."
-
-w:1
-@The_weapon@{이} 우르릉거리는 베이스로 노래한다. "Shall I exert myself... against the miscreant for you?"
-
-w:1
-@The_weapon@{이} 우르릉거리는 베이스로 노래한다. "But fall will the foe... with your cunning's aid!"
-
-w:1
-@The_weapon@{이} 우르릉거리는 베이스로 노래한다. "Enough, blasphemous fool!"
-
-w:1
-@The_weapon@{이} 우르릉거리는 베이스로 노래한다. "Leave him... his slavering fury!"
+@The_weapon@{이} 낮게 울리는 베이스로 바그너의 「라인의 황금」 한 대목을 부른다.
 %%%%
 #ko-verified: 0.35.0
 _real_song_high_tension_
 
-@The_weapon@{이} 노래한다. "We are the champions of the world!"
+@The_weapon@{이} 퀸의 「위 아 더 챔피언스」를 부른다.
 
-@The_weapon@{이} 노래한다. "Ain't no stopping us now..."
+@The_weapon@{이} 「아무도 우릴 멈출 수 없어」를 부른다.
 
-@The_weapon@{이} 노래한다. "I did it my way!"
+@The_weapon@{이} 프랭크 시나트라의 「마이 웨이」를 부른다.
 
-w:1
-@The_weapon@{이} 우렁찬 베이스로 노래한다. "Tremble with terror, abject throng!"
+@The_weapon@{이} 우렁찬 베이스로 바그너의 「라인의 황금」에서 복수를 맹세하는 대목을 부른다.
 
-w:1
-@The_weapon@{이} 우렁찬 베이스로 노래한다. "Rascally robber! Rogue! Ruffian!"
-
-w:1
-@The_weapon@{이} 우렁찬 베이스로 노래한다. "Terrible vengeance... I vow for this wrong!"
-
-w:1
-@The_weapon@{이} 우렁찬 베이스로 노래한다. "Ah! Crushed! Shattered! Of wretches the wretchedest slave!"
-
-w:1
-@The_weapon@{이} 천둥 같은 베이스로 노래한다. "Breche denn alles!"
-
-w:1
-@The_weapon@{이} 조롱하는 테너로 노래한다. "Does a mist deceive me? Does a dream mock me? How anxious and pale... you've a-sudden become!"
+@The_weapon@{이} 비웃는 테너로 바그너의 「라인의 황금」 한 대목을 부른다.
 %%%%
 #ko-verified: 0.35.0
 _screams_

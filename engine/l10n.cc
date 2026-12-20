@@ -550,6 +550,54 @@ std::string localise_ui(const std::string &text)
         t = _localise_runs(core);
     if (t == core)
         t = _localise_columns(core);
+    // DCSS-Korean: a comma list of names ("bat-form, flying, very quick",
+    // "extremely fast, flying, no casting,"): every item on its own; taken
+    // only when every item has a translation.
+    if (t == core && core.find(", ") != std::string::npos)
+    {
+        std::string body = core;
+        const bool comma = body.back() == ',';
+        if (comma)
+            body.pop_back();
+        std::string out;
+        bool all = true;
+        size_t pos = 0;
+        while (all)
+        {
+            const size_t e = body.find(", ", pos);
+            const std::string item = body.substr(pos, e == std::string::npos
+                                                      ? std::string::npos
+                                                      : e - pos);
+            const std::string ti = item.empty() ? item : localise_ui(item);
+            if (!has_hangul(ti))
+                all = false;
+            out += ti;
+            if (e == std::string::npos)
+                break;
+            out += ", ";
+            pos = e + 2;
+        }
+        if (all)
+            t = out + (comma ? "," : "");
+    }
+    // DCSS-Korean: a whole piece in parentheses ("(boots unavailable)",
+    // "(You have a pair of horns on your head.)"): translate the inside.
+    if (t == core && core.size() > 3 && core.front() == '('
+        && core.back() == ')')
+    {
+        const std::string inner = core.substr(1, core.size() - 2);
+        const std::string ti = localise_ui(inner);
+        if (ti != inner)
+            t = "(" + ti + ")";
+    }
+    // DCSS-Korean: a message shown again on a screen (message history,
+    // shop gold line, notes): try the message catalog as well.
+    if (t == core && _catalog && _catalog->size())
+    {
+        const std::string m = _catalog->translate(core);
+        if (has_hangul(m))
+            t = m;
+    }
     if (t == core)
     {
         _log_untranslated(core);
@@ -576,6 +624,14 @@ std::string localise_fragment(const std::string &frag)
     if (!cat)
         return frag;
     return cat->translate_fragment(frag);
+}
+
+// DCSS-Korean: see l10n.h.
+std::string localise_abbrevs(const std::string &text)
+{
+    if (!_get_catalog() || !_ui_catalog)
+        return text;
+    return _ui_catalog->abbrevs(text);
 }
 
 void reset()

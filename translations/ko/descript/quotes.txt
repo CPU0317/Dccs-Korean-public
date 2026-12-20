@@ -1,6 +1,12 @@
 # DCSS 0.35.0 한국어 번역 — 원문: reference/en/descript/quotes.txt
 %%%%
 #ko-verified: 0.35.0
+An opulent altar of Gozag
+
+(시 요약) 황금을 연인처럼 섬기는 사람을 풍자하며, 돈이야말로 가장 힘센 기사라고 비꼰다.
+    -프란시스코 데 케베도, 「돈 디네로는 힘센 기사」, 1603.
+%%%%
+#ko-verified: 0.35.0
 A broken pillar
 
 “압살롬이 살았을 때에 자기를 위하여 한 기둥을 마련하여 세웠으니, 이는 왕의 골짜기에 있느니라.
@@ -75,6 +81,12 @@ A gateway to Hell
     -단테 알리기에리,_신곡_, “지옥 편”, 장편시 3. 1315년 경.
 %%%%
 #ko-verified: 0.35.0
+A gateway to a ziggurat
+
+(인용 요약) 엉터리 영어 번역으로 유명해진 게임 대사로, 선장이 "모든 지그를 띄워라!"라고 외치는 장면이다.
+    -고전 슈팅 게임 「제로 윙」, 1990.
+%%%%
+#ko-verified: 0.35.0
 A gateway to the decaying netherworld of Tartarus
 
 <Tartarus>
@@ -99,6 +111,12 @@ A granite statue
     -퍼시 비시 셸리, 「오지만디아스」. 1818.
 %%%%
 #ko-verified: 0.35.0
+A hide-covered altar of Uskayaw
+
+(노래 가사 요약) 어지러울 만큼 춤추며 빙글빙글 도는데도 사람들이 더 하라고 외치는 장면을 노래한다.
+    -프로콜 하럼, 「창백한 그림자」, 1967.
+%%%%
+#ko-verified: 0.35.0
 A one-way gate to the infinite horrors of the Abyss
 
 “그리고 네가 오랫동안 심연을 들여다보면, 심연도 너를 들여다본다.”
@@ -110,6 +128,12 @@ A one-way gate to the infinite horrors of the Abyss
  싶다면 적어도 그 두 배는 빨리 달려야 해!”
     -Lewis Carroll, _Through the Looking-Glass, and What Alice Found There_,
 ch. 2 “The Garden of Live Flowers”. 1871.
+%%%%
+#ko-verified: 0.35.0
+The open sea
+
+(인용 요약) 물고기들의 이상하고 생각 없는 아름다움과, 약한 것을 잡아먹는 순진한 악을 곱씹는다.
+    -에이브럼 데이비드슨, 「다곤」, 1959.
 %%%%
 #ko-verified: 0.35.0
 A portal to a secret trove of treasure
@@ -125,6 +149,12 @@ A portal to a secret trove of treasure
     -『아라비안 나이트』. 리처드 F. 버턴 경 영역, 1885.
 %%%%
 #ko-verified: 0.35.0
+A portal to somewhere
+
+(인용 요약) 단 위에 뚫린 커다란 구멍이 살아 숨 쉬듯 줄었다 늘었다 하는 모습을 그린다.
+    -로런스 옙, 「드래곤 워」, 1992.
+%%%%
+#ko-verified: 0.35.0
 A rock wall
 
 “법이 옳은지
@@ -136,6 +166,12 @@ A rock wall
     -오스카 와일드, 「레딩 감옥의 노래」. 1898.
 %%%%
 #ko-verified: 0.35.0
+A sacrificial altar of Ru
+
+(인용 요약) 화자가 자기 몸을 하나씩 떼어 서랍과 옷장에 넣어 두는 기묘한 장면으로, 모든 것을 내려놓음을 그린다.
+    -셀레스철 내비게이션스, 「저격수」, 1995.
+%%%%
+#ko-verified: 0.35.0
 A shaft
 
 “중력은 크리스천에게는 그저 성가신 것이었지만, 교황과 이교도와 절망에게는 공포였다.
@@ -143,6 +179,18 @@ A shaft
  깊이의 광산 수직굴에 떨어뜨려도, 바닥이 웬만큼 부드럽다면 바닥에 닿아 살짝 놀라고는
  걸어가 버린다. 쥐는 죽고, 사람은 부서지고, 말은 터져 버린다.”
     -J.B.S. Haldane, “On Being The Right Size”. March 1926.
+%%%%
+#ko-verified: 0.35.0
+A shimmering altar of Xom
+
+(인용 요약) 현자가 엄숙하게 고개를 숙이고는 좋은 일과 나쁜 일은 아무 차이도 없다고 거칠게 말하는 우스개다.
+    -윈트, 트위터 게시물, 2014.
+%%%%
+#ko-verified: 0.35.0
+A staircase leading out of the dungeon
+
+(인용 요약) 탐험을 끝없이 이어 가다 보면 결국 출발한 곳으로 돌아와 그곳을 처음으로 제대로 알게 된다는 시구다.
+    -T. S. 엘리엇, 「리틀 기딩」, 『네 개의 사중주』, 1943.
 %%%%
 #ko-verified: 0.35.0
 A staircase to the Ecumenical Temple
@@ -171,11 +219,47 @@ A staircase to the Tomb
     -Alexander the Great's epitaph.
 %%%%
 #ko-verified: 0.35.0
+A stormy altar of Qazlal
+
+(인용 요약) 등 뒤에서 몰아치는 폭풍이 역사의 천사를 미래로 떠밀고, 그 앞에는 잔해가 하늘까지 쌓인다는 글이다.
+    -발터 베냐민, 「역사철학 테제」, 1940.
+%%%%
+#ko-verified: 0.35.0
 A tree
 
 “나는 나무가 좋다. 나무는 다른 무엇보다도 자기가 살아야 하는 방식을 체념하고 받아들인 것처럼
  보이기 때문이다.”
     -윌라 캐더, 『오 개척자여!』. 1913.
+%%%%
+#ko-verified: 0.35.0
+Abyss
+
+(인용 요약) 이 세계에서는 자기 골수조차 제멋대로 여행을 떠날 수 있으니 상식대로 생각하면 안 된다는 기괴한 이야기다.
+    -조너선 워직, 『끔찍한 병원』, 2021.
+%%%%
+#ko-verified: 0.35.0
+Desolation
+
+(시 요약) 소금 광산에서 소금이 노래하는 것을 들었다며 평범한 소금을 찬미한다.
+    -파블로 네루다, 「소금을 기리는 노래」, 1957.
+%%%%
+#ko-verified: 0.35.0
+Elven Halls
+
+(인용 요약) 엘프는 경이롭고 매혹적이라는 말을 하나씩 늘어놓다가, 그 말들의 본래 뜻은 무시무시하다는 것을 비꼰다.
+    -테리 프래쳇, 『영주와 귀부인』, 1992.
+%%%%
+#ko-verified: 0.35.0
+Orcish Mines
+
+(노래 가사 요약) 16톤을 퍼 날라도 남는 건 늙어 가는 몸과 늘어나는 빚뿐이라는 광부의 노래다.
+    -멀 트래비스, 「16톤」, 1946.
+%%%%
+#ko-verified: 0.35.0
+Shoals
+
+(게임 인용 요약) 우리는 모두 넓은 바다 위의 섬이라는 오래된 비유를 요즘 들어 자주 떠올린다는 독백이다.
+    -게임 「바다는 모든 것을 삼킨다」, 2012.
 %%%%
 #ko-verified: 0.35.0
 Tartarus
@@ -233,10 +317,34 @@ Awaken Armour spell
 수 있다면, 분명 우리가 같은 대의를 위해 싸운다고 말할 것이다."
 %%%%
 #ko-verified: 0.35.0
+Awaken Forest spell
+
+(만화 대사 요약) 저승의 여신과 천둥의 신이 나무와 싸우다 다친 사람의 죽음을 두고 우스꽝스럽게 다툰다.
+    -리치 벌루, 『오더 오브 더 스틱』, 874화.
+%%%%
+#ko-verified: 0.35.0
 Banishment spell
 
 “망각의 거대한 강이 우리를 이름 없는 심연으로 휩쓸어 가고 있다.”
     -에르네스트 르낭, 『회상』
+%%%%
+#ko-verified: 0.35.0
+Bat Form ability
+
+(노래 가사 요약) 박쥐들이 종탑을 떠났고 희생자들의 피는 이미 빨렸다는 음산한 노래다.
+    -바우하우스, 「벨라 루고시는 죽었다」, 1979.
+%%%%
+#ko-verified: 0.35.0
+Bend Time ability
+
+(인용 요약) 세월의 손길은 헤라클레스의 몽둥이보다 더 큰 일을 해낸다는 짧은 말이다.
+    -제임스 브랜치 캐벌, 「에크벤의 길」, 1929.
+%%%%
+#ko-verified: 0.35.0
+Brain Bite spell
+
+(드라마 대사 요약) 머릿속을 노리는 괴물에게, 네가 원하는 건 내 뇌지만 절대 못 준다고 맞서는 장면이다.
+    -영국 드라마 「레드 드워프」, 1993.
 %%%%
 #ko-verified: 0.35.0
 Call Canine Familiar spell
@@ -248,6 +356,12 @@ Call Canine Familiar spell
  그에게는 낯선 표정을 보았는지, 그가 덧붙였다. ‘아, 선생, 도시에 사는 분들은 사냥꾼의
  심정을 알 수 없지요.’”
     -Bram Stoker, _Dracula_. 1897.
+%%%%
+#ko-verified: 0.35.0
+Cause Fear spell
+
+(노래 가사 요약) 미란다가 노래하자 모두 고개를 돌렸고, 올가미에 익숙한 사람들은 순순히 따른다는 내용이다.
+    -마스 볼타, 「미란다, 그 유령은 더는 거룩하지 않아」, 2005.
 %%%%
 #ko-verified: 0.35.0
 Chain Lightning spell
@@ -266,6 +380,24 @@ Charm spell
     -Bram Stoker, _Dracula_. 1897.
 %%%%
 #ko-verified: 0.35.0
+Corrupt ability
+
+(시 요약) 창가로 더듬어 가 세상을 느끼려는 화자가 길모퉁이에서 노래하는 자신의 광기를 듣는다.
+    -T. S. 엘리엇, 「프루프록의 철야제」, 1912.
+%%%%
+#ko-verified: 0.35.0
+Curse of Agony spell
+
+(영화 대사 요약) 낯선 이의 고통과 친구의 괴로움을 견딜 수 없지 않으냐며, 세상 한가운데 고통의 노래가 있다고 속삭인다.
+    -영화 「헬레이저 3」, 1992.
+%%%%
+#ko-verified: 0.35.0
+Dragon's Call spell
+
+(인용 요약) 용들이 사라진 곳에서 죽지도 잠들지도 기다리지도 않은 채 누워 있다는 신비로운 묘사다.
+    -테리 프래쳇, 『경비대! 경비대!』, 1990.
+%%%%
+#ko-verified: 0.35.0
 Duel ability
 
 결투(명사): 두 원수가 화해하기 전에 치르는 격식 있는 의식. 만족스럽게 치르려면 대단한 솜씨가 필요하며,
@@ -273,10 +405,46 @@ Duel ability
     -Ambrose Bierce, _The Devil's Dictionary_, 1906.
 %%%%
 #ko-verified: 0.35.0
+Ensorcelled Hibernation spell
+
+(노래 가사 요약) 달콤한 꿈은 이런 것으로 이루어져 있으니 누가 반박하겠느냐는 노래다.
+    -유리스믹스, 「달콤한 꿈」, 1983.
+%%%%
+#ko-verified: 0.35.0
 Eringya's Surprising Crocodile spell
 
 에린갸가 습지 보존을 두고 벌어진 유난히 험악한 논쟁의 마무리 발언으로 이 주문을 처음 선보였다는 전설이
 널리 퍼져 있지만, 오늘날 학자들은 대부분 지어낸 이야기로 본다.
+%%%%
+#ko-verified: 0.35.0
+Fire Storm spell
+
+(카드 문구 요약) 파괴에는 섬세함이 없다고 말한 사람들은 이제 다 죽었다는 농담이다.
+    -자야 발라드, 「매직: 더 개더링」 카드 문구.
+%%%%
+#ko-verified: 0.35.0
+Frozen Ramparts spell
+
+(노래 가사 요약) 얇은 얼음 위를 지나는데 뒤에서 얼음벽이 삐걱거리고, 쫓기는 토끼처럼 달아나는 모습이다.
+    -제스로 툴, 「새날의 얇은 얼음 위에서 미끄러지기」, 1974.
+%%%%
+#ko-verified: 0.35.0
+Irradiate spell
+
+(노래 가사 요약) 하늘의 번쩍임이 죽음을 알리고 원자의 물결이 집과 사람을 휩쓰는 핵전쟁의 공포를 노래한다.
+    -블랙 사바스, 「전기 장례식」, 1970.
+%%%%
+#ko-verified: 0.35.0
+Iskenderun's Battlesphere spell
+
+(만화 인용 요약) 근접 항공 지원이 있으면 웬만한 실수는 다 덮인다는 용병의 격언이다.
+    -하워드 테일러, 『슐록 용병단』, 2008.
+%%%%
+#ko-verified: 0.35.0
+Launch Clockwork Bee spell
+
+(영화 대사 요약) 항공 법칙대로라면 벌은 날개가 너무 작아 날 수 없지만, 벌은 그런 건 신경 쓰지 않고 난다는 내용이다.
+    -영화 「꿀벌 대소동」, 2007.
 %%%%
 #ko-verified: 0.35.0
 Lee's Rapid Deconstruction spell
@@ -294,6 +462,12 @@ Lee's Rapid Deconstruction spell
  안에 있는 모든 방백과 온 백성에게 덮이니, 삼손이 죽을 때에 죽인 자가 살았을 때에 죽인
  자보다 더 많았더라.”
     -KJV Bible, Judges 16:27-30.
+%%%%
+#ko-verified: 0.35.0
+Magic Dart spell
+
+(노래 가사 요약) 권력자들은 늘 요령을 알고 있어, 착한 사람은 언제나 맞히는 마법 화살만큼 교활할 수 없다는 독일어 노래다.
+    -아스프, 「변신 1~3」, 2008.
 %%%%
 #ko-verified: 0.35.0
 Mass Confusion spell
@@ -321,6 +495,12 @@ Mephitic Cloud spell
     -Thomas Mann, _Der Tod in Venedig_, 1911.
 %%%%
 #ko-verified: 0.35.0
+Mercury Arrow spell
+
+(인용 요약) 연금술 논문에서 원소들이 저마다 자랑하는데, 수은만은 이도 저도 아닌 모호함으로 그려진다는 설명이다.
+    -캐런 핑커스, 『연금술의 수은』, 2009.
+%%%%
+#ko-verified: 0.35.0
 Nazja's Percussive Tempering spell
 
 학자들은 오랫동안 망치가 이 주문을 떠받치는 복잡한 구조 강화 마법을 감추려는 연출일 뿐이라고 여겼지만,
@@ -332,6 +512,18 @@ Passwall spell
 
 “그이는 빠져나가는 가장 좋은 길은 언제나 뚫고 지나가는 거래요.”
     -Robert Frost, _A Servant to Servants_. 1915.
+%%%%
+#ko-verified: 0.35.0
+Petrify spell
+
+(만화 인용 요약) 너무 오래 지킨 자세는 굳고, 너무 오래 믿은 믿음은 교조가 되고, 오래 지은 표정은 가면이 된다는 말이다.
+    -도로시 갬브렐, 『고양이와 소녀』, 2011.
+%%%%
+#ko-verified: 0.35.0
+Poison Arrow spell
+
+(인용 요약) 복도의 화살표 표지를 보며 그것이 한때는 피할 수 없는 쇠 화살이었음을 떠올린다.
+    -호르헤 루이스 보르헤스, 「변이」, 1960.
 %%%%
 #ko-verified: 0.35.0
 Sacrifice Love ability
@@ -358,9 +550,33 @@ Shatter spell
     -KJV Bible, Joshua 6:20-21.
 %%%%
 #ko-verified: 0.35.0
+Slimify ability
+
+(영화 대사 요약) 가벼운 열에서 시작해 점점 더 기괴한 증상을 늘어놓으며 진지하게 병을 설명하는 코미디 장면이다.
+    -영화 「에어플레인」, 1980.
+%%%%
+#ko-verified: 0.35.0
+Slouch ability
+
+(시 요약) 시간은 속이지 않고도 매번 이기는 탐욕스러운 노름꾼이라며 저물어 가는 하루를 노래한다.
+    -샤를 보들레르, 『악의 꽃』 85편 「시계」, 1861.
+%%%%
+#ko-verified: 0.35.0
 Spellspark Servitor spell
 
 <spellspark servitor>
+%%%%
+#ko-verified: 0.35.0
+Sticky Flame spell
+
+(인용 요약) 사람에게 불을 주면 하루가 따뜻하지만, 사람에게 불을 붙이면 남은 평생이 따뜻하다는 섬뜩한 농담이다.
+    -테리 프래쳇, 『징고』, 1997.
+%%%%
+#ko-verified: 0.35.0
+Step From Time ability
+
+(만화 인용 요약) 유리 달 아래에서는 시간이 기어가기도, 번지기도, 거꾸로 흐르기도 한다는 묘사다.
+    -앤서니 올리베이라, 『어벤저스 아카데미』, 2024.
 %%%%
 #ko-verified: 0.35.0
 Summon Demon spell
@@ -371,6 +587,12 @@ Summon Demon spell
     -William Shakespeare, _The Tragedy of Hamlet, Prince of Denmark_, III, 2.
 %%%%
 #ko-verified: 0.35.0
+Summon Illusion spell
+
+(노래 가사 요약) 나는 복사본의 복사본일 뿐이고, 내가 하는 모든 말은 이미 누군가 했던 말이라는 노래다.
+    -나인 인치 네일스, 「카피 오브 어」, 2013.
+%%%%
+#ko-verified: 0.35.0
 Summon Seismosaurus Egg spell
 
 동물학자들은 이 동물이 수백 년 전에 멸종했다고 굳게 믿었다. 그러다 엉뚱한 귀족의 머리카락을 빠지게 만든
@@ -378,6 +600,24 @@ Summon Seismosaurus Egg spell
 
 발견 직후 넉넉한 자금을 지원받은 탐사대가 여럿 꾸려졌지만, 이 박물학자들 사이의 때로는 폭력적인 경쟁에도
 불구하고(아니, 어쩌면 그 때문에) 이 도마뱀들의 둥지가 어디인지는 오늘날까지도 알려지지 않았다.
+%%%%
+#ko-verified: 0.35.0
+Swiftness spell
+
+(인용 요약) 일이든 모임이든 마음에 안 들면 그냥 걸어 나가도 된다고 외치는 인터넷 우스개다.
+    -다샤레존, 트위터 게시물, 2018.
+%%%%
+#ko-verified: 0.35.0
+Temporal Distortion ability
+
+(인용 요약) 세상을 구하면서 동시에 파괴하는 것은 시간이 매 순간 하는 일이라는 대화다.
+    -테리 프래쳇, 『시간 도둑』, 2001.
+%%%%
+#ko-verified: 0.35.0
+Waterstrike spell
+
+(노래 가사 요약) 물이 녹이고, 물이 쓸어 가고, 바다 밑에 물이 있다는 말을 되풀이하는 노래다.
+    -토킹 헤즈, 「일생에 한 번」, 1980.
 %%%%
 #ko-verified: 0.35.0
 acid dragon scales
@@ -563,6 +803,12 @@ dagger
     -영국 전래 발라드, 「토머스 경과 고운 애닛」, 1650년경.
 %%%%
 #ko-verified: 0.35.0
+dark maul
+
+(만화 대사 요약) 커다란 몽둥이를 들고 "이 정도 굵기면 적당하겠군" 하고 말하는 장면이다.
+    -야누시 흐리스타, 『카이코와 코코시』.
+%%%%
+#ko-verified: 0.35.0
 demon blade
 
 “Quemadmodum gladius neminem occidit: occidentis telum est.”
@@ -582,6 +828,12 @@ demon trident
      1749.
 %%%%
 #ko-verified: 0.35.0
+demon whip
+
+(인용 요약) 발로그가 다리에서 떨어지면서도 채찍을 휘둘러 간달프를 함께 끌어내리는 장면이다.
+    -J. R. R. 톨킨, 『반지 원정대』, 1954.
+%%%%
+#ko-verified: 0.35.0
 dire flail
 
 “‘하! 하! 하!’ 그의 부하 둘이 웃었다. ‘우리 용감한 동포가 그 용맹한 기사의 해골을 박살 내는
@@ -592,6 +844,12 @@ dire flail
 dreamdust necklace
 
 <dreamshard necklace>
+%%%%
+#ko-verified: 0.35.0
+dreamshard necklace
+
+(노래 가사 요약) 이토록 큰 행복은 처음이라 깨어 보면 꿈일까 두렵다는 노래다.
+    -딕 파월, 「꿈이었을까」, 1928.
 %%%%
 #ko-verified: 0.35.0
 eudemon blade
@@ -606,6 +864,12 @@ eveningstar
     -T. M. Allison, “The Flail and Kindred Tools (from a historical and
      literary standpoint)”, _Archaeologia Aeliana_, Third Series, vol. IV.
      1908.
+%%%%
+#ko-verified: 0.35.0
+eveningstar "Brilliance"
+
+(인용 요약) 어둠이 두렵다는 말에, 어둠은 빛을 가두기 때문에 두려워할 만하다고 답하는 대화다.
+    -A. C. H. 스미스, 『다크 크리스털』 소설판, 1982.
 %%%%
 #ko-verified: 0.35.0
 executioner's axe
@@ -651,6 +915,12 @@ flail
  좀처럼 빗나가지 않았고, 맞히면 도리깨가 청동 투구와 해골을 한꺼번에 박살 냈다.”
     -James A. Wylie, _The History of Protestantism_, vol. I, book 3, ch. 15
      “John Huss and the Hussite Wars”. 1878.
+%%%%
+#ko-verified: 0.35.0
+frozen axe "Frostbite"
+
+(영화 대사 요약) 복수는 차갑게 식혀서 먹어야 제맛이라는 클링온 속담이다.
+    -영화 「스타 트렉 2: 칸의 분노」, 1982.
 %%%%
 #ko-verified: 0.35.0
 giant club
@@ -721,6 +991,12 @@ halberd
      ca. 1840.
 %%%%
 #ko-verified: 0.35.0
+hammer
+
+(민요 요약) 존 헨리가 휘두른 망치가 얼마나 무거웠는지, 그리고 그가 일하다 쓰러진 이야기를 노래한다.
+    -민요 「존 헨리」, 20세기 초.
+%%%%
+#ko-verified: 0.35.0
 hand axe
 
 “리지 보든이 도끼를 들고
@@ -730,9 +1006,27 @@ hand axe
     -A popular skipping-rope rhyme, after 1893.
 %%%%
 #ko-verified: 0.35.0
+hand cannon
+
+(인용 요약) 손이 아니라 눈으로 겨누고, 손이 아니라 마음으로 쏜다는 사수의 다짐이다.
+    -스티븐 킹, 『다크 타워 3: 황무지』.
+%%%%
+#ko-verified: 0.35.0
+horn of Geryon
+
+(경전 요약) 여호수아가 제사장들에게 뿔나팔을 불게 하자 여리고 성벽이 무너졌다는 이야기다.
+    -『성경』 여호수아 6장.
+%%%%
+#ko-verified: 0.35.0
 ice dragon scales
 
 <steam dragon scales>
+%%%%
+#ko-verified: 0.35.0
+iron giant
+
+(영화 대사 요약) 금속으로 만들어졌어도 감정이 있고 생각을 하니 영혼이 있으며, 영혼은 죽지 않는다고 말해 주는 장면이다.
+    -영화 「아이언 자이언트」, 1999.
 %%%%
 #ko-verified: 0.35.0
 javelin
@@ -757,6 +1051,12 @@ lajatang
     -John Pierpont, “The Ballot”. ca. 1850.
 %%%%
 #ko-verified: 0.35.0
+large rock
+
+(영가 요약) 바위로 달려가 얼굴을 숨기려 해도 바위가 여기엔 숨을 곳이 없다고 외친다는 노래다.
+    -흑인 영가, 19세기.
+%%%%
+#ko-verified: 0.35.0
 tower shield
 
 <buckler>
@@ -767,6 +1067,12 @@ leather armour
 “인간을 그 무엇도 일그러뜨리지 못하리,
  갑옷의 쇠 죔쇠만큼은.”
     -William Blake, “Auguries of Innocence”, 99-100. 1803.
+%%%%
+#ko-verified: 0.35.0
+long sword
+
+(인용 요약) 흑요석 날을 박은 아즈텍 군대의 무서운 넓적칼과 싸운 정복자들의 기록이다.
+    -베르날 디아스 델 카스티요, 『누에바 에스파냐 정복기』, 1623.
 %%%%
 #ko-verified: 0.35.0
 longbow
@@ -783,6 +1089,12 @@ mace
 “[제 안은] 이 로비를 말다툼하는 식민지 대리인들로 채워, 그들 사이의 평화를 지키려고 매 순간
  의장의 지휘봉이 끼어들어야 하게 만들려는 것이 아닙니다.”
     -Edmund Burke, “On Conciliation with America”, speech in Parliament. 1775.
+%%%%
+#ko-verified: 0.35.0
+manual
+
+(인용 요약) 설명서도 쓸모는 있지만 그것을 삶 자체로 착각해서는 안 된다는 말이다.
+    -로버트 풀검.
 %%%%
 #ko-verified: 0.35.0
 morningstar
@@ -811,6 +1123,12 @@ pearl dragon scales
 <steam dragon scales>
 %%%%
 #ko-verified: 0.35.0
+phantom mirror
+
+(인용 요약) 복도 끝 거울이 우리를 지켜보는 듯해서, 거울과 성교는 사람 수를 늘리니 끔찍하다는 말이 떠오르는 장면이다.
+    -호르헤 루이스 보르헤스, 「틀뢴, 우크바르, 오르비스 테르티우스」, 1947.
+%%%%
+#ko-verified: 0.35.0
 potion
 
 “그래서 나는 그녀에게, 내 기술이 가르친 대로,
@@ -821,6 +1139,18 @@ potion
  빌려 입은 무덤에서 그녀를 꺼내도록 도우라 했소.
  물약의 힘이 다할 때가 바로 그때였으니.”
     -윌리엄 셰익스피어, 『로미오와 줄리엣』
+%%%%
+#ko-verified: 0.35.0
+potion of curing
+
+(연설 요약) 위스키가 대화의 기름이자 좋은 친구들과 나누는 술이라면 나는 찬성한다는 연설의 한 대목이다.
+    -노아 S. 스웨트, 「위스키에 관해 말하자면」, 1952.
+%%%%
+#ko-verified: 0.35.0
+potion of enlightenment
+
+(만화 대사 요약) 땅에 묶인 끈을 놓고 텅 빈 곳으로 들어가 바람이 되라는 가르침이다.
+    -애니메이션 「코라의 전설」, 2014.
 %%%%
 #ko-verified: 0.35.0
 potion of invisibility
@@ -843,6 +1173,12 @@ potion of lignification
  움켜쥐는 뿌리가 되어 땅에 박혔네.
  그 얼굴은 둘러싼 잎사귀에 가려졌네.”
     -Ovid, _Metamorphoses_, Book I:253-259, trans. Brookes More. 1922
+%%%%
+#ko-verified: 0.35.0
+potion of moonshine
+
+(연설 요약) 위스키가 순수함을 더럽히고 이성을 무너뜨리는 악마의 술이라면 나는 반대한다는 연설의 한 대목이다.
+    -노아 S. 스웨트, 「위스키에 관해 말하자면」, 1952.
 %%%%
 #ko-verified: 0.35.0
 potion of resistance
@@ -881,6 +1217,12 @@ quarterstaff
  한 방 칠 때마다 온 숲이 울렸네,
  그토록 세차게 싸웠네.”
     -Anonymous, “Robin Hood and the Tanner”.
+%%%%
+#ko-verified: 0.35.0
+quick blade
+
+(찬송 요약) 그분이 무서운 칼의 운명적 번개를 풀어 놓으셨다는 한 줄이다.
+    -줄리아 워드 하우, 「공화국 전투 찬가」, 1861.
 %%%%
 #ko-verified: 0.35.0
 rapier
@@ -924,6 +1266,18 @@ ring of evasion
 <ring>
 %%%%
 #ko-verified: 0.35.0
+ring of fire
+
+(노래 가사 요약) 사랑은 불타는 것이라 불의 고리를 만든다는 노래다.
+    -준 카터와 멀 킬고어, 「불의 고리」, 1963.
+%%%%
+#ko-verified: 0.35.0
+ring of flight
+
+(인용 요약) 사람 몸에 자연스럽게 붙어 있는 날개의 논리에 의사가 놀라는 장면이다.
+    -가브리엘 가르시아 마르케스, 「거대한 날개를 가진 노인」, 1955.
+%%%%
+#ko-verified: 0.35.0
 ring of ice
 
 “어떤 이는 세상이 불로 끝나리라 하고,
@@ -938,9 +1292,21 @@ ring of ice
     -Robert Frost, “Fire and Ice”. 1920.
 %%%%
 #ko-verified: 0.35.0
+ring of intelligence
+
+(만화 대사 요약) 무언가를 해 보고 나서 벌써 똑똑해진 것 같다고 말하는 짧은 대화다.
+    -빌 워터슨, 『캘빈과 홉스』, 1993.
+%%%%
+#ko-verified: 0.35.0
 ring of magical power
 
 <ring>
+%%%%
+#ko-verified: 0.35.0
+ring of poison resistance
+
+(영화 대사 요약) 두 잔 모두 독이 들어 있었고, 자신은 몇 년 동안 독에 내성을 길렀다고 밝히는 장면이다.
+    -영화 「프린세스 브라이드」, 1987.
 %%%%
 #ko-verified: 0.35.0
 ring of positive energy
@@ -984,10 +1350,22 @@ ring of resist corrosion
 <ring>
 %%%%
 #ko-verified: 0.35.0
+ring of see invisible
+
+(인용 요약) 마음으로 보아야 잘 보이며, 정말 중요한 것은 눈에 보이지 않는다는 여우의 비밀이다.
+    -앙투안 드 생텍쥐페리, 『어린 왕자』, 1943.
+%%%%
+#ko-verified: 0.35.0
 ring of slaying
 
 “이미 죽인 것을 두 번 이상 죽이는 일에 매달리기에는 인생이 너무 짧다.”
     -Thomas Huxley
+%%%%
+#ko-verified: 0.35.0
+ring of stealth
+
+(노래 가사 요약) 숨바꼭질을 하다 자기가 어디 숨었는지 잊어버려 남은 시간을 스스로를 찾는 데 쓴다는 노래다.
+    -하워드 존스, 「숨바꼭질」, 1984.
 %%%%
 #ko-verified: 0.35.0
 ring of strength
@@ -1021,6 +1399,12 @@ scale mail
 <leather armour>
 %%%%
 #ko-verified: 0.35.0
+scimitar
+
+(인용 요약) 박물관 같은 진열장과 거대한 서재가 아래층 전체를 차지했다는, 칼에 얽힌 이야기의 시작이다.
+    -호르헤 루이스 보르헤스, 「칼의 형상」, 1953.
+%%%%
+#ko-verified: 0.35.0
 scroll
 
 “모든 열정에 떠밀려 다니다 내 영혼이
@@ -1032,6 +1416,18 @@ scroll
     -Oscar Wilde, _Helas_. 1881.
 %%%%
 #ko-verified: 0.35.0
+scroll of acquirement
+
+(인용 요약) 생각하기를 멈추고, 나는 짐승일 뿐이니 원하는 것을 달라고 기도문처럼 되뇌는 장면이다.
+    -스트루가츠키 형제, 『노변의 피크닉』, 1972.
+%%%%
+#ko-verified: 0.35.0
+scroll of amnesia
+
+(인용 요약) 복수는 공허하니 차라리 기억을 잃는 편이 낫겠다는 말이다.
+    -테라 린 차일즈.
+%%%%
+#ko-verified: 0.35.0
 scroll of blinking
 
 <scroll>
@@ -1040,6 +1436,12 @@ scroll of blinking
 scroll of brand weapon
 
 <scroll>
+%%%%
+#ko-verified: 0.35.0
+scroll of butterflies
+
+(인용 요약) 세상을 바꾸는 사건이 큰 폭탄 같은 것이라고들 생각했지만 사실은 아주 작은 일이라는 이야기다.
+    -닐 게이먼과 테리 프래쳇, 『멋진 징조들』, 1990.
 %%%%
 #ko-verified: 0.35.0
 scroll of enchant armour
@@ -1057,6 +1459,12 @@ scroll of fear
 “나는 내가 받은 상처를 복수하겠다. 사랑을 불러일으킬 수 없다면, 공포를 불러일으키겠다.”
     -Mary Shelley, _Frankenstein, or the Modern Prometheus_,
      Vol. II, Chapter 9. 1818 (1st Ed.)
+%%%%
+#ko-verified: 0.35.0
+scroll of fog
+
+(만화 대사 요약) 글쓰기의 목적은 약한 생각을 부풀리고 엉성한 논리를 흐리게 하는 것임을 깨닫고 이제 글쓰기가 즐겁다는 농담이다.
+    -빌 워터슨, 『캘빈과 홉스』, 1993.
 %%%%
 #ko-verified: 0.35.0
 scroll of identify
@@ -1090,11 +1498,29 @@ scroll of revelation
     -Lewis Carroll, _Sylvie and Bruno Concluded_, Chapter XI. 1895
 %%%%
 #ko-verified: 0.35.0
+scroll of noise
+
+(인용 요약) 기형인 사람들이 산다는 소문이 돈 요양원 터에 도서관이 세워져 사람들을 끌어들였다는 이야기다.
+    -조르조 데 마리아, 『토리노의 스무 날』, 1975.
+%%%%
+#ko-verified: 0.35.0
+scroll of silence
+
+(노래 가사 요약) 말하지 않고 이야기하고 귀 기울이지 않고 듣는 수많은 사람들 속의 침묵을 노래한다.
+    -사이먼 앤드 가펑클, 「침묵의 소리」, 1964.
+%%%%
+#ko-verified: 0.35.0
 scroll of summoning
 
 “그대가 하늘로부터 영광스럽게 수행원을 거느리고 하늘에 나타나, 그대의 소환하는 대천사들을
  보내어 그대의 두려운 심판을 선포하게 하실 때.”
     -John Milton, _Paradise Lost_, Book III, 1667.
+%%%%
+#ko-verified: 0.35.0
+scroll of teleportation
+
+(주문 요약) 여신들이 내려와 포로를 묶고 군대를 붙잡았으니 이제 사슬에서 풀려나라는 옛 독일 주문이다.
+    -메르제부르크 주문 제1편.
 %%%%
 #ko-verified: 0.35.0
 scroll of torment
@@ -1105,6 +1531,18 @@ scroll of torment
 scroll of vulnerability
 
 <scroll>
+%%%%
+#ko-verified: 0.35.0
+scythe
+
+(인용 요약) 곡식은 매일 베어야 하고, 이유는 모르지만 그래야만 한다는 본능에 관한 이야기다.
+    -레이 브래드버리, 「큰 낫」, 1943.
+%%%%
+#ko-verified: 0.35.0
+shillelagh "Devastator"
+
+(민요 요약) 더블린 가는 길에 몽둥이를 휘두르며 싸움판에 뛰어드는 아일랜드 사내의 노래다.
+    -아일랜드 민요 「더블린 가는 험한 길」, 19세기.
 %%%%
 #ko-verified: 0.35.0
 shortbow
@@ -1162,6 +1600,18 @@ giant club "Skullcrusher"
     -Lord Byron, _Childe Harold's Pilgrimage_, Canto the Second, Stanzas V-VI
 %%%%
 #ko-verified: 0.35.0
+spear
+
+(인용 요약) 전장에서는 창이 미늘창보다 낫다며 두 무기의 쓰임을 비교하는 무사의 가르침이다.
+    -미야모토 무사시, 『오륜서』, 1645.
+%%%%
+#ko-verified: 0.35.0
+staff
+
+(선문답 요약) 지팡이가 있으면 지팡이를 주고, 없으면 빼앗겠다는 선사의 수수께끼 같은 가르침이다.
+    -무문 혜개, 『무문관』 44칙, 1228.
+%%%%
+#ko-verified: 0.35.0
 staff of air
 
 <staff>
@@ -1208,6 +1658,12 @@ staff of earth
 <staff>
 %%%%
 #ko-verified: 0.35.0
+staff of fire
+
+(인용 요약) 마법사가 신의 말을 떠올리며, 세상 모든 존재 가운데 불만은 자신의 꿈 같은 아들이 환영임을 안다는 것을 깨닫는다.
+    -호르헤 루이스 보르헤스, 「원형의 폐허」, 1940.
+%%%%
+#ko-verified: 0.35.0
 steam dragon scales
 
 “그것의 비늘은 그것의 자랑이로다. 단단히 봉인한 것처럼 서로 붙어 있어, 하나하나가 서로
@@ -1235,9 +1691,21 @@ storm dragon scales
 <steam dragon scales>
 %%%%
 #ko-verified: 0.35.0
+storm talisman
+
+(인용 요약) 폭풍의 형태는 바람과 비의 폭풍을 부르니 그 힘을 조심하라는 노래다.
+    -브랜던 샌더슨, 『빛의 말씀』, 2014.
+%%%%
+#ko-verified: 0.35.0
 swamp dragon scales
 
 <steam dragon scales>
+%%%%
+#ko-verified: 0.35.0
+talisman of death
+
+(노래 가사 요약) 오래 살고 싶으면 노래하지 말라며, 넌 이미 죽은 몸이라고 되풀이하는 노래다.
+    -노마 타네가, 「넌 죽었어」, 1966.
 %%%%
 #ko-verified: 0.35.0
 throwing net
@@ -1245,6 +1713,12 @@ throwing net
 “그물에 갇혀 앉은
  겁먹은 것의 얼굴!”
     -에드나 세인트 빈센트 밀레이, 「한 해가 저물 때」. 1917.
+%%%%
+#ko-verified: 0.35.0
+tower shield of Ignorance
+
+(노래 가사 요약) 애써 위로 올라가려 하지 말고 아래에 머물라, 생각이 없으면 아픔도 없다는 노래다.
+    -대릴 홀과 존 오츠, 「생각이 없으면 아픔도 없다」, 1979.
 %%%%
 #ko-verified: 0.35.0
 trident
@@ -1306,6 +1780,12 @@ wand
 wand of acid
 
 <wand>
+%%%%
+#ko-verified: 0.35.0
+wand of charming
+
+(인용 요약) 매력은 겉치레가 아니라 남에게서 자신을 알아보는 힘이라는 글과, 홀린 듯 창문을 열고 "들어오소서, 주인님!" 하고 말해 버리는 장면이다.
+    -브램 스토커, 『드라큘라』, 1897 외.
 %%%%
 #ko-verified: 0.35.0
 wand of digging
@@ -1380,6 +1860,24 @@ whip
  하지만 그 채찍의 이름은
  그때 말하기엔 너무나 고귀했네.”
     -에밀리 디킨슨, 「몽둥이로 마음이 부서지는 게 아니라네」. 1865년경.
+%%%%
+#ko-verified: 0.35.0
+Aizul
+
+(노래 가사 요약) 괴물들이 따라잡기 전, 잠들 때까지 마음껏 뛰놀던 어린 시절을 그리워한다.
+    -테일러 스위프트, 「이노선트」, 2010.
+%%%%
+#ko-verified: 0.35.0
+Asterion
+
+(인용 요약) 미궁에 사는 아스테리온이 자신은 유일무이한 존재라며 남에게서 배울 것이 없다고 말한다.
+    -호르헤 루이스 보르헤스, 「아스테리온의 집」, 1947.
+%%%%
+#ko-verified: 0.35.0
+Antaeus
+
+(인용 요약) 이방인에게 억지로 씨름을 시켜 죽이던 거인 안타이오스를 헤라클레스가 땅에서 들어 올려 이긴 이야기를 다시 들려준다.
+    -프리모 레비, 『주기율표』, 1975.
 %%%%
 #ko-verified: 0.35.0
 Asmodeus
@@ -1467,6 +1965,18 @@ Frederick
     -마크 트웨인, 『마크 트웨인 자서전』. 1924.
 %%%%
 #ko-verified: 0.35.0
+Geryon
+
+(인용 요약) 머리 셋 달린 게리온이 태어난 내력과, 그가 헤라클레스의 힘에 쓰러진 일을 전한다.
+    -헤시오도스, 『신통기』, 기원전 700년경.
+%%%%
+#ko-verified: 0.35.0
+Harold
+
+(노래 가사 요약) 표적을 정하고 미끼를 던지고 그물을 펼쳐 결국 사람을 붙잡는 과정을 하나, 둘, 셋, 넷 세며 노래한다.
+    -프런트 242, 「헤드헌터」.
+%%%%
+#ko-verified: 0.35.0
 Ilsuiw
 
 “우리는 바다의 방들에서 머물렀네
@@ -1481,6 +1991,30 @@ Khufu
  보았다. 황금의 경이로서 그것은 내게 경례했고, 황금의 존재로서 내게 인사했으며, 황금의 기적으로서
  나는 그것을 기억하리라.”
     -로버트 히첸스, 『이집트의 마력』. 1910.
+%%%%
+#ko-verified: 0.35.0
+Kirke
+
+(인용 요약) 키르케의 집에 동료들이 돼지가 되어 갇혀 있으니, 홀로 구하러 가면 너도 돌아오지 못한다는 경고다.
+    -호메로스, 『오디세이아』.
+%%%%
+#ko-verified: 0.35.0
+Lernaean hydra
+
+(인용 요약) 헤라클레스의 두 번째 과업으로, 머리 하나를 자르면 둘이 돋는 히드라를 물리친 이야기다.
+    -디오도로스 시켈로스, 『역사 총서』, 기원전 1세기.
+%%%%
+#ko-verified: 0.35.0
+Lodul
+
+(만화 대사 요약) 영혼의 값은 얼마냐는 물음에 최저 시급이라고 대답하는 씁쓸한 농담이다.
+    -도로시 갬브렐, 『고양이와 소녀』, 2010.
+%%%%
+#ko-verified: 0.35.0
+Mara
+
+(경전 요약) 환상의 군주 마라가 사람들 사이를 지나가며 꿈을 꾸는 이들을 유혹했다는 이야기다.
+    -붓다, 『법구경』 1장 7절.
 %%%%
 #ko-verified: 0.35.0
 Maurice
@@ -1524,6 +2058,18 @@ Nikola
  판가름하게 될 것이다.”
     -니콜라 테슬라, 「평화 증진의 수단으로서 전선 없는 전기 에너지 전송」,
 『일렉트리컬 월드 앤드 엔지니어』. 1905년 1월 7일.
+%%%%
+#ko-verified: 0.35.0
+Norris
+
+(인용 요약) 오직 죽음만이 삶에 의미를 주며, 그 의미는 전적으로 부정적이라는 말이다.
+    -조르주 풀레.
+%%%%
+#ko-verified: 0.35.0
+Parghit
+
+(인용 요약) 큰 방망이로 칠 거라면 한 방에 끝내는 게 좋을 거라며 상대를 도발한다.
+    -미스터 베이스볼, 트위터 게시물, 2017.
 %%%%
 #ko-verified: 0.35.0
 Polyphemus
@@ -1595,6 +2141,12 @@ Urug
    -Jonathan Rigg, A dictionary of the Sunda language of Java. 1862.
 %%%%
 #ko-verified: 0.35.0
+Vv
+
+(인용 요약) 사람 흉내를 내는 존재가 겉모습만 여자일 뿐, 그 몸과 옷은 예의상 꾸민 것에 불과하다는 묘사다.
+    -N. K. 제미신, 『다섯 번째 계절』, 2015.
+%%%%
+#ko-verified: 0.35.0
 Cigotuvi's Monster
 
 “나는 그 비참한 것을 — 내가 만들어 낸
@@ -1603,6 +2155,12 @@ Cigotuvi's Monster
  알아들을 수 없는 소리를 중얼거렸고, 히죽 웃음이
  뺨에 주름을 잡았다.”
     -메리 셸리, 『프랑켄슈타인』. 1818.
+%%%%
+#ko-verified: 0.35.0
+Cloud Mage
+
+(노래 가사 요약) 신의 큰 계획이 펼쳐질 때 세상의 날씨에 큰돈을 거는 사람이 있다는 내용이다.
+    -앤드루 버드, 「신화에 거는 내기」, 2005.
 %%%%
 #ko-verified: 0.35.0
 ghost-faced bat
@@ -1646,10 +2204,22 @@ skeletal bat
 <bat>
 %%%%
 #ko-verified: 0.35.0
+spriggan baker
+
+(인용 요약) 위대하고 무시무시한 일을 이루려면 피와 땀과 차가 필요하다는 농담이다.
+    -에머리 R. 프라이, 『원더랜드』, 2016.
+%%%%
+#ko-verified: 0.35.0
 witch
 
 “너는 무당을 살려 두지 말지니라.”
     -킹 제임스 성경, 출애굽기 22:18.
+%%%%
+#ko-verified: 0.35.0
+__c_suffix
+
+(인용 요약) 친구 크란토르가 끔찍한 상처로 쓰러지자 펠레우스가 그를 위한 복수를 외치는 장면이다.
+    -오비디우스, 『변신 이야기』 12권.
 %%%%
 __d_suffix
 
@@ -1809,6 +2379,18 @@ bat
     -William Shakespeare, _Macbeth_, III, 2, line 40. 1605.
 %%%%
 #ko-verified: 0.35.0
+battlesphere
+
+(노래 가사 요약) 작은 빛을 내는 친구라고 자신을 소개하면서도 사실은 진짜 친구는 아니라고 말하는 엉뚱한 노래다.
+    -데이 마이트 비 자이언츠, 「네 영혼 속 새집」, 1989.
+%%%%
+#ko-verified: 0.35.0
+bes kemwar
+
+(인용 요약) 말레이시아 자 헛족이 믿는 질병의 정령으로, 구더기 정령이라 불린다는 설명이다.
+    -『괴물들의 책』, 2020.
+%%%%
+#ko-verified: 0.35.0
 boggart
 
 “그는 덤불마다 보가트로 여긴다.”
@@ -1820,6 +2402,12 @@ boggart
  괴롭힘당하는 것만큼 가슴 아픈 일은 없기에, 아버지와 특히 그 착한 아내의 마음은 이 사악하고
  보이지 않는 보가트의 악의로 날마다, 그래, 밤마다 갈가리 찢겼다.”
     -C.J.T., _Folk-lore and Legends: English_  1890.
+%%%%
+#ko-verified: 0.35.0
+bullfrog
+
+(노래 가사 요약) 전화로 연인에게 사랑을 고백하며 거절하면 날 잃게 될 거라고 노래하는 옛 유행가다.
+    -아이다 에머슨과 조지프 하워드, 「헬로 마이 베이비」.
 %%%%
 #ko-verified: 0.35.0
 bush
@@ -1865,6 +2453,12 @@ cherub
     -WEB 성경, 에스겔 10:4-5
 %%%%
 #ko-verified: 0.35.0
+chonchon
+
+(인용 요약) 밤에 소리 없이 날아다니며 병과 죽음을 알리는 올빼미 모습의 괴물 촌촌을 설명한다.
+    -『괴물들의 책』, 2015.
+%%%%
+#ko-verified: 0.35.0
 clockwork bee
 
 <Launch Clockwork Bee spell>
@@ -1900,6 +2494,24 @@ curse skull
     -Epitaph on William Shakespeare's grave
 %%%%
 #ko-verified: 0.35.0
+daeva
+
+(경전 요약) 다에바들은 함께 의논하다 미혹에 빠져 올바른 길을 고르지 못했다는 내용이다.
+    -『아베스타』, 야스나 30장.
+%%%%
+#ko-verified: 0.35.0
+demonspawn soul scholar
+
+(만화 대사 요약) 영혼이 있긴 하지만 무고한 피로 흠뻑 젖어 일그러졌다는 말에 오히려 반가워하는 장면이다.
+    -하워드 테일러, 『슐록 용병단』, 2008.
+%%%%
+#ko-verified: 0.35.0
+diamond obelisk
+
+(보고서 요약) 먼 미래 사람들에게 이곳이 위험하다고 알리려면 어떤 모양의 표지가 필요한지 논하는 글이다.
+    -샌디아 국립연구소 핵폐기물 경고 표지 보고서, 1993.
+%%%%
+#ko-verified: 0.35.0
 dormant clockwork bee
 
 <Launch Clockwork Bee spell>
@@ -1911,6 +2523,30 @@ oblivion hound
  본 어떤 사냥개보다도 큰 거대하고 검은 짐승이었다. 그리고 그들이 지켜보는 사이에도 그것은 휴고
  배스커빌의 목을 찢어 내고 있었다...”
     -Arthur Conan Doyle, _The Hound of the Baskervilles_. 1902.
+%%%%
+#ko-verified: 0.35.0
+dream sheep
+
+(인용 요약) 어리석은 자의 잠은 얼마나 평온한가라는 짧은 말이다.
+    -필립 K. 딕.
+%%%%
+#ko-verified: 0.35.0
+dryad
+
+(만화 대사 요약) 청정에너지에 왜 반대했는지 잊어버린 인물과, 나무들 얘기를 꺼내는 드워프의 우스운 대화다.
+    -리치 벌루, 『오더 오브 더 스틱』.
+%%%%
+#ko-verified: 0.35.0
+efreet
+
+(경전 요약) 솔로몬이 스바 여왕이 보낸 재물을 거절하고, 그녀의 왕좌를 가져올 자를 찾자 이프리트가 나선다.
+    -『꾸란』 27장 「개미」.
+%%%%
+#ko-verified: 0.35.0
+eidolon
+
+(인용 요약) 잠든 아킬레우스 앞에 죽은 파트로클로스의 혼이 나타나 자신을 묻어 달라고 청하는 장면이다.
+    -호메로스, 『일리아스』 23권.
 %%%%
 #ko-verified: 0.35.0
 electric golem
@@ -2006,6 +2642,12 @@ ettin
     -Joseph Jacobs, _The Red Ettin_
 %%%%
 #ko-verified: 0.35.0
+Executioner
+
+(노래 가사 요약) 지위 높은 사형 집행관이 위풍당당하게 등장하니 모두 고개를 숙이라는 희가극의 한 대목이다.
+    -길버트와 설리번, 『미카도』, 1885.
+%%%%
+#ko-verified: 0.35.0
 fenstrider witch
 
 “해가 늪과 습지와 갯벌에서
@@ -2013,6 +2655,12 @@ fenstrider witch
  그를 조금씩 병으로 만들어라! 그의 정령들이 듣겠지만,
  그래도 나는 저주해야겠다.”
     -William Shakespeare, _The Tempest_, II, 2. 1611.
+%%%%
+#ko-verified: 0.35.0
+fire crab
+
+(인용 요약) 한 행성이 보석처럼 반짝이는 게를 낳았지만, 침략자들이 쇠망치로 껍데기를 깨부수어 먹어 치웠다는 이야기다.
+    -더글러스 애덤스, 『은하수를 여행하는 히치하이커를 위한 안내서』, 1979.
 %%%%
 #ko-verified: 0.35.0
 flayed ghost
@@ -2029,6 +2677,12 @@ formless jellyfish
 그대로 모두 흐물흐물하고 뼈가 없게 되었다.”
     -“The Jellyfish and the Monkey”, adapted by Yei Theodora Ozaki, _Young
      Folk's Treasury_, vol. II. 1909.
+%%%%
+#ko-verified: 0.35.0
+ghost moth
+
+(노래 가사 요약) 언제나 초점을 맞추고 너를 지켜보는데, 너는 내가 거기 있는 줄도 모른다는 감시자의 노래다.
+    -주다스 프리스트, 「전자의 눈」, 1982.
 %%%%
 #ko-verified: 0.35.0
 ghoul
@@ -2065,6 +2719,18 @@ gnoll
 1912.
 %%%%
 #ko-verified: 0.35.0
+goblin
+
+(노래 가사 요약) 고블린들이 채찍을 휘두르며 포로들을 부려 먹고 자기들은 마시고 웃는다는 노래다.
+    -J. R. R. 톨킨, 『호빗』.
+%%%%
+#ko-verified: 0.35.0
+golden dragon
+
+(시 요약) 실패는 용처럼 극적으로 덮쳐 오지 않고 조용히 스며든다는 시다.
+    -필립 라킨, 「실패에게」, 1949.
+%%%%
+#ko-verified: 0.35.0
 golden eye
 
 “탐욕도 시기도 타오르지 않네,
@@ -2072,6 +2738,12 @@ golden eye
  그 눈은 고요하고 순진하게
    하늘 아래 모든 것을 바라보네.”
     -Hannah Flagg Gould, _The Youth's Coronal_
+%%%%
+#ko-verified: 0.35.0
+guardian golem
+
+(인용 요약) 한 노인이 골렘에게 손가락질하며, 여기 있고 싶으면 내 말을 잘 들으라고 타이르는 장면이다.
+    -에이브럼 데이비드슨, 「골렘」, 1955.
 %%%%
 #ko-verified: 0.35.0
 guardian sphinx
@@ -2086,6 +2758,12 @@ guardian sphinx
     -W. B. Yeats, "The Second Coming". 1920.
 %%%%
 #ko-verified: 0.35.0
+harpy
+
+(인용 요약) 하르피이아는 새의 몸에 소녀의 얼굴을 하고, 끝없는 굶주림에 시달리는 흉측한 존재라는 묘사다.
+    -아폴로니오스, 『아르고나우티카』 2권.
+%%%%
+#ko-verified: 0.35.0
 hell hound
 
 “그녀의 허리 둘레에는
@@ -2098,6 +2776,12 @@ hell hound
     -John Milton, _Paradise Lost_, Book II, 1667.
 %%%%
 #ko-verified: 0.35.0
+hell knight
+
+(만화 대사 요약) 이번엔 아리따운 처녀가 불 뿜는 기사들로부터 용을 구해야 한다며 뒤집힌 상황을 정리한다.
+    -웹툰 『엑시언』.
+%%%%
+#ko-verified: 0.35.0
 hobgoblin
 
 “어리석은 일관성은 소인배의 마음에 깃든 도깨비로, 소인배 정치가와 철학자와 성직자들이
@@ -2106,11 +2790,23 @@ hobgoblin
      1841.
 %%%%
 #ko-verified: 0.35.0
+hog
+
+(인용 요약) 울어서 눈이 빨개진 소녀가 의자로 다가가자 상자가 흔들리며 긁는 소리가 나는, 새끼 돼지를 만나기 직전 장면이다.
+    -E. B. 화이트, 『샬롯의 거미줄』.
+%%%%
+#ko-verified: 0.35.0
 hound
 
 “충직한 개 곁에서, 눈 속에 반쯤 묻힌 나그네가 발견되었네. 얼음 같은 손에 여전히 꽉 쥐고 있었네,
  그 기이한 문구가 적힌 깃발을. 엑셀시오르!”
     -헨리 워즈워스 롱펠로, 「엑셀시오르」
+%%%%
+#ko-verified: 0.35.0
+human
+
+(희곡 요약) 사람이 무엇인지는 신만 알고, 나는 그 값만 안다는 냉소적인 노래다.
+    -베르톨트 브레히트, 『조처』, 1930.
 %%%%
 #ko-verified: 0.35.0
 iguana
@@ -2131,6 +2827,12 @@ jackal
  돌아다닐 때 그 뒤를 따라다니며 그들이 죽이거나 다치게 한 짐승을 조금이라도 얻어먹으려 한다.”
     -John George Wood, _The Illustrated Natural History: Mammalia_. 1865.
 %%%%
+#ko-verified: 0.35.0
+jelly
+
+(노래 가사 요약) 바닥을 기고 문을 지나 벽을 타고 스며드는 블롭을 조심하라는 노래다.
+    -버트 바카랙과 맥 데이비드, 「블롭을 조심해」, 1958.
+%%%%
 Killer Klown
 
 “온 세상 사람들은 광대를 사랑한단다.”
@@ -2140,6 +2842,18 @@ kobold
 
 “코볼트는 무해하다.”
     -대담한 베어런드의 묘비(매직: 더 개더링)
+%%%%
+#ko-verified: 0.35.0
+komodo dragon
+
+(인용 요약) 코모도왕도마뱀이 먹이를 먹는 모습을 보고 일행이 살인 현장을 본 것처럼 얼굴이 하얗게 질렸다는 이야기다.
+    -더글러스 애덤스, 『마지막 기회』, 1990.
+%%%%
+#ko-verified: 0.35.0
+kraken
+
+(인용 요약) 노르웨이 뱃사람들에 따르면 크라켄은 생각보다 크지 않다며 그 크기를 설명하는 옛 글이다.
+    -야코브 발렌베리, 「갤리선의 내 아들」, 1781.
 %%%%
 #ko-verified: 0.35.0
 large abomination
@@ -2158,6 +2872,12 @@ lindwurm
     -Leopold Ziegelhauſer, _Schattenbilder der Vorzeit: Ein Kranz von
      Geschichten, Sagen, Legenden, Märchen, Skizzen und Heldenmahlen, Aus allen
      Gegenden Deutschlands und des österreichischen Kaiserstaates_. 1844.
+%%%%
+#ko-verified: 0.35.0
+lost soul
+
+(카드 문구 요약) 황혼 속을 소리 없이 걷는 영혼이 발자국도 남기지 않고 네 이름을 속삭이며 손짓한다는 시다.
+    -「매직: 더 개더링」 카드 문구, 1994.
 %%%%
 #ko-verified: 0.35.0
 manticore
@@ -2207,6 +2927,18 @@ merfolk aquamancer
  살던 그 구멍 속으로는, 마치 눈을 비웃듯
  빛을 되비추는 보석들이 기어들어 가 있었소.”
     -William Shakespeare, _King Richard III_, I, iv. 1597
+%%%%
+#ko-verified: 0.35.0
+merfolk avatar
+
+(민요 요약) 빗과 거울을 든 인어가 바다에서 솟아올라 배의 불운을 알리는 스코틀랜드 옛 노래다.
+    -스코틀랜드 민요 「패트릭 스펜스 경」.
+%%%%
+#ko-verified: 0.35.0
+merfolk impaler
+
+(영화 대사 요약) 늙은 등대지기가 바다의 신과 트리톤을 부르며 저주를 퍼붓는 장면이다.
+    -영화 「라이트하우스」, 2019.
 %%%%
 #ko-verified: 0.35.0
 merfolk javelineer
@@ -2275,9 +3007,33 @@ naga mage
 <naga>
 %%%%
 #ko-verified: 0.35.0
+nagaraja
+
+(경전 요약) 여러 호수와 강에서 온 나가 왕들이 모임에 찾아왔다는 이름 목록이다.
+    -『디가 니까야』 20경 「대회경」.
+%%%%
+#ko-verified: 0.35.0
 naga warrior
 
 <naga>
+%%%%
+#ko-verified: 0.35.0
+nameless horror
+
+(인용 요약) 게드의 팔 사이에서 빛나는 틈이 벌어지며 세상의 천이 찢어지는 장면이다.
+    -어슐러 K. 르 귄, 『어스시의 마법사』, 1968.
+%%%%
+#ko-verified: 0.35.0
+necromancer
+
+(노래 가사 요약) 강령술사의 무서운 힘이 몸을 약하게 하고 마음을 슬프게 하여, 결국 사람들을 텅 빈 유령으로 만든다는 내용이다.
+    -러시, 「강령술사」, 1975.
+%%%%
+#ko-verified: 0.35.0
+nekomata
+
+(인용 요약) 인간은 자기가 만물의 주인인 줄 알지만, 고양이가 사람을 먹여 살리는 걸 본 적 있느냐며 고양이가 진짜 주인이라고 말한다.
+    -테리 프래쳇, 『놀라운 모리스』, 2001.
 %%%%
 #ko-verified: 0.35.0
 neqoxec
@@ -2295,6 +3051,18 @@ occultist
 “가족이나 부족마다 마법사나 주술 의사가 하나씩 있지만, 그 직무가 무엇인지는 끝내 분명히 알아낼 수
  없었다.”
     -Charles Darwin, _The Voyage of the Beagle_, ch. X. 1839.
+%%%%
+#ko-verified: 0.35.0
+octopode
+
+(인용 요약) 잠깐 함께 지내는 동안 이 문어가 정신 건강이 좋지 않다는 인상을 받았다는 엉뚱한 이야기다.
+    -토머스 핀천, 『중력의 무지개』, 1973.
+%%%%
+#ko-verified: 0.35.0
+ogre
+
+(영화 인용 요약) 동화책을 읽어 주는 듯하다가 갑자기 책장을 찢어 버리는 장면으로 시작하는 이야기다.
+    -영화 「슈렉」, 2001.
 %%%%
 #ko-verified: 0.35.0
 ogre mage
@@ -2315,6 +3083,30 @@ oklob plant
 oklob sapling
 
 <oklob plant>
+%%%%
+#ko-verified: 0.35.0
+oni incarcerator
+
+(인용 요약) 오니 신화가 오래 사랑받는 까닭이 전형적인 악마 같은 행동 때문만은 아니라는 설명이다.
+    -노리코 T. 라이더, 『일본의 오니 전승』, 2010.
+%%%%
+#ko-verified: 0.35.0
+ophan
+
+(경전 요약) 생물들 곁에 바퀴가 있고, 그 바퀴 둘레에 눈이 가득했다는 환상이다.
+    -『성경』 에스겔 1장.
+%%%%
+#ko-verified: 0.35.0
+orange demon
+
+(시 요약) 오벨리스크를 센트럴파크로 옮겨 온 사람의 이름으로 운을 맞춘 우스운 시다.
+    -아서 기터먼, 「지역 소식」, 1934.
+%%%%
+#ko-verified: 0.35.0
+Orb Guardian
+
+(노래 가사 요약) 네가 스스로 얻기를 기다리지 않고 내가 직접 가져다주겠다며 문을 두드리는 거친 노래다.
+    -DMX, 「X가 줄게」, 2002.
 %%%%
 #ko-verified: 0.35.0
 orb of fire
@@ -2367,6 +3159,24 @@ polar bear
      p. 2. 1800.
 %%%%
 #ko-verified: 0.35.0
+profane servitor
+
+(노래 가사 요약) 주문이 걸리자 하늘이 붉어지고 천사의 심장이 얼어붙는 음산한 노래다.
+    -디섹션, 「죽은 천사들이 누운 곳」, 1996.
+%%%%
+#ko-verified: 0.35.0
+program bug
+
+(인용 요약) 건축가가 프로그래머처럼 건물을 지었다면 딱따구리 한 마리에 문명이 무너졌을 거라는 농담이다.
+    -제럴드 와인버그, 와인버그의 제2법칙.
+%%%%
+#ko-verified: 0.35.0
+protean progenitor
+
+(찬가 요약) 바다의 열쇠를 쥔 프로테우스를 부르며 모든 자연의 시작을 보여 준 존재로 찬양한다.
+    -『오르페우스 찬가』 25편.
+%%%%
+#ko-verified: 0.35.0
 rakshasa
 
 “바이샴파야나가 말했다. '판다바 형제들이 잠든 곳에서 멀지 않은 살라나무 위에 히딤바라는 락샤사가
@@ -2382,6 +3192,12 @@ raven
 “이 말을 들은 모자 장수는 눈을 크게 떴지만, 한 말은 이것뿐이었다. ‘까마귀와 책상은 어떤 점이
 닮았게?’”
     -Lewis Carroll, Alice’s Adventures in Wonderland
+%%%%
+#ko-verified: 0.35.0
+reaper
+
+(노래 가사 요약) 계절도 바람도 해도 비도 죽음을 두려워하지 않으니 우리도 그럴 수 있다는 노래다.
+    -블루 오이스터 컬트, 「사신을 두려워 마」, 1976.
 %%%%
 #ko-verified: 0.35.0
 ribbon worm
@@ -2446,6 +3262,12 @@ shadowghast
     -T. S. 엘리엇, 「텅 빈 사람들」. 1925.
 %%%%
 #ko-verified: 0.35.0
+shadow demon
+
+(인용 요약) 나이가 들면 죽음이 가까워지는 것을 느끼고, 그 그림자가 길 위에 드리운다는 말이다.
+    -슈테판 츠바이크, 『어느 여인의 24시간』, 1927.
+%%%%
+#ko-verified: 0.35.0
 shadow dragon
 
 “Crux sacra sit mihi lux / Non draco sit mihi dux
@@ -2466,6 +3288,12 @@ shadow wraith
  오늘도 그는 거기 없었네.
  제발, 제발 그가 가 버렸으면...”
     -Hughes Mearns ,_Antigonish_, 1-4. 1899.
+%%%%
+#ko-verified: 0.35.0
+shambling mangrove
+
+(노래 가사 요약) 단풍나무는 햇빛을 더 원하고 참나무는 그 청을 무시해 숲이 술렁인다는 노래다.
+    -러시, 「나무들」, 1978.
 %%%%
 #ko-verified: 0.35.0
 shapeshifter
@@ -2494,6 +3322,12 @@ silent spectre
  차가운 무덤 속에, 깊고 깊은 바다 밑에,
  생명이라곤 없는 넓은 사막에.”
     -Thomas Hood, “Silence”. Early 19th cent.
+%%%%
+#ko-verified: 0.35.0
+simulacrum
+
+(인용 요약) 복제물은 이제 진실이 아니라 진실이 없다는 사실을 숨긴다는 말이다.
+    -장 보드리야르, 「급진적 사유」, 1994.
 %%%%
 #ko-verified: 0.35.0
 sixfirhy
@@ -2564,6 +3398,12 @@ snapping turtle
      trans. Truman Michelson
 %%%%
 #ko-verified: 0.35.0
+soul eater
+
+(인용 요약) 부정은 정신의 첫 번째 자유라는 짧은 말이다.
+    -에밀 시오랑, 『존재의 유혹』, 1956.
+%%%%
+#ko-verified: 0.35.0
 spatial vortex
 
 “그것은 그저 우주에서 온 색채였다. 우리가 아는 모든 자연 너머, 형체 없는 무한의 영역에서 온 끔찍한
@@ -2572,11 +3412,23 @@ spatial vortex
     -H.P. Lovecraft, “The Colour out of Space”. 1927.
 %%%%
 #ko-verified: 0.35.0
+spatial maelstrom
+
+(인용 요약) 모든 형태 속에서 단단한 것은 빈 곳이 만든 이상함을 말해 준다는 난해한 철학 글이다.
+    -레자 네가레스타니, 『사이클로노피디아』, 2008.
+%%%%
+#ko-verified: 0.35.0
 spectral thing
 
 “굶주려 갈망하는 바람을 타고
  나의 유령이 그대 뒤를 따르네.”
     -William Blake, “Broken Love”. ca. 1800.
+%%%%
+#ko-verified: 0.35.0
+spellspark servitor
+
+(노래 가사 요약) 장난감들이 미쳐 날뛴다고 느껴도 그건 피할 수 없는 환상이라는 노래다.
+    -수지 앤드 더 밴시스, 「주문에 걸려」.
 %%%%
 #ko-verified: 0.35.0
 sphinx marauder
@@ -2596,6 +3448,24 @@ star jelly
 "동료들은 목격담을 깜빡개구리 알집으로 치부했을지 모르지만, 오늘 나는 이 생물이 창공 너머에서 왔다는
 것을 증명하겠소. 해부를 시작하지."
         -Ardun Idrick, cryptozoologist, last words
+%%%%
+#ko-verified: 0.35.0
+starcursed mass
+
+(노래 가사 요약) 별 하나가 꺼지는 것을 보았고, 우리의 타 버린 꿈은 저 하늘 어딘가에 숨어 있다는 노래다.
+    -실버 마운트 자이언, 「금속 새를 만들었다」, 2010.
+%%%%
+#ko-verified: 0.35.0
+stone giant
+
+(인용 요약) 돈키호테가 거인과 싸웠다며 그 말을 믿는다고 대답하는 장면이다.
+    -미겔 데 세르반테스, 『돈키호테』, 1605.
+%%%%
+#ko-verified: 0.35.0
+sun demon
+
+(시 요약) 서쪽 하늘로 저무는 해를 보라며 그림자가 길어지는 저녁을 노래한다.
+    -샤를 보들레르, 『악의 꽃』 43편 「저녁의 조화」, 1857.
 %%%%
 #ko-verified: 0.35.0
 swamp drake
@@ -2630,6 +3500,18 @@ tengu
     -Emily Dickinson, “A Bird came down the Walk”. ca. 1865.
 %%%%
 #ko-verified: 0.35.0
+tengu warrior
+
+(노래 가사 요약) 깃털을 부풀리고 험상궂게 굴며 싸울 상대를 찾는 수탉처럼 으스대는 노래다.
+    -앤드루 버드, 「으스대는 수탉」, 1998.
+%%%%
+#ko-verified: 0.35.0
+tentacled monstrosity
+
+(인용 요약) 거대한 지하 묘실의 문에서 꿈틀대며 솟아오르는 형언할 수 없는 존재를 보았다는 공포 소설의 한 대목이다.
+    -H. P. 러브크래프트와 헤이즐 힐드, 「영겁으로부터」, 1935.
+%%%%
+#ko-verified: 0.35.0
 titan
 
 “한편 티탄들도 열심히 대열을 굳혔고, 양쪽 모두 한꺼번에 제 손의 솜씨와 힘을 드러냈다. 끝없는 바다가
@@ -2647,6 +3529,12 @@ toadstool
 “그러나 집사는 독버섯 파리잡이를 모았다.”
     -Adam Mickiewicz, _Pan Tadeusz_, III. 1834.
      trans. G.R. Noyes, 1917.
+%%%%
+#ko-verified: 0.35.0
+toenail golem
+
+(인용 요약) 양말과 구두가 발가락을 보살펴도, 발톱은 오직 자라는 일에만 관심이 있다는 글이다.
+    -호르헤 루이스 보르헤스, 「발톱」, 1960.
 %%%%
 #ko-verified: 0.35.0
 tormentor
@@ -2667,9 +3555,27 @@ torpor snail
      1851.
 %%%%
 #ko-verified: 0.35.0
+training dummy
+
+(인용 요약) 하시시를 피운 뒤 사물이 낯설게 보인 경험을 적은 실험 기록이다.
+    -발터 베냐민, 『하시시 실험 기록』, 1928.
+%%%%
+#ko-verified: 0.35.0
 two-headed ogre
 
 <ogre>
+%%%%
+#ko-verified: 0.35.0
+tyrant leech
+
+(드라마 대사 요약) 범인이 사람만 한 거대한 거머리였다고 상사에게 보고해야 할 판이라는 장면이다.
+    -드라마 「엑스파일」, 1994.
+%%%%
+#ko-verified: 0.35.0
+ufetubus
+
+(시 요약) 우리는 난쟁이와 악마의 말로 비명을 지르는 것만 허락받았다는 시구다.
+    -체스와프 미워시, 「과업」.
 %%%%
 #ko-verified: 0.35.0
 ugly thing
@@ -2685,6 +3591,42 @@ unseen horror
 “보이지 않는 어떤 힘의 무시무시한 그림자가
  보이지 않게 우리 사이를 떠다니네.”
     -Percy Bysshe Shelley, “Hymn to Intellectual Beauty”, I, 1-2. 1816.
+%%%%
+#ko-verified: 0.35.0
+ushabti
+
+(주문 요약) 죽은 자의 세계에서 주인 대신 일하도록 샤브티 인형에게 명하는 고대 이집트 주문이다.
+    -『사자의 서』 제6주문.
+%%%%
+#ko-verified: 0.35.0
+vampire
+
+(만화 대사 요약) 흡혈귀 사냥꾼에게 이 동네엔 흡혈귀가 없다고 말하는 사람이 수상한 우스개다.
+    -리치 모리스, 『또 다른 판타지 게이머 만화』.
+%%%%
+#ko-verified: 0.35.0
+vampire bat
+
+(시 요약) 날개 달린 쥐가 사람 얼굴을 하고 있으니 무언가 잘못되었다는 시구다.
+    -시어도어 레스키, 「박쥐」, 1938.
+%%%%
+#ko-verified: 0.35.0
+vampire mosquito
+
+(노래 가사 요약) 질투를 일으키려 촛불을 켰더니 방에 모기만 가득 찼다는 노래다.
+    -레너드 코언, 「우리 중 하나는 틀릴 수 없어」, 1967.
+%%%%
+#ko-verified: 0.35.0
+very ugly thing
+
+(노래 가사 요약) 나는 죄처럼 못생겼지만 이제 못생긴 게 유행이라며 못생긴 친구들을 반기는 노래다.
+    -「머펫 쇼」, 「못생긴 노래」, 1977.
+%%%%
+#ko-verified: 0.35.0
+vine stalker
+
+(인용 요약) 사람 머리에서 기괴한 식물이 무서운 속도로 다시 자라나는 공포 소설의 장면이다.
+    -클라크 애슈턴 스미스, 「무덤에서 온 씨앗」, 1933.
 %%%%
 #ko-verified: 0.35.0
 wandering mushroom
@@ -2724,6 +3666,12 @@ wolf
     -Traditional Spanish joke.
 %%%%
 #ko-verified: 0.35.0
+water nymph
+
+(영화 대사 요약) 물에 사는 여자가 칼을 던져 줬다고 최고 권력을 휘두를 수는 없다며 왕을 비웃는 장면이다.
+    -영화 「몬티 파이선과 성배」, 1975.
+%%%%
+#ko-verified: 0.35.0
 wight
 
 “불행한 자여, 비참한 최후를 맞으려고 태어나,
@@ -2745,6 +3693,18 @@ wraith
     -Louis Untermeyer, “Prayer”. 1919.
 %%%%
 #ko-verified: 0.35.0
+wretched star
+
+(노래 가사 요약) 위험이 커져도 태양을 바라보며 그 불이 너를 채우게 하라는 노래다.
+    -선빔스, 「끌어당김」, 2020.
+%%%%
+#ko-verified: 0.35.0
+wyrmhole
+
+(인용 요약) 전자기학이 무엇을 말하려 하느냐는 물음에, 빈 공간의 장도 물리적 실재라는 답을 빌려 양자역학을 말한다.
+    -N. 데이비드 머민, 『양자역학은 무엇을 말하려 하는가』, 1998.
+%%%%
+#ko-verified: 0.35.0
 ynoxinul
 
 “그가 문을 응시하자, 문이 천천히 열리며 위엄 있는 풍채에 험상궂은 얼굴을 한 낯선 이가 나타나 엄하게
@@ -2758,4 +3718,10 @@ ynoxinul
  책상까지 가기도 힘들 지경이었다.”
     -Charles Mackay, _Memoirs of Extraordinary Popular Delusions_, Vol. III,
      Part I. 1841.
+%%%%
+#ko-verified: 0.35.0
+zombie
+
+(인용 요약) 좀비는 무덤에서 나왔지만 유령도, 되살아난 사람도 아니라는 설명이다.
+    -맥스 브룩스, 『세계대전 Z』, 2006.
 %%%%

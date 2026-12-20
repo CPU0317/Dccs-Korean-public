@@ -259,3 +259,8 @@ strings/shared-source.txt:you might {0} into a toxic bog, are you sure?
 strings/shared-source.txt:really {0} into a travel-excluded area?
 strings/shared-source.txt:you might {0} into a travel-excluded area, are you sure?
 strings/shared-source.txt:you have {0} tentacle{1} available for constriction.
+# 실제 노래 목록: 가사 대신 곡 이름 한 줄씩이라 줄 수가 원문보다 적다 (사용자 결정 2026-12-20)
+database/wpnnoise.txt:_real_song_no_tension_
+database/wpnnoise.txt:_real_song_low_tension_
+database/wpnnoise.txt:_real_song_low-high_tension_
+database/wpnnoise.txt:_real_song_high_tension_

@@ -1,0 +1,140 @@
+diff --git a/crawl-ref/source/describe.cc b/crawl-ref/source/describe.cc
+--- a/crawl-ref/source/describe.cc
++++ b/crawl-ref/source/describe.cc
+@@ -781,8 +781,9 @@
+ {
+     // XX it would be nice to use a dynamic pad, but annoyingly, the constant
+     // is used separately for egos.
+-    return make_stringf("%-*s", MAX_ARTP_NAME_LEN + 1,
+-        (_randart_prop_abbrev(prop, val) + ":").c_str());
++    // DCSS-Korean: Korean abbreviation, padded by screen width
++    return chop_string(l10n::localise_abbrevs(_randart_prop_abbrev(prop, val))
++                       + ":", MAX_ARTP_NAME_LEN + 1);
+ }
+ 
+ void desc_randart_props(const item_def &item, vector<string> &lines)
+@@ -6868,8 +6869,16 @@
+     return sym;
+ }
+ 
++static string _res_name_en(mon_resist_flags res);
++
++// DCSS-Korean: Korean resistance abbreviation
+ static string _res_name(mon_resist_flags res)
+ {
++    return l10n::localise_abbrevs(_res_name_en(res));
++}
++
++static string _res_name_en(mon_resist_flags res)
++{
+     switch (res)
+     {
+     case MR_RES_FIRE:   return "rF";
+@@ -6930,7 +6939,8 @@
+ 
+     pr.AddRow();
+     pr.AddCell("Max HP", mi.get_max_hp_desc());
+-    pr.AddCell("Will", _describe_monster_wl(mi));
++    pr.AddCell(l10n::localise_abbrevs("Will"), // DCSS-Korean
++                    _describe_monster_wl(mi));
+     pr.AddCell("AC", _build_bar(mi.ac, 5));
+     pr.AddCell("EV", _build_bar(mi.base_ev, 5));
+     if (mi.sh / 2 > 0)  // rescale to match player SH
+@@ -8344,7 +8354,8 @@
+     else if (form_type == transformation::blade)
+         pr.AddCell("Aux chance", "60% (x2)");
+     else if (form_type == transformation::death)
+-        pr.AddCell("Will", "+");
++        pr.AddCell(l10n::localise_abbrevs("Will"), // DCSS-Korean
++                    "+");
+     else if (form_type == transformation::vampire)
+         pr.AddCell("Stealth", "++");
+     else if (form_type == transformation::spider
+@@ -8358,11 +8369,13 @@
+     {
+         if (!you.has_mutation(MUT_NO_ARMOUR))
+             pr.AddCell("Barding", "Yes");
+-        pr.AddCell("Will", "+");
++        pr.AddCell(l10n::localise_abbrevs("Will"), // DCSS-Korean
++                    "+");
+     }
+     else if (form_type == transformation::werewolf)
+     {
+-        pr.AddCell("Will", "-", RED);
++        pr.AddCell(l10n::localise_abbrevs("Will"), // DCSS-Korean
++                    "-", RED);
+         pr.AddCell("Claws", "3");
+     }
+     else if (form_type == transformation::walking_scroll
+@@ -8383,7 +8396,8 @@
+     if (form_type == transformation::vampire || form_type == transformation::sphinx
+         || form_type == transformation::vision)
+     {
+-        pr.AddCell("SInv", "+");
++        pr.AddCell(l10n::localise_abbrevs("SInv"), // DCSS-Korean
++                    "+");
+     }
+ 
+     // Don't output extra blank lines if there's no content.
+diff --git a/crawl-ref/source/output.cc b/crawl-ref/source/output.cc
+--- a/crawl-ref/source/output.cc
++++ b/crawl-ref/source/output.cc
+@@ -6,6 +6,7 @@
+ #include "AppHdr.h"
+ 
+ #include "output.h"
++#include "l10n.h" // DCSS-Korean
+ 
+ #include <cmath>
+ #include <cstdlib>
+@@ -2109,7 +2110,7 @@
+     string bar;
+     //no colouring
+     bar += _determine_colour_string(0, 5);
+-    bar += chop_string("Stlth", label_length);
++    bar += chop_string(l10n::localise_abbrevs("Stlth"), label_length); // DCSS-Korean
+ 
+     const int unadjusted_pips = stealth_pips();
+     const int bar_len = 10;
+@@ -2547,7 +2548,7 @@
+                          || type == MR_NO_FLAGS && value == WILL_INVULN);
+ 
+     string colour = _determine_colour_string(value, max, immune);
+-    out += chop_string(name, spacing);
++    out += chop_string(l10n::localise_abbrevs(name), spacing); // DCSS-Korean
+     out += desc_resist(value, max, immune);
+ 
+     if ((!Options.show_resist_percent) || type == MR_NO_FLAGS)
+@@ -2607,10 +2608,12 @@
+     vector<char> &equip_chars, int sw)
+ {
+     // Two columns.
+-    column_composer cols(2, Options.show_resist_percent ? 25 : 22);
++    // DCSS-Korean: two columns wider for the longer Korean names
++    column_composer cols(2, Options.show_resist_percent ? 27 : 24);
+ 
+     // First column, resist name is up to 8 chars
+-    int cwidth = 8;
++    // DCSS-Korean: Korean names are 4 Hangul (8 columns) plus a space
++    int cwidth = 10;
+     string out;
+ 
+     const int rfire = player_res_fire(false);
+@@ -2640,7 +2643,7 @@
+     out += _stealth_bar(cwidth, 20) + "\n";
+ 
+     const int regen = player_regen() + (player_indomitable_regen_rate() * 10); // round up
+-    out += chop_string("HPRegen", cwidth);
++    out += chop_string(l10n::localise_abbrevs("HPRegen"), cwidth); // DCSS-Korean
+     out += make_stringf("%s%d.%02d%s/turn\n",
+                             you.duration[DUR_INDOMITABLE] ? "<lightblue>" : "",
+                             regen/100, regen%100,
+@@ -2648,7 +2651,7 @@
+ 
+     if (!you.has_mutation(MUT_HP_CASTING))
+     {
+-        out += chop_string("MPRegen", cwidth);
++        out += chop_string(l10n::localise_abbrevs("MPRegen"), cwidth); // DCSS-Korean
+ #if TAG_MAJOR_VERSION == 34
+         const bool etheric = you.unrand_equipped(UNRAND_ETHERIC_CAGE);
+         const int mp_regen = player_mp_regen() //round up

@@ -109,6 +109,9 @@ public:
     // translation when translate_fragment knows it. Inline josa markers are
     // resolved by the caller.
     std::string localise_mixed(const std::string &msg) const;
+    // DCSS-Korean: property abbreviations ("rF+ Will+ Slay+3") token by
+    // token from the "abbrev:<name>" keys; sign/number tails are kept.
+    std::string abbrevs(const std::string &text) const;
 
     size_t size() const { return exact.size() + patterns.size(); }
     size_t noun_count() const { return nouns_.size(); }

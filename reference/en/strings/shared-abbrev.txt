@@ -1,0 +1,388 @@
+# 수동 작성: 장비 표기 {rF+ Will+}, 설명의 속성 목록, 괴물 저항 표, % 화면의 저항 약자.
+# 키는 'abbrev:' + 원문 약자. 엔진의 l10n::localise_abbrevs()가 약자 하나씩 찾는다.
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:rF
+
+abbrev:rF
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:rC
+
+abbrev:rC
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:rElec
+
+abbrev:rElec
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:rPois
+
+abbrev:rPois
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:rN
+
+abbrev:rN
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:rNeg
+
+abbrev:rNeg
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:rCorr
+
+abbrev:rCorr
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:rMut
+
+abbrev:rMut
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:rFire
+
+abbrev:rFire
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:rCold
+
+abbrev:rCold
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Will
+
+abbrev:Will
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:SInv
+
+abbrev:SInv
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:+Inv
+
+abbrev:+Inv
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Fly
+
+abbrev:Fly
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:+Blink
+
+abbrev:+Blink
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:+Rage
+
+abbrev:+Rage
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:*Noise
+
+abbrev:*Noise
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:-Cast
+
+abbrev:-Cast
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:*Tele
+
+abbrev:*Tele
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:-Tele
+
+abbrev:-Tele
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:*Rage
+
+abbrev:*Rage
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Hungry
+
+abbrev:Hungry
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:^Contam
+
+abbrev:^Contam
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Acc
+
+abbrev:Acc
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Slay
+
+abbrev:Slay
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:*Curse
+
+abbrev:*Curse
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Stlth
+
+abbrev:Stlth
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Delay
+
+abbrev:Delay
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Clar
+
+abbrev:Clar
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:BAcc
+
+abbrev:BAcc
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:BDam
+
+abbrev:BDam
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:RMsl
+
+abbrev:RMsl
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:+Fog
+
+abbrev:+Fog
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Regen
+
+abbrev:Regen
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:SustAt
+
+abbrev:SustAt
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:+Twstr
+
+abbrev:+Twstr
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:*Corrode
+
+abbrev:*Corrode
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:^Drain
+
+abbrev:^Drain
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:*Slow
+
+abbrev:*Slow
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:^Fragile
+
+abbrev:^Fragile
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Harm
+
+abbrev:Harm
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Rampage
+
+abbrev:Rampage
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Archmagi
+
+abbrev:Archmagi
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Conj
+
+abbrev:Conj
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Hexes
+
+abbrev:Hexes
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Summ
+
+abbrev:Summ
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Necro
+
+abbrev:Necro
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Tloc
+
+abbrev:Tloc
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Tmut
+
+abbrev:Tmut
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Fire
+
+abbrev:Fire
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Ice
+
+abbrev:Ice
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Air
+
+abbrev:Air
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Earth
+
+abbrev:Earth
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Alch
+
+abbrev:Alch
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Acrobat
+
+abbrev:Acrobat
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:RegenMP
+
+abbrev:RegenMP
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Wiz
+
+abbrev:Wiz
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Forge
+
+abbrev:Forge
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:*Silence
+
+abbrev:*Silence
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Bane
+
+abbrev:Bane
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:*Chaos
+
+abbrev:*Chaos
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Chaos
+
+abbrev:Chaos
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:HPRegen
+
+abbrev:HPRegen
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:MPRegen
+
+abbrev:MPRegen
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Reflect
+
+abbrev:Reflect
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Spirit
+
+abbrev:Spirit
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Repulsion
+
+abbrev:Repulsion
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Shadows
+
+abbrev:Shadows
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Infuse
+
+abbrev:Infuse
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Light
+
+abbrev:Light
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Mayhem
+
+abbrev:Mayhem
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Guile
+
+abbrev:Guile
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Ponderous
+
+abbrev:Ponderous
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Hurl
+
+abbrev:Hurl
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Str
+
+abbrev:Str
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Int
+
+abbrev:Int
+%%%%
+# src: artefact.cc / describe.cc / output.cc
+abbrev:Dex
+
+abbrev:Dex
+%%%%

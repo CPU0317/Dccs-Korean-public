@@ -34,6 +34,12 @@ std::string localise_fragment(const std::string &frag);
 // text that still needs a key).
 std::string localise_ui(const std::string &text);
 
+// DCSS-Korean: translate property abbreviations ("rF+", "Will++",
+// "Slay+3", "rC+ rF+") one space-separated token at a time, using the
+// "abbrev:<name>" keys of shared-abbrev.txt. The sign/number tail is kept.
+// Unchanged if there is no translation.
+std::string localise_abbrevs(const std::string &text);
+
 // Drop loaded catalogs (e.g. after the language option changes).
 void reset();
 }
