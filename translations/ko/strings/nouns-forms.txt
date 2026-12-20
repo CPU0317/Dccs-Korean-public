@@ -1,0 +1,32 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/nouns-forms.txt
+%%%%
+#ko-verified: 0.35.0
+bat-form
+
+박쥐 변신
+%%%%
+#ko-verified: 0.35.0
+extremely fast
+
+극히 빠름
+%%%%
+#ko-verified: 0.35.0
+weak attacks
+
+약한 공격
+%%%%
+#ko-verified: 0.35.0
+pois
+
+독
+%%%%
+#ko-verified: 0.35.0
+teeth
+
+이빨
+%%%%
+#ko-verified: 0.35.0
+water
+
+물
+%%%%

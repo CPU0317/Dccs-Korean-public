@@ -2,8 +2,8 @@
 
 > 자동 생성 파일 — `tools/coverage.py`가 만든다. 직접 수정하지 말 것.
 
-- 대상 항목: **16680**개 / 영문 단어 수 **240,572**
-- 완료(ok): **16668** (99.9%) — 단어 기준 99.9%
+- 대상 항목: **16821**개 / 영문 단어 수 **240,829**
+- 완료(ok): **16809** (99.9%) — 단어 기준 99.9%
 - 재번역 필요(stale): 0 / 미번역(missing): 0 / 영문 잔존(untranslated): 12
 
 | 파일 | 항목 | ok | stale | missing | 영문잔존 | 고아 | 미완료 단어 |
@@ -59,7 +59,7 @@
 | strings/messages-monsters.txt | 343 | 343 | 0 | 0 | 0 | 0 | 0 |
 | strings/messages-player.txt | 549 | 549 | 0 | 0 | 0 | 0 | 0 |
 | strings/messages-religion.txt | 322 | 322 | 0 | 0 | 0 | 0 | 0 |
-| strings/messages-runtime.txt | 637 | 637 | 0 | 0 | 0 | 0 | 0 |
+| strings/messages-runtime.txt | 639 | 639 | 0 | 0 | 0 | 0 | 0 |
 | strings/messages-spells.txt | 454 | 454 | 0 | 0 | 0 | 0 | 0 |
 | strings/messages-travel.txt | 254 | 254 | 0 | 0 | 0 | 0 | 0 |
 | strings/messages-ui.txt | 219 | 219 | 0 | 0 | 0 | 0 | 0 |
@@ -70,6 +70,7 @@
 | strings/nouns-cards.txt | 16 | 16 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-clouds.txt | 50 | 50 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-features.txt | 175 | 175 | 0 | 0 | 0 | 0 | 0 |
+| strings/nouns-forms.txt | 6 | 6 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-godpowers.txt | 89 | 89 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-gods.txt | 29 | 29 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-godtitles.txt | 200 | 200 | 0 | 0 | 0 | 0 | 0 |
@@ -87,11 +88,12 @@
 | strings/nouns-statuses.txt | 145 | 145 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-titles.txt | 127 | 127 | 0 | 0 | 0 | 0 | 0 |
 | strings/nouns-unrands.txt | 155 | 155 | 0 | 0 | 0 | 0 | 0 |
+| strings/shared-abbrev.txt | 77 | 77 | 0 | 0 | 0 | 0 | 0 |
 | strings/shared-data.txt | 1545 | 1545 | 0 | 0 | 0 | 0 | 0 |
 | strings/shared-features.txt | 9 | 9 | 0 | 0 | 0 | 0 | 0 |
 | strings/shared-godpowers.txt | 121 | 121 | 0 | 0 | 0 | 0 | 0 |
 | strings/shared-shops.txt | 8 | 8 | 0 | 0 | 0 | 0 | 0 |
 | strings/shared-source.txt | 1096 | 1093 | 0 | 0 | 3 | 0 | 39 |
 | strings/ui-keyhelp.txt | 87 | 85 | 0 | 0 | 2 | 0 | 13 |
-| strings/ui-screens.txt | 472 | 468 | 0 | 0 | 4 | 0 | 15 |
+| strings/ui-screens.txt | 528 | 524 | 0 | 0 | 4 | 0 | 15 |
 | strings/verbs-combat.txt | 121 | 121 | 0 | 0 | 0 | 0 | 0 |

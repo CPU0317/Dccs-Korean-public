@@ -2640,3 +2640,11 @@ You lash out against the attempt to control you!
 
 당신을 조종하려는 시도에 격렬하게 맞섰다!
 %%%%
+{0} blinks!
+
+{0:이} 순간이동한다!
+%%%%
+You turn into a bat.
+
+박쥐로 변했다.
+%%%%

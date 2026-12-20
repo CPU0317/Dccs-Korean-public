@@ -845,6 +845,21 @@ std::string Catalog::translate_fragment(const std::string &frag, int depth) cons
         return "당신";
     if (frag == "your" || frag == "Your")
         return "당신의";
+    // DCSS-Korean: an item name with an inscription tail
+    // ("the +3 ring mail {rF+ Will+}"): name and abbreviations apart.
+    if (frag.size() > 3 && frag.back() == '}')
+    {
+        const size_t ob = frag.rfind(" {");
+        if (ob != std::string::npos && frag.find('}', ob) == frag.size() - 1)
+        {
+            const std::string head = frag.substr(0, ob);
+            const std::string inner = frag.substr(ob + 2, frag.size() - ob - 3);
+            const std::string ht = translate_fragment(head, depth + 1);
+            const std::string it = abbrevs(inner);
+            if (ht != head || it != inner)
+                return ht + " {" + it + "}";
+        }
+    }
     // Item names first: "+0 robe (worn)" must not reach a generic
     // "{0} ({1})" key.
     {
@@ -1307,6 +1322,32 @@ std::string Catalog::localise_mixed(const std::string &msg) const
         else
             out += translate_fragment(run);
         out += msg.substr(end, j - end);
+        i = j;
+    }
+    return out;
+}
+
+std::string Catalog::abbrevs(const std::string &text) const
+{
+    std::string out;
+    size_t i = 0;
+    while (i < text.size())
+    {
+        if (text[i] == ' ')
+        {
+            out += text[i++];
+            continue;
+        }
+        size_t j = text.find(' ', i);
+        if (j == std::string::npos)
+            j = text.size();
+        const std::string tok = text.substr(i, j - i);
+        // name + tail of signs and digits: "Slay+3", "rF++", "Will-", "rC+,"
+        size_t k = tok.size();
+        while (k > 1 && std::strchr("+-0123456789:,", tok[k - 1]))
+            --k;
+        auto e = exact.find("abbrev:" + tok.substr(0, k));
+        out += e != exact.end() ? e->second + tok.substr(k) : tok;
         i = j;
     }
     return out;

@@ -1,0 +1,388 @@
+# DCSS 0.35.0 한국어 번역 — 원문: reference/en/strings/shared-abbrev.txt
+# 사용자 결정(2026-12-20): 키 이름은 영어로 두고 약자만 한글로 바꾼다.
+%%%%
+#ko-verified: 0.35.0
+abbrev:rF
+
+화염저항
+%%%%
+#ko-verified: 0.35.0
+abbrev:rC
+
+냉기저항
+%%%%
+#ko-verified: 0.35.0
+abbrev:rElec
+
+전기저항
+%%%%
+#ko-verified: 0.35.0
+abbrev:rPois
+
+독저항
+%%%%
+#ko-verified: 0.35.0
+abbrev:rN
+
+음기저항
+%%%%
+#ko-verified: 0.35.0
+abbrev:rNeg
+
+음기저항
+%%%%
+#ko-verified: 0.35.0
+abbrev:rCorr
+
+부식저항
+%%%%
+#ko-verified: 0.35.0
+abbrev:rMut
+
+변이저항
+%%%%
+#ko-verified: 0.35.0
+abbrev:rFire
+
+화염저항
+%%%%
+#ko-verified: 0.35.0
+abbrev:rCold
+
+냉기저항
+%%%%
+#ko-verified: 0.35.0
+abbrev:Will
+
+의지
+%%%%
+#ko-verified: 0.35.0
+abbrev:SInv
+
+투명감지
+%%%%
+#ko-verified: 0.35.0
+abbrev:+Inv
+
+투명화
+%%%%
+#ko-verified: 0.35.0
+abbrev:Fly
+
+비행
+%%%%
+#ko-verified: 0.35.0
+abbrev:+Blink
+
+단거리이동
+%%%%
+#ko-verified: 0.35.0
+abbrev:+Rage
+
+광폭화
+%%%%
+#ko-verified: 0.35.0
+abbrev:*Noise
+
+소음유발
+%%%%
+#ko-verified: 0.35.0
+abbrev:-Cast
+
+마법불가
+%%%%
+#ko-verified: 0.35.0
+abbrev:*Tele
+
+무작위이동
+%%%%
+#ko-verified: 0.35.0
+abbrev:-Tele
+
+이동불가
+%%%%
+#ko-verified: 0.35.0
+abbrev:*Rage
+
+광폭유발
+%%%%
+#ko-verified: 0.35.0
+abbrev:Hungry
+
+허기
+%%%%
+#ko-verified: 0.35.0
+abbrev:^Contam
+
+오염
+%%%%
+#ko-verified: 0.35.0
+abbrev:Acc
+
+명중
+%%%%
+#ko-verified: 0.35.0
+abbrev:Slay
+
+살상
+%%%%
+#ko-verified: 0.35.0
+abbrev:*Curse
+
+저주유발
+%%%%
+#ko-verified: 0.35.0
+abbrev:Stlth
+
+은신
+%%%%
+#ko-verified: 0.35.0
+abbrev:Delay
+
+지연
+%%%%
+#ko-verified: 0.35.0
+abbrev:Clar
+
+명석
+%%%%
+#ko-verified: 0.35.0
+abbrev:BAcc
+
+기본명중
+%%%%
+#ko-verified: 0.35.0
+abbrev:BDam
+
+기본피해
+%%%%
+#ko-verified: 0.35.0
+abbrev:RMsl
+
+투사방어
+%%%%
+#ko-verified: 0.35.0
+abbrev:+Fog
+
+안개
+%%%%
+#ko-verified: 0.35.0
+abbrev:Regen
+
+재생
+%%%%
+#ko-verified: 0.35.0
+abbrev:SustAt
+
+능력유지
+%%%%
+#ko-verified: 0.35.0
+abbrev:+Twstr
+
+회오리
+%%%%
+#ko-verified: 0.35.0
+abbrev:*Corrode
+
+부식유발
+%%%%
+#ko-verified: 0.35.0
+abbrev:^Drain
+
+흡수
+%%%%
+#ko-verified: 0.35.0
+abbrev:*Slow
+
+감속유발
+%%%%
+#ko-verified: 0.35.0
+abbrev:^Fragile
+
+파손
+%%%%
+#ko-verified: 0.35.0
+abbrev:Harm
+
+가해
+%%%%
+#ko-verified: 0.35.0
+abbrev:Rampage
+
+돌진
+%%%%
+#ko-verified: 0.35.0
+abbrev:Archmagi
+
+대마법사
+%%%%
+#ko-verified: 0.35.0
+abbrev:Conj
+
+파괴
+%%%%
+#ko-verified: 0.35.0
+abbrev:Hexes
+
+저주
+%%%%
+#ko-verified: 0.35.0
+abbrev:Summ
+
+소환
+%%%%
+#ko-verified: 0.35.0
+abbrev:Necro
+
+강령술
+%%%%
+#ko-verified: 0.35.0
+abbrev:Tloc
+
+공간
+%%%%
+#ko-verified: 0.35.0
+abbrev:Tmut
+
+변환
+%%%%
+#ko-verified: 0.35.0
+abbrev:Fire
+
+화염
+%%%%
+#ko-verified: 0.35.0
+abbrev:Ice
+
+냉기
+%%%%
+#ko-verified: 0.35.0
+abbrev:Air
+
+대기
+%%%%
+#ko-verified: 0.35.0
+abbrev:Earth
+
+대지
+%%%%
+#ko-verified: 0.35.0
+abbrev:Alch
+
+연금술
+%%%%
+#ko-verified: 0.35.0
+abbrev:Acrobat
+
+곡예
+%%%%
+#ko-verified: 0.35.0
+abbrev:RegenMP
+
+마력재생
+%%%%
+#ko-verified: 0.35.0
+abbrev:Wiz
+
+마법사
+%%%%
+#ko-verified: 0.35.0
+abbrev:Forge
+
+주조
+%%%%
+#ko-verified: 0.35.0
+abbrev:*Silence
+
+침묵유발
+%%%%
+#ko-verified: 0.35.0
+abbrev:Bane
+
+재앙
+%%%%
+#ko-verified: 0.35.0
+abbrev:*Chaos
+
+혼돈유발
+%%%%
+#ko-verified: 0.35.0
+abbrev:Chaos
+
+혼돈
+%%%%
+#ko-verified: 0.35.0
+abbrev:HPRegen
+
+체력재생
+%%%%
+#ko-verified: 0.35.0
+abbrev:MPRegen
+
+마력재생
+%%%%
+#ko-verified: 0.35.0
+abbrev:Reflect
+
+반사
+%%%%
+#ko-verified: 0.35.0
+abbrev:Spirit
+
+영혼
+%%%%
+#ko-verified: 0.35.0
+abbrev:Repulsion
+
+반발
+%%%%
+#ko-verified: 0.35.0
+abbrev:Shadows
+
+그림자
+%%%%
+#ko-verified: 0.35.0
+abbrev:Infuse
+
+주입
+%%%%
+#ko-verified: 0.35.0
+abbrev:Light
+
+빛
+%%%%
+#ko-verified: 0.35.0
+abbrev:Mayhem
+
+대혼란
+%%%%
+#ko-verified: 0.35.0
+abbrev:Guile
+
+교활
+%%%%
+#ko-verified: 0.35.0
+abbrev:Ponderous
+
+둔중
+%%%%
+#ko-verified: 0.35.0
+abbrev:Hurl
+
+투척
+%%%%
+#ko-verified: 0.35.0
+abbrev:Str
+
+힘
+%%%%
+#ko-verified: 0.35.0
+abbrev:Int
+
+지능
+%%%%
+#ko-verified: 0.35.0
+abbrev:Dex
+
+민첩
+%%%%

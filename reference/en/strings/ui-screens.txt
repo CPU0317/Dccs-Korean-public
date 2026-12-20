@@ -2411,3 +2411,283 @@ Blew themself up
 
 Blew themself up
 %%%%
+# src: output.cc
+AC:
+
+AC:
+%%%%
+# src: output.cc
+EV:
+
+EV:
+%%%%
+# src: output.cc
+SH:
+
+SH:
+%%%%
+# src: output.cc
+XL:
+
+XL:
+%%%%
+# src: output.cc
+{0}/turn
+
+{0}/turn
+%%%%
+# src: startup.cc
+[tab]
+
+[tab]
+%%%%
+# src: startup.cc
+[ctrl-p]
+
+[ctrl-p]
+%%%%
+# src: dgn-overview.cc
+(D) Dungeon
+
+(D) Dungeon
+%%%%
+# src: startup.cc
+(c) Copyright 1997-2002 Linley Henzell, 2002-2025 Crawl DevTeam
+
+(c) Copyright 1997-2002 Linley Henzell, 2002-2025 Crawl DevTeam
+%%%%
+# src: describe.cc
+) a staircase leading out of
+
+) a staircase leading out of
+%%%%
+# src: describe.cc
+a staircase leading out of.
+
+a staircase leading out of.
+%%%%
+# src: skills.cc
+Apt
+
+Apt
+%%%%
+# src: output.cc
+Constr
+
+Constr
+%%%%
+# src: startup.cc
+DUNGEON CRAWL Stone Soup
+
+DUNGEON CRAWL Stone Soup
+%%%%
+# src: notes.cc
+Encountered {0}
+
+Encountered {0}
+%%%%
+# src: notes.cc
+Killed {0}
+
+Killed {0}
+%%%%
+# src: notes.cc
+Reached XP level {0}. HP: {1} MP: {2}
+
+Reached XP level {0}. HP: {1} MP: {2}
+%%%%
+# src: dgn-overview.cc
+Shops:
+
+Shops:
+%%%%
+# src: skills.cc
+Skills enhanced by cross-training are in
+
+Skills enhanced by cross-training are in
+%%%%
+# src: dgn-overview.cc
+to reach them - yellow denotes antique shop)
+
+to reach them - yellow denotes antique shop)
+%%%%
+# src: shopping.cc
+] mark item for purchase
+
+] mark item for purchase
+%%%%
+# src: shopping.cc
+] put item on shopping list
+
+] put item on shopping list
+%%%%
+# src: shopping.cc
+] sort (type)
+
+] sort (type)
+%%%%
+# src: shopping.cc
+mark item for purchase
+
+mark item for purchase
+%%%%
+# src: shopping.cc
+put item on shopping list
+
+put item on shopping list
+%%%%
+# src: shopping.cc
+sort (type)
+
+sort (type)
+%%%%
+# src: shopping.cc
+buy
+
+buy
+%%%%
+# src: shopping.cc
+|examine items
+
+|examine items
+%%%%
+# src: shopping.cc
+examine items
+
+examine items
+%%%%
+# src: shopping.cc
+[<w>{0}</w>-<w>{1}</w>] put item on shopping list
+
+[<w>{0}</w>-<w>{1}</w>] put item on shopping list
+%%%%
+# src: shopping.cc
+[<w>{0}</w>-<w>{1}</w>] mark item for purchase
+
+[<w>{0}</w>-<w>{1}</w>] mark item for purchase
+%%%%
+# src: macro.cc
+Ctrl-{0}
+
+Ctrl-{0}
+%%%%
+# src: macro.cc
+CTRL
+
+CTRL
+%%%%
+# src: macro.cc
+Enter
+
+Enter
+%%%%
+# src: macro.cc
+Esc, Space
+
+Esc, Space
+%%%%
+# src: macro.cc
+Esc, Space, x
+
+Esc, Space, x
+%%%%
+# src: macro.cc
+Home
+
+Home
+%%%%
+# src: macro.cc
+Shift-Tab
+
+Shift-Tab
+%%%%
+# src: macro.cc
+Shift-Tab, p
+
+Shift-Tab, p
+%%%%
+# src: macro.cc
+Space
+
+Space
+%%%%
+# src: macro.cc
+numpad-5
+
+numpad-5
+%%%%
+# src: transform.cc
+{0} unavailable
+
+{0} unavailable
+%%%%
+# src: transform.cc
+melded {0}
+
+melded {0}
+%%%%
+# src: transform.cc
+{0} (melded)
+
+{0} (melded)
+%%%%
+# src: transform.cc
+You turn into a bat.
+
+You turn into a bat.
+%%%%
+# src: transform.cc
+You cover ground extremely quickly.
+
+You cover ground extremely quickly.
+%%%%
+# src: transform.cc
+Your unarmed attacks are very weak.
+
+Your unarmed attacks are very weak.
+%%%%
+# src: describe.cc
+Annotations:
+
+Annotations:
+%%%%
+# src: mon-info.cc
+... led by {0}
+
+... led by {0}
+%%%%
+# src: mon-info.cc
+... wielding {0}
+
+... wielding {0}
+%%%%
+# src: mon-info.cc
+{0};
+
+{0};
+%%%%
+# src: describe.cc
+({0} damage)
+
+({0} damage)
+%%%%
+# src: libutil.cc
+Hit any key to continue...
+
+Hit any key to continue...
+%%%%
+# src: errors.cc
+Fatal error:
+
+Fatal error:
+%%%%
+# src: ng-init.cc
+Incompatible species and background ({0}) selected.
+
+Incompatible species and background ({0}) selected.
+%%%%
+# src: output.cc
+HP: {0} [{1}]
+
+HP: {0} [{1}]
+%%%%

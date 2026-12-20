@@ -131,6 +131,12 @@ claude/<주제>   작업 브랜치
   긴 문장은 `patches/0003-korean-wrap-before-translate.patch`가 줄바꿈(`linebreak_string`) 전에 번역한다.
 - **안드로이드 앱** (`patches/0004-korean-android-app-id.patch`): 앱 ID를 `org.develz.crawl.ko`로 바꿔 원래 게임 앱 옆에
   따로 설치되게 하고, 앱 이름과 시작 화면·설정 화면 글자(`strings.xml`)를 한국어로 바꾼다(사용자 결정, 2026-12-20).
+- **약자** (`shared-abbrev.txt`, `patches/0005-korean-abbreviations.patch`): 장비 표기 `{rF+ Will+}`, 설명의 속성 목록,
+  괴물 저항 표, % 화면 저항 이름을 `abbrev:<약자>` 키로 한글화한다(엔진 `Catalog::abbrevs`, `l10n::localise_abbrevs`).
+  % 화면 첫 열은 한글 4자에 맞춰 10칸으로 넓혔다. 키 이름(Tab 등)은 화면 조각 키로만 바꾸고 `keycode_to_name`은 건드리지 않는다
+  (매크로 파일이 영어 키 이름을 쓴다).
+- **저작권 있는 인용문**: 1929년 이후 작품의 가사·인용문은 번역하지 않고, `descript/quotes.txt`에 내용 한 줄 요약과 출처만
+  한글로 쓴다. 노래하는 검의 실제 노래(`wpnnoise.txt` `_real_song_*`)도 곡 이름만 한글로 쓴다(사용자 결정, 2026-12-20).
 - **설명서** (`translations/ko/docs/`): 문단을 한 줄로 쓰고 `tools/wrap_rst_ko.py`로 74칸에 맞춰 줄을 나눈다.
   `scripts/prepare.sh`가 `tools/unrest_ko.py --ko`로 `crawl_manual.txt`를 만든다(원본 `unrest.pl`은 바이트 단위로
   줄을 나눠 한글을 깨뜨린다). 장 제목 줄(`A. 개요` 등)과 절 구조는 원문과 같게 유지한다.
