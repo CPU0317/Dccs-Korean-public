@@ -19,8 +19,9 @@ for kind in iPhone iPad; do
     xcrun simctl boot "$udid" || true
     xcrun simctl bootstatus "$udid" -b || true
     xcrun simctl install "$udid" "$APP"
-    xcrun simctl launch --stdout="$SHOTS/$kind-out.txt" --stderr="$SHOTS/$kind-err.txt" \
-        "$udid" "$BUNDLE" || true
+    rm -f ~/Library/Logs/DiagnosticReports/crawl* 2>/dev/null
+    xcrun simctl launch --console-pty "$udid" "$BUNDLE" > "$SHOTS/$kind-out.txt" 2>&1 &
+    lpid=$!
     sleep 40
     xcrun simctl io "$udid" screenshot "$SHOTS/$kind.png" || true
     if [ -f "$SHOTS/$kind.png" ]; then
@@ -28,9 +29,16 @@ for kind in iPhone iPad; do
             --out "$SHOTS/$kind.jpg" >/dev/null
         echo "SHOT-BEGIN $kind"; base64 -i "$SHOTS/$kind.jpg" | tr -d '\n'; echo; echo "SHOT-END $kind"
     fi
-    echo "-- stdout"; tail -40 "$SHOTS/$kind-out.txt" 2>/dev/null
-    echo "-- stderr"; tail -40 "$SHOTS/$kind-err.txt" 2>/dev/null
-    xcrun simctl spawn "$udid" log show --last 2m --predicate 'process == "crawl"' --style compact 2>/dev/null | tail -40
+    kill "$lpid" 2>/dev/null
+    echo "-- app output"; tail -60 "$SHOTS/$kind-out.txt" 2>/dev/null
+    echo "-- crash reports"
+    for f in ~/Library/Logs/DiagnosticReports/crawl*; do
+        [ -f "$f" ] || continue
+        echo "## $f"; head -c 6000 "$f"; echo
+        cp "$f" "$SHOTS/" 2>/dev/null
+    done
+    xcrun simctl spawn "$udid" log show --last 3m --style compact \
+        --predicate 'process == "crawl" OR eventMessage CONTAINS "crawl"' 2>/dev/null | tail -60
     xcrun simctl shutdown "$udid" || true
 done
 exit 0
