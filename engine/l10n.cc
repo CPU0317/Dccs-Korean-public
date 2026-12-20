@@ -513,8 +513,17 @@ std::string localise_ui(const std::string &text)
     const size_t b = text.find_last_not_of(" \n");
     const std::string core = text.substr(a, b - a + 1);
     // Already translated (the same text can be drawn more than once).
+    // DCSS-Korean: a row whose first column is already Korean ("독저항:
+    // It protects you from poison.") still gets its English columns.
     if (has_hangul(core))
-        return text;
+    {
+        const std::string c = _has_letter(core) ? _localise_columns(core)
+                                                : core;
+        if (c == core)
+            return text;
+        return text.substr(0, a) + resolve_inline_josa(c)
+               + text.substr(b + 1);
+    }
     std::string t = _ui_catalog->size() ? _ui_catalog->translate(core)
                                         : core;
     // A bare name (god, species, monster, spell) on its own.

@@ -2,8 +2,8 @@
 
 > 자동 생성 파일 — `tools/coverage.py`가 만든다. 직접 수정하지 말 것.
 
-- 대상 항목: **16821**개 / 영문 단어 수 **240,829**
-- 완료(ok): **16809** (99.9%) — 단어 기준 99.9%
+- 대상 항목: **16847**개 / 영문 단어 수 **240,989**
+- 완료(ok): **16835** (99.9%) — 단어 기준 99.9%
 - 재번역 필요(stale): 0 / 미번역(missing): 0 / 영문 잔존(untranslated): 12
 
 | 파일 | 항목 | ok | stale | missing | 영문잔존 | 고아 | 미완료 단어 |
@@ -95,5 +95,5 @@
 | strings/shared-shops.txt | 8 | 8 | 0 | 0 | 0 | 0 | 0 |
 | strings/shared-source.txt | 1096 | 1093 | 0 | 0 | 3 | 0 | 39 |
 | strings/ui-keyhelp.txt | 87 | 85 | 0 | 0 | 2 | 0 | 13 |
-| strings/ui-screens.txt | 528 | 524 | 0 | 0 | 4 | 0 | 15 |
+| strings/ui-screens.txt | 554 | 550 | 0 | 0 | 4 | 0 | 15 |
 | strings/verbs-combat.txt | 121 | 121 | 0 | 0 | 0 | 0 | 0 |
