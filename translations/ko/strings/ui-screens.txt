@@ -2263,7 +2263,7 @@ SH:
 %%%%
 XL:
 
-레벨:
+레벨
 %%%%
 {0}/turn
 
@@ -2472,4 +2472,108 @@ Incompatible species and background ({0}) selected.
 HP: {0} [{1}]
 
 체력: {0} [{1}]
+%%%%
+It makes you extremely vulnerable to fire.
+
+화염에 극도로 취약하게 만든다.
+%%%%
+It makes you very vulnerable to fire.
+
+화염에 매우 취약하게 만든다.
+%%%%
+It makes you vulnerable to fire.
+
+화염에 취약하게 만든다.
+%%%%
+It protects you from fire.
+
+화염으로부터 지켜 준다.
+%%%%
+It greatly protects you from fire.
+
+화염으로부터 크게 지켜 준다.
+%%%%
+It renders you almost immune to fire.
+
+화염에 거의 면역이 되게 한다.
+%%%%
+It makes you extremely vulnerable to cold.
+
+냉기에 극도로 취약하게 만든다.
+%%%%
+It makes you very vulnerable to cold.
+
+냉기에 매우 취약하게 만든다.
+%%%%
+It makes you vulnerable to cold.
+
+냉기에 취약하게 만든다.
+%%%%
+It protects you from cold.
+
+냉기로부터 지켜 준다.
+%%%%
+It greatly protects you from cold.
+
+냉기로부터 크게 지켜 준다.
+%%%%
+It renders you almost immune to cold.
+
+냉기에 거의 면역이 되게 한다.
+%%%%
+It makes you extremely vulnerable to negative energy.
+
+음에너지에 극도로 취약하게 만든다.
+%%%%
+It makes you very vulnerable to negative energy.
+
+음에너지에 매우 취약하게 만든다.
+%%%%
+It makes you vulnerable to negative energy.
+
+음에너지에 취약하게 만든다.
+%%%%
+It protects you from negative energy.
+
+음에너지로부터 지켜 준다.
+%%%%
+It greatly protects you from negative energy.
+
+음에너지로부터 크게 지켜 준다.
+%%%%
+It renders you almost immune to negative energy.
+
+음에너지에 거의 면역이 되게 한다.
+%%%%
+It increases your willpower.
+
+의지를 높여 준다.
+%%%%
+It greatly increases your willpower.
+
+의지를 크게 높여 준다.
+%%%%
+It decreases your willpower.
+
+의지를 낮춘다.
+%%%%
+It greatly decreases your willpower.
+
+의지를 크게 낮춘다.
+%%%%
+It makes you more stealthy.
+
+은신을 높여 준다.
+%%%%
+It makes you much more stealthy.
+
+은신을 크게 높여 준다.
+%%%%
+It makes you less stealthy.
+
+은신을 낮춘다.
+%%%%
+It makes you much less stealthy.
+
+은신을 크게 낮춘다.
 %%%%

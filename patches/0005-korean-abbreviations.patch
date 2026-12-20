@@ -1,7 +1,7 @@
 diff --git a/crawl-ref/source/describe.cc b/crawl-ref/source/describe.cc
 --- a/crawl-ref/source/describe.cc
 +++ b/crawl-ref/source/describe.cc
-@@ -781,8 +781,9 @@
+@@ -780,8 +780,9 @@
  {
      // XX it would be nice to use a dynamic pad, but annoyingly, the constant
      // is used separately for egos.
@@ -13,7 +13,7 @@ diff --git a/crawl-ref/source/describe.cc b/crawl-ref/source/describe.cc
  }
  
  void desc_randart_props(const item_def &item, vector<string> &lines)
-@@ -6868,8 +6869,16 @@
+@@ -6864,8 +6865,16 @@
      return sym;
  }
  
@@ -30,7 +30,7 @@ diff --git a/crawl-ref/source/describe.cc b/crawl-ref/source/describe.cc
      switch (res)
      {
      case MR_RES_FIRE:   return "rF";
-@@ -6930,7 +6939,8 @@
+@@ -6926,7 +6935,8 @@
  
      pr.AddRow();
      pr.AddCell("Max HP", mi.get_max_hp_desc());
@@ -40,7 +40,7 @@ diff --git a/crawl-ref/source/describe.cc b/crawl-ref/source/describe.cc
      pr.AddCell("AC", _build_bar(mi.ac, 5));
      pr.AddCell("EV", _build_bar(mi.base_ev, 5));
      if (mi.sh / 2 > 0)  // rescale to match player SH
-@@ -8344,7 +8354,8 @@
+@@ -8340,7 +8350,8 @@
      else if (form_type == transformation::blade)
          pr.AddCell("Aux chance", "60% (x2)");
      else if (form_type == transformation::death)
@@ -50,7 +50,7 @@ diff --git a/crawl-ref/source/describe.cc b/crawl-ref/source/describe.cc
      else if (form_type == transformation::vampire)
          pr.AddCell("Stealth", "++");
      else if (form_type == transformation::spider
-@@ -8358,11 +8369,13 @@
+@@ -8354,11 +8365,13 @@
      {
          if (!you.has_mutation(MUT_NO_ARMOUR))
              pr.AddCell("Barding", "Yes");
@@ -66,7 +66,7 @@ diff --git a/crawl-ref/source/describe.cc b/crawl-ref/source/describe.cc
          pr.AddCell("Claws", "3");
      }
      else if (form_type == transformation::walking_scroll
-@@ -8383,7 +8396,8 @@
+@@ -8379,7 +8392,8 @@
      if (form_type == transformation::vampire || form_type == transformation::sphinx
          || form_type == transformation::vision)
      {
@@ -87,6 +87,33 @@ diff --git a/crawl-ref/source/output.cc b/crawl-ref/source/output.cc
  
  #include <cmath>
  #include <cstdlib>
+@@ -1111,7 +1112,7 @@
+         ac += make_stringf("(%d%%) ", you.gdr_perc(false));
+ #endif
+     textcolour(text_col);
+-    CGOTOXY(x+4, y, GOTO_STAT);
++    CGOTOXY(x+5, y, GOTO_STAT); // DCSS-Korean: after a 2-letter caption
+     CPRINTF("%-12s", ac.c_str());
+ 
+     // SH: (two lines lower)
+@@ -1119,7 +1120,7 @@
+ 
+     string sh = make_stringf("%2d ", player_displayed_shield_class());
+     textcolour(text_col);
+-    CGOTOXY(x+4, y+2, GOTO_STAT);
++    CGOTOXY(x+5, y+2, GOTO_STAT); // DCSS-Korean: after a 2-letter caption
+     CPRINTF("%-12s", sh.c_str());
+ 
+     you.redraw_armour_class = false;
+@@ -1127,7 +1128,7 @@
+ 
+ static void _print_stats_ev(int x, int y)
+ {
+-    CGOTOXY(x+4, y, GOTO_STAT);
++    CGOTOXY(x+5, y, GOTO_STAT); // DCSS-Korean: after a 2-letter caption
+ 
+     // Color EV based on whether temporary effects are raising or lowering it
+     const int bonus = you.evasion_scaled(100) - you.evasion_scaled(100, false);
 @@ -2109,7 +2110,7 @@
      string bar;
      //no colouring

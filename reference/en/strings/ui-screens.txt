@@ -2691,3 +2691,133 @@ HP: {0} [{1}]
 
 HP: {0} [{1}]
 %%%%
+# src: describe.cc:_randart_props
+It makes you extremely vulnerable to fire.
+
+It makes you extremely vulnerable to fire.
+%%%%
+# src: describe.cc:_randart_props
+It makes you very vulnerable to fire.
+
+It makes you very vulnerable to fire.
+%%%%
+# src: describe.cc:_randart_props
+It makes you vulnerable to fire.
+
+It makes you vulnerable to fire.
+%%%%
+# src: describe.cc:_randart_props
+It protects you from fire.
+
+It protects you from fire.
+%%%%
+# src: describe.cc:_randart_props
+It greatly protects you from fire.
+
+It greatly protects you from fire.
+%%%%
+# src: describe.cc:_randart_props
+It renders you almost immune to fire.
+
+It renders you almost immune to fire.
+%%%%
+# src: describe.cc:_randart_props
+It makes you extremely vulnerable to cold.
+
+It makes you extremely vulnerable to cold.
+%%%%
+# src: describe.cc:_randart_props
+It makes you very vulnerable to cold.
+
+It makes you very vulnerable to cold.
+%%%%
+# src: describe.cc:_randart_props
+It makes you vulnerable to cold.
+
+It makes you vulnerable to cold.
+%%%%
+# src: describe.cc:_randart_props
+It protects you from cold.
+
+It protects you from cold.
+%%%%
+# src: describe.cc:_randart_props
+It greatly protects you from cold.
+
+It greatly protects you from cold.
+%%%%
+# src: describe.cc:_randart_props
+It renders you almost immune to cold.
+
+It renders you almost immune to cold.
+%%%%
+# src: describe.cc:_randart_props
+It makes you extremely vulnerable to negative energy.
+
+It makes you extremely vulnerable to negative energy.
+%%%%
+# src: describe.cc:_randart_props
+It makes you very vulnerable to negative energy.
+
+It makes you very vulnerable to negative energy.
+%%%%
+# src: describe.cc:_randart_props
+It makes you vulnerable to negative energy.
+
+It makes you vulnerable to negative energy.
+%%%%
+# src: describe.cc:_randart_props
+It protects you from negative energy.
+
+It protects you from negative energy.
+%%%%
+# src: describe.cc:_randart_props
+It greatly protects you from negative energy.
+
+It greatly protects you from negative energy.
+%%%%
+# src: describe.cc:_randart_props
+It renders you almost immune to negative energy.
+
+It renders you almost immune to negative energy.
+%%%%
+# src: describe.cc:desc_randart_props
+It increases your willpower.
+
+It increases your willpower.
+%%%%
+# src: describe.cc:desc_randart_props
+It greatly increases your willpower.
+
+It greatly increases your willpower.
+%%%%
+# src: describe.cc:desc_randart_props
+It decreases your willpower.
+
+It decreases your willpower.
+%%%%
+# src: describe.cc:desc_randart_props
+It greatly decreases your willpower.
+
+It greatly decreases your willpower.
+%%%%
+# src: describe.cc:desc_randart_props
+It makes you more stealthy.
+
+It makes you more stealthy.
+%%%%
+# src: describe.cc:desc_randart_props
+It makes you much more stealthy.
+
+It makes you much more stealthy.
+%%%%
+# src: describe.cc:desc_randart_props
+It makes you less stealthy.
+
+It makes you less stealthy.
+%%%%
+# src: describe.cc:desc_randart_props
+It makes you much less stealthy.
+
+It makes you much less stealthy.
+%%%%
