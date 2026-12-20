@@ -1,0 +1,98 @@
+name: iOS (iPhone/iPad)
+
+# Builds an unsigned .ipa for sideloading (e.g. Sideloadly with a free Apple
+# ID) and runs the same app in the iOS simulator for a screenshot.
+#  * pushes to develop / main and to claude/ios* work branches
+#  * manual runs
+
+on:
+  push:
+    branches: [develop, main, "claude/ios*"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ios-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  SDL2_VERSION: "2.30.9"
+  SDL2_IMAGE_VERSION: "2.8.2"
+
+jobs:
+  prepare:
+    name: prepare data (Linux)
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Assemble source tree (original 0.35.0 + patches + Korean data + font)
+        run: scripts/prepare.sh "$PWD/build/crawl"
+
+      - name: Install build dependencies (upstream 0.35.0 CI script)
+        run: python3 scripts/ci-deps.py --build-opts "ANDROID=1"
+        working-directory: build/crawl/crawl-ref/source
+
+      - name: Generate headers, tiles and game data (shared with Android)
+        run: make -j"$(nproc)" ANDROID=1 android
+        working-directory: build/crawl/crawl-ref/source
+
+      - name: Pack
+        run: |
+          tar -C build/crawl/crawl-ref -czf ios-src.tgz \
+            --exclude='source/contrib' --exclude='*.o' --exclude='*.d' \
+            --exclude='source/android-project/app/build' source
+          ls -la ios-src.tgz
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ios-src
+          path: ios-src.tgz
+          retention-days: 2
+
+  ios:
+    name: ipa
+    needs: prepare
+    runs-on: macos-15
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: ios-src
+
+      - name: Unpack
+        run: mkdir -p build/crawl-ref && tar -C build/crawl-ref -xzf ios-src.tgz
+
+      - name: Download SDL2 and SDL2_image
+        run: |
+          mkdir -p deps && cd deps
+          curl -fsSL -o sdl.tgz "https://github.com/libsdl-org/SDL/releases/download/release-${SDL2_VERSION}/SDL2-${SDL2_VERSION}.tar.gz"
+          curl -fsSL -o img.tgz "https://github.com/libsdl-org/SDL_image/releases/download/release-${SDL2_IMAGE_VERSION}/SDL2_image-${SDL2_IMAGE_VERSION}.tar.gz"
+          tar xzf sdl.tgz && tar xzf img.tgz
+
+      - name: Build for iPhone/iPad (device)
+        run: ios/build.sh build/crawl-ref/source iphoneos deps/SDL2-${SDL2_VERSION} deps/SDL2_image-${SDL2_IMAGE_VERSION} out
+
+      - name: Build for the simulator
+        run: ios/build.sh build/crawl-ref/source iphonesimulator deps/SDL2-${SDL2_VERSION} deps/SDL2_image-${SDL2_IMAGE_VERSION} out
+
+      - name: Run in the simulator and take screenshots
+        run: ios/simulator-check.sh out/iphonesimulator/crawl.app out/shots
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: DCSS-0.35.0-ko-ios
+          path: out/crawl-ko.ipa
+          retention-days: 30
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ios-simulator-screenshots
+          path: out/shots
+          retention-days: 7
